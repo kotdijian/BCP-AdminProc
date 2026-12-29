@@ -1,0 +1,26 @@
+{
+  "uid": "37386",
+  "time": "2026-12-29T23:31:10+09:00",
+  "query": "site:www.town.utazu.lg.jp 宇多津町 \"埋蔵文化財\" (開発 OR 工事 OR 照会 OR 事前協議 OR 要綱)",
+  "service": "web.run system2_search_query",
+  "status": "ok",
+  "count": 2,
+  "hits": [
+    {
+      "title": "賑わい創出拠点「古街の家」",
+      "rank": 1,
+      "url": "https://www.town.utazu.lg.jp/uploaded/attachment/1748.pdf#page=6",
+      "reason": "検索結果群の判断：講師所属・講演"
+    },
+    {
+      "title": "“LŁñ6„”“ƒA4“Z’³2",
+      "rank": 2,
+      "url": "https://www.town.utazu.lg.jp/uploaded/attachment/1794.pdf#page=17",
+      "reason": "検索結果群の判断：講師所属・講演"
+    }
+  ],
+  "views": [],
+  "decision": {
+    "note": "検索結果の確認範囲で採録なし。講師所属・講演"
+  }
+}

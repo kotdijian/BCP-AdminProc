@@ -1,0 +1,70 @@
+{
+  "uid": "38213",
+  "time": "2026-12-29T23:31:10+09:00",
+  "query": "site:www.city.shikokuchuo.ehime.jp 四国中央市 \"埋蔵文化財\" (開発 OR 工事 OR 照会 OR 事前協議 OR 要綱)",
+  "service": "web.run system2_search_query",
+  "status": "ok",
+  "count": 5,
+  "hits": [
+    {
+      "title": "埋蔵文化財について - 日本一の紙のまち～四国中央市～",
+      "rank": 1,
+      "url": "https://www.city.shikokuchuo.ehime.jp/soshiki/34/1987.html",
+      "reason": "周知の包蔵地内の手続。詳細は外部リンクで案内。"
+    },
+    {
+      "title": "令和７年度Ａ日程（一般事務職・学芸員・消防職）四国中央市職員採用試験実施要綱",
+      "rank": 2,
+      "url": "https://www.city.shikokuchuo.ehime.jp/uploaded/attachment/28086.pdf#page=1",
+      "reason": "検索結果群の判断：調査事業・採用等より市公式の手続案内を優先"
+    },
+    {
+      "title": "平成17年度",
+      "rank": 3,
+      "url": "https://www.city.shikokuchuo.ehime.jp/uploaded/attachment/7613.pdf#page=66",
+      "reason": "検索結果群の判断：調査事業・採用等より市公式の手続案内を優先"
+    },
+    {
+      "title": "<visual_el",
+      "rank": 4,
+      "url": "https://www.city.shikokuchuo.ehime.jp/uploaded/attachment/32021.pdf#page=2",
+      "reason": "検索結果群の判断：調査事業・採用等より市公式の手続案内を優先"
+    },
+    {
+      "title": "令和５年度四国中央市教育委員会の",
+      "rank": 5,
+      "url": "https://www.city.shikokuchuo.ehime.jp/uploaded/attachment/24406.pdf#page=49",
+      "reason": "検索結果群の判断：調査事業・採用等より市公式の手続案内を優先"
+    }
+  ],
+  "views": [
+    {
+      "rank": 1,
+      "time": "2026-12-29T23:34:06+09:00",
+      "method": "web.open 検索結果参照",
+      "status": "ok",
+      "content_type": "text/html",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    },
+    {
+      "rank": 3,
+      "time": "2026-12-29T23:34:06+09:00",
+      "method": "web.open 検索結果参照",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "decision": {
+    "rank": 1,
+    "title": "埋蔵文化財について",
+    "quote": "「周知の埋蔵文化財包蔵地」において、土木建築工事等を実施する場合には、工事の60日前までに文化財保護法第93条(94条)に基づく届出(通知)が必要です。",
+    "note": "周知の包蔵地内の手続。詳細は外部リンクで案内。"
+  }
+}

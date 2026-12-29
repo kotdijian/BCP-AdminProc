@@ -288,13 +288,37 @@
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.city.shikokuchuo.ehime.jp/uploaded/attachment/33099.pdf#page=1",
-        "additional_check_url": null,
-        "source_status": "PDF自動抽出・該当抜粋なし"
+        "additional_check_url": "https://www.city.shikokuchuo.ehime.jp/soshiki/34/1987.html",
+        "source_status": "再検索・原文収録（対象限定）"
       },
       "paragraphs": [
         {
+          "kind": "source_title",
+          "text": "埋蔵文化財について",
+          "links": [
+            {
+              "text": "埋蔵文化財について",
+              "url": "https://www.city.shikokuchuo.ehime.jp/soshiki/34/1987.html"
+            }
+          ]
+        },
+        {
+          "kind": "source_type",
+          "text": "ウェブ資料"
+        },
+        {
+          "kind": "excerpt",
+          "text": "「周知の埋蔵文化財包蔵地」において、土木建築工事等を実施する場合には、工事の60日前までに文化財保護法第93条(94条)に基づく届出(通知)が必要です。",
+          "links": [
+            {
+              "text": "ウェブ資料",
+              "url": "https://www.city.shikokuchuo.ehime.jp/soshiki/34/1987.html"
+            }
+          ]
+        },
+        {
           "kind": "note",
-          "text": "PDFの抽出テキストから該否照会に関する記載を特定できなかった。図表・画像を含めた記載の有無は未確定。"
+          "text": "周知の包蔵地内の手続。詳細は外部リンクで案内。"
         }
       ]
     },
@@ -367,7 +391,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.kamijima.lg.jp/uploaded/life/25530_98046_misc.pdf#page=6",
         "additional_check_url": null,
-        "source_status": "PDF自動抽出・該当抜粋なし"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": [
         {

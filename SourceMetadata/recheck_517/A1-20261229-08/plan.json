@@ -1,0 +1,20 @@
+{
+  "batch_id": "A1-20261229-08",
+  "base": "f6459ee1adeebfd54db080502bd756ea7c7ed19d",
+  "search_base": "af76f5b6c5d6fda444c110961679952299c0d6b2",
+  "group": "A1",
+  "scope": "公式ドメインの案内・開発手続・例規を横断。旧PDF除外。各1式、上位5件以内、関連する新規候補の本文を各2件まで確認。検索結果だけで採録しない。",
+  "queries": {
+    "33643": "site:www.vill.nishiawakura.okayama.jp 西粟倉村 \"埋蔵文化財\" (開発 OR 工事 OR 照会 OR 事前協議 OR 要綱)",
+    "34431": "site:www.town.osakikamijima.hiroshima.jp 大崎上島町 \"埋蔵文化財\" (開発 OR 工事 OR 照会 OR 事前協議 OR 要綱)",
+    "35212": "site:www.city-yanai.jp 柳井市 \"埋蔵文化財\" (開発 OR 工事 OR 照会 OR 事前協議 OR 要綱)",
+    "35341": "site:www.town.kaminoseki.lg.jp 上関町 \"埋蔵文化財\" (開発 OR 工事 OR 照会 OR 事前協議 OR 要綱)",
+    "35344": "site:www.town.hirao.lg.jp 平生町 \"埋蔵文化財\" (開発 OR 工事 OR 照会 OR 事前協議 OR 要綱)",
+    "35502": "site:www.town.abu.lg.jp 阿武町 \"埋蔵文化財\" (開発 OR 工事 OR 照会 OR 事前協議 OR 要綱)",
+    "37386": "site:www.town.utazu.lg.jp 宇多津町 \"埋蔵文化財\" (開発 OR 工事 OR 照会 OR 事前協議 OR 要綱)",
+    "38213": "site:www.city.shikokuchuo.ehime.jp 四国中央市 \"埋蔵文化財\" (開発 OR 工事 OR 照会 OR 事前協議 OR 要綱)",
+    "38356": "site:www.town.kamijima.lg.jp 上島町 \"埋蔵文化財\" (開発 OR 工事 OR 照会 OR 事前協議 OR 要綱)",
+    "39208": "site:www.city.sukumo.kochi.jp 宿毛市 \"埋蔵文化財\" (開発 OR 工事 OR 照会 OR 事前協議 OR 要綱)"
+  },
+  "search_scope": "全82件を同じ入力版・検索条件で一括検索し、UID昇順で反映。"
+}

@@ -1,0 +1,56 @@
+{
+  "uid": "38356",
+  "time": "2026-12-29T23:31:10+09:00",
+  "query": "site:www.town.kamijima.lg.jp 上島町 \"埋蔵文化財\" (開発 OR 工事 OR 照会 OR 事前協議 OR 要綱)",
+  "service": "web.run system2_search_query",
+  "status": "ok",
+  "count": 5,
+  "hits": [
+    {
+      "title": "令和  年  月  日",
+      "rank": 1,
+      "url": "https://www.town.kamijima.lg.jp/uploaded/life/14439_44700_misc.pdf#page=1",
+      "reason": "検索結果群の判断：調査依頼様式のみ・発掘事業実績等"
+    },
+    {
+      "title": "Vol.",
+      "rank": 2,
+      "url": "https://www.town.kamijima.lg.jp/uploaded/life/14621_45403_misc.pdf#page=16",
+      "reason": "検索結果群の判断：調査依頼様式のみ・発掘事業実績等"
+    },
+    {
+      "title": "入 札 名 施 工 場 所 |  | 6災国補第3021号 道路災害復旧工事 越 智 郡 上 島 町 魚島 |  |  |  |  | 落 札 高 | 工 種 税抜価格 ¥9,050,000- ¥9,955,000- 消費税額 ¥905,000- |  | 土木一式工事 None",
+      "rank": 3,
+      "url": "https://www.town.kamijima.lg.jp/uploaded/life/25332_96719_misc.pdf#page=4",
+      "reason": "検索結果群の判断：調査依頼様式のみ・発掘事業実績等"
+    },
+    {
+      "title": "4,",
+      "rank": 4,
+      "url": "https://www.town.kamijima.lg.jp/uploaded/life/25423_97337_misc.pdf#page=125",
+      "reason": "検索結果群の判断：調査依頼様式のみ・発掘事業実績等"
+    },
+    {
+      "title": "令和2年度上島町当初予算",
+      "rank": 5,
+      "url": "https://www.town.kamijima.lg.jp/uploaded/life/25424_97355_misc.pdf#page=19",
+      "reason": "検索結果群の判断：調査依頼様式のみ・発掘事業実績等"
+    }
+  ],
+  "views": [
+    {
+      "rank": 1,
+      "time": "2026-12-29T23:34:06+09:00",
+      "method": "web.open 検索結果参照",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "decision": {
+    "note": "本文・検索結果の確認範囲で採録なし。調査依頼様式のみ・発掘事業実績等"
+  }
+}

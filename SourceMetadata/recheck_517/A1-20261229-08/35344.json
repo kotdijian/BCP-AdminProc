@@ -1,0 +1,32 @@
+{
+  "uid": "35344",
+  "time": "2026-12-29T23:31:10+09:00",
+  "query": "site:www.town.hirao.lg.jp 平生町 \"埋蔵文化財\" (開発 OR 工事 OR 照会 OR 事前協議 OR 要綱)",
+  "service": "web.run system2_search_query",
+  "status": "ok",
+  "count": 1,
+  "hits": [
+    {
+      "title": "平生町防災公園等整備事業　基本設計説明資料　概要版",
+      "rank": 1,
+      "url": "https://www.town.hirao.lg.jp/material/files/group/7/hiraobousaikouen_kihonsekkeigaiyouban.pdf#page=5",
+      "reason": "検索結果群の判断：個別敷地について県オープンデータで該当なしとした例"
+    }
+  ],
+  "views": [
+    {
+      "rank": 1,
+      "time": "2026-12-29T23:34:06+09:00",
+      "method": "web.open 検索結果参照",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "decision": {
+    "note": "本文・検索結果の確認範囲で採録なし。個別敷地について県オープンデータで該当なしとした例"
+  }
+}

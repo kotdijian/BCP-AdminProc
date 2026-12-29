@@ -1,0 +1,44 @@
+{
+  "uid": "35212",
+  "time": "2026-12-29T23:31:10+09:00",
+  "query": "site:www.city-yanai.jp 柳井市 \"埋蔵文化財\" (開発 OR 工事 OR 照会 OR 事前協議 OR 要綱)",
+  "service": "web.run system2_search_query",
+  "status": "ok",
+  "count": 5,
+  "hits": [
+    {
+      "title": "〈基本目標6　観光・産業・文化　～文化の香り高く、地域の活力と魅力に満ちた賑わいのあるまちづくり～〉",
+      "rank": 1,
+      "url": "https://www.city-yanai.jp/uploaded/attachment/33124.pdf#page=18",
+      "reason": "検索結果群の判断：発掘調査と取りまとめの事業記載"
+    },
+    {
+      "title": "「市民の力で支えあい、一人ひとりが主役の笑顔あふれるまち柳井",
+      "rank": 2,
+      "url": "https://www.city-yanai.jp/uploaded/attachment/16951.pdf#page=22",
+      "reason": "検索結果群の判断：発掘調査と取りまとめの事業記載"
+    },
+    {
+      "title": "〈基本目標6　観光・産業・文化　～文化の香り高く、地域の活力と魅力に満ちた賑わいのあるまちづくり～〉",
+      "rank": 3,
+      "url": "https://www.city-yanai.jp/uploaded/attachment/25389.pdf#page=23",
+      "reason": "検索結果群の判断：発掘調査と取りまとめの事業記載"
+    },
+    {
+      "title": "基本目標6　観光・産業・文化　～文化の香り高く、地域の活力と魅力に満ちた賑わいのあるまちづくり～",
+      "rank": 4,
+      "url": "https://www.city-yanai.jp/uploaded/attachment/10468.pdf#page=19",
+      "reason": "検索結果群の判断：発掘調査と取りまとめの事業記載"
+    },
+    {
+      "title": "「市民の力で支えあい、一人ひとりが主役の笑顔あふれるまち柳井",
+      "rank": 5,
+      "url": "https://www.city-yanai.jp/uploaded/attachment/1092.pdf#page=20",
+      "reason": "検索結果群の判断：発掘調査と取りまとめの事業記載"
+    }
+  ],
+  "views": [],
+  "decision": {
+    "note": "検索結果の確認範囲で採録なし。発掘調査と取りまとめの事業記載"
+  }
+}

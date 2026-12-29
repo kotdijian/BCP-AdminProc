@@ -227,13 +227,37 @@
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.city.sukumo.kochi.jp/fs/5/7/6/1/0/_/__4__2_______.pdf#page=69",
-        "additional_check_url": null,
-        "source_status": "PDF自動抽出・該当抜粋なし"
+        "additional_check_url": "https://www.city.sukumo.kochi.jp/fs/7/9/1/3/2/_/__8______________________.pdf#page=3",
+        "source_status": "再検索・原文収録（対象限定）"
       },
       "paragraphs": [
         {
+          "kind": "source_title",
+          "text": "令和8年度 宿毛市地域密着型サービス事業者公募要項",
+          "links": [
+            {
+              "text": "令和8年度 宿毛市地域密着型サービス事業者公募要項",
+              "url": "https://www.city.sukumo.kochi.jp/fs/7/9/1/3/2/_/__8______________________.pdf#page=3"
+            }
+          ]
+        },
+        {
+          "kind": "source_type",
+          "text": "PDF"
+        },
+        {
+          "kind": "excerpt",
+          "text": "（４）整備予定地が、法令等に基づく建築規制解除や開発許可等が見込まれる用地であること。特に、都市計画法、建築基準法、消防法、農地法、農業振興地域の整備に関する法律、埋蔵文化財の有無等、整備に支障がないことを確認のうえで応募してください。",
+          "links": [
+            {
+              "text": "PDF",
+              "url": "https://www.city.sukumo.kochi.jp/fs/7/9/1/3/2/_/__8______________________.pdf#page=3"
+            }
+          ]
+        },
+        {
           "kind": "note",
-          "text": "PDFの抽出テキストから該否照会に関する記載を特定できなかった。図表・画像を含めた記載の有無は未確定。"
+          "text": "当該公募の応募前の確認条件に限定。"
         }
       ]
     },
