@@ -1,0 +1,71 @@
+{
+  "batch_id": "A5-20261230-01",
+  "group": "A5",
+  "base": "2354a6dd3cab2ac799681be4c18619f27a097643",
+  "references": {
+    "21504": "https://www.hichiso.jp/wp-content/uploads/licit/n7/01/%EF%BC%96%EF%BC%8E%E9%9B%BB%E6%B0%97%E8%A8%AD%E5%82%99%E5%9B%B3.pdf",
+    "47303": "https://www.vill.higashi.okinawa.jp/soshikikarasagasu/kyoikuiinkai/index.html",
+    "01633": "https://www.kamishihoro.jp/section"
+  },
+  "domains": {
+    "21504": "hichiso.jp",
+    "47303": "vill.higashi.okinawa.jp",
+    "01633": "kamishihoro.jp"
+  },
+  "queries": {
+    "21504": [
+      "七宗町 \"電気設備図\" 入札 令和7年 site:hichiso.jp",
+      "site:hichiso.jp \"埋蔵文化財\" (照会 OR 届出 OR 開発 OR 相談)",
+      "site:hichiso.jp (\"包蔵地\" OR \"埋蔵文化財\" OR \"遺跡地図\")",
+      "\"七宗町\" \"埋蔵文化財\" 事前確認 教育委員会 申請 -site:sitereports.nabunken.go.jp"
+    ],
+    "47303": [
+      "東村 組織から探す 教育委員会 site:vill.higashi.okinawa.jp",
+      "site:vill.higashi.okinawa.jp \"埋蔵文化財\" (照会 OR 届出 OR 開発 OR 相談)",
+      "site:vill.higashi.okinawa.jp (\"包蔵地\" OR \"埋蔵文化財\" OR \"遺跡地図\")",
+      "\"東村\" \"埋蔵文化財\" 事前確認 教育委員会 申請 -site:sitereports.nabunken.go.jp"
+    ],
+    "01633": [
+      "上士幌町 組織一覧 課 教育委員会 site:kamishihoro.jp",
+      "site:kamishihoro.jp \"埋蔵文化財\" (照会 OR 届出 OR 開発 OR 相談)",
+      "site:kamishihoro.jp (\"包蔵地\" OR \"埋蔵文化財\" OR \"遺跡地図\")",
+      "\"上士幌町\" \"埋蔵文化財\" 事前確認 教育委員会 申請 -site:sitereports.nabunken.go.jp"
+    ]
+  },
+  "previous": {
+    "21504": [],
+    "47303": [],
+    "01633": []
+  },
+  "retry": {
+    "21504": [
+      "https://www.hichiso.jp/wp-content/uploads/licit/n7/01/%EF%BC%96%EF%BC%8E%E9%9B%BB%E6%B0%97%E8%A8%AD%E5%82%99%E5%9B%B3.pdf"
+    ],
+    "47303": [
+      "https://www.vill.higashi.okinawa.jp/soshikikarasagasu/kyoikuiinkai/index.html"
+    ],
+    "01633": [
+      "https://www.kamishihoro.jp/section",
+      "https://www.kamishihoro.jp/page/00000450"
+    ]
+  },
+  "tops": {
+    "21504": "https://www.hichiso.jp/",
+    "47303": "https://www.vill.higashi.okinawa.jp/",
+    "01633": "https://www.kamishihoro.jp/"
+  },
+  "names": {
+    "21504": "七宗町",
+    "47303": "東村",
+    "01633": "上士幌町"
+  },
+  "scope": "前回失敗URLを重複排除し各1回。公式トップから同一ドメイン内4階層、トップ含め最大12件。web.openでも入口・再試行先と経路を補足（各経路4階層以内）。web.run 4式各5件、本文候補3件まで。取得失敗・検索断片のみ・他自治体・実績のみは採録しない。",
+  "supplement": {
+    "queries": {
+      "21504": "site:hichiso.jp \"統合小学校改築工事\" 電気設備工事 公告 設計図書",
+      "47303": "site:vill.higashi.okinawa.jp 東村 文化財 \"博物館\" 教育委員会 申請書",
+      "01633": "site:kamishihoro.jp \"太陽光発電施設\" 太陽光発電事業 くらし 手続き"
+    },
+    "scope": "入口未達・リンク切れ・所在再確認用の補足検索各5件以内、各2件まで入口候補の本文を確認。多可町は各課協議票も確認。"
+  }
+}

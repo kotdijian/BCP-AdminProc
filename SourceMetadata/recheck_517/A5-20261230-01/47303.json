@@ -1,0 +1,414 @@
+{
+  "uid": "47303",
+  "query": [
+    "東村 組織から探す 教育委員会 site:vill.higashi.okinawa.jp",
+    "site:vill.higashi.okinawa.jp \"埋蔵文化財\" (照会 OR 届出 OR 開発 OR 相談)",
+    "site:vill.higashi.okinawa.jp (\"包蔵地\" OR \"埋蔵文化財\" OR \"遺跡地図\")",
+    "\"東村\" \"埋蔵文化財\" 事前確認 教育委員会 申請 -site:sitereports.nabunken.go.jp"
+  ],
+  "time": "2026-12-30T02:13:19+09:00",
+  "service": "web.run system2_search_query",
+  "searches": [
+    {
+      "query": "東村 組織から探す 教育委員会 site:vill.higashi.okinawa.jp",
+      "time": "2026-12-30T02:13:19+09:00",
+      "count": 5,
+      "status": "ok"
+    },
+    {
+      "query": "site:vill.higashi.okinawa.jp \"埋蔵文化財\" (照会 OR 届出 OR 開発 OR 相談)",
+      "time": "2026-12-30T02:13:19+09:00",
+      "count": 1,
+      "status": "ok"
+    },
+    {
+      "query": "site:vill.higashi.okinawa.jp (\"包蔵地\" OR \"埋蔵文化財\" OR \"遺跡地図\")",
+      "time": "2026-12-30T02:13:20+09:00",
+      "count": 5,
+      "status": "ok"
+    },
+    {
+      "query": "\"東村\" \"埋蔵文化財\" 事前確認 教育委員会 申請 -site:sitereports.nabunken.go.jp",
+      "time": "2026-12-30T02:13:21+09:00",
+      "count": 2,
+      "status": "ok"
+    }
+  ],
+  "hits": [
+    {
+      "rank": 1,
+      "search": 1,
+      "position": 1,
+      "title": "教育委員会／沖縄県東村 花と水とパインの村",
+      "url": "https://www.vill.higashi.okinawa.jp/soshikikarasagasu/kyoikuiinkai/",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "本文取得失敗"
+    },
+    {
+      "rank": 2,
+      "search": 1,
+      "position": 2,
+      "title": "組織から探す／沖縄県東村 花と水とパインの村",
+      "url": "https://www.vill.higashi.okinawa.jp/soshikikarasagasu/index.html",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "組織から探すの教育委員会リンクは旧URLと一致。直接404だが検索サービスで同URLの分掌（文化財の保護）を確認。計画・工事契約にも照会方法は未検出。現行の移転先は未確認"
+    },
+    {
+      "rank": 3,
+      "search": 1,
+      "position": 3,
+      "title": "第9回臨時会（令和元年9月30日）／沖縄県東村 花と水とパインの村",
+      "url": "https://www.vill.higashi.okinawa.jp/soshikikarasagasu/gikaijimukyoku/2_1/heisei31/1161.html",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "検索表示による選外または重複"
+    },
+    {
+      "rank": 4,
+      "search": 1,
+      "position": 4,
+      "title": "東村公認ガイド一覧／沖縄県東村 花と水とパインの村",
+      "url": "https://www.vill.higashi.okinawa.jp/soshikikarasagasu/kikakukankoka/kouningaido/hgiashikouningaido/index.html",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "検索表示による選外または重複"
+    },
+    {
+      "rank": 5,
+      "search": 1,
+      "position": 5,
+      "title": "慶佐次湾のヒルギ林周辺 外来植物対策ハンドブック／沖縄県東村 花と水とパインの村",
+      "url": "https://www.vill.higashi.okinawa.jp/soshikikarasagasu/kyoikuiinkai/1053.html",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "検索表示による選外または重複"
+    },
+    {
+      "rank": 6,
+      "search": 2,
+      "position": 1,
+      "title": "第５次総合計画・基本構想",
+      "url": "https://www.vill.higashi.okinawa.jp/material/files/group/3/72403967.pdf#page=13",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "組織から探すの教育委員会リンクは旧URLと一致。直接404だが検索サービスで同URLの分掌（文化財の保護）を確認。計画・工事契約にも照会方法は未検出。現行の移転先は未確認"
+    },
+    {
+      "rank": 7,
+      "search": 3,
+      "position": 1,
+      "title": "事業契約書（案）",
+      "url": "https://www.vill.higashi.okinawa.jp/material/files/group/1/higashikeiyaku2.pdf#page=9",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "組織から探すの教育委員会リンクは旧URLと一致。直接404だが検索サービスで同URLの分掌（文化財の保護）を確認。計画・工事契約にも照会方法は未検出。現行の移転先は未確認"
+    },
+    {
+      "rank": 8,
+      "search": 3,
+      "position": 2,
+      "title": "・「山と水の生活博物館」の機能強化事業を計画し、常設の企画展示室を設け、登録博物館に向けて整備するとともに、地域から発信していく企画展示等をこれからも開催する。",
+      "url": "https://www.vill.higashi.okinawa.jp/material/files/group/1/kasoR5-10.pdf#page=56",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "組織から探すの教育委員会リンクは旧URLと一致。直接404だが検索サービスで同URLの分掌（文化財の保護）を確認。計画・工事契約にも照会方法は未検出。現行の移転先は未確認"
+    },
+    {
+      "rank": 9,
+      "search": 3,
+      "position": 3,
+      "title": "第5次総合計画・前期基本計画",
+      "url": "https://www.vill.higashi.okinawa.jp/material/files/group/3/51690944.pdf#page=40",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "検索表示による選外または重複"
+    },
+    {
+      "rank": 10,
+      "search": 3,
+      "position": 4,
+      "title": "第５次総合計画・基本構想",
+      "url": "https://www.vill.higashi.okinawa.jp/material/files/group/3/72403967.pdf#page=13",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "検索表示による選外または重複"
+    },
+    {
+      "rank": 11,
+      "search": 3,
+      "position": 5,
+      "title": "<3030955C8E86814596DA8E9F2E697762>",
+      "url": "https://www.vill.higashi.okinawa.jp/material/files/group/3/97840273.pdf#page=15",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "検索表示による選外または重複"
+    },
+    {
+      "rank": 12,
+      "search": 4,
+      "position": 1,
+      "title": "Ⅷ　文化財保護",
+      "url": "https://www.pref.okinawa.jp/_res/projects/default_project/_page_/001/021/312/h27008.pdf#page=40",
+      "old": false,
+      "domain": false,
+      "score": 1,
+      "reason": "検索表示による選外または重複"
+    },
+    {
+      "rank": 13,
+      "search": 4,
+      "position": 2,
+      "title": "Ⅷ　文化財保護",
+      "url": "https://www.pref.okinawa.lg.jp/_res/projects/default_project/_page_/001/021/312/h27008.pdf#page=40",
+      "old": false,
+      "domain": false,
+      "score": 1,
+      "reason": "検索表示による選外または重複"
+    }
+  ],
+  "views": [
+    {
+      "rank": 6,
+      "time": "2026-12-30T02:13:21+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    },
+    {
+      "rank": 7,
+      "time": "2026-12-30T02:13:21+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    },
+    {
+      "rank": 8,
+      "time": "2026-12-30T02:13:21+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "count": 13,
+  "status": "ok",
+  "navigation": {
+    "トップ": {
+      "url": "https://www.vill.higashi.okinawa.jp/",
+      "parent": null,
+      "label": "トップ",
+      "time": "2026-12-30T02:13:23+09:00",
+      "method": "web.open",
+      "status": "error",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null,
+      "content_type": null,
+      "title": null
+    },
+    "r0": {
+      "url": "https://www.vill.higashi.okinawa.jp/soshikikarasagasu/kyoikuiinkai/index.html",
+      "parent": null,
+      "label": "再試行",
+      "time": "2026-12-30T02:13:24+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null,
+      "content_type": "text/html",
+      "title": "教育委員会／沖縄県東村 花と水とパインの村"
+    },
+    "組織": {
+      "time": "2026-12-30T02:13:50+09:00",
+      "parent": "r0",
+      "url": "https://www.vill.higashi.okinawa.jp/soshikikarasagasu/index.html",
+      "label": "組織から探す",
+      "method": "web.click",
+      "status": "ok",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null,
+      "content_type": "text/html",
+      "title": "組織から探す／沖縄県東村 花と水とパインの村"
+    },
+    "教育委員会": {
+      "time": "2026-12-30T02:14:01+09:00",
+      "parent": "組織",
+      "url": "https://www.vill.higashi.okinawa.jp/soshikikarasagasu/kyoikuiinkai/index.html",
+      "label": "教育委員会",
+      "method": "web.click",
+      "status": "error",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null,
+      "content_type": null,
+      "title": null
+    },
+    "補足1": {
+      "time": "2026-12-30T02:14:22+09:00",
+      "parent": null,
+      "url": "https://www.vill.higashi.okinawa.jp/soshikikarasagasu/kyoikuiinkai/",
+      "label": "補足1",
+      "method": "web.open (検索経由)",
+      "status": "error",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null,
+      "content_type": null,
+      "title": null
+    },
+    "補足4": {
+      "time": "2026-12-30T02:14:23+09:00",
+      "parent": null,
+      "url": "https://yamamizu.vill.higashi.okinawa.jp/",
+      "label": "補足4",
+      "method": "web.open (検索経由)",
+      "status": "error",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null,
+      "content_type": null,
+      "title": null
+    },
+    "ホーム": {
+      "time": "2026-12-30T02:14:50+09:00",
+      "parent": "r0",
+      "url": "https://www.vill.higashi.okinawa.jp/index.html",
+      "label": "ホーム",
+      "method": "web.click",
+      "status": "ok",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null,
+      "content_type": "text/html",
+      "title": "ホーム／沖縄県東村 花と水とパインの村"
+    },
+    "組織一覧": {
+      "time": "2026-12-30T02:14:54+09:00",
+      "parent": "ホーム",
+      "url": "https://www.vill.higashi.okinawa.jp/soshikikarasagasu/index.html",
+      "label": "組織から探す",
+      "method": "web.click",
+      "status": "error",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null,
+      "content_type": null,
+      "title": null
+    }
+  },
+  "extra": {
+    "query": "site:vill.higashi.okinawa.jp 東村 文化財 \"博物館\" 教育委員会 申請書",
+    "time": "2026-12-30T02:14:13+09:00",
+    "service": "web.run system2_search_query",
+    "count": 5,
+    "status": "ok",
+    "hits": [
+      {
+        "rank": 1,
+        "url": "https://www.vill.higashi.okinawa.jp/soshikikarasagasu/kyoikuiinkai/",
+        "title": "教育委員会／沖縄県東村 花と水とパインの村",
+        "reason": "本文取得失敗"
+      },
+      {
+        "rank": 2,
+        "url": "https://www.vill.higashi.okinawa.jp/soshikikarasagasu/kyoikuiinkai/index.html",
+        "title": "教育委員会／沖縄県東村 花と水とパインの村",
+        "reason": "組織から探すの教育委員会リンクは旧URLと一致。直接404だが検索サービスで同URLの分掌（文化財の保護）を確認。計画・工事契約にも照会方法は未検出。現行の移転先は未確認"
+      },
+      {
+        "rank": 3,
+        "url": "https://www.vill.higashi.okinawa.jp/kanko_bunka_sports/kankouspot/967.html",
+        "title": "村内の施設／沖縄県東村 花と水とパインの村",
+        "reason": "検索表示による選外または重複"
+      },
+      {
+        "rank": 4,
+        "url": "https://yamamizu.vill.higashi.okinawa.jp/",
+        "title": "東村立 山と水の生活博物館",
+        "reason": "本文取得失敗"
+      },
+      {
+        "rank": 5,
+        "url": "https://www.vill.higashi.okinawa.jp/material/files/group/1/2024youran.pdf#page=44",
+        "title": "2024 年東村村勢要覧 資料編",
+        "reason": "検索表示による選外または重複"
+      }
+    ]
+  },
+  "routes": [
+    {
+      "url": "https://www.vill.higashi.okinawa.jp/soshikikarasagasu/kyoikuiinkai/index.html",
+      "time": "2026-12-30T02:13:18+09:00",
+      "method": "curl",
+      "status": "error",
+      "http": 404,
+      "redirect": "https://www.vill.higashi.okinawa.jp/soshikikarasagasu/kyoikuiinkai/index.html",
+      "sha256": null,
+      "content_type": null,
+      "ocr_pages": [],
+      "curl_code": 0,
+      "index": 0,
+      "parent": null,
+      "label": "再試行",
+      "depth": null,
+      "title": null,
+      "matches": 0
+    },
+    {
+      "url": "https://www.vill.higashi.okinawa.jp/",
+      "time": "2026-12-30T02:13:23+09:00",
+      "method": "curl",
+      "status": "error",
+      "http": 403,
+      "redirect": "https://www.vill.higashi.okinawa.jp/",
+      "sha256": null,
+      "content_type": null,
+      "ocr_pages": [],
+      "curl_code": 0,
+      "index": 1,
+      "parent": null,
+      "label": "公式トップ候補",
+      "depth": 0,
+      "title": null,
+      "matches": 0
+    }
+  ],
+  "decision": {
+    "note": "組織から探すの教育委員会リンクは旧URLと一致。直接404だが検索サービスで同URLの分掌（文化財の保護）を確認。計画・工事契約にも照会方法は未検出。現行の移転先は未確認。該否確認案内の原文は未採録。",
+    "next_step": "接続可能な環境で掲載元・担当課を手動確認"
+  }
+}

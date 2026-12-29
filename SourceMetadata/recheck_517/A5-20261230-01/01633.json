@@ -1,0 +1,443 @@
+{
+  "uid": "01633",
+  "query": [
+    "上士幌町 組織一覧 課 教育委員会 site:kamishihoro.jp",
+    "site:kamishihoro.jp \"埋蔵文化財\" (照会 OR 届出 OR 開発 OR 相談)",
+    "site:kamishihoro.jp (\"包蔵地\" OR \"埋蔵文化財\" OR \"遺跡地図\")",
+    "\"上士幌町\" \"埋蔵文化財\" 事前確認 教育委員会 申請 -site:sitereports.nabunken.go.jp"
+  ],
+  "time": "2026-12-30T02:13:19+09:00",
+  "service": "web.run system2_search_query",
+  "searches": [
+    {
+      "query": "上士幌町 組織一覧 課 教育委員会 site:kamishihoro.jp",
+      "time": "2026-12-30T02:13:19+09:00",
+      "count": 5,
+      "status": "ok"
+    },
+    {
+      "query": "site:kamishihoro.jp \"埋蔵文化財\" (照会 OR 届出 OR 開発 OR 相談)",
+      "time": "2026-12-30T02:13:19+09:00",
+      "count": 1,
+      "status": "ok"
+    },
+    {
+      "query": "site:kamishihoro.jp (\"包蔵地\" OR \"埋蔵文化財\" OR \"遺跡地図\")",
+      "time": "2026-12-30T02:13:20+09:00",
+      "count": 1,
+      "status": "ok"
+    },
+    {
+      "query": "\"上士幌町\" \"埋蔵文化財\" 事前確認 教育委員会 申請 -site:sitereports.nabunken.go.jp",
+      "time": "2026-12-30T02:13:21+09:00",
+      "count": 5,
+      "status": "ok"
+    }
+  ],
+  "hits": [
+    {
+      "rank": 1,
+      "search": 1,
+      "position": 1,
+      "title": "組織のご案内｜北海道 上士幌町",
+      "url": "https://www.kamishihoro.jp/section",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "別資料を採用"
+    },
+    {
+      "rank": 2,
+      "search": 1,
+      "position": 2,
+      "title": "役場機能の仮事務所への移転について｜北海道 上士幌町",
+      "url": "https://www.kamishihoro.jp/entry/00007133",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "検索表示による選外または重複"
+    },
+    {
+      "rank": 3,
+      "search": 1,
+      "position": 3,
+      "title": "北海道 上士幌町 - 未来につなぐ 笑顔かがやく 元気まち上士幌",
+      "url": "https://kamishihoro.jp/",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "検索表示による選外または重複"
+    },
+    {
+      "rank": 4,
+      "search": 1,
+      "position": 4,
+      "title": "〖10/1～〗教育委員会FAX番号変更のお知らせ｜北海道 上士幌町",
+      "url": "https://www.kamishihoro.jp/entry/00007065",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "検索表示による選外または重複"
+    },
+    {
+      "rank": 5,
+      "search": 1,
+      "position": 5,
+      "title": "第3期「上士幌町子どもの読書推進計画」委員の公募について｜北海道 上士幌町",
+      "url": "https://www.kamishihoro.jp/entry/00006898",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "検索表示による選外または重複"
+    },
+    {
+      "rank": 6,
+      "search": 2,
+      "position": 1,
+      "title": "上士幌町太陽光発電施設の適正な設置及び管理について｜北海道 上士幌町",
+      "url": "https://www.kamishihoro.jp/page/00000450",
+      "old": false,
+      "domain": true,
+      "score": 9,
+      "reason": "採録元または掲載元"
+    },
+    {
+      "rank": 7,
+      "search": 3,
+      "position": 1,
+      "title": "上士幌町太陽光発電施設の適正な設置及び管理について｜北海道 上士幌町",
+      "url": "https://www.kamishihoro.jp/page/00000450",
+      "old": false,
+      "domain": true,
+      "score": 9,
+      "reason": "別資料を採用"
+    },
+    {
+      "rank": 8,
+      "search": 4,
+      "position": 1,
+      "title": "13　現状変更等に係る地域の地番",
+      "url": "https://www.dokyoi.pref.hokkaido.lg.jp/fs/1/2/6/9/4/9/5/9/_/%E8%A8%98%E8%BC%89%E4%BE%8B%28%E5%9B%BD%E6%8C%87%E5%AE%9A%29.pdf#page=3",
+      "old": false,
+      "domain": false,
+      "score": 1,
+      "reason": "検索表示による選外または重複"
+    },
+    {
+      "rank": 9,
+      "search": 4,
+      "position": 2,
+      "title": "十勝総合振興局管内で開発を行う皆様へ - 十勝総合振興局地域創生部地域政策課",
+      "url": "https://www.tokachi.pref.hokkaido.lg.jp/ts/tss/226899.html",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "検索表示による選外または重複"
+    },
+    {
+      "rank": 10,
+      "search": 4,
+      "position": 3,
+      "title": "マンホールカード情報（配布場所一覧）",
+      "url": "https://ekikaramanhole.whitebeach.org/ext/manholecard/location.cgi",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "検索表示による選外または重複"
+    },
+    {
+      "rank": 11,
+      "search": 4,
+      "position": 4,
+      "title": "北海道教育委員会年報の構成",
+      "url": "https://www.dokyoi.pref.hokkaido.lg.jp/fs/2/5/4/0/0/4/1/_/R01nenpou.pdf#page=68",
+      "old": false,
+      "domain": false,
+      "score": 1,
+      "reason": "検索表示による選外または重複"
+    },
+    {
+      "rank": 12,
+      "search": 4,
+      "position": 5,
+      "title": "上士幌町",
+      "url": "https://www.dokyoi.pref.hokkaido.lg.jp/fs/8/9/9/0/5/8/0/_/%E4%BB%A4%E5%92%8C4%E5%B9%B4%E5%BA%A6%E5%8D%81%E5%8B%9D%E3%81%AE%E6%95%99%E8%82%B2.pdf#page=15",
+      "old": false,
+      "domain": false,
+      "score": 1,
+      "reason": "検索表示による選外または重複"
+    }
+  ],
+  "views": [
+    {
+      "rank": 6,
+      "time": "2026-12-30T02:13:21+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "text/html",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "count": 12,
+  "status": "ok",
+  "navigation": {
+    "トップ": {
+      "url": "https://www.kamishihoro.jp/",
+      "parent": null,
+      "label": "トップ",
+      "time": "2026-12-30T02:13:23+09:00",
+      "method": "web.open",
+      "status": "error",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null,
+      "content_type": null,
+      "title": null
+    },
+    "r0": {
+      "url": "https://www.kamishihoro.jp/section",
+      "parent": null,
+      "label": "再試行",
+      "time": "2026-12-30T02:13:24+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null,
+      "content_type": "text/html",
+      "title": "組織のご案内｜北海道 上士幌町"
+    },
+    "r1": {
+      "url": "https://www.kamishihoro.jp/page/00000450",
+      "parent": null,
+      "label": "再試行",
+      "time": "2026-12-30T02:13:24+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null,
+      "content_type": "text/html",
+      "title": "上士幌町太陽光発電施設の適正な設置及び管理について｜北海道 上士幌町"
+    },
+    "担当課": {
+      "time": "2026-12-30T02:13:50+09:00",
+      "parent": "r0",
+      "url": "https://www.kamishihoro.jp/section/syougaigakusyuuka",
+      "label": "上士幌町教育委員会生涯学習課",
+      "method": "web.click",
+      "status": "ok",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null,
+      "content_type": "text/html",
+      "title": "上士幌町教育委員会生涯学習課｜北海道 上士幌町"
+    },
+    "地図案内": {
+      "time": "2026-12-30T02:14:01+09:00",
+      "parent": "r1",
+      "url": "https://www.dokyoi.pref.hokkaido.lg.jp/hk/bnh/kitanoisekiannai.html",
+      "label": "周知の埋蔵文化財包蔵地及び上士幌町文化財†www.dokyoi.pref.hokkaido.lg.jp",
+      "method": "web.click",
+      "status": "ok",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null,
+      "content_type": "text/html",
+      "title": "北の遺跡案内 - 教育庁生涯学習推進局文化財・博物館課"
+    },
+    "補足4": {
+      "time": "2026-12-30T02:14:21+09:00",
+      "parent": null,
+      "url": "https://www.kamishihoro.jp/i/business",
+      "label": "補足4",
+      "method": "web.open (検索経由)",
+      "status": "ok",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null,
+      "content_type": "text/html",
+      "title": "農林・建設・商工業｜北海道 上士幌町"
+    },
+    "補足5": {
+      "time": "2026-12-30T02:14:22+09:00",
+      "parent": null,
+      "url": "https://www.kamishihoro.jp/i/administration",
+      "label": "補足5",
+      "method": "web.open (検索経由)",
+      "status": "ok",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null,
+      "content_type": "text/html",
+      "title": "行政・まちづくり｜北海道 上士幌町"
+    },
+    "太陽光": {
+      "time": "2026-12-30T02:14:35+09:00",
+      "parent": "補足4",
+      "url": "https://www.kamishihoro.jp/page/00000450",
+      "label": "上士幌町太陽光発電施設の適正な設置及び管理について",
+      "method": "web.click",
+      "status": "ok",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null,
+      "content_type": "text/html",
+      "title": "上士幌町太陽光発電施設の適正な設置及び管理について｜北海道 上士幌町"
+    },
+    "ホーム": {
+      "time": "2026-12-30T02:14:43+09:00",
+      "parent": "r0",
+      "url": "https://www.kamishihoro.jp/",
+      "label": "上士幌町",
+      "method": "web.click",
+      "status": "ok",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null,
+      "content_type": "text/html",
+      "title": "北海道 上士幌町 - 未来につなぐ 笑顔かがやく 元気まち上士幌"
+    },
+    "組織案内": {
+      "time": "2026-12-30T02:14:48+09:00",
+      "parent": "ホーム",
+      "url": "https://www.kamishihoro.jp/section",
+      "label": "組織のご案内",
+      "method": "web.click",
+      "status": "ok",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null,
+      "content_type": "text/html",
+      "title": "組織のご案内｜北海道 上士幌町"
+    },
+    "産業": {
+      "time": "2026-12-30T02:14:49+09:00",
+      "parent": "ホーム",
+      "url": "https://www.kamishihoro.jp/i/business",
+      "label": "農林・建設・商工業",
+      "method": "web.click",
+      "status": "ok",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null,
+      "content_type": "text/html",
+      "title": "農林・建設・商工業｜北海道 上士幌町"
+    }
+  },
+  "extra": {
+    "query": "site:kamishihoro.jp \"太陽光発電施設\" 太陽光発電事業 くらし 手続き",
+    "time": "2026-12-30T02:14:13+09:00",
+    "service": "web.run system2_search_query",
+    "count": 5,
+    "status": "ok",
+    "hits": [
+      {
+        "rank": 1,
+        "url": "https://www.kamishihoro.jp/entry/00006545",
+        "title": "上士幌町太陽光発電施設の適正な設置及び管理に関する条例の制定(令和7年4月1日)｜北海道 上士幌町",
+        "reason": "検索表示による選外または重複"
+      },
+      {
+        "rank": 2,
+        "url": "https://www.kamishihoro.jp/page/00000450",
+        "title": "上士幌町太陽光発電施設の適正な設置及び管理について｜北海道 上士幌町",
+        "reason": "別資料を採用"
+      },
+      {
+        "rank": 3,
+        "url": "https://www.kamishihoro.jp/entry/00006427",
+        "title": "[町民説明会]太陽光発電施設の適正な設置及び管理に関する条例(素案)について｜北海道 上士幌町",
+        "reason": "検索表示による選外または重複"
+      },
+      {
+        "rank": 4,
+        "url": "https://www.kamishihoro.jp/i/business",
+        "title": "農林・建設・商工業｜北海道 上士幌町",
+        "reason": "別資料を採用"
+      },
+      {
+        "rank": 5,
+        "url": "https://www.kamishihoro.jp/i/administration",
+        "title": "行政・まちづくり｜北海道 上士幌町",
+        "reason": "別資料を採用"
+      }
+    ]
+  },
+  "routes": [
+    {
+      "url": "https://www.kamishihoro.jp/section",
+      "time": "2026-12-30T02:13:18+09:00",
+      "method": "curl",
+      "status": "error",
+      "http": 404,
+      "redirect": "https://www.kamishihoro.jp/section",
+      "sha256": null,
+      "content_type": null,
+      "ocr_pages": [],
+      "curl_code": 0,
+      "index": 0,
+      "parent": null,
+      "label": "再試行",
+      "depth": null,
+      "title": null,
+      "matches": 0
+    },
+    {
+      "url": "https://www.kamishihoro.jp/page/00000450",
+      "time": "2026-12-30T02:13:23+09:00",
+      "method": "curl",
+      "status": "error",
+      "http": 404,
+      "redirect": "https://www.kamishihoro.jp/page/00000450",
+      "sha256": null,
+      "content_type": null,
+      "ocr_pages": [],
+      "curl_code": 0,
+      "index": 1,
+      "parent": null,
+      "label": "再試行",
+      "depth": null,
+      "title": null,
+      "matches": 0
+    },
+    {
+      "url": "https://www.kamishihoro.jp/",
+      "time": "2026-12-30T02:13:27+09:00",
+      "method": "curl",
+      "status": "error",
+      "http": 404,
+      "redirect": "https://www.kamishihoro.jp/",
+      "sha256": null,
+      "content_type": null,
+      "ocr_pages": [],
+      "curl_code": 0,
+      "index": 2,
+      "parent": null,
+      "label": "公式トップ候補",
+      "depth": 0,
+      "title": null,
+      "matches": 0
+    }
+  ],
+  "decision": {
+    "rank": 6,
+    "title": "上士幌町太陽光発電施設の適正な設置及び管理について",
+    "quote": "太陽光発電施設を利用して発電を行う場合であって、その事業区域面積が5,000㎡(0.5ha)以上のものが対象となります。\nただし、建築基準法(昭和25年法律第201号)第2条第1号に規定する建築物の屋根、壁面又は屋上に設置する太陽光発電事業、建築物と併設され主にこの建築物で自家消費を目的とする太陽光発電事業は除きます。\n※同一又は共同の関係にあると認められる設置者が、同時期若しくは近接した時期又は近接した場所に設置する太陽光発電施設の合算した面積も含みます。\n\n6. 文化材保護法に規定する周知の埋蔵文化材包蔵地(遺跡の存在が確認されている、または遺跡があると考えられる土地)や上士幌町指定文化財が所在する区域とその近接する土地\n禁止区域は必ずご確認をお願いします。\n* 上士幌町洪水想定浸水深、土砂災害警戒区域等\n* 周知の埋蔵文化財包蔵地及び上士幌町文化財\n※上士幌町文化財は所在地を非公表としているものもあるため、事前に上士幌町教育委員会生涯学習課01564-2-3024までお問い合わせください。",
+    "note": "トップ→農林・建設・商工業から元URLを確認。太陽光発電事業の禁止区域確認に限定。5,000㎡以上、合算・除外規定あり。道の「北の遺跡案内」へリンク。事前問合せの注記は町文化財に関するもの。「文化材」は原文表記。対象条項と禁止区域第6項以降を抜粋。"
+  }
+}
