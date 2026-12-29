@@ -1,0 +1,177 @@
+{
+  "uid": "43484",
+  "query": [
+    "site:town.tsunagi.lg.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+    "site:town.tsunagi.lg.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+    "熊本県 \"津奈木町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+    "site:town.tsunagi.lg.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+  ],
+  "time": "2026-12-30T01:59:11+09:00",
+  "service": "web.run system2_search_query",
+  "searches": [
+    {
+      "query": "site:town.tsunagi.lg.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "time": "2026-12-30T01:59:11+09:00",
+      "count": 0,
+      "status": "zero"
+    },
+    {
+      "query": "site:town.tsunagi.lg.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "time": "2026-12-30T01:59:12+09:00",
+      "count": 0,
+      "status": "zero"
+    },
+    {
+      "query": "熊本県 \"津奈木町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "time": "2026-12-30T01:59:13+09:00",
+      "count": 5,
+      "status": "ok"
+    },
+    {
+      "query": "site:town.tsunagi.lg.jp (\"埋蔵文化財\" OR \"包蔵地\")",
+      "time": "2026-12-30T01:59:14+09:00",
+      "count": 0,
+      "status": "zero"
+    }
+  ],
+  "hits": [
+    {
+      "rank": 1,
+      "search": 3,
+      "position": 1,
+      "title": "くまもとアートポリス推進賞 - 熊本県ホームページ",
+      "url": "https://www.pref.kumamoto.jp/soshiki/115/4414.html",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 2,
+      "search": 3,
+      "position": 2,
+      "title": "レイヤー図鑑｜MAPRISE が重ねて見られる地図レイヤー | MAPRISE",
+      "url": "https://maprise.jp/ja/layers/",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 3,
+      "search": 3,
+      "position": 3,
+      "title": "レイヤー図鑑｜MAPRISE が重ねて見られる地図レイヤー | MAPRISE",
+      "url": "https://maprise.jp/ja/layers",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 4,
+      "search": 3,
+      "position": 4,
+      "title": "全国の12月の展覧会・企画展1235件〖2026年〗都道府県別 - 今日どこ？",
+      "url": "https://kyodoco.com/events/genre/%E5%B1%95%E8%A6%A7%E4%BC%9A%E3%83%BB%E4%BC%81%E7%94%BB%E5%B1%95/12%E6%9C%88/",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 5,
+      "search": 3,
+      "position": 5,
+      "title": "令和６年第３回定例会（８月27日招集） (PDF 約3MB) | PDF",
+      "url": "https://www.scribd.com/document/911708073/%E4%BB%A4%E5%92%8C%EF%BC%96%E5%B9%B4%E7%AC%AC%EF%BC%93%E5%9B%9E%E5%AE%9A%E4%BE%8B%E4%BC%9A-%EF%BC%98%E6%9C%8827%E6%97%A5%E6%8B%9B%E9%9B%86-PDF-%E7%B4%843MB",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    }
+  ],
+  "views": [],
+  "count": 5,
+  "status": "ok",
+  "links": {
+    "root": {
+      "url": "https://www.town.tsunagi.lg.jp/page1037.html",
+      "time": "2026-12-30T01:59:11+09:00",
+      "method": "curl",
+      "status": "ok",
+      "http": 200,
+      "redirect": "https://www.town.tsunagi.lg.jp/page1037.html",
+      "sha256": "d065854fe8ead992248b49fe40c1c82d0e1d5f14fc486f58c7a78933b3330622",
+      "content_type": "text/html",
+      "ocr_pages": [],
+      "curl_code": 0
+    },
+    "candidates": [
+      {
+        "url": "https://www.town.tsunagi.lg.jp/hpkiji/pub/List.aspx?c_id=3&class_set_id=1&class_id=565",
+        "label": "生涯学習",
+        "priority": 1,
+        "old": false,
+        "fetch": {
+          "url": "https://www.town.tsunagi.lg.jp/hpkiji/pub/List.aspx?c_id=3&class_set_id=1&class_id=565",
+          "time": "2026-12-30T01:59:16+09:00",
+          "method": "curl",
+          "status": "ok",
+          "http": 200,
+          "redirect": "https://www.town.tsunagi.lg.jp/hpkiji/pub/List.aspx",
+          "sha256": "c8f179eb633ceb4d0f5e1f411b71b7fbcc31f46f904d06a3234bef85c9cb677b",
+          "content_type": "text/html",
+          "ocr_pages": [],
+          "curl_code": 0,
+          "matches": 0
+        },
+        "reason": "関連語未検出"
+      },
+      {
+        "url": "https://www.town.tsunagi.lg.jp/hpkiji/pub/List.aspx?c_id=3&class_set_id=1&class_id=755",
+        "label": "生涯学習",
+        "priority": 1,
+        "old": false,
+        "fetch": {
+          "url": "https://www.town.tsunagi.lg.jp/hpkiji/pub/List.aspx?c_id=3&class_set_id=1&class_id=755",
+          "time": "2026-12-30T01:59:21+09:00",
+          "method": "curl",
+          "status": "ok",
+          "http": 200,
+          "redirect": "https://www.town.tsunagi.lg.jp/hpkiji/pub/List.aspx",
+          "sha256": "5a0558e3e8ec36ce2fc390269b5bdc1815a9cf7160d0a650cde3c0d686cb1411",
+          "content_type": "text/html",
+          "ocr_pages": [],
+          "curl_code": 0,
+          "matches": 0
+        },
+        "reason": "関連語未検出"
+      },
+      {
+        "url": "https://www.town.tsunagi.lg.jp/hpkiji/pub/List.aspx?c_id=3&class_set_id=1&class_id=571",
+        "label": "彫刻・文化財",
+        "priority": 1,
+        "old": false,
+        "reason": "候補上限外"
+      },
+      {
+        "url": "https://www.town.tsunagi.lg.jp/hpkiji/pub/List.aspx?c_id=3&class_set_id=1&class_id=582",
+        "label": "有形文化財",
+        "priority": 1,
+        "old": false,
+        "reason": "候補上限外"
+      },
+      {
+        "url": "https://www.town.tsunagi.lg.jp/hpkiji/pub/List.aspx?c_id=3&class_set_id=1&class_id=583",
+        "label": "無形文化財",
+        "priority": 1,
+        "old": false,
+        "reason": "候補上限外"
+      }
+    ]
+  },
+  "decision": {
+    "note": "再探索5件（延べ）。地元案内候補なし。該否案内の原文は未採録。"
+  }
+}

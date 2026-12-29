@@ -1,0 +1,367 @@
+{
+  "uid": "44207",
+  "query": [
+    "site:city.tsukumi.oita.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+    "site:city.tsukumi.oita.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+    "大分県 \"津久見市\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+    "site:city.tsukumi.oita.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+  ],
+  "time": "2026-12-30T01:59:11+09:00",
+  "service": "web.run system2_search_query",
+  "searches": [
+    {
+      "query": "site:city.tsukumi.oita.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "time": "2026-12-30T01:59:11+09:00",
+      "count": 1,
+      "status": "ok"
+    },
+    {
+      "query": "site:city.tsukumi.oita.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "time": "2026-12-30T01:59:12+09:00",
+      "count": 3,
+      "status": "ok"
+    },
+    {
+      "query": "大分県 \"津久見市\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "time": "2026-12-30T01:59:13+09:00",
+      "count": 3,
+      "status": "ok"
+    },
+    {
+      "query": "site:city.tsukumi.oita.jp (\"埋蔵文化財\" OR \"包蔵地\")",
+      "time": "2026-12-30T01:59:14+09:00",
+      "count": 5,
+      "status": "ok"
+    }
+  ],
+  "hits": [
+    {
+      "rank": 1,
+      "search": 1,
+      "position": 1,
+      "title": "『津久見市文化財保存活用地域計画』について - 津久見市公式ホームページ",
+      "url": "https://www.city.tsukumi.oita.jp/soshiki/25/31825.html",
+      "old": false,
+      "domain": true,
+      "score": 9,
+      "reason": "地域計画別添第2章第2節は包蔵地15件の一覧と解説"
+    },
+    {
+      "rank": 2,
+      "search": 2,
+      "position": 1,
+      "title": "第2章　災害廃棄物処理計画",
+      "url": "https://www.city.tsukumi.oita.jp/uploaded/life/19059_39095_misc.pdf#page=57",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 3,
+      "search": 2,
+      "position": 2,
+      "title": "第3 章　地域別構想",
+      "url": "https://www.city.tsukumi.oita.jp/uploaded/attachment/12290.pdf#page=23",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 4,
+      "search": 2,
+      "position": 3,
+      "title": "8－3　貴重な文化財や環境的資産の喪失、地域コミュニティの崩壊による有形・無形の文化の衰退・喪失や、治安の悪化等により復旧・復興が大幅に遅れる事態",
+      "url": "https://www.city.tsukumi.oita.jp/uploaded/attachment/10666.pdf#page=57",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 5,
+      "search": 3,
+      "position": 1,
+      "title": "教育委員会 - 大分県ホームページ",
+      "url": "https://pref.oita.jp/soshiki/80-2.html",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 6,
+      "search": 3,
+      "position": 2,
+      "title": "教育委員会 - 大分県ホームページ",
+      "url": "https://www.pref.oita.jp/soshiki/80.html",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 7,
+      "search": 3,
+      "position": 3,
+      "title": "瀬戸内海の環境の保全に関する大分県計画",
+      "url": "https://www.pref.oita.jp/uploaded/life/2241752_4144385_misc.pdf#page=30",
+      "old": false,
+      "domain": false,
+      "score": 6,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 8,
+      "search": 4,
+      "position": 1,
+      "title": "hˇ^‘à.pdf",
+      "url": "https://www.city.tsukumi.oita.jp/uploaded/attachment/17724.pdf#page=2",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "地域計画別添第2章第2節は包蔵地15件の一覧と解説"
+    },
+    {
+      "rank": 9,
+      "search": 4,
+      "position": 2,
+      "title": "街なか拠点整備等基本構想",
+      "url": "https://www.city.tsukumi.oita.jp/uploaded/attachment/9203.pdf#page=23",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "地域計画別添第2章第2節は包蔵地15件の一覧と解説"
+    },
+    {
+      "rank": 10,
+      "search": 4,
+      "position": 3,
+      "title": "hˇ^‘à.pdf",
+      "url": "https://www.city.tsukumi.oita.jp/uploaded/attachment/17724.pdf#page=1",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 11,
+      "search": 4,
+      "position": 4,
+      "title": "hˇ^‘à.pdf",
+      "url": "https://www.city.tsukumi.oita.jp/uploaded/attachment/17724.pdf#page=3",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 12,
+      "search": 4,
+      "position": 5,
+      "title": "津久見市文化財保存活用地",
+      "url": "https://www.city.tsukumi.oita.jp/uploaded/attachment/17665.pdf#page=1",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "表示情報による選定外"
+    }
+  ],
+  "views": [
+    {
+      "rank": 1,
+      "time": "2026-12-30T01:59:15+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "text/html",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    },
+    {
+      "rank": 8,
+      "time": "2026-12-30T01:59:15+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    },
+    {
+      "rank": 9,
+      "time": "2026-12-30T01:59:15+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "count": 12,
+  "status": "ok",
+  "links": {
+    "root": {
+      "url": "https://www.city.tsukumi.oita.jp/soshiki/25/",
+      "time": "2026-12-30T01:59:11+09:00",
+      "method": "curl",
+      "status": "ok",
+      "http": 200,
+      "redirect": "https://www.city.tsukumi.oita.jp/soshiki/25/",
+      "sha256": "585dbe779778b0596c4acd8b6252e5ae4b92bf4f52051f605e48b1547ddf273d",
+      "content_type": "text/html",
+      "ocr_pages": [],
+      "curl_code": 0
+    },
+    "candidates": [
+      {
+        "url": "https://www.city.tsukumi.oita.jp/soshiki/25/31825.html",
+        "label": "『津久見市文化財保存活用地域計画』について",
+        "priority": 1,
+        "old": false,
+        "fetch": {
+          "url": "https://www.city.tsukumi.oita.jp/soshiki/25/31825.html",
+          "time": "2026-12-30T01:59:15+09:00",
+          "method": "curl",
+          "status": "ok",
+          "http": 200,
+          "redirect": "https://www.city.tsukumi.oita.jp/soshiki/25/31825.html",
+          "sha256": "2e9b6c245b05eff77955004edea84f6827b2e0665fedb8294c58724d8209bd1b",
+          "content_type": "text/html",
+          "ocr_pages": [],
+          "curl_code": 0,
+          "matches": 2
+        },
+        "reason": "地域計画別添第2章第2節は包蔵地15件の一覧と解説"
+      },
+      {
+        "url": "https://www.city.tsukumi.oita.jp/soshiki/25/31541.html",
+        "label": "「文化財保存活用地域計画」総合調査から(21)【市報1月号】",
+        "priority": 1,
+        "old": false,
+        "fetch": {
+          "url": "https://www.city.tsukumi.oita.jp/soshiki/25/31541.html",
+          "time": "2026-12-30T01:59:19+09:00",
+          "method": "curl",
+          "status": "ok",
+          "http": 200,
+          "redirect": "https://www.city.tsukumi.oita.jp/soshiki/25/31541.html",
+          "sha256": "798dde3c7a755258091b6c5c56ea760246762f6d25e79bffce783be42de1088c",
+          "content_type": "text/html",
+          "ocr_pages": [],
+          "curl_code": 0,
+          "matches": 0
+        },
+        "reason": "関連語未検出"
+      },
+      {
+        "url": "https://www.city.tsukumi.oita.jp/soshiki/25/31384.html",
+        "label": "「文化財保存活用地域計画」総合調査から(20)【市報12月号】",
+        "priority": 1,
+        "old": false,
+        "reason": "候補上限外"
+      },
+      {
+        "url": "https://www.city.tsukumi.oita.jp/soshiki/25/30862.html",
+        "label": "「文化財保存活用地域計画」総合調査から(19)【市報9月号】",
+        "priority": 1,
+        "old": false,
+        "reason": "候補上限外"
+      },
+      {
+        "url": "https://www.city.tsukumi.oita.jp/soshiki/25/30355.html",
+        "label": "「文化財保存活用地域計画」総合調査から(18)【市報7月号】",
+        "priority": 1,
+        "old": false,
+        "reason": "候補上限外"
+      },
+      {
+        "url": "https://www.city.tsukumi.oita.jp/soshiki/25/30119.html",
+        "label": "令和6年度に新指定された文化財を紹介します【市報6月号】",
+        "priority": 1,
+        "old": false,
+        "reason": "候補上限外"
+      },
+      {
+        "url": "https://www.city.tsukumi.oita.jp/soshiki/25/30114.html",
+        "label": "「文化財保存活用地域計画」総合調査から(17)【市報6月号】",
+        "priority": 1,
+        "old": false,
+        "reason": "候補上限外"
+      },
+      {
+        "url": "https://www.city.tsukumi.oita.jp/soshiki/25/29611.html",
+        "label": "「文化財保存活用地域計画」総合調査から(16)【市報4月号】",
+        "priority": 1,
+        "old": false,
+        "reason": "候補上限外"
+      },
+      {
+        "url": "https://www.city.tsukumi.oita.jp/soshiki/25/29291.html",
+        "label": "「文化財保存活用地域計画」総合調査から(15)【市報3月号】",
+        "priority": 1,
+        "old": false,
+        "reason": "候補上限外"
+      },
+      {
+        "url": "https://www.city.tsukumi.oita.jp/soshiki/25/28584.html",
+        "label": "「文化財保存活用地域計画」総合調査から(14)【市報12月号】",
+        "priority": 1,
+        "old": false,
+        "reason": "候補上限外"
+      },
+      {
+        "url": "https://www.city.tsukumi.oita.jp/soshiki/25/28409.html",
+        "label": "「文化財保存活用地域計画」総合調査から(13)【市報11月号】",
+        "priority": 1,
+        "old": false,
+        "reason": "候補上限外"
+      },
+      {
+        "url": "https://www.city.tsukumi.oita.jp/soshiki/25/28148.html",
+        "label": "「文化財保存活用地域計画」総合調査から(12)【市報10月号】",
+        "priority": 1,
+        "old": false,
+        "reason": "候補上限外"
+      },
+      {
+        "url": "https://www.city.tsukumi.oita.jp/soshiki/25/27860.html",
+        "label": "「文化財保存活用地域計画」総合調査から(11)【市報9月号】",
+        "priority": 1,
+        "old": false,
+        "reason": "候補上限外"
+      },
+      {
+        "url": "https://www.city.tsukumi.oita.jp/soshiki/25/27602.html",
+        "label": "「文化財保存活用地域計画」総合調査から(10)【市報８月号】",
+        "priority": 1,
+        "old": false,
+        "reason": "候補上限外"
+      },
+      {
+        "url": "https://www.city.tsukumi.oita.jp/soshiki/25/123.html",
+        "label": "生涯学習関連施設",
+        "priority": 1,
+        "old": false,
+        "reason": "候補上限外"
+      }
+    ]
+  },
+  "supplement": {
+    "rank": 1,
+    "url": "https://www.city.tsukumi.oita.jp/uploaded/attachment/17729.pdf",
+    "time": "2026-12-30T01:59:39+09:00",
+    "method": "web.click + screenshot",
+    "status": "ok",
+    "content_type": "application/pdf",
+    "note": "抽出0行。pp.57–58を画像で確認。"
+  },
+  "decision": {
+    "note": "再探索12件（延べ）。地域計画別添第2章第2節は包蔵地15件の一覧と解説。該否案内の原文は未採録。"
+  }
+}

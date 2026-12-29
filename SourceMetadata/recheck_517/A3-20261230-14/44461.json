@@ -1,0 +1,237 @@
+{
+  "uid": "44461",
+  "query": [
+    "site:town.kokonoe.oita.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+    "site:town.kokonoe.oita.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+    "大分県 \"九重町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+    "site:town.kokonoe.oita.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+  ],
+  "time": "2026-12-30T01:59:11+09:00",
+  "service": "web.run system2_search_query",
+  "searches": [
+    {
+      "query": "site:town.kokonoe.oita.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "time": "2026-12-30T01:59:11+09:00",
+      "count": 3,
+      "status": "ok"
+    },
+    {
+      "query": "site:town.kokonoe.oita.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "time": "2026-12-30T01:59:12+09:00",
+      "count": 3,
+      "status": "ok"
+    },
+    {
+      "query": "大分県 \"九重町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "time": "2026-12-30T01:59:13+09:00",
+      "count": 2,
+      "status": "ok"
+    },
+    {
+      "query": "site:town.kokonoe.oita.jp (\"埋蔵文化財\" OR \"包蔵地\")",
+      "time": "2026-12-30T01:59:14+09:00",
+      "count": 5,
+      "status": "ok"
+    }
+  ],
+  "hits": [
+    {
+      "rank": 1,
+      "search": 1,
+      "position": 1,
+      "title": "（2）景観を規制する法令一覧",
+      "url": "https://www.town.kokonoe.oita.jp/docs/2026022700016/file_contents/01_KEIKANHONPEN.pdf#page=31",
+      "old": false,
+      "domain": true,
+      "score": 9,
+      "reason": "景観法令一覧に届出区分のみ・調査史"
+    },
+    {
+      "rank": 2,
+      "search": 1,
+      "position": 2,
+      "title": "https://www.town.kokonoe.oit",
+      "url": "https://www.town.kokonoe.oita.jp/docs/2020061700013/file_contents/202012_02kokonoe.pdf#page=8",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "景観法令一覧に届出区分のみ・調査史"
+    },
+    {
+      "rank": 3,
+      "search": 1,
+      "position": 3,
+      "title": "# 広報ここのえ　7月号",
+      "url": "https://www.town.kokonoe.oita.jp/docs/2020041700187/file_contents/201507_kokonoe.pdf#page=8",
+      "old": false,
+      "domain": true,
+      "score": 9,
+      "reason": "景観法令一覧に届出区分のみ・調査史"
+    },
+    {
+      "rank": 4,
+      "search": 2,
+      "position": 1,
+      "title": "（5）文化財保護法（昭和25年法律第214号）及び大分県文化財保護条例（昭和30年県条例第12号）に基づく文化財等の指定地域は原則として認めないものとする。",
+      "url": "https://www.town.kokonoe.oita.jp/docs/2017012300071/file_contents/140408kisoku.pdf#page=2",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 5,
+      "search": 2,
+      "position": 2,
+      "title": "健康診査は受けられましたか？",
+      "url": "https://www.town.kokonoe.oita.jp/docs/2020061700013/file_contents/202101_01kokonoe_04.pdf#page=5",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 6,
+      "search": 2,
+      "position": 3,
+      "title": "1ｐ",
+      "url": "https://www.town.kokonoe.oita.jp/docs/2020061700013/file_contents/202101_02kokonoe.pdf#page=6",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 7,
+      "search": 3,
+      "position": 1,
+      "title": "教育委員会 - 大分県ホームページ",
+      "url": "https://pref.oita.jp/soshiki/80.html",
+      "old": false,
+      "domain": false,
+      "score": 1,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 8,
+      "search": 3,
+      "position": 2,
+      "title": "おおいた学習講座情報 - まなびの広場おおいた",
+      "url": "https://manualzilla.com/doc/6603774/%E3%81%8A%E3%81%8A%E3%81%84%E3%81%9F%E5%AD%A6%E7%BF%92%E8%AC%9B%E5%BA%A7%E6%83%85%E5%A0%B1---%E3%81%BE%E3%81%AA%E3%81%B3%E3%81%AE%E5%BA%83%E5%A0%B4%E3%81%8A%E3%81%8A%E3%81%84%E3%81%9F?page=25",
+      "old": false,
+      "domain": false,
+      "score": 1,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 9,
+      "search": 4,
+      "position": 1,
+      "title": "プリント",
+      "url": "https://www.town.kokonoe.oita.jp/docs/2017012500129/file_contents/gikai_2012_07.pdf#page=2",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 10,
+      "search": 4,
+      "position": 2,
+      "title": "（2）景観を規制する法令一覧",
+      "url": "https://www.town.kokonoe.oita.jp/docs/2026022700016/file_contents/01_KEIKANHONPEN.pdf#page=31",
+      "old": false,
+      "domain": true,
+      "score": 9,
+      "reason": "重複"
+    },
+    {
+      "rank": 11,
+      "search": 4,
+      "position": 3,
+      "title": "## 特別会計の決算状況",
+      "url": "https://www.town.kokonoe.oita.jp/docs/2020041700231/file_contents/201310_kokonoe.pdf#page=2",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 12,
+      "search": 4,
+      "position": 4,
+      "title": "申告所得税及び",
+      "url": "https://www.town.kokonoe.oita.jp/docs/2021111700069/file_contents/202104_1p.pdf#page=28",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 13,
+      "search": 4,
+      "position": 5,
+      "title": "https://www.town.kokonoe.oit",
+      "url": "https://www.town.kokonoe.oita.jp/docs/2020061700013/file_contents/202012_02kokonoe.pdf#page=8",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "重複"
+    }
+  ],
+  "views": [
+    {
+      "rank": 1,
+      "time": "2026-12-30T01:59:15+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    },
+    {
+      "rank": 3,
+      "time": "2026-12-30T01:59:15+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    },
+    {
+      "rank": 2,
+      "time": "2026-12-30T01:59:15+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "count": 13,
+  "status": "ok",
+  "links": {
+    "root": {
+      "url": "https://www.town.kokonoe.oita.jp/docs/2024062000035",
+      "time": "2026-12-30T01:59:11+09:00",
+      "method": "curl",
+      "status": "ok",
+      "http": 200,
+      "redirect": "https://www.town.kokonoe.oita.jp/docs/2024062000035",
+      "sha256": "33d9e46c798137eeca4266a0c1ea81c60f5a482db312ee7aa62a5462e779b264",
+      "content_type": "text/html",
+      "ocr_pages": [],
+      "curl_code": 0
+    },
+    "candidates": []
+  },
+  "decision": {
+    "note": "再探索13件（延べ）。景観法令一覧に届出区分のみ・調査史。該否案内の原文は未採録。"
+  }
+}

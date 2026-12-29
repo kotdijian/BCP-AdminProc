@@ -1,0 +1,179 @@
+{
+  "uid": "45429",
+  "query": [
+    "site:vill.morotsuka.miyazaki.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+    "site:vill.morotsuka.miyazaki.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+    "宮崎県 \"諸塚村\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+    "site:vill.morotsuka.miyazaki.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+  ],
+  "time": "2026-12-30T01:59:11+09:00",
+  "service": "web.run system2_search_query",
+  "searches": [
+    {
+      "query": "site:vill.morotsuka.miyazaki.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "time": "2026-12-30T01:59:11+09:00",
+      "count": 0,
+      "status": "zero"
+    },
+    {
+      "query": "site:vill.morotsuka.miyazaki.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "time": "2026-12-30T01:59:12+09:00",
+      "count": 0,
+      "status": "zero"
+    },
+    {
+      "query": "宮崎県 \"諸塚村\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "time": "2026-12-30T01:59:13+09:00",
+      "count": 3,
+      "status": "ok"
+    },
+    {
+      "query": "site:vill.morotsuka.miyazaki.jp (\"埋蔵文化財\" OR \"包蔵地\")",
+      "time": "2026-12-30T01:59:14+09:00",
+      "count": 2,
+      "status": "ok"
+    }
+  ],
+  "hits": [
+    {
+      "rank": 1,
+      "search": 3,
+      "position": 1,
+      "title": "宮崎市　大宮の家 　新築 : 柴睦巳　備忘録",
+      "url": "https://mutumi48.exblog.jp/32673179/",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 2,
+      "search": 3,
+      "position": 2,
+      "title": "八戸の歩き方ブログ｜青森八戸の乗り物、通信ネタ: 路線バス アーカイブ",
+      "url": "https://8nohe.info/blog/archives/cat2/index.html",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 3,
+      "search": 3,
+      "position": 3,
+      "title": "新着情報｜シニア割マップ",
+      "url": "https://senior-wari.com/shinchaku/",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 4,
+      "search": 4,
+      "position": 1,
+      "title": "第３編 応急対策計画",
+      "url": "https://www.vill.morotsuka.miyazaki.jp/wp-content/uploads/2017/04/76112af3cd285e9f57ff9c6afd57f531.pdf#page=149",
+      "old": false,
+      "domain": true,
+      "score": 9,
+      "reason": "緊急復旧で所在確認後の発掘・講座"
+    },
+    {
+      "rank": 5,
+      "search": 4,
+      "position": 2,
+      "title": "## 右ページ（018）｜がんばれ!諸塚の子どもたち! ～子どもはもろつかの宝物～",
+      "url": "https://www.vill.morotsuka.miyazaki.jp/material/files/group/3/no_909a.pdf#page=10",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "緊急復旧で所在確認後の発掘・講座"
+    }
+  ],
+  "views": [
+    {
+      "rank": 4,
+      "time": "2026-12-30T01:59:15+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    },
+    {
+      "rank": 5,
+      "time": "2026-12-30T01:59:15+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "count": 5,
+  "status": "ok",
+  "links": {
+    "root": {
+      "url": "https://www.vill.morotsuka.miyazaki.jp/soshiki/1009/3/921.html",
+      "time": "2026-12-30T01:59:11+09:00",
+      "method": "curl",
+      "status": "ok",
+      "http": 200,
+      "redirect": "https://www.vill.morotsuka.miyazaki.jp/soshiki/1009/3/921.html",
+      "sha256": "b1ac4618add181698ff621175e2df3815cbe97d0ee12d5afb45586cd32e90ed4",
+      "content_type": "text/html",
+      "ocr_pages": [],
+      "curl_code": 0
+    },
+    "candidates": [
+      {
+        "url": "https://www.vill.morotsuka.miyazaki.jp/soshiki/1009/3/index.html",
+        "label": "生涯学習",
+        "priority": 1,
+        "old": false,
+        "fetch": {
+          "url": "https://www.vill.morotsuka.miyazaki.jp/soshiki/1009/3/index.html",
+          "time": "2026-12-30T01:59:15+09:00",
+          "method": "curl",
+          "status": "ok",
+          "http": 200,
+          "redirect": "https://www.vill.morotsuka.miyazaki.jp/soshiki/1009/3/index.html",
+          "sha256": "53858832acfa9196002bfbf79da0613298488d7793147060476424b0de97d9a7",
+          "content_type": "text/html",
+          "ocr_pages": [],
+          "curl_code": 0,
+          "matches": 0
+        },
+        "reason": "関連語未検出"
+      },
+      {
+        "url": "https://www.vill.morotsuka.miyazaki.jp/material/files/group/10/reiwa8karennda-.pdf",
+        "label": "令和8年度生涯学習カレンダー(PDFファイル:6.1MB)",
+        "priority": 1,
+        "old": false,
+        "fetch": {
+          "url": "https://www.vill.morotsuka.miyazaki.jp/material/files/group/10/reiwa8karennda-.pdf",
+          "time": "2026-12-30T01:59:18+09:00",
+          "method": "curl + pdftotext -layout",
+          "status": "ok",
+          "http": 200,
+          "redirect": "https://www.vill.morotsuka.miyazaki.jp/material/files/group/10/reiwa8karennda-.pdf",
+          "sha256": "556b233a9837e7a72a0a67367b673ebf7760597d5112d3287c968f1236a05e12",
+          "content_type": "application/pdf",
+          "ocr_pages": [],
+          "curl_code": 0,
+          "matches": 0
+        },
+        "reason": "関連語未検出"
+      }
+    ]
+  },
+  "decision": {
+    "note": "再探索5件（延べ）。緊急復旧で所在確認後の発掘・講座。該否案内の原文は未採録。"
+  }
+}

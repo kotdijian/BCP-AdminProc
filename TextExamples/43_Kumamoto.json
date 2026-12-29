@@ -711,7 +711,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.minamioguni.lg.jp/kosodate/kyouiku/kyouiku-iinkai.html",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },
@@ -1018,7 +1018,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.tsunagi.lg.jp/page1037.html",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },
@@ -1033,7 +1033,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.kumamoto-nishiki.lg.jp/reiki_menu/reiki_honbun/q470RG00000235.html",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },

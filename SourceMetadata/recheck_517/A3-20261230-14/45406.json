@@ -1,0 +1,151 @@
+{
+  "uid": "45406",
+  "query": [
+    "site:town.tsuno.lg.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+    "site:town.tsuno.lg.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+    "宮崎県 \"都農町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+    "site:town.tsuno.lg.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+  ],
+  "time": "2026-12-30T01:59:11+09:00",
+  "service": "web.run system2_search_query",
+  "searches": [
+    {
+      "query": "site:town.tsuno.lg.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "time": "2026-12-30T01:59:11+09:00",
+      "count": 0,
+      "status": "zero"
+    },
+    {
+      "query": "site:town.tsuno.lg.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "time": "2026-12-30T01:59:12+09:00",
+      "count": 0,
+      "status": "zero"
+    },
+    {
+      "query": "宮崎県 \"都農町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "time": "2026-12-30T01:59:13+09:00",
+      "count": 2,
+      "status": "ok"
+    },
+    {
+      "query": "site:town.tsuno.lg.jp (\"埋蔵文化財\" OR \"包蔵地\")",
+      "time": "2026-12-30T01:59:14+09:00",
+      "count": 0,
+      "status": "zero"
+    }
+  ],
+  "hits": [
+    {
+      "rank": 1,
+      "search": 3,
+      "position": 1,
+      "title": "1982年11月 第331号",
+      "url": "https://hyuga.digital-archives.jp/files/1982/198211.pdf#page=2",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 2,
+      "search": 3,
+      "position": 2,
+      "title": "平成22年第2回定例会／6月25日招集(PDF 約12MB)",
+      "url": "https://paperzz.com/doc/6065976/%E5%B9%B3%E6%88%9022%E5%B9%B4%E7%AC%AC2%E5%9B%9E%E5%AE%9A%E4%BE%8B%E4%BC%9A%EF%BC%8F6%E6%9C%8825%E6%97%A5%E6%8B%9B%E9%9B%86-pdf-%E7%B4%8412mb-",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    }
+  ],
+  "views": [],
+  "count": 2,
+  "status": "ok",
+  "links": {
+    "root": {
+      "url": "https://www.town.tsuno.lg.jp/reiki/reiki_taikei/r_taikei_07.html",
+      "time": "2026-12-30T01:59:11+09:00",
+      "method": "curl",
+      "status": "ok",
+      "http": 200,
+      "redirect": "https://www.town.tsuno.lg.jp/reiki/reiki_taikei/r_taikei_07.html",
+      "sha256": "ad23e9790ab412e05fe598bcfa2ff82e8dca33b94a4e3910e086fe3a2653702c",
+      "content_type": "text/html",
+      "ocr_pages": [],
+      "curl_code": 0
+    },
+    "candidates": [
+      {
+        "url": "https://www.town.tsuno.lg.jp/reiki/reiki_honbun/q632RG00000217.html",
+        "label": "都農町文化財保護条例",
+        "priority": 2,
+        "old": false,
+        "fetch": {
+          "url": "https://www.town.tsuno.lg.jp/reiki/reiki_honbun/q632RG00000217.html",
+          "time": "2026-12-30T01:59:15+09:00",
+          "method": "curl",
+          "status": "ok",
+          "http": 200,
+          "redirect": "https://www.town.tsuno.lg.jp/reiki/reiki_honbun/q632RG00000217.html",
+          "sha256": "7f849613b002f2d6da198fb61d9cbdf2732210c755a804bffcdebd27f5bff0fe",
+          "content_type": "text/html",
+          "ocr_pages": [],
+          "curl_code": 0,
+          "matches": 1
+        },
+        "reason": "指定文化財の所在変更届"
+      },
+      {
+        "url": "https://www.town.tsuno.lg.jp/reiki/reiki_honbun/q632RG00000218.html",
+        "label": "都農町文化財保護条例施行規則",
+        "priority": 2,
+        "old": false,
+        "fetch": {
+          "url": "https://www.town.tsuno.lg.jp/reiki/reiki_honbun/q632RG00000218.html",
+          "time": "2026-12-30T01:59:19+09:00",
+          "method": "curl",
+          "status": "ok",
+          "http": 200,
+          "redirect": "https://www.town.tsuno.lg.jp/reiki/reiki_honbun/q632RG00000218.html",
+          "sha256": "6bc71a9b7de8c4722f8dbba541424fc5d0579da9d811a37aef296d30c5d1ee64",
+          "content_type": "text/html",
+          "ocr_pages": [],
+          "curl_code": 0,
+          "matches": 1
+        },
+        "reason": "指定文化財の所在変更届"
+      },
+      {
+        "url": "https://www.town.tsuno.lg.jp/reiki/reiki_honbun/q632RG00000201.html",
+        "label": "都農町社会教育委員条例",
+        "priority": 1,
+        "old": false,
+        "reason": "候補上限外"
+      },
+      {
+        "url": "https://www.town.tsuno.lg.jp/reiki/reiki_honbun/q632RG00000219.html",
+        "label": "都農町文化財保存調査委員会規則",
+        "priority": 1,
+        "old": false,
+        "reason": "候補上限外"
+      },
+      {
+        "url": "https://www.town.tsuno.lg.jp/reiki/reiki_taikei/r_taikei_07_03.html",
+        "label": "第3章 社会教育",
+        "priority": 1,
+        "old": false,
+        "reason": "候補上限外"
+      },
+      {
+        "url": "https://www.town.tsuno.lg.jp/reiki/reiki_taikei/r_taikei_07_04.html",
+        "label": "第4章 文化財",
+        "priority": 1,
+        "old": false,
+        "reason": "候補上限外"
+      }
+    ]
+  },
+  "decision": {
+    "note": "再探索2件（延べ）。指定文化財の所在変更届。該否案内の原文は未採録。"
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "batch_id": "A3-20261230-14",
+  "base": "b01053af8fc99c97e4458cc817a94aba3ec3da7e",
+  "group": "A3",
+  "scope": "4式各上位5件。前回取得URLを照合し未取得の公式案内・添付・様式を優先。登録先のリンクも調査し、検索候補を最大3件開き、必要時にリンクや該当頁を追跡。検索断片のみでは採録しない。",
+  "queries": {
+    "42383": [
+      "site:town.ojika.lg.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "site:town.ojika.lg.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "長崎県 \"小値賀町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "site:town.ojika.lg.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+    ],
+    "43423": [
+      "site:town.minamioguni.lg.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "site:town.minamioguni.lg.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "熊本県 \"南小国町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "site:town.minamioguni.lg.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+    ],
+    "43484": [
+      "site:town.tsunagi.lg.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "site:town.tsunagi.lg.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "熊本県 \"津奈木町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "site:town.tsunagi.lg.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+    ],
+    "43501": [
+      "site:town.kumamoto-nishiki.lg.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "site:town.kumamoto-nishiki.lg.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "熊本県 \"錦町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "site:town.kumamoto-nishiki.lg.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+    ],
+    "44207": [
+      "site:city.tsukumi.oita.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "site:city.tsukumi.oita.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "大分県 \"津久見市\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "site:city.tsukumi.oita.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+    ],
+    "44461": [
+      "site:town.kokonoe.oita.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "site:town.kokonoe.oita.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "大分県 \"九重町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "site:town.kokonoe.oita.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+    ],
+    "44462": [
+      "site:town.kusu.oita.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "site:town.kusu.oita.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "大分県 \"玖珠町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "site:town.kusu.oita.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+    ],
+    "45403": [
+      "site:vill.nishimera.lg.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "site:vill.nishimera.lg.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "宮崎県 \"西米良村\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "site:vill.nishimera.lg.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+    ],
+    "45406": [
+      "site:town.tsuno.lg.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "site:town.tsuno.lg.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "宮崎県 \"都農町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "site:town.tsuno.lg.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+    ],
+    "45429": [
+      "site:vill.morotsuka.miyazaki.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "site:vill.morotsuka.miyazaki.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "宮崎県 \"諸塚村\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "site:vill.morotsuka.miyazaki.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+    ]
+  },
+  "references": {
+    "42383": "https://www.town.ojika.lg.jp/soshiki/kyouikuiinkai/2/1570.html",
+    "43423": "https://www.town.minamioguni.lg.jp/kosodate/kyouiku/kyouiku-iinkai.html",
+    "43484": "https://www.town.tsunagi.lg.jp/page1037.html",
+    "43501": "https://www.town.kumamoto-nishiki.lg.jp/reiki_menu/reiki_honbun/q470RG00000235.html",
+    "44207": "https://www.city.tsukumi.oita.jp/soshiki/25/",
+    "44461": "https://www.town.kokonoe.oita.jp/docs/2024062000035",
+    "44462": "https://www.town.kusu.oita.jp/soshiki/kyoikuseisakuka/1/3/2700.html",
+    "45403": "https://www.vill.nishimera.lg.jp/village/a-00-villagelife/a-06/10001333",
+    "45406": "https://www.town.tsuno.lg.jp/reiki/reiki_taikei/r_taikei_07.html",
+    "45429": "https://www.vill.morotsuka.miyazaki.jp/soshiki/1009/3/921.html"
+  },
+  "previous": {
+    "42383": [
+      "https://www.town.ojika.lg.jp/soshiki/kyouikuiinkai/2/1570.html"
+    ],
+    "43423": [
+      "https://www.town.minamioguni.lg.jp/kosodate/kyouiku/kyouiku-iinkai.html"
+    ],
+    "43484": [
+      "https://www.town.tsunagi.lg.jp/page1037.html"
+    ],
+    "43501": [
+      "https://www.town.kumamoto-nishiki.lg.jp/reiki_menu/reiki_honbun/q470RG00000235.html"
+    ],
+    "44207": [
+      "https://www.city.tsukumi.oita.jp/soshiki/25/",
+      "https://www.city.tsukumi.oita.jp/uploaded/attachment/17737.pdf"
+    ],
+    "44461": [
+      "https://www.town.kokonoe.oita.jp/docs/2024062000035",
+      "https://www.town.kokonoe.oita.jp/docs/2026011500023/file_contents/01_KEIKANHONPEN.pdf"
+    ],
+    "44462": [
+      "https://www.town.kusu.oita.jp/soshiki/kyoikuseisakuka/1/3/2700.html"
+    ],
+    "45403": [
+      "https://www.vill.nishimera.lg.jp/village/a-00-villagelife/a-06/10001333"
+    ],
+    "45406": [
+      "https://www.town.tsuno.lg.jp/reiki/reiki_taikei/r_taikei_07.html"
+    ],
+    "45429": [
+      "https://www.vill.morotsuka.miyazaki.jp/soshiki/1009/3/921.html"
+    ]
+  },
+  "domains": {
+    "42383": "town.ojika.lg.jp",
+    "43423": "town.minamioguni.lg.jp",
+    "43484": "town.tsunagi.lg.jp",
+    "43501": "town.kumamoto-nishiki.lg.jp",
+    "44207": "city.tsukumi.oita.jp",
+    "44461": "town.kokonoe.oita.jp",
+    "44462": "town.kusu.oita.jp",
+    "45403": "vill.nishimera.lg.jp",
+    "45406": "town.tsuno.lg.jp",
+    "45429": "vill.morotsuka.miyazaki.jp"
+  }
+}

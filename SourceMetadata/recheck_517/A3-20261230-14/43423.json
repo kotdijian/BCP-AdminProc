@@ -1,0 +1,170 @@
+{
+  "uid": "43423",
+  "query": [
+    "site:town.minamioguni.lg.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+    "site:town.minamioguni.lg.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+    "熊本県 \"南小国町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+    "site:town.minamioguni.lg.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+  ],
+  "time": "2026-12-30T01:59:11+09:00",
+  "service": "web.run system2_search_query",
+  "searches": [
+    {
+      "query": "site:town.minamioguni.lg.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "time": "2026-12-30T01:59:11+09:00",
+      "count": 0,
+      "status": "zero"
+    },
+    {
+      "query": "site:town.minamioguni.lg.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "time": "2026-12-30T01:59:12+09:00",
+      "count": 2,
+      "status": "ok"
+    },
+    {
+      "query": "熊本県 \"南小国町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "time": "2026-12-30T01:59:13+09:00",
+      "count": 4,
+      "status": "ok"
+    },
+    {
+      "query": "site:town.minamioguni.lg.jp (\"埋蔵文化財\" OR \"包蔵地\")",
+      "time": "2026-12-30T01:59:14+09:00",
+      "count": 1,
+      "status": "ok"
+    }
+  ],
+  "hits": [
+    {
+      "rank": 1,
+      "search": 2,
+      "position": 1,
+      "title": "第２期南小国町過疎地域持続的発展計画",
+      "url": "https://www.town.minamioguni.lg.jp/news/docs/%E7%AC%AC2%E6%9C%9F%E5%8D%97%E5%B0%8F%E5%9B%BD%E7%94%BA%E9%81%8E%E7%96%8E%E5%9C%B0%E5%9F%9F%E6%8C%81%E7%B6%9A%E7%9A%84%E7%99%BA%E5%B1%95%E8%A8%88%E7%94%BB_1.pdf#page=58",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 2,
+      "search": 2,
+      "position": 2,
+      "title": "13 その他地域の持続的発展に関し必要な事項",
+      "url": "https://www.town.minamioguni.lg.jp/news/docs/%E5%8D%97%E5%B0%8F%E5%9B%BD%E7%94%BA%E9%81%8E%E7%96%8E%E5%9C%B0%E5%9F%9F%E6%8C%81%E7%B6%9A%E7%9A%84%E7%99%BA%E5%B1%95%E8%A8%88%E7%94%BB_3.pdf#page=55",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 3,
+      "search": 3,
+      "position": 1,
+      "title": "2ページ｜〖熊本県〗40代＜年収1000万円～＞の転職・求人・中途採用情報│doda（デューダ）",
+      "url": "https://doda.jp/DodaFront/View/JobSearchList/j_pr__43/-op__84/-ha__100%2C0/-preBtn__1/-page__2/",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 4,
+      "search": 3,
+      "position": 2,
+      "title": "2026年10月8日(木)の新着入札情報（1,434件） | bidscope",
+      "url": "https://bid-scope.jp/bids/new/2026-10-08",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 5,
+      "search": 3,
+      "position": 3,
+      "title": "平成16年度（2004～2005年）　県政タイムトラベル (No.60) - 熊本県ホームページ",
+      "url": "https://www.pref.kumamoto.jp.id200785.cas.iijcdn.jp/soshiki/1/3636.html",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 6,
+      "search": 3,
+      "position": 4,
+      "title": "八戸の歩き方ブログ｜青森八戸の乗り物、通信ネタ: 路線バス アーカイブ",
+      "url": "https://8nohe.info/blog/archives/cat2/index.html",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 7,
+      "search": 4,
+      "position": 1,
+      "title": "南小国町　議会だより",
+      "url": "https://www.town.minamioguni.lg.jp/gikai/docs/gikaidayori_83.pdf#page=3",
+      "old": false,
+      "domain": true,
+      "score": 9,
+      "reason": "保管展示"
+    }
+  ],
+  "views": [
+    {
+      "rank": 7,
+      "time": "2026-12-30T01:59:15+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "count": 7,
+  "status": "ok",
+  "links": {
+    "root": {
+      "url": "https://www.town.minamioguni.lg.jp/kosodate/kyouiku/kyouiku-iinkai.html",
+      "time": "2026-12-30T01:59:11+09:00",
+      "method": "curl",
+      "status": "ok",
+      "http": 200,
+      "redirect": "https://www.town.minamioguni.lg.jp/kosodate/kyouiku/kyouiku-iinkai.html",
+      "sha256": "04eb859724353db6db650123828ebe1b9e4858d999ee56bbace82791797de122",
+      "content_type": "text/html",
+      "ocr_pages": [],
+      "curl_code": 0
+    },
+    "candidates": [
+      {
+        "url": "https://www.town.minamioguni.lg.jp/kosodate/shougai-gakushu/",
+        "label": "生涯学習",
+        "priority": 1,
+        "old": false,
+        "fetch": {
+          "url": "https://www.town.minamioguni.lg.jp/kosodate/shougai-gakushu/",
+          "time": "2026-12-30T01:59:15+09:00",
+          "method": "curl",
+          "status": "ok",
+          "http": 200,
+          "redirect": "https://www.town.minamioguni.lg.jp/kosodate/shougai-gakushu/",
+          "sha256": "2754f369f1370a9e55479891b11b1f7724bfa45f7c5fcdb4a9c5c3fca84f93ce",
+          "content_type": "text/html",
+          "ocr_pages": [],
+          "curl_code": 0,
+          "matches": 0
+        },
+        "reason": "関連語未検出"
+      }
+    ]
+  },
+  "decision": {
+    "note": "再探索7件（延べ）。保管展示。該否案内の原文は未採録。"
+  }
+}

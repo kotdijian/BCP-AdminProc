@@ -1,0 +1,259 @@
+{
+  "uid": "42383",
+  "query": [
+    "site:town.ojika.lg.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+    "site:town.ojika.lg.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+    "長崎県 \"小値賀町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+    "site:town.ojika.lg.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+  ],
+  "time": "2026-12-30T01:59:11+09:00",
+  "service": "web.run system2_search_query",
+  "searches": [
+    {
+      "query": "site:town.ojika.lg.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "time": "2026-12-30T01:59:11+09:00",
+      "count": 1,
+      "status": "ok"
+    },
+    {
+      "query": "site:town.ojika.lg.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "time": "2026-12-30T01:59:12+09:00",
+      "count": 4,
+      "status": "ok"
+    },
+    {
+      "query": "長崎県 \"小値賀町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "time": "2026-12-30T01:59:13+09:00",
+      "count": 5,
+      "status": "ok"
+    },
+    {
+      "query": "site:town.ojika.lg.jp (\"埋蔵文化財\" OR \"包蔵地\")",
+      "time": "2026-12-30T01:59:14+09:00",
+      "count": 5,
+      "status": "ok"
+    }
+  ],
+  "hits": [
+    {
+      "rank": 1,
+      "search": 1,
+      "position": 1,
+      "title": "小値賀町議会第一回定例会は、平成十四年三月十二日午前十時、小値賀町役場議場に招集された",
+      "url": "https://www.town.ojika.lg.jp/material/files/group/9/gijiroku9-2.pdf#page=36",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "特定の畔の盛土調査等"
+    },
+    {
+      "rank": 2,
+      "search": 2,
+      "position": 1,
+      "title": "<30318FAC90BC89C65F907D96CA>",
+      "url": "https://www.town.ojika.lg.jp/material/files/group/10/sekkeitosyo.pdf#page=4",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 3,
+      "search": 2,
+      "position": 2,
+      "title": "小値賀諸島の文化的景観／小値賀町",
+      "url": "https://www.town.ojika.lg.jp/soshiki/kyouikuiinkai/2/1489.html",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 4,
+      "search": 2,
+      "position": 3,
+      "title": "小値賀町議会第一回定例会は、平成十四年三月十二日午前十時、小値賀町役場議場に招集された",
+      "url": "https://www.town.ojika.lg.jp/material/files/group/9/a9e6c4f38c106cedfe3e1a490fec0ad5.pdf#page=21",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 5,
+      "search": 2,
+      "position": 4,
+      "title": "Microsoft Word - bÕØø",
+      "url": "https://www.town.ojika.lg.jp/material/files/group/6/siyousyo20250722.pdf#page=1",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 6,
+      "search": 3,
+      "position": 1,
+      "title": "ダウンロード - 全国遺跡報告総覧",
+      "url": "https://happylibus.com/doc/398216/%E3%83%80%E3%82%A6%E3%83%B3%E3%83%AD%E3%83%BC%E3%83%89---%E5%85%A8%E5%9B%BD%E9%81%BA%E8%B7%A1%E5%A0%B1%E5%91%8A%E7%B7%8F%E8%A6%A7",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 7,
+      "search": 3,
+      "position": 2,
+      "title": "日本における埋蔵文化財保護行政と水中文化遺産 | 文化遺産の世界",
+      "url": "https://www.isan-no-sekai.jp/report/6646",
+      "old": false,
+      "domain": false,
+      "score": 5,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 8,
+      "search": 3,
+      "position": 3,
+      "title": "平成30年10月11日 定例記者会見 - 長崎県ホームページ",
+      "url": "https://www.pref.nagasaki.jp/governor/kaiken/20181011.html",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 9,
+      "search": 3,
+      "position": 4,
+      "title": "平成30年10月11日 定例記者会見 - 長崎県ホームページ",
+      "url": "https://www.pref.nagasaki.lg.jp/governor/kaiken/20181011.html",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 10,
+      "search": 3,
+      "position": 5,
+      "title": "はてなアンテナ - sokkirokuのアンテナ",
+      "url": "https://a.hatena.ne.jp/sokkiroku/?gid=+%E2%82%AC%E2%84%A2419352+%E2%82%AC%E2%84%A2",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 11,
+      "search": 4,
+      "position": 1,
+      "title": "小値賀町議会第一回定例会は、平成十四年三月十二日午前十時、小値賀町役場議場に招集された",
+      "url": "https://www.town.ojika.lg.jp/material/files/group/9/gijiroku9-2.pdf#page=36",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "重複"
+    },
+    {
+      "rank": 12,
+      "search": 4,
+      "position": 2,
+      "title": "近藤良治委員：新田のイノシシは大きいです。",
+      "url": "https://www.town.ojika.lg.jp/material/files/group/11/16397740.pdf#page=7",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "特定の畔の盛土調査等"
+    },
+    {
+      "rank": 13,
+      "search": 4,
+      "position": 3,
+      "title": "おおが新聞　平成30年5月号",
+      "url": "https://www.town.ojika.lg.jp/material/files/group/2/4b31c78023e93b2aba22e47f603c3a16.pdf#page=6",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "特定の畔の盛土調査等"
+    },
+    {
+      "rank": 14,
+      "search": 4,
+      "position": 4,
+      "title": "平成28 年9 月定例総会",
+      "url": "https://www.town.ojika.lg.jp/material/files/group/11/H28_09_gijiroku.pdf#page=9",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 15,
+      "search": 4,
+      "position": 5,
+      "title": "業務番号 業務名 | 5値教工第15号 野崎島集落跡石垣配置図･石垣台帳",
+      "url": "https://www.town.ojika.lg.jp/material/files/group/6/051120kekka1.pdf#page=1",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "表示情報による選定外"
+    }
+  ],
+  "views": [
+    {
+      "rank": 1,
+      "time": "2026-12-30T01:59:15+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    },
+    {
+      "rank": 12,
+      "time": "2026-12-30T01:59:15+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    },
+    {
+      "rank": 13,
+      "time": "2026-12-30T01:59:15+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "count": 15,
+  "status": "ok",
+  "links": {
+    "root": {
+      "url": "https://www.town.ojika.lg.jp/soshiki/kyouikuiinkai/2/1570.html",
+      "time": "2026-12-30T01:59:11+09:00",
+      "method": "curl",
+      "status": "ok",
+      "http": 200,
+      "redirect": "https://www.town.ojika.lg.jp/soshiki/kyouikuiinkai/2/1570.html",
+      "sha256": "e56a09c4392d445e5c44986b1e273769ad699e253774fb3c964bf5f83c714537",
+      "content_type": "text/html",
+      "ocr_pages": [],
+      "curl_code": 0
+    },
+    "candidates": []
+  },
+  "decision": {
+    "note": "再探索15件（延べ）。特定の畔の盛土調査等。該否案内の原文は未採録。"
+  }
+}
