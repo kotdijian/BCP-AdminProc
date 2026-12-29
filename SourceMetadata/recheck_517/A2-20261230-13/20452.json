@@ -1,0 +1,33 @@
+{
+  "uid": "20452",
+  "time": "2026-12-30T01:34:47+09:00",
+  "query": "site:www.vill.chikuhoku.lg.jp \"筑北村\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "zero",
+  "count": 0,
+  "hits": [],
+  "views": [],
+  "decision": {
+    "rank": -1,
+    "title": "筑北村森林整備計画変更計画書（案）",
+    "quote": "森林整備や施設整備を実施する場合は、別図のとおり埋蔵文化財包蔵地の位置を予め周知する。",
+    "note": "計画案の事前周知と別図案内。"
+  },
+  "prior": {
+    "url": "https://www.vill.chikuhoku.lg.jp/fs/1/2/9/8/_/sinrinseibikeikaku.pdf#page=41",
+    "time": "2026-12-30T01:34:46+09:00",
+    "method": "curl + pdftotext -layout",
+    "ocr_pages": [],
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.vill.chikuhoku.lg.jp/fs/1/2/9/8/_/sinrinseibikeikaku.pdf#page=41",
+    "sha256": "208587135575dc73b31a553e56d24c421383c1a6bd51be966d0555b67d85d0cc",
+    "content_type": "application/pdf",
+    "curl_code": 0,
+    "pages": 43,
+    "matches": 2,
+    "match_pages": [
+      41
+    ]
+  }
+}

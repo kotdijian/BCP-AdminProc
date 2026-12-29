@@ -1,0 +1,30 @@
+{
+  "uid": "21604",
+  "time": "2026-12-30T01:34:47+09:00",
+  "query": "site:www.vill.shirakawa.lg.jp \"白川村\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "zero",
+  "count": 0,
+  "hits": [],
+  "views": [],
+  "prior": {
+    "url": "https://www.vill.shirakawa.lg.jp/secure/1387/R5_syuyousesaku.pdf#page=40",
+    "time": "2026-12-30T01:34:46+09:00",
+    "method": "curl + pdftotext -layout",
+    "ocr_pages": [],
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.vill.shirakawa.lg.jp/secure/1387/R5_syuyousesaku.pdf#page=40",
+    "sha256": "b07ff34f3800e804867a8508eac0561d014a9a4313ce0252311040c2496c8ab2",
+    "content_type": "application/pdf",
+    "curl_code": 0,
+    "pages": 78,
+    "matches": 2,
+    "match_pages": [
+      40
+    ]
+  },
+  "decision": {
+    "note": "元資料の該当箇所・前後を抽出。代替検索0件。個別工事"
+  }
+}

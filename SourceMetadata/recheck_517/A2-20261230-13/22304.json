@@ -1,0 +1,34 @@
+{
+  "uid": "22304",
+  "time": "2026-12-30T01:34:47+09:00",
+  "query": "site:www.town.minamiizu.shizuoka.jp \"南伊豆町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "zero",
+  "count": 0,
+  "hits": [],
+  "views": [],
+  "decision": {
+    "rank": -1,
+    "title": "名勝伊豆西南海岸保存活用計画",
+    "quote": "埋蔵文化財包蔵地　文化財保護法　教育委員会　○　○　　○　　　地下の掘削",
+    "note": "PDF118頁。規制表の主管部署。丸印は建築物等の新造改築等、土地形質の変更、土石類の採取の欄。"
+  },
+  "prior": {
+    "url": "https://www.town.minamiizu.shizuoka.jp/docs/2013030800357/file_contents/hozonkeikaku.pdf#page=118",
+    "time": "2026-12-30T01:34:46+09:00",
+    "method": "curl + pdftotext -layout",
+    "ocr_pages": [],
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.town.minamiizu.shizuoka.jp/docs/2013030800357/file_contents/hozonkeikaku.pdf#page=118",
+    "sha256": "a443e6ea1b1681c6635e01697da3c20b810d824846bf85a40d18589ebd2fe5f5",
+    "content_type": "application/pdf",
+    "curl_code": 0,
+    "pages": 136,
+    "matches": 2,
+    "match_pages": [
+      118,
+      122
+    ]
+  }
+}

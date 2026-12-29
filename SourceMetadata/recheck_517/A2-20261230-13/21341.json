@@ -1,0 +1,30 @@
+{
+  "uid": "21341",
+  "time": "2026-12-30T01:34:47+09:00",
+  "query": "site:www.town.yoro.gifu.jp \"養老町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "zero",
+  "count": 0,
+  "hits": [],
+  "views": [],
+  "prior": {
+    "url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/002/287/r5-04-2.pdf#page=7",
+    "time": "2026-12-30T01:34:46+09:00",
+    "method": "curl + pdftotext -layout",
+    "ocr_pages": [],
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/002/287/r5-04-2.pdf#page=7",
+    "sha256": "9248f0853cef6ce692318213d23e2e6cd1e576232f6eb6468874d0953d005047",
+    "content_type": "application/pdf",
+    "curl_code": 0,
+    "pages": 40,
+    "matches": 1,
+    "match_pages": [
+      7
+    ]
+  },
+  "decision": {
+    "note": "元資料の該当箇所・前後を抽出。代替検索0件。試掘事例"
+  }
+}

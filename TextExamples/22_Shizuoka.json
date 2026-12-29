@@ -709,7 +709,7 @@
       "source_catalog": {
         "collected_url": "https://www.city.makinohara.shizuoka.jp/soshiki/2/1815.html",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },
@@ -752,16 +752,45 @@
       "municipality_code": "22304",
       "municipality_name": "南伊豆町",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-30",
       "heading_text": "22304　南伊豆町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.town.minamiizu.shizuoka.jp/soshiki/minamiizu/kyouiku/kyouiku01/",
-        "additional_check_url": null,
-        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
+        "additional_check_url": "https://www.town.minamiizu.shizuoka.jp/docs/2013030800357/file_contents/hozonkeikaku.pdf#page=118",
+        "source_status": "再検索・原文収録（対象限定）"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "名勝伊豆西南海岸保存活用計画",
+          "links": [
+            {
+              "text": "名勝伊豆西南海岸保存活用計画",
+              "url": "https://www.town.minamiizu.shizuoka.jp/docs/2013030800357/file_contents/hozonkeikaku.pdf#page=118"
+            }
+          ]
+        },
+        {
+          "kind": "source_type",
+          "text": "PDF"
+        },
+        {
+          "kind": "excerpt",
+          "text": "埋蔵文化財包蔵地　文化財保護法　教育委員会　○　○　　○　　　地下の掘削",
+          "links": [
+            {
+              "text": "PDF",
+              "url": "https://www.town.minamiizu.shizuoka.jp/docs/2013030800357/file_contents/hozonkeikaku.pdf#page=118"
+            }
+          ]
+        },
+        {
+          "kind": "note",
+          "text": "PDF118頁。規制表の主管部署。丸印は建築物等の新造改築等、土地形質の変更、土石類の採取の欄。"
+        }
+      ]
     },
     {
       "municipality_code": "22305",
@@ -811,16 +840,45 @@
       "municipality_code": "22306",
       "municipality_name": "西伊豆町",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-30",
       "heading_text": "22306　西伊豆町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.town.nishiizu.shizuoka.jp/kakuka/kyouiku/syakai/",
-        "additional_check_url": null,
-        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
+        "additional_check_url": "https://www.town.nishiizu.shizuoka.jp/reiki/reiki_honbun/r153RG00000018.html?id=j11_k3",
+        "source_status": "再検索・原文収録（対象限定）"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "西伊豆町土地利用事業等の適正化に関する指導要綱",
+          "links": [
+            {
+              "text": "西伊豆町土地利用事業等の適正化に関する指導要綱",
+              "url": "https://www.town.nishiizu.shizuoka.jp/reiki/reiki_honbun/r153RG00000018.html?id=j11_k3"
+            }
+          ]
+        },
+        {
+          "kind": "source_type",
+          "text": "ウェブ資料"
+        },
+        {
+          "kind": "excerpt",
+          "text": "(6) 事業計画の策定に当たっては、施行区域内における文化財の所在の有無を確認し、文化財が所在する場合は、町教育委員会及び県教育委員会とその取扱いについて協議すること。\n(7) 工事中に埋蔵文化財を発見した場合は、現状を変更することなく、町教育委員会及び県教育委員会へ直ちに連絡し、対応を協議すること。",
+          "links": [
+            {
+              "text": "ウェブ資料",
+              "url": "https://www.town.nishiizu.shizuoka.jp/reiki/reiki_honbun/r153RG00000018.html?id=j11_k3"
+            }
+          ]
+        },
+        {
+          "kind": "note",
+          "text": "要綱の基準欄。計画段階の確認と施工中の発見を区別。"
+        }
+      ]
     },
     {
       "municipality_code": "22325",

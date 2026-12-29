@@ -1,0 +1,87 @@
+{
+  "uid": "21203",
+  "time": "2026-12-30T01:34:47+09:00",
+  "query": "site:www.city.takayama.lg.jp \"高山市\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "ok",
+  "count": 5,
+  "hits": [
+    {
+      "title": "別記様式第1号(第6条関係)",
+      "rank": 1,
+      "url": "https://www.city.takayama.lg.jp/_res/projects/default_project/_page_/001/004/879/fudokiriyoukyoka.pdf#page=1",
+      "reason": "検索表示から案内候補を特定できず"
+    },
+    {
+      "title": "高山市歴史的風致維持向上計画（素案）",
+      "rank": 2,
+      "url": "https://www.city.takayama.lg.jp/_res/projects/default_project/_page_/001/002/176/05-20260205.pdf#page=7",
+      "reason": "素案における届出・協議の方針。"
+    },
+    {
+      "title": "おける歴史文化資源に関する既往調査について、主に岐阜県、高山市及び合併以前の各町村によって実施した調査等を以下に整理します。1　既往調査の概要(1)　文化庁　（国）　調査文化庁は、有形文化財、民俗文化財、記念物、文化的景観、埋蔵文化財などの調査を行っています。",
+      "rank": 3,
+      "url": "https://www.city.takayama.lg.jp/_res/projects/default_project/_page_/001/018/881/chapter4.pdf#page=3",
+      "reason": "本文確認範囲で採録見送り。選択資料を優先"
+    },
+    {
+      "title": "<visual_element id=\"e1\">",
+      "rank": 4,
+      "url": "https://www.city.takayama.lg.jp/_res/projects/default_project/_page_/001/002/891/r5hacchuu.pdf#page=4",
+      "reason": "候補上限外"
+    },
+    {
+      "title": "<table id=\"e1\">",
+      "rank": 5,
+      "url": "https://www.city.takayama.lg.jp/_res/projects/default_project/_page_/001/018/881/chapter04.pdf#page=3",
+      "reason": "候補上限外"
+    }
+  ],
+  "views": [
+    {
+      "rank": 2,
+      "time": "2026-12-30T01:34:47+09:00",
+      "method": "web.open 検索結果参照",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    },
+    {
+      "rank": 3,
+      "time": "2026-12-30T01:34:47+09:00",
+      "method": "web.open 検索結果参照",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "decision": {
+    "rank": 2,
+    "title": "高山市歴史的風致維持向上計画（素案）",
+    "quote": "周知の埋蔵文化財包蔵地において土木工事等を行おうとする際の届出や、それ以外の場所において遺跡が発見された場合の届出等について、その義務を徹底し、また、岐阜県教育委員会の指導・助言を仰ぎながら、開発に係る関係者と十分な協議を行い、保護を図る。",
+    "note": "素案における届出・協議の方針。"
+  },
+  "prior": {
+    "url": "https://www.city.takayama.lg.jp/_res/projects/default_project/_page_/001/017/211/r4_sheet_02/41_bunkazai.pdf#page=1",
+    "time": "2026-12-30T01:34:46+09:00",
+    "method": "curl + pdftotext -layout",
+    "ocr_pages": [],
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.city.takayama.lg.jp/_res/projects/default_project/_page_/001/017/211/r4_sheet_02/41_bunkazai.pdf#page=1",
+    "sha256": "81b7217cc87df5ff3473d03535c17b6ca2389ceebf199f922c35bd9f8595f2c9",
+    "content_type": "application/pdf",
+    "curl_code": 0,
+    "pages": 14,
+    "matches": 4,
+    "match_pages": [
+      1
+    ]
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "uid": "22226",
+  "time": "2026-12-30T01:34:47+09:00",
+  "query": "site:www.city.makinohara.shizuoka.jp \"牧之原市\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "ok",
+  "count": 5,
+  "hits": [
+    {
+      "title": "（２）スケジュール（案）",
+      "rank": 1,
+      "url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/44796.pdf#page=50",
+      "reason": "本文確認範囲で採録見送り。個別地の調査済表示"
+    },
+    {
+      "title": "議 員 全 員 協 議 会",
+      "rank": 2,
+      "url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/32236.pdf#page=16",
+      "reason": "検索表示から案内候補を特定できず"
+    },
+    {
+      "title": "組織案内 - 牧之原市ホームページ",
+      "rank": 3,
+      "url": "https://www.city.makinohara.shizuoka.jp/soshiki/2/1815.html",
+      "reason": "検索表示から案内候補を特定できず"
+    },
+    {
+      "title": "（2）スケジュール（案）",
+      "rank": 4,
+      "url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/43506.pdf#page=50",
+      "reason": "検索表示から案内候補を特定できず"
+    },
+    {
+      "title": "令和７年度　施政方針 - 牧之原市ホームページ",
+      "rank": 5,
+      "url": "https://www.city.makinohara.shizuoka.jp/site/mayor/56459.html",
+      "reason": "検索表示から案内候補を特定できず"
+    }
+  ],
+  "views": [
+    {
+      "rank": 1,
+      "time": "2026-12-30T01:34:47+09:00",
+      "method": "web.open 検索結果参照",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "prior": {
+    "url": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/44232.pdf#page=2",
+    "time": "2026-12-30T01:34:46+09:00",
+    "method": "curl + pdftotext -layout",
+    "ocr_pages": [],
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/44232.pdf#page=2",
+    "sha256": "114b539d46d33bcb279bf36ad3c5e8d53c4a1180c332cde1b662763ae56c9fa9",
+    "content_type": "application/pdf",
+    "curl_code": 0,
+    "pages": 4,
+    "matches": 2,
+    "match_pages": [
+      2,
+      3
+    ]
+  },
+  "decision": {
+    "note": "元資料の該当箇所・前後を抽出。代替検索5件。個別地の調査済表示"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "batch_id": "A2-20261230-13",
+  "base": "c5561409ab5e0a84421d97248f60924e3c3b7a6c",
+  "group": "A2",
+  "scope": "前回候補URLを再取得し埋蔵文化財・包蔵地の前後や表を確認。公式ドメインで代替資料を各1式上位5件、関連性上位2資料まで本文確認。同一資料は再取得の補完に使用。検索断片のみの採録不可。取得不能・未確定は留保。",
+  "references": {
+    "20429": "https://www.vill.otaki.nagano.jp/aboutus/keikaku/keikaku/documents/nouinbosyu_2_2/rinn2.pdf#page=44",
+    "20446": "https://www.vill.omi.nagano.jp/files/gikaijimukyoku/20230216/giziroku12.pdf#page=102",
+    "20452": "https://www.vill.chikuhoku.lg.jp/fs/1/2/9/8/_/sinrinseibikeikaku.pdf#page=41",
+    "21203": "https://www.city.takayama.lg.jp/_res/projects/default_project/_page_/001/017/211/r4_sheet_02/41_bunkazai.pdf#page=1",
+    "21341": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/002/287/r5-04-2.pdf#page=7",
+    "21401": "https://www.town.ibigawa.lg.jp/uploaded/attachment/6573.pdf#page=119",
+    "21604": "https://www.vill.shirakawa.lg.jp/secure/1387/R5_syuyousesaku.pdf#page=40",
+    "22226": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/44232.pdf#page=2",
+    "22304": "https://www.town.minamiizu.shizuoka.jp/docs/2013030800357/file_contents/hozonkeikaku.pdf#page=118",
+    "22306": "https://www.town.nishiizu.shizuoka.jp/reiki/reiki_honbun/r153RG00000018.html?id=j11_k3"
+  },
+  "queries": {
+    "20429": "site:www.vill.otaki.nagano.jp \"王滝村\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "20446": "site:www.vill.omi.nagano.jp \"麻績村\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "20452": "site:www.vill.chikuhoku.lg.jp \"筑北村\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "21203": "site:www.city.takayama.lg.jp \"高山市\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "21341": "site:www.town.yoro.gifu.jp \"養老町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "21401": "site:www.town.ibigawa.lg.jp \"揖斐川町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "21604": "site:www.vill.shirakawa.lg.jp \"白川村\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "22226": "site:www.city.makinohara.shizuoka.jp \"牧之原市\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "22304": "site:www.town.minamiizu.shizuoka.jp \"南伊豆町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "22306": "site:www.town.nishiizu.shizuoka.jp \"西伊豆町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)"
+  }
+}

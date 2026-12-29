@@ -1623,7 +1623,7 @@
       "source_catalog": {
         "collected_url": "https://www.vill.otaki.nagano.jp/kakuka_osirase/kyoikuiinkai.html",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },
@@ -1711,7 +1711,7 @@
       "source_catalog": {
         "collected_url": "https://www.vill.omi.nagano.jp/kurashi/kyoiku/kyoiku326.html",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },
@@ -1797,16 +1797,45 @@
       "municipality_code": "20452",
       "municipality_name": "筑北村",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-30",
       "heading_text": "20452　筑北村（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.vill.chikuhoku.lg.jp/shisetsu/list/002/",
-        "additional_check_url": null,
-        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
+        "additional_check_url": "https://www.vill.chikuhoku.lg.jp/fs/1/2/9/8/_/sinrinseibikeikaku.pdf#page=41",
+        "source_status": "再検索・原文収録（対象限定）"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "筑北村森林整備計画変更計画書（案）",
+          "links": [
+            {
+              "text": "筑北村森林整備計画変更計画書（案）",
+              "url": "https://www.vill.chikuhoku.lg.jp/fs/1/2/9/8/_/sinrinseibikeikaku.pdf#page=41"
+            }
+          ]
+        },
+        {
+          "kind": "source_type",
+          "text": "PDF"
+        },
+        {
+          "kind": "excerpt",
+          "text": "森林整備や施設整備を実施する場合は、別図のとおり埋蔵文化財包蔵地の位置を予め周知する。",
+          "links": [
+            {
+              "text": "PDF",
+              "url": "https://www.vill.chikuhoku.lg.jp/fs/1/2/9/8/_/sinrinseibikeikaku.pdf#page=41"
+            }
+          ]
+        },
+        {
+          "kind": "note",
+          "text": "計画案の事前周知と別図案内。"
+        }
+      ]
     },
     {
       "municipality_code": "20481",

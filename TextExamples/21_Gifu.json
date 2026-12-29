@@ -137,16 +137,45 @@
       "municipality_code": "21203",
       "municipality_name": "高山市",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-30",
       "heading_text": "21203　高山市（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.city.takayama.lg.jp/kurashi/1000021/1000119/1000838/1016377.html",
-        "additional_check_url": null,
-        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
+        "additional_check_url": "https://www.city.takayama.lg.jp/_res/projects/default_project/_page_/001/002/176/05-20260205.pdf#page=7",
+        "source_status": "再検索・原文収録（対象限定）"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "高山市歴史的風致維持向上計画（素案）",
+          "links": [
+            {
+              "text": "高山市歴史的風致維持向上計画（素案）",
+              "url": "https://www.city.takayama.lg.jp/_res/projects/default_project/_page_/001/002/176/05-20260205.pdf#page=7"
+            }
+          ]
+        },
+        {
+          "kind": "source_type",
+          "text": "PDF"
+        },
+        {
+          "kind": "excerpt",
+          "text": "周知の埋蔵文化財包蔵地において土木工事等を行おうとする際の届出や、それ以外の場所において遺跡が発見された場合の届出等について、その義務を徹底し、また、岐阜県教育委員会の指導・助言を仰ぎながら、開発に係る関係者と十分な協議を行い、保護を図る。",
+          "links": [
+            {
+              "text": "PDF",
+              "url": "https://www.city.takayama.lg.jp/_res/projects/default_project/_page_/001/002/176/05-20260205.pdf#page=7"
+            }
+          ]
+        },
+        {
+          "kind": "note",
+          "text": "素案における届出・協議の方針。"
+        }
+      ]
     },
     {
       "municipality_code": "21204",
@@ -796,7 +825,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.yoro.gifu.jp/government/about/1002242/1003126/1003128.html",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },
@@ -964,7 +993,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.ibigawa.lg.jp/page/2069.html",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },
@@ -1256,7 +1285,7 @@
       "source_catalog": {
         "collected_url": "https://www.vill.shirakawa.lg.jp/1396.htm",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     }
