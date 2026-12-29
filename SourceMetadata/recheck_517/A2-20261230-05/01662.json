@@ -1,0 +1,30 @@
+{
+  "uid": "01662",
+  "time": "2026-12-30T01:29:21+09:00",
+  "query": "site:edu.town.akkeshi.hokkaido.jp \"厚岸町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "zero",
+  "count": 0,
+  "hits": [],
+  "views": [],
+  "prior": {
+    "url": "https://edu.town.akkeshi.hokkaido.jp/kaiji/kyodo/",
+    "time": "2026-12-30T01:29:20+09:00",
+    "method": "curl + HTMLParser",
+    "ocr_pages": [],
+    "status": "ok",
+    "http": 200,
+    "redirect": "http://edu.town.akkeshi.hokkaido.jp/kaiji/kyodo/",
+    "sha256": "2ac141726db421a651eb8998b095aa06cec601adee931c27d384f9196748bafa",
+    "content_type": "text/html",
+    "curl_code": 0,
+    "pages": 1,
+    "matches": 1,
+    "match_pages": [
+      1
+    ]
+  },
+  "decision": {
+    "note": "元資料の該当箇所・前後を抽出。代替検索0件。展示紹介"
+  }
+}

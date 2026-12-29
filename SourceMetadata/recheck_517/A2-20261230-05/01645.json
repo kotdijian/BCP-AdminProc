@@ -1,0 +1,37 @@
+{
+  "uid": "01645",
+  "time": "2026-12-30T01:29:21+09:00",
+  "query": "site:www.toyokoro.jp \"豊頃町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "ok",
+  "count": 1,
+  "hits": [
+    {
+      "title": "◆きょうの豊頃（バックナンバー：令和4年3月3１日まで） - 北海道豊頃町公式ホームページ",
+      "rank": 1,
+      "url": "https://www.toyokoro.jp/page/1222.html",
+      "reason": "既存資料と同一URL"
+    }
+  ],
+  "views": [],
+  "prior": {
+    "url": "https://www.toyokoro.jp/page/1222.html",
+    "time": "2026-12-30T01:29:20+09:00",
+    "method": "curl + HTMLParser",
+    "ocr_pages": [],
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.toyokoro.jp/page/1222.html",
+    "sha256": "67ada8919b4929df8460ead77783577217ebb95e83099cb908e1ed7bc460f926",
+    "content_type": "text/html",
+    "curl_code": 0,
+    "pages": 1,
+    "matches": 1,
+    "match_pages": [
+      1
+    ]
+  },
+  "decision": {
+    "note": "元資料の該当箇所・前後を抽出。代替検索1件。出前講座"
+  }
+}

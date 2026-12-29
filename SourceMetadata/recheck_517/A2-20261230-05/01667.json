@@ -1,0 +1,30 @@
+{
+  "uid": "01667",
+  "time": "2026-12-30T01:29:21+09:00",
+  "query": "site:www.vill.tsurui.lg.jp \"鶴居村\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "zero",
+  "count": 0,
+  "hits": [],
+  "views": [],
+  "prior": {
+    "url": "https://www.vill.tsurui.lg.jp/material/files/group/2/dai3kitsuruimurakyouikutaikou.pdf#page=11",
+    "time": "2026-12-30T01:29:20+09:00",
+    "method": "curl + pdftotext -layout",
+    "ocr_pages": [],
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.vill.tsurui.lg.jp/material/files/group/2/dai3kitsuruimurakyouikutaikou.pdf#page=11",
+    "sha256": "9c8326e45bbdf4e5d77d72e21b303614725439f38deb4522dcab913f402817a5",
+    "content_type": "application/pdf",
+    "curl_code": 0,
+    "pages": 14,
+    "matches": 2,
+    "match_pages": [
+      11
+    ]
+  },
+  "decision": {
+    "note": "元資料の該当箇所・前後を抽出。代替検索0件。保護施策の見出し"
+  }
+}

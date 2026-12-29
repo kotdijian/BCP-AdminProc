@@ -1,0 +1,37 @@
+{
+  "uid": "02303",
+  "time": "2026-12-30T01:29:21+09:00",
+  "query": "site:www.town.imabetsu.lg.jp \"今別町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "ok",
+  "count": 1,
+  "hits": [
+    {
+      "title": "冬荒馬",
+      "rank": 1,
+      "url": "https://www.town.imabetsu.lg.jp/gyousei/kouhou/files/704gou.pdf#page=12",
+      "reason": "検索表示から案内候補を特定できず"
+    }
+  ],
+  "views": [],
+  "prior": {
+    "url": "https://www.town.imabetsu.lg.jp/gyousei/kouji/files/koji67_dantisokkoseibi.pdf#page=3",
+    "time": "2026-12-30T01:29:20+09:00",
+    "method": "curl + pdftotext -layout",
+    "ocr_pages": [],
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.town.imabetsu.lg.jp/gyousei/kouji/files/koji67_dantisokkoseibi.pdf#page=3",
+    "sha256": "bb04420c75b6a681a4d3188795feda67fee2028df8c5b09fe6900cdcb440f47e",
+    "content_type": "application/pdf",
+    "curl_code": 0,
+    "pages": 89,
+    "matches": 1,
+    "match_pages": [
+      3
+    ]
+  },
+  "decision": {
+    "note": "元資料の該当箇所・前後を抽出。代替検索1件。施工条件表の項目"
+  }
+}

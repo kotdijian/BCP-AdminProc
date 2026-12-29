@@ -1,0 +1,30 @@
+{
+  "uid": "02343",
+  "time": "2026-12-30T01:29:21+09:00",
+  "query": "site:www.nishimeya.jp \"西目屋村\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "zero",
+  "count": 0,
+  "hits": [],
+  "views": [],
+  "prior": {
+    "url": "https://www.nishimeya.jp/bunka_sports/1179.html",
+    "time": "2026-12-30T01:29:20+09:00",
+    "method": "curl + HTMLParser",
+    "ocr_pages": [],
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.nishimeya.jp/bunka_sports/1179.html",
+    "sha256": "faff1eb0f331b00773cad40fcb7e90d0b06138d408001b5e4a5c5f1b590d41a3",
+    "content_type": "text/html",
+    "curl_code": 0,
+    "pages": 1,
+    "matches": 4,
+    "match_pages": [
+      1
+    ]
+  },
+  "decision": {
+    "note": "元資料の該当箇所・前後を抽出。代替検索0件。展示替え"
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "uid": "01648",
+  "time": "2026-12-30T01:29:21+09:00",
+  "query": "site:www.rikubetsu.jp \"陸別町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "ok",
+  "count": 5,
+  "hits": [
+    {
+      "title": "Rikubetsu Town第6期 陸",
+      "rank": 1,
+      "url": "https://www.rikubetsu.jp/file/contents/1699/13392/6_soukei_zentai.pdf#page=59",
+      "reason": "本文確認範囲で採録見送り。指定状況・活用"
+    },
+    {
+      "title": "提供します。また、広報紙などを通じて、町民に対する各種団体活動の情報提供を行います。",
+      "rank": 2,
+      "url": "https://www.rikubetsu.jp/file/contents/1150/25632/R8-R12_soan.pdf#page=51",
+      "reason": "本文確認範囲で採録見送り。指定状況・活用"
+    },
+    {
+      "title": "基本目標４　豊かな心を育む学びと人づくりのまち",
+      "rank": 3,
+      "url": "https://www.rikubetsu.jp/file/contents/1699/12630/20200120_03kihonkeikaku.pdf#page=68",
+      "reason": "候補上限外"
+    },
+    {
+      "title": "<4D6963726F736F667420576F7264202D20303032303136303930365F91E6358AFA918D8D878C7689E65F8CE38AFA8AEE967B8C7689E6967B95B62E646F63>",
+      "rank": 4,
+      "url": "https://www.rikubetsu.jp/file/contents/163/7383/kihonnkeikaku_H28-H31.pdf#page=85",
+      "reason": "候補上限外"
+    },
+    {
+      "title": "提供します。また、広報紙などを通じて、町民に対する各種団体活動の情報提供を行います。",
+      "rank": 5,
+      "url": "https://www.rikubetsu.jp/file/contents/1150/7410/rikubetsukasokeiver.5.pdf#page=54",
+      "reason": "候補上限外"
+    }
+  ],
+  "views": [
+    {
+      "rank": 1,
+      "time": "2026-12-30T01:29:21+09:00",
+      "method": "web.open 検索結果参照",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    },
+    {
+      "rank": 2,
+      "time": "2026-12-30T01:29:21+09:00",
+      "method": "web.open 検索結果参照",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "prior": {
+    "url": "https://www.rikubetsu.jp/kyoiku/syakaikyouiku/",
+    "time": "2026-12-30T01:29:20+09:00",
+    "method": "curl + HTMLParser",
+    "ocr_pages": [],
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.rikubetsu.jp/kyoiku/syakaikyouiku/",
+    "sha256": "555d0fea2f79f097141bbc674efcf003629aca35f7284f861933b61ff06a32a7",
+    "content_type": "text/html",
+    "curl_code": 0,
+    "pages": 1,
+    "matches": 1,
+    "match_pages": [
+      1
+    ]
+  },
+  "decision": {
+    "note": "元資料の該当箇所・前後を抽出。代替検索5件。指定状況・活用"
+  }
+}

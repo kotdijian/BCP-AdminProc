@@ -1,0 +1,37 @@
+{
+  "uid": "01642",
+  "time": "2026-12-30T01:29:21+09:00",
+  "query": "site:www.town.hiroo.lg.jp \"広尾町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "ok",
+  "count": 1,
+  "hits": [
+    {
+      "title": "広尾町の自然環境や景観資源と再生可能エネルギー発電施設との調和に関する条例 | 各種取組 | 行政情報 | 広尾町",
+      "rank": 1,
+      "url": "https://www.town.hiroo.lg.jp/gyousei/torikumi/saiene-tyouwa_jyourei/",
+      "reason": "既存資料と同一URL"
+    }
+  ],
+  "views": [],
+  "prior": {
+    "url": "https://www.town.hiroo.lg.jp/gyousei/torikumi/saiene-tyouwa_jyourei/",
+    "time": "2026-12-30T01:29:20+09:00",
+    "method": "curl + HTMLParser",
+    "ocr_pages": [],
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.town.hiroo.lg.jp/gyousei/torikumi/saiene-tyouwa_jyourei/",
+    "sha256": "a80b310b4b189849ef36471c6a1718738640e27c6b535b9571c6b148b5911887",
+    "content_type": "text/html",
+    "curl_code": 0,
+    "pages": 1,
+    "matches": 1,
+    "match_pages": [
+      1
+    ]
+  },
+  "decision": {
+    "note": "元資料の該当箇所・前後を抽出。代替検索1件。発電事業の区域列挙"
+  }
+}

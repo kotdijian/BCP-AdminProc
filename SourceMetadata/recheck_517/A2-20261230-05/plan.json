@@ -1,0 +1,30 @@
+{
+  "batch_id": "A2-20261230-05",
+  "base": "fdb727e274304a5152019a7d0ac3e01078840650",
+  "group": "A2",
+  "scope": "前回候補URLを再取得し埋蔵文化財・包蔵地の前後や表を確認。公式ドメインで代替資料を各1式上位5件、関連性上位2資料まで本文確認。同一資料は再取得の補完に使用。検索断片のみの採録不可。取得不能・未確定は留保。",
+  "references": {
+    "01642": "https://www.town.hiroo.lg.jp/gyousei/torikumi/saiene-tyouwa_jyourei/",
+    "01645": "https://www.toyokoro.jp/page/1222.html",
+    "01647": "https://www.town.ashoro.hokkaido.jp/kyoiku-iinkai/bunka-sports/8-6/8-6-4.html",
+    "01648": "https://www.rikubetsu.jp/kyoiku/syakaikyouiku/",
+    "01662": "https://edu.town.akkeshi.hokkaido.jp/kaiji/kyodo/",
+    "01667": "https://www.vill.tsurui.lg.jp/material/files/group/2/dai3kitsuruimurakyouikutaikou.pdf#page=11",
+    "01692": "https://www.nakashibetsu.jp/kyoudokan_web/l09_0401.htm",
+    "02303": "https://www.town.imabetsu.lg.jp/gyousei/kouji/files/koji67_dantisokkoseibi.pdf#page=3",
+    "02304": "https://www.vill.yomogita.lg.jp/sonsei/gikai/files/giji_yosan1_20220308.pdf#page=15",
+    "02343": "https://www.nishimeya.jp/bunka_sports/1179.html"
+  },
+  "queries": {
+    "01642": "site:www.town.hiroo.lg.jp \"広尾町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "01645": "site:www.toyokoro.jp \"豊頃町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "01647": "site:www.town.ashoro.hokkaido.jp \"足寄町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "01648": "site:www.rikubetsu.jp \"陸別町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "01662": "site:edu.town.akkeshi.hokkaido.jp \"厚岸町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "01667": "site:www.vill.tsurui.lg.jp \"鶴居村\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "01692": "site:www.nakashibetsu.jp \"中標津町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "02303": "site:www.town.imabetsu.lg.jp \"今別町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "02304": "site:www.vill.yomogita.lg.jp \"蓬田村\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "02343": "site:www.nishimeya.jp \"西目屋村\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)"
+  }
+}

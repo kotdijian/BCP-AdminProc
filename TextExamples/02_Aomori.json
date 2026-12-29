@@ -411,7 +411,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.imabetsu.lg.jp/introduction/kiseki/shouwa.html",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },
@@ -426,7 +426,7 @@
       "source_catalog": {
         "collected_url": "https://www.vill.yomogita.lg.jp/sonsei/yakuba/shisetsu.html",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },
@@ -544,7 +544,7 @@
       "source_catalog": {
         "collected_url": "https://www.nishimeya.jp/sonseijoho/nishimeyamuranogaiyo/3/1/238.html",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },

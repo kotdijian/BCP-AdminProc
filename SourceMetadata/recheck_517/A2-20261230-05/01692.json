@@ -1,0 +1,72 @@
+{
+  "uid": "01692",
+  "time": "2026-12-30T01:29:21+09:00",
+  "query": "site:www.nakashibetsu.jp \"中標津町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "ok",
+  "count": 3,
+  "hits": [
+    {
+      "title": "第5章　文化財を掘り起こし、価値を広める",
+      "rank": 1,
+      "url": "https://www.nakashibetsu.jp/file/contents/4851/43347/nakashibetsutyou-bunkazai.tiikikeikaku.pdf#page=94",
+      "reason": "本文確認範囲で採録見送り。運動公園での発見経緯と研究発掘"
+    },
+    {
+      "title": "検索見出し文字化け",
+      "rank": 2,
+      "url": "https://www.nakashibetsu.jp/file/contents/4913/47494/R070311zentai.pdf#page=34",
+      "reason": "本文確認範囲で採録見送り。運動公園での発見経緯と研究発掘"
+    },
+    {
+      "title": "　ＵＲＬ　http://www.nakash",
+      "rank": 3,
+      "url": "https://www.nakashibetsu.jp/file/contents/683/1501/nk23_08.pdf#page=10",
+      "reason": "検索表示から案内候補を特定できず"
+    }
+  ],
+  "views": [
+    {
+      "rank": 1,
+      "time": "2026-12-30T01:29:21+09:00",
+      "method": "web.open 検索結果参照",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    },
+    {
+      "rank": 2,
+      "time": "2026-12-30T01:29:21+09:00",
+      "method": "web.open 検索結果参照",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "prior": {
+    "url": "https://www.nakashibetsu.jp/kyoudokan_web/l09_0401.htm",
+    "time": "2026-12-30T01:29:20+09:00",
+    "method": "curl + HTMLParser",
+    "ocr_pages": [],
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.nakashibetsu.jp/kyoudokan_web/l09_0401.htm",
+    "sha256": "0c8bd50d8abd3e9c16e5b24d3f38351f98126eaff18fde4782dfb580515dd814",
+    "content_type": "text/html",
+    "curl_code": 0,
+    "pages": 1,
+    "matches": 1,
+    "match_pages": [
+      1
+    ]
+  },
+  "decision": {
+    "note": "元資料の該当箇所・前後を抽出。代替検索3件。運動公園での発見経緯と研究発掘"
+  }
+}
