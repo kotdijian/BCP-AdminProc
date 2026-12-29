@@ -1,0 +1,44 @@
+{
+  "uid": "03482",
+  "time": "2026-12-29T23:31:15+09:00",
+  "query": "site:www.town.yamada.iwate.jp 山田町 \"埋蔵文化財\" (開発 OR 工事 OR 照会 OR 事前協議 OR 要綱)",
+  "service": "web.run system2_search_query",
+  "status": "ok",
+  "count": 5,
+  "hits": [
+    {
+      "title": "平成１９年　２月２０日",
+      "rank": 1,
+      "url": "https://www.town.yamada.iwate.jp/fs/1/0/4/7/6/0/_/kaigiroku3003.pdf#page=107",
+      "reason": "検索結果群の判断：収蔵庫建設・事業工程"
+    },
+    {
+      "title": "【復興交付金事業計画の個別事業の実績に関する評価様式】",
+      "rank": 2,
+      "url": "https://www.town.yamada.iwate.jp/fs/1/1/2/1/0/4/_/03_kobetuzigyou02.pdf#page=9",
+      "reason": "検索結果群の判断：収蔵庫建設・事業工程"
+    },
+    {
+      "title": "平成１９年第１回山田町議会定例会会議録（第１日）",
+      "rank": 3,
+      "url": "https://www.town.yamada.iwate.jp/fs/1/0/4/7/8/5/_/kaigiroku_teirei_0103.pdf#page=36",
+      "reason": "検索結果群の判断：収蔵庫建設・事業工程"
+    },
+    {
+      "title": "平成１９年第１回山田町議会定例会会議録（第１日）",
+      "rank": 4,
+      "url": "https://www.town.yamada.iwate.jp/fs/1/0/4/7/7/9/_/kaigiroku_rinji_0303.pdf#page=12",
+      "reason": "検索結果群の判断：収蔵庫建設・事業工程"
+    },
+    {
+      "title": "【復興交付金事業計画の個別事業の実績に関する評価様式】",
+      "rank": 5,
+      "url": "https://www.town.yamada.iwate.jp/fs/1/1/2/1/0/4/_/03_kobetuzigyou02.pdf#page=8",
+      "reason": "検索結果群の判断：収蔵庫建設・事業工程"
+    }
+  ],
+  "views": [],
+  "decision": {
+    "note": "検索結果の確認範囲で採録なし。収蔵庫建設・事業工程"
+  }
+}

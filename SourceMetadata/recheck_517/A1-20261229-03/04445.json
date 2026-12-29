@@ -1,0 +1,70 @@
+{
+  "uid": "04445",
+  "time": "2026-12-29T23:31:15+09:00",
+  "query": "site:www.town.kami.miyagi.jp 加美町 \"埋蔵文化財\" (開発 OR 工事 OR 照会 OR 事前協議 OR 要綱)",
+  "service": "web.run system2_search_query",
+  "status": "ok",
+  "count": 5,
+  "hits": [
+    {
+      "title": "埋蔵文化財と工事／加美町",
+      "rank": 1,
+      "url": "https://www.town.kami.miyagi.jp/soshikikarasagasu/shogaigakushuka/rekishi_bunkazai/878.html",
+      "reason": "遺跡内・近隣の掘削や盛土を伴う工事。該否確認用に宮城県遺跡地図へのリンクも掲載。"
+    },
+    {
+      "title": "第三次加美町生涯学習計画",
+      "rank": 2,
+      "url": "https://www.town.kami.miyagi.jp/material/files/group/32/plan3.pdf#page=18",
+      "reason": "検索結果群の判断：広報等にも類似案内。公式案内を優先"
+    },
+    {
+      "title": "加美町",
+      "rank": 3,
+      "url": "https://www.town.kami.miyagi.jp/material/files/group/1/kouhoukamimatiR0603.pdf#page=11",
+      "reason": "検索結果群の判断：広報等にも類似案内。公式案内を優先"
+    },
+    {
+      "title": "町のお知らせ　今月のお知らせ",
+      "rank": 4,
+      "url": "https://www.town.kami.miyagi.jp/material/files/group/1/koho-kamimatiR0509.pdf#page=8",
+      "reason": "検索結果群の判断：広報等にも類似案内。公式案内を優先"
+    },
+    {
+      "title": "加美町では、税負担の公平性を確保するため、",
+      "rank": 5,
+      "url": "https://www.town.kami.miyagi.jp/material/files/group/2/20200401-182644.pdf#page=21",
+      "reason": "検索結果群の判断：広報等にも類似案内。公式案内を優先"
+    }
+  ],
+  "views": [
+    {
+      "rank": 1,
+      "time": "2026-12-29T23:31:46+09:00",
+      "method": "web.open 検索結果参照",
+      "status": "ok",
+      "content_type": "text/html",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    },
+    {
+      "rank": 3,
+      "time": "2026-12-29T23:31:46+09:00",
+      "method": "web.open 検索結果参照",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "decision": {
+    "rank": 1,
+    "title": "埋蔵文化財と工事",
+    "quote": "遺跡の範囲内やその近くの土地において土木工事を行う場合は、事前に文化財保護法による手続きが必要となります。住宅建設、土地造成、太陽光発電パネル建設、樹木伐採に伴う搬出道の作成など、土地の掘削および盛土を伴う工事が該当します。まずは、文化財係までお問い合わせください。",
+    "note": "遺跡内・近隣の掘削や盛土を伴う工事。該否確認用に宮城県遺跡地図へのリンクも掲載。"
+  }
+}

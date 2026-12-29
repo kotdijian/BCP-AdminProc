@@ -1,0 +1,26 @@
+{
+  "uid": "03302",
+  "time": "2026-12-29T23:31:15+09:00",
+  "query": "site:www.town.kuzumaki.lg.jp 葛巻町 \"埋蔵文化財\" (開発 OR 工事 OR 照会 OR 事前協議 OR 要綱)",
+  "service": "web.run system2_search_query",
+  "status": "ok",
+  "count": 2,
+  "hits": [
+    {
+      "title": "（開会時刻　午前10時00分）",
+      "rank": 1,
+      "url": "https://www.town.kuzumaki.lg.jp/docs/2015112600138/file_contents/h220804-rinji.pdf#page=5",
+      "reason": "検索結果群の判断：個別調査予定・機関連携"
+    },
+    {
+      "title": "（開会時刻　午前10時00分）",
+      "rank": 2,
+      "url": "https://www.town.kuzumaki.lg.jp/docs/2020032600014/file_contents/r2-0309.pdf#page=39",
+      "reason": "検索結果群の判断：個別調査予定・機関連携"
+    }
+  ],
+  "views": [],
+  "decision": {
+    "note": "検索結果の確認範囲で採録なし。個別調査予定・機関連携"
+  }
+}

@@ -186,13 +186,37 @@
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.city.shinjo.yamagata.jp/k001/020/010/030/120/99EG2025ShiteikanriShiryo/12HozonKatsuyoKeikaku.pdf#page=57",
-        "additional_check_url": null,
-        "source_status": "PDF自動抽出・該当抜粋なし"
+        "additional_check_url": "https://www.city.shinjo.yamagata.jp/s012/190/020/10.shinjo_rekimachikeikakuR6_6.pdf#page=175",
+        "source_status": "再検索・原文収録（対象限定）"
       },
       "paragraphs": [
         {
+          "kind": "source_title",
+          "text": "新庄市歴史的風致維持向上計画（7）埋蔵文化財の取り扱いに関する具体的な計画",
+          "links": [
+            {
+              "text": "新庄市歴史的風致維持向上計画（7）埋蔵文化財の取り扱いに関する具体的な計画",
+              "url": "https://www.city.shinjo.yamagata.jp/s012/190/020/10.shinjo_rekimachikeikakuR6_6.pdf#page=175"
+            }
+          ]
+        },
+        {
+          "kind": "source_type",
+          "text": "PDF"
+        },
+        {
+          "kind": "excerpt",
+          "text": "重点区域内の周知の埋蔵文化財包蔵地は、本市にとって貴重な遺跡として文化財保護法に基づく保護措置が求められる。周知の埋蔵文化財包蔵地において開発行為などを行う場合は、必要な届出や事前の協議を徹底し、その保護を図る。",
+          "links": [
+            {
+              "text": "PDF",
+              "url": "https://www.city.shinjo.yamagata.jp/s012/190/020/10.shinjo_rekimachikeikakuR6_6.pdf#page=175"
+            }
+          ]
+        },
+        {
           "kind": "note",
-          "text": "PDFの抽出テキストから該否照会に関する記載を特定できなかった。図表・画像を含めた記載の有無は未確定。"
+          "text": "重点区域内の保護方針。市内全域の照会案内と区別。"
         }
       ]
     },
@@ -250,13 +274,37 @@
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.city.murayama.lg.jp/kurashi/gakko/kyoikuiinkai/kyouikuiinnkaigi.files/R7houkokusyo.pdf#page=61",
-        "additional_check_url": null,
-        "source_status": "PDF自動抽出・該当抜粋なし"
+        "additional_check_url": "https://www.city.murayama.lg.jp/kurashi/gakko/kyoikuiinkai/kyouikuiinnkaigi.files/8murayamakyouiku.pdf#page=32",
+        "source_status": "再検索・原文収録（対象限定）"
       },
       "paragraphs": [
         {
+          "kind": "source_title",
+          "text": "村山市の教育（4）埋蔵文化財調査事業",
+          "links": [
+            {
+              "text": "村山市の教育（4）埋蔵文化財調査事業",
+              "url": "https://www.city.murayama.lg.jp/kurashi/gakko/kyoikuiinkai/kyouikuiinnkaigi.files/8murayamakyouiku.pdf#page=32"
+            }
+          ]
+        },
+        {
+          "kind": "source_type",
+          "text": "PDF"
+        },
+        {
+          "kind": "excerpt",
+          "text": "埋蔵文化財包蔵地内で土木工事を行う場合、文化財保護法第９３条第１項の規定により工事着工予定時期の60日前までに届出が必要です。届出があった場合は、分布・試掘調査を行い、遺跡に及ぼす影響を鑑み発掘調査や慎重工事などその後の取扱いを判断し、事業主に通知します。",
+          "links": [
+            {
+              "text": "PDF",
+              "url": "https://www.city.murayama.lg.jp/kurashi/gakko/kyoikuiinkai/kyouikuiinnkaigi.files/8murayamakyouiku.pdf#page=32"
+            }
+          ]
+        },
+        {
           "kind": "note",
-          "text": "PDFの抽出テキストから該否照会に関する記載を特定できなかった。図表・画像を含めた記載の有無は未確定。"
+          "text": "包蔵地内での届出とその後の取扱い。該否照会の要請とは区別。"
         }
       ]
     },

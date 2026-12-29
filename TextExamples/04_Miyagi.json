@@ -966,13 +966,37 @@
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.town.kami.miyagi.jp/material/files/group/42/r07-k-04-0918.pdf#page=44",
-        "additional_check_url": null,
-        "source_status": "PDF自動抽出・該当抜粋なし"
+        "additional_check_url": "https://www.town.kami.miyagi.jp/soshikikarasagasu/shogaigakushuka/rekishi_bunkazai/878.html",
+        "source_status": "再検索・原文収録（対象限定）"
       },
       "paragraphs": [
         {
+          "kind": "source_title",
+          "text": "埋蔵文化財と工事",
+          "links": [
+            {
+              "text": "埋蔵文化財と工事",
+              "url": "https://www.town.kami.miyagi.jp/soshikikarasagasu/shogaigakushuka/rekishi_bunkazai/878.html"
+            }
+          ]
+        },
+        {
+          "kind": "source_type",
+          "text": "ウェブ資料"
+        },
+        {
+          "kind": "excerpt",
+          "text": "遺跡の範囲内やその近くの土地において土木工事を行う場合は、事前に文化財保護法による手続きが必要となります。住宅建設、土地造成、太陽光発電パネル建設、樹木伐採に伴う搬出道の作成など、土地の掘削および盛土を伴う工事が該当します。まずは、文化財係までお問い合わせください。",
+          "links": [
+            {
+              "text": "ウェブ資料",
+              "url": "https://www.town.kami.miyagi.jp/soshikikarasagasu/shogaigakushuka/rekishi_bunkazai/878.html"
+            }
+          ]
+        },
+        {
           "kind": "note",
-          "text": "PDFの抽出テキストから該否照会に関する記載を特定できなかった。図表・画像を含めた記載の有無は未確定。"
+          "text": "遺跡内・近隣の掘削や盛土を伴う工事。該否確認用に宮城県遺跡地図へのリンクも掲載。"
         }
       ]
     },

@@ -1,0 +1,26 @@
+{
+  "uid": "05349",
+  "time": "2026-12-29T23:31:15+09:00",
+  "query": "site:www.town.happo.lg.jp 八峰町 \"埋蔵文化財\" (開発 OR 工事 OR 照会 OR 事前協議 OR 要綱)",
+  "service": "web.run system2_search_query",
+  "status": "ok",
+  "count": 2,
+  "hits": [
+    {
+      "title": "令和５・６年度　物品製造等業者登録名簿（役務）",
+      "rank": 1,
+      "url": "https://www.town.happo.lg.jp/uploads/public/archive_0000002224_00/R5%E3%83%BB6%E5%B9%B4%E5%BA%A6%E3%80%80%E5%BD%B9%E5%8B%99.pdf#page=6",
+      "reason": "検索結果群の判断：発掘工程・担当情報"
+    },
+    {
+      "title": "物品製造等業者登録名簿（役務）",
+      "rank": 2,
+      "url": "https://www.town.happo.lg.jp/uploads/public/archive_0000000707_00/004_ekimu_r3r4.pdf#page=5",
+      "reason": "検索結果群の判断：発掘工程・担当情報"
+    }
+  ],
+  "views": [],
+  "decision": {
+    "note": "検索結果の確認範囲で採録なし。発掘工程・担当情報"
+  }
+}

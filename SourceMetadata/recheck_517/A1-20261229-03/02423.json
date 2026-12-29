@@ -1,0 +1,26 @@
+{
+  "uid": "02423",
+  "time": "2026-12-29T23:31:15+09:00",
+  "query": "site:www.town.ooma.lg.jp 大間町 \"埋蔵文化財\" (開発 OR 工事 OR 照会 OR 事前協議 OR 要綱)",
+  "service": "web.run system2_search_query",
+  "status": "ok",
+  "count": 2,
+  "hits": [
+    {
+      "title": "371-390大間町史第10章cs6.indd",
+      "rank": 1,
+      "url": "https://www.town.ooma.lg.jp/introduction/files/r4_10_10_.pdf#page=4",
+      "reason": "検索結果群の判断：発掘と文化財の紹介"
+    },
+    {
+      "title": "上できわめて重要な役割を果たしている。こうした中で大間町では、町民の健康づくり",
+      "rank": 2,
+      "url": "https://www.town.ooma.lg.jp/introduction/files/h9_08.pdf#page=92",
+      "reason": "検索結果群の判断：発掘と文化財の紹介"
+    }
+  ],
+  "views": [],
+  "decision": {
+    "note": "検索結果の確認範囲で採録なし。発掘と文化財の紹介"
+  }
+}

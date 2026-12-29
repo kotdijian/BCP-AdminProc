@@ -1,0 +1,70 @@
+{
+  "uid": "06208",
+  "time": "2026-12-29T23:31:16+09:00",
+  "query": "site:www.city.murayama.lg.jp 村山市 \"埋蔵文化財\" (開発 OR 工事 OR 照会 OR 事前協議 OR 要綱)",
+  "service": "web.run system2_search_query",
+  "status": "ok",
+  "count": 5,
+  "hits": [
+    {
+      "title": "'250501_議会だより_No125.indd",
+      "rank": 1,
+      "url": "https://www.city.murayama.lg.jp/shisei/gikai/gikaidayori.files/125.pdf#page=3",
+      "reason": "検索結果群の判断：他年度の記述・個別案件。事業説明を優先"
+    },
+    {
+      "title": "（4）埋蔵文化財調査事業",
+      "rank": 2,
+      "url": "https://www.city.murayama.lg.jp/kurashi/gakko/kyoikuiinkai/kyouikuiinnkaigi.files/8murayamakyouiku.pdf#page=32",
+      "reason": "包蔵地内での届出とその後の取扱い。該否照会の要請とは区別。"
+    },
+    {
+      "title": "令和６年度村山市の教育村山市教育支援センター　ひまわり令和５年度に移転拡充（村山市楯岡十日町）",
+      "rank": 3,
+      "url": "https://www.city.murayama.lg.jp/kurashi/gakko/kyoikuiinkai/kyouikuiinnkaigi.files/R6murayama_Kyouiku.pdf#page=34",
+      "reason": "検索結果群の判断：他年度の記述・個別案件。事業説明を優先"
+    },
+    {
+      "title": "平成２３年度入札結果一覧",
+      "rank": 4,
+      "url": "https://www.city.murayama.lg.jp/jigyosha/nyuusatsu/nyusatu-kekka.files/nyuusatu-kekkaH23.pdf#page=2",
+      "reason": "検索結果群の判断：他年度の記述・個別案件。事業説明を優先"
+    },
+    {
+      "title": "<4D6963726F736F667420506F776572506F696E74202D20905693B982CC897782DE82E782E282DC8AEE967B8C7689E6816988C4816A5F8179967B95D2817A3234303332382D325F8F4390B32E70707478>",
+      "rank": 5,
+      "url": "https://www.city.murayama.lg.jp/shisei/keikaku_seisaku/sinmitinoekiseibizig/machi0120240328.files/kihonnkeikakuhonnpenn.pdf#page=21",
+      "reason": "検索結果群の判断：他年度の記述・個別案件。事業説明を優先"
+    }
+  ],
+  "views": [
+    {
+      "rank": 2,
+      "time": "2026-12-29T23:31:46+09:00",
+      "method": "web.open 検索結果参照",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    },
+    {
+      "rank": 5,
+      "time": "2026-12-29T23:31:46+09:00",
+      "method": "web.open 検索結果参照",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "decision": {
+    "rank": 2,
+    "title": "村山市の教育（4）埋蔵文化財調査事業",
+    "quote": "埋蔵文化財包蔵地内で土木工事を行う場合、文化財保護法第９３条第１項の規定により工事着工予定時期の60日前までに届出が必要です。届出があった場合は、分布・試掘調査を行い、遺跡に及ぼす影響を鑑み発掘調査や慎重工事などその後の取扱いを判断し、事業主に通知します。",
+    "note": "包蔵地内での届出とその後の取扱い。該否照会の要請とは区別。"
+  }
+}

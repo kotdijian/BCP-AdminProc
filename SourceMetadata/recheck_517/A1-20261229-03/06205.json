@@ -1,0 +1,70 @@
+{
+  "uid": "06205",
+  "time": "2026-12-29T23:31:15+09:00",
+  "query": "site:www.city.shinjo.yamagata.jp 新庄市 \"埋蔵文化財\" (開発 OR 工事 OR 照会 OR 事前協議 OR 要綱)",
+  "service": "web.run system2_search_query",
+  "status": "ok",
+  "count": 5,
+  "hits": [
+    {
+      "title": "（2）R6.9.9　決算特別委員会",
+      "rank": 1,
+      "url": "https://www.city.shinjo.yamagata.jp/s015/030/010/r06_09kessantokubetu.pdf#page=35",
+      "reason": "検索結果群の判断：個別事業や計画の関連記載。重点区域の方針を採録"
+    },
+    {
+      "title": "# 新庄市立 新中部保育所の（仮称）建設予定をお知らせします",
+      "rank": 2,
+      "url": "https://www.city.shinjo.yamagata.jp/100/010/2024/2024koho10.pdf#page=13",
+      "reason": "検索結果群の判断：個別事業や計画の関連記載。重点区域の方針を採録"
+    },
+    {
+      "title": "新庄市歴史的風致維持向上計画",
+      "rank": 3,
+      "url": "https://www.city.shinjo.yamagata.jp/s012/190/020/10.shinjo_rekimachikeikakuR6_6.pdf#page=175",
+      "reason": "重点区域内の保護方針。市内全域の照会案内と区別。"
+    },
+    {
+      "title": "新庄市歴史的風致維持向上計画",
+      "rank": 4,
+      "url": "https://www.city.shinjo.yamagata.jp/s012/190/020/05.5syou.pdf#page=5",
+      "reason": "検索結果群の判断：個別事業や計画の関連記載。重点区域の方針を採録"
+    },
+    {
+      "title": "Microsoft Word -",
+      "rank": 5,
+      "url": "https://www.city.shinjo.yamagata.jp/s012/010/mogamipark.pdf#page=14",
+      "reason": "検索結果群の判断：個別事業や計画の関連記載。重点区域の方針を採録"
+    }
+  ],
+  "views": [
+    {
+      "rank": 3,
+      "time": "2026-12-29T23:31:46+09:00",
+      "method": "web.open 検索結果参照",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    },
+    {
+      "rank": 5,
+      "time": "2026-12-29T23:31:46+09:00",
+      "method": "web.open 検索結果参照",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "decision": {
+    "rank": 3,
+    "title": "新庄市歴史的風致維持向上計画（7）埋蔵文化財の取り扱いに関する具体的な計画",
+    "quote": "重点区域内の周知の埋蔵文化財包蔵地は、本市にとって貴重な遺跡として文化財保護法に基づく保護措置が求められる。周知の埋蔵文化財包蔵地において開発行為などを行う場合は、必要な届出や事前の協議を徹底し、その保護を図る。",
+    "note": "重点区域内の保護方針。市内全域の照会案内と区別。"
+  }
+}

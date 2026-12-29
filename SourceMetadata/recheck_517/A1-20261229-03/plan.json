@@ -1,0 +1,20 @@
+{
+  "batch_id": "A1-20261229-03",
+  "base": "3471578359b395e418d393064a84ec61ed695761",
+  "search_base": "af76f5b6c5d6fda444c110961679952299c0d6b2",
+  "group": "A1",
+  "scope": "公式ドメインの案内・開発手続・例規を横断。旧PDF除外。各1式、上位5件以内、関連する新規候補の本文を各2件まで確認。検索結果だけで採録しない。",
+  "queries": {
+    "02423": "site:www.town.ooma.lg.jp 大間町 \"埋蔵文化財\" (開発 OR 工事 OR 照会 OR 事前協議 OR 要綱)",
+    "02441": "site:www.town.sannohe.aomori.jp 三戸町 \"埋蔵文化財\" (開発 OR 工事 OR 照会 OR 事前協議 OR 要綱)",
+    "03302": "site:www.town.kuzumaki.lg.jp 葛巻町 \"埋蔵文化財\" (開発 OR 工事 OR 照会 OR 事前協議 OR 要綱)",
+    "03482": "site:www.town.yamada.iwate.jp 山田町 \"埋蔵文化財\" (開発 OR 工事 OR 照会 OR 事前協議 OR 要綱)",
+    "03506": "site:www.vill.kunohe.iwate.jp 九戸村 \"埋蔵文化財\" (開発 OR 工事 OR 照会 OR 事前協議 OR 要綱)",
+    "04445": "site:www.town.kami.miyagi.jp 加美町 \"埋蔵文化財\" (開発 OR 工事 OR 照会 OR 事前協議 OR 要綱)",
+    "05349": "site:www.town.happo.lg.jp 八峰町 \"埋蔵文化財\" (開発 OR 工事 OR 照会 OR 事前協議 OR 要綱)",
+    "05368": "site:www.vill.ogata.akita.jp 大潟村 \"埋蔵文化財\" (開発 OR 工事 OR 照会 OR 事前協議 OR 要綱)",
+    "06205": "site:www.city.shinjo.yamagata.jp 新庄市 \"埋蔵文化財\" (開発 OR 工事 OR 照会 OR 事前協議 OR 要綱)",
+    "06208": "site:www.city.murayama.lg.jp 村山市 \"埋蔵文化財\" (開発 OR 工事 OR 照会 OR 事前協議 OR 要綱)"
+  },
+  "search_scope": "全82件を同じ入力版・検索条件で一括検索し、UID昇順で反映。"
+}

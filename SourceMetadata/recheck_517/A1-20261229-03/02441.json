@@ -1,0 +1,56 @@
+{
+  "uid": "02441",
+  "time": "2026-12-29T23:31:15+09:00",
+  "query": "site:www.town.sannohe.aomori.jp 三戸町 \"埋蔵文化財\" (開発 OR 工事 OR 照会 OR 事前協議 OR 要綱)",
+  "service": "web.run system2_search_query",
+  "status": "ok",
+  "count": 5,
+  "hits": [
+    {
+      "title": "表3　三戸城跡の指定地外における開発行為取扱い方針",
+      "rank": 1,
+      "url": "https://www.town.sannohe.aomori.jp/material/files/group/12/shisekisannohejouatohozonkatuyoukeikakusho4-11shou_furoku.pdf#page=42",
+      "reason": "検索結果群の判断：史跡周辺の区域区分・個別事業地の説明"
+    },
+    {
+      "title": "（仮称）三戸町まちなか第１団地整備事業",
+      "rank": 2,
+      "url": "https://www.town.sannohe.aomori.jp/material/files/group/10/matinaka_youkyu_an.pdf#page=11",
+      "reason": "検索結果群の判断：史跡周辺の区域区分・個別事業地の説明"
+    },
+    {
+      "title": "史跡指定地で城跡の外郭構造を形成する土地となっている。当地区の大半が急",
+      "rank": 3,
+      "url": "https://www.town.sannohe.aomori.jp/material/files/group/12/shisekisannohejouatohozonkatuyoukeikakusho4-11shou_furoku.pdf#page=38",
+      "reason": "検索結果群の判断：史跡周辺の区域区分・個別事業地の説明"
+    },
+    {
+      "title": "意見書案",
+      "rank": 4,
+      "url": "https://www.town.sannohe.aomori.jp/material/files/group/13/505kaiteireikaikaigiroku.pdf#page=90",
+      "reason": "検索結果群の判断：史跡周辺の区域区分・個別事業地の説明"
+    },
+    {
+      "title": "（仮称）三戸町まちなか第１団地整備事業",
+      "rank": 5,
+      "url": "https://www.town.sannohe.aomori.jp/material/files/group/10/matinaka_youkyu_an.pdf#page=2",
+      "reason": "検索結果群の判断：史跡周辺の区域区分・個別事業地の説明"
+    }
+  ],
+  "views": [
+    {
+      "rank": 5,
+      "time": "2026-12-29T23:31:46+09:00",
+      "method": "web.open 検索結果参照",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "decision": {
+    "note": "本文・検索結果の確認範囲で採録なし。史跡周辺の区域区分・個別事業地の説明"
+  }
+}

@@ -1630,6 +1630,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 04445,04445-S0004,article93_evidence,,県公式資料・他の特例要照合,2026-12-29,reclassified_municipality,284,0,,unknown,
 04445,04445-S0005,department_evidence,,公式資料・機械抽出暫定,2026-12-29,reclassified_municipality,284,0,,unknown,
 04445,04445-S0001,municipality_pdf_recheck,令和６年度加美町議会決算審査特別委員会会議録第４号,PDF自動抽出・該当抜粋なし,2026-12-29,,,1,初回は原文未抽出。PDF全89頁からテキストを抽出。抽出テキストから収録対象の記載を特定できず。,automatic,2026-12-29
+04445,04445-S0005,additional_check,埋蔵文化財と工事,再検索・原文収録（対象限定）,2026-12-29,,,1,A1-20261229-03 遺跡内・近隣の掘削や盛土を伴う工事。該否確認用に宮城県遺跡地図へのリンクも掲載。,automatic,2026-12-29
 04501,04501-S0001,primary,涌谷町／生涯学習課,照会文未確認,2026-12-28,additional_39,285,0,,unknown,
 04501,04501-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,285,0,,unknown,
 04501,04501-S0002,prefecture_reference,,,,additional_39,285,0,,unknown,
@@ -1822,6 +1823,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 06205,06205-S0003,prefecture_reference_2,,,,additional_39,318,0,,unknown,
 06205,06205-S0004,article93_evidence,,未確認,2026-12-29,reclassified_municipality,318,0,,unknown,
 06205,06205-S0001,municipality_pdf_recheck,国登録有形文化財（建造物）,PDF自動抽出・該当抜粋なし,2026-12-29,,,1,初回は原文未抽出。PDF全58頁からテキストを抽出。抽出テキストから収録対象の記載を特定できず。,automatic,2026-12-29
+06205,06205-S0005,additional_check,新庄市歴史的風致維持向上計画（7）埋蔵文化財の取り扱いに関する具体的な計画,再検索・原文収録（対象限定）,2026-12-29,,,1,A1-20261229-03 重点区域内の保護方針。市内全域の照会案内と区別。,automatic,2026-12-29
 06206,06206-S0001,primary,寒河江市議会第４回定例会　15・12・４　名簿・日程,本文抽出・暫定,2026-12-28,additional_39,319,0,,unknown,
 06206,06206-S0001,collected_in_reclassification,,本文抽出・暫定,,reclassified_municipality,319,0,,unknown,
 06206,06206-S0002,prefecture_reference,,,,additional_39,319,0,,unknown,
@@ -1838,6 +1840,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 06208,06208-S0003,prefecture_reference_2,,,,additional_39,321,0,,unknown,
 06208,06208-S0004,article93_evidence,,未確認,2026-12-29,reclassified_municipality,321,0,,unknown,
 06208,06208-S0001,municipality_pdf_recheck,村山市　関連資料・探索先（資料名要確認）,PDF自動抽出・該当抜粋なし,2026-12-29,,,1,初回は原文未抽出。PDF全65頁からテキストを抽出。抽出テキストから収録対象の記載を特定できず。,automatic,2026-12-29
+06208,06208-S0005,additional_check,村山市の教育（4）埋蔵文化財調査事業,再検索・原文収録（対象限定）,2026-12-29,,,1,A1-20261229-03 包蔵地内での届出とその後の取扱い。該否照会の要請とは区別。,automatic,2026-12-29
 06209,06209-S0001,map_or_map_entry,,,,additional_39,322,0,,unknown,
 06209,06209-S0001,primary,埋蔵文化財の取り扱いと手続きについて／長井市ホームページ,本文抽出・暫定,2026-12-28,additional_39,322,0,,unknown,
 06209,06209-S0001,collected_in_reclassification,,本文抽出・暫定,,reclassified_municipality,322,0,,unknown,
