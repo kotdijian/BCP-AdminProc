@@ -1,0 +1,204 @@
+{
+  "uid": "46304",
+  "query": [
+    "site:tokara.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+    "site:tokara.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+    "鹿児島県 \"十島村\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+    "site:tokara.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+  ],
+  "time": "2026-12-30T02:00:07+09:00",
+  "service": "web.run system2_search_query",
+  "searches": [
+    {
+      "query": "site:tokara.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "time": "2026-12-30T02:00:07+09:00",
+      "count": 1,
+      "status": "ok"
+    },
+    {
+      "query": "site:tokara.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "time": "2026-12-30T02:00:08+09:00",
+      "count": 1,
+      "status": "ok"
+    },
+    {
+      "query": "鹿児島県 \"十島村\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "time": "2026-12-30T02:00:09+09:00",
+      "count": 5,
+      "status": "ok"
+    },
+    {
+      "query": "site:tokara.jp (\"埋蔵文化財\" OR \"包蔵地\")",
+      "time": "2026-12-30T02:00:10+09:00",
+      "count": 3,
+      "status": "ok"
+    }
+  ],
+  "hits": [
+    {
+      "rank": 1,
+      "search": 1,
+      "position": 1,
+      "title": "十島村文書取扱規程",
+      "url": "https://www.tokara.jp/reiki_int/reiki_honbun/q719RG00000037.html",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "文書管理・センター関連"
+    },
+    {
+      "rank": 2,
+      "search": 2,
+      "position": 1,
+      "title": "十島村文書取扱規程",
+      "url": "https://www.tokara.jp/reiki_int/reiki_honbun/q719RG00000037.html",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "重複"
+    },
+    {
+      "rank": 3,
+      "search": 3,
+      "position": 1,
+      "title": "高千穂町の",
+      "url": "https://www.komisen.net/chiikihasshin.htm",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 4,
+      "search": 3,
+      "position": 2,
+      "title": "緩行転車 : 2015年08月",
+      "url": "https://aj31076.doorblog.jp/archives/2015-08.html",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 5,
+      "search": 3,
+      "position": 3,
+      "title": "Teishoin's Digital Photo Log: 雑学 アーカイブ",
+      "url": "https://teishoin.net/blog/cat24/",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 6,
+      "search": 3,
+      "position": 4,
+      "title": "Web情報資源集 NDC=0 総記",
+      "url": "https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=0",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 7,
+      "search": 3,
+      "position": 5,
+      "title": "十島村文書取扱規程",
+      "url": "https://www.tokara.jp/reiki_int/reiki_honbun/q719RG00000037.html",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "重複"
+    },
+    {
+      "rank": 8,
+      "search": 4,
+      "position": 1,
+      "title": "第2 回 十島村議会定例会会議録",
+      "url": "https://www.tokara.jp/wp/wp-content/uploads/2017/11/gikairoku23_02.pdf#page=82",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "文書管理・センター関連"
+    },
+    {
+      "rank": 9,
+      "search": 4,
+      "position": 2,
+      "title": "平成28 年07 月27 日発行（隔月発行）Toshima Villege Public Rel",
+      "url": "https://www.tokara.jp/wp/wp-content/uploads/2017/10/toshima-no222.pdf#page=6",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 10,
+      "search": 4,
+      "position": 3,
+      "title": "十島村文書取扱規程",
+      "url": "https://tokara.jp/reiki_int/reiki_honbun/q719RG00000037.html",
+      "old": false,
+      "domain": true,
+      "score": 16,
+      "reason": "文書管理・センター関連"
+    }
+  ],
+  "views": [
+    {
+      "rank": 10,
+      "time": "2026-12-30T02:00:12+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "text/html",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    },
+    {
+      "rank": 1,
+      "time": "2026-12-30T02:00:12+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "text/html",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    },
+    {
+      "rank": 8,
+      "time": "2026-12-30T02:00:12+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "count": 10,
+  "status": "ok",
+  "links": {
+    "root": {
+      "url": "https://www.tokara.jp/education/kyouiku/?id=003",
+      "time": "2026-12-30T02:00:07+09:00",
+      "method": "curl",
+      "status": "ok",
+      "http": 200,
+      "redirect": "https://www.tokara.jp/education/kyouiku/",
+      "sha256": "4a0cf11ffd7364c4e068f6ccea072307178a11ccb0ffd2428259345c836bbc82",
+      "content_type": "text/html",
+      "ocr_pages": [],
+      "curl_code": 0
+    },
+    "candidates": []
+  },
+  "decision": {
+    "note": "再探索10件（延べ）。文書管理・センター関連。該否案内の原文は未採録。"
+  }
+}

@@ -1,0 +1,225 @@
+{
+  "uid": "45443",
+  "query": [
+    "site:town.gokase.miyazaki.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+    "site:town.gokase.miyazaki.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+    "宮崎県 \"五ヶ瀬町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+    "site:town.gokase.miyazaki.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+  ],
+  "time": "2026-12-30T02:00:07+09:00",
+  "service": "web.run system2_search_query",
+  "searches": [
+    {
+      "query": "site:town.gokase.miyazaki.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "time": "2026-12-30T02:00:07+09:00",
+      "count": 1,
+      "status": "ok"
+    },
+    {
+      "query": "site:town.gokase.miyazaki.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "time": "2026-12-30T02:00:08+09:00",
+      "count": 1,
+      "status": "ok"
+    },
+    {
+      "query": "宮崎県 \"五ヶ瀬町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "time": "2026-12-30T02:00:09+09:00",
+      "count": 3,
+      "status": "ok"
+    },
+    {
+      "query": "site:town.gokase.miyazaki.jp (\"埋蔵文化財\" OR \"包蔵地\")",
+      "time": "2026-12-30T02:00:10+09:00",
+      "count": 5,
+      "status": "ok"
+    }
+  ],
+  "hits": [
+    {
+      "rank": 1,
+      "search": 1,
+      "position": 1,
+      "title": "5列構成の法令・規制一覧表。左から",
+      "url": "https://www.town.gokase.miyazaki.jp/material/files/group/3/keikan.pdf#page=18",
+      "old": true,
+      "domain": true,
+      "score": 5,
+      "reason": "発見事例・届出区分"
+    },
+    {
+      "rank": 2,
+      "search": 2,
+      "position": 1,
+      "title": "# 2－2 景観づくりの基本方針",
+      "url": "https://www.town.gokase.miyazaki.jp/material/files/group/3/keikan.pdf#page=10",
+      "old": true,
+      "domain": true,
+      "score": 0,
+      "reason": "取得履歴あり"
+    },
+    {
+      "rank": 3,
+      "search": 3,
+      "position": 1,
+      "title": "八戸の歩き方ブログ｜青森八戸の乗り物、通信ネタ: 路線バス アーカイブ",
+      "url": "https://8nohe.info/blog/archives/cat2/index.html",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 4,
+      "search": 3,
+      "position": 2,
+      "title": "はてなアンテナ - sokkirokuのアンテナ",
+      "url": "https://a.hatena.ne.jp/sokkiroku/?gid=%27419539%27",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 5,
+      "search": 3,
+      "position": 3,
+      "title": "はてなアンテナ - sokkirokuのアンテナ",
+      "url": "https://a.hatena.ne.jp/sokkiroku/?gid=++++%C6%92%E8%86%A9%E2%80%99+%E2%80%9D+++%E2%82%AC+%E9%90%83%E9%A0%86%E2%80%9D%E6%B8%87+%C6%92%E8%86%A9%E2%80%99+%E2%80%9D++++%C6%92++++%C6%92+%CB%86++%C5%93%E9%90%83%E9%86%87+%E2%99%82+%C6%92+%E2%80%A0%E2%80%A1++%E2%82%AC%E2%99%82+%C6%92%E8%86%A9%E2%80%99+%E2%80%9D+++419715++++%C6%92%E8%86%A9%E2%80%99+%E2%80%9D+++%E2%82%AC+%E9%90%83%E9%A0%86%E2%80%9D%E6%B8%87+%C6%92%E8%86%A9%E2%80%99+%E2%80%9D++++%C6%92++++%C6%92+%CB%86++%C5%93%E9%90%83%E9%86%87+%E2%99%82+%C6%92+%E2%80%A0%E2%80%A1++%E2%82%AC%E2%99%82+%C6%92%E8%86%A9%E2%80%99+%E2%80%9D",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 6,
+      "search": 4,
+      "position": 1,
+      "title": "（1）契約約款第１８条第１項に該当する場合",
+      "url": "https://www.town.gokase.miyazaki.jp/material/files/group/7/sekkeihenko_R3.pdf#page=16",
+      "old": false,
+      "domain": true,
+      "score": 9,
+      "reason": "発見事例・届出区分"
+    },
+    {
+      "rank": 7,
+      "search": 4,
+      "position": 2,
+      "title": "IV　工事を中止すべき場合",
+      "url": "https://www.town.gokase.miyazaki.jp/material/files/group/7/kojiichijityushi_R3.pdf#page=11",
+      "old": false,
+      "domain": true,
+      "score": 9,
+      "reason": "発見事例・届出区分"
+    },
+    {
+      "rank": 8,
+      "search": 4,
+      "position": 3,
+      "title": "（4）工事を一時中止する必要がある場合",
+      "url": "https://www.town.gokase.miyazaki.jp/material/files/group/7/sekkeihenko_R3.pdf#page=22",
+      "old": false,
+      "domain": true,
+      "score": 9,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 9,
+      "search": 4,
+      "position": 4,
+      "title": "参考資料　■施工条件明示における明示項目・明示事項",
+      "url": "https://www.town.gokase.miyazaki.jp/material/files/group/7/sekkeihenko_R3.pdf#page=38",
+      "old": false,
+      "domain": true,
+      "score": 9,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 10,
+      "search": 4,
+      "position": 5,
+      "title": "5列構成の法令・規制一覧表。左から",
+      "url": "https://www.town.gokase.miyazaki.jp/material/files/group/3/keikan.pdf#page=18",
+      "old": true,
+      "domain": true,
+      "score": 5,
+      "reason": "重複"
+    }
+  ],
+  "views": [
+    {
+      "rank": 6,
+      "time": "2026-12-30T02:00:12+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    },
+    {
+      "rank": 7,
+      "time": "2026-12-30T02:00:12+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    },
+    {
+      "rank": 1,
+      "time": "2026-12-30T02:00:12+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "count": 10,
+  "status": "ok",
+  "links": {
+    "root": {
+      "url": "https://www.town.gokase.miyazaki.jp/kakuka/kyouiku/index.html",
+      "time": "2026-12-30T02:00:07+09:00",
+      "method": "curl",
+      "status": "ok",
+      "http": 200,
+      "redirect": "https://www.town.gokase.miyazaki.jp/kakuka/kyouiku/index.html",
+      "sha256": "2e833d7ee26b32c4c9b040f6f17692cbbce80b1df38d5a5943393afee2dd3722",
+      "content_type": "text/html",
+      "ocr_pages": [],
+      "curl_code": 0
+    },
+    "candidates": [
+      {
+        "url": "https://www.town.gokase.miyazaki.jp/kakuka/kyouiku/syakaikyouiku/index.html",
+        "label": "社会教育",
+        "priority": 1,
+        "old": false,
+        "fetch": {
+          "url": "https://www.town.gokase.miyazaki.jp/kakuka/kyouiku/syakaikyouiku/index.html",
+          "time": "2026-12-30T02:00:11+09:00",
+          "method": "curl",
+          "status": "ok",
+          "http": 200,
+          "redirect": "https://www.town.gokase.miyazaki.jp/kakuka/kyouiku/syakaikyouiku/index.html",
+          "sha256": "1b3b59dab3e74da1acfd646a1c5519dd000f2129d21e095efbaa9e4a1ad723b6",
+          "content_type": "text/html",
+          "ocr_pages": [],
+          "curl_code": 0,
+          "matches": 0
+        },
+        "reason": "関連語未検出"
+      }
+    ]
+  },
+  "decision": {
+    "note": "再探索10件（延べ）。発見事例・届出区分。該否案内の原文は未採録。"
+  }
+}

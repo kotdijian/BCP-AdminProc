@@ -1,0 +1,248 @@
+{
+  "uid": "46534",
+  "query": [
+    "site:town.china.lg.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+    "site:town.china.lg.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+    "鹿児島県 \"知名町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+    "site:town.china.lg.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+  ],
+  "time": "2026-12-30T02:00:07+09:00",
+  "service": "web.run system2_search_query",
+  "searches": [
+    {
+      "query": "site:town.china.lg.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "time": "2026-12-30T02:00:07+09:00",
+      "count": 3,
+      "status": "ok"
+    },
+    {
+      "query": "site:town.china.lg.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "time": "2026-12-30T02:00:08+09:00",
+      "count": 3,
+      "status": "ok"
+    },
+    {
+      "query": "鹿児島県 \"知名町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "time": "2026-12-30T02:00:09+09:00",
+      "count": 3,
+      "status": "ok"
+    },
+    {
+      "query": "site:town.china.lg.jp (\"埋蔵文化財\" OR \"包蔵地\")",
+      "time": "2026-12-30T02:00:10+09:00",
+      "count": 5,
+      "status": "ok"
+    }
+  ],
+  "hits": [
+    {
+      "rank": 1,
+      "search": 1,
+      "position": 1,
+      "title": "令和３年 第２回知名町議会定例会",
+      "url": "https://www.town.china.lg.jp/gikai/kurasu/chosejoho/gikai/documents/gizirokur3-2.pdf#page=52",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "調査補助金・予算"
+    },
+    {
+      "rank": 2,
+      "search": 1,
+      "position": 2,
+      "title": "令和３年 第３回知名町議会定例会",
+      "url": "https://www.town.china.lg.jp/material/files/group/21/r3-3giziroku.pdf#page=183",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "調査補助金・予算"
+    },
+    {
+      "rank": 3,
+      "search": 1,
+      "position": 3,
+      "title": "<95BD90AC3331944E9378926D96BC92AC88EA94CA89EF8C7693968F89975C8E5A8F91816988F38DFC9770816A95C582A082E82E786477>",
+      "url": "https://www.town.china.lg.jp/material/files/group/2/reiwagannenndo_tousyoyosannsyo.pdf#page=32",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "調査補助金・予算"
+    },
+    {
+      "rank": 4,
+      "search": 2,
+      "position": 1,
+      "title": "Microsoft Word - 01 一般質問（R3年3月) ×80部 .doc",
+      "url": "https://www.town.china.lg.jp/material/files/group/21/situmon_r3_3.pdf#page=22",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 5,
+      "search": 2,
+      "position": 2,
+      "title": "令和３年 第１回知名町議会定例会",
+      "url": "https://www.town.china.lg.jp/material/files/group/21/r3-1gijiroku.pdf#page=171",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 6,
+      "search": 2,
+      "position": 3,
+      "title": "令和２年 第４回知名町議会定例会",
+      "url": "https://www.town.china.lg.jp/gikai/kurasu/chosejoho/gikai/documents/gijiroku_r2_12.pdf#page=78",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 7,
+      "search": 3,
+      "position": 1,
+      "title": "令和５年 第４回知名町議会定例会",
+      "url": "https://www.town.china.lg.jp/gikai/kurasu/chosejoho/gikai/documents/giziroku5-4.pdf#page=107",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 8,
+      "search": 3,
+      "position": 2,
+      "title": "第42回日本霊長類学会大会・第80回日本人類学会大会・第88回日本生理人類学会大会 連合大会 講演要旨集",
+      "url": "https://www.kuba.co.jp/psj-asn-jspa-2026/pdf/abstracts_v2_20260902.html",
+      "old": false,
+      "domain": false,
+      "score": 1,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 9,
+      "search": 3,
+      "position": 3,
+      "title": "Web情報資源集 NDC=0 総記",
+      "url": "https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=0",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 10,
+      "search": 4,
+      "position": 1,
+      "title": "令和6・7年度 役務入札参加資格業者受付簿（県外）",
+      "url": "https://www.town.china.lg.jp/kensetsu/kurasu/sangyo/nyusatsu-keyaku/documents/meiboekimu0220.pdf#page=3",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 11,
+      "search": 4,
+      "position": 2,
+      "title": "パートタイム会計年度任用職員　募集要項",
+      "url": "https://www.town.china.lg.jp/soumu/documents/syougaigakusyuuuka2.pdf#page=4",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 12,
+      "search": 4,
+      "position": 3,
+      "title": "令和３年 第４回知名町議会定例会",
+      "url": "https://www.town.china.lg.jp/material/files/group/21/dai4kaiteireikai.pdf#page=175",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 13,
+      "search": 4,
+      "position": 4,
+      "title": "令和７年度 予算審査特別委員会",
+      "url": "https://www.town.china.lg.jp/gikai/kurasu/chosejoho/gikai/documents/r7yosan.pdf#page=85",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 14,
+      "search": 4,
+      "position": 5,
+      "title": "国営沖永良部土地改良事業について／鹿児島県知名町",
+      "url": "https://www.town.china.lg.jp/soshiki/1012/29.html",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "表示情報による選定外"
+    }
+  ],
+  "views": [
+    {
+      "rank": 1,
+      "time": "2026-12-30T02:00:12+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    },
+    {
+      "rank": 2,
+      "time": "2026-12-30T02:00:12+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    },
+    {
+      "rank": 3,
+      "time": "2026-12-30T02:00:12+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "count": 14,
+  "status": "ok",
+  "links": {
+    "root": {
+      "url": "https://www.town.china.lg.jp/kosodate-kyoiku/kyoiku-iinkai/1944.html",
+      "time": "2026-12-30T02:00:07+09:00",
+      "method": "curl",
+      "status": "ok",
+      "http": 200,
+      "redirect": "https://www.town.china.lg.jp/kosodate-kyoiku/kyoiku-iinkai/1944.html",
+      "sha256": "b3396b83459d3803af01f1572699f05f34a3fd058f1ac2af333b364668724fbf",
+      "content_type": "text/html",
+      "ocr_pages": [],
+      "curl_code": 0
+    },
+    "candidates": []
+  },
+  "decision": {
+    "note": "再探索14件（延べ）。調査補助金・予算。該否案内の原文は未採録。"
+  }
+}

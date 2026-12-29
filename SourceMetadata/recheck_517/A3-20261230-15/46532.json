@@ -1,0 +1,237 @@
+{
+  "uid": "46532",
+  "query": [
+    "site:town.isen.kagoshima.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+    "site:town.isen.kagoshima.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+    "鹿児島県 \"伊仙町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+    "site:town.isen.kagoshima.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+  ],
+  "time": "2026-12-30T02:00:07+09:00",
+  "service": "web.run system2_search_query",
+  "searches": [
+    {
+      "query": "site:town.isen.kagoshima.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "time": "2026-12-30T02:00:07+09:00",
+      "count": 3,
+      "status": "ok"
+    },
+    {
+      "query": "site:town.isen.kagoshima.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "time": "2026-12-30T02:00:08+09:00",
+      "count": 2,
+      "status": "ok"
+    },
+    {
+      "query": "鹿児島県 \"伊仙町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "time": "2026-12-30T02:00:09+09:00",
+      "count": 3,
+      "status": "ok"
+    },
+    {
+      "query": "site:town.isen.kagoshima.jp (\"埋蔵文化財\" OR \"包蔵地\")",
+      "time": "2026-12-30T02:00:10+09:00",
+      "count": 5,
+      "status": "ok"
+    }
+  ],
+  "hits": [
+    {
+      "rank": 1,
+      "search": 1,
+      "position": 1,
+      "title": "伊仙町／組織案内",
+      "url": "https://www.town.isen.kagoshima.jp/mirai/chosejoho/machinogaiyo/soshikiannai/index.html",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 2,
+      "search": 1,
+      "position": 2,
+      "title": "（前ページからの続き）",
+      "url": "https://www.town.isen.kagoshima.jp/documents/2121/kasor0603.pdf#page=31",
+      "old": false,
+      "domain": true,
+      "score": 9,
+      "reason": "調査方針・個別事業"
+    },
+    {
+      "rank": 3,
+      "search": 1,
+      "position": 3,
+      "title": "費290万2,500円は、各中学校支援員の謝金でございます。10節需用費1,931万1,117円は、各中学校の光熱水費と修繕費でございます。11節役務費164万9,814円は、各学校電話料、各小学校住宅浄化槽定期検査手数料、学校消防設備点検手数料でございます。",
+      "url": "https://www.town.isen.kagoshima.jp/documents/1663/r4t3.pdf#page=175",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 4,
+      "search": 2,
+      "position": 1,
+      "title": "伊仙町／組織案内",
+      "url": "https://www.town.isen.kagoshima.jp/mirai/chosejoho/machinogaiyo/soshikiannai/index.html",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "重複"
+    },
+    {
+      "rank": 5,
+      "search": 2,
+      "position": 2,
+      "title": "伊仙町／組織案内",
+      "url": "https://town.isen.kagoshima.jp/mirai/chosejoho/machinogaiyo/soshikiannai/index.html",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 6,
+      "search": 3,
+      "position": 1,
+      "title": "伊仙町／組織案内",
+      "url": "https://www.town.isen.kagoshima.jp/mirai/chosejoho/machinogaiyo/soshikiannai/index.html",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "重複"
+    },
+    {
+      "rank": 7,
+      "search": 3,
+      "position": 2,
+      "title": "伊仙町／組織案内",
+      "url": "https://town.isen.kagoshima.jp/mirai/chosejoho/machinogaiyo/soshikiannai/index.html",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "重複"
+    },
+    {
+      "rank": 8,
+      "search": 3,
+      "position": 3,
+      "title": "宇検村・伊仙町・奄美市による",
+      "url": "https://amamiisan.com/wp-content/uploads/2021/03/261079b8ac6f4a13b966744c3c20f835.pdf#page=18",
+      "old": false,
+      "domain": false,
+      "score": 6,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 9,
+      "search": 4,
+      "position": 1,
+      "title": "（8）過疎地域",
+      "url": "https://www.town.isen.kagoshima.jp/documents/2121/kasor0603.pdf#page=34",
+      "old": false,
+      "domain": true,
+      "score": 9,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 10,
+      "search": 4,
+      "position": 2,
+      "title": "第1回定例会議事録.indd",
+      "url": "https://www.town.isen.kagoshima.jp/documents/5/doclib1475541612_0.pdf#page=170",
+      "old": false,
+      "domain": true,
+      "score": 9,
+      "reason": "調査方針・個別事業"
+    },
+    {
+      "rank": 11,
+      "search": 4,
+      "position": 3,
+      "title": "第1回定例会議事録.indd",
+      "url": "https://www.town.isen.kagoshima.jp/documents/5/doclib1475541612_0.pdf#page=189",
+      "old": false,
+      "domain": true,
+      "score": 9,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 12,
+      "search": 4,
+      "position": 4,
+      "title": "13",
+      "url": "https://www.town.isen.kagoshima.jp/documents/1663/r7t3kaigiroku_compressed.pdf#page=205",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 13,
+      "search": 4,
+      "position": 5,
+      "title": "# 議会だより いせん（10）",
+      "url": "https://www.town.isen.kagoshima.jp/documents/4/gikaidayori73.pdf#page=10",
+      "old": false,
+      "domain": true,
+      "score": 9,
+      "reason": "調査方針・個別事業"
+    }
+  ],
+  "views": [
+    {
+      "rank": 2,
+      "time": "2026-12-30T02:00:12+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    },
+    {
+      "rank": 10,
+      "time": "2026-12-30T02:00:12+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    },
+    {
+      "rank": 13,
+      "time": "2026-12-30T02:00:12+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "count": 13,
+  "status": "ok",
+  "links": {
+    "root": {
+      "url": "https://www.town.isen.kagoshima.jp/soumu/shisetsu/yakubakanke/002.html",
+      "time": "2026-12-30T02:00:07+09:00",
+      "method": "curl",
+      "status": "ok",
+      "http": 200,
+      "redirect": "https://www.town.isen.kagoshima.jp/soumu/shisetsu/yakubakanke/002.html",
+      "sha256": "953ea1f156d5e1f39a8ec3da05131c1bc997b7e35202c91a0024820bc46692f3",
+      "content_type": "text/html",
+      "ocr_pages": [],
+      "curl_code": 0
+    },
+    "candidates": []
+  },
+  "decision": {
+    "note": "再探索13件（延べ）。調査方針・個別事業。該否案内の原文は未採録。"
+  }
+}

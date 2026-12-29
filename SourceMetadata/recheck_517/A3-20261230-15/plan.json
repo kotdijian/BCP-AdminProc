@@ -1,0 +1,126 @@
+{
+  "batch_id": "A3-20261230-15",
+  "base": "1af27259c2765d44713d6fb38083be8ca3481772",
+  "group": "A3",
+  "scope": "4式各上位5件。前回取得URLを照合し未取得の公式案内・添付・様式を優先。登録先のリンクも調査し、検索候補を最大3件開き、必要時にリンクや該当頁を追跡。検索断片のみでは採録しない。",
+  "queries": {
+    "45430": [
+      "site:vill.shiiba.miyazaki.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "site:vill.shiiba.miyazaki.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "宮崎県 \"椎葉村\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "site:vill.shiiba.miyazaki.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+    ],
+    "45443": [
+      "site:town.gokase.miyazaki.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "site:town.gokase.miyazaki.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "宮崎県 \"五ヶ瀬町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "site:town.gokase.miyazaki.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+    ],
+    "46304": [
+      "site:tokara.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "site:tokara.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "鹿児島県 \"十島村\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "site:tokara.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+    ],
+    "46491": [
+      "site:town.minamiosumi.lg.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "site:town.minamiosumi.lg.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "鹿児島県 \"南大隅町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "site:town.minamiosumi.lg.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+    ],
+    "46523": [
+      "site:vill.yamato.lg.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "site:vill.yamato.lg.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "鹿児島県 \"大和村\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "site:vill.yamato.lg.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+    ],
+    "46532": [
+      "site:town.isen.kagoshima.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "site:town.isen.kagoshima.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "鹿児島県 \"伊仙町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "site:town.isen.kagoshima.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+    ],
+    "46534": [
+      "site:town.china.lg.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "site:town.china.lg.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "鹿児島県 \"知名町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "site:town.china.lg.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+    ],
+    "47353": [
+      "site:vill.tokashiki.okinawa.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "site:vill.tokashiki.okinawa.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "沖縄県 \"渡嘉敷村\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "site:vill.tokashiki.okinawa.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+    ],
+    "47355": [
+      "site:vill.aguni.okinawa.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "site:vill.aguni.okinawa.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "沖縄県 \"粟国村\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "site:vill.aguni.okinawa.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+    ],
+    "47357": [
+      "site:vill.minamidaito.okinawa.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "site:vill.minamidaito.okinawa.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "沖縄県 \"南大東村\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "site:vill.minamidaito.okinawa.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+    ]
+  },
+  "references": {
+    "45430": "https://www.vill.shiiba.miyazaki.jp/education/culture/",
+    "45443": "https://www.town.gokase.miyazaki.jp/kakuka/kyouiku/index.html",
+    "46304": "https://www.tokara.jp/education/kyouiku/?id=003",
+    "46491": "https://www.town.minamiosumi.lg.jp/kyoikushinko/kyoiku/kyoiku/kyoikuiinkai/iin.html",
+    "46523": "https://www.vill.yamato.lg.jp/hpkanri/kurashi/kyoiku-bunka/gakkokyoiku/kyoikuinkai.html",
+    "46532": "https://www.town.isen.kagoshima.jp/soumu/shisetsu/yakubakanke/002.html",
+    "46534": "https://www.town.china.lg.jp/kosodate-kyoiku/kyoiku-iinkai/1944.html",
+    "47353": "https://www.vill.tokashiki.okinawa.jp/soshiki/sitekanri/1/40.html",
+    "47355": "https://www.vill.aguni.okinawa.jp/soshiki/kyouiku/index.html",
+    "47357": "https://www.vill.minamidaito.okinawa.jp/soshiki/2.html"
+  },
+  "previous": {
+    "45430": [
+      "https://www.vill.shiiba.miyazaki.jp/education/culture/"
+    ],
+    "45443": [
+      "https://www.town.gokase.miyazaki.jp/kakuka/kyouiku/index.html",
+      "https://www.town.gokase.miyazaki.jp/material/files/group/3/keikan.pdf"
+    ],
+    "46304": [
+      "https://www.tokara.jp/education/kyouiku/?id=003"
+    ],
+    "46491": [
+      "https://www.town.minamiosumi.lg.jp/kyoikushinko/kyoiku/kyoiku/kyoikuiinkai/iin.html"
+    ],
+    "46523": [
+      "https://www.vill.yamato.lg.jp/hpkanri/kurashi/kyoiku-bunka/gakkokyoiku/kyoikuinkai.html"
+    ],
+    "46532": [
+      "https://www.town.isen.kagoshima.jp/soumu/shisetsu/yakubakanke/002.html"
+    ],
+    "46534": [
+      "https://www.town.china.lg.jp/kikakushinkou/kikaku/documents/saienezo-ninngu_compressed.pdf",
+      "https://www.town.china.lg.jp/kosodate-kyoiku/kyoiku-iinkai/1944.html"
+    ],
+    "47353": [
+      "https://www.vill.tokashiki.okinawa.jp/soshiki/sitekanri/1/40.html"
+    ],
+    "47355": [
+      "https://www.vill.aguni.okinawa.jp/soshiki/kyouiku/index.html"
+    ],
+    "47357": [
+      "https://www.vill.minamidaito.okinawa.jp/soshiki/2.html"
+    ]
+  },
+  "domains": {
+    "45430": "vill.shiiba.miyazaki.jp",
+    "45443": "town.gokase.miyazaki.jp",
+    "46304": "tokara.jp",
+    "46491": "town.minamiosumi.lg.jp",
+    "46523": "vill.yamato.lg.jp",
+    "46532": "town.isen.kagoshima.jp",
+    "46534": "town.china.lg.jp",
+    "47353": "vill.tokashiki.okinawa.jp",
+    "47355": "vill.aguni.okinawa.jp",
+    "47357": "vill.minamidaito.okinawa.jp"
+  }
+}

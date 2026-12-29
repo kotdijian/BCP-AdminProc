@@ -1,0 +1,160 @@
+{
+  "uid": "46491",
+  "query": [
+    "site:town.minamiosumi.lg.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+    "site:town.minamiosumi.lg.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+    "鹿児島県 \"南大隅町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+    "site:town.minamiosumi.lg.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+  ],
+  "time": "2026-12-30T02:00:07+09:00",
+  "service": "web.run system2_search_query",
+  "searches": [
+    {
+      "query": "site:town.minamiosumi.lg.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "time": "2026-12-30T02:00:07+09:00",
+      "count": 0,
+      "status": "zero"
+    },
+    {
+      "query": "site:town.minamiosumi.lg.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "time": "2026-12-30T02:00:08+09:00",
+      "count": 1,
+      "status": "ok"
+    },
+    {
+      "query": "鹿児島県 \"南大隅町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "time": "2026-12-30T02:00:09+09:00",
+      "count": 3,
+      "status": "ok"
+    },
+    {
+      "query": "site:town.minamiosumi.lg.jp (\"埋蔵文化財\" OR \"包蔵地\")",
+      "time": "2026-12-30T02:00:10+09:00",
+      "count": 2,
+      "status": "ok"
+    }
+  ],
+  "hits": [
+    {
+      "rank": 1,
+      "search": 2,
+      "position": 1,
+      "title": "第５回　南大隅合併協議会　会議録",
+      "url": "https://www.town.minamiosumi.lg.jp/minami00/gappei/gijiroku/5kai.htm",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 2,
+      "search": 3,
+      "position": 1,
+      "title": "01.市報しぶし6月号 - 志布志市ポータルサイト",
+      "url": "https://www.paperzz.com/doc/6098240/01.%E5%B8%82%E5%A0%B1%E3%81%97%E3%81%B6%E3%81%976%E6%9C%88%E5%8F%B7---%E5%BF%97%E5%B8%83%E5%BF%97%E5%B8%82%E3%83%9D%E3%83%BC%E3%82%BF%E3%83%AB%E3%82%B5%E3%82%A4%E3%83%88",
+      "old": false,
+      "domain": false,
+      "score": 8,
+      "reason": "展示施設・業種区分"
+    },
+    {
+      "rank": 3,
+      "search": 3,
+      "position": 2,
+      "title": "平成20 事業年度に係る業務の実績に関する報告書",
+      "url": "https://happylibus.com/doc/76563/%E5%B9%B3%E6%88%9020-%E4%BA%8B%E6%A5%AD%E5%B9%B4%E5%BA%A6%E3%81%AB%E4%BF%82%E3%82%8B%E6%A5%AD%E5%8B%99%E3%81%AE%E5%AE%9F%E7%B8%BE%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E5%A0%B1%E5%91%8A%E6%9B%B8",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 4,
+      "search": 3,
+      "position": 3,
+      "title": "Ⅵ 教員の研究・調査活動",
+      "url": "https://paperzz.com/doc/5486245/%E2%85%B5-%E6%95%99%E5%93%A1%E3%81%AE%E7%A0%94%E7%A9%B6%E3%83%BB%E8%AA%BF%E6%9F%BB%E6%B4%BB%E5%8B%95",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 5,
+      "search": 4,
+      "position": 1,
+      "title": "MINAMIOSUMI   Public   Relations",
+      "url": "https://www.town.minamiosumi.lg.jp/kikaku/machi/koho/kohoshi/documents/2013-02.pdf#page=11",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "展示施設・業種区分"
+    },
+    {
+      "rank": 6,
+      "search": 4,
+      "position": 2,
+      "title": "（２）希望する品目が営業品目表にない場合は、同表の空白の欄に当該業務の名称と「希望品目」欄に「○」を記載すること。",
+      "url": "https://www.town.minamiosumi.lg.jp/soumu/sangyo/nyusatsu/nyusatsu/documents/ddef.pdf#page=8",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "展示施設・業種区分"
+    }
+  ],
+  "views": [
+    {
+      "rank": 2,
+      "time": "2026-12-30T02:00:12+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "text/html",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    },
+    {
+      "rank": 5,
+      "time": "2026-12-30T02:00:12+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    },
+    {
+      "rank": 6,
+      "time": "2026-12-30T02:00:12+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "count": 6,
+  "status": "ok",
+  "links": {
+    "root": {
+      "url": "https://www.town.minamiosumi.lg.jp/kyoikushinko/kyoiku/kyoiku/kyoikuiinkai/iin.html",
+      "time": "2026-12-30T02:00:07+09:00",
+      "method": "curl",
+      "status": "ok",
+      "http": 200,
+      "redirect": "https://www.town.minamiosumi.lg.jp/kyoikushinko/kyoiku/kyoiku/kyoikuiinkai/iin.html",
+      "sha256": "36eae443f162684585bbf6c1087d2c9aa350899c4bdbed80a6dc16a23de0220f",
+      "content_type": "text/html",
+      "ocr_pages": [],
+      "curl_code": 0
+    },
+    "candidates": []
+  },
+  "decision": {
+    "note": "再探索6件（延べ）。展示施設・業種区分。該否案内の原文は未採録。"
+  }
+}

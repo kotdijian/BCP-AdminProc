@@ -953,7 +953,7 @@
       "source_catalog": {
         "collected_url": "https://www.vill.tokashiki.okinawa.jp/soshiki/sitekanri/1/40.html",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },
@@ -983,7 +983,7 @@
       "source_catalog": {
         "collected_url": "https://www.vill.aguni.okinawa.jp/soshiki/kyouiku/index.html",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },
@@ -1018,7 +1018,7 @@
       "source_catalog": {
         "collected_url": "https://www.vill.minamidaito.okinawa.jp/soshiki/2.html",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },

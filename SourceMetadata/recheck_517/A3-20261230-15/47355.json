@@ -1,0 +1,138 @@
+{
+  "uid": "47355",
+  "query": [
+    "site:vill.aguni.okinawa.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+    "site:vill.aguni.okinawa.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+    "沖縄県 \"粟国村\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+    "site:vill.aguni.okinawa.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+  ],
+  "time": "2026-12-30T02:00:07+09:00",
+  "service": "web.run system2_search_query",
+  "searches": [
+    {
+      "query": "site:vill.aguni.okinawa.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "time": "2026-12-30T02:00:07+09:00",
+      "count": 0,
+      "status": "zero"
+    },
+    {
+      "query": "site:vill.aguni.okinawa.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "time": "2026-12-30T02:00:08+09:00",
+      "count": 2,
+      "status": "ok"
+    },
+    {
+      "query": "沖縄県 \"粟国村\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "time": "2026-12-30T02:00:09+09:00",
+      "count": 2,
+      "status": "ok"
+    },
+    {
+      "query": "site:vill.aguni.okinawa.jp (\"埋蔵文化財\" OR \"包蔵地\")",
+      "time": "2026-12-30T02:00:10+09:00",
+      "count": 1,
+      "status": "ok"
+    }
+  ],
+  "hits": [
+    {
+      "rank": 1,
+      "search": 2,
+      "position": 1,
+      "title": "村内において、建築行為などを行う場合は、行為の規模及び種類を確認して、計画や設",
+      "url": "https://www.vill.aguni.okinawa.jp/material/files/group/5/20200501_muradukuri2.pdf#page=6",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 2,
+      "search": 2,
+      "position": 2,
+      "title": "- ひとの流れ",
+      "url": "https://www.vill.aguni.okinawa.jp/material/files/group/1/20220426_dai4sougoukeikaku.pdf#page=29",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 3,
+      "search": 3,
+      "position": 1,
+      "title": "（平成２２年４月",
+      "url": "https://www.pref.okinawa.jp/_res/projects/default_project/_page_/001/021/308/h23_youran.pdf#page=70",
+      "old": false,
+      "domain": false,
+      "score": 13,
+      "reason": "件数・調査計画"
+    },
+    {
+      "rank": 4,
+      "search": 3,
+      "position": 2,
+      "title": "沖縄－辺野古－高江から－２０２６年９月２日 : 新しい地平へ－新交流地帯",
+      "url": "https://asyagi.exblog.jp/38798706/",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 5,
+      "search": 4,
+      "position": 1,
+      "title": "# 施策 4-3　地域文化の振興",
+      "url": "https://www.vill.aguni.okinawa.jp/material/files/group/1/20220426_dai4sougoukeikaku.pdf#page=72",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "件数・調査計画"
+    }
+  ],
+  "views": [
+    {
+      "rank": 3,
+      "time": "2026-12-30T02:00:12+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    },
+    {
+      "rank": 5,
+      "time": "2026-12-30T02:00:12+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "count": 5,
+  "status": "ok",
+  "links": {
+    "root": {
+      "url": "https://www.vill.aguni.okinawa.jp/soshiki/kyouiku/index.html",
+      "time": "2026-12-30T02:00:07+09:00",
+      "method": "curl",
+      "status": "ok",
+      "http": 200,
+      "redirect": "https://www.vill.aguni.okinawa.jp/soshiki/kyouiku/index.html",
+      "sha256": "58a7e0627a8cf3ff196864c084d0416e31140ba053fa53197d009fde63d575df",
+      "content_type": "text/html",
+      "ocr_pages": [],
+      "curl_code": 0
+    },
+    "candidates": []
+  },
+  "decision": {
+    "note": "再探索5件（延べ）。件数・調査計画。該否案内の原文は未採録。"
+  }
+}
