@@ -773,13 +773,37 @@
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.town.matsuzaki.shizuoka.jp/docs/2025020600038/file_contents/%E4%BB%A4%E5%92%8C6%E5%B9%B4%E7%AC%AC2%E5%9B%9E%E5%AE%9A%E4%BE%8B%E4%BC%9A%EF%BC%88%E4%BB%A4%E5%92%8C6%E5%B9%B46%E6%9C%884%E6%97%A5%EF%BD%9E6%E6%97%A5%EF%BC%89.pdf#page=29",
-        "additional_check_url": null,
-        "source_status": "再検索・未収録"
+        "additional_check_url": "https://www.town.matsuzaki.shizuoka.jp/docs/2018091000012/file_contents/301031gizyututekikizyun.pdf#page=5",
+        "source_status": "再検索・原文収録（対象限定）"
       },
       "paragraphs": [
         {
+          "kind": "source_title",
+          "text": "再生可能エネルギー発電事業に係る技術的基準（52）・（53）",
+          "links": [
+            {
+              "text": "再生可能エネルギー発電事業に係る技術的基準（52）・（53）",
+              "url": "https://www.town.matsuzaki.shizuoka.jp/docs/2018091000012/file_contents/301031gizyututekikizyun.pdf#page=5"
+            }
+          ]
+        },
+        {
+          "kind": "source_type",
+          "text": "PDF"
+        },
+        {
+          "kind": "excerpt",
+          "text": "（52）事業計画の策定にあたり、施行区域内における文化財の所在の有無を確認し、文化財が所在する場合には、松崎町教育委員会とその取扱いについて協議すること。\n（53）工事中に埋蔵文化財を発見した場合は、現状を変更することなく、松崎町教育委員会へ直ちに連絡し、対応を協議すること。",
+          "links": [
+            {
+              "text": "PDF",
+              "url": "https://www.town.matsuzaki.shizuoka.jp/docs/2018091000012/file_contents/301031gizyututekikizyun.pdf#page=5"
+            }
+          ]
+        },
+        {
           "kind": "note",
-          "text": "PDFの抽出テキストから該否照会に関する記載を特定できなかった。図表・画像を含めた記載の有無は未確定。"
+          "text": "太陽光・風力発電施設の設置事業に限定。（52）は計画時の文化財全般の所在確認と所在時の協議、（53）は工事中の埋蔵文化財発見時の対応。"
         }
       ]
     },
