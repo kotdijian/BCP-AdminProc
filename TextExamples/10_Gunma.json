@@ -592,25 +592,43 @@
       "municipality_code": "10384",
       "municipality_name": "甘楽町",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-30",
       "heading_text": "10384　甘楽町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.town.kanra.lg.jp/kyouiku/bunkazai/index.html",
-        "additional_check_url": null,
-        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
+        "additional_check_url": "https://www.town.kanra.lg.jp/jyuumin/kankyo/taiyoukougaidorain.pdf#page=17",
+        "source_status": "再検索・原文収録（対象限定）"
       },
       "paragraphs": [
         {
           "kind": "source_title",
-          "text": "甘楽町 | 教育課文化財保護係",
+          "text": "太陽光発電に関するガイドライン 関係法令一覧 第24項",
           "links": [
             {
-              "text": "甘楽町 | 教育課文化財保護係",
-              "url": "https://www.town.kanra.lg.jp/kyouiku/bunkazai/index.html"
+              "text": "太陽光発電に関するガイドライン 関係法令一覧 第24項",
+              "url": "https://www.town.kanra.lg.jp/jyuumin/kankyo/taiyoukougaidorain.pdf#page=17"
             }
           ]
+        },
+        {
+          "kind": "source_type",
+          "text": "PDF"
+        },
+        {
+          "kind": "excerpt",
+          "text": "| 24 | 文化財保護法（埋蔵文化財） | 埋蔵文化財とは、地中に埋もれている文化財のことであり、それを包蔵している土地のことを埋蔵文化財包蔵地（遺跡）と呼んでいる。周知の埋蔵文化財包蔵地で建築・土木工事を行うときは、文化財保護法により工事着手予定の60日前までの届け出が義務づけられている。確認調査を行うため、まずは早目に埋蔵文化財包蔵地かどうかの確認が必要となる。確認調査を踏まえた協議の結果、計画内容の変更をお願いする場合がある。埋蔵文化財包蔵地の状況及び工事内容によっては、記録保存のための本発掘調査が必要となる場合があるので、工事計画段階から町教育課と協議すること。  また、工事中に遺跡を発見した場合は速やかな届出が必要である。 | 届出 | 甘楽町 社会教育課 文化財保護係 | 0274-74-3131 |",
+          "links": [
+            {
+              "text": "PDF",
+              "url": "https://www.town.kanra.lg.jp/jyuumin/kankyo/taiyoukougaidorain.pdf#page=17"
+            }
+          ]
+        },
+        {
+          "kind": "note",
+          "text": "太陽光発電関係。本文と窓口欄の課名は原文のまま。"
         }
       ]
     },
@@ -711,7 +729,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.kusatsu.gunma.jp/reiki/reiki_honbun/e247RG00000483.html",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": [
         {
@@ -837,7 +855,7 @@
       "source_catalog": {
         "collected_url": "https://www.vill.kawaba.gunma.jp/kurashi/sonsei/gaiyou/renrakusaki.html",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": [
         {

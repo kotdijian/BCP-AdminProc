@@ -1,0 +1,37 @@
+{
+  "uid": "07505",
+  "time": "2026-12-30T01:32:38+09:00",
+  "query": "site:www.town.furudono.fukushima.jp \"古殿町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "ok",
+  "count": 1,
+  "hits": [
+    {
+      "title": "# 令和２年度公益財団法人福島県文化振興財団　正規職員（主事）採用試験のお知らせ",
+      "rank": 1,
+      "url": "https://www.town.furudono.fukushima.jp/file/1409/No.445.pdf#page=21",
+      "reason": "検索表示から案内候補を特定できず"
+    }
+  ],
+  "views": [],
+  "prior": {
+    "url": "https://www.town.furudono.fukushima.jp/file/8112/20140916200454.pdf#page=43",
+    "time": "2026-12-30T01:32:38+09:00",
+    "method": "curl + pdftotext -layout",
+    "ocr_pages": [],
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.town.furudono.fukushima.jp/file/8112/20140916200454.pdf#page=43",
+    "sha256": "d3b5a08557966bb3667f1095179458aef4a124349c082765657bf3fdfe6c3e07",
+    "content_type": "application/pdf",
+    "curl_code": 0,
+    "pages": 74,
+    "matches": 1,
+    "match_pages": [
+      43
+    ]
+  },
+  "decision": {
+    "note": "元資料の該当箇所・前後を抽出。代替検索1件。包蔵地一覧"
+  }
+}

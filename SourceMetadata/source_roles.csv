@@ -2277,6 +2277,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 07502,07502-S0002,prefecture_reference,,,,additional_39,392,0,,unknown,
 07502,07502-S0003,prefecture_reference_2,,,,additional_39,392,0,,unknown,
 07502,07502-S0004,article93_evidence,,県公式手続確認・個別例外要照合,2026-12-29,reclassified_municipality,392,0,,unknown,
+07502,07502-S0005,additional_check,太陽光発電設備の設置に係る関係法令手続状況調書,再検索・原文収録（対象限定）,2026-12-30,,,1,A2-20261230-10 第13欄。手続の有無・確認日・担当部署等の記録を求める様式。,automatic,2026-12-30
 07503,07503-S0001,primary,教育課 - 平田村公式ホームページ,照会文未確認,2026-12-28,additional_39,393,0,,unknown,
 07503,07503-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,393,0,,unknown,
 07503,07503-S0002,prefecture_reference,,,,additional_39,393,0,,unknown,
@@ -2345,6 +2346,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 07547,07547-S0002,prefecture_reference,,,,additional_39,404,0,,unknown,
 07547,07547-S0003,prefecture_reference_2,,,,additional_39,404,0,,unknown,
 07547,07547-S0004,article93_evidence,,県公式手続確認・個別例外要照合,2026-12-29,reclassified_municipality,404,0,,unknown,
+07547,07547-S0005,additional_check,浪江町 帰還・移住等環境整備事業計画 事業個票,再検索・原文収録（対象限定）,2026-12-30,,,1,A2-20261230-10 帰還促進に係る開発事業の計画段階の把握方針。,automatic,2026-12-30
 07548,07548-S0001,primary,開発行為等に伴う埋蔵文化財包蔵地の確認申請について - 葛尾村ホームページ,本文抽出・暫定,2026-12-28,additional_39,405,0,,unknown,
 07548,07548-S0001,collected_in_reclassification,,本文抽出・暫定,,reclassified_municipality,405,0,,unknown,
 07548,07548-S0002,prefecture_reference,,,,additional_39,405,0,,unknown,
@@ -2699,6 +2701,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 09361,09361-S0002,prefecture_reference,,,,capital_7,65,0,,unknown,
 09361,09361-S0003,article93_evidence,,未確認,2026-12-29,reclassified_municipality,471,0,,unknown,
 09361,09361-S0004,department_evidence,,担当課一覧確認,2026-12-29,reclassified_municipality,471,0,,unknown,
+09361,09361-S0005,additional_check,壬生町広報 2014年11月 土砂等の埋立て・盛土等に関する案内,再検索・原文収録（対象限定）,2026-12-30,,,1,"A2-20261230-10 土砂等の事業に関する過年度の案内。500㎡以上3,000㎡未満という面積条件は町の埋立て等の許可申請に関する記載。",automatic,2026-12-30
 09364,09364-S0001,map_or_map_entry,,,,capital_7,66,0,,unknown,
 09364,09364-S0001,primary,野木町遺跡分布地図 | 野木町公式ホームページ,本文,2026-12-28,capital_7,66,0,,unknown,
 09364,09364-S0001,collected_in_reclassification,,本文,,reclassified_municipality,472,0,,unknown,
@@ -2825,6 +2828,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 10384,10384-S0001,collected_in_reclassification,,照会文未確認・関連資料,,reclassified_municipality,495,0,,unknown,
 10384,10384-S0002,prefecture_reference,,,,capital_7,89,0,,unknown,
 10384,10384-S0003,article93_evidence,,県公式資料・町村特例要照合,2026-12-29,reclassified_municipality,495,0,,unknown,
+10384,10384-S0004,additional_check,太陽光発電に関するガイドライン 関係法令一覧 第24項,再検索・原文収録（対象限定）,2026-12-30,,,1,A2-20261230-10 太陽光発電関係。本文と窓口欄の課名は原文のまま。,automatic,2026-12-30
 10421,10421-S0001,primary,生涯学習課 - 中之条町公式サイト,照会文未確認・関連資料,2026-12-28,capital_7,90,0,,unknown,
 10421,10421-S0001,collected_in_reclassification,,照会文未確認・関連資料,,reclassified_municipality,496,0,,unknown,
 10421,10421-S0002,prefecture_reference,,,,capital_7,90,0,,unknown,

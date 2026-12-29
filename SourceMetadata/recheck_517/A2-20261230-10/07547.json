@@ -1,0 +1,33 @@
+{
+  "uid": "07547",
+  "time": "2026-12-30T01:32:38+09:00",
+  "query": "site:www.town.namie.fukushima.jp \"浪江町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "zero",
+  "count": 0,
+  "hits": [],
+  "views": [],
+  "decision": {
+    "rank": -1,
+    "title": "浪江町 帰還・移住等環境整備事業計画 事業個票",
+    "quote": "町内の帰還促進に向けた環境整備（開発）を行うにあたり、開発予定地内における遺跡の有無や、範囲・内容等を事業開始前の計画段階から把握し、開発と埋蔵文化財の保護の両立を図る。",
+    "note": "帰還促進に係る開発事業の計画段階の把握方針。"
+  },
+  "prior": {
+    "url": "https://www.town.namie.fukushima.jp/uploaded/attachment/18308.pdf#page=5",
+    "time": "2026-12-30T01:32:38+09:00",
+    "method": "curl + pdftotext -layout",
+    "ocr_pages": [],
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.town.namie.fukushima.jp/uploaded/attachment/18308.pdf#page=5",
+    "sha256": "1a1e59b5d1bdda5e75678e17c1de57f303ee0fad1ff8c61288f1697ca892116a",
+    "content_type": "application/pdf",
+    "curl_code": 0,
+    "pages": 9,
+    "matches": 8,
+    "match_pages": [
+      5
+    ]
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "uid": "07502",
+  "time": "2026-12-30T01:32:38+09:00",
+  "query": "site:www.vill.tamakawa.fukushima.jp \"玉川村\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "ok",
+  "count": 3,
+  "hits": [
+    {
+      "title": "<table id=\"e1\">",
+      "rank": 1,
+      "url": "https://www.vill.tamakawa.fukushima.jp/guide/resi/assets/%E7%8E%89%E5%B7%9D%E6%9D%91%E5%A4%AA%E9%99%BD%E5%85%89%E7%99%BA%E9%9B%BB%E8%A8%AD%E7%BD%AE%E4%BA%8B%E6%A5%AD%E3%81%A8%E5%9C%B0%E5%9F%9F%E3%81%AE%E8%AA%BF%E5%92%8C%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E6%9D%A1%E4%BE%8B%E6%96%BD%E8%A1%8C%E8%A6%8F%E5%89%87%EF%BC%88%E6%A1%88%EF%BC%89_1.pdf#page=15",
+      "reason": "第13欄。手続の有無・確認日・担当部署等の記録を求める様式。"
+    },
+    {
+      "title": "# 個人情報取扱事務一覧データ",
+      "rank": 2,
+      "url": "https://www.vill.tamakawa.fukushima.jp/Templates/PDF/privacy/list.pdf#page=13",
+      "reason": "本文確認範囲で採録見送り。選択資料を優先"
+    },
+    {
+      "title": "<table id=\"e1\">",
+      "rank": 3,
+      "url": "https://www.vill.tamakawa.fukushima.jp/guide/resi/assets/03_%E7%8E%89%E5%B7%9D%E6%9D%91%E5%A4%AA%E9%99%BD%E5%85%89%E7%99%BA%E9%9B%BB%E8%A8%AD%E5%82%99%E8%A8%AD%E7%BD%AE%E4%BA%8B%E6%A5%AD%E3%81%A8%E5%9C%B0%E5%9F%9F%E3%81%AE%E8%AA%BF%E5%92%8C%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E6%9D%A1%E4%BE%8B%E6%96%BD%E8%A1%8C%E8%A6%8F%E5%89%87_1.pdf#page=15",
+      "reason": "候補上限外"
+    }
+  ],
+  "views": [
+    {
+      "rank": 1,
+      "time": "2026-12-30T01:32:39+09:00",
+      "method": "web.open 検索結果参照",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    },
+    {
+      "rank": 2,
+      "time": "2026-12-30T01:32:39+09:00",
+      "method": "web.open 検索結果参照",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "decision": {
+    "rank": 1,
+    "title": "太陽光発電設備の設置に係る関係法令手続状況調書",
+    "quote": "| 13 | 文化財保護法に基づく埋蔵文化財包蔵地土木工事等届出、史跡・名勝・天然記念物指定地の現状変更許可 | □有 □無 □確認中 | □手続済 □手続中 □手続予定 （ 年 月予定） | 確認日： 部署： 担当者名（役職）： 連絡先（TEL）： | |",
+    "note": "第13欄。手続の有無・確認日・担当部署等の記録を求める様式。"
+  },
+  "prior": {
+    "url": "https://www.vill.tamakawa.fukushima.jp/guide/adms/assets/%E7%8E%89%E5%B7%9D%E6%9D%91%E5%9C%B0%E5%9F%9F%E9%98%B2%E7%81%BD%E8%A8%88%E7%94%BB%EF%BC%88%E8%B3%87%E6%96%99%E7%B7%A8%EF%BC%89.pdf#page=53",
+    "time": "2026-12-30T01:32:38+09:00",
+    "method": "curl + pdftotext -layout",
+    "ocr_pages": [],
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.vill.tamakawa.fukushima.jp/guide/adms/assets/%E7%8E%89%E5%B7%9D%E6%9D%91%E5%9C%B0%E5%9F%9F%E9%98%B2%E7%81%BD%E8%A8%88%E7%94%BB%EF%BC%88%E8%B3%87%E6%96%99%E7%B7%A8%EF%BC%89.pdf#page=53",
+    "sha256": "362741be4b5ce2122e6e721bfebca9c6ab88e15d4ead039963997d68fb16fba3",
+    "content_type": "application/pdf",
+    "curl_code": 0,
+    "pages": 105,
+    "matches": 1,
+    "match_pages": [
+      53
+    ]
+  }
+}

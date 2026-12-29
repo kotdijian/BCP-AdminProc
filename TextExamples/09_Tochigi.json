@@ -672,25 +672,43 @@
       "municipality_code": "09361",
       "municipality_name": "壬生町",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-30",
       "heading_text": "09361　壬生町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.town.mibu.tochigi.jp/reiki_int/reiki_honbun/e126RG00000214.html?id=j2",
-        "additional_check_url": null,
-        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
+        "additional_check_url": "https://www.town.mibu.tochigi.jp/docs/2014122400042/file_contents/2014_11.pdf#page=11",
+        "source_status": "再検索・原文収録（対象限定）"
       },
       "paragraphs": [
         {
           "kind": "source_title",
-          "text": "壬生町教育委員会事務局組織規則",
+          "text": "壬生町広報 2014年11月 土砂等の埋立て・盛土等に関する案内",
           "links": [
             {
-              "text": "壬生町教育委員会事務局組織規則",
-              "url": "https://www.town.mibu.tochigi.jp/reiki_int/reiki_honbun/e126RG00000214.html?id=j2"
+              "text": "壬生町広報 2014年11月 土砂等の埋立て・盛土等に関する案内",
+              "url": "https://www.town.mibu.tochigi.jp/docs/2014122400042/file_contents/2014_11.pdf#page=11"
             }
           ]
+        },
+        {
+          "kind": "source_type",
+          "text": "PDF"
+        },
+        {
+          "kind": "excerpt",
+          "text": "・事業を実施する土地の埋蔵文化財の有無については、壬生町教育委員会で確認をしてください。",
+          "links": [
+            {
+              "text": "PDF",
+              "url": "https://www.town.mibu.tochigi.jp/docs/2014122400042/file_contents/2014_11.pdf#page=11"
+            }
+          ]
+        },
+        {
+          "kind": "note",
+          "text": "土砂等の事業に関する過年度の案内。500㎡以上3,000㎡未満という面積条件は町の埋立て等の許可申請に関する記載。"
         }
       ]
     },

@@ -1,0 +1,87 @@
+{
+  "uid": "09361",
+  "time": "2026-12-30T01:32:38+09:00",
+  "query": "site:www.town.mibu.tochigi.jp \"壬生町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "ok",
+  "count": 5,
+  "hits": [
+    {
+      "title": "用水路の生き物調査を実施",
+      "rank": 1,
+      "url": "https://www.town.mibu.tochigi.jp/docs/2014122400042/file_contents/2014_11.pdf#page=11",
+      "reason": "土砂等の事業に関する過年度の案内。500㎡以上3,000㎡未満という面積条件は町の埋立て等の許可申請に関する記載。"
+    },
+    {
+      "title": "## 自衛隊入隊者激励会　3名の入隊者を激励",
+      "rank": 2,
+      "url": "https://www.town.mibu.tochigi.jp/docs/2016042200030/file_contents/No683.pdf#page=20",
+      "reason": "本文確認範囲で採録見送り。選択資料を優先"
+    },
+    {
+      "title": "壬生町総合計画",
+      "rank": 3,
+      "url": "https://www.town.mibu.tochigi.jp/docs/2026110400040/file_contents/7.pdf#page=94",
+      "reason": "候補上限外"
+    },
+    {
+      "title": "# 野球・ソフトボールで地域活性を",
+      "rank": 4,
+      "url": "https://www.town.mibu.tochigi.jp/docs/2015042300023/file_contents/No677.pdf#page=18",
+      "reason": "候補上限外"
+    },
+    {
+      "title": "# 【壬生町】太陽光発電施設の設置・運営等に関する指導指針チェックリスト",
+      "rank": 5,
+      "url": "https://www.town.mibu.tochigi.jp/docs/2018083000013/file_contents/checklist.pdf#page=1",
+      "reason": "検索表示から案内候補を特定できず"
+    }
+  ],
+  "views": [
+    {
+      "rank": 1,
+      "time": "2026-12-30T01:32:39+09:00",
+      "method": "web.open 検索結果参照",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    },
+    {
+      "rank": 2,
+      "time": "2026-12-30T01:32:39+09:00",
+      "method": "web.open 検索結果参照",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "decision": {
+    "rank": 1,
+    "title": "壬生町広報 2014年11月 土砂等の埋立て・盛土等に関する案内",
+    "quote": "・事業を実施する土地の埋蔵文化財の有無については、壬生町教育委員会で確認をしてください。",
+    "note": "土砂等の事業に関する過年度の案内。500㎡以上3,000㎡未満という面積条件は町の埋立て等の許可申請に関する記載。"
+  },
+  "prior": {
+    "url": "https://www.town.mibu.tochigi.jp/docs/2018083000013/file_contents/kankeihoureimadoguchi.pdf#page=4",
+    "time": "2026-12-30T01:32:38+09:00",
+    "method": "curl + pdftotext -layout",
+    "ocr_pages": [],
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.town.mibu.tochigi.jp/docs/2018083000013/file_contents/kankeihoureimadoguchi.pdf#page=4",
+    "sha256": "dd7412a787706edf39b88370efaf6be2300223e21906bcaf411e1ba8f1aee429",
+    "content_type": "application/pdf",
+    "curl_code": 0,
+    "pages": 4,
+    "matches": 1,
+    "match_pages": [
+      4
+    ]
+  }
+}

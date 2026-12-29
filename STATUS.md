@@ -1,14 +1,14 @@
 # 全国調査の再開地点
 
-2026-12-30 JST ｜ 資料収集・整備 ｜ A2-20261230-09 完了
+2026-12-30 JST ｜ 資料収集・整備 ｜ A2-20261230-10 完了
 
-最新入力版 [5cfbac0](https://github.com/kotdijian/BCP-AdminProc/commit/5cfbac0d6376b473215ab55ee4ba12338b04fcc9)。再開時は最新mainを確認。全国1,788自治体中、原文あり1,304（都道府県47、市区町村1,257）、なし484。該否照会の要請の判定は保留。
+最新入力版 [c25dba2](https://github.com/kotdijian/BCP-AdminProc/commit/c25dba258b9721d5a32bf63814a25252a44df613)。再開時は最新mainを確認。全国1,788自治体中、原文あり1,308（都道府県47、市区町村1,261）、なし480。該否照会の要請の判定は保留。
 
-[TASKS.csv](TASKS.csv) は開始時の517件を固定。done 182（collected 33、no_excerpt 149）、pending 335。自動未着手282（A1 0、A2 116、A3 153、A4 10、A5 3）、個別精査18（M1 8、M2 10）、ユーザー35（M3 10、M4 25）。
+[TASKS.csv](TASKS.csv) は開始時の517件を固定。done 192（collected 37、no_excerpt 155）、pending 325。自動未着手272（A1 0、A2 106、A3 153、A4 10、A5 3）、個別精査18（M1 8、M2 10）、ユーザー35（M3 10、M4 25）。
 
 ## 次の一手
 
-A2の未着手先頭10件（07502 玉川村〜10444 川場村） [手順](scripts/README.md) 参照。M1・M2は別バッチ。M3・M4は元表P・Q列をUIDで照合。未入力は保留。既収録分の取得方法再点検・再分類・比較分析は保留。
+A2の未着手先頭10件（11327 越生町〜15385 阿賀町） [手順](scripts/README.md) 参照。M1・M2は別バッチ。M3・M4は元表P・Q列をUIDで照合。未入力は保留。既収録分の取得方法再点検・再分類・比較分析は保留。
 
 ## A1の記録
 
@@ -42,3 +42,4 @@ A2の未着手先頭10件（07502 玉川村〜10444 川場村） [手順](script
 |[A2-20261230-07](SourceMetadata/recheck_517/A2-20261230-07/plan.json)|10|10|14|5|5|2|
 |[A2-20261230-08](SourceMetadata/recheck_517/A2-20261230-08/plan.json)|10|10|18|4|6|2|
 |[A2-20261230-09](SourceMetadata/recheck_517/A2-20261230-09/plan.json)|10|10|6|7|4|3|
+|[A2-20261230-10](SourceMetadata/recheck_517/A2-20261230-10/plan.json)|10|10|13|5|7|4|

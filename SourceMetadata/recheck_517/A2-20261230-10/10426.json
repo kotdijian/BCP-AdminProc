@@ -1,0 +1,49 @@
+{
+  "uid": "10426",
+  "time": "2026-12-30T01:32:38+09:00",
+  "query": "site:www.town.kusatsu.gunma.jp \"草津町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "ok",
+  "count": 1,
+  "hits": [
+    {
+      "title": "・建築物等により",
+      "rank": 1,
+      "url": "https://www.town.kusatsu.gunma.jp/www/contents/1492141426920/files/keikan_paf.pdf#page=19",
+      "reason": "本文確認範囲で採録見送り。工事中発見時対応"
+    }
+  ],
+  "views": [
+    {
+      "rank": 1,
+      "time": "2026-12-30T01:32:39+09:00",
+      "method": "web.open 検索結果参照",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "prior": {
+    "url": "https://www.town.kusatsu.gunma.jp/reiki/reiki_honbun/e247RG00000483.html",
+    "time": "2026-12-30T01:32:38+09:00",
+    "method": "curl + HTMLParser",
+    "ocr_pages": [],
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.town.kusatsu.gunma.jp/reiki/reiki_honbun/e247RG00000483.html",
+    "sha256": "456309e3d3b836a9bb0f7d94551baf2993f1958025b245653fcc4501f62de901",
+    "content_type": "text/html",
+    "curl_code": 0,
+    "pages": 1,
+    "matches": 1,
+    "match_pages": [
+      1
+    ]
+  },
+  "decision": {
+    "note": "元資料の該当箇所・前後を抽出。代替検索1件。工事中発見時対応"
+  }
+}

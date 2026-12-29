@@ -1,0 +1,31 @@
+{
+  "uid": "07522",
+  "time": "2026-12-30T01:32:38+09:00",
+  "query": "site:www.town.ono.fukushima.jp \"小野町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "zero",
+  "count": 0,
+  "hits": [],
+  "views": [],
+  "prior": {
+    "url": "https://www.town.ono.fukushima.jp/uploaded/attachment/4307.pdf#page=19",
+    "time": "2026-12-30T01:32:38+09:00",
+    "method": "curl + pdftotext -layout",
+    "ocr_pages": [],
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.town.ono.fukushima.jp/uploaded/attachment/4307.pdf#page=19",
+    "sha256": "5638c9eff69fecfa3f56aaf660c7c2570a8cd5b2cc7efb7f3d7863367c8e01e4",
+    "content_type": "application/pdf",
+    "curl_code": 0,
+    "pages": 39,
+    "matches": 4,
+    "match_pages": [
+      19,
+      20
+    ]
+  },
+  "decision": {
+    "note": "元資料の該当箇所・前後を抽出。代替検索0件。造成計画事例"
+  }
+}

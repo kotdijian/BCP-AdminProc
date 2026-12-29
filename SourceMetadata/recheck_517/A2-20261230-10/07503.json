@@ -1,0 +1,30 @@
+{
+  "uid": "07503",
+  "time": "2026-12-30T01:32:38+09:00",
+  "query": "site:www.vill.hirata.fukushima.jp \"平田村\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "zero",
+  "count": 0,
+  "hits": [],
+  "views": [],
+  "prior": {
+    "url": "https://www.vill.hirata.fukushima.jp/uploaded/attachment/5088.pdf#page=7",
+    "time": "2026-12-30T01:32:38+09:00",
+    "method": "curl + pdftotext -layout",
+    "ocr_pages": [],
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.vill.hirata.fukushima.jp/uploaded/attachment/5088.pdf#page=7",
+    "sha256": "fa61d61a73fb8125d16d16014d685b432de04f63db85d517913fdaa1a5987bf9",
+    "content_type": "application/pdf",
+    "curl_code": 0,
+    "pages": 51,
+    "matches": 1,
+    "match_pages": [
+      7
+    ]
+  },
+  "decision": {
+    "note": "元資料の該当箇所・前後を抽出。代替検索0件。個別欄の情報なし"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "batch_id": "A2-20261230-10",
+  "base": "c25dba258b9721d5a32bf63814a25252a44df613",
+  "group": "A2",
+  "scope": "前回候補URLを再取得し埋蔵文化財・包蔵地の前後や表を確認。公式ドメインで代替資料を各1式上位5件、関連性上位2資料まで本文確認。同一資料は再取得の補完に使用。検索断片のみの採録不可。取得不能・未確定は留保。",
+  "references": {
+    "10384": "https://www.town.kanra.lg.jp/kikaku/chousei/cityplan/kihonnkeikaku.pdf#page=40",
+    "10426": "https://www.town.kusatsu.gunma.jp/reiki/reiki_honbun/e247RG00000483.html",
+    "10444": "https://www.vill.kawaba.gunma.jp/kurashi/pub-comment/item/c09b293ac910e0847ae9325be3a4a4b2.pdf#page=10",
+    "07502": "https://www.vill.tamakawa.fukushima.jp/guide/adms/assets/%E7%8E%89%E5%B7%9D%E6%9D%91%E5%9C%B0%E5%9F%9F%E9%98%B2%E7%81%BD%E8%A8%88%E7%94%BB%EF%BC%88%E8%B3%87%E6%96%99%E7%B7%A8%EF%BC%89.pdf#page=53",
+    "07503": "https://www.vill.hirata.fukushima.jp/uploaded/attachment/5088.pdf#page=7",
+    "07505": "https://www.town.furudono.fukushima.jp/file/8112/20140916200454.pdf#page=43",
+    "07522": "https://www.town.ono.fukushima.jp/uploaded/attachment/4307.pdf#page=19",
+    "07547": "https://www.town.namie.fukushima.jp/uploaded/attachment/18308.pdf#page=5",
+    "08542": "https://www.town.goka.lg.jp/data/doc/1751334844_doc_122_0.pdf#page=5",
+    "09361": "https://www.town.mibu.tochigi.jp/docs/2018083000013/file_contents/kankeihoureimadoguchi.pdf#page=4"
+  },
+  "queries": {
+    "10384": "site:www.town.kanra.lg.jp \"甘楽町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "10426": "site:www.town.kusatsu.gunma.jp \"草津町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "10444": "site:www.vill.kawaba.gunma.jp \"川場村\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "07502": "site:www.vill.tamakawa.fukushima.jp \"玉川村\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "07503": "site:www.vill.hirata.fukushima.jp \"平田村\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "07505": "site:www.town.furudono.fukushima.jp \"古殿町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "07522": "site:www.town.ono.fukushima.jp \"小野町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "07547": "site:www.town.namie.fukushima.jp \"浪江町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "08542": "site:www.town.goka.lg.jp \"五霞町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "09361": "site:www.town.mibu.tochigi.jp \"壬生町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)"
+  }
+}
