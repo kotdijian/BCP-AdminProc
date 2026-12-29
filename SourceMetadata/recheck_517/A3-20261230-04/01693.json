@@ -1,0 +1,289 @@
+{
+  "uid": "01693",
+  "query": [
+    "site:shibetsutown.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+    "site:shibetsutown.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+    "北海道 \"標津町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+    "site:shibetsutown.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+  ],
+  "time": "2026-12-30T01:52:25+09:00",
+  "service": "web.run system2_search_query",
+  "searches": [
+    {
+      "query": "site:shibetsutown.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "time": "2026-12-30T01:52:25+09:00",
+      "count": 3,
+      "status": "ok"
+    },
+    {
+      "query": "site:shibetsutown.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "time": "2026-12-30T01:52:26+09:00",
+      "count": 3,
+      "status": "ok"
+    },
+    {
+      "query": "北海道 \"標津町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "time": "2026-12-30T01:52:27+09:00",
+      "count": 3,
+      "status": "ok"
+    },
+    {
+      "query": "site:shibetsutown.jp (\"埋蔵文化財\" OR \"包蔵地\")",
+      "time": "2026-12-30T01:52:28+09:00",
+      "count": 5,
+      "status": "ok"
+    }
+  ],
+  "hits": [
+    {
+      "rank": 1,
+      "search": 1,
+      "position": 1,
+      "title": "標津町職員（文化財担当職員）募集のお知らせ｜標津町職員採用情報｜北海道標津町",
+      "url": "https://shibetsutown.jp/administration/?content=729",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 2,
+      "search": 1,
+      "position": 2,
+      "title": "標津町教育委員会",
+      "url": "https://www.shibetsutown.jp/file/contents/2238/21302/shibetsu-main.pdf#page=78",
+      "old": false,
+      "domain": true,
+      "score": 9,
+      "reason": "行政改善論・職員体制・分布説明"
+    },
+    {
+      "rank": 3,
+      "search": 1,
+      "position": 3,
+      "title": "１　計画作成の背景・目的・・・・・・・・・・・・・・・・・・・",
+      "url": "https://www.shibetsutown.jp/file/contents/2101/19506/shibetsubunkazaikeikaku.pdf#page=81",
+      "old": true,
+      "domain": true,
+      "score": 0,
+      "reason": "取得履歴あり"
+    },
+    {
+      "rank": 4,
+      "search": 2,
+      "position": 1,
+      "title": "標津町文化財保存活用地域計画(概要版)",
+      "url": "https://www.shibetsutown.jp/file/contents/2101/19505/gaiyou.pdf#page=1",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 5,
+      "search": 2,
+      "position": 2,
+      "title": "標津町教育委員会",
+      "url": "https://www.shibetsutown.jp/file/contents/2238/21302/shibetsu-main.pdf#page=26",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 6,
+      "search": 2,
+      "position": 3,
+      "title": "標津町教育委員会",
+      "url": "https://www.shibetsutown.jp/file/contents/2238/21302/shibetsu-main.pdf#page=3",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 7,
+      "search": 3,
+      "position": 1,
+      "title": "第2編　文化財保護の歩みと現状　　　　　　　　　　　　　　　　　　　　　　　　　第5章　埋蔵文化財の保護",
+      "url": "https://www.bunka.go.jp/tokei_hakusho_shuppan/hakusho_nenjihokokusho/archive/pdf/93711601_03.pdf#page=37",
+      "old": false,
+      "domain": false,
+      "score": 10,
+      "reason": "行政改善論・職員体制・分布説明"
+    },
+    {
+      "rank": 8,
+      "search": 3,
+      "position": 2,
+      "title": "<tr><th>施設名</th><th>住所</th",
+      "url": "https://www.kushiro-artmu.jp/monthly_event/2020/20200515.pdf#page=2",
+      "old": false,
+      "domain": false,
+      "score": 1,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 9,
+      "search": 3,
+      "position": 3,
+      "title": "人 文 社 会 科 学 研 究 科 年 報",
+      "url": "https://paperzz.com/doc/6403453/%E4%BA%BA-%E6%96%87-%E7%A4%BE-%E4%BC%9A-%E7%A7%91-%E5%AD%A6-%E7%A0%94-%E7%A9%B6-%E7%A7%91-%E5%B9%B4-%E5%A0%B1",
+      "old": false,
+      "domain": false,
+      "score": 1,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 10,
+      "search": 4,
+      "position": 1,
+      "title": "標津町教育委員会",
+      "url": "https://www.shibetsutown.jp/file/contents/2238/21302/shibetsu-main.pdf#page=37",
+      "old": false,
+      "domain": true,
+      "score": 9,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 11,
+      "search": 4,
+      "position": 2,
+      "title": "標津町教育委員会",
+      "url": "https://www.shibetsutown.jp/file/contents/2238/21302/shibetsu-main.pdf#page=28",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 12,
+      "search": 4,
+      "position": 3,
+      "title": "１　計画作成の背景・目的・・・・・・・・・・・・・・・・・・・",
+      "url": "https://www.shibetsutown.jp/file/contents/2101/19506/shibetsubunkazaikeikaku.pdf#page=39",
+      "old": true,
+      "domain": true,
+      "score": 5,
+      "reason": "行政改善論・職員体制・分布説明"
+    },
+    {
+      "rank": 13,
+      "search": 4,
+      "position": 4,
+      "title": "標津町過疎地域持続的発展市町村計画＜令和３年度～令和７年度＞",
+      "url": "https://www.shibetsutown.jp/file/contents/1609/14148/depopulation_plan_all.pdf#page=51",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 14,
+      "search": 4,
+      "position": 5,
+      "title": "標津町職員（文化財担当職員）募集のお知らせ｜標津町職員採用情報｜北海道標津町",
+      "url": "https://www.shibetsutown.jp/administration/?content=729",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "表示情報による選定外"
+    }
+  ],
+  "views": [
+    {
+      "rank": 7,
+      "time": "2026-12-30T01:52:29+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    },
+    {
+      "rank": 2,
+      "time": "2026-12-30T01:52:29+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    },
+    {
+      "rank": 12,
+      "time": "2026-12-30T01:52:29+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "count": 14,
+  "status": "ok",
+  "links": {
+    "root": {
+      "url": "https://www.shibetsutown.jp/organization/detail.html?content=22",
+      "time": "2026-12-30T01:52:24+09:00",
+      "method": "curl",
+      "status": "ok",
+      "http": 200,
+      "redirect": "https://www.shibetsutown.jp/organization/detail.html",
+      "sha256": "6e9a6d81e48315d6b576e1e54ba9cb047715175b20bba52c49ac35a03b366725",
+      "content_type": "text/html",
+      "ocr_pages": [],
+      "curl_code": 0
+    },
+    "candidates": [
+      {
+        "url": "https://www.shibetsutown.jp/culture/?category=37",
+        "label": "標津町生涯学習センター「あすぱる」",
+        "priority": 1,
+        "old": false,
+        "fetch": {
+          "url": "https://www.shibetsutown.jp/culture/?category=37",
+          "time": "2026-12-30T01:52:29+09:00",
+          "method": "curl",
+          "status": "ok",
+          "http": 200,
+          "redirect": "https://www.shibetsutown.jp/culture/",
+          "sha256": "202a4979573a819eaf77ac91a7ac038fbc62f36d7f8db96f9c9caa514e2e86c3",
+          "content_type": "text/html",
+          "ocr_pages": [],
+          "curl_code": 0,
+          "matches": 0
+        },
+        "reason": "関連語未検出"
+      },
+      {
+        "url": "https://www.shibetsutown.jp/culture/?category=38",
+        "label": "川北生涯学習センター",
+        "priority": 1,
+        "old": false,
+        "fetch": {
+          "url": "https://www.shibetsutown.jp/culture/?category=38",
+          "time": "2026-12-30T01:52:32+09:00",
+          "method": "curl",
+          "status": "ok",
+          "http": 200,
+          "redirect": "https://www.shibetsutown.jp/culture/",
+          "sha256": "6c9e27d2732f02adec73e1aa2077684132d676503f83373aac6acbb975f5a2ae",
+          "content_type": "text/html",
+          "ocr_pages": [],
+          "curl_code": 0,
+          "matches": 0
+        },
+        "reason": "関連語未検出"
+      }
+    ]
+  },
+  "decision": {
+    "note": "再探索14件（延べ）。行政改善論・職員体制・分布説明。該否案内の原文は未採録。"
+  }
+}

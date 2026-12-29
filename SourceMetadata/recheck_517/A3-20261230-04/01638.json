@@ -1,0 +1,190 @@
+{
+  "uid": "01638",
+  "query": [
+    "site:vill.nakasatsunai.hokkaido.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+    "site:vill.nakasatsunai.hokkaido.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+    "北海道 \"中札内村\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+    "site:vill.nakasatsunai.hokkaido.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+  ],
+  "time": "2026-12-30T01:52:25+09:00",
+  "service": "web.run system2_search_query",
+  "searches": [
+    {
+      "query": "site:vill.nakasatsunai.hokkaido.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "time": "2026-12-30T01:52:25+09:00",
+      "count": 0,
+      "status": "zero"
+    },
+    {
+      "query": "site:vill.nakasatsunai.hokkaido.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "time": "2026-12-30T01:52:26+09:00",
+      "count": 1,
+      "status": "ok"
+    },
+    {
+      "query": "北海道 \"中札内村\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "time": "2026-12-30T01:52:27+09:00",
+      "count": 3,
+      "status": "ok"
+    },
+    {
+      "query": "site:vill.nakasatsunai.hokkaido.jp (\"埋蔵文化財\" OR \"包蔵地\")",
+      "time": "2026-12-30T01:52:28+09:00",
+      "count": 2,
+      "status": "ok"
+    }
+  ],
+  "hits": [
+    {
+      "rank": 1,
+      "search": 2,
+      "position": 1,
+      "title": "<4D6963726F736F667420576F7264202D2092868AD495F18D908F918F4390B394C55F323430343136>",
+      "url": "https://www.vill.nakasatsunai.hokkaido.jp/output/contents/file/release/2404/27671/chukanhoukoku_Part2.pdf#page=55",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 2,
+      "search": 3,
+      "position": 1,
+      "title": "中札内村の役所調査｜洪水ハザードマップ | Ai-Smart重説",
+      "url": "https://ai-zyusetu.com/guide/yakucho/hokkaido/nakasatsunai",
+      "old": false,
+      "domain": false,
+      "score": 6,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 3,
+      "search": 3,
+      "position": 2,
+      "title": "令和３年第７回新ひだか町議会定例会会議録",
+      "url": "https://www.shinhidaka-hokkaido.jp/gikai/kaigiroku/R03/R0312T_02.html",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 4,
+      "search": 3,
+      "position": 3,
+      "title": "帯広市一般・特別会計主要な施策の成果",
+      "url": "https://happylibus.com/doc/176887/%E5%B8%AF%E5%BA%83%E5%B8%82%E4%B8%80%E8%88%AC%E3%83%BB%E7%89%B9%E5%88%A5%E4%BC%9A%E8%A8%88%E4%B8%BB%E8%A6%81%E3%81%AA%E6%96%BD%E7%AD%96%E3%81%AE%E6%88%90%E6%9E%9C",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 5,
+      "search": 4,
+      "position": 1,
+      "title": "（6）芸術文化・文化財",
+      "url": "https://www.vill.nakasatsunai.hokkaido.jp/output/contents/file/release/37/4052/syakaikyouikukeikakup.pdf#page=18",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "保全施策・調査年表"
+    },
+    {
+      "rank": 6,
+      "search": 4,
+      "position": 2,
+      "title": "# 平成を振り返る〈後編〉",
+      "url": "https://www.vill.nakasatsunai.hokkaido.jp/output/contents/file/release/857/6909/2019-06.pdf#page=2",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "保全施策・調査年表"
+    }
+  ],
+  "views": [
+    {
+      "rank": 5,
+      "time": "2026-12-30T01:52:29+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    },
+    {
+      "rank": 6,
+      "time": "2026-12-30T01:52:29+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "count": 6,
+  "status": "ok",
+  "links": {
+    "root": {
+      "url": "https://www.vill.nakasatsunai.hokkaido.jp/kyouiku/iinkai/iinkai/",
+      "time": "2026-12-30T01:52:24+09:00",
+      "method": "curl",
+      "status": "ok",
+      "http": 200,
+      "redirect": "https://www.vill.nakasatsunai.hokkaido.jp/kyouiku/iinkai/iinkai/",
+      "sha256": "d157c11aa9b9dc7173948a29435a537a9f2a99c33a5a4a06dd762060ddf4c93e",
+      "content_type": "text/html",
+      "ocr_pages": [],
+      "curl_code": 0
+    },
+    "candidates": [
+      {
+        "url": "https://www.vill.nakasatsunai.hokkaido.jp/kyouiku/syakaikyouiku/",
+        "label": "社会教育",
+        "priority": 1,
+        "old": false,
+        "fetch": {
+          "url": "https://www.vill.nakasatsunai.hokkaido.jp/kyouiku/syakaikyouiku/",
+          "time": "2026-12-30T01:52:29+09:00",
+          "method": "curl",
+          "status": "ok",
+          "http": 200,
+          "redirect": "https://www.vill.nakasatsunai.hokkaido.jp/kyouiku/syakaikyouiku/",
+          "sha256": "23a1c49214facba3aa9f3e222db171ecc32a8e0ecfc66a45530980d2a7e065f7",
+          "content_type": "text/html",
+          "ocr_pages": [],
+          "curl_code": 0,
+          "matches": 0
+        },
+        "reason": "関連語未検出"
+      },
+      {
+        "url": "https://www.vill.nakasatsunai.hokkaido.jp/kyouiku/shisetsu/",
+        "label": "社会教育施設",
+        "priority": 1,
+        "old": false,
+        "fetch": {
+          "url": "https://www.vill.nakasatsunai.hokkaido.jp/kyouiku/shisetsu/",
+          "time": "2026-12-30T01:52:34+09:00",
+          "method": "curl",
+          "status": "ok",
+          "http": 200,
+          "redirect": "https://www.vill.nakasatsunai.hokkaido.jp/kyouiku/shisetsu/",
+          "sha256": "307f63e2be79126a18305fd73738e85398011d896d79397a7450d1c52ba29119",
+          "content_type": "text/html",
+          "ocr_pages": [],
+          "curl_code": 0,
+          "matches": 0
+        },
+        "reason": "関連語未検出"
+      }
+    ]
+  },
+  "decision": {
+    "note": "再探索6件（延べ）。保全施策・調査年表。該否案内の原文は未採録。"
+  }
+}

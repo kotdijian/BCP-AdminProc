@@ -1,0 +1,104 @@
+{
+  "uid": "01562",
+  "query": [
+    "site:vill.nishiokoppe.lg.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+    "site:vill.nishiokoppe.lg.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+    "北海道 \"西興部村\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+    "site:vill.nishiokoppe.lg.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+  ],
+  "time": "2026-12-30T01:52:25+09:00",
+  "service": "web.run system2_search_query",
+  "searches": [
+    {
+      "query": "site:vill.nishiokoppe.lg.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "time": "2026-12-30T01:52:25+09:00",
+      "count": 0,
+      "status": "zero"
+    },
+    {
+      "query": "site:vill.nishiokoppe.lg.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "time": "2026-12-30T01:52:26+09:00",
+      "count": 1,
+      "status": "ok"
+    },
+    {
+      "query": "北海道 \"西興部村\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "time": "2026-12-30T01:52:27+09:00",
+      "count": 3,
+      "status": "ok"
+    },
+    {
+      "query": "site:vill.nishiokoppe.lg.jp (\"埋蔵文化財\" OR \"包蔵地\")",
+      "time": "2026-12-30T01:52:28+09:00",
+      "count": 0,
+      "status": "zero"
+    }
+  ],
+  "hits": [
+    {
+      "rank": 1,
+      "search": 2,
+      "position": 1,
+      "title": "Microsoft Word - ★溶け込み［西興部村_R8-12］_道事前協議",
+      "url": "https://www.vill.nishiokoppe.lg.jp/section/kikaku/hhlo2b000000ag3v-att/hhlo2b000000ag7d.pdf#page=52",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 2,
+      "search": 3,
+      "position": 1,
+      "title": "幻の鉄道・軌道線形の復元～地形図に記載されなかった鉄路",
+      "url": "https://nigochu.xsrv.jp/chap4.html",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 3,
+      "search": 3,
+      "position": 2,
+      "title": "平成28年度前期連携講座一覧（ガイドブック",
+      "url": "https://paperzz.com/doc/5893346/%E5%B9%B3%E6%88%9028%E5%B9%B4%E5%BA%A6%E5%89%8D%E6%9C%9F%E9%80%A3%E6%90%BA%E8%AC%9B%E5%BA%A7%E4%B8%80%E8%A6%A7%EF%BC%88%E3%82%AC%E3%82%A4%E3%83%89%E3%83%96%E3%83%83%E3%82%AF",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 4,
+      "search": 3,
+      "position": 3,
+      "title": "緩行転車 : 2015年08月",
+      "url": "https://aj31076.doorblog.jp/archives/2015-08.html",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    }
+  ],
+  "views": [],
+  "count": 4,
+  "status": "ok",
+  "links": {
+    "root": {
+      "url": "https://www.vill.nishiokoppe.lg.jp/section/kyouiku/i2lndh000000cq93.html",
+      "time": "2026-12-30T01:52:24+09:00",
+      "method": "curl",
+      "status": "ok",
+      "http": 200,
+      "redirect": "https://www.vill.nishiokoppe.lg.jp/section/kyouiku/i2lndh000000cq93.html",
+      "sha256": "51613f05b88f2ea4746725bc9409889a1f56f26b2116deb5f76e3ec178cce8bf",
+      "content_type": "text/html",
+      "ocr_pages": [],
+      "curl_code": 0
+    },
+    "candidates": []
+  },
+  "decision": {
+    "note": "再探索4件（延べ）。地元案内候補なし。該否案内の原文は未採録。"
+  }
+}

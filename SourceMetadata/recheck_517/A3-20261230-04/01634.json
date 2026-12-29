@@ -1,0 +1,269 @@
+{
+  "uid": "01634",
+  "query": [
+    "site:town.shikaoi.lg.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+    "site:town.shikaoi.lg.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+    "北海道 \"鹿追町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+    "site:town.shikaoi.lg.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+  ],
+  "time": "2026-12-30T01:52:25+09:00",
+  "service": "web.run system2_search_query",
+  "searches": [
+    {
+      "query": "site:town.shikaoi.lg.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "time": "2026-12-30T01:52:25+09:00",
+      "count": 0,
+      "status": "zero"
+    },
+    {
+      "query": "site:town.shikaoi.lg.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "time": "2026-12-30T01:52:26+09:00",
+      "count": 5,
+      "status": "ok"
+    },
+    {
+      "query": "北海道 \"鹿追町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "time": "2026-12-30T01:52:27+09:00",
+      "count": 4,
+      "status": "ok"
+    },
+    {
+      "query": "site:town.shikaoi.lg.jp (\"埋蔵文化財\" OR \"包蔵地\")",
+      "time": "2026-12-30T01:52:28+09:00",
+      "count": 5,
+      "status": "ok"
+    }
+  ],
+  "hits": [
+    {
+      "rank": 1,
+      "search": 2,
+      "position": 1,
+      "title": "用語解説は、各分野",
+      "url": "https://www.town.shikaoi.lg.jp/file/contents/3049/27235/sakuteikaigi03.pdf#page=11",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 2,
+      "search": 2,
+      "position": 2,
+      "title": "| 項目群（上から） | 番号",
+      "url": "https://www.town.shikaoi.lg.jp/file/contents/1636/11747/kihonkousou.pdf#page=31",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 3,
+      "search": 2,
+      "position": 3,
+      "title": "**愛・夢・笑顔 あふれる未来へ ～支え合",
+      "url": "https://www.town.shikaoi.lg.jp/file/contents/3049/27529/kouki_sougoukeikaku_view.pdf#page=16",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 4,
+      "search": 2,
+      "position": 4,
+      "title": "4. 子育",
+      "url": "https://www.town.shikaoi.lg.jp/file/contents/1636/11747/honpen.pdf#page=30",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 5,
+      "search": 2,
+      "position": 5,
+      "title": "2　計",
+      "url": "https://www.town.shikaoi.lg.jp/file/contents/3049/27529/kouki_sougoukeikaku_view.pdf#page=2",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 6,
+      "search": 3,
+      "position": 1,
+      "title": "レイヤー図鑑｜MAPRISE が重ねて見られる地図レイヤー | MAPRISE",
+      "url": "https://maprise.jp/ja/layers/",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 7,
+      "search": 3,
+      "position": 2,
+      "title": "目次 - 千歳市",
+      "url": "https://happylibus.com/doc/391782/%E7%9B%AE%E6%AC%A1---%E5%8D%83%E6%AD%B3%E5%B8%82",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 8,
+      "search": 3,
+      "position": 3,
+      "title": "ニュースレポート中央会 2016年6月号（No.723）｜北海道中小企業団体中央会　本文テキスト",
+      "url": "https://uba.ne.jp/newsreport/201606/text.html",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 9,
+      "search": 3,
+      "position": 4,
+      "title": "新着記事一覧 | 江別市ブログ - 楽天ブログ",
+      "url": "https://plaza.rakuten.co.jp/ebetsu01/diaryall/",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 10,
+      "search": 4,
+      "position": 1,
+      "title": "めます。また、分かりやすい情報の提供について検討します。",
+      "url": "https://www.town.shikaoi.lg.jp/file/contents/426/2996/machi_hito_shigoto.pdf#page=66",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "保存活動の方針"
+    },
+    {
+      "rank": 11,
+      "search": 4,
+      "position": 2,
+      "title": "第７期鹿追町総合計画",
+      "url": "https://www.town.shikaoi.lg.jp/file/contents/3049/27530/kouki_sougoukeikaku_print.pdf#page=73",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "保存活動の方針"
+    },
+    {
+      "rank": 12,
+      "search": 4,
+      "position": 3,
+      "title": "第6期鹿追町総合計画H23～32年度",
+      "url": "https://www.town.shikaoi.lg.jp/file/contents/402/2919/6th-sougoukeikaku-full.pdf#page=75",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "保存活動の方針"
+    },
+    {
+      "rank": 13,
+      "search": 4,
+      "position": 4,
+      "title": "6　芸術文化（神田日勝記念美術館・文化財）",
+      "url": "https://www.town.shikaoi.lg.jp/file/contents/3049/27233/shingikai03.pdf#page=29",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 14,
+      "search": 4,
+      "position": 5,
+      "title": "第2章　お互いの価値観を認め合い、確かな自分づくりを育む教育をめざして",
+      "url": "https://www.town.shikaoi.lg.jp/file/contents/1636/11747/honpen.pdf#page=68",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "表示情報による選定外"
+    }
+  ],
+  "views": [
+    {
+      "rank": 10,
+      "time": "2026-12-30T01:52:29+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    },
+    {
+      "rank": 11,
+      "time": "2026-12-30T01:52:29+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    },
+    {
+      "rank": 12,
+      "time": "2026-12-30T01:52:29+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "count": 14,
+  "status": "ok",
+  "links": {
+    "root": {
+      "url": "https://www.town.shikaoi.lg.jp/kyouiku/3603/",
+      "time": "2026-12-30T01:52:24+09:00",
+      "method": "curl",
+      "status": "ok",
+      "http": 200,
+      "redirect": "https://www.town.shikaoi.lg.jp/kyouiku/3603/",
+      "sha256": "bfb8c1fc9fbf11de62d6d1c387e7c9cfaf270592119334300d5e0b8c59965fc7",
+      "content_type": "text/html",
+      "ocr_pages": [],
+      "curl_code": 0
+    },
+    "candidates": [
+      {
+        "url": "https://www.town.shikaoi.lg.jp/gyosei/soshiki/kyoikuiinkai/",
+        "label": "教育委員会（学校教育課・社会教育課）",
+        "priority": 1,
+        "old": false,
+        "fetch": {
+          "url": "https://www.town.shikaoi.lg.jp/gyosei/soshiki/kyoikuiinkai/",
+          "time": "2026-12-30T01:52:30+09:00",
+          "method": "curl",
+          "status": "ok",
+          "http": 200,
+          "redirect": "https://www.town.shikaoi.lg.jp/gyosei/soshiki/kyoikuiinkai/",
+          "sha256": "0e953d94b38595ce8143b974008396e136bde5e928bb90259ea00b48979323a5",
+          "content_type": "text/html",
+          "ocr_pages": [],
+          "curl_code": 0,
+          "matches": 0
+        },
+        "reason": "関連語未検出"
+      }
+    ]
+  },
+  "decision": {
+    "note": "再探索14件（延べ）。保存活動の方針。該否案内の原文は未採録。"
+  }
+}

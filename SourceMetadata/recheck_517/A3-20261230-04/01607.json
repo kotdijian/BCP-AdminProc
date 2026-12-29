@@ -1,0 +1,105 @@
+{
+  "uid": "01607",
+  "query": [
+    "site:town.urakawa.hokkaido.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+    "site:town.urakawa.hokkaido.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+    "北海道 \"浦河町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+    "site:town.urakawa.hokkaido.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+  ],
+  "time": "2026-12-30T01:52:25+09:00",
+  "service": "web.run system2_search_query",
+  "searches": [
+    {
+      "query": "site:town.urakawa.hokkaido.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "time": "2026-12-30T01:52:25+09:00",
+      "count": 0,
+      "status": "zero"
+    },
+    {
+      "query": "site:town.urakawa.hokkaido.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "time": "2026-12-30T01:52:26+09:00",
+      "count": 0,
+      "status": "zero"
+    },
+    {
+      "query": "北海道 \"浦河町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "time": "2026-12-30T01:52:27+09:00",
+      "count": 3,
+      "status": "ok"
+    },
+    {
+      "query": "site:town.urakawa.hokkaido.jp (\"埋蔵文化財\" OR \"包蔵地\")",
+      "time": "2026-12-30T01:52:28+09:00",
+      "count": 0,
+      "status": "zero"
+    }
+  ],
+  "hits": [
+    {
+      "rank": 1,
+      "search": 3,
+      "position": 1,
+      "title": "Microsoft Word - （公財）北海道埋蔵文化財センター定款",
+      "url": "https://koueki.jp/d/wp-content/uploads/2019/07/domaibun.pdf#page=33",
+      "old": false,
+      "domain": false,
+      "score": 10,
+      "reason": "発掘調査報告書"
+    },
+    {
+      "rank": 2,
+      "search": 3,
+      "position": 2,
+      "title": "JRA 〜 の在庫検索結果 / 日本の古本屋",
+      "url": "https://www.kosho.or.jp/search/JRA",
+      "old": false,
+      "domain": false,
+      "score": 1,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 3,
+      "search": 3,
+      "position": 3,
+      "title": "北海道の港「地方湾港」 | もっともっと北海道",
+      "url": "https://goldsky.biz/chihoukouwan/",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    }
+  ],
+  "views": [
+    {
+      "rank": 1,
+      "time": "2026-12-30T01:52:29+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "count": 3,
+  "status": "ok",
+  "links": {
+    "root": {
+      "url": "https://www.town.urakawa.hokkaido.jp/reiki/reiki_honbun/a180RG00000194.html",
+      "time": "2026-12-30T01:52:24+09:00",
+      "method": "curl",
+      "status": "ok",
+      "http": 200,
+      "redirect": "https://www.town.urakawa.hokkaido.jp/reiki/reiki_honbun/a180RG00000194.html",
+      "sha256": "f55d6d9e1f3962e51e8333d33e33a4e02815faac4ed84f6976262c0e2a9cdeb2",
+      "content_type": "text/html",
+      "ocr_pages": [],
+      "curl_code": 0
+    },
+    "candidates": []
+  },
+  "decision": {
+    "note": "再探索3件（延べ）。発掘調査報告書。該否案内の原文は未採録。"
+  }
+}

@@ -1,0 +1,127 @@
+{
+  "batch_id": "A3-20261230-04",
+  "base": "3ac7e8f3da829f85261354e8556afddf2f116768",
+  "group": "A3",
+  "scope": "4式各上位5件。前回取得URLを照合し未取得の公式案内・添付・様式を優先。登録先のリンクも調査し、検索候補を最大3件開き、必要時にリンクや該当頁を追跡。検索断片のみでは採録しない。",
+  "queries": {
+    "01562": [
+      "site:vill.nishiokoppe.lg.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "site:vill.nishiokoppe.lg.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "北海道 \"西興部村\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "site:vill.nishiokoppe.lg.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+    ],
+    "01575": [
+      "site:town.sobetsu.lg.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "site:town.sobetsu.lg.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "北海道 \"壮瞥町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "site:town.sobetsu.lg.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+    ],
+    "01607": [
+      "site:town.urakawa.hokkaido.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "site:town.urakawa.hokkaido.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "北海道 \"浦河町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "site:town.urakawa.hokkaido.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+    ],
+    "01634": [
+      "site:town.shikaoi.lg.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "site:town.shikaoi.lg.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "北海道 \"鹿追町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "site:town.shikaoi.lg.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+    ],
+    "01635": [
+      "site:shintoku-town.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "site:shintoku-town.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "北海道 \"新得町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "site:shintoku-town.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+    ],
+    "01638": [
+      "site:vill.nakasatsunai.hokkaido.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "site:vill.nakasatsunai.hokkaido.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "北海道 \"中札内村\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "site:vill.nakasatsunai.hokkaido.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+    ],
+    "01641": [
+      "site:town.taiki.hokkaido.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "site:town.taiki.hokkaido.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "北海道 \"大樹町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "site:town.taiki.hokkaido.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+    ],
+    "01649": [
+      "site:urahoro.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "site:urahoro.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "北海道 \"浦幌町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "site:urahoro.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+    ],
+    "01693": [
+      "site:shibetsutown.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "site:shibetsutown.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "北海道 \"標津町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "site:shibetsutown.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+    ],
+    "02381": [
+      "site:town.itayanagi.aomori.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "site:town.itayanagi.aomori.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "青森県 \"板柳町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "site:town.itayanagi.aomori.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+    ]
+  },
+  "references": {
+    "01562": "https://www.vill.nishiokoppe.lg.jp/section/kyouiku/i2lndh000000cq93.html",
+    "01575": "https://www.town.sobetsu.lg.jp/iju/kyo/2025/07/yozora250725.html",
+    "01607": "https://www.town.urakawa.hokkaido.jp/reiki/reiki_honbun/a180RG00000194.html",
+    "01634": "https://www.town.shikaoi.lg.jp/kyouiku/3603/",
+    "01635": "https://www.shintoku-town.jp/bunka-sports/bunka/",
+    "01638": "https://www.vill.nakasatsunai.hokkaido.jp/kyouiku/iinkai/iinkai/",
+    "01641": "https://www.town.taiki.hokkaido.jp/soshiki/gakkokyoikuka/2/486.html",
+    "01649": "https://www.urahoro.jp/education/?content=1354",
+    "01693": "https://www.shibetsutown.jp/organization/detail.html?content=22",
+    "02381": "https://www.town.itayanagi.aomori.jp/life/child/kyouikuiinkai_list.html"
+  },
+  "previous": {
+    "01562": [
+      "https://www.vill.nishiokoppe.lg.jp/section/kyouiku/i2lndh000000cq93.html"
+    ],
+    "01575": [
+      "https://www.town.sobetsu.lg.jp/iju/kyo/2025/07/yozora250725.html"
+    ],
+    "01607": [
+      "https://www.town.urakawa.hokkaido.jp/reiki/reiki_honbun/a180RG00000194.html"
+    ],
+    "01634": [
+      "https://www.town.shikaoi.lg.jp/kyouiku/3603/"
+    ],
+    "01635": [
+      "https://www.shintoku-town.jp/bunka-sports/bunka/"
+    ],
+    "01638": [
+      "https://www.vill.nakasatsunai.hokkaido.jp/kyouiku/iinkai/iinkai/"
+    ],
+    "01641": [
+      "https://www.town.taiki.hokkaido.jp/soshiki/gakkokyoikuka/2/486.html",
+      "https://www.town.taiki.hokkaido.jp/soshiki/kikaku/uchu/LC1.data/suijyun2.pdf"
+    ],
+    "01649": [
+      "https://www.urahoro.jp/education/?content=1354"
+    ],
+    "01693": [
+      "https://www.shibetsutown.jp/file/contents/2101/19506/shibetsubunkazaikeikaku.pdf",
+      "https://www.shibetsutown.jp/file/contents/2101/19506/shibetsubunkazaikeikaku.pdf/",
+      "https://www.shibetsutown.jp/organization/detail.html?content=22"
+    ],
+    "02381": [
+      "https://www.town.itayanagi.aomori.jp/life/child/kyouikuiinkai_list.html"
+    ]
+  },
+  "domains": {
+    "01562": "vill.nishiokoppe.lg.jp",
+    "01575": "town.sobetsu.lg.jp",
+    "01607": "town.urakawa.hokkaido.jp",
+    "01634": "town.shikaoi.lg.jp",
+    "01635": "shintoku-town.jp",
+    "01638": "vill.nakasatsunai.hokkaido.jp",
+    "01641": "town.taiki.hokkaido.jp",
+    "01649": "urahoro.jp",
+    "01693": "shibetsutown.jp",
+    "02381": "town.itayanagi.aomori.jp"
+  }
+}

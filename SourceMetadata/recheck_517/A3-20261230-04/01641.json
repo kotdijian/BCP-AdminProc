@@ -1,0 +1,237 @@
+{
+  "uid": "01641",
+  "query": [
+    "site:town.taiki.hokkaido.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+    "site:town.taiki.hokkaido.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+    "北海道 \"大樹町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+    "site:town.taiki.hokkaido.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+  ],
+  "time": "2026-12-30T01:52:25+09:00",
+  "service": "web.run system2_search_query",
+  "searches": [
+    {
+      "query": "site:town.taiki.hokkaido.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "time": "2026-12-30T01:52:25+09:00",
+      "count": 3,
+      "status": "ok"
+    },
+    {
+      "query": "site:town.taiki.hokkaido.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "time": "2026-12-30T01:52:26+09:00",
+      "count": 2,
+      "status": "ok"
+    },
+    {
+      "query": "北海道 \"大樹町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "time": "2026-12-30T01:52:27+09:00",
+      "count": 3,
+      "status": "ok"
+    },
+    {
+      "query": "site:town.taiki.hokkaido.jp (\"埋蔵文化財\" OR \"包蔵地\")",
+      "time": "2026-12-30T01:52:28+09:00",
+      "count": 5,
+      "status": "ok"
+    }
+  ],
+  "hits": [
+    {
+      "rank": 1,
+      "search": 1,
+      "position": 1,
+      "title": "北海道スペースポート整備事業に係る工事のうち、",
+      "url": "https://www.town.taiki.hokkaido.jp/soshiki/kikaku/uchu/LC1.data/suijyun2.pdf#page=16",
+      "old": true,
+      "domain": true,
+      "score": 12,
+      "reason": "当縁番屋跡の既協議工事での施工方法等再確認・立地調査"
+    },
+    {
+      "rank": 2,
+      "search": 1,
+      "position": 2,
+      "title": "北海道スペースポート整備事業に係る工事のうち、",
+      "url": "https://www.town.taiki.hokkaido.jp/soshiki/kikaku/uchu/LC1.data/suijyun2.pdf#page=29",
+      "old": true,
+      "domain": true,
+      "score": 0,
+      "reason": "取得履歴あり"
+    },
+    {
+      "rank": 3,
+      "search": 1,
+      "position": 3,
+      "title": "5. 今後の計画推進に向けた検討",
+      "url": "https://www.town.taiki.hokkaido.jp/material/files/group/4/5_facility.pdf#page=30",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 4,
+      "search": 2,
+      "position": 1,
+      "title": "北海道スペースポート整備事業に係る工事のうち、",
+      "url": "https://www.town.taiki.hokkaido.jp/soshiki/kikaku/uchu/LC1.data/suijyun2.pdf#page=16",
+      "old": true,
+      "domain": true,
+      "score": 12,
+      "reason": "重複"
+    },
+    {
+      "rank": 5,
+      "search": 2,
+      "position": 2,
+      "title": "4. ロケット射場施設の検討",
+      "url": "https://www.town.taiki.hokkaido.jp/soshiki/kikaku/uchu/uchu_town_planning.data/4_facility.pdf#page=38",
+      "old": false,
+      "domain": true,
+      "score": 9,
+      "reason": "当縁番屋跡の既協議工事での施工方法等再確認・立地調査"
+    },
+    {
+      "rank": 6,
+      "search": 3,
+      "position": 1,
+      "title": "北海道建設部土木工事共通仕様書",
+      "url": "https://happylibus.com/doc/229514/%E5%8C%97%E6%B5%B7%E9%81%93%E5%BB%BA%E8%A8%AD%E9%83%A8%E5%9C%9F%E6%9C%A8%E5%B7%A5%E4%BA%8B%E5%85%B1%E9%80%9A%E4%BB%95%E6%A7%98%E6%9B%B8",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 7,
+      "search": 3,
+      "position": 2,
+      "title": "| なんこく移住計画",
+      "url": "https://www.city.nankoku.lg.jp/ijyu/info/",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 8,
+      "search": 3,
+      "position": 3,
+      "title": "東京、23区、調査スタッフ、平日のみOKのアルバイト・求人情報サイト〖フロム・エー ナビ〗パートの仕事も満載",
+      "url": "https://www.froma.com/prefectures/tokyo/job_search/city-tokyo23ku/oc-other/omc-a16001/prf-1064/",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 9,
+      "search": 4,
+      "position": 1,
+      "title": "北海道スペースポート整備事業に係る工事のうち、",
+      "url": "https://www.town.taiki.hokkaido.jp/soshiki/kikaku/uchu/LC1.data/suijyun2.pdf#page=29",
+      "old": true,
+      "domain": true,
+      "score": 0,
+      "reason": "重複"
+    },
+    {
+      "rank": 10,
+      "search": 4,
+      "position": 2,
+      "title": "5. 今後の計画推進に向けた検討",
+      "url": "https://www.town.taiki.hokkaido.jp/material/files/group/4/5_facility.pdf#page=30",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "重複"
+    },
+    {
+      "rank": 11,
+      "search": 4,
+      "position": 3,
+      "title": "北海道スペースポート整備事業に係る工事のうち、",
+      "url": "https://www.town.taiki.hokkaido.jp/soshiki/kikaku/uchu/LC1.data/suijyun2.pdf#page=16",
+      "old": true,
+      "domain": true,
+      "score": 5,
+      "reason": "重複"
+    },
+    {
+      "rank": 12,
+      "search": 4,
+      "position": 4,
+      "title": "2. 文献調査による環境の把握",
+      "url": "https://www.town.taiki.hokkaido.jp/material/files/group/4/2_environment.pdf#page=8",
+      "old": false,
+      "domain": true,
+      "score": 9,
+      "reason": "当縁番屋跡の既協議工事での施工方法等再確認・立地調査"
+    },
+    {
+      "rank": 13,
+      "search": 4,
+      "position": 5,
+      "title": "2. 文献調査による環境の把握",
+      "url": "https://www.town.taiki.hokkaido.jp/soshiki/kikaku/uchu/uchu_town_planning.data/2_environment.pdf#page=2",
+      "old": false,
+      "domain": true,
+      "score": 9,
+      "reason": "表示情報による選定外"
+    }
+  ],
+  "views": [
+    {
+      "rank": 1,
+      "time": "2026-12-30T01:52:29+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    },
+    {
+      "rank": 5,
+      "time": "2026-12-30T01:52:29+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    },
+    {
+      "rank": 12,
+      "time": "2026-12-30T01:52:29+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "count": 13,
+  "status": "ok",
+  "links": {
+    "root": {
+      "url": "https://www.town.taiki.hokkaido.jp/soshiki/gakkokyoikuka/2/486.html",
+      "time": "2026-12-30T01:52:24+09:00",
+      "method": "curl",
+      "status": "ok",
+      "http": 200,
+      "redirect": "https://www.town.taiki.hokkaido.jp/soshiki/gakkokyoikuka/2/486.html",
+      "sha256": "fea0e4c2db8e16e986309b326f06e131a0384080f544c5006e561e1265c87ce6",
+      "content_type": "text/html",
+      "ocr_pages": [],
+      "curl_code": 0
+    },
+    "candidates": []
+  },
+  "decision": {
+    "note": "再探索13件（延べ）。当縁番屋跡の既協議工事での施工方法等再確認・立地調査。該否案内の原文は未採録。"
+  }
+}

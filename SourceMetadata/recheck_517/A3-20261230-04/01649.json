@@ -1,0 +1,167 @@
+{
+  "uid": "01649",
+  "query": [
+    "site:urahoro.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+    "site:urahoro.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+    "北海道 \"浦幌町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+    "site:urahoro.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+  ],
+  "time": "2026-12-30T01:52:25+09:00",
+  "service": "web.run system2_search_query",
+  "searches": [
+    {
+      "query": "site:urahoro.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "time": "2026-12-30T01:52:25+09:00",
+      "count": 0,
+      "status": "zero"
+    },
+    {
+      "query": "site:urahoro.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "time": "2026-12-30T01:52:26+09:00",
+      "count": 4,
+      "status": "ok"
+    },
+    {
+      "query": "北海道 \"浦幌町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "time": "2026-12-30T01:52:27+09:00",
+      "count": 2,
+      "status": "ok"
+    },
+    {
+      "query": "site:urahoro.jp (\"埋蔵文化財\" OR \"包蔵地\")",
+      "time": "2026-12-30T01:52:28+09:00",
+      "count": 0,
+      "status": "zero"
+    }
+  ],
+  "hits": [
+    {
+      "rank": 1,
+      "search": 2,
+      "position": 1,
+      "title": "組織一覧｜手続き・相談｜浦幌町",
+      "url": "https://www.urahoro.jp/administration/?content=3535",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 2,
+      "search": 2,
+      "position": 2,
+      "title": "組織一覧｜手続き・相談｜浦幌町",
+      "url": "https://www.urahoro.jp/welfare/?content=3535",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 3,
+      "search": 2,
+      "position": 3,
+      "title": "組織一覧｜手続き・相談｜浦幌町",
+      "url": "https://urahoro.jp/welfare/?content=3535",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 4,
+      "search": 2,
+      "position": 4,
+      "title": "組織一覧｜手続き・相談｜浦幌町",
+      "url": "https://www.urahoro.jp/life/?content=3535",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 5,
+      "search": 3,
+      "position": 1,
+      "title": "00 表紙",
+      "url": "https://museum-urahoro.jp/wp-content/uploads/2026/04/2026no26.pdf#page=35",
+      "old": false,
+      "domain": false,
+      "score": 1,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 6,
+      "search": 3,
+      "position": 2,
+      "title": "釧路市立博物館館報　考古・人類　2/6",
+      "url": "https://www.city.kushiro.lg.jp/_res/projects/default_project/_page_/001/002/250/kanhou-kouko-436.pdf#page=2",
+      "old": false,
+      "domain": false,
+      "score": 1,
+      "reason": "別ドメイン・優先外"
+    }
+  ],
+  "views": [],
+  "count": 6,
+  "status": "ok",
+  "links": {
+    "root": {
+      "url": "https://www.urahoro.jp/education/?content=1354",
+      "time": "2026-12-30T01:52:24+09:00",
+      "method": "curl",
+      "status": "ok",
+      "http": 200,
+      "redirect": "https://www.urahoro.jp/education/",
+      "sha256": "f8c394a51ce788013092ebaf3f0c70048b24c4eac0d3617ecd253be6a2c6fb3e",
+      "content_type": "text/html",
+      "ocr_pages": [],
+      "curl_code": 0
+    },
+    "candidates": [
+      {
+        "url": "https://www.urahoro.jp/education/?category=32",
+        "label": "社会教育・文化施設",
+        "priority": 1,
+        "old": false,
+        "fetch": {
+          "url": "https://www.urahoro.jp/education/?category=32",
+          "time": "2026-12-30T01:52:29+09:00",
+          "method": "curl",
+          "status": "ok",
+          "http": 200,
+          "redirect": "https://www.urahoro.jp/education/",
+          "sha256": "bff179e0f35a073bb97d33b59a301d6316e7fc2a7b05852ae61afa8673383dae",
+          "content_type": "text/html",
+          "ocr_pages": [],
+          "curl_code": 0,
+          "matches": 0
+        },
+        "reason": "関連語未検出"
+      },
+      {
+        "url": "https://www.urahoro.jp/education/?content=2314",
+        "label": "第10期社会教育中期計画",
+        "priority": 1,
+        "old": false,
+        "fetch": {
+          "url": "https://www.urahoro.jp/education/?content=2314",
+          "time": "2026-12-30T01:52:36+09:00",
+          "method": "curl",
+          "status": "ok",
+          "http": 200,
+          "redirect": "https://www.urahoro.jp/education/",
+          "sha256": "31180a19e9d45120016751fa50bc5c2f9e358c6c05e49fd47f86d7c07eb8366f",
+          "content_type": "text/html",
+          "ocr_pages": [],
+          "curl_code": 0,
+          "matches": 0
+        },
+        "reason": "関連語未検出"
+      }
+    ]
+  },
+  "decision": {
+    "note": "再探索6件（延べ）。地元案内候補なし。該否案内の原文は未採録。"
+  }
+}

@@ -1,0 +1,145 @@
+{
+  "uid": "01635",
+  "query": [
+    "site:shintoku-town.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+    "site:shintoku-town.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+    "北海道 \"新得町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+    "site:shintoku-town.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+  ],
+  "time": "2026-12-30T01:52:25+09:00",
+  "service": "web.run system2_search_query",
+  "searches": [
+    {
+      "query": "site:shintoku-town.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "time": "2026-12-30T01:52:25+09:00",
+      "count": 0,
+      "status": "zero"
+    },
+    {
+      "query": "site:shintoku-town.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "time": "2026-12-30T01:52:26+09:00",
+      "count": 1,
+      "status": "ok"
+    },
+    {
+      "query": "北海道 \"新得町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "time": "2026-12-30T01:52:27+09:00",
+      "count": 3,
+      "status": "ok"
+    },
+    {
+      "query": "site:shintoku-town.jp (\"埋蔵文化財\" OR \"包蔵地\")",
+      "time": "2026-12-30T01:52:28+09:00",
+      "count": 0,
+      "status": "zero"
+    }
+  ],
+  "hits": [
+    {
+      "rank": 1,
+      "search": 2,
+      "position": 1,
+      "title": "仮置場は、発災後に必要面積・収集運搬・処理先等の条件を考慮して選定します。",
+      "url": "https://www.shintoku-town.jp/file/contents/2210/20351/disasterwastedisposalplan.pdf#page=54",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 2,
+      "search": 3,
+      "position": 1,
+      "title": "開発実績 | 札幌の開発行為・土木設計・測量のことなら株式会社 拓殖設計",
+      "url": "https://www.takushoku.co.jp/works.html?m=s",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 3,
+      "search": 3,
+      "position": 2,
+      "title": "見出し不明 jido.html",
+      "url": "https://www.jadsa.or.jp/jido.html",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 4,
+      "search": 3,
+      "position": 3,
+      "title": "Selected_Architectural_Designs_2018",
+      "url": "https://www.slideshare.net/slideshow/selectedarchitecturaldesigns2018/137281832",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    }
+  ],
+  "views": [],
+  "count": 4,
+  "status": "ok",
+  "links": {
+    "root": {
+      "url": "https://www.shintoku-town.jp/bunka-sports/bunka/",
+      "time": "2026-12-30T01:52:24+09:00",
+      "method": "curl",
+      "status": "ok",
+      "http": 200,
+      "redirect": "https://www.shintoku-town.jp/bunka-sports/bunka/",
+      "sha256": "55ba4df3ca81a4ec735c8fb7f6c65783248824a662b9ebc31939e417912a988f",
+      "content_type": "text/html",
+      "ocr_pages": [],
+      "curl_code": 0
+    },
+    "candidates": [
+      {
+        "url": "https://www.shintoku-town.jp/bunka-sports/bunka/sukusuku/",
+        "label": "生涯学習ナビすくすく",
+        "priority": 1,
+        "old": false,
+        "fetch": {
+          "url": "https://www.shintoku-town.jp/bunka-sports/bunka/sukusuku/",
+          "time": "2026-12-30T01:52:30+09:00",
+          "method": "curl",
+          "status": "ok",
+          "http": 200,
+          "redirect": "https://www.shintoku-town.jp/bunka-sports/bunka/sukusuku/",
+          "sha256": "c0b4896028a05e775121ad0f30b8d3e912c141ef113a6b3b4ffbd9116eb114ef",
+          "content_type": "text/html",
+          "ocr_pages": [],
+          "curl_code": 0,
+          "matches": 0
+        },
+        "reason": "関連語未検出"
+      },
+      {
+        "url": "https://www.shintoku-town.jp/bunka-sports/bunka/shiteibunkazai/",
+        "label": "新得町指定文化財",
+        "priority": 1,
+        "old": false,
+        "fetch": {
+          "url": "https://www.shintoku-town.jp/bunka-sports/bunka/shiteibunkazai/",
+          "time": "2026-12-30T01:52:34+09:00",
+          "method": "curl",
+          "status": "ok",
+          "http": 200,
+          "redirect": "https://www.shintoku-town.jp/bunka-sports/bunka/shiteibunkazai/",
+          "sha256": "5aac9deb1897faca5a72a6f5928ad19bf726b014ecd42cb4d6d73064c820efa6",
+          "content_type": "text/html",
+          "ocr_pages": [],
+          "curl_code": 0,
+          "matches": 0
+        },
+        "reason": "関連語未検出"
+      }
+    ]
+  },
+  "decision": {
+    "note": "再探索4件（延べ）。地元案内候補なし。該否案内の原文は未採録。"
+  }
+}
