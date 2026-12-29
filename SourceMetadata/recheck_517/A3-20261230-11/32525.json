@@ -1,0 +1,103 @@
+{
+  "uid": "32525",
+  "query": [
+    "site:town.ama.shimane.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+    "site:town.ama.shimane.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+    "島根県 \"海士町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+    "site:town.ama.shimane.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+  ],
+  "time": "2026-12-30T01:57:24+09:00",
+  "service": "web.run system2_search_query",
+  "searches": [
+    {
+      "query": "site:town.ama.shimane.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "time": "2026-12-30T01:57:24+09:00",
+      "count": 0,
+      "status": "zero"
+    },
+    {
+      "query": "site:town.ama.shimane.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "time": "2026-12-30T01:57:25+09:00",
+      "count": 0,
+      "status": "zero"
+    },
+    {
+      "query": "島根県 \"海士町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "time": "2026-12-30T01:57:26+09:00",
+      "count": 2,
+      "status": "ok"
+    },
+    {
+      "query": "site:town.ama.shimane.jp (\"埋蔵文化財\" OR \"包蔵地\")",
+      "time": "2026-12-30T01:57:27+09:00",
+      "count": 0,
+      "status": "zero"
+    }
+  ],
+  "hits": [
+    {
+      "rank": 1,
+      "search": 3,
+      "position": 1,
+      "title": "島根県教育委員会",
+      "url": "https://www1.pref.shimane.lg.jp/life/bunka/bunkazai/tayori/kankoubutu/nenpou.data/R6nennpou.pdf#page=17",
+      "old": false,
+      "domain": false,
+      "score": 6,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 2,
+      "search": 3,
+      "position": 2,
+      "title": "埋蔵文化財調査センター年報32（令和５年度）.indd",
+      "url": "https://www.pref.shimane.lg.jp/life/bunka/bunkazai/tayori/kankoubutu/nenpou.data/R5nempo.pdf#page=18",
+      "old": false,
+      "domain": false,
+      "score": 5,
+      "reason": "別ドメイン・優先外"
+    }
+  ],
+  "views": [],
+  "count": 2,
+  "status": "ok",
+  "links": {
+    "root": {
+      "url": "https://www.town.ama.shimane.jp/torikumi-shisetsu/torikumi/kyoui",
+      "time": "2026-12-30T01:57:24+09:00",
+      "method": "curl",
+      "status": "ok",
+      "http": 200,
+      "redirect": "https://www.town.ama.shimane.jp/torikumi-shisetsu/torikumi/kyoui",
+      "sha256": "11d47f6cd09e6519eb1990d46192e9e74a394c48dad6ff4cb8c1443b0a97fc43",
+      "content_type": "text/html",
+      "ocr_pages": [],
+      "curl_code": 0
+    },
+    "candidates": [
+      {
+        "url": "https://www.town.ama.shimane.jp/kurashi-tetsuduki/bunka-sports/bunka/1tbofvyngk",
+        "label": "指定文化財一覧 ページへ",
+        "priority": 1,
+        "old": false,
+        "fetch": {
+          "url": "https://www.town.ama.shimane.jp/kurashi-tetsuduki/bunka-sports/bunka/1tbofvyngk",
+          "time": "2026-12-30T01:57:29+09:00",
+          "method": "curl",
+          "status": "ok",
+          "http": 200,
+          "redirect": "https://www.town.ama.shimane.jp/kurashi-tetsuduki/bunka-sports/bunka/1tbofvyngk",
+          "sha256": "79733d9841693db9a071cd881ff3182fa8f8b38fcbd055d3fce028ba069bfd69",
+          "content_type": "text/html",
+          "ocr_pages": [],
+          "curl_code": 0,
+          "matches": 0
+        },
+        "reason": "関連語未検出"
+      }
+    ]
+  },
+  "decision": {
+    "note": "再探索2件（延べ）。地元案内候補なし。該否案内の原文は未採録。"
+  }
+}

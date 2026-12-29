@@ -1,0 +1,125 @@
+{
+  "uid": "35321",
+  "query": [
+    "site:town.waki.lg.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+    "site:town.waki.lg.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+    "山口県 \"和木町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+    "site:town.waki.lg.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+  ],
+  "time": "2026-12-30T01:57:24+09:00",
+  "service": "web.run system2_search_query",
+  "searches": [
+    {
+      "query": "site:town.waki.lg.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "time": "2026-12-30T01:57:24+09:00",
+      "count": 0,
+      "status": "zero"
+    },
+    {
+      "query": "site:town.waki.lg.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "time": "2026-12-30T01:57:25+09:00",
+      "count": 1,
+      "status": "ok"
+    },
+    {
+      "query": "山口県 \"和木町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "time": "2026-12-30T01:57:26+09:00",
+      "count": 3,
+      "status": "ok"
+    },
+    {
+      "query": "site:town.waki.lg.jp (\"埋蔵文化財\" OR \"包蔵地\")",
+      "time": "2026-12-30T01:57:27+09:00",
+      "count": 0,
+      "status": "zero"
+    }
+  ],
+  "hits": [
+    {
+      "rank": 1,
+      "search": 2,
+      "position": 1,
+      "title": "和木町国土強靭化地域計画",
+      "url": "https://www.town.waki.lg.jp/uploaded/attachment/3674.pdf#page=12",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 2,
+      "search": 3,
+      "position": 1,
+      "title": "「周知の埋蔵文化財包蔵地」において土木工事等を実施する際の手続き - 山口県ホームページ",
+      "url": "https://www.pref.yamaguchi.lg.jp/soshiki/97/234684.html",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 3,
+      "search": 3,
+      "position": 2,
+      "title": "山口県環境配慮事例集",
+      "url": "https://happylibus.com/doc/756313/%E5%B1%B1%E5%8F%A3%E7%9C%8C%E7%92%B0%E5%A2%83%E9%85%8D%E6%85%AE%E4%BA%8B%E4%BE%8B%E9%9B%86",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 4,
+      "search": 3,
+      "position": 3,
+      "title": "八戸の歩き方ブログ｜青森八戸の乗り物、通信ネタ: 路線バス アーカイブ",
+      "url": "https://8nohe.info/blog/archives/cat2/index.html",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    }
+  ],
+  "views": [],
+  "count": 4,
+  "status": "ok",
+  "links": {
+    "root": {
+      "url": "https://www.town.waki.lg.jp/soshiki/8/index-2.html",
+      "time": "2026-12-30T01:57:24+09:00",
+      "method": "curl",
+      "status": "ok",
+      "http": 200,
+      "redirect": "https://www.town.waki.lg.jp/soshiki/8/index-2.html",
+      "sha256": "d55be1e4a6f7e25d96ec15af7ed30d6f3713711754ced7654e8a357afb646857",
+      "content_type": "text/html",
+      "ocr_pages": [],
+      "curl_code": 0
+    },
+    "candidates": [
+      {
+        "url": "https://www.town.waki.lg.jp/soshiki/8/333.html",
+        "label": "社会教育施設の減免基準について",
+        "priority": 1,
+        "old": false,
+        "fetch": {
+          "url": "https://www.town.waki.lg.jp/soshiki/8/333.html",
+          "time": "2026-12-30T01:57:28+09:00",
+          "method": "curl",
+          "status": "ok",
+          "http": 200,
+          "redirect": "https://www.town.waki.lg.jp/soshiki/8/333.html",
+          "sha256": "a4ef261e03361ae877c814f2ecd3d48eb26d6e5b0045b2cb07cebbf54135a0d4",
+          "content_type": "text/html",
+          "ocr_pages": [],
+          "curl_code": 0,
+          "matches": 0
+        },
+        "reason": "関連語未検出"
+      }
+    ]
+  },
+  "decision": {
+    "note": "再探索4件（延べ）。地元案内候補なし。該否案内の原文は未採録。"
+  }
+}

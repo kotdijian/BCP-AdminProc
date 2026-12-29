@@ -1,0 +1,114 @@
+{
+  "uid": "32527",
+  "query": [
+    "site:vill.chibu.lg.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+    "site:vill.chibu.lg.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+    "島根県 \"知夫村\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+    "site:vill.chibu.lg.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+  ],
+  "time": "2026-12-30T01:57:24+09:00",
+  "service": "web.run system2_search_query",
+  "searches": [
+    {
+      "query": "site:vill.chibu.lg.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "time": "2026-12-30T01:57:24+09:00",
+      "count": 0,
+      "status": "zero"
+    },
+    {
+      "query": "site:vill.chibu.lg.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "time": "2026-12-30T01:57:25+09:00",
+      "count": 0,
+      "status": "zero"
+    },
+    {
+      "query": "島根県 \"知夫村\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "time": "2026-12-30T01:57:26+09:00",
+      "count": 3,
+      "status": "ok"
+    },
+    {
+      "query": "site:vill.chibu.lg.jp (\"埋蔵文化財\" OR \"包蔵地\")",
+      "time": "2026-12-30T01:57:27+09:00",
+      "count": 0,
+      "status": "zero"
+    }
+  ],
+  "hits": [
+    {
+      "rank": 1,
+      "search": 3,
+      "position": 1,
+      "title": "八戸の歩き方ブログ｜青森八戸の乗り物、通信ネタ: 路線バス アーカイブ",
+      "url": "https://8nohe.info/blog/archives/cat2/index.html",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 2,
+      "search": 3,
+      "position": 2,
+      "title": "1 共同研究 - 国立歴史民俗博物館",
+      "url": "https://manualzilla.com/doc/6636304/1-%E5%85%B1%E5%90%8C%E7%A0%94%E7%A9%B6---%E5%9B%BD%E7%AB%8B%E6%AD%B4%E5%8F%B2%E6%B0%91%E4%BF%97%E5%8D%9A%E7%89%A9%E9%A4%A8",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 3,
+      "search": 3,
+      "position": 3,
+      "title": "はてなアンテナ - sokkirokuのアンテナ",
+      "url": "https://a.hatena.ne.jp/sokkiroku/?gid=++%EF%BF%BD%EF%BF%BD%E8%86%A9%EF%BF%BD%EF%BF%BD%E9%B0%B9%E7%94%B3%E9%90%83%E7%B7%92%E7%94%B3%E7%B5%BD%E6%82%9F%EF%BF%BD%E6%B8%87%EF%BF%BD%EF%BF%BD%E9%90%83%EF%BF%BD417064++%EF%BF%BD%EF%BF%BD%E8%86%A9%EF%BF%BD%EF%BF%BD%E9%B0%B9%E7%94%B3%E9%90%83%E7%B7%92%E7%94%B3%E7%B5%BD%E6%82%9F%EF%BF%BD%E6%B8%87%EF%BF%BD%EF%BF%BD%E9%90%83%EF%BF%BD",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    }
+  ],
+  "views": [],
+  "count": 3,
+  "status": "ok",
+  "links": {
+    "root": {
+      "url": "https://www.vill.chibu.lg.jp/gyosei/organization/soshiki/org-kyoiku/",
+      "time": "2026-12-30T01:57:24+09:00",
+      "method": "curl",
+      "status": "ok",
+      "http": 200,
+      "redirect": "https://www.vill.chibu.lg.jp/gyosei/organization/soshiki/org-kyoiku/",
+      "sha256": "daf9c0d53d913b2638e4a98d21864c242f9b81239d158bc6e9233a1a871d3c9b",
+      "content_type": "text/html",
+      "ocr_pages": [],
+      "curl_code": 0
+    },
+    "candidates": [
+      {
+        "url": "https://www.vill.chibu.lg.jp/gyosei/organization/soshiki/org-kyoiku/80",
+        "label": "社会教育",
+        "priority": 1,
+        "old": false,
+        "fetch": {
+          "url": "https://www.vill.chibu.lg.jp/gyosei/organization/soshiki/org-kyoiku/80",
+          "time": "2026-12-30T01:57:29+09:00",
+          "method": "curl",
+          "status": "ok",
+          "http": 200,
+          "redirect": "https://www.vill.chibu.lg.jp/gyosei/organization/soshiki/org-kyoiku/80",
+          "sha256": "aedea982b1fa046078f38384e5507f2ef33319a0823409a9c0bb15e1b2e3b3fc",
+          "content_type": "text/html",
+          "ocr_pages": [],
+          "curl_code": 0,
+          "matches": 0
+        },
+        "reason": "関連語未検出"
+      }
+    ]
+  },
+  "decision": {
+    "note": "再探索3件（延べ）。地元案内候補なし。該否案内の原文は未採録。"
+  }
+}

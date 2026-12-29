@@ -1,0 +1,266 @@
+{
+  "uid": "33622",
+  "query": [
+    "site:town.shoo.lg.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+    "site:town.shoo.lg.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+    "岡山県 \"勝央町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+    "site:town.shoo.lg.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+  ],
+  "time": "2026-12-30T01:57:24+09:00",
+  "service": "web.run system2_search_query",
+  "searches": [
+    {
+      "query": "site:town.shoo.lg.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "time": "2026-12-30T01:57:24+09:00",
+      "count": 1,
+      "status": "ok"
+    },
+    {
+      "query": "site:town.shoo.lg.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "time": "2026-12-30T01:57:25+09:00",
+      "count": 1,
+      "status": "ok"
+    },
+    {
+      "query": "岡山県 \"勝央町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "time": "2026-12-30T01:57:26+09:00",
+      "count": 3,
+      "status": "ok"
+    },
+    {
+      "query": "site:town.shoo.lg.jp (\"埋蔵文化財\" OR \"包蔵地\")",
+      "time": "2026-12-30T01:57:27+09:00",
+      "count": 5,
+      "status": "ok"
+    }
+  ],
+  "hits": [
+    {
+      "rank": 1,
+      "search": 1,
+      "position": 1,
+      "title": "令和４年勝央町議会第３回定例会が９月７日から８",
+      "url": "https://www.town.shoo.lg.jp/uploaded/attachment/1288.pdf#page=3",
+      "old": false,
+      "domain": true,
+      "score": 9,
+      "reason": "進捗・調査事業名"
+    },
+    {
+      "rank": 2,
+      "search": 2,
+      "position": 1,
+      "title": "各部署の業務内容 - 勝央町ホームページ（企画班）",
+      "url": "https://www.town.shoo.lg.jp/soshiki/1/1026.html",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 3,
+      "search": 3,
+      "position": 1,
+      "title": "岡山県埋蔵文化財発掘調査報告　64桑　瀬　遺　跡　ほか",
+      "url": "https://digioka.libnet.pref.okayama.jp/mmhp/kyodo/kodai/064repoD/0000-064-index.pdf#page=144",
+      "old": false,
+      "domain": false,
+      "score": 5,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 4,
+      "search": 3,
+      "position": 2,
+      "title": "〖ホームズ〗岡山県勝田郡勝央町の戸建賃貸 (利回り: 13.33％ 価格: 540万円) 勝田郡勝央町植月中中古戸建。不動産投資・収益物件を検索するなら〖LIFULL HOME'S 不動産投資〗",
+      "url": "https://toushi.homes.co.jp/bukkendetail/index/4819212/",
+      "old": false,
+      "domain": false,
+      "score": 1,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 5,
+      "search": 3,
+      "position": 3,
+      "title": "1.　本調査報告書は、日本道路公団の委託により、岡山県教育委員会が実施した中国縦貫自動車道",
+      "url": "https://adeac.jp/viewitem/okayama-pref-digioka/viewer/viewer/M2005052519181144789/data/M2005052519181144789.pdf#page=3",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 6,
+      "search": 4,
+      "position": 1,
+      "title": "勝央町議会だより（12）",
+      "url": "https://www.town.shoo.lg.jp/uploaded/attachment/1564.pdf#page=12",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 7,
+      "search": 4,
+      "position": 2,
+      "title": "第2章　勝央町の現状とまちづくりの主要課題",
+      "url": "https://www.town.shoo.lg.jp/uploaded/attachment/2086.pdf#page=8",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 8,
+      "search": 4,
+      "position": 3,
+      "title": "勝央町",
+      "url": "https://www.town.shoo.lg.jp/uploaded/attachment/3388.pdf#page=83",
+      "old": false,
+      "domain": true,
+      "score": 9,
+      "reason": "進捗・調査事業名"
+    },
+    {
+      "rank": 9,
+      "search": 4,
+      "position": 4,
+      "title": "一般質問　議員が町の執行部に対してさまざまな角度から",
+      "url": "https://www.town.shoo.lg.jp/uploaded/attachment/1541.pdf#page=9",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 10,
+      "search": 4,
+      "position": 5,
+      "title": "勝央町振興計画-本文.indd",
+      "url": "https://www.town.shoo.lg.jp/uploaded/attachment/3383.pdf#page=13",
+      "old": false,
+      "domain": true,
+      "score": 9,
+      "reason": "進捗・調査事業名"
+    }
+  ],
+  "views": [
+    {
+      "rank": 1,
+      "time": "2026-12-30T01:57:27+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    },
+    {
+      "rank": 8,
+      "time": "2026-12-30T01:57:27+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    },
+    {
+      "rank": 10,
+      "time": "2026-12-30T01:57:27+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "count": 10,
+  "status": "ok",
+  "links": {
+    "root": {
+      "url": "https://www.town.shoo.lg.jp/life/15/index.html",
+      "time": "2026-12-30T01:57:24+09:00",
+      "method": "curl",
+      "status": "ok",
+      "http": 200,
+      "redirect": "https://www.town.shoo.lg.jp/life/15/index.html",
+      "sha256": "2eb3aa1cbd38d8de4474910143b03379199cedbd518fe361c45a9c57d7ee7ace",
+      "content_type": "text/html",
+      "ocr_pages": [],
+      "curl_code": 0
+    },
+    "candidates": [
+      {
+        "url": "https://www.town.shoo.lg.jp/life/3/11/",
+        "label": "生涯学習・講座・図書館",
+        "priority": 1,
+        "old": false,
+        "fetch": {
+          "url": "https://www.town.shoo.lg.jp/life/3/11/",
+          "time": "2026-12-30T01:57:29+09:00",
+          "method": "curl",
+          "status": "ok",
+          "http": 200,
+          "redirect": "https://www.town.shoo.lg.jp/life/3/11/",
+          "sha256": "d80eb1bb42e2b74e4a44f93fe2eb1dcf6715b04b42765fa7fc119b47f0c507d4",
+          "content_type": "text/html",
+          "ocr_pages": [],
+          "curl_code": 0,
+          "matches": 0
+        },
+        "reason": "関連語未検出"
+      },
+      {
+        "url": "https://www.town.shoo.lg.jp/life/3/",
+        "label": "スポーツ・文化・生涯学習",
+        "priority": 1,
+        "old": false,
+        "fetch": {
+          "url": "https://www.town.shoo.lg.jp/life/3/",
+          "time": "2026-12-30T01:57:32+09:00",
+          "method": "curl",
+          "status": "ok",
+          "http": 200,
+          "redirect": "https://www.town.shoo.lg.jp/life/3/",
+          "sha256": "a6d55b6965ad20a96838456e867960071fe7fa3aa411cfd2704b5277824aa852",
+          "content_type": "text/html",
+          "ocr_pages": [],
+          "curl_code": 0,
+          "matches": 0
+        },
+        "reason": "関連語未検出"
+      },
+      {
+        "url": "https://www.town.shoo.lg.jp/life/15/41/",
+        "label": "社会教育",
+        "priority": 1,
+        "old": false,
+        "reason": "候補上限外"
+      },
+      {
+        "url": "https://www.town.shoo.lg.jp/life/15/41/138/",
+        "label": "生涯学習",
+        "priority": 1,
+        "old": false,
+        "reason": "候補上限外"
+      },
+      {
+        "url": "https://www.town.shoo.lg.jp/life/15/41/163/",
+        "label": "文化財",
+        "priority": 1,
+        "old": false,
+        "reason": "候補上限外"
+      }
+    ]
+  },
+  "decision": {
+    "note": "再探索10件（延べ）。進捗・調査事業名。該否案内の原文は未採録。"
+  }
+}

@@ -1,0 +1,303 @@
+{
+  "uid": "34302",
+  "query": [
+    "site:town.fuchu.hiroshima.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+    "site:town.fuchu.hiroshima.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+    "広島県 \"府中町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+    "site:town.fuchu.hiroshima.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+  ],
+  "time": "2026-12-30T01:57:24+09:00",
+  "service": "web.run system2_search_query",
+  "searches": [
+    {
+      "query": "site:town.fuchu.hiroshima.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "time": "2026-12-30T01:57:24+09:00",
+      "count": 5,
+      "status": "ok"
+    },
+    {
+      "query": "site:town.fuchu.hiroshima.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "time": "2026-12-30T01:57:25+09:00",
+      "count": 2,
+      "status": "ok"
+    },
+    {
+      "query": "広島県 \"府中町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "time": "2026-12-30T01:57:26+09:00",
+      "count": 2,
+      "status": "ok"
+    },
+    {
+      "query": "site:town.fuchu.hiroshima.jp (\"埋蔵文化財\" OR \"包蔵地\")",
+      "time": "2026-12-30T01:57:27+09:00",
+      "count": 5,
+      "status": "ok"
+    }
+  ],
+  "hits": [
+    {
+      "rank": 1,
+      "search": 1,
+      "position": 1,
+      "title": "いうこと、そして本年度の文化財関連事業について、これについて報告をさせていただいております。まだ文化財の保護事業等について説明をさせていただいたことがないので、ちょっと昨年度の事業を紹介をさせていただくと、まず文化財の保護審議会、昨年度は５月にやっております。",
+      "url": "https://www.town.fuchu.hiroshima.jp/uploaded/attachment/16407.pdf#page=3",
+      "old": false,
+      "domain": true,
+      "score": 9,
+      "reason": "史跡周辺の届出と試掘の実務報告で該否の確認方法は未特定"
+    },
+    {
+      "rank": 2,
+      "search": 1,
+      "position": 2,
+      "title": "第５節　関連法令と上位・関連計画",
+      "url": "https://www.town.fuchu.hiroshima.jp/uploaded/life/47058_62658_misc.pdf#page=12",
+      "old": true,
+      "domain": true,
+      "score": 5,
+      "reason": "史跡周辺の届出と試掘の実務報告で該否の確認方法は未特定"
+    },
+    {
+      "rank": 3,
+      "search": 1,
+      "position": 3,
+      "title": "広報ふちゅう21.02月号.indd",
+      "url": "https://www.town.fuchu.hiroshima.jp/uploaded/attachment/16898.pdf#page=12",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 4,
+      "search": 1,
+      "position": 4,
+      "title": "広報ふちゅう26.01月号.indd",
+      "url": "https://www.town.fuchu.hiroshima.jp/uploaded/attachment/30992.pdf#page=12",
+      "old": false,
+      "domain": true,
+      "score": 16,
+      "reason": "史跡周辺の届出と試掘の実務報告で該否の確認方法は未特定"
+    },
+    {
+      "rank": 5,
+      "search": 1,
+      "position": 5,
+      "title": "# ふちゅう子育て応援「イクフレ」",
+      "url": "https://www.town.fuchu.hiroshima.jp/uploaded/attachment/22286.pdf#page=10",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 6,
+      "search": 2,
+      "position": 1,
+      "title": "（２）史跡指定地の土地利用",
+      "url": "https://www.town.fuchu.hiroshima.jp/uploaded/life/47058_62658_misc.pdf#page=50",
+      "old": true,
+      "domain": true,
+      "score": 5,
+      "reason": "取得履歴あり"
+    },
+    {
+      "rank": 7,
+      "search": 2,
+      "position": 2,
+      "title": "<visual_element id=\"e1\">",
+      "url": "https://www.town.fuchu.hiroshima.jp/uploaded/life/47058_62658_misc.pdf#page=77",
+      "old": true,
+      "domain": true,
+      "score": 0,
+      "reason": "取得履歴あり"
+    },
+    {
+      "rank": 8,
+      "search": 3,
+      "position": 1,
+      "title": "査",
+      "url": "https://www.pref.hiroshima.lg.jp/uploaded/attachment/323421.pdf#page=5",
+      "old": false,
+      "domain": false,
+      "score": 6,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 9,
+      "search": 3,
+      "position": 2,
+      "title": "平成22年度広島県内遺跡発掘調査(詳細分布調査) 報告書",
+      "url": "https://www.pref.hiroshima.lg.jp/uploaded/attachment/69475.pdf#page=7",
+      "old": false,
+      "domain": false,
+      "score": 6,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 10,
+      "search": 4,
+      "position": 1,
+      "title": "平成２５年第１回府中町議会定例会",
+      "url": "https://www.town.fuchu.hiroshima.jp/uploaded/attachment/6824.pdf#page=24",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 11,
+      "search": 4,
+      "position": 2,
+      "title": "第３節　史跡指定後の発掘調査",
+      "url": "https://www.town.fuchu.hiroshima.jp/uploaded/life/47058_62658_misc.pdf#page=51",
+      "old": true,
+      "domain": true,
+      "score": 5,
+      "reason": "取得履歴あり"
+    },
+    {
+      "rank": 12,
+      "search": 4,
+      "position": 3,
+      "title": "（３）芸術文化の普及・振興",
+      "url": "https://www.town.fuchu.hiroshima.jp/uploaded/attachment/4819.pdf#page=17",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 13,
+      "search": 4,
+      "position": 4,
+      "title": "# 府中町議会だより　2024.8.1　6",
+      "url": "https://www.town.fuchu.hiroshima.jp/uploaded/attachment/27489.pdf#page=6",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 14,
+      "search": 4,
+      "position": 5,
+      "title": "提案項目：史跡の保存・整備事業の推進について",
+      "url": "https://www.town.fuchu.hiroshima.jp/uploaded/attachment/22839.pdf#page=18",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "表示情報による選定外"
+    }
+  ],
+  "views": [
+    {
+      "rank": 4,
+      "time": "2026-12-30T01:57:27+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    },
+    {
+      "rank": 1,
+      "time": "2026-12-30T01:57:27+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    },
+    {
+      "rank": 2,
+      "time": "2026-12-30T01:57:27+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "count": 14,
+  "status": "ok",
+  "links": {
+    "root": {
+      "url": "https://www.town.fuchu.hiroshima.jp/site/education/index-2.html",
+      "time": "2026-12-30T01:57:24+09:00",
+      "method": "curl",
+      "status": "ok",
+      "http": 200,
+      "redirect": "https://www.town.fuchu.hiroshima.jp/site/education/index-2.html",
+      "sha256": "e85662494c81c3a8491e059e6320952c28185200a5676cfb48e642894cc7c176",
+      "content_type": "text/html",
+      "ocr_pages": [],
+      "curl_code": 0
+    },
+    "candidates": [
+      {
+        "url": "https://www.town.fuchu.hiroshima.jp/life/1/16/",
+        "label": "生涯学習・スポーツ",
+        "priority": 1,
+        "old": false,
+        "fetch": {
+          "url": "https://www.town.fuchu.hiroshima.jp/life/1/16/",
+          "time": "2026-12-30T01:57:28+09:00",
+          "method": "curl",
+          "status": "ok",
+          "http": 200,
+          "redirect": "https://www.town.fuchu.hiroshima.jp/life/1/16/",
+          "sha256": "38807531623ae429e14d7e94e70bf1c8fa7792a5d071e624963d904110afccb1",
+          "content_type": "text/html",
+          "ocr_pages": [],
+          "curl_code": 0,
+          "matches": 0
+        },
+        "reason": "関連語未検出"
+      },
+      {
+        "url": "https://www.town.fuchu.hiroshima.jp/life/2/21/102/",
+        "label": "歴史・文化財",
+        "priority": 1,
+        "old": false,
+        "fetch": {
+          "url": "https://www.town.fuchu.hiroshima.jp/life/2/21/102/",
+          "time": "2026-12-30T01:57:31+09:00",
+          "method": "curl",
+          "status": "ok",
+          "http": 200,
+          "redirect": "https://www.town.fuchu.hiroshima.jp/life/2/21/102/",
+          "sha256": "bf3e16faf96723c7d3fe2835e75ebd206427252ee49c638f8c7d1959e6ccbab7",
+          "content_type": "text/html",
+          "ocr_pages": [],
+          "curl_code": 0,
+          "matches": 0
+        },
+        "reason": "関連語未検出"
+      },
+      {
+        "url": "https://www.town.fuchu.hiroshima.jp/life/4/34/",
+        "label": "歴史・文化財",
+        "priority": 1,
+        "old": false,
+        "reason": "候補上限外"
+      },
+      {
+        "url": "https://www.town.fuchu.hiroshima.jp/life/1/16/79/ ",
+        "label": "生涯学習",
+        "priority": 1,
+        "old": false,
+        "reason": "候補上限外"
+      }
+    ]
+  },
+  "decision": {
+    "note": "再探索14件（延べ）。史跡周辺の届出と試掘の実務報告で該否の確認方法は未特定。該否案内の原文は未採録。"
+  }
+}

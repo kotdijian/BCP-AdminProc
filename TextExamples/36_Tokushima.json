@@ -303,7 +303,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.katsuura.lg.jp/inquiry-kyoiku/12/",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },
@@ -318,7 +318,7 @@
       "source_catalog": {
         "collected_url": "https://www.kamikatsu.jp/soshiki/",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },

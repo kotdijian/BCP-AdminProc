@@ -1,0 +1,127 @@
+{
+  "batch_id": "A3-20261230-11",
+  "base": "9d706315b9227f26930b5e6450378b10d5e75703",
+  "group": "A3",
+  "scope": "4式各上位5件。前回取得URLを照合し未取得の公式案内・添付・様式を優先。登録先のリンクも調査し、検索候補を最大3件開き、必要時にリンクや該当頁を追跡。検索断片のみでは採録しない。",
+  "queries": {
+    "32505": [
+      "site:town.yoshika.lg.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "site:town.yoshika.lg.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "島根県 \"吉賀町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "site:town.yoshika.lg.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+    ],
+    "32525": [
+      "site:town.ama.shimane.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "site:town.ama.shimane.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "島根県 \"海士町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "site:town.ama.shimane.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+    ],
+    "32526": [
+      "site:town.nishinoshima.shimane.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "site:town.nishinoshima.shimane.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "島根県 \"西ノ島町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "site:town.nishinoshima.shimane.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+    ],
+    "32527": [
+      "site:vill.chibu.lg.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "site:vill.chibu.lg.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "島根県 \"知夫村\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "site:vill.chibu.lg.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+    ],
+    "33622": [
+      "site:town.shoo.lg.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "site:town.shoo.lg.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "岡山県 \"勝央町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "site:town.shoo.lg.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+    ],
+    "33663": [
+      "site:town.kumenan.lg.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "site:town.kumenan.lg.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "岡山県 \"久米南町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "site:town.kumenan.lg.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+    ],
+    "34302": [
+      "site:town.fuchu.hiroshima.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "site:town.fuchu.hiroshima.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "広島県 \"府中町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "site:town.fuchu.hiroshima.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+    ],
+    "35321": [
+      "site:town.waki.lg.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "site:town.waki.lg.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "山口県 \"和木町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "site:town.waki.lg.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+    ],
+    "36301": [
+      "site:town.katsuura.lg.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "site:town.katsuura.lg.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "徳島県 \"勝浦町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "site:town.katsuura.lg.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+    ],
+    "36302": [
+      "site:kamikatsu.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "site:kamikatsu.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "徳島県 \"上勝町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "site:kamikatsu.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+    ]
+  },
+  "references": {
+    "32505": "https://www.town.yoshika.lg.jp/about/gyousei/kyouikuiinkai.html",
+    "32525": "https://www.town.ama.shimane.jp/torikumi-shisetsu/torikumi/kyoui",
+    "32526": "https://www.town.nishinoshima.shimane.jp/houdou/1422",
+    "32527": "https://www.vill.chibu.lg.jp/gyosei/organization/soshiki/org-kyoiku/",
+    "33622": "https://www.town.shoo.lg.jp/life/15/index.html",
+    "33663": "https://www.town.kumenan.lg.jp/administration/profile/profile/organization.html",
+    "34302": "https://www.town.fuchu.hiroshima.jp/site/education/index-2.html",
+    "35321": "https://www.town.waki.lg.jp/soshiki/8/index-2.html",
+    "36301": "https://www.town.katsuura.lg.jp/inquiry-kyoiku/12/",
+    "36302": "https://www.kamikatsu.jp/soshiki/"
+  },
+  "previous": {
+    "32505": [
+      "https://www.town.yoshika.lg.jp/about/gyousei/kyouikuiinkai.html"
+    ],
+    "32525": [
+      "https://www.town.ama.shimane.jp/torikumi-shisetsu/torikumi/kyoui"
+    ],
+    "32526": [
+      "https://www.town.nishinoshima.shimane.jp/files/original/202510280907385660bf439f1.pdf",
+      "https://www.town.nishinoshima.shimane.jp/houdou/1422"
+    ],
+    "32527": [
+      "https://www.vill.chibu.lg.jp/gyosei/organization/soshiki/org-kyoiku/"
+    ],
+    "33622": [
+      "https://www.town.shoo.lg.jp/life/15/index.html"
+    ],
+    "33663": [
+      "https://www.town.kumenan.lg.jp/administration/profile/profile/organization.html",
+      "https://www.town.kumenan.lg.jp/industry_business/toshikeikaku-kaihatsu/kaihatsu/chou-jourei.html"
+    ],
+    "34302": [
+      "https://www.town.fuchu.hiroshima.jp/site/education/index-2.html",
+      "https://www.town.fuchu.hiroshima.jp/uploaded/life/47058_62658_misc.pdf"
+    ],
+    "35321": [
+      "https://www.town.waki.lg.jp/soshiki/8/index-2.html"
+    ],
+    "36301": [
+      "https://www.town.katsuura.lg.jp/inquiry-kyoiku/12/"
+    ],
+    "36302": [
+      "https://www.kamikatsu.jp/soshiki/"
+    ]
+  },
+  "domains": {
+    "32505": "town.yoshika.lg.jp",
+    "32525": "town.ama.shimane.jp",
+    "32526": "town.nishinoshima.shimane.jp",
+    "32527": "vill.chibu.lg.jp",
+    "33622": "town.shoo.lg.jp",
+    "33663": "town.kumenan.lg.jp",
+    "34302": "town.fuchu.hiroshima.jp",
+    "35321": "town.waki.lg.jp",
+    "36301": "town.katsuura.lg.jp",
+    "36302": "kamikatsu.jp"
+  }
+}

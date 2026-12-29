@@ -1,0 +1,149 @@
+{
+  "uid": "36301",
+  "query": [
+    "site:town.katsuura.lg.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+    "site:town.katsuura.lg.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+    "徳島県 \"勝浦町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+    "site:town.katsuura.lg.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+  ],
+  "time": "2026-12-30T01:57:24+09:00",
+  "service": "web.run system2_search_query",
+  "searches": [
+    {
+      "query": "site:town.katsuura.lg.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "time": "2026-12-30T01:57:24+09:00",
+      "count": 0,
+      "status": "zero"
+    },
+    {
+      "query": "site:town.katsuura.lg.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "time": "2026-12-30T01:57:25+09:00",
+      "count": 0,
+      "status": "zero"
+    },
+    {
+      "query": "徳島県 \"勝浦町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "time": "2026-12-30T01:57:26+09:00",
+      "count": 4,
+      "status": "ok"
+    },
+    {
+      "query": "site:town.katsuura.lg.jp (\"埋蔵文化財\" OR \"包蔵地\")",
+      "time": "2026-12-30T01:57:27+09:00",
+      "count": 2,
+      "status": "ok"
+    }
+  ],
+  "hits": [
+    {
+      "rank": 1,
+      "search": 3,
+      "position": 1,
+      "title": "カレント・ウオッチ",
+      "url": "https://wheritage.net/%E4%B8%96%E7%95%8C%E9%81%BA%E7%94%A3%E7%B7%8F%E5%90%88%E7%A0%94%E7%A9%B6%E6%89%80/currentwatch.htm",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 2,
+      "search": 3,
+      "position": 2,
+      "title": "PDF形式：1828KB",
+      "url": "https://paperzz.com/doc/5961228/pdf%E5%BD%A2%E5%BC%8F%EF%BC%9A1828kb",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 3,
+      "search": 3,
+      "position": 3,
+      "title": "はてなアンテナ - sokkirokuのアンテナ",
+      "url": "https://a.hatena.ne.jp/sokkiroku/",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 4,
+      "search": 3,
+      "position": 4,
+      "title": "古代史の謎⑥九州王朝説 - noriokakyou ページ！",
+      "url": "https://noriokakyou.jimdofree.com/%E5%8F%A4%E4%BB%A3%E5%8F%B2%E3%81%AE%E8%AC%8E%E2%91%A5%E4%B9%9D%E5%B7%9E%E7%8E%8B%E6%9C%9D%E8%AA%AC/",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 5,
+      "search": 4,
+      "position": 1,
+      "title": "<visual_element id=\"e1\">",
+      "url": "https://www.town.katsuura.lg.jp/docs/2015070100060/file_contents/katsuura_koho_199412.pdf#page=8",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "班編成・見学"
+    },
+    {
+      "rank": 6,
+      "search": 4,
+      "position": 2,
+      "title": "01表紙たて.ai",
+      "url": "https://www.town.katsuura.lg.jp/docs/2025070100021/file_contents/202571.pdf#page=3",
+      "old": false,
+      "domain": true,
+      "score": 9,
+      "reason": "班編成・見学"
+    }
+  ],
+  "views": [
+    {
+      "rank": 6,
+      "time": "2026-12-30T01:57:27+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    },
+    {
+      "rank": 5,
+      "time": "2026-12-30T01:57:27+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "count": 6,
+  "status": "ok",
+  "links": {
+    "root": {
+      "url": "https://www.town.katsuura.lg.jp/inquiry-kyoiku/12/",
+      "time": "2026-12-30T01:57:24+09:00",
+      "method": "curl",
+      "status": "ok",
+      "http": 200,
+      "redirect": "https://www.town.katsuura.lg.jp/inquiry-kyoiku/12/",
+      "sha256": "98382456d0369f9b92ee49a6d2a6a752752ef64e3e1ce96b944740e87078c5f0",
+      "content_type": "text/html",
+      "ocr_pages": [],
+      "curl_code": 0
+    },
+    "candidates": []
+  },
+  "decision": {
+    "note": "再探索6件（延べ）。班編成・見学。該否案内の原文は未採録。"
+  }
+}

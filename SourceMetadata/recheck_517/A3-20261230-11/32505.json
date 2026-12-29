@@ -1,0 +1,171 @@
+{
+  "uid": "32505",
+  "query": [
+    "site:town.yoshika.lg.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+    "site:town.yoshika.lg.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+    "島根県 \"吉賀町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+    "site:town.yoshika.lg.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+  ],
+  "time": "2026-12-30T01:57:24+09:00",
+  "service": "web.run system2_search_query",
+  "searches": [
+    {
+      "query": "site:town.yoshika.lg.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "time": "2026-12-30T01:57:24+09:00",
+      "count": 0,
+      "status": "zero"
+    },
+    {
+      "query": "site:town.yoshika.lg.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "time": "2026-12-30T01:57:25+09:00",
+      "count": 5,
+      "status": "ok"
+    },
+    {
+      "query": "島根県 \"吉賀町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "time": "2026-12-30T01:57:26+09:00",
+      "count": 3,
+      "status": "ok"
+    },
+    {
+      "query": "site:town.yoshika.lg.jp (\"埋蔵文化財\" OR \"包蔵地\")",
+      "time": "2026-12-30T01:57:27+09:00",
+      "count": 1,
+      "status": "ok"
+    }
+  ],
+  "hits": [
+    {
+      "rank": 1,
+      "search": 2,
+      "position": 1,
+      "title": "表２-９　仮置場候補地の選定に当たってのチェック項目",
+      "url": "https://www.town.yoshika.lg.jp/about/cyousei/kakushukeikaku.data/R4.3saigaihaiki.pdf#page=57",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 2,
+      "search": 2,
+      "position": 2,
+      "title": "<b>産業課</b><br",
+      "url": "https://www.town.yoshika.lg.jp/about/cyousei/kouhousi.data/85koho.pdf#page=7",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 3,
+      "search": 2,
+      "position": 3,
+      "title": "平成29年6月",
+      "url": "https://www.town.yoshika.lg.jp/about/cyousei/kakushukeikaku.data/dainijiyoshikatownmatidukurikeikaku.pdf#page=5",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 4,
+      "search": 2,
+      "position": 4,
+      "title": "<visual_element i",
+      "url": "https://www.town.yoshika.lg.jp/about/cyousei/kouhousi.data/koho5.pdf#page=23",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 5,
+      "search": 2,
+      "position": 5,
+      "title": "２０１８年（平成３０年）",
+      "url": "https://www.town.yoshika.lg.jp/about/cyousei/kouhoushi/kouhouyoshika.data/3005kouhou.pdf#page=15",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 6,
+      "search": 3,
+      "position": 1,
+      "title": "島根県：令和8年10月（トップ / 報道発表資料 / 令和8年度）",
+      "url": "https://www1.pref.shimane.lg.jp/press_release/2026/202610.html",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 7,
+      "search": 3,
+      "position": 2,
+      "title": "八戸の歩き方ブログ｜青森八戸の乗り物、通信ネタ: 路線バス アーカイブ",
+      "url": "https://8nohe.info/blog/archives/cat2/index.html",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 8,
+      "search": 3,
+      "position": 3,
+      "title": "新着情報｜シニア割マップ",
+      "url": "https://senior-wari.com/shinchaku/",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 9,
+      "search": 4,
+      "position": 1,
+      "title": "10月28日（水）、「和",
+      "url": "https://www.town.yoshika.lg.jp/about/cyousei/kouhousi.data/kouhouyoshika2712.pdf#page=17",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "勤務歴"
+    }
+  ],
+  "views": [
+    {
+      "rank": 9,
+      "time": "2026-12-30T01:57:27+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "count": 9,
+  "status": "ok",
+  "links": {
+    "root": {
+      "url": "https://www.town.yoshika.lg.jp/about/gyousei/kyouikuiinkai.html",
+      "time": "2026-12-30T01:57:24+09:00",
+      "method": "curl",
+      "status": "ok",
+      "http": 200,
+      "redirect": "https://www.town.yoshika.lg.jp/about/gyousei/kyouikuiinkai.html",
+      "sha256": "39e2bfcd5ff85bd7503a97b2d7c387c4e8ed98d6418972f0b99da79489b58f5f",
+      "content_type": "text/html",
+      "ocr_pages": [],
+      "curl_code": 0
+    },
+    "candidates": []
+  },
+  "decision": {
+    "note": "再探索9件（延べ）。勤務歴。該否案内の原文は未採録。"
+  }
+}

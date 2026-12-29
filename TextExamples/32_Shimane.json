@@ -452,7 +452,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.yoshika.lg.jp/about/gyousei/kyouikuiinkai.html",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },
@@ -467,7 +467,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.ama.shimane.jp/torikumi-shisetsu/torikumi/kyoui",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },
@@ -482,7 +482,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.nishinoshima.shimane.jp/houdou/1422",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },
@@ -497,7 +497,7 @@
       "source_catalog": {
         "collected_url": "https://www.vill.chibu.lg.jp/gyosei/organization/soshiki/org-kyoiku/",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },

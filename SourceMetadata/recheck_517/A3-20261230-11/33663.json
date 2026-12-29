@@ -1,0 +1,126 @@
+{
+  "uid": "33663",
+  "query": [
+    "site:town.kumenan.lg.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+    "site:town.kumenan.lg.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+    "岡山県 \"久米南町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+    "site:town.kumenan.lg.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+  ],
+  "time": "2026-12-30T01:57:24+09:00",
+  "service": "web.run system2_search_query",
+  "searches": [
+    {
+      "query": "site:town.kumenan.lg.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "time": "2026-12-30T01:57:24+09:00",
+      "count": 0,
+      "status": "zero"
+    },
+    {
+      "query": "site:town.kumenan.lg.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "time": "2026-12-30T01:57:25+09:00",
+      "count": 2,
+      "status": "ok"
+    },
+    {
+      "query": "岡山県 \"久米南町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "time": "2026-12-30T01:57:26+09:00",
+      "count": 4,
+      "status": "ok"
+    },
+    {
+      "query": "site:town.kumenan.lg.jp (\"埋蔵文化財\" OR \"包蔵地\")",
+      "time": "2026-12-30T01:57:27+09:00",
+      "count": 0,
+      "status": "zero"
+    }
+  ],
+  "hits": [
+    {
+      "rank": 1,
+      "search": 2,
+      "position": 1,
+      "title": "久米南町／組織案内",
+      "url": "https://www.town.kumenan.lg.jp/administration/profile/profile/organization.html",
+      "old": true,
+      "domain": true,
+      "score": 0,
+      "reason": "取得履歴あり"
+    },
+    {
+      "rank": 2,
+      "search": 2,
+      "position": 2,
+      "title": "久米南町国土強靱化地域計画",
+      "url": "https://www.town.kumenan.lg.jp/living/bousai_bouhan/bousai/documents/kokudokyouzinka_honpen.pdf#page=84",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 3,
+      "search": 3,
+      "position": 1,
+      "title": "岡山県GIS（統合型）を住所から開く｜用途地域・建ぺい率・都市計画図（27市町村）",
+      "url": "https://smileagent.co.jp/tochi-calc/gis-okayama.html",
+      "old": false,
+      "domain": false,
+      "score": 6,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 4,
+      "search": 3,
+      "position": 2,
+      "title": "岡山県の市町村 申請書類・様式リンク集｜境界・道路・開発・盛土・農地転用・森林法・国土法（27市町村）",
+      "url": "https://smileagent.co.jp/tochi-calc/shinsei-okayama.html",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 5,
+      "search": 3,
+      "position": 3,
+      "title": "岡山県",
+      "url": "https://www.kinsei-izen.com/area_data/32_Okayama.html",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 6,
+      "search": 3,
+      "position": 4,
+      "title": "久米町 〜 の在庫検索結果 / 日本の古本屋",
+      "url": "https://www.kosho.or.jp/search/%E4%B9%85%E7%B1%B3%E7%94%BA",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    }
+  ],
+  "views": [],
+  "count": 6,
+  "status": "ok",
+  "links": {
+    "root": {
+      "url": "https://www.town.kumenan.lg.jp/administration/profile/profile/organization.html",
+      "time": "2026-12-30T01:57:24+09:00",
+      "method": "curl",
+      "status": "ok",
+      "http": 200,
+      "redirect": "https://www.town.kumenan.lg.jp/administration/profile/profile/organization.html",
+      "sha256": "9844687daa8068470c19564f7ee2a4d957342a25d4148c31935195da4d686984",
+      "content_type": "text/html",
+      "ocr_pages": [],
+      "curl_code": 0
+    },
+    "candidates": []
+  },
+  "decision": {
+    "note": "再探索6件（延べ）。地元案内候補なし。該否案内の原文は未採録。"
+  }
+}
