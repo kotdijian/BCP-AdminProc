@@ -1,0 +1,125 @@
+{
+  "uid": "01546",
+  "query": [
+    "site:town.kiyosato.hokkaido.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+    "site:town.kiyosato.hokkaido.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+    "北海道 \"清里町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+    "site:town.kiyosato.hokkaido.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+  ],
+  "time": "2026-12-30T01:51:54+09:00",
+  "service": "web.run system2_search_query",
+  "searches": [
+    {
+      "query": "site:town.kiyosato.hokkaido.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "time": "2026-12-30T01:51:54+09:00",
+      "count": 0,
+      "status": "zero"
+    },
+    {
+      "query": "site:town.kiyosato.hokkaido.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "time": "2026-12-30T01:51:55+09:00",
+      "count": 0,
+      "status": "zero"
+    },
+    {
+      "query": "北海道 \"清里町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "time": "2026-12-30T01:51:55+09:00",
+      "count": 4,
+      "status": "ok"
+    },
+    {
+      "query": "site:town.kiyosato.hokkaido.jp (\"埋蔵文化財\" OR \"包蔵地\")",
+      "time": "2026-12-30T01:51:56+09:00",
+      "count": 0,
+      "status": "zero"
+    }
+  ],
+  "hits": [
+    {
+      "rank": 1,
+      "search": 3,
+      "position": 1,
+      "title": "新着情報 | 北海道オホーツクのまち　遠軽町ホームページ",
+      "url": "https://engaru.jp/news/",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 2,
+      "search": 3,
+      "position": 2,
+      "title": "一括版 〖PDF：3057KB〗",
+      "url": "https://happylibus.com/doc/117065/%E4%B8%80%E6%8B%AC%E7%89%88-%E3%80%90pdf%EF%BC%9A3057kb%E3%80%91",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 3,
+      "search": 3,
+      "position": 3,
+      "title": "新着情報｜シニア割マップ",
+      "url": "https://senior-wari.com/shinchaku/",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 4,
+      "search": 3,
+      "position": 4,
+      "title": "恵庭Joy-net へようこそ！",
+      "url": "https://eniwahuru.org/Joy/event/event.htm",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    }
+  ],
+  "views": [],
+  "count": 4,
+  "status": "ok",
+  "links": {
+    "root": {
+      "url": "https://town.kiyosato.hokkaido.jp/administration/?content=961",
+      "time": "2026-12-30T01:51:53+09:00",
+      "method": "curl",
+      "status": "ok",
+      "http": 200,
+      "redirect": "https://town.kiyosato.hokkaido.jp/administration/",
+      "sha256": "d939b6a5b7240eeac126b16a7a923a2a8f0660fa149db1da6057a7eba86cce74",
+      "content_type": "text/html",
+      "ocr_pages": [],
+      "curl_code": 0
+    },
+    "candidates": [
+      {
+        "url": "https://town.kiyosato.hokkaido.jp/education/?category=41",
+        "label": "生涯学習",
+        "priority": 1,
+        "old": false,
+        "fetch": {
+          "url": "https://town.kiyosato.hokkaido.jp/education/?category=41",
+          "time": "2026-12-30T01:51:58+09:00",
+          "method": "curl",
+          "status": "ok",
+          "http": 200,
+          "redirect": "https://town.kiyosato.hokkaido.jp/education/",
+          "sha256": "b4bfe4f28b8386b70dabad379aa3e3f620a426c8818828a89717fa7f7f389079",
+          "content_type": "text/html",
+          "ocr_pages": [],
+          "curl_code": 0,
+          "matches": 0
+        },
+        "reason": "関連語未検出"
+      }
+    ]
+  },
+  "decision": {
+    "note": "再探索4件（延べ）。地元案内候補なし。該否案内の原文は未採録。"
+  }
+}

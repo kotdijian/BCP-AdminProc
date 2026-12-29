@@ -1,0 +1,116 @@
+{
+  "uid": "01472",
+  "query": [
+    "site:town.horokanai.hokkaido.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+    "site:town.horokanai.hokkaido.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+    "北海道 \"幌加内町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+    "site:town.horokanai.hokkaido.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+  ],
+  "time": "2026-12-30T01:51:54+09:00",
+  "service": "web.run system2_search_query",
+  "searches": [
+    {
+      "query": "site:town.horokanai.hokkaido.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "time": "2026-12-30T01:51:54+09:00",
+      "count": 0,
+      "status": "zero"
+    },
+    {
+      "query": "site:town.horokanai.hokkaido.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "time": "2026-12-30T01:51:55+09:00",
+      "count": 0,
+      "status": "zero"
+    },
+    {
+      "query": "北海道 \"幌加内町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "time": "2026-12-30T01:51:55+09:00",
+      "count": 3,
+      "status": "ok"
+    },
+    {
+      "query": "site:town.horokanai.hokkaido.jp (\"埋蔵文化財\" OR \"包蔵地\")",
+      "time": "2026-12-30T01:51:56+09:00",
+      "count": 1,
+      "status": "ok"
+    }
+  ],
+  "hits": [
+    {
+      "rank": 1,
+      "search": 3,
+      "position": 1,
+      "title": "そば粉",
+      "url": "https://infokontak.com/ja/%E3%81%9D%E3%81%B0%E7%B2%89",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 2,
+      "search": 3,
+      "position": 2,
+      "title": "2026年12月11日(金)の新着入札情報（1,495件） | bidscope",
+      "url": "https://bid-scope.jp/bids/new/2026-12-11",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 3,
+      "search": 3,
+      "position": 3,
+      "title": "2012年08月の記事一覧 | 北海道庁のブログ「超！！旬ほっかいどう」 - 楽天ブログ",
+      "url": "https://plaza.rakuten.co.jp/machi01hokkaido/backnumber/201208/",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 4,
+      "search": 4,
+      "position": 1,
+      "title": "平成24年度",
+      "url": "https://www.town.horokanai.hokkaido.jp/wp-content/uploads/2021/03/6f16eda66acf44ed5e8ffbe6b3630abb.pdf#page=10",
+      "old": false,
+      "domain": true,
+      "score": 9,
+      "reason": "事業リスク分担表"
+    }
+  ],
+  "views": [
+    {
+      "rank": 4,
+      "time": "2026-12-30T01:51:57+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "count": 4,
+  "status": "ok",
+  "links": {
+    "root": {
+      "url": "https://www.town.horokanai.hokkaido.jp/kurashi-tel",
+      "time": "2026-12-30T01:51:53+09:00",
+      "method": "curl",
+      "status": "ok",
+      "http": 200,
+      "redirect": "https://www.town.horokanai.hokkaido.jp/kurashi-tel",
+      "sha256": "3ef48eecdb31e057368792373161ae377db5452e8c590cec956ce52a8316a96c",
+      "content_type": "text/html",
+      "ocr_pages": [],
+      "curl_code": 0
+    },
+    "candidates": []
+  },
+  "decision": {
+    "note": "再探索4件（延べ）。事業リスク分担表。該否案内の原文は未採録。"
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "batch_id": "A3-20261230-03",
+  "base": "bc4adae1402520b5fc32fc7a4b442d4b51f4f876",
+  "group": "A3",
+  "scope": "4式各上位5件。前回取得URLを照合し未取得の公式案内・添付・様式を優先。登録先のリンクも調査し、検索候補を最大3件開き、必要時にリンクや該当頁を追跡。検索断片のみでは採録しない。",
+  "queries": {
+    "01470": [
+      "site:vill.otoineppu.hokkaido.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "site:vill.otoineppu.hokkaido.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "北海道 \"音威子府村\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "site:vill.otoineppu.hokkaido.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+    ],
+    "01471": [
+      "site:town.nakagawa.hokkaido.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "site:town.nakagawa.hokkaido.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "北海道 \"中川町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "site:town.nakagawa.hokkaido.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+    ],
+    "01472": [
+      "site:town.horokanai.hokkaido.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "site:town.horokanai.hokkaido.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "北海道 \"幌加内町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "site:town.horokanai.hokkaido.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+    ],
+    "01485": [
+      "site:vill.shosanbetsu.lg.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "site:vill.shosanbetsu.lg.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "北海道 \"初山別村\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "site:vill.shosanbetsu.lg.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+    ],
+    "01487": [
+      "site:teshiotown.hokkaido.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "site:teshiotown.hokkaido.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "北海道 \"天塩町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "site:teshiotown.hokkaido.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+    ],
+    "01513": [
+      "site:town.nakatombetsu.hokkaido.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "site:town.nakatombetsu.hokkaido.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "北海道 \"中頓別町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "site:town.nakatombetsu.hokkaido.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+    ],
+    "01546": [
+      "site:town.kiyosato.hokkaido.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "site:town.kiyosato.hokkaido.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "北海道 \"清里町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "site:town.kiyosato.hokkaido.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+    ],
+    "01547": [
+      "site:town.koshimizu.hokkaido.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "site:town.koshimizu.hokkaido.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "北海道 \"小清水町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "site:town.koshimizu.hokkaido.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+    ],
+    "01549": [
+      "site:town.kunneppu.hokkaido.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "site:town.kunneppu.hokkaido.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "北海道 \"訓子府町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "site:town.kunneppu.hokkaido.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+    ],
+    "01552": [
+      "site:town.saroma.hokkaido.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "site:town.saroma.hokkaido.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "北海道 \"佐呂間町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "site:town.saroma.hokkaido.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+    ]
+  },
+  "references": {
+    "01470": "https://www.vill.otoineppu.hokkaido.jp/kakuka/kyouikuiin/oshirase/2026-0423-1115-21.html",
+    "01471": "https://www.town.nakagawa.hokkaido.jp/section/kyouikuiinkai/index.html",
+    "01472": "https://www.town.horokanai.hokkaido.jp/kurashi-tel",
+    "01485": "https://www.vill.shosanbetsu.lg.jp/kankoumiryoku/shosanbetsumura/",
+    "01487": "https://www.teshiotown.hokkaido.jp/?p=18684",
+    "01513": "https://www.town.nakatombetsu.hokkaido.jp/bunya/7551/",
+    "01546": "https://town.kiyosato.hokkaido.jp/administration/?content=961",
+    "01547": "https://www.town.koshimizu.hokkaido.jp/education/detail/00000538.html",
+    "01549": "https://www.town.kunneppu.hokkaido.jp/contact/kyouikuiinnkai.html",
+    "01552": "https://www.town.saroma.hokkaido.jp/reiki_int/reiki_honbun/a151RG00000233.html"
+  },
+  "previous": {
+    "01470": [
+      "https://www.vill.otoineppu.hokkaido.jp/kakuka/kyouikuiin/oshirase/2026-0423-1115-21.html"
+    ],
+    "01471": [
+      "https://www.town.nakagawa.hokkaido.jp/section/chiikisinko/kouhou/b02d3l000000194b-att/1306.pdf",
+      "https://www.town.nakagawa.hokkaido.jp/section/kyouikuiinkai/index.html"
+    ],
+    "01472": [
+      "https://www.town.horokanai.hokkaido.jp/kurashi-tel"
+    ],
+    "01485": [
+      "https://www.vill.shosanbetsu.lg.jp/kankoumiryoku/shosanbetsumura/"
+    ],
+    "01487": [
+      "https://www.teshiotown.hokkaido.jp/?p=18684"
+    ],
+    "01513": [
+      "https://www.town.nakatombetsu.hokkaido.jp/bunya/7551/"
+    ],
+    "01546": [
+      "https://town.kiyosato.hokkaido.jp/administration/?content=961"
+    ],
+    "01547": [
+      "https://www.town.koshimizu.hokkaido.jp/education/detail/00000538.html"
+    ],
+    "01549": [
+      "https://www.town.kunneppu.hokkaido.jp/contact/kyouikuiinnkai.html"
+    ],
+    "01552": [
+      "https://www.town.saroma.hokkaido.jp/kouhoushi/kouhou_back-number/files/H02.08No.394-002.pdf",
+      "https://www.town.saroma.hokkaido.jp/reiki_int/reiki_honbun/a151RG00000233.html"
+    ]
+  },
+  "domains": {
+    "01470": "vill.otoineppu.hokkaido.jp",
+    "01471": "town.nakagawa.hokkaido.jp",
+    "01472": "town.horokanai.hokkaido.jp",
+    "01485": "vill.shosanbetsu.lg.jp",
+    "01487": "teshiotown.hokkaido.jp",
+    "01513": "town.nakatombetsu.hokkaido.jp",
+    "01546": "town.kiyosato.hokkaido.jp",
+    "01547": "town.koshimizu.hokkaido.jp",
+    "01549": "town.kunneppu.hokkaido.jp",
+    "01552": "town.saroma.hokkaido.jp"
+  }
+}

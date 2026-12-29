@@ -1,0 +1,156 @@
+{
+  "uid": "01471",
+  "query": [
+    "site:town.nakagawa.hokkaido.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+    "site:town.nakagawa.hokkaido.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+    "北海道 \"中川町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+    "site:town.nakagawa.hokkaido.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+  ],
+  "time": "2026-12-30T01:51:54+09:00",
+  "service": "web.run system2_search_query",
+  "searches": [
+    {
+      "query": "site:town.nakagawa.hokkaido.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "time": "2026-12-30T01:51:54+09:00",
+      "count": 0,
+      "status": "zero"
+    },
+    {
+      "query": "site:town.nakagawa.hokkaido.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "time": "2026-12-30T01:51:55+09:00",
+      "count": 0,
+      "status": "zero"
+    },
+    {
+      "query": "北海道 \"中川町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "time": "2026-12-30T01:51:55+09:00",
+      "count": 4,
+      "status": "ok"
+    },
+    {
+      "query": "site:town.nakagawa.hokkaido.jp (\"埋蔵文化財\" OR \"包蔵地\")",
+      "time": "2026-12-30T01:51:56+09:00",
+      "count": 1,
+      "status": "ok"
+    }
+  ],
+  "hits": [
+    {
+      "rank": 1,
+      "search": 3,
+      "position": 1,
+      "title": "レイヤー図鑑｜MAPRISE が重ねて見られる地図レイヤー | MAPRISE",
+      "url": "https://maprise.jp/ja/layers",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 2,
+      "search": 3,
+      "position": 2,
+      "title": "北海道建設部土木工事共通仕様書",
+      "url": "https://happylibus.com/doc/229514/%E5%8C%97%E6%B5%B7%E9%81%93%E5%BB%BA%E8%A8%AD%E9%83%A8%E5%9C%9F%E6%9C%A8%E5%B7%A5%E4%BA%8B%E5%85%B1%E9%80%9A%E4%BB%95%E6%A7%98%E6%9B%B8",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 3,
+      "search": 3,
+      "position": 3,
+      "title": "3章 新たな取組 2節 住宅再建・復興まちづくりの加速化の取組｜復興政策10年間の振り返り｜東日本大震災の教訓継承サイト",
+      "url": "https://www.reconstruction.go.jp/311kyoukun/archive/chapter3-verse2.html",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 4,
+      "search": 3,
+      "position": 4,
+      "title": "橿原市で仲介手数料無料｜新築・中古戸建て・マンション｜0円仲介の家タダ",
+      "url": "https://www.ietada.com/nara/kashihara/",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 5,
+      "search": 4,
+      "position": 1,
+      "title": "592P01",
+      "url": "https://www.town.nakagawa.hokkaido.jp/section/chiikisinko/kouhou/b02d3l000000194b-att/1306.pdf#page=16",
+      "old": true,
+      "domain": true,
+      "score": 0,
+      "reason": "取得履歴あり"
+    }
+  ],
+  "views": [],
+  "count": 5,
+  "status": "ok",
+  "links": {
+    "root": {
+      "url": "https://www.town.nakagawa.hokkaido.jp/section/kyouikuiinkai/index.html",
+      "time": "2026-12-30T01:51:53+09:00",
+      "method": "curl",
+      "status": "ok",
+      "http": 200,
+      "redirect": "https://www.town.nakagawa.hokkaido.jp/section/kyouikuiinkai/index.html",
+      "sha256": "c43e2ceaf33287e4291a05e6576543fb4c4e31919878abf0fccdc7de31c093dc",
+      "content_type": "text/html",
+      "ocr_pages": [],
+      "curl_code": 0
+    },
+    "candidates": [
+      {
+        "url": "https://www.town.nakagawa.hokkaido.jp/section/kyouikuiinkai/b02d3l0000000n7w.html",
+        "label": "中川町生涯学習センターちゃいむ",
+        "priority": 1,
+        "old": false,
+        "fetch": {
+          "url": "https://www.town.nakagawa.hokkaido.jp/section/kyouikuiinkai/b02d3l0000000n7w.html",
+          "time": "2026-12-30T01:51:58+09:00",
+          "method": "curl",
+          "status": "ok",
+          "http": 200,
+          "redirect": "https://www.town.nakagawa.hokkaido.jp/section/kyouikuiinkai/b02d3l0000000n7w.html",
+          "sha256": "a53a37d19176577fbe31a33eeda698ef106992dafbd0b6793e2dfa6b01b21aec",
+          "content_type": "text/html",
+          "ocr_pages": [],
+          "curl_code": 0,
+          "matches": 0
+        },
+        "reason": "関連語未検出"
+      },
+      {
+        "url": "https://www.town.nakagawa.hokkaido.jp/section/kyouikuiinkai/b02d3l0000001d9j.html",
+        "label": "中川町社会教育中期計画",
+        "priority": 1,
+        "old": false,
+        "fetch": {
+          "url": "https://www.town.nakagawa.hokkaido.jp/section/kyouikuiinkai/b02d3l0000001d9j.html",
+          "time": "2026-12-30T01:52:01+09:00",
+          "method": "curl",
+          "status": "ok",
+          "http": 200,
+          "redirect": "https://www.town.nakagawa.hokkaido.jp/section/kyouikuiinkai/b02d3l0000001d9j.html",
+          "sha256": "2e1ac2ef41685309e82c624e947414e11889fa3a59cabcfd1a6c5fcb47dfb04e",
+          "content_type": "text/html",
+          "ocr_pages": [],
+          "curl_code": 0,
+          "matches": 0
+        },
+        "reason": "関連語未検出"
+      }
+    ]
+  },
+  "decision": {
+    "note": "再探索5件（延べ）。地元案内候補なし。該否案内の原文は未採録。"
+  }
+}

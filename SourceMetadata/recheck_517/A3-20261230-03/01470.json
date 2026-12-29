@@ -1,0 +1,215 @@
+{
+  "uid": "01470",
+  "query": [
+    "site:vill.otoineppu.hokkaido.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+    "site:vill.otoineppu.hokkaido.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+    "北海道 \"音威子府村\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+    "site:vill.otoineppu.hokkaido.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+  ],
+  "time": "2026-12-30T01:51:54+09:00",
+  "service": "web.run system2_search_query",
+  "searches": [
+    {
+      "query": "site:vill.otoineppu.hokkaido.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "time": "2026-12-30T01:51:54+09:00",
+      "count": 1,
+      "status": "ok"
+    },
+    {
+      "query": "site:vill.otoineppu.hokkaido.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "time": "2026-12-30T01:51:55+09:00",
+      "count": 2,
+      "status": "ok"
+    },
+    {
+      "query": "北海道 \"音威子府村\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "time": "2026-12-30T01:51:55+09:00",
+      "count": 3,
+      "status": "ok"
+    },
+    {
+      "query": "site:vill.otoineppu.hokkaido.jp (\"埋蔵文化財\" OR \"包蔵地\")",
+      "time": "2026-12-30T01:51:56+09:00",
+      "count": 5,
+      "status": "ok"
+    }
+  ],
+  "hits": [
+    {
+      "rank": 1,
+      "search": 1,
+      "position": 1,
+      "title": "2106.indd",
+      "url": "https://www.vill.otoineppu.hokkaido.jp/about/kouhou/2021/files/06/2021_6_A4.pdf#page=7",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "企画展示・出土品保管"
+    },
+    {
+      "rank": 2,
+      "search": 2,
+      "position": 1,
+      "title": "地域防災計画書",
+      "url": "https://www.vill.otoineppu.hokkaido.jp/bousai/files/jishin202003.pdf#page=11",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 3,
+      "search": 2,
+      "position": 2,
+      "title": "被災地域では、道路の破壊、物件の散乱等のほか、幹",
+      "url": "https://www.vill.otoineppu.hokkaido.jp/bousai/files/jishin2_20150331.pdf#page=3",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 4,
+      "search": 3,
+      "position": 1,
+      "title": "全ページ（PDF：4438KB）",
+      "url": "https://paperzz.com/doc/5945957/%E5%85%A8%E3%83%9A%E3%83%BC%E3%82%B8%EF%BC%88pdf%EF%BC%9A4438kb%EF%BC%89",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 5,
+      "search": 3,
+      "position": 2,
+      "title": "2026年12月11日(金)の新着入札情報（1,495件） | bidscope",
+      "url": "https://bid-scope.jp/bids/new/2026-12-11",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 6,
+      "search": 3,
+      "position": 3,
+      "title": "学校図書館のアルバイト・バイト求人情報｜〖タウンワーク〗でバイトやパートのお仕事探し",
+      "url": "https://townwork.net/job_search/kw/%E5%AD%A6%E6%A0%A1%E5%9B%B3%E6%9B%B8%E9%A4%A8/",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 7,
+      "search": 4,
+      "position": 1,
+      "title": "2106.indd",
+      "url": "https://www.vill.otoineppu.hokkaido.jp/about/kouhou/2021/files/06/2021_6_A4.pdf#page=7",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "重複"
+    },
+    {
+      "rank": 8,
+      "search": 4,
+      "position": 2,
+      "title": "2103.indd",
+      "url": "https://www.vill.otoineppu.hokkaido.jp/about/kouhou/2021/files/03/2021_3.pdf#page=6",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "企画展示・出土品保管"
+    },
+    {
+      "rank": 9,
+      "search": 4,
+      "position": 3,
+      "title": "音威子府村過疎地域持続的発展市町村計画",
+      "url": "https://www.vill.otoineppu.hokkaido.jp/kakuka/chiikishinkou/oshirase/files/R8-12_kasokeikaku_an.pdf#page=33",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "企画展示・出土品保管"
+    },
+    {
+      "rank": 10,
+      "search": 4,
+      "position": 4,
+      "title": "<table id=\"e1\">",
+      "url": "https://www.vill.otoineppu.hokkaido.jp/kakuka/chiikishinkou/oshirase/files/kasokeikaku.pdf#page=33",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 11,
+      "search": 4,
+      "position": 5,
+      "title": "音威子府村過疎地域持続的発展市町村計画",
+      "url": "https://www.vill.otoineppu.hokkaido.jp/kakuka/chiikishinkou/oshirase/files/R8-12_kasokeikaku_an.pdf#page=34",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "表示情報による選定外"
+    }
+  ],
+  "views": [
+    {
+      "rank": 1,
+      "time": "2026-12-30T01:51:57+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    },
+    {
+      "rank": 8,
+      "time": "2026-12-30T01:51:57+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    },
+    {
+      "rank": 9,
+      "time": "2026-12-30T01:51:57+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "count": 11,
+  "status": "ok",
+  "links": {
+    "root": {
+      "url": "https://www.vill.otoineppu.hokkaido.jp/kakuka/kyouikuiin/oshirase/2026-0423-1115-21.html",
+      "time": "2026-12-30T01:51:53+09:00",
+      "method": "curl",
+      "status": "ok",
+      "http": 200,
+      "redirect": "https://www.vill.otoineppu.hokkaido.jp/kakuka/kyouikuiin/oshirase/2026-0423-1115-21.html",
+      "sha256": "c639a2e15dd05cf26fed16bf0b76fcea3dd6c11091f2936e65f891d8b7ade435",
+      "content_type": "text/html",
+      "ocr_pages": [],
+      "curl_code": 0
+    },
+    "candidates": []
+  },
+  "decision": {
+    "note": "再探索11件（延べ）。企画展示・出土品保管。該否案内の原文は未採録。"
+  }
+}

@@ -1,0 +1,138 @@
+{
+  "uid": "01487",
+  "query": [
+    "site:teshiotown.hokkaido.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+    "site:teshiotown.hokkaido.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+    "北海道 \"天塩町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+    "site:teshiotown.hokkaido.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+  ],
+  "time": "2026-12-30T01:51:54+09:00",
+  "service": "web.run system2_search_query",
+  "searches": [
+    {
+      "query": "site:teshiotown.hokkaido.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "time": "2026-12-30T01:51:54+09:00",
+      "count": 0,
+      "status": "zero"
+    },
+    {
+      "query": "site:teshiotown.hokkaido.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "time": "2026-12-30T01:51:55+09:00",
+      "count": 1,
+      "status": "ok"
+    },
+    {
+      "query": "北海道 \"天塩町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "time": "2026-12-30T01:51:55+09:00",
+      "count": 4,
+      "status": "ok"
+    },
+    {
+      "query": "site:teshiotown.hokkaido.jp (\"埋蔵文化財\" OR \"包蔵地\")",
+      "time": "2026-12-30T01:51:56+09:00",
+      "count": 1,
+      "status": "ok"
+    }
+  ],
+  "hits": [
+    {
+      "rank": 1,
+      "search": 2,
+      "position": 1,
+      "title": "マチの話題（11月18日～12月13日）／かわまち通信",
+      "url": "https://www.teshiotown.hokkaido.jp/wp-content/uploads/2017/12/3eb0aa6683b14a0e6d8dc6b61632b279-1.pdf#page=6",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 2,
+      "search": 3,
+      "position": 1,
+      "title": "北海道の離島の転職・求人情報 | Indeed (インディード)",
+      "url": "https://jp.indeed.com/q-%E9%9B%A2%E5%B3%B6-l-%E5%8C%97%E6%B5%B7%E9%81%93-%E6%B1%82%E4%BA%BA.html",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 3,
+      "search": 3,
+      "position": 2,
+      "title": "北海道の科学館の求人 | Indeed (インディード)",
+      "url": "https://jp.indeed.com/q-%E7%A7%91%E5%AD%A6%E9%A4%A8-l-%E5%8C%97%E6%B5%B7%E9%81%93-%E6%B1%82%E4%BA%BA.html?l=%E5%8C%97%E6%B5%B7%E9%81%93&q=%E7%A7%91%E5%AD%A6%E9%A4%A8",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 4,
+      "search": 3,
+      "position": 3,
+      "title": "法学",
+      "url": "https://hosho.ees.hokudai.ac.jp/tsuyu/top/dct/law-j.html",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 5,
+      "search": 3,
+      "position": 4,
+      "title": "北海道の歴史博物館の求人 | Indeed (インディード)",
+      "url": "https://jp.indeed.com/q-%E6%AD%B4%E5%8F%B2%E5%8D%9A%E7%89%A9%E9%A4%A8-l-%E5%8C%97%E6%B5%B7%E9%81%93-%E6%B1%82%E4%BA%BA.html?l=%E5%8C%97%E6%B5%B7%E9%81%93&q=%E6%AD%B4%E5%8F%B2%E5%8D%9A%E7%89%A9%E9%A4%A8",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 6,
+      "search": 4,
+      "position": 1,
+      "title": "①　令和",
+      "url": "https://www.teshiotown.hokkaido.jp/wp-content/uploads/2026/01/ActivityReport_Takao_202510-12.pdf#page=2",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "職員研修"
+    }
+  ],
+  "views": [
+    {
+      "rank": 6,
+      "time": "2026-12-30T01:51:57+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "count": 6,
+  "status": "ok",
+  "links": {
+    "root": {
+      "url": "https://www.teshiotown.hokkaido.jp/?p=18684",
+      "time": "2026-12-30T01:51:53+09:00",
+      "method": "curl",
+      "status": "ok",
+      "http": 200,
+      "redirect": "https://www.teshiotown.hokkaido.jp/",
+      "sha256": "43bea4b97ac7ffc09b34db9e3116d3a2c7b7d7714756837a47186ea6f09be203",
+      "content_type": "text/html",
+      "ocr_pages": [],
+      "curl_code": 0
+    },
+    "candidates": []
+  },
+  "decision": {
+    "note": "再探索6件（延べ）。職員研修。該否案内の原文は未採録。"
+  }
+}

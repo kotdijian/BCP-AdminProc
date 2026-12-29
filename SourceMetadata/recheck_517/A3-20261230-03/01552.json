@@ -1,0 +1,193 @@
+{
+  "uid": "01552",
+  "query": [
+    "site:town.saroma.hokkaido.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+    "site:town.saroma.hokkaido.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+    "北海道 \"佐呂間町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+    "site:town.saroma.hokkaido.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+  ],
+  "time": "2026-12-30T01:51:54+09:00",
+  "service": "web.run system2_search_query",
+  "searches": [
+    {
+      "query": "site:town.saroma.hokkaido.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "time": "2026-12-30T01:51:54+09:00",
+      "count": 0,
+      "status": "zero"
+    },
+    {
+      "query": "site:town.saroma.hokkaido.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "time": "2026-12-30T01:51:55+09:00",
+      "count": 0,
+      "status": "zero"
+    },
+    {
+      "query": "北海道 \"佐呂間町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "time": "2026-12-30T01:51:55+09:00",
+      "count": 4,
+      "status": "ok"
+    },
+    {
+      "query": "site:town.saroma.hokkaido.jp (\"埋蔵文化財\" OR \"包蔵地\")",
+      "time": "2026-12-30T01:51:56+09:00",
+      "count": 5,
+      "status": "ok"
+    }
+  ],
+  "hits": [
+    {
+      "rank": 1,
+      "search": 3,
+      "position": 1,
+      "title": "百年記念展望塔 | 北海道応援のブログ",
+      "url": "https://ameblo.jp/nomaru1256/entry-12078153063.html",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 2,
+      "search": 3,
+      "position": 2,
+      "title": "山と鉄道 - livedoor Blog（ブログ）",
+      "url": "https://blog.livedoor.jp/modelbahn/",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 3,
+      "search": 3,
+      "position": 3,
+      "title": "くま★8 - 1445032139 - したらば掲示板",
+      "url": "https://jbbs.shitaraba.net/bbs/read.cgi/computer/30157/1445032139/",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 4,
+      "search": 3,
+      "position": 4,
+      "title": "湧別町役場処務規程",
+      "url": "https://houmu.h-chosonkai.gr.jp/~reikidb/data/199/57/reiki_honbun/r383RG00000044.html",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 5,
+      "search": 4,
+      "position": 1,
+      "title": "<visual_elem",
+      "url": "https://www.town.saroma.hokkaido.jp/kouhoushi/kouhou_back-number/files/H02.08No.394-002.pdf#page=12",
+      "old": true,
+      "domain": true,
+      "score": 5,
+      "reason": "平成2年広報の用語解説・センター行事"
+    },
+    {
+      "rank": 6,
+      "search": 4,
+      "position": 2,
+      "title": "文化財シンボルマークの図。円形の",
+      "url": "https://www.town.saroma.hokkaido.jp/kouhoushi/kouhou_back-number/files/H02.11No.397-002.pdf#page=10",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 7,
+      "search": 4,
+      "position": 3,
+      "title": "湧別町・遠軽町・佐呂間町",
+      "url": "https://www.town.saroma.hokkaido.jp/kakuka/kyouiku_shakaikyouiku/files/nanananto.92.pdf#page=4",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "平成2年広報の用語解説・センター行事"
+    },
+    {
+      "rank": 8,
+      "search": 4,
+      "position": 4,
+      "title": "湧別町・佐呂間町・遠軽町",
+      "url": "https://www.town.saroma.hokkaido.jp/kakuka/kyouiku_shakaikyouiku/files/nanananto.98.pdf#page=2",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "平成2年広報の用語解説・センター行事"
+    },
+    {
+      "rank": 9,
+      "search": 4,
+      "position": 5,
+      "title": "教育委員会だより「まなび」",
+      "url": "https://www.town.saroma.hokkaido.jp/kouhoushi/kouhou/2024_koho/files/11/202411.pdf#page=22",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "表示情報による選定外"
+    }
+  ],
+  "views": [
+    {
+      "rank": 5,
+      "time": "2026-12-30T01:51:57+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    },
+    {
+      "rank": 7,
+      "time": "2026-12-30T01:51:57+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    },
+    {
+      "rank": 8,
+      "time": "2026-12-30T01:51:57+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "count": 9,
+  "status": "ok",
+  "links": {
+    "root": {
+      "url": "https://www.town.saroma.hokkaido.jp/reiki_int/reiki_honbun/a151RG00000233.html",
+      "time": "2026-12-30T01:51:53+09:00",
+      "method": "curl",
+      "status": "ok",
+      "http": 200,
+      "redirect": "https://www.town.saroma.hokkaido.jp/reiki_int/reiki_honbun/a151RG00000233.html",
+      "sha256": "b585f43e7ccc561a700469bba37819c2a04f6555d3089af64f2360475f193948",
+      "content_type": "text/html",
+      "ocr_pages": [],
+      "curl_code": 0
+    },
+    "candidates": []
+  },
+  "decision": {
+    "note": "再探索9件（延べ）。平成2年広報の用語解説・センター行事。該否案内の原文は未採録。"
+  }
+}

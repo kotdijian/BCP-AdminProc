@@ -1,0 +1,159 @@
+{
+  "uid": "01547",
+  "query": [
+    "site:town.koshimizu.hokkaido.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+    "site:town.koshimizu.hokkaido.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+    "北海道 \"小清水町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+    "site:town.koshimizu.hokkaido.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+  ],
+  "time": "2026-12-30T01:51:54+09:00",
+  "service": "web.run system2_search_query",
+  "searches": [
+    {
+      "query": "site:town.koshimizu.hokkaido.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "time": "2026-12-30T01:51:54+09:00",
+      "count": 0,
+      "status": "zero"
+    },
+    {
+      "query": "site:town.koshimizu.hokkaido.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "time": "2026-12-30T01:51:55+09:00",
+      "count": 1,
+      "status": "ok"
+    },
+    {
+      "query": "北海道 \"小清水町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "time": "2026-12-30T01:51:55+09:00",
+      "count": 2,
+      "status": "ok"
+    },
+    {
+      "query": "site:town.koshimizu.hokkaido.jp (\"埋蔵文化財\" OR \"包蔵地\")",
+      "time": "2026-12-30T01:51:56+09:00",
+      "count": 2,
+      "status": "ok"
+    }
+  ],
+  "hits": [
+    {
+      "rank": 1,
+      "search": 2,
+      "position": 1,
+      "title": "<4D6963726F736F667420576F7264202D2030325F303232305F8FAC90B4908592AC926E88E696688DD08C7689E6926E906B814592C3946795D22E646F6378>",
+      "url": "https://www.town.koshimizu.hokkaido.jp/hotnews/files/00008300/00008365/20240422192750.pdf#page=15",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 2,
+      "search": 3,
+      "position": 1,
+      "title": "＜愛の声",
+      "url": "https://www.town.koshimizu.hokkaido.jp/hotnews/files/00004600/00004612/20190729083217.pdf#page=1",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "施設建設中の新発見リスク"
+    },
+    {
+      "rank": 3,
+      "search": 3,
+      "position": 2,
+      "title": "開発実績 | 札幌の開発行為・土木設計・測量のことなら株式会社 拓殖設計",
+      "url": "https://www.takushoku.co.jp/works.html?m=s",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 4,
+      "search": 4,
+      "position": 1,
+      "title": "住民説明会資料（ごみの広域処理について）",
+      "url": "https://www.town.koshimizu.hokkaido.jp/hotnews/files/00010500/00010593/20250903183907.pdf#page=13",
+      "old": false,
+      "domain": true,
+      "score": 9,
+      "reason": "施設建設中の新発見リスク"
+    },
+    {
+      "rank": 5,
+      "search": 4,
+      "position": 2,
+      "title": "＜愛の声",
+      "url": "https://www.town.koshimizu.hokkaido.jp/hotnews/files/00004600/00004612/20190729083217.pdf#page=1",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "重複"
+    }
+  ],
+  "views": [
+    {
+      "rank": 4,
+      "time": "2026-12-30T01:51:57+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    },
+    {
+      "rank": 2,
+      "time": "2026-12-30T01:51:57+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "count": 5,
+  "status": "ok",
+  "links": {
+    "root": {
+      "url": "https://www.town.koshimizu.hokkaido.jp/education/detail/00000538.html",
+      "time": "2026-12-30T01:51:53+09:00",
+      "method": "curl",
+      "status": "ok",
+      "http": 200,
+      "redirect": "https://www.town.koshimizu.hokkaido.jp/education/detail/00000538.html",
+      "sha256": "28755f5bd95c91eae6895604f15822ed1e347835084653c1889607a078e01148",
+      "content_type": "text/html",
+      "ocr_pages": [],
+      "curl_code": 0
+    },
+    "candidates": [
+      {
+        "url": "https://www.town.koshimizu.hokkaido.jp/education/category/193.html",
+        "label": "社会教育",
+        "priority": 1,
+        "old": false,
+        "fetch": {
+          "url": "https://www.town.koshimizu.hokkaido.jp/education/category/193.html",
+          "time": "2026-12-30T01:51:59+09:00",
+          "method": "curl",
+          "status": "ok",
+          "http": 200,
+          "redirect": "https://www.town.koshimizu.hokkaido.jp/education/category/193.html",
+          "sha256": "db73ef1b9dd0e4f8df7216c2f5c911b342c7be56c648b13a2972a3d962066ab3",
+          "content_type": "text/html",
+          "ocr_pages": [],
+          "curl_code": 0,
+          "matches": 0
+        },
+        "reason": "関連語未検出"
+      }
+    ]
+  },
+  "decision": {
+    "note": "再探索5件（延べ）。施設建設中の新発見リスク。該否案内の原文は未採録。"
+  }
+}

@@ -1,0 +1,159 @@
+{
+  "uid": "01549",
+  "query": [
+    "site:town.kunneppu.hokkaido.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+    "site:town.kunneppu.hokkaido.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+    "北海道 \"訓子府町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+    "site:town.kunneppu.hokkaido.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+  ],
+  "time": "2026-12-30T01:51:54+09:00",
+  "service": "web.run system2_search_query",
+  "searches": [
+    {
+      "query": "site:town.kunneppu.hokkaido.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "time": "2026-12-30T01:51:54+09:00",
+      "count": 1,
+      "status": "ok"
+    },
+    {
+      "query": "site:town.kunneppu.hokkaido.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "time": "2026-12-30T01:51:55+09:00",
+      "count": 0,
+      "status": "zero"
+    },
+    {
+      "query": "北海道 \"訓子府町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "time": "2026-12-30T01:51:55+09:00",
+      "count": 4,
+      "status": "ok"
+    },
+    {
+      "query": "site:town.kunneppu.hokkaido.jp (\"埋蔵文化財\" OR \"包蔵地\")",
+      "time": "2026-12-30T01:51:56+09:00",
+      "count": 1,
+      "status": "ok"
+    }
+  ],
+  "hits": [
+    {
+      "rank": 1,
+      "search": 1,
+      "position": 1,
+      "title": "定例町議会会議録（９月１８日）　.doc",
+      "url": "https://town.kunneppu.hokkaido.jp/fs/3/0/0/_/H20.3.9.18.pdf#page=24",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "資料保管"
+    },
+    {
+      "rank": 2,
+      "search": 3,
+      "position": 1,
+      "title": "開発実績 | 札幌の開発行為・土木設計・測量のことなら株式会社 拓殖設計",
+      "url": "https://www.takushoku.co.jp/works.html?m=s",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 3,
+      "search": 3,
+      "position": 2,
+      "title": "行政・まちづくり | 北見市",
+      "url": "https://www.city.kitami.lg.jp/administration/town/",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 4,
+      "search": 3,
+      "position": 3,
+      "title": "行政・まちづくり | 北見市",
+      "url": "https://www.city.kitami.lg.jp/administration/town/index.php?ruby=true",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 5,
+      "search": 3,
+      "position": 4,
+      "title": "緩行転車 : 2015年08月",
+      "url": "https://aj31076.doorblog.jp/archives/2015-08.html",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 6,
+      "search": 4,
+      "position": 1,
+      "title": "定例町議会会議録（９月１８日）　.doc",
+      "url": "https://town.kunneppu.hokkaido.jp/fs/3/0/0/_/H20.3.9.18.pdf#page=24",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "重複"
+    }
+  ],
+  "views": [
+    {
+      "rank": 1,
+      "time": "2026-12-30T01:51:57+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "count": 6,
+  "status": "ok",
+  "links": {
+    "root": {
+      "url": "https://www.town.kunneppu.hokkaido.jp/contact/kyouikuiinnkai.html",
+      "time": "2026-12-30T01:51:53+09:00",
+      "method": "curl",
+      "status": "ok",
+      "http": 200,
+      "redirect": "https://www.town.kunneppu.hokkaido.jp/contact/kyouikuiinnkai.html",
+      "sha256": "d0ad9bac244a3ac070734659772a29e5b9b36609c020efa3f2ef02a25173a9f6",
+      "content_type": "text/html",
+      "ocr_pages": [],
+      "curl_code": 0
+    },
+    "candidates": [
+      {
+        "url": "https://www.town.kunneppu.hokkaido.jp/life/kominkan/index.html",
+        "label": "社会教育課（公民館）",
+        "priority": 1,
+        "old": false,
+        "fetch": {
+          "url": "https://www.town.kunneppu.hokkaido.jp/life/kominkan/index.html",
+          "time": "2026-12-30T01:51:59+09:00",
+          "method": "curl",
+          "status": "ok",
+          "http": 200,
+          "redirect": "https://www.town.kunneppu.hokkaido.jp/life/kominkan/index.html",
+          "sha256": "d8db66da4977344bdf4f73904f5d8f2694f8a01173cc5b31f7c0c246883f30fe",
+          "content_type": "text/html",
+          "ocr_pages": [],
+          "curl_code": 0,
+          "matches": 0
+        },
+        "reason": "関連語未検出"
+      }
+    ]
+  },
+  "decision": {
+    "note": "再探索6件（延べ）。資料保管。該否案内の原文は未採録。"
+  }
+}

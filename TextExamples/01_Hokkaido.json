@@ -2489,7 +2489,7 @@
       "source_catalog": {
         "collected_url": "https://www.vill.otoineppu.hokkaido.jp/kakuka/kyouikuiin/oshirase/2026-0423-1115-21.html",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },
@@ -2504,7 +2504,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.nakagawa.hokkaido.jp/section/kyouikuiinkai/index.html",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },
@@ -2519,7 +2519,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.horokanai.hokkaido.jp/kurashi-tel",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },
@@ -2627,7 +2627,7 @@
       "source_catalog": {
         "collected_url": "https://www.vill.shosanbetsu.lg.jp/kankoumiryoku/shosanbetsumura/",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },
@@ -2662,7 +2662,7 @@
       "source_catalog": {
         "collected_url": "https://www.teshiotown.hokkaido.jp/?p=18684",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },
@@ -2736,7 +2736,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.nakatombetsu.hokkaido.jp/bunya/7551/",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },
@@ -3005,7 +3005,7 @@
       "source_catalog": {
         "collected_url": "https://town.kiyosato.hokkaido.jp/administration/?content=961",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },
@@ -3020,7 +3020,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.koshimizu.hokkaido.jp/education/detail/00000538.html",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },
@@ -3035,7 +3035,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.kunneppu.hokkaido.jp/contact/kyouikuiinnkai.html",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },
@@ -3065,7 +3065,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.saroma.hokkaido.jp/reiki_int/reiki_honbun/a151RG00000233.html",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },

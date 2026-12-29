@@ -1,0 +1,193 @@
+{
+  "uid": "01513",
+  "query": [
+    "site:town.nakatombetsu.hokkaido.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+    "site:town.nakatombetsu.hokkaido.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+    "北海道 \"中頓別町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+    "site:town.nakatombetsu.hokkaido.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+  ],
+  "time": "2026-12-30T01:51:54+09:00",
+  "service": "web.run system2_search_query",
+  "searches": [
+    {
+      "query": "site:town.nakatombetsu.hokkaido.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "time": "2026-12-30T01:51:54+09:00",
+      "count": 2,
+      "status": "ok"
+    },
+    {
+      "query": "site:town.nakatombetsu.hokkaido.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "time": "2026-12-30T01:51:55+09:00",
+      "count": 0,
+      "status": "zero"
+    },
+    {
+      "query": "北海道 \"中頓別町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "time": "2026-12-30T01:51:55+09:00",
+      "count": 3,
+      "status": "ok"
+    },
+    {
+      "query": "site:town.nakatombetsu.hokkaido.jp (\"埋蔵文化財\" OR \"包蔵地\")",
+      "time": "2026-12-30T01:51:56+09:00",
+      "count": 5,
+      "status": "ok"
+    }
+  ],
+  "hits": [
+    {
+      "rank": 1,
+      "search": 1,
+      "position": 1,
+      "title": "1",
+      "url": "https://www.town.nakatombetsu.hokkaido.jp/docs/2012030900142/files/gikaidayori-no175.pdf#page=16",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "センター視察等"
+    },
+    {
+      "rank": 2,
+      "search": 1,
+      "position": 2,
+      "title": "1",
+      "url": "https://www.town.nakatombetsu.hokkaido.jp/docs/2012030900142/files/gikaidayori-no175.pdf#page=17",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 3,
+      "search": 3,
+      "position": 1,
+      "title": "北海道の開発運輸建設の求人 | Indeed (インディード)",
+      "url": "https://jp.indeed.com/q-%E9%96%8B%E7%99%BA%E9%81%8B%E8%BC%B8%E5%BB%BA%E8%A8%AD-l-%E5%8C%97%E6%B5%B7%E9%81%93-%E6%B1%82%E4%BA%BA.html?l=%E5%8C%97%E6%B5%B7%E9%81%93&q=%E9%96%8B%E7%99%BA%E9%81%8B%E8%BC%B8%E5%BB%BA%E8%A8%AD",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 4,
+      "search": 3,
+      "position": 2,
+      "title": "北海道、専門・その他、土日祝休みの求人・転職情報サイト〖はたらいく〗＜自分らしく働く＞",
+      "url": "https://www.hatalike.jp/prefectures/hokkaido/job_search/oc-other/prf-3005/",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 5,
+      "search": 3,
+      "position": 3,
+      "title": "廃線探索写真集-3（歩鉄の達人）",
+      "url": "https://www.hotetu.net/haisen/haisenindex4.html",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 6,
+      "search": 4,
+      "position": 1,
+      "title": "1",
+      "url": "https://www.town.nakatombetsu.hokkaido.jp/docs/2012030900142/files/gikaidayori-no175.pdf#page=15",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 7,
+      "search": 4,
+      "position": 2,
+      "title": "1",
+      "url": "https://www.town.nakatombetsu.hokkaido.jp/docs/2012030900142/files/gikaidayori-no175.pdf#page=10",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 8,
+      "search": 4,
+      "position": 3,
+      "title": "1",
+      "url": "https://www.town.nakatombetsu.hokkaido.jp/docs/2012030900142/files/gikaidayori-no175.pdf#page=16",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "重複"
+    },
+    {
+      "rank": 9,
+      "search": 4,
+      "position": 4,
+      "title": "<4D6963726F736F667420576F7264202D2082518252814482508251928693DA95CA92AC82508D862E646F63>",
+      "url": "https://www.town.nakatombetsu.hokkaido.jp/wp-content/uploads/2011/03/gijiroku-h23-04-01.pdf#page=25",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "センター視察等"
+    },
+    {
+      "rank": 10,
+      "search": 4,
+      "position": 5,
+      "title": "1",
+      "url": "https://www.town.nakatombetsu.hokkaido.jp/docs/2012030900142/files/gikaidayori-no175.pdf#page=19",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "表示情報による選定外"
+    }
+  ],
+  "views": [
+    {
+      "rank": 1,
+      "time": "2026-12-30T01:51:57+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    },
+    {
+      "rank": 9,
+      "time": "2026-12-30T01:51:57+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "count": 10,
+  "status": "ok",
+  "links": {
+    "root": {
+      "url": "https://www.town.nakatombetsu.hokkaido.jp/bunya/7551/",
+      "time": "2026-12-30T01:51:53+09:00",
+      "method": "curl",
+      "status": "ok",
+      "http": 200,
+      "redirect": "https://www.town.nakatombetsu.hokkaido.jp/bunya/7551/",
+      "sha256": "40b0403c155aa3f5cc773d1df6fe415358bab5fcc00b43086dd1b83f20e62714",
+      "content_type": "text/html",
+      "ocr_pages": [],
+      "curl_code": 0
+    },
+    "candidates": []
+  },
+  "decision": {
+    "note": "再探索10件（延べ）。センター視察等。該否案内の原文は未採録。"
+  }
+}
