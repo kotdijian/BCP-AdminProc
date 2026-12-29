@@ -1355,7 +1355,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.kujukuri.chiba.jp/soshiki/12-3-0-0-0_1.html",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": [
         {

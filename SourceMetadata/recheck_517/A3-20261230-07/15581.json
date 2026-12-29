@@ -1,0 +1,115 @@
+{
+  "uid": "15581",
+  "query": [
+    "site:vill.sekikawa.niigata.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+    "site:vill.sekikawa.niigata.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+    "新潟県 \"関川村\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+    "site:vill.sekikawa.niigata.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+  ],
+  "time": "2026-12-30T01:54:42+09:00",
+  "service": "web.run system2_search_query",
+  "searches": [
+    {
+      "query": "site:vill.sekikawa.niigata.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "time": "2026-12-30T01:54:42+09:00",
+      "count": 0,
+      "status": "zero"
+    },
+    {
+      "query": "site:vill.sekikawa.niigata.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "time": "2026-12-30T01:54:44+09:00",
+      "count": 3,
+      "status": "ok"
+    },
+    {
+      "query": "新潟県 \"関川村\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "time": "2026-12-30T01:54:45+09:00",
+      "count": 2,
+      "status": "ok"
+    },
+    {
+      "query": "site:vill.sekikawa.niigata.jp (\"埋蔵文化財\" OR \"包蔵地\")",
+      "time": "2026-12-30T01:54:47+09:00",
+      "count": 0,
+      "status": "zero"
+    }
+  ],
+  "hits": [
+    {
+      "rank": 1,
+      "search": 2,
+      "position": 1,
+      "title": "各課の仕事｜新潟県関川村役場",
+      "url": "https://www.vill.sekikawa.niigata.jp/politics/123/index.html",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 2,
+      "search": 2,
+      "position": 2,
+      "title": "関川村むらづくり総合推進事業実施要綱",
+      "url": "https://www.vill.sekikawa.niigata.jp/reiki_int/reiki_honbun/e499RG00000024.html",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 3,
+      "search": 2,
+      "position": 3,
+      "title": "ご意見・お問い合わせ｜新潟県関川村役場",
+      "url": "https://www.vill.sekikawa.niigata.jp/327/index.html",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 4,
+      "search": 3,
+      "position": 1,
+      "title": "新潟、設備施工管理・現場監督、ボーナス・賞与ありの求人・転職情報サイト〖はたらいく〗＜自分らしく働く＞",
+      "url": "https://www.hatalike.jp/prefectures/niigata/job_search/oc-construction/omc-0809/prf-3054/",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 5,
+      "search": 3,
+      "position": 2,
+      "title": "独立行政法人国立文化財機構奈良文化財研究所　2009　『飛鳥藤原京木簡二』",
+      "url": "https://www.city.niigata.lg.jp/kanko/bunka/rekishi/maizobunka/reports_2023.files/A0179_2024_dosho_okazaki_honbun.pdf#page=252",
+      "old": false,
+      "domain": false,
+      "score": 1,
+      "reason": "別ドメイン・優先外"
+    }
+  ],
+  "views": [],
+  "count": 5,
+  "status": "ok",
+  "links": {
+    "root": {
+      "url": "https://www.vill.sekikawa.niigata.jp/life/d90fc4300a4a/index.html",
+      "time": "2026-12-30T01:54:42+09:00",
+      "method": "curl",
+      "status": "ok",
+      "http": 200,
+      "redirect": "https://www.vill.sekikawa.niigata.jp/life/d90fc4300a4a/index.html",
+      "sha256": "ba26dbdf05ce3afd668ea158afd0bbab829da22a8a76414bb325a188f583ac54",
+      "content_type": "text/html",
+      "ocr_pages": [],
+      "curl_code": 0
+    },
+    "candidates": []
+  },
+  "decision": {
+    "note": "再探索5件（延べ）。地元案内候補なし。該否案内の原文は未採録。"
+  }
+}

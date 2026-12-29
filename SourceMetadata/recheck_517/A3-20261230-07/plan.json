@@ -1,0 +1,125 @@
+{
+  "batch_id": "A3-20261230-07",
+  "base": "ea152efcb49162afc08b8cc44a6fbda3bd7e312d",
+  "group": "A3",
+  "scope": "4式各上位5件。前回取得URLを照合し未取得の公式案内・添付・様式を優先。登録先のリンクも調査し、検索候補を最大3件開き、必要時にリンクや該当頁を追跡。検索断片のみでは採録しない。",
+  "queries": {
+    "10383": [
+      "site:nanmoku.ne.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "site:nanmoku.ne.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "群馬県 \"南牧村\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "site:nanmoku.ne.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+    ],
+    "10421": [
+      "site:town.nakanojo.gunma.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "site:town.nakanojo.gunma.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "群馬県 \"中之条町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "site:town.nakanojo.gunma.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+    ],
+    "10443": [
+      "site:vill.katashina.gunma.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "site:vill.katashina.gunma.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "群馬県 \"片品村\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "site:vill.katashina.gunma.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+    ],
+    "11243": [
+      "site:city.yoshikawa.saitama.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "site:city.yoshikawa.saitama.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "埼玉県 \"吉川市\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "site:city.yoshikawa.saitama.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+    ],
+    "11385": [
+      "site:town.kamisato.saitama.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "site:town.kamisato.saitama.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "埼玉県 \"上里町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "site:town.kamisato.saitama.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+    ],
+    "12403": [
+      "site:town.kujukuri.chiba.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "site:town.kujukuri.chiba.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "千葉県 \"九十九里町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "site:town.kujukuri.chiba.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+    ],
+    "14402": [
+      "site:town.kiyokawa.kanagawa.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "site:town.kiyokawa.kanagawa.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "神奈川県 \"清川村\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "site:town.kiyokawa.kanagawa.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+    ],
+    "15581": [
+      "site:vill.sekikawa.niigata.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "site:vill.sekikawa.niigata.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "新潟県 \"関川村\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "site:vill.sekikawa.niigata.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+    ],
+    "18382": [
+      "site:town.ikeda.fukui.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "site:town.ikeda.fukui.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "福井県 \"池田町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "site:town.ikeda.fukui.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+    ],
+    "18483": [
+      "site:town.ohi.fukui.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "site:town.ohi.fukui.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "福井県 \"おおい町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "site:town.ohi.fukui.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+    ]
+  },
+  "references": {
+    "10383": "https://nanmoku.ne.jp/sonsei/gaiyou/board_of_education_secretariat/",
+    "10421": "https://www.town.nakanojo.gunma.jp/soshiki/15/",
+    "10443": "https://www.vill.katashina.gunma.jp/gaiyou/kakuka/",
+    "11243": "https://www.city.yoshikawa.saitama.jp/index.cfm/26%2C426%2C166%2C834%2Chtml",
+    "11385": "https://www.im.licsre-saas.jp/kamisato/shisetsu/index02.html",
+    "12403": "https://www.town.kujukuri.chiba.jp/soshiki/12-3-0-0-0_1.html",
+    "14402": "https://www.town.kiyokawa.kanagawa.jp/mobile/5/5/1270.html",
+    "15581": "https://www.vill.sekikawa.niigata.jp/life/d90fc4300a4a/index.html",
+    "18382": "https://town.ikeda.fukui.jp/dept/000007/index.html",
+    "18483": "https://www.town.ohi.fukui.jp/1002/8145/8146/p10018.html"
+  },
+  "previous": {
+    "10383": [
+      "https://nanmoku.ne.jp/sonsei/gaiyou/board_of_education_secretariat/"
+    ],
+    "10421": [
+      "https://www.town.nakanojo.gunma.jp/soshiki/15/",
+      "https://www.town.nakanojo.gunma.jp/uploaded/attachment/4512.pdf"
+    ],
+    "10443": [
+      "https://www.vill.katashina.gunma.jp/gaiyou/kakuka/"
+    ],
+    "11243": [
+      "https://www.city.yoshikawa.saitama.jp/index.cfm/26%2C426%2C166%2C834%2Chtml"
+    ],
+    "11385": [
+      "https://www.im.licsre-saas.jp/kamisato/shisetsu/index02.html"
+    ],
+    "12403": [
+      "https://www.town.kujukuri.chiba.jp/soshiki/12-3-0-0-0_1.html"
+    ],
+    "14402": [
+      "https://www.town.kiyokawa.kanagawa.jp/mobile/5/5/1270.html"
+    ],
+    "15581": [
+      "https://www.vill.sekikawa.niigata.jp/life/d90fc4300a4a/index.html"
+    ],
+    "18382": [
+      "https://town.ikeda.fukui.jp/dept/000007/index.html"
+    ],
+    "18483": [
+      "https://www.town.ohi.fukui.jp/1002/8145/8146/p10018.html"
+    ]
+  },
+  "domains": {
+    "10383": "nanmoku.ne.jp",
+    "10421": "town.nakanojo.gunma.jp",
+    "10443": "vill.katashina.gunma.jp",
+    "11243": "city.yoshikawa.saitama.jp",
+    "11385": "town.kamisato.saitama.jp",
+    "12403": "town.kujukuri.chiba.jp",
+    "14402": "town.kiyokawa.kanagawa.jp",
+    "15581": "vill.sekikawa.niigata.jp",
+    "18382": "town.ikeda.fukui.jp",
+    "18483": "town.ohi.fukui.jp"
+  }
+}

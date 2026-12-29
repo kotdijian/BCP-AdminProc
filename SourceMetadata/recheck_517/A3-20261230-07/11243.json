@@ -1,0 +1,181 @@
+{
+  "uid": "11243",
+  "query": [
+    "site:city.yoshikawa.saitama.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+    "site:city.yoshikawa.saitama.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+    "埼玉県 \"吉川市\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+    "site:city.yoshikawa.saitama.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+  ],
+  "time": "2026-12-30T01:54:42+09:00",
+  "service": "web.run system2_search_query",
+  "searches": [
+    {
+      "query": "site:city.yoshikawa.saitama.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "time": "2026-12-30T01:54:42+09:00",
+      "count": 0,
+      "status": "zero"
+    },
+    {
+      "query": "site:city.yoshikawa.saitama.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "time": "2026-12-30T01:54:44+09:00",
+      "count": 4,
+      "status": "ok"
+    },
+    {
+      "query": "埼玉県 \"吉川市\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "time": "2026-12-30T01:54:45+09:00",
+      "count": 1,
+      "status": "ok"
+    },
+    {
+      "query": "site:city.yoshikawa.saitama.jp (\"埋蔵文化財\" OR \"包蔵地\")",
+      "time": "2026-12-30T01:54:47+09:00",
+      "count": 2,
+      "status": "ok"
+    }
+  ],
+  "hits": [
+    {
+      "rank": 1,
+      "search": 2,
+      "position": 1,
+      "title": "　本区域は、都心から３０km圏、埼玉県の南東",
+      "url": "https://www.city.yoshikawa.saitama.jp/index.cfm/27%2C56541%2Cc%2Chtml/56541/20230704-120610.pdf#page=8",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 2,
+      "search": 2,
+      "position": 2,
+      "title": "0-1",
+      "url": "https://www.city.yoshikawa.saitama.jp/index.cfm/27%2C116421%2Cc%2Chtml/116421/20260302-180508.pdf#page=184",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 3,
+      "search": 2,
+      "position": 3,
+      "title": "組織からさがす - 吉川市公式ホームページ",
+      "url": "https://www.city.yoshikawa.saitama.jp/sections/",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 4,
+      "search": 2,
+      "position": 4,
+      "title": "各部署の業務紹介・お問い合わせ先 - 吉川市公式ホームページ",
+      "url": "https://ps01.city.yoshikawa.saitama.jp/index.cfm/27%2C65792%2C172%2C1200%2Chtml?20240919135253308=",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 5,
+      "search": 3,
+      "position": 1,
+      "title": "# 令和３年の地方からの提案に関する対応方針（埼玉県関連）（18件）",
+      "url": "https://www.city.kashiba.lg.jp/uploaded/attachment/9785.pdf#page=18",
+      "old": false,
+      "domain": false,
+      "score": 6,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 6,
+      "search": 4,
+      "position": 1,
+      "title": "○費用の記載がないものは、すべて無料です。",
+      "url": "https://ps01.city.yoshikawa.saitama.jp/index.cfm/33%2C111258%2Cc%2Chtml/111258/20250324-180934.pdf#page=17",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "専門部会調査"
+    },
+    {
+      "rank": 7,
+      "search": 4,
+      "position": 2,
+      "title": "○費用の記載がないものは、すべて無料です。",
+      "url": "https://www.city.yoshikawa.saitama.jp/index.cfm/33%2C111258%2Cc%2Chtml/111258/20250324-180934.pdf#page=17",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "専門部会調査"
+    }
+  ],
+  "views": [
+    {
+      "rank": 6,
+      "time": "2026-12-30T01:54:47+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    },
+    {
+      "rank": 7,
+      "time": "2026-12-30T01:54:47+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "count": 7,
+  "status": "ok",
+  "links": {
+    "root": {
+      "url": "https://www.city.yoshikawa.saitama.jp/index.cfm/26%2C426%2C166%2C834%2Chtml",
+      "time": "2026-12-30T01:54:42+09:00",
+      "method": "curl",
+      "status": "ok",
+      "http": 200,
+      "redirect": "https://www.city.yoshikawa.saitama.jp/index.cfm/26%2C426%2C166%2C834%2Chtml",
+      "sha256": "5ab69c68173d0e21585d4b87998fc842e1a534607618c756aa5147170127d76f",
+      "content_type": "text/html",
+      "ocr_pages": [],
+      "curl_code": 0
+    },
+    "candidates": [
+      {
+        "url": "https://www.city.yoshikawa.saitama.jp/index.cfm/26,0,160,html",
+        "label": "生涯学習",
+        "priority": 1,
+        "old": false,
+        "fetch": {
+          "url": "https://www.city.yoshikawa.saitama.jp/index.cfm/26,0,160,html",
+          "time": "2026-12-30T01:54:47+09:00",
+          "method": "curl",
+          "status": "ok",
+          "http": 200,
+          "redirect": "https://www.city.yoshikawa.saitama.jp/index.cfm/26,0,160,html",
+          "sha256": "1ec06cd2d2badde01854a971b53d8e71e5f4fa2445dbe9191b3f30492eda0c2a",
+          "content_type": "text/html",
+          "ocr_pages": [],
+          "curl_code": 0,
+          "matches": 0
+        },
+        "reason": "関連語未検出"
+      }
+    ]
+  },
+  "decision": {
+    "note": "再探索7件（延べ）。専門部会調査。該否案内の原文は未採録。"
+  }
+}

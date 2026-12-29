@@ -1,0 +1,237 @@
+{
+  "uid": "14402",
+  "query": [
+    "site:town.kiyokawa.kanagawa.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+    "site:town.kiyokawa.kanagawa.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+    "神奈川県 \"清川村\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+    "site:town.kiyokawa.kanagawa.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+  ],
+  "time": "2026-12-30T01:54:42+09:00",
+  "service": "web.run system2_search_query",
+  "searches": [
+    {
+      "query": "site:town.kiyokawa.kanagawa.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "time": "2026-12-30T01:54:42+09:00",
+      "count": 0,
+      "status": "zero"
+    },
+    {
+      "query": "site:town.kiyokawa.kanagawa.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "time": "2026-12-30T01:54:44+09:00",
+      "count": 5,
+      "status": "ok"
+    },
+    {
+      "query": "神奈川県 \"清川村\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "time": "2026-12-30T01:54:45+09:00",
+      "count": 3,
+      "status": "ok"
+    },
+    {
+      "query": "site:town.kiyokawa.kanagawa.jp (\"埋蔵文化財\" OR \"包蔵地\")",
+      "time": "2026-12-30T01:54:47+09:00",
+      "count": 5,
+      "status": "ok"
+    }
+  ],
+  "hits": [
+    {
+      "rank": 1,
+      "search": 2,
+      "position": 1,
+      "title": "**12月29日（木）～",
+      "url": "https://www.town.kiyokawa.kanagawa.jp/material/files/group/2/1515.pdf#page=1",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 2,
+      "search": 2,
+      "position": 2,
+      "title": "<visual_element id=\"e1\">",
+      "url": "https://www.town.kiyokawa.kanagawa.jp/material/files/group/2/6203.pdf#page=1",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 3,
+      "search": 2,
+      "position": 3,
+      "title": "見出し不明 tebiki231001.pdf#page=9",
+      "url": "https://www.town.kiyokawa.kanagawa.jp/material/files/group/7/tebiki231001.pdf#page=9",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 4,
+      "search": 2,
+      "position": 4,
+      "title": "**12月28日（土）～来年1",
+      "url": "https://www.town.kiyokawa.kanagawa.jp/material/files/group/2/8404.pdf#page=1",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 5,
+      "search": 2,
+      "position": 5,
+      "title": "<visual_element id=\"e1\"",
+      "url": "https://www.town.kiyokawa.kanagawa.jp/material/files/group/2/6201.pdf#page=2",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 6,
+      "search": 3,
+      "position": 1,
+      "title": "（50ページ）株式会社Mスタイルプランニングの詳細情報（神奈川県 相模原市中央区）〖ニフティ不動産〗",
+      "url": "https://myhome.nifty.com/shop/shopinfo_f8f957c309b181cfb7eca36d39e9f0e6/50/",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 7,
+      "search": 3,
+      "position": 2,
+      "title": "競争性のない随意契約とならざるを得ないもの[PDF:810KB]",
+      "url": "https://happylibus.com/doc/675663/%E7%AB%B6%E4%BA%89%E6%80%A7%E3%81%AE%E3%81%AA%E3%81%84%E9%9A%8F%E6%84%8F%E5%A5%91%E7%B4%84%E3%81%A8%E3%81%AA%E3%82%89%E3%81%96%E3%82%8B%E3%82%92%E5%BE%97%E3%81%AA%E3%81%84%E3%82%82%E3%81%AE-pdf-810kb-",
+      "old": false,
+      "domain": false,
+      "score": 6,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 8,
+      "search": 3,
+      "position": 3,
+      "title": "〖goo住宅・不動産〗神奈川県愛甲郡清川村煤ヶ谷 小田急電鉄小田原線 本厚木駅 物件情報 [41127950081117]｜中古一戸建て・中古住宅",
+      "url": "https://house.goo.ne.jp/buy/uh/detail/4/14402/1127950081117/112795/x41127950081117.html",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 9,
+      "search": 4,
+      "position": 1,
+      "title": "生涯学習ガイドブック",
+      "url": "https://www.town.kiyokawa.kanagawa.jp/material/files/group/6/R7syougaigakusyuuguide.pdf#page=39",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "発掘事業年表"
+    },
+    {
+      "rank": 10,
+      "search": 4,
+      "position": 2,
+      "title": "昭",
+      "url": "https://www.town.kiyokawa.kanagawa.jp/material/files/group/5/r3gyouseisenkyo.pdf#page=9",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "発掘事業年表"
+    },
+    {
+      "rank": 11,
+      "search": 4,
+      "position": 3,
+      "title": "昭和",
+      "url": "https://www.town.kiyokawa.kanagawa.jp/material/files/group/5/r5ikkatu.pdf#page=120",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "発掘事業年表"
+    },
+    {
+      "rank": 12,
+      "search": 4,
+      "position": 4,
+      "title": "| 3月 | 議員定員を１４人に減少 |",
+      "url": "https://www.town.kiyokawa.kanagawa.jp/material/files/group/5/gyoseir2.pdf#page=3",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 13,
+      "search": 4,
+      "position": 5,
+      "title": "2021年（令和３年版）統計要覧",
+      "url": "https://www.town.kiyokawa.kanagawa.jp/material/files/group/5/r3toukeiyouran.pdf#page=122",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "表示情報による選定外"
+    }
+  ],
+  "views": [
+    {
+      "rank": 9,
+      "time": "2026-12-30T01:54:47+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    },
+    {
+      "rank": 10,
+      "time": "2026-12-30T01:54:47+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    },
+    {
+      "rank": 11,
+      "time": "2026-12-30T01:54:47+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "count": 13,
+  "status": "ok",
+  "links": {
+    "root": {
+      "url": "https://www.town.kiyokawa.kanagawa.jp/mobile/5/5/1270.html",
+      "time": "2026-12-30T01:54:42+09:00",
+      "method": "curl",
+      "status": "ok",
+      "http": 200,
+      "redirect": "https://www.town.kiyokawa.kanagawa.jp/mobile/5/5/1270.html",
+      "sha256": "f5a6fa4a97a37f2ef2c7abd1f2fc2ebf87db46fda80724ad86ae6e6bc768e63c",
+      "content_type": "text/html",
+      "ocr_pages": [],
+      "curl_code": 0
+    },
+    "candidates": []
+  },
+  "decision": {
+    "note": "再探索13件（延べ）。発掘事業年表。該否案内の原文は未採録。"
+  }
+}

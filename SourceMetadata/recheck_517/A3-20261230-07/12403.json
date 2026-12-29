@@ -1,0 +1,149 @@
+{
+  "uid": "12403",
+  "query": [
+    "site:town.kujukuri.chiba.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+    "site:town.kujukuri.chiba.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+    "千葉県 \"九十九里町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+    "site:town.kujukuri.chiba.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+  ],
+  "time": "2026-12-30T01:54:42+09:00",
+  "service": "web.run system2_search_query",
+  "searches": [
+    {
+      "query": "site:town.kujukuri.chiba.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "time": "2026-12-30T01:54:42+09:00",
+      "count": 1,
+      "status": "ok"
+    },
+    {
+      "query": "site:town.kujukuri.chiba.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "time": "2026-12-30T01:54:44+09:00",
+      "count": 0,
+      "status": "zero"
+    },
+    {
+      "query": "千葉県 \"九十九里町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "time": "2026-12-30T01:54:45+09:00",
+      "count": 5,
+      "status": "ok"
+    },
+    {
+      "query": "site:town.kujukuri.chiba.jp (\"埋蔵文化財\" OR \"包蔵地\")",
+      "time": "2026-12-30T01:54:47+09:00",
+      "count": 1,
+      "status": "ok"
+    }
+  ],
+  "hits": [
+    {
+      "rank": 1,
+      "search": 1,
+      "position": 1,
+      "title": "## information 99",
+      "url": "https://www.town.kujukuri.chiba.jp/cmsfiles/contents/0000006/6957/651web.pdf#page=4",
+      "old": false,
+      "domain": true,
+      "score": 9,
+      "reason": "採用案内"
+    },
+    {
+      "rank": 2,
+      "search": 3,
+      "position": 1,
+      "title": "研究紀要　第五号 〜 の在庫検索結果 / 日本の古本屋",
+      "url": "https://www.kosho.or.jp/search/%E7%A0%94%E7%A9%B6%E7%B4%80%E8%A6%81%E3%80%80%E7%AC%AC%E4%BA%94%E5%8F%B7",
+      "old": false,
+      "domain": false,
+      "score": 1,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 3,
+      "search": 3,
+      "position": 2,
+      "title": "協議・照会・申請",
+      "url": "https://www.pref.chiba.lg.jp/syozoku/a_bunsyo/pp/koukai/mokuroku/2010/18260/006-71-0001000.html",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 4,
+      "search": 3,
+      "position": 3,
+      "title": "諏訪町 〜 の在庫検索結果 / 日本の古本屋",
+      "url": "https://www.kosho.or.jp/search/%E8%AB%8F%E8%A8%AA%E7%94%BA?pageno=2",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 5,
+      "search": 3,
+      "position": 4,
+      "title": "我孫子市教育委員会 編 〜 の在庫検索結果 / 日本の古本屋",
+      "url": "https://www.kosho.or.jp/search/%E6%88%91%E5%AD%AB%E5%AD%90%E5%B8%82%E6%95%99%E8%82%B2%E5%A7%94%E5%93%A1%E4%BC%9A%20%E7%B7%A8?pageno=2",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 6,
+      "search": 3,
+      "position": 5,
+      "title": "武道 〜 の在庫検索結果 / 日本の古本屋",
+      "url": "https://www.kosho.or.jp/search/%E6%AD%A6%E9%81%93?pageno=3",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 7,
+      "search": 4,
+      "position": 1,
+      "title": "## information 99",
+      "url": "https://www.town.kujukuri.chiba.jp/cmsfiles/contents/0000006/6957/651web.pdf#page=4",
+      "old": false,
+      "domain": true,
+      "score": 9,
+      "reason": "重複"
+    }
+  ],
+  "views": [
+    {
+      "rank": 1,
+      "time": "2026-12-30T01:54:47+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "count": 7,
+  "status": "ok",
+  "links": {
+    "root": {
+      "url": "https://www.town.kujukuri.chiba.jp/soshiki/12-3-0-0-0_1.html",
+      "time": "2026-12-30T01:54:42+09:00",
+      "method": "curl",
+      "status": "ok",
+      "http": 200,
+      "redirect": "https://www.town.kujukuri.chiba.jp/soshiki/12-3-0-0-0_1.html",
+      "sha256": "b2d36131a13b8244e3a07227a9ea8b9d2817d6dfca8f6e51743309761ce625a0",
+      "content_type": "text/html",
+      "ocr_pages": [],
+      "curl_code": 0
+    },
+    "candidates": []
+  },
+  "decision": {
+    "note": "再探索7件（延べ）。採用案内。該否案内の原文は未採録。"
+  }
+}

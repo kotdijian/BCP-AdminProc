@@ -1,0 +1,181 @@
+{
+  "uid": "10443",
+  "query": [
+    "site:vill.katashina.gunma.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+    "site:vill.katashina.gunma.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+    "群馬県 \"片品村\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+    "site:vill.katashina.gunma.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+  ],
+  "time": "2026-12-30T01:54:42+09:00",
+  "service": "web.run system2_search_query",
+  "searches": [
+    {
+      "query": "site:vill.katashina.gunma.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "time": "2026-12-30T01:54:42+09:00",
+      "count": 0,
+      "status": "zero"
+    },
+    {
+      "query": "site:vill.katashina.gunma.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "time": "2026-12-30T01:54:44+09:00",
+      "count": 1,
+      "status": "ok"
+    },
+    {
+      "query": "群馬県 \"片品村\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "time": "2026-12-30T01:54:45+09:00",
+      "count": 2,
+      "status": "ok"
+    },
+    {
+      "query": "site:vill.katashina.gunma.jp (\"埋蔵文化財\" OR \"包蔵地\")",
+      "time": "2026-12-30T01:54:47+09:00",
+      "count": 3,
+      "status": "ok"
+    }
+  ],
+  "hits": [
+    {
+      "rank": 1,
+      "search": 2,
+      "position": 1,
+      "title": "ハーモニカで大活躍！！　星野 有希子さん（土出）",
+      "url": "https://www.vill.katashina.gunma.jp/kouhou/files/r7.3.pdf#page=6",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 2,
+      "search": 3,
+      "position": 1,
+      "title": "太陽光発電事業の実施に係る主な関係法令と担当部局一覧",
+      "url": "https://www.pref.gunma.jp/uploaded/attachment/629674.pdf#page=1",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 3,
+      "search": 3,
+      "position": 2,
+      "title": "太陽光発電事業の実施に係る主な関係法令と担当部局一覧",
+      "url": "https://www.pref.gunma.jp/uploaded/attachment/664430.pdf#page=1",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 4,
+      "search": 4,
+      "position": 1,
+      "title": "# 広報かたしな H17.10（平成17年10月）",
+      "url": "https://www.vill.katashina.gunma.jp/kouhou/backnumber/H17/files/17-10.pdf#page=5",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "追加測量・施設運営"
+    },
+    {
+      "rank": 5,
+      "search": 4,
+      "position": 2,
+      "title": "# 平成29年度　群馬県教育委員会施策体系及び主要事業",
+      "url": "https://vill.katashina.gunma.jp/gaiyou/kakuka/kyouiku/files/kyouikuyouran_29.pdf#page=7",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "追加測量・施設運営"
+    },
+    {
+      "rank": 6,
+      "search": 4,
+      "position": 3,
+      "title": "<table id=\"e1\">",
+      "url": "https://vill.katashina.gunma.jp/gaiyou/kakuka/kanko/files/03_.pdf#page=2",
+      "old": false,
+      "domain": true,
+      "score": 9,
+      "reason": "追加測量・施設運営"
+    }
+  ],
+  "views": [
+    {
+      "rank": 6,
+      "time": "2026-12-30T01:54:47+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    },
+    {
+      "rank": 4,
+      "time": "2026-12-30T01:54:47+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    },
+    {
+      "rank": 5,
+      "time": "2026-12-30T01:54:47+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "count": 6,
+  "status": "ok",
+  "links": {
+    "root": {
+      "url": "https://www.vill.katashina.gunma.jp/gaiyou/kakuka/",
+      "time": "2026-12-30T01:54:42+09:00",
+      "method": "curl",
+      "status": "ok",
+      "http": 200,
+      "redirect": "https://www.vill.katashina.gunma.jp/gaiyou/kakuka/",
+      "sha256": "8b00fa9e6cbc152cdde953af9f82bdee1048a4e1c5c2d7c35ca2c282e8ee3f9e",
+      "content_type": "text/html",
+      "ocr_pages": [],
+      "curl_code": 0
+    },
+    "candidates": [
+      {
+        "url": "https://www.vill.katashina.gunma.jp/syoukai/bunkazai/index.html",
+        "label": "村の文化財",
+        "priority": 1,
+        "old": false,
+        "fetch": {
+          "url": "https://www.vill.katashina.gunma.jp/syoukai/bunkazai/index.html",
+          "time": "2026-12-30T01:54:47+09:00",
+          "method": "curl",
+          "status": "ok",
+          "http": 200,
+          "redirect": "https://www.vill.katashina.gunma.jp/syoukai/bunkazai/index.html",
+          "sha256": "b518b2cd752b06227f3c3aa38fe9f4b6b616cd4031a7813f3479fceb279a6d71",
+          "content_type": "text/html",
+          "ocr_pages": [],
+          "curl_code": 0,
+          "matches": 0
+        },
+        "reason": "関連語未検出"
+      }
+    ]
+  },
+  "decision": {
+    "note": "再探索6件（延べ）。追加測量・施設運営。該否案内の原文は未採録。"
+  }
+}

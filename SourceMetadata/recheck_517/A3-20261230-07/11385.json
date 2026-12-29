@@ -1,0 +1,93 @@
+{
+  "uid": "11385",
+  "query": [
+    "site:town.kamisato.saitama.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+    "site:town.kamisato.saitama.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+    "埼玉県 \"上里町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+    "site:town.kamisato.saitama.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+  ],
+  "time": "2026-12-30T01:54:42+09:00",
+  "service": "web.run system2_search_query",
+  "searches": [
+    {
+      "query": "site:town.kamisato.saitama.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "time": "2026-12-30T01:54:42+09:00",
+      "count": 0,
+      "status": "zero"
+    },
+    {
+      "query": "site:town.kamisato.saitama.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "time": "2026-12-30T01:54:44+09:00",
+      "count": 0,
+      "status": "zero"
+    },
+    {
+      "query": "埼玉県 \"上里町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "time": "2026-12-30T01:54:45+09:00",
+      "count": 3,
+      "status": "ok"
+    },
+    {
+      "query": "site:town.kamisato.saitama.jp (\"埋蔵文化財\" OR \"包蔵地\")",
+      "time": "2026-12-30T01:54:47+09:00",
+      "count": 0,
+      "status": "zero"
+    }
+  ],
+  "hits": [
+    {
+      "rank": 1,
+      "search": 3,
+      "position": 1,
+      "title": "上里サービスエリア周辺地区産業団地分譲募集要領",
+      "url": "https://paperzz.com/doc/6543702/%E4%B8%8A%E9%87%8C%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9%E3%82%A8%E3%83%AA%E3%82%A2%E5%91%A8%E8%BE%BA%E5%9C%B0%E5%8C%BA%E7%94%A3%E6%A5%AD%E5%9B%A3%E5%9C%B0%E5%88%86%E8%AD%B2%E5%8B%9F%E9%9B%86%E8%A6%81%E9%A0%98",
+      "old": false,
+      "domain": false,
+      "score": 6,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 2,
+      "search": 3,
+      "position": 2,
+      "title": "埼玉県 児玉郡 上里町の文化財の求人 | Indeed (インディード)",
+      "url": "https://jp.indeed.com/q-%E6%96%87%E5%8C%96%E8%B2%A1-l-%E5%9F%BC%E7%8E%89%E7%9C%8C-%E5%85%90%E7%8E%89%E9%83%A1-%E4%B8%8A%E9%87%8C%E7%94%BA-%E6%B1%82%E4%BA%BA.html",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 3,
+      "search": 3,
+      "position": 3,
+      "title": "埼玉県 本庄市 銀座のハローワークの求人 | Indeed (インディード)",
+      "url": "https://jp.indeed.com/q-%E3%83%8F%E3%83%AD%E3%83%BC%E3%83%AF%E3%83%BC%E3%82%AF-l-%E5%9F%BC%E7%8E%89%E7%9C%8C-%E6%9C%AC%E5%BA%84%E5%B8%82-%E9%8A%80%E5%BA%A7-%E6%B1%82%E4%BA%BA.html",
+      "old": false,
+      "domain": false,
+      "score": 1,
+      "reason": "別ドメイン・優先外"
+    }
+  ],
+  "views": [],
+  "count": 3,
+  "status": "ok",
+  "links": {
+    "root": {
+      "url": "https://www.im.licsre-saas.jp/kamisato/shisetsu/index02.html",
+      "time": "2026-12-30T01:54:42+09:00",
+      "method": "curl",
+      "status": "ok",
+      "http": 200,
+      "redirect": "https://www.im.licsre-saas.jp/kamisato/shisetsu/index02.html",
+      "sha256": "6b5cc3970da2971b65c45f8377b73f40046011ae398808d698ca13c5aaeb83de",
+      "content_type": "text/html",
+      "ocr_pages": [],
+      "curl_code": 0
+    },
+    "candidates": []
+  },
+  "decision": {
+    "note": "再探索3件（延べ）。地元案内候補なし。該否案内の原文は未採録。"
+  }
+}

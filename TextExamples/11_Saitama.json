@@ -1209,7 +1209,7 @@
       "source_catalog": {
         "collected_url": "https://www.city.yoshikawa.saitama.jp/index.cfm/26%2C426%2C166%2C834%2Chtml",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": [
         {
@@ -1841,7 +1841,7 @@
       "source_catalog": {
         "collected_url": "https://www.im.licsre-saas.jp/kamisato/shisetsu/index02.html",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": [
         {

@@ -573,7 +573,7 @@
       "source_catalog": {
         "collected_url": "https://nanmoku.ne.jp/sonsei/gaiyou/board_of_education_secretariat/",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": [
         {
@@ -643,7 +643,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.nakanojo.gunma.jp/soshiki/15/",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": [
         {
@@ -829,7 +829,7 @@
       "source_catalog": {
         "collected_url": "https://www.vill.katashina.gunma.jp/gaiyou/kakuka/",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": [
         {

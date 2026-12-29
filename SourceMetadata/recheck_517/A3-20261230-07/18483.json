@@ -1,0 +1,160 @@
+{
+  "uid": "18483",
+  "query": [
+    "site:town.ohi.fukui.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+    "site:town.ohi.fukui.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+    "福井県 \"おおい町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+    "site:town.ohi.fukui.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+  ],
+  "time": "2026-12-30T01:54:42+09:00",
+  "service": "web.run system2_search_query",
+  "searches": [
+    {
+      "query": "site:town.ohi.fukui.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "time": "2026-12-30T01:54:42+09:00",
+      "count": 0,
+      "status": "zero"
+    },
+    {
+      "query": "site:town.ohi.fukui.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "time": "2026-12-30T01:54:44+09:00",
+      "count": 1,
+      "status": "ok"
+    },
+    {
+      "query": "福井県 \"おおい町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "time": "2026-12-30T01:54:45+09:00",
+      "count": 4,
+      "status": "ok"
+    },
+    {
+      "query": "site:town.ohi.fukui.jp (\"埋蔵文化財\" OR \"包蔵地\")",
+      "time": "2026-12-30T01:54:47+09:00",
+      "count": 2,
+      "status": "ok"
+    }
+  ],
+  "hits": [
+    {
+      "rank": 1,
+      "search": 2,
+      "position": 1,
+      "title": "おおい町国土強靱化地域計画",
+      "url": "https://www.town.ohi.fukui.jp/bousai/6500/p21065_d/fil/01.pdf#page=78",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 2,
+      "search": 3,
+      "position": 1,
+      "title": "センターの仕事 | 福井県ホームページ",
+      "url": "https://www.pref.fukui.lg.jp/doc/maibun-c/sigoto.html",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 3,
+      "search": 3,
+      "position": 2,
+      "title": "北陸／転勤なし／「年間休日120日」を含む転職・求人・中途採用情報(5ページ目) | マイナビ転職〖北陸版〗",
+      "url": "https://tenshoku.mynavi.jp/hokuriku/list/f100/kw%E5%B9%B4%E9%96%93%E4%BC%91%E6%97%A5120%E6%97%A5/only/pg5/",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 4,
+      "search": 3,
+      "position": 3,
+      "title": "第9章　文化芸術立国の実現：文部科学省",
+      "url": "https://www.mext.go.jp/b_menu/hakusho/html/hpab201901/detail/1422144.htm",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 5,
+      "search": 3,
+      "position": 4,
+      "title": "新着情報一覧 | 福井県ホームページ",
+      "url": "https://www.pref.fukui.lg.jp/news2021.html",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 6,
+      "search": 4,
+      "position": 1,
+      "title": "# おおい町議会だより No.60　12",
+      "url": "https://www.town.ohi.fukui.jp/1002/1007/1217/141/p20745_d/fil/ohi-town-Assembly-No60.pdf#page=12",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "棄損資料・講師紹介"
+    },
+    {
+      "rank": 7,
+      "search": 4,
+      "position": 2,
+      "title": "untitled",
+      "url": "https://www.town.ohi.fukui.jp/1002/international-exchange/thansui-exchange/p25178_d/fil/202309.pdf#page=14",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "棄損資料・講師紹介"
+    }
+  ],
+  "views": [
+    {
+      "rank": 6,
+      "time": "2026-12-30T01:54:47+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    },
+    {
+      "rank": 7,
+      "time": "2026-12-30T01:54:47+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "count": 7,
+  "status": "ok",
+  "links": {
+    "root": {
+      "url": "https://www.town.ohi.fukui.jp/1002/8145/8146/p10018.html",
+      "time": "2026-12-30T01:54:42+09:00",
+      "method": "curl",
+      "status": "ok",
+      "http": 200,
+      "redirect": "https://www.town.ohi.fukui.jp/1002/8145/8146/p10018.html",
+      "sha256": "66e411450dba748a690f85d60300a40fe3a3c2b4536979929a5ca2b4a753c6f2",
+      "content_type": "text/html",
+      "ocr_pages": [],
+      "curl_code": 0
+    },
+    "candidates": []
+  },
+  "decision": {
+    "note": "再探索7件（延べ）。棄損資料・講師紹介。該否案内の原文は未採録。"
+  }
+}

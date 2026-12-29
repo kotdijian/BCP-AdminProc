@@ -1,0 +1,136 @@
+{
+  "uid": "18382",
+  "query": [
+    "site:town.ikeda.fukui.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+    "site:town.ikeda.fukui.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+    "福井県 \"池田町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+    "site:town.ikeda.fukui.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+  ],
+  "time": "2026-12-30T01:54:42+09:00",
+  "service": "web.run system2_search_query",
+  "searches": [
+    {
+      "query": "site:town.ikeda.fukui.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "time": "2026-12-30T01:54:42+09:00",
+      "count": 0,
+      "status": "zero"
+    },
+    {
+      "query": "site:town.ikeda.fukui.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "time": "2026-12-30T01:54:44+09:00",
+      "count": 0,
+      "status": "zero"
+    },
+    {
+      "query": "福井県 \"池田町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "time": "2026-12-30T01:54:45+09:00",
+      "count": 5,
+      "status": "ok"
+    },
+    {
+      "query": "site:town.ikeda.fukui.jp (\"埋蔵文化財\" OR \"包蔵地\")",
+      "time": "2026-12-30T01:54:47+09:00",
+      "count": 0,
+      "status": "zero"
+    }
+  ],
+  "hits": [
+    {
+      "rank": 1,
+      "search": 3,
+      "position": 1,
+      "title": "各課の窓口 | 岐阜県揖斐郡池田町",
+      "url": "https://www.town.gifu-ikeda.lg.jp/soshiki_list.html",
+      "old": false,
+      "domain": false,
+      "score": 6,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 2,
+      "search": 3,
+      "position": 2,
+      "title": "2004年の活動 | 史料ネットとは | 歴史資料ネットワーク",
+      "url": "https://siryo-net.jp/%E5%8F%B2%E6%96%99%E3%83%8D%E3%83%83%E3%83%88%E3%81%A8%E3%81%AF/%E3%81%93%E3%82%8C%E3%81%BE%E3%81%A7%E3%81%AE%E6%B4%BB%E5%8B%95/2004%E5%B9%B4%E3%81%AE%E6%B4%BB%E5%8B%95/",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 3,
+      "search": 3,
+      "position": 3,
+      "title": "高千穂町の",
+      "url": "https://www.komisen.net/chiikihasshin.htm",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 4,
+      "search": 3,
+      "position": 4,
+      "title": "はてなアンテナ - sokkirokuのアンテナ",
+      "url": "https://a.hatena.ne.jp/sokkiroku/?gid=+%E2%82%AC%E2%84%A2419352+%E2%82%AC%E2%84%A2",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 5,
+      "search": 3,
+      "position": 5,
+      "title": "新着情報一覧 | 福井県ホームページ",
+      "url": "https://www.pref.fukui.lg.jp/news.html",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    }
+  ],
+  "views": [],
+  "count": 5,
+  "status": "ok",
+  "links": {
+    "root": {
+      "url": "https://town.ikeda.fukui.jp/dept/000007/index.html",
+      "time": "2026-12-30T01:54:42+09:00",
+      "method": "curl",
+      "status": "ok",
+      "http": 200,
+      "redirect": "https://town.ikeda.fukui.jp/dept/000007/index.html",
+      "sha256": "eb5c7fb5d0b16a04f63c3a17422e8166a24bdecb3a69bda7e5047246d2b798b0",
+      "content_type": "text/html",
+      "ocr_pages": [],
+      "curl_code": 0
+    },
+    "candidates": [
+      {
+        "url": "https://town.ikeda.fukui.jp/kurashi/bunka/1452/index.html",
+        "label": "能楽以外の文化財・みどころ",
+        "priority": 1,
+        "old": false,
+        "fetch": {
+          "url": "https://town.ikeda.fukui.jp/kurashi/bunka/1452/index.html",
+          "time": "2026-12-30T01:54:46+09:00",
+          "method": "curl",
+          "status": "ok",
+          "http": 200,
+          "redirect": "https://town.ikeda.fukui.jp/kurashi/bunka/1452/index.html",
+          "sha256": "7ad92374e66b494581ebb64591555b8060bc8ea6c4dffbbb51214b3538471b63",
+          "content_type": "text/html",
+          "ocr_pages": [],
+          "curl_code": 0,
+          "matches": 0
+        },
+        "reason": "関連語未検出"
+      }
+    ]
+  },
+  "decision": {
+    "note": "再探索5件（延べ）。地元案内候補なし。該否案内の原文は未採録。"
+  }
+}
