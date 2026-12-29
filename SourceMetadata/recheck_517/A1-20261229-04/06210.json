@@ -1,0 +1,56 @@
+{
+  "uid": "06210",
+  "time": "2026-12-29T23:31:16+09:00",
+  "query": "site:www.city.tendo.yamagata.jp 天童市 \"埋蔵文化財\" (開発 OR 工事 OR 照会 OR 事前協議 OR 要綱)",
+  "service": "web.run system2_search_query",
+  "status": "ok",
+  "count": 5,
+  "hits": [
+    {
+      "title": "第六次天童市総合計画",
+      "rank": 1,
+      "url": "https://www.city.tendo.yamagata.jp/municipal/shisaku/2018-0406-1639.pdf#page=133",
+      "reason": "検索結果群の判断：調査体制の方針・事業費"
+    },
+    {
+      "title": "第3編　実施計画兼事務事業評価シート",
+      "rank": 2,
+      "url": "https://www.city.tendo.yamagata.jp/municipal/shisaku/r3_3kanen.pdf#page=93",
+      "reason": "検索結果群の判断：調査体制の方針・事業費"
+    },
+    {
+      "title": "天童市議会だより149号　4校.indd",
+      "rank": 3,
+      "url": "https://www.city.tendo.yamagata.jp/congress/gikaidayori/dayori_149.pdf#page=8",
+      "reason": "検索結果群の判断：調査体制の方針・事業費"
+    },
+    {
+      "title": "天童市西沼田遺跡第Ⅴ次・第Ⅵ次・第Ⅶ次発掘調査報告書",
+      "rank": 4,
+      "url": "https://www.city.tendo.yamagata.jp/lifeinfo/kyouiku/nisinuma567.pdf#page=15",
+      "reason": "既確認の旧PDF"
+    },
+    {
+      "title": "第七次天童市総合計画",
+      "rank": 5,
+      "url": "https://www.city.tendo.yamagata.jp/municipal/shisaku/2018-0417-1540.pdf#page=101",
+      "reason": "検索結果群の判断：調査体制の方針・事業費"
+    }
+  ],
+  "views": [
+    {
+      "rank": 1,
+      "time": "2026-12-29T23:32:10+09:00",
+      "method": "web.open 検索結果参照",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "decision": {
+    "note": "本文・検索結果の確認範囲で採録なし。調査体制の方針・事業費"
+  }
+}

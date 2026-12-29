@@ -1,0 +1,53 @@
+{
+  "uid": "06324",
+  "time": "2026-12-29T23:31:16+09:00",
+  "query": "site:www.town.oe.yamagata.jp 大江町 \"埋蔵文化財\" (開発 OR 工事 OR 照会 OR 事前協議 OR 要綱)",
+  "service": "web.run system2_search_query",
+  "status": "ok",
+  "count": 4,
+  "hits": [
+    {
+      "title": "予",
+      "rank": 1,
+      "url": "https://www.town.oe.yamagata.jp/files/original/20260218112432053c365b02d.pdf#page=20",
+      "reason": "検索結果群の判断：保存計画の条件を優先。予算・遺跡件数は除外"
+    },
+    {
+      "title": "本保存計画対象区域全域は、景観法に基",
+      "rank": 2,
+      "url": "https://www.town.oe.yamagata.jp/files/original/2021060709522383834669df8.pdf#page=7",
+      "reason": "保存計画対象区域の土地利用に関する届出の記載。現行窓口の案内とは区別。"
+    },
+    {
+      "title": "予",
+      "rank": 3,
+      "url": "https://www.town.oe.yamagata.jp/files/original/20250218132932090a9db1de4.pdf#page=20",
+      "reason": "検索結果群の判断：保存計画の条件を優先。予算・遺跡件数は除外"
+    },
+    {
+      "title": "大江町",
+      "rank": 4,
+      "url": "https://www.town.oe.yamagata.jp/files/original/20210607094914197c0350026.pdf#page=1",
+      "reason": "検索結果群の判断：保存計画の条件を優先。予算・遺跡件数は除外"
+    }
+  ],
+  "views": [
+    {
+      "rank": 2,
+      "time": "2026-12-29T23:32:10+09:00",
+      "method": "web.open 検索結果参照",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "decision": {
+    "rank": 2,
+    "title": "第Ⅱ部 保存計画編（2）保存に係る土地利用の考え方",
+    "quote": "さらに、文化財保護法により指定された史跡内での現状変更は、文化庁長官の許可を得る必要があるとともに、同法による埋蔵文化財包蔵地（遺跡）内における埋蔵文化財の保存に影響を及ぼす行為をしようとする場合においては、文化庁長官への届出を行う必要がある。",
+    "note": "保存計画対象区域の土地利用に関する届出の記載。現行窓口の案内とは区別。"
+  }
+}

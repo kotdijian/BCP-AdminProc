@@ -1,0 +1,56 @@
+{
+  "uid": "06212",
+  "time": "2026-12-29T23:31:16+09:00",
+  "query": "site:www.city.obanazawa.yamagata.jp 尾花沢市 \"埋蔵文化財\" (開発 OR 工事 OR 照会 OR 事前協議 OR 要綱)",
+  "service": "web.run system2_search_query",
+  "status": "ok",
+  "count": 5,
+  "hits": [
+    {
+      "title": "<table id=\"e1\">",
+      "rank": 1,
+      "url": "https://www.city.obanazawa.yamagata.jp/files/original/202605081827015200d123a3e.pdf#page=41",
+      "reason": "検索結果群の判断：行政の踏査・試掘事業の説明"
+    },
+    {
+      "title": "ひとが活きる　みらい尾花沢　しあわせプラン",
+      "rank": 2,
+      "url": "https://www.city.obanazawa.yamagata.jp/files/original/202503311707479910649222c.pdf#page=17",
+      "reason": "検索結果群の判断：行政の踏査・試掘事業の説明"
+    },
+    {
+      "title": "ひとが活きるみらい尾花沢しあわせプラン",
+      "rank": 3,
+      "url": "https://www.city.obanazawa.yamagata.jp/files/original/20220719003633580791898cf.pdf#page=17",
+      "reason": "検索結果群の判断：行政の踏査・試掘事業の説明"
+    },
+    {
+      "title": "（令和５年度事業分）",
+      "rank": 4,
+      "url": "https://www.city.obanazawa.yamagata.jp/files/original/202409021021527368db117ce.pdf#page=39",
+      "reason": "検索結果群の判断：行政の踏査・試掘事業の説明"
+    },
+    {
+      "title": "（令和３年度事業分）",
+      "rank": 5,
+      "url": "https://www.city.obanazawa.yamagata.jp/files/original/20230227160920340fc2ff85a.pdf#page=34",
+      "reason": "検索結果群の判断：行政の踏査・試掘事業の説明"
+    }
+  ],
+  "views": [
+    {
+      "rank": 1,
+      "time": "2026-12-29T23:32:10+09:00",
+      "method": "web.open 検索結果参照",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "decision": {
+    "note": "本文・検索結果の確認範囲で採録なし。行政の踏査・試掘事業の説明"
+  }
+}

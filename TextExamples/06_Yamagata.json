@@ -348,7 +348,7 @@
       "source_catalog": {
         "collected_url": "https://www.city.tendo.yamagata.jp/lifeinfo/kyouiku/nisinuma567.pdf#page=6",
         "additional_check_url": null,
-        "source_status": "PDF自動抽出・該当抜粋なし"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": [
         {
@@ -397,7 +397,7 @@
       "source_catalog": {
         "collected_url": "https://www.city.obanazawa.yamagata.jp/files/original/20220721120827118e0985f9d.pdf#page=1",
         "additional_check_url": null,
-        "source_status": "PDF自動抽出・該当抜粋なし"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": [
         {
@@ -431,13 +431,37 @@
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.town.yamanobe.yamagata.jp/uploaded/attachment/8870.pdf#page=8",
-        "additional_check_url": null,
-        "source_status": "PDF自動抽出・該当抜粋なし"
+        "additional_check_url": "https://www.town.yamanobe.yamagata.jp/uploaded/attachment/1933.pdf#page=10",
+        "source_status": "再検索・原文収録（対象限定）"
       },
       "paragraphs": [
         {
+          "kind": "source_title",
+          "text": "平成29年度 山辺町基本事務事業計画書 102 開発地域発掘調査事業",
+          "links": [
+            {
+              "text": "平成29年度 山辺町基本事務事業計画書 102 開発地域発掘調査事業",
+              "url": "https://www.town.yamanobe.yamagata.jp/uploaded/attachment/1933.pdf#page=10"
+            }
+          ]
+        },
+        {
+          "kind": "source_type",
+          "text": "PDF"
+        },
+        {
+          "kind": "excerpt",
+          "text": "概ね5,000㎡以上の開発と周知の埋蔵文化財包蔵地における開発に際しての事前調査(試掘調査)を実施する。結果、本調査が必要な場合は開発業者と協議のうえ発掘調査を実施し、出土遺物の整理分類及び保存するとともに、報告書を作成し県に報告する。",
+          "links": [
+            {
+              "text": "PDF",
+              "url": "https://www.town.yamanobe.yamagata.jp/uploaded/attachment/1933.pdf#page=10"
+            }
+          ]
+        },
+        {
           "kind": "note",
-          "text": "PDFの抽出テキストから該否照会に関する記載を特定できなかった。図表・画像を含めた記載の有無は未確定。"
+          "text": "当時の事業計画における試掘対象。現行の照会基準とは区別。"
         }
       ]
     },
@@ -539,13 +563,37 @@
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.town.oe.yamagata.jp/files/original/20210604120819433293cf942.pdf#page=6",
-        "additional_check_url": null,
-        "source_status": "PDF自動抽出・該当抜粋なし"
+        "additional_check_url": "https://www.town.oe.yamagata.jp/files/original/2021060709522383834669df8.pdf#page=7",
+        "source_status": "再検索・原文収録（対象限定）"
       },
       "paragraphs": [
         {
+          "kind": "source_title",
+          "text": "第Ⅱ部 保存計画編（2）保存に係る土地利用の考え方",
+          "links": [
+            {
+              "text": "第Ⅱ部 保存計画編（2）保存に係る土地利用の考え方",
+              "url": "https://www.town.oe.yamagata.jp/files/original/2021060709522383834669df8.pdf#page=7"
+            }
+          ]
+        },
+        {
+          "kind": "source_type",
+          "text": "PDF"
+        },
+        {
+          "kind": "excerpt",
+          "text": "さらに、文化財保護法により指定された史跡内での現状変更は、文化庁長官の許可を得る必要があるとともに、同法による埋蔵文化財包蔵地（遺跡）内における埋蔵文化財の保存に影響を及ぼす行為をしようとする場合においては、文化庁長官への届出を行う必要がある。",
+          "links": [
+            {
+              "text": "PDF",
+              "url": "https://www.town.oe.yamagata.jp/files/original/2021060709522383834669df8.pdf#page=7"
+            }
+          ]
+        },
+        {
           "kind": "note",
-          "text": "PDFの抽出テキストから該否照会に関する記載を特定できなかった。図表・画像を含めた記載の有無は未確定。"
+          "text": "保存計画対象区域の土地利用に関する届出の記載。現行窓口の案内とは区別。"
         }
       ]
     },
@@ -620,7 +668,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.mamurogawa.yamagata.jp/material/files/group/9/kouhou04_45770234.pdf#page=4",
         "additional_check_url": null,
-        "source_status": "PDF自動抽出・該当抜粋なし"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": [
         {

@@ -1,0 +1,20 @@
+{
+  "batch_id": "A1-20261229-04",
+  "base": "7f405a95cbf36cdb178aa5c1dd4b318140de101e",
+  "search_base": "af76f5b6c5d6fda444c110961679952299c0d6b2",
+  "group": "A1",
+  "scope": "公式ドメインの案内・開発手続・例規を横断。旧PDF除外。各1式、上位5件以内、関連する新規候補の本文を各2件まで確認。検索結果だけで採録しない。",
+  "queries": {
+    "06210": "site:www.city.tendo.yamagata.jp 天童市 \"埋蔵文化財\" (開発 OR 工事 OR 照会 OR 事前協議 OR 要綱)",
+    "06212": "site:www.city.obanazawa.yamagata.jp 尾花沢市 \"埋蔵文化財\" (開発 OR 工事 OR 照会 OR 事前協議 OR 要綱)",
+    "06301": "site:www.town.yamanobe.yamagata.jp 山辺町 \"埋蔵文化財\" (開発 OR 工事 OR 照会 OR 事前協議 OR 要綱)",
+    "06324": "site:www.town.oe.yamagata.jp 大江町 \"埋蔵文化財\" (開発 OR 工事 OR 照会 OR 事前協議 OR 要綱)",
+    "06364": "site:www.town.mamurogawa.yamagata.jp 真室川町 \"埋蔵文化財\" (開発 OR 工事 OR 照会 OR 事前協議 OR 要綱)",
+    "07342": "site:www.town.kagamiishi.fukushima.jp 鏡石町 \"埋蔵文化財\" (開発 OR 工事 OR 照会 OR 事前協議 OR 要綱)",
+    "07368": "site:www.town.minamiaizu.lg.jp 南会津町 \"埋蔵文化財\" (開発 OR 工事 OR 照会 OR 事前協議 OR 要綱)",
+    "07444": "site:www.town.mishima.fukushima.jp 三島町 \"埋蔵文化財\" (開発 OR 工事 OR 照会 OR 事前協議 OR 要綱)",
+    "07446": "site:www.vill.showa.fukushima.jp 昭和村 \"埋蔵文化財\" (開発 OR 工事 OR 照会 OR 事前協議 OR 要綱)",
+    "07484": "site:www.vill.samegawa.fukushima.jp 鮫川村 \"埋蔵文化財\" (開発 OR 工事 OR 照会 OR 事前協議 OR 要綱)"
+  },
+  "search_scope": "全82件を同じ入力版・検索条件で一括検索し、UID昇順で反映。"
+}

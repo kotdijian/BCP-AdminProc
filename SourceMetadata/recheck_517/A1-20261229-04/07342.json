@@ -1,0 +1,58 @@
+{
+  "uid": "07342",
+  "time": "2026-12-29T23:31:16+09:00",
+  "query": "site:www.town.kagamiishi.fukushima.jp 鏡石町 \"埋蔵文化財\" (開発 OR 工事 OR 照会 OR 事前協議 OR 要綱)",
+  "service": "web.run system2_search_query",
+  "status": "ok",
+  "count": 3,
+  "hits": [
+    {
+      "title": "# 阿武隈川緊急治水対策プロジェクト ～現在の成田地区～",
+      "rank": 1,
+      "url": "https://www.town.kagamiishi.fukushima.jp/kouhou/files/2026/12/03/014114_split/2.pdf#page=1",
+      "reason": "検索結果群の判断：事業工程・同様の表。手続の文脈を確認できた資料を優先"
+    },
+    {
+      "title": "<visual_element id=\"e1\">",
+      "rank": 2,
+      "url": "https://www.town.kagamiishi.fukushima.jp/files/2022/08/tk_kenchiku_shinsei_01.pdf#page=2",
+      "reason": "建築確認に関連する別途協議・申請の表から16番を抜粋。必要に応じての案内。"
+    },
+    {
+      "title": "【参考】 建築確認申請を、町経由で県中建設事務所へ申請（進達）する場合",
+      "rank": 3,
+      "url": "https://www.town.kagamiishi.fukushima.jp/files/2019/02/06/tk_kenchiku_shinsei_01.pdf#page=2",
+      "reason": "検索結果群の判断：事業工程・同様の表。手続の文脈を確認できた資料を優先"
+    }
+  ],
+  "views": [
+    {
+      "rank": 2,
+      "time": "2026-12-29T23:32:10+09:00",
+      "method": "web.open 検索結果参照",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    },
+    {
+      "rank": 3,
+      "time": "2026-12-29T23:32:10+09:00",
+      "method": "web.open 検索結果参照",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "decision": {
+    "rank": 2,
+    "title": "建築確認申請にあたっての注意点 3 その他、事前に申請などが必要となるもの",
+    "quote": "必要に応じて、下記の手続き等についても別途協議・申請してください。\nなお、各許可証の写し等を建築確認申請書に添付する必要があります。\n〔略〕\n16　埋蔵文化財（教育委員会、教育課）",
+    "note": "建築確認に関連する別途協議・申請の表から16番を抜粋。必要に応じての案内。"
+  }
+}

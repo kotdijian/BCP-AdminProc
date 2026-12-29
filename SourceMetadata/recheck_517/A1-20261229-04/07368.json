@@ -1,0 +1,61 @@
+{
+  "uid": "07368",
+  "time": "2026-12-29T23:31:16+09:00",
+  "query": "site:www.town.minamiaizu.lg.jp 南会津町 \"埋蔵文化財\" (開発 OR 工事 OR 照会 OR 事前協議 OR 要綱)",
+  "service": "web.run system2_search_query",
+  "status": "ok",
+  "count": 4,
+  "hits": [
+    {
+      "title": "目標の 施策 | 柱 | 4 15 | 世代を超",
+      "rank": 1,
+      "url": "https://www.town.minamiaizu.lg.jp/material/files/group/3/4-15-2.pdf#page=1",
+      "reason": "検索結果群の判断：支出実績・予算等"
+    },
+    {
+      "title": "南会津町表紙",
+      "rank": 2,
+      "url": "https://www.town.minamiaizu.lg.jp/material/files/group/12/20180423154925.pdf#page=55",
+      "reason": "検索結果群の判断：支出実績・予算等"
+    },
+    {
+      "title": "令 和 ７ 年 度南会津町一般会計予算書南 会 津 郡 南 会 津 町",
+      "rank": 3,
+      "url": "https://www.town.minamiaizu.lg.jp/material/files/group/2/R7ippan.pdf#page=152",
+      "reason": "検索結果群の判断：支出実績・予算等"
+    },
+    {
+      "title": "様式２A4",
+      "rank": 4,
+      "url": "https://www.town.minamiaizu.lg.jp/material/files/group/3/R6shinkou2.pdf#page=29",
+      "reason": "検索結果群の判断：支出実績・予算等"
+    }
+  ],
+  "views": [
+    {
+      "rank": 1,
+      "time": "2026-12-29T23:32:10+09:00",
+      "method": "web.open 検索結果参照",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    },
+    {
+      "rank": 4,
+      "time": "2026-12-29T23:32:10+09:00",
+      "method": "web.open 検索結果参照",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "decision": {
+    "note": "本文・検索結果の確認範囲で採録なし。支出実績・予算等"
+  }
+}

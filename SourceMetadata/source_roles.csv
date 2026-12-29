@@ -1878,6 +1878,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 06301,06301-S0004,prefecture_reference_2,,,,additional_39,327,0,,unknown,
 06301,06301-S0005,article93_evidence,,未確認,2026-12-29,reclassified_municipality,327,0,,unknown,
 06301,06301-S0001,municipality_pdf_recheck,山辺町　PDF（資料名要確認）,PDF自動抽出・該当抜粋なし,2026-12-29,,,1,初回は原文未抽出。PDF全10頁からテキストを抽出。抽出テキストから収録対象の記載を特定できず。,automatic,2026-12-29
+06301,06301-S0002,additional_check,平成29年度 山辺町基本事務事業計画書 102 開発地域発掘調査事業,再検索・原文収録（対象限定）,2026-12-29,,,1,A1-20261229-04 当時の事業計画における試掘対象。現行の照会基準とは区別。,automatic,2026-12-29
 06302,06302-S0001,primary,教育課生涯学習グループ／『いも煮会発祥のまち』山形県中山町ホームページ,照会文未確認,2026-12-28,additional_39,328,0,,unknown,
 06302,06302-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,328,0,,unknown,
 06302,06302-S0002,prefecture_reference,,,,additional_39,328,0,,unknown,
@@ -1910,6 +1911,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 06324,06324-S0003,prefecture_reference_2,,,,additional_39,332,0,,unknown,
 06324,06324-S0004,article93_evidence,,未確認,2026-12-29,reclassified_municipality,332,0,,unknown,
 06324,06324-S0001,municipality_pdf_recheck,大江町　関連資料・探索先（資料名要確認）,PDF自動抽出・該当抜粋なし,2026-12-29,,,1,初回は原文未抽出。PDF全60頁からテキストを抽出。抽出テキストから収録対象の記載を特定できず。,automatic,2026-12-29
+06324,06324-S0005,additional_check,第Ⅱ部 保存計画編（2）保存に係る土地利用の考え方,再検索・原文収録（対象限定）,2026-12-29,,,1,A1-20261229-04 保存計画対象区域の土地利用に関する届出の記載。現行窓口の案内とは区別。,automatic,2026-12-29
 06341,06341-S0001,primary,令和8年度学校施設開放に係る利用団体の募集について：大石田町公式ウェブサイト,照会文未確認,2026-12-28,additional_39,333,0,,unknown,
 06341,06341-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,333,0,,unknown,
 06341,06341-S0002,prefecture_reference,,,,additional_39,333,0,,unknown,
@@ -2112,6 +2114,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 07342,07342-S0003,prefecture_reference_2,,,,additional_39,366,0,,unknown,
 07342,07342-S0004,article93_evidence,,県公式手続確認・個別例外要照合,2026-12-29,reclassified_municipality,366,0,,unknown,
 07342,07342-S0001,municipality_pdf_recheck,健やかに、元気あふれ、みんなでささえあう,PDF自動抽出・該当抜粋なし,2026-12-29,,,1,初回は原文未抽出。PDF全97頁からテキストを抽出。抽出テキストから収録対象の記載を特定できず。,automatic,2026-12-29
+07342,07342-S0005,additional_check,建築確認申請にあたっての注意点 3 その他、事前に申請などが必要となるもの,再検索・原文収録（対象限定）,2026-12-29,,,1,A1-20261229-04 建築確認に関連する別途協議・申請の表から16番を抜粋。必要に応じての案内。,automatic,2026-12-29
 07344,07344-S0001,primary,生涯学習課 - 天栄村ホームページ,照会文未確認,2026-12-28,additional_39,367,0,,unknown,
 07344,07344-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,367,0,,unknown,
 07344,07344-S0002,prefecture_reference,,,,additional_39,367,0,,unknown,

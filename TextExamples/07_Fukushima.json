@@ -532,13 +532,37 @@
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.town.kagamiishi.fukushima.jp/kurashi/files/2025/01/21/e7b8b578e7364d898c7713f62c5404b6_1.pdf#page=95",
-        "additional_check_url": null,
-        "source_status": "PDF自動抽出・該当抜粋なし"
+        "additional_check_url": "https://www.town.kagamiishi.fukushima.jp/files/2022/08/tk_kenchiku_shinsei_01.pdf#page=2",
+        "source_status": "再検索・原文収録（対象限定）"
       },
       "paragraphs": [
         {
+          "kind": "source_title",
+          "text": "建築確認申請にあたっての注意点 3 その他、事前に申請などが必要となるもの",
+          "links": [
+            {
+              "text": "建築確認申請にあたっての注意点 3 その他、事前に申請などが必要となるもの",
+              "url": "https://www.town.kagamiishi.fukushima.jp/files/2022/08/tk_kenchiku_shinsei_01.pdf#page=2"
+            }
+          ]
+        },
+        {
+          "kind": "source_type",
+          "text": "PDF"
+        },
+        {
+          "kind": "excerpt",
+          "text": "必要に応じて、下記の手続き等についても別途協議・申請してください。\nなお、各許可証の写し等を建築確認申請書に添付する必要があります。\n〔略〕\n16　埋蔵文化財（教育委員会、教育課）",
+          "links": [
+            {
+              "text": "PDF",
+              "url": "https://www.town.kagamiishi.fukushima.jp/files/2022/08/tk_kenchiku_shinsei_01.pdf#page=2"
+            }
+          ]
+        },
+        {
           "kind": "note",
-          "text": "PDFの抽出テキストから該否照会に関する記載を特定できなかった。図表・画像を含めた記載の有無は未確定。"
+          "text": "建築確認に関連する別途協議・申請の表から16番を抜粋。必要に応じての案内。"
         }
       ]
     },
@@ -613,7 +637,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.minamiaizu.lg.jp/material/files/group/3/2021-04.pdf#page=6",
         "additional_check_url": null,
-        "source_status": "PDF自動抽出・該当抜粋なし"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": [
         {
@@ -819,7 +843,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.mishima.fukushima.jp/uploaded/attachment/3900.pdf#page=2",
         "additional_check_url": null,
-        "source_status": "PDF自動抽出・該当抜粋なし"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": [
         {
@@ -854,7 +878,7 @@
       "source_catalog": {
         "collected_url": "https://www.vill.showa.fukushima.jp/uploads/2024/05/20240508.pdf#page=3",
         "additional_check_url": null,
-        "source_status": "PDF自動抽出・該当抜粋なし"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": [
         {
@@ -1050,7 +1074,7 @@
       "source_catalog": {
         "collected_url": "https://www.vill.samegawa.fukushima.jp/file/webook/pdf/r01/781.pdf#page=4",
         "additional_check_url": null,
-        "source_status": "PDF自動抽出・該当抜粋なし"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": [
         {

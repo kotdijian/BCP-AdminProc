@@ -1,0 +1,59 @@
+{
+  "uid": "06301",
+  "time": "2026-12-29T23:31:16+09:00",
+  "query": "site:www.town.yamanobe.yamagata.jp 山辺町 \"埋蔵文化財\" (開発 OR 工事 OR 照会 OR 事前協議 OR 要綱)",
+  "service": "web.run system2_search_query",
+  "status": "ok",
+  "count": 5,
+  "hits": [
+    {
+      "title": "【 平成２９年度 山辺町基本事務事業計画書 】",
+      "rank": 1,
+      "url": "https://www.town.yamanobe.yamagata.jp/uploaded/attachment/1933.pdf#page=10",
+      "reason": "当時の事業計画における試掘対象。現行の照会基準とは区別。"
+    },
+    {
+      "title": "<table id=\"e1\">",
+      "rank": 2,
+      "url": "https://www.town.yamanobe.yamagata.jp/uploaded/attachment/311.pdf#page=9",
+      "reason": "検索結果群の判断：面積条件が明示された計画を優先"
+    },
+    {
+      "title": "みんながつながる 協働のまち やまのべ",
+      "rank": 3,
+      "url": "https://www.town.yamanobe.yamagata.jp/uploaded/attachment/7132.pdf#page=23",
+      "reason": "検索結果群の判断：面積条件が明示された計画を優先"
+    },
+    {
+      "title": "みんながつながる 協働のまち やまのべ",
+      "rank": 4,
+      "url": "https://www.town.yamanobe.yamagata.jp/uploaded/attachment/8436.pdf#page=23",
+      "reason": "検索結果群の判断：面積条件が明示された計画を優先"
+    },
+    {
+      "title": "令和5・6年度入札参加資格者名簿(物品・業務委託等)",
+      "rank": 5,
+      "url": "https://www.town.yamanobe.yamagata.jp/uploaded/attachment/7449.pdf#page=1",
+      "reason": "検索結果群の判断：面積条件が明示された計画を優先"
+    }
+  ],
+  "views": [
+    {
+      "rank": 1,
+      "time": "2026-12-29T23:32:10+09:00",
+      "method": "web.open 検索結果参照",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "decision": {
+    "rank": 1,
+    "title": "平成29年度 山辺町基本事務事業計画書 102 開発地域発掘調査事業",
+    "quote": "概ね5,000㎡以上の開発と周知の埋蔵文化財包蔵地における開発に際しての事前調査(試掘調査)を実施する。結果、本調査が必要な場合は開発業者と協議のうえ発掘調査を実施し、出土遺物の整理分類及び保存するとともに、報告書を作成し県に報告する。",
+    "note": "当時の事業計画における試掘対象。現行の照会基準とは区別。"
+  }
+}
