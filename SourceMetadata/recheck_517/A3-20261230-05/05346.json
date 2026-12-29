@@ -1,0 +1,255 @@
+{
+  "uid": "05346",
+  "query": [
+    "site:town.fujisato.akita.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+    "site:town.fujisato.akita.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+    "秋田県 \"藤里町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+    "site:town.fujisato.akita.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+  ],
+  "time": "2026-12-30T01:53:01+09:00",
+  "service": "web.run system2_search_query",
+  "searches": [
+    {
+      "query": "site:town.fujisato.akita.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "time": "2026-12-30T01:53:01+09:00",
+      "count": 0,
+      "status": "zero"
+    },
+    {
+      "query": "site:town.fujisato.akita.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "time": "2026-12-30T01:53:02+09:00",
+      "count": 2,
+      "status": "ok"
+    },
+    {
+      "query": "秋田県 \"藤里町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "time": "2026-12-30T01:53:03+09:00",
+      "count": 4,
+      "status": "ok"
+    },
+    {
+      "query": "site:town.fujisato.akita.jp (\"埋蔵文化財\" OR \"包蔵地\")",
+      "time": "2026-12-30T01:53:04+09:00",
+      "count": 3,
+      "status": "ok"
+    }
+  ],
+  "hits": [
+    {
+      "rank": 1,
+      "search": 2,
+      "position": 1,
+      "title": "組織一覧",
+      "url": "https://www.town.fujisato.akita.jp/town/soshiki/66",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 2,
+      "search": 2,
+      "position": 2,
+      "title": "04 【計画表紙・目次】",
+      "url": "https://www.town.fujisato.akita.jp/up/files/town/c608/c609/kasokeikaku0603.pdf#page=28",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 3,
+      "search": 3,
+      "position": 1,
+      "title": "平成22年第2回定例会／6月25日招集(PDF 約12MB)",
+      "url": "https://paperzz.com/doc/6065976/%E5%B9%B3%E6%88%9022%E5%B9%B4%E7%AC%AC2%E5%9B%9E%E5%AE%9A%E4%BE%8B%E4%BC%9A%EF%BC%8F6%E6%9C%8825%E6%97%A5%E6%8B%9B%E9%9B%86-pdf-%E7%B4%8412mb-",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 4,
+      "search": 3,
+      "position": 2,
+      "title": "ファイル名：H270201 サイズ：735.62KB",
+      "url": "https://paperzz.com/doc/5315414/%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E5%90%8D%EF%BC%9Ah270201-%E3%82%B5%E3%82%A4%E3%82%BA%EF%BC%9A735.62kb",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 5,
+      "search": 3,
+      "position": 3,
+      "title": "新着情報｜シニア割マップ",
+      "url": "https://senior-wari.com/shinchaku/",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 6,
+      "search": 3,
+      "position": 4,
+      "title": "山田村 〜 の在庫検索結果 / 日本の古本屋",
+      "url": "https://www.kosho.or.jp/search/%E5%B1%B1%E7%94%B0%E6%9D%91?pageno=2",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 7,
+      "search": 4,
+      "position": 1,
+      "title": "PowerPoint プレゼンテーション",
+      "url": "https://www.town.fujisato.akita.jp/up/files/bunka/c135/bunkasonota/%E6%96%87%E5%8C%96%E8%B2%A1%E3%81%A0%E3%82%88%E3%82%8A%20No_2.pdf#page=2",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "委託費・見学"
+    },
+    {
+      "rank": 8,
+      "search": 4,
+      "position": 2,
+      "title": "藤里町公民館が、夏休み期間中の小中学生を対象",
+      "url": "https://www.town.fujisato.akita.jp/up/files/bunka/c135/bunkasonota/%E6%96%87%E5%8C%96%E8%B2%A1%E3%81%A0%E3%82%88%E3%82%8A%20No_4.pdf#page=2",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "委託費・見学"
+    },
+    {
+      "rank": 9,
+      "search": 4,
+      "position": 3,
+      "title": "表",
+      "url": "https://www.town.fujisato.akita.jp/up/files/town/koho/%E5%BA%83%E5%A0%B1R4.10/%E5%85%A8%E3%83%9A%E3%83%BC%E3%82%B8.pdf#page=4",
+      "old": true,
+      "domain": true,
+      "score": 5,
+      "reason": "委託費・見学"
+    }
+  ],
+  "views": [
+    {
+      "rank": 9,
+      "time": "2026-12-30T01:53:05+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    },
+    {
+      "rank": 7,
+      "time": "2026-12-30T01:53:05+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    },
+    {
+      "rank": 8,
+      "time": "2026-12-30T01:53:05+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "count": 9,
+  "status": "ok",
+  "links": {
+    "root": {
+      "url": "https://www.town.fujisato.akita.jp/bunka/c135/bunkasonota/211",
+      "time": "2026-12-30T01:53:01+09:00",
+      "method": "curl",
+      "status": "ok",
+      "http": 200,
+      "redirect": "https://www.town.fujisato.akita.jp/bunka/c135/bunkasonota/211",
+      "sha256": "83e1a4ff27da941b9a4e4f8683e74b95918623e73f34bdad918a62af2b0befa9",
+      "content_type": "text/html",
+      "ocr_pages": [],
+      "curl_code": 0
+    },
+    "candidates": [
+      {
+        "url": "https://www.town.fujisato.akita.jp/town/soshiki/c58/syougaigakusyuu/",
+        "label": "生涯学習係",
+        "priority": 1,
+        "old": false,
+        "fetch": {
+          "url": "https://www.town.fujisato.akita.jp/town/soshiki/c58/syougaigakusyuu/",
+          "time": "2026-12-30T01:53:05+09:00",
+          "method": "curl",
+          "status": "ok",
+          "http": 200,
+          "redirect": "https://www.town.fujisato.akita.jp/town/soshiki/c58/syougaigakusyuu/",
+          "sha256": "99e4737980df97e69419e667a649f9cfd53471a6f7e54a9caacc7efa8dddb561",
+          "content_type": "text/html",
+          "ocr_pages": [],
+          "curl_code": 0,
+          "matches": 0
+        },
+        "reason": "関連語未検出"
+      },
+      {
+        "url": "https://www.town.fujisato.akita.jp/town/soshiki/c58/syougaigakusyuu/syakaikyouiku/",
+        "label": "生涯学習・社会教育（芸術・文化関連）",
+        "priority": 1,
+        "old": false,
+        "fetch": {
+          "url": "https://www.town.fujisato.akita.jp/town/soshiki/c58/syougaigakusyuu/syakaikyouiku/",
+          "time": "2026-12-30T01:53:08+09:00",
+          "method": "curl",
+          "status": "ok",
+          "http": 200,
+          "redirect": "https://www.town.fujisato.akita.jp/town/soshiki/c58/syougaigakusyuu/syakaikyouiku/",
+          "sha256": "10cd675e14df7dc90c7eb5ecedce94397f69beb6a913f37dd7485fccfecf2a9e",
+          "content_type": "text/html",
+          "ocr_pages": [],
+          "curl_code": 0,
+          "matches": 0
+        },
+        "reason": "関連語未検出"
+      },
+      {
+        "url": "https://www.town.fujisato.akita.jp/town/soshiki/c58/syougaigakusyuu/syakaikyouiku/syougaisonota/",
+        "label": "生涯学習・社会教育その他",
+        "priority": 1,
+        "old": false,
+        "reason": "候補上限外"
+      },
+      {
+        "url": "https://www.town.fujisato.akita.jp/bunka/c135/",
+        "label": "生涯学習・社会教育（文化・芸術関係）",
+        "priority": 1,
+        "old": false,
+        "reason": "候補上限外"
+      },
+      {
+        "url": "https://www.town.fujisato.akita.jp/bunka/c135/bunkasonota/",
+        "label": "生涯学習・社会教育（文化・芸術）その他",
+        "priority": 1,
+        "old": false,
+        "reason": "候補上限外"
+      }
+    ]
+  },
+  "decision": {
+    "note": "再探索9件（延べ）。委託費・見学。該否案内の原文は未採録。"
+  }
+}

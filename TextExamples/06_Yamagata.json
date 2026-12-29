@@ -417,7 +417,7 @@
       "source_catalog": {
         "collected_url": "https://www.gakushubunka.jp/yugakukan/group/group0379/",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },
@@ -520,7 +520,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.nishikawa.yamagata.jp/soshiki/6.html",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },
@@ -608,7 +608,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.oishida.yamagata.jp/life/gakushuusports/sports/syougai2026030514211.html",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },
@@ -623,7 +623,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.kaneyama.yamagata.jp/section/reiki_int/reiki_honbun/c422RG00000212.html?id=j11_k6",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },
@@ -732,7 +732,7 @@
       "source_catalog": {
         "collected_url": "https://www.vill.sakegawa.yamagata.jp/topics/1440",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },

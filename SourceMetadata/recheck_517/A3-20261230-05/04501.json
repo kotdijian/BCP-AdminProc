@@ -1,0 +1,259 @@
+{
+  "uid": "04501",
+  "query": [
+    "site:town.wakuya.miyagi.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+    "site:town.wakuya.miyagi.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+    "宮城県 \"涌谷町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+    "site:town.wakuya.miyagi.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+  ],
+  "time": "2026-12-30T01:53:01+09:00",
+  "service": "web.run system2_search_query",
+  "searches": [
+    {
+      "query": "site:town.wakuya.miyagi.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "time": "2026-12-30T01:53:01+09:00",
+      "count": 2,
+      "status": "ok"
+    },
+    {
+      "query": "site:town.wakuya.miyagi.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "time": "2026-12-30T01:53:02+09:00",
+      "count": 4,
+      "status": "ok"
+    },
+    {
+      "query": "宮城県 \"涌谷町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "time": "2026-12-30T01:53:03+09:00",
+      "count": 4,
+      "status": "ok"
+    },
+    {
+      "query": "site:town.wakuya.miyagi.jp (\"埋蔵文化財\" OR \"包蔵地\")",
+      "time": "2026-12-30T01:53:04+09:00",
+      "count": 5,
+      "status": "ok"
+    }
+  ],
+  "hits": [
+    {
+      "rank": 1,
+      "search": 1,
+      "position": 1,
+      "title": "涌谷町議会会議録",
+      "url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/20181205.pdf#page=7",
+      "old": false,
+      "domain": true,
+      "score": 9,
+      "reason": "再エネ抑制区域の列挙・個別発見時対応で包蔵地該否の確認方法は未特定"
+    },
+    {
+      "rank": 2,
+      "search": 1,
+      "position": 2,
+      "title": "Microsoft Word - „7:ê6°…Ih“˜ïý¨Íë®üzû‰mhn¿„k¢Y‰a‰n‡†",
+      "url": "https://www.town.wakuya.miyagi.jp/gyose/kekaku/documents/r71104ri-furetto.pdf#page=2",
+      "old": false,
+      "domain": true,
+      "score": 9,
+      "reason": "再エネ抑制区域の列挙・個別発見時対応で包蔵地該否の確認方法は未特定"
+    },
+    {
+      "rank": 3,
+      "search": 2,
+      "position": 1,
+      "title": "涌谷町議会会議録",
+      "url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/20181205.pdf#page=7",
+      "old": false,
+      "domain": true,
+      "score": 9,
+      "reason": "重複"
+    },
+    {
+      "rank": 4,
+      "search": 2,
+      "position": 2,
+      "title": "農地法第4条、第5条許可申請手続きに係る添付書類（一般）",
+      "url": "https://www.town.wakuya.miyagi.jp/sangyo/nogyo/inkai/documents/ippan2.pdf#page=1",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 5,
+      "search": 2,
+      "position": 3,
+      "title": "涌谷町文化財保存活用地域計画",
+      "url": "https://www.town.wakuya.miyagi.jp/gyose/koho/publiccomment/documents/bunkazai_soan.pdf#page=16",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 6,
+      "search": 2,
+      "position": 4,
+      "title": "涌谷町自然環境等と再生可能エネルギー発電事業との調和に関する条例施行規則",
+      "url": "https://www.town.wakuya.miyagi.jp/reiki/reiki_honbun/t700RG00000653.html",
+      "old": false,
+      "domain": true,
+      "score": 9,
+      "reason": "再エネ抑制区域の列挙・個別発見時対応で包蔵地該否の確認方法は未特定"
+    },
+    {
+      "rank": 7,
+      "search": 3,
+      "position": 1,
+      "title": "表題不明",
+      "url": "https://jadsa.or.jp/jido.html",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 8,
+      "search": 3,
+      "position": 2,
+      "title": "[宮城]の記事一覧 | 仙台・宮城・東北を考える　おだずまジャーナル - 楽天ブログ",
+      "url": "https://plaza.rakuten.co.jp/odazuma/diary/ctgylist/?PageId=2&ctgy=3",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 9,
+      "search": 3,
+      "position": 3,
+      "title": "[宮城]の記事一覧 | 仙台・宮城・東北を考える　おだずまジャーナル - 楽天ブログ",
+      "url": "https://plaza.rakuten.co.jp/odazuma/diary/ctgylist/?ctgy=3&scid=we_blg_pc_lastctgy_more",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 10,
+      "search": 3,
+      "position": 4,
+      "title": "アジア航測｜空間情報コンサルタント",
+      "url": "https://www.ajiko.co.jp/products/report",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 11,
+      "search": 4,
+      "position": 1,
+      "title": "涌谷町文化財保存活用地域計画",
+      "url": "https://www.town.wakuya.miyagi.jp/gyose/koho/publiccomment/documents/bunkazai_soan.pdf#page=84",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 12,
+      "search": 4,
+      "position": 2,
+      "title": "涌谷町文化財保存活用地域計画",
+      "url": "https://www.town.wakuya.miyagi.jp/gyose/koho/publiccomment/documents/bunkazai_soan.pdf#page=35",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 13,
+      "search": 4,
+      "position": 3,
+      "title": "涌谷町議会",
+      "url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/20180313yo.pdf#page=34",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 14,
+      "search": 4,
+      "position": 4,
+      "title": "そして旧迫川の人工的な流路変更によって作り出された「三日月湖」などがあります。低地である平野部に暮らす人々が作り上げてきた文化的景観として特徴づけられます。",
+      "url": "https://www.town.wakuya.miyagi.jp/gyose/kekaku/documents/documents/1thtikei.pdf#page=37",
+      "old": false,
+      "domain": true,
+      "score": 9,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 15,
+      "search": 4,
+      "position": 5,
+      "title": "R8_実施計画",
+      "url": "https://www.town.wakuya.miyagi.jp/gyose/kekaku/documents/r8_jissikeikaku.pdf#page=114",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "表示情報による選定外"
+    }
+  ],
+  "views": [
+    {
+      "rank": 1,
+      "time": "2026-12-30T01:53:05+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    },
+    {
+      "rank": 2,
+      "time": "2026-12-30T01:53:05+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    },
+    {
+      "rank": 6,
+      "time": "2026-12-30T01:53:05+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "text/html",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "count": 15,
+  "status": "ok",
+  "links": {
+    "root": {
+      "url": "https://www.town.wakuya.miyagi.jp/gyose/kakuka/gakushu/index.html",
+      "time": "2026-12-30T01:53:01+09:00",
+      "method": "curl",
+      "status": "ok",
+      "http": 200,
+      "redirect": "https://www.town.wakuya.miyagi.jp/gyose/kakuka/gakushu/index.html",
+      "sha256": "1db2af158c2f92a6d89d94f05d27680b105a9420596332c61a44d53c030d4a7c",
+      "content_type": "text/html",
+      "ocr_pages": [],
+      "curl_code": 0
+    },
+    "candidates": []
+  },
+  "decision": {
+    "note": "再探索15件（延べ）。再エネ抑制区域の列挙・個別発見時対応で包蔵地該否の確認方法は未特定。該否案内の原文は未採録。"
+  }
+}

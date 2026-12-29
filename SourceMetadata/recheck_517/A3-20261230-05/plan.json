@@ -1,0 +1,126 @@
+{
+  "batch_id": "A3-20261230-05",
+  "base": "d9319dbdc8630303b1dcb972a1ee7d4f70454324",
+  "group": "A3",
+  "scope": "4式各上位5件。前回取得URLを照合し未取得の公式案内・添付・様式を優先。登録先のリンクも調査し、検索候補を最大3件開き、必要時にリンクや該当頁を追跡。検索断片のみでは採録しない。",
+  "queries": {
+    "03207": [
+      "site:city.kuji.lg.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "site:city.kuji.lg.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "岩手県 \"久慈市\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "site:city.kuji.lg.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+    ],
+    "03366": [
+      "site:town.nishiwaga.lg.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "site:town.nishiwaga.lg.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "岩手県 \"西和賀町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "site:town.nishiwaga.lg.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+    ],
+    "04501": [
+      "site:town.wakuya.miyagi.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "site:town.wakuya.miyagi.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "宮城県 \"涌谷町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "site:town.wakuya.miyagi.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+    ],
+    "05346": [
+      "site:town.fujisato.akita.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "site:town.fujisato.akita.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "秋田県 \"藤里町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "site:town.fujisato.akita.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+    ],
+    "05366": [
+      "site:town.ikawa.akita.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "site:town.ikawa.akita.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "秋田県 \"井川町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "site:town.ikawa.akita.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+    ],
+    "06213": [
+      "site:city.nanyo.yamagata.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "site:city.nanyo.yamagata.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "山形県 \"南陽市\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "site:city.nanyo.yamagata.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+    ],
+    "06322": [
+      "site:town.nishikawa.yamagata.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "site:town.nishikawa.yamagata.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "山形県 \"西川町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "site:town.nishikawa.yamagata.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+    ],
+    "06341": [
+      "site:town.oishida.yamagata.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "site:town.oishida.yamagata.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "山形県 \"大石田町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "site:town.oishida.yamagata.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+    ],
+    "06361": [
+      "site:town.kaneyama.yamagata.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "site:town.kaneyama.yamagata.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "山形県 \"金山町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "site:town.kaneyama.yamagata.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+    ],
+    "06366": [
+      "site:vill.sakegawa.yamagata.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "site:vill.sakegawa.yamagata.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "山形県 \"鮭川村\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "site:vill.sakegawa.yamagata.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+    ]
+  },
+  "references": {
+    "03207": "https://www.city.kuji.lg.jp/kosodate_kyoiku/kyoikuiinkai/1/4452.html",
+    "03366": "https://www.town.nishiwaga.lg.jp/gyomutorenrakusaki/2260.html",
+    "04501": "https://www.town.wakuya.miyagi.jp/gyose/kakuka/gakushu/index.html",
+    "05346": "https://www.town.fujisato.akita.jp/bunka/c135/bunkasonota/211",
+    "05366": "https://www.town.ikawa.akita.jp/soshiki/5.html",
+    "06213": "https://www.gakushubunka.jp/yugakukan/group/group0379/",
+    "06322": "https://www.town.nishikawa.yamagata.jp/soshiki/6.html",
+    "06341": "https://www.town.oishida.yamagata.jp/life/gakushuusports/sports/syougai2026030514211.html",
+    "06361": "https://www.town.kaneyama.yamagata.jp/section/reiki_int/reiki_honbun/c422RG00000212.html?id=j11_k6",
+    "06366": "https://www.vill.sakegawa.yamagata.jp/topics/1440"
+  },
+  "previous": {
+    "03207": [
+      "https://www.city.kuji.lg.jp/kosodate_kyoiku/kyoikuiinkai/1/4452.html",
+      "https://www.city.kuji.lg.jp/material/files/group/3/R7baikyakuyouryou_2.pdf"
+    ],
+    "03366": [
+      "https://www.town.nishiwaga.lg.jp/gyomutorenrakusaki/2260.html"
+    ],
+    "04501": [
+      "https://www.town.wakuya.miyagi.jp/gyose/kakuka/gakushu/index.html"
+    ],
+    "05346": [
+      "https://www.town.fujisato.akita.jp/bunka/c135/bunkasonota/211",
+      "https://www.town.fujisato.akita.jp/up/files/town/koho/%E5%BA%83%E5%A0%B1R4.10/%E5%85%A8%E3%83%9A%E3%83%BC%E3%82%B8.pdf"
+    ],
+    "05366": [
+      "https://www.town.ikawa.akita.jp/soshiki/5.html"
+    ],
+    "06213": [
+      "https://www.gakushubunka.jp/yugakukan/group/group0379/"
+    ],
+    "06322": [
+      "https://www.town.nishikawa.yamagata.jp/soshiki/6.html"
+    ],
+    "06341": [
+      "https://www.town.oishida.yamagata.jp/life/gakushuusports/sports/syougai2026030514211.html"
+    ],
+    "06361": [
+      "https://www.town.kaneyama.yamagata.jp/section/reiki_int/reiki_honbun/c422RG00000212.html?id=j11_k6"
+    ],
+    "06366": [
+      "https://www.vill.sakegawa.yamagata.jp/topics/1440"
+    ]
+  },
+  "domains": {
+    "03207": "city.kuji.lg.jp",
+    "03366": "town.nishiwaga.lg.jp",
+    "04501": "town.wakuya.miyagi.jp",
+    "05346": "town.fujisato.akita.jp",
+    "05366": "town.ikawa.akita.jp",
+    "06213": "city.nanyo.yamagata.jp",
+    "06322": "town.nishikawa.yamagata.jp",
+    "06341": "town.oishida.yamagata.jp",
+    "06361": "town.kaneyama.yamagata.jp",
+    "06366": "vill.sakegawa.yamagata.jp"
+  }
+}

@@ -1,0 +1,259 @@
+{
+  "uid": "03207",
+  "query": [
+    "site:city.kuji.lg.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+    "site:city.kuji.lg.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+    "岩手県 \"久慈市\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+    "site:city.kuji.lg.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+  ],
+  "time": "2026-12-30T01:53:01+09:00",
+  "service": "web.run system2_search_query",
+  "searches": [
+    {
+      "query": "site:city.kuji.lg.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "time": "2026-12-30T01:53:01+09:00",
+      "count": 3,
+      "status": "ok"
+    },
+    {
+      "query": "site:city.kuji.lg.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "time": "2026-12-30T01:53:02+09:00",
+      "count": 3,
+      "status": "ok"
+    },
+    {
+      "query": "岩手県 \"久慈市\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "time": "2026-12-30T01:53:03+09:00",
+      "count": 4,
+      "status": "ok"
+    },
+    {
+      "query": "site:city.kuji.lg.jp (\"埋蔵文化財\" OR \"包蔵地\")",
+      "time": "2026-12-30T01:53:04+09:00",
+      "count": 5,
+      "status": "ok"
+    }
+  ],
+  "hits": [
+    {
+      "rank": 1,
+      "search": 1,
+      "position": 1,
+      "title": "司",
+      "url": "https://www.city.kuji.lg.jp/material/files/group/8/20230515.pdf#page=1",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 2,
+      "search": 1,
+      "position": 2,
+      "title": "# 広報くじ No.422　2023.10.1号　14ページ",
+      "url": "https://www.city.kuji.lg.jp/material/files/group/8/20231001.pdf#page=8",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 3,
+      "search": 1,
+      "position": 3,
+      "title": "「市民参加の市政」を進めるため、こ",
+      "url": "https://www.city.kuji.lg.jp/material/files/group/7/03_gyouseihyouka_chapter2.pdf#page=49",
+      "old": false,
+      "domain": true,
+      "score": 9,
+      "reason": "特定売却地の工事中発見時対応・復興調査実績"
+    },
+    {
+      "rank": 4,
+      "search": 2,
+      "position": 1,
+      "title": "各課の業務内容と連絡先／久慈市",
+      "url": "https://www.city.kuji.lg.jp/soshiki/somu/1/7/2237.html",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 5,
+      "search": 2,
+      "position": 2,
+      "title": "各課の業務内容と連絡先／久慈市",
+      "url": "https://www.city.kuji.lg.jp/gyosei_joho/madoguti/4368.html",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 6,
+      "search": 2,
+      "position": 3,
+      "title": "(19) 保全対象施設（学校、病院等）........................................................................ 72",
+      "url": "https://www.city.kuji.lg.jp/material/files/group/30/ReE-Zoning_report2.pdf#page=5",
+      "old": false,
+      "domain": true,
+      "score": 9,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 7,
+      "search": 3,
+      "position": 1,
+      "title": "<th>意見照会先",
+      "url": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/068/390/r050823singikaisiryou.pdf#page=11",
+      "old": false,
+      "domain": false,
+      "score": 6,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 8,
+      "search": 3,
+      "position": 2,
+      "title": "市有財産売却応募要領",
+      "url": "https://www.city.kuji.lg.jp/material/files/group/3/R7baikyakuyouryou_2.pdf#page=12",
+      "old": true,
+      "domain": true,
+      "score": 12,
+      "reason": "特定売却地の工事中発見時対応・復興調査実績"
+    },
+    {
+      "rank": 9,
+      "search": 3,
+      "position": 3,
+      "title": "正式に策定される前段階から、事業計画候補地と所在する遺跡を見据え、埋蔵文化財包蔵地を避けて事業を計画するよう開発部局との調整に入っている。",
+      "url": "https://www.bunka.go.jp/earthquake/pdf/bunkazaihogo_gyosei.pdf#page=108",
+      "old": false,
+      "domain": false,
+      "score": 10,
+      "reason": "特定売却地の工事中発見時対応・復興調査実績"
+    },
+    {
+      "rank": 10,
+      "search": 3,
+      "position": 4,
+      "title": "いることが、阪神・淡路大震災における対応とは異なっていた。県教育委員会は、埋蔵文化財調査が復興の足かせとならないよう、震災復興に伴う発掘調査に特化した埋蔵文化財の取扱いマニュアルを策定すべく、沿岸地区専門職員会議、県内専門職員会議を開催し、議論を重ねた。",
+      "url": "https://www.bunka.go.jp/earthquake/pdf/bunkazaihogo_gyosei.pdf#page=107",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 11,
+      "search": 4,
+      "position": 1,
+      "title": "「久慈市歴史民俗資料室」の公開について／久慈市",
+      "url": "https://www.city.kuji.lg.jp/soshiki/bunka/1/3/2909.html",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 12,
+      "search": 4,
+      "position": 2,
+      "title": "「久慈市歴史民俗資料室」の公開について／久慈市",
+      "url": "https://www.city.kuji.lg.jp/kanko_bunka_sports/bunka/3759.html",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 13,
+      "search": 4,
+      "position": 3,
+      "title": "令和７年度久慈市職員採用試験受験案内",
+      "url": "https://www.city.kuji.lg.jp/material/files/group/2/R07jukenannai.pdf#page=2",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 14,
+      "search": 4,
+      "position": 4,
+      "title": "久慈市の沿革／久慈市",
+      "url": "https://www.city.kuji.lg.jp/soshiki/chiikizukurishinko/1/10/1/1370.html",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 15,
+      "search": 4,
+      "position": 5,
+      "title": "「市民参加の市政」を進めるため、こ",
+      "url": "https://www.city.kuji.lg.jp/material/files/group/7/03_gyouseihyouka_chapter2.pdf#page=41",
+      "old": false,
+      "domain": true,
+      "score": 9,
+      "reason": "表示情報による選定外"
+    }
+  ],
+  "views": [
+    {
+      "rank": 8,
+      "time": "2026-12-30T01:53:05+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    },
+    {
+      "rank": 9,
+      "time": "2026-12-30T01:53:05+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    },
+    {
+      "rank": 3,
+      "time": "2026-12-30T01:53:05+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "count": 15,
+  "status": "ok",
+  "links": {
+    "root": {
+      "url": "https://www.city.kuji.lg.jp/kosodate_kyoiku/kyoikuiinkai/1/4452.html",
+      "time": "2026-12-30T01:53:01+09:00",
+      "method": "curl",
+      "status": "ok",
+      "http": 200,
+      "redirect": "https://www.city.kuji.lg.jp/kosodate_kyoiku/kyoikuiinkai/1/4452.html",
+      "sha256": "623ca5087b543e3a78c95fe3cca137ec531d5ba14e4bb20fea6dcffc7d8418cc",
+      "content_type": "text/html",
+      "ocr_pages": [],
+      "curl_code": 0
+    },
+    "candidates": []
+  },
+  "decision": {
+    "note": "再探索15件（延べ）。特定売却地の工事中発見時対応・復興調査実績。該否案内の原文は未採録。"
+  }
+}

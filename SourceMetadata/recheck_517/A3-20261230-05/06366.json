@@ -1,0 +1,145 @@
+{
+  "uid": "06366",
+  "query": [
+    "site:vill.sakegawa.yamagata.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+    "site:vill.sakegawa.yamagata.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+    "山形県 \"鮭川村\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+    "site:vill.sakegawa.yamagata.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+  ],
+  "time": "2026-12-30T01:53:01+09:00",
+  "service": "web.run system2_search_query",
+  "searches": [
+    {
+      "query": "site:vill.sakegawa.yamagata.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "time": "2026-12-30T01:53:01+09:00",
+      "count": 0,
+      "status": "zero"
+    },
+    {
+      "query": "site:vill.sakegawa.yamagata.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "time": "2026-12-30T01:53:02+09:00",
+      "count": 0,
+      "status": "zero"
+    },
+    {
+      "query": "山形県 \"鮭川村\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "time": "2026-12-30T01:53:03+09:00",
+      "count": 4,
+      "status": "ok"
+    },
+    {
+      "query": "site:vill.sakegawa.yamagata.jp (\"埋蔵文化財\" OR \"包蔵地\")",
+      "time": "2026-12-30T01:53:04+09:00",
+      "count": 0,
+      "status": "zero"
+    }
+  ],
+  "hits": [
+    {
+      "rank": 1,
+      "search": 3,
+      "position": 1,
+      "title": "文化財 の検索結果 - Web NDL Authorities",
+      "url": "https://id.ndl.go.jp/auth/ndlna/?g=corporateNames&num=100&qw=%E6%96%87%E5%8C%96%E8%B2%A1&start=400",
+      "old": false,
+      "domain": false,
+      "score": 1,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 2,
+      "search": 3,
+      "position": 2,
+      "title": "新潟県立歴史博物館年報 第14号 －平成 25 年度－ 目次",
+      "url": "https://paperzz.com/doc/6514621/%E6%96%B0%E6%BD%9F%E7%9C%8C%E7%AB%8B%E6%AD%B4%E5%8F%B2%E5%8D%9A%E7%89%A9%E9%A4%A8%E5%B9%B4%E5%A0%B1-%E7%AC%AC14%E5%8F%B7-%EF%BC%8D%E5%B9%B3%E6%88%90-25-%E5%B9%B4%E5%BA%A6%EF%BC%8D-%E7%9B%AE%E6%AC%A1",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 3,
+      "search": 3,
+      "position": 3,
+      "title": "全ページ（PDF：4438KB）",
+      "url": "https://paperzz.com/doc/5945957/%E5%85%A8%E3%83%9A%E3%83%BC%E3%82%B8%EF%BC%88pdf%EF%BC%9A4438kb%EF%BC%89",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 4,
+      "search": 3,
+      "position": 4,
+      "title": "はてなアンテナ - sokkirokuのアンテナ",
+      "url": "https://a.hatena.ne.jp/sokkiroku/",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    }
+  ],
+  "views": [],
+  "count": 4,
+  "status": "ok",
+  "links": {
+    "root": {
+      "url": "https://www.vill.sakegawa.yamagata.jp/topics/1440",
+      "time": "2026-12-30T01:53:01+09:00",
+      "method": "curl",
+      "status": "ok",
+      "http": 200,
+      "redirect": "https://www.vill.sakegawa.yamagata.jp/topics/1440",
+      "sha256": "eecf343a2e4eaff87452797249c50cedad4757eed77b011dbebbfdc06dd471ed",
+      "content_type": "text/html",
+      "ocr_pages": [],
+      "curl_code": 0
+    },
+    "candidates": [
+      {
+        "url": "https://www.vill.sakegawa.yamagata.jp/kosodate/syougai-gakusyu/",
+        "label": "生涯学習",
+        "priority": 1,
+        "old": false,
+        "fetch": {
+          "url": "https://www.vill.sakegawa.yamagata.jp/kosodate/syougai-gakusyu/",
+          "time": "2026-12-30T01:53:07+09:00",
+          "method": "curl",
+          "status": "ok",
+          "http": 200,
+          "redirect": "https://www.vill.sakegawa.yamagata.jp/kosodate/syougai-gakusyu/",
+          "sha256": "09754caaf2aacbce2c5c5211e34968179614dd8c6927a30cc51e22b0b4839fcd",
+          "content_type": "text/html",
+          "ocr_pages": [],
+          "curl_code": 0,
+          "matches": 0
+        },
+        "reason": "関連語未検出"
+      },
+      {
+        "url": "https://www.vill.sakegawa.yamagata.jp/shisetsu/syougai-gakusyu-shisetsu/",
+        "label": "生涯学習施設",
+        "priority": 1,
+        "old": false,
+        "fetch": {
+          "url": "https://www.vill.sakegawa.yamagata.jp/shisetsu/syougai-gakusyu-shisetsu/",
+          "time": "2026-12-30T01:53:10+09:00",
+          "method": "curl",
+          "status": "ok",
+          "http": 200,
+          "redirect": "https://www.vill.sakegawa.yamagata.jp/shisetsu/syougai-gakusyu-shisetsu/",
+          "sha256": "f14719ba66e2d5a52c853c1bb491bbb358b5852c52723c0233ab830e9d7b75bf",
+          "content_type": "text/html",
+          "ocr_pages": [],
+          "curl_code": 0,
+          "matches": 0
+        },
+        "reason": "関連語未検出"
+      }
+    ]
+  },
+  "decision": {
+    "note": "再探索4件（延べ）。地元案内候補なし。該否案内の原文は未採録。"
+  }
+}

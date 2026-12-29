@@ -1,0 +1,152 @@
+{
+  "uid": "06213",
+  "query": [
+    "site:city.nanyo.yamagata.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+    "site:city.nanyo.yamagata.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+    "山形県 \"南陽市\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+    "site:city.nanyo.yamagata.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+  ],
+  "time": "2026-12-30T01:53:01+09:00",
+  "service": "web.run system2_search_query",
+  "searches": [
+    {
+      "query": "site:city.nanyo.yamagata.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "time": "2026-12-30T01:53:01+09:00",
+      "count": 0,
+      "status": "zero"
+    },
+    {
+      "query": "site:city.nanyo.yamagata.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "time": "2026-12-30T01:53:02+09:00",
+      "count": 0,
+      "status": "zero"
+    },
+    {
+      "query": "山形県 \"南陽市\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "time": "2026-12-30T01:53:03+09:00",
+      "count": 1,
+      "status": "ok"
+    },
+    {
+      "query": "site:city.nanyo.yamagata.jp (\"埋蔵文化財\" OR \"包蔵地\")",
+      "time": "2026-12-30T01:53:04+09:00",
+      "count": 0,
+      "status": "zero"
+    }
+  ],
+  "hits": [
+    {
+      "rank": 1,
+      "search": 3,
+      "position": 1,
+      "title": "Microsoft Word - 上野説明会2006.doc",
+      "url": "https://www.yamagatamaibun.or.jp/kankoubutsu/tyousasetsumeishiryou/setsumeishiryou/wano_2.pdf#page=1",
+      "old": false,
+      "domain": false,
+      "score": 13,
+      "reason": "試掘実績"
+    }
+  ],
+  "views": [
+    {
+      "rank": 1,
+      "time": "2026-12-30T01:53:05+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "count": 1,
+  "status": "ok",
+  "links": {
+    "root": {
+      "url": "https://www.gakushubunka.jp/yugakukan/group/group0379/",
+      "time": "2026-12-30T01:53:01+09:00",
+      "method": "curl",
+      "status": "ok",
+      "http": 200,
+      "redirect": "https://www.gakushubunka.jp/yugakukan/group/group0379/",
+      "sha256": "38ade337ab86d70e6e93b5c49c3313ee05bd8133250239753985e7ca641d9caf",
+      "content_type": "text/html",
+      "ocr_pages": [],
+      "curl_code": 0
+    },
+    "candidates": [
+      {
+        "url": "https://www.gakushubunka.jp/",
+        "label": "山形県生涯学習文化財団",
+        "priority": 1,
+        "old": false,
+        "fetch": {
+          "url": "https://www.gakushubunka.jp/",
+          "time": "2026-12-30T01:53:07+09:00",
+          "method": "curl",
+          "status": "ok",
+          "http": 200,
+          "redirect": "https://www.gakushubunka.jp/",
+          "sha256": "953df1e6218c2c6baf279e0d1bd318511177fd5dd514d5ebe7d39ba55d364ae3",
+          "content_type": "text/html",
+          "ocr_pages": [],
+          "curl_code": 0,
+          "matches": 0
+        },
+        "reason": "関連語未検出"
+      },
+      {
+        "url": "https://www.gakushubunka.jp/yugakukan/",
+        "label": "山形県生涯学習センター「遊学館」",
+        "priority": 1,
+        "old": false,
+        "fetch": {
+          "url": "https://www.gakushubunka.jp/yugakukan/",
+          "time": "2026-12-30T01:53:13+09:00",
+          "method": "curl",
+          "status": "ok",
+          "http": 200,
+          "redirect": "https://www.gakushubunka.jp/yugakukan/",
+          "sha256": "48878c2b4f30a86a2121b6a3f111ef22d446a4bbb8c447e17e92d822989e94ba",
+          "content_type": "text/html",
+          "ocr_pages": [],
+          "curl_code": 0,
+          "matches": 0
+        },
+        "reason": "関連語未検出"
+      },
+      {
+        "url": "https://www.gakushubunka.jp/yugakukan/about/center/",
+        "label": "山形県生涯学習センターについて",
+        "priority": 1,
+        "old": false,
+        "reason": "候補上限外"
+      },
+      {
+        "url": "https://www.gakushubunka.jp/yugakukan/kouhou/",
+        "label": "広報紙「生涯学習やまがた」",
+        "priority": 1,
+        "old": false,
+        "reason": "候補上限外"
+      },
+      {
+        "url": "https://www.gakushubunka.jp/yugakukan/learn/example/",
+        "label": "生涯学習活動事例紹介",
+        "priority": 1,
+        "old": false,
+        "reason": "候補上限外"
+      },
+      {
+        "url": "https://www.gakushubunka.jp/yugakukan",
+        "label": "山形県生涯学習センター「遊学館」",
+        "priority": 1,
+        "old": false,
+        "reason": "候補上限外"
+      }
+    ]
+  },
+  "decision": {
+    "note": "再探索1件（延べ）。試掘実績。該否案内の原文は未採録。"
+  }
+}

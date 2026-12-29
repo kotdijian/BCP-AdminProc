@@ -1,0 +1,148 @@
+{
+  "uid": "06361",
+  "query": [
+    "site:town.kaneyama.yamagata.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+    "site:town.kaneyama.yamagata.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+    "山形県 \"金山町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+    "site:town.kaneyama.yamagata.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+  ],
+  "time": "2026-12-30T01:53:01+09:00",
+  "service": "web.run system2_search_query",
+  "searches": [
+    {
+      "query": "site:town.kaneyama.yamagata.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "time": "2026-12-30T01:53:01+09:00",
+      "count": 0,
+      "status": "zero"
+    },
+    {
+      "query": "site:town.kaneyama.yamagata.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "time": "2026-12-30T01:53:02+09:00",
+      "count": 1,
+      "status": "ok"
+    },
+    {
+      "query": "山形県 \"金山町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "time": "2026-12-30T01:53:03+09:00",
+      "count": 3,
+      "status": "ok"
+    },
+    {
+      "query": "site:town.kaneyama.yamagata.jp (\"埋蔵文化財\" OR \"包蔵地\")",
+      "time": "2026-12-30T01:53:04+09:00",
+      "count": 1,
+      "status": "ok"
+    }
+  ],
+  "hits": [
+    {
+      "rank": 1,
+      "search": 2,
+      "position": 1,
+      "title": "金山町再生可能エネルギー導入目標及び地球温暖化対策実行計画策定事業支援業務仕様書",
+      "url": "https://www.town.kaneyama.yamagata.jp/material/files/group/6/kaneyama_saisei_energy_shiyousyo.pdf#page=2",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 2,
+      "search": 3,
+      "position": 1,
+      "title": "天埋人と堀北展　パンフＰＤ",
+      "url": "https://dl.ndl.go.jp/view/prepareDownload?contentNo=1&itemId=info%3Andljp%2Fpid%2F10360787#page=68",
+      "old": false,
+      "domain": false,
+      "score": 1,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 3,
+      "search": 3,
+      "position": 2,
+      "title": "<table id=\"e1\">",
+      "url": "https://www8.cao.go.jp/chosei/koubun/local/mieru/reiwa4nen_torikumiitiran.pdf#page=13",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 4,
+      "search": 3,
+      "position": 3,
+      "title": "福島県内自治体の公文書管理・歴史公文書の保存及び利用・公文書館等・電子的管理に関する調査一覧",
+      "url": "https://www8.cao.go.jp/chosei/koubun/local/mieru/07.pdf#page=1",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 5,
+      "search": 4,
+      "position": 1,
+      "title": "廃校活用に当たっての国庫補助制度があります",
+      "url": "https://www.town.kaneyama.yamagata.jp/material/files/group/3/R02sankousiryou_1.pdf#page=4",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "収蔵設備・指定文化財の所在変更"
+    }
+  ],
+  "views": [
+    {
+      "rank": 5,
+      "time": "2026-12-30T01:53:05+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "count": 5,
+  "status": "ok",
+  "links": {
+    "root": {
+      "url": "https://www.town.kaneyama.yamagata.jp/section/reiki_int/reiki_honbun/c422RG00000212.html?id=j11_k6",
+      "time": "2026-12-30T01:53:01+09:00",
+      "method": "curl",
+      "status": "ok",
+      "http": 200,
+      "redirect": "https://www.town.kaneyama.yamagata.jp/section/reiki_int/reiki_honbun/c422RG00000212.html",
+      "sha256": "fed10d0739a6ad2888c1dddc043519c7d763482520992d67cd8fbd2909c7eeaf",
+      "content_type": "text/html",
+      "ocr_pages": [],
+      "curl_code": 0
+    },
+    "candidates": [
+      {
+        "url": "https://www.town.kaneyama.yamagata.jp/section/reiki_int/reiki_honbun/c422RG00000212.html",
+        "label": "金山町文化財保護条例(昭和43年金山町条例第9号)",
+        "priority": 2,
+        "old": false,
+        "fetch": {
+          "url": "https://www.town.kaneyama.yamagata.jp/section/reiki_int/reiki_honbun/c422RG00000212.html",
+          "time": "2026-12-30T01:53:05+09:00",
+          "method": "curl",
+          "status": "ok",
+          "http": 200,
+          "redirect": "https://www.town.kaneyama.yamagata.jp/section/reiki_int/reiki_honbun/c422RG00000212.html",
+          "sha256": "fed10d0739a6ad2888c1dddc043519c7d763482520992d67cd8fbd2909c7eeaf",
+          "content_type": "text/html",
+          "ocr_pages": [],
+          "curl_code": 0,
+          "matches": 1
+        },
+        "reason": "収蔵設備・指定文化財の所在変更"
+      }
+    ]
+  },
+  "decision": {
+    "note": "再探索5件（延べ）。収蔵設備・指定文化財の所在変更。該否案内の原文は未採録。"
+  }
+}

@@ -1,0 +1,247 @@
+{
+  "uid": "03366",
+  "query": [
+    "site:town.nishiwaga.lg.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+    "site:town.nishiwaga.lg.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+    "岩手県 \"西和賀町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+    "site:town.nishiwaga.lg.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+  ],
+  "time": "2026-12-30T01:53:01+09:00",
+  "service": "web.run system2_search_query",
+  "searches": [
+    {
+      "query": "site:town.nishiwaga.lg.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "time": "2026-12-30T01:53:01+09:00",
+      "count": 0,
+      "status": "zero"
+    },
+    {
+      "query": "site:town.nishiwaga.lg.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "time": "2026-12-30T01:53:02+09:00",
+      "count": 4,
+      "status": "ok"
+    },
+    {
+      "query": "岩手県 \"西和賀町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "time": "2026-12-30T01:53:03+09:00",
+      "count": 3,
+      "status": "ok"
+    },
+    {
+      "query": "site:town.nishiwaga.lg.jp (\"埋蔵文化財\" OR \"包蔵地\")",
+      "time": "2026-12-30T01:53:04+09:00",
+      "count": 5,
+      "status": "ok"
+    }
+  ],
+  "hits": [
+    {
+      "rank": 1,
+      "search": 2,
+      "position": 1,
+      "title": "業務内容と連絡先／西和賀町",
+      "url": "https://www.town.nishiwaga.lg.jp/gyomutorenrakusaki/2260.html",
+      "old": true,
+      "domain": true,
+      "score": 0,
+      "reason": "取得履歴あり"
+    },
+    {
+      "rank": 2,
+      "search": 2,
+      "position": 2,
+      "title": "業務内容と連絡先／西和賀町",
+      "url": "https://www.town.nishiwaga.lg.jp/kurashi_tetsuzuki/yakuba_madoguchiannai/1864.html",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 3,
+      "search": 2,
+      "position": 3,
+      "title": "2109562西和賀広報１月号.indd",
+      "url": "https://www.town.nishiwaga.lg.jp/material/files/group/1/nisiwaga2022_1_web.pdf#page=2",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 4,
+      "search": 2,
+      "position": 4,
+      "title": "業務内容と連絡先／西和賀町",
+      "url": "https://www.town.nishiwaga.lg.jp/soshikikarasagasu/somuka/1/1/2/1225.html",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 5,
+      "search": 3,
+      "position": 1,
+      "title": "正式に策定される前段階から、事業計画候補地と所在する遺跡を見据え、埋蔵文化財包蔵地を避けて事業を計画するよう開発部局との調整に入っている。",
+      "url": "https://www.bunka.go.jp/earthquake/pdf/bunkazaihogo_gyosei.pdf#page=108",
+      "old": false,
+      "domain": false,
+      "score": 10,
+      "reason": "復興調査体制・施工条件・収蔵"
+    },
+    {
+      "rank": 6,
+      "search": 3,
+      "position": 2,
+      "title": "平成16年度",
+      "url": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/076/919/02.siryo.pdf#page=4",
+      "old": false,
+      "domain": false,
+      "score": 6,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 7,
+      "search": 3,
+      "position": 3,
+      "title": "平成16年度",
+      "url": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/090/130/houkoku.pdf#page=4",
+      "old": false,
+      "domain": false,
+      "score": 1,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 8,
+      "search": 4,
+      "position": 1,
+      "title": "（随意契約について）",
+      "url": "https://www.town.nishiwaga.lg.jp/material/files/group/19/teikikannsa06.pdf#page=14",
+      "old": false,
+      "domain": true,
+      "score": 9,
+      "reason": "復興調査体制・施工条件・収蔵"
+    },
+    {
+      "rank": 9,
+      "search": 4,
+      "position": 2,
+      "title": "西和賀町総合計画",
+      "url": "https://www.town.nishiwaga.lg.jp/material/files/group/4/koukikeikaku_honbun.pdf#page=46",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "復興調査体制・施工条件・収蔵"
+    },
+    {
+      "rank": 10,
+      "search": 4,
+      "position": 3,
+      "title": "# 令和6年度 教育委員会事務局 機構図",
+      "url": "https://www.town.nishiwaga.lg.jp/material/files/group/14/R06nishiwaganokyouiku.pdf#page=6",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 11,
+      "search": 4,
+      "position": 4,
+      "title": "「西和賀地方の考古学」に参加し、地元のことでもあり、新",
+      "url": "https://www.town.nishiwaga.lg.jp/material/files/group/4/200712all.pdf#page=12",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 12,
+      "search": 4,
+      "position": 5,
+      "title": "計画策定の趣旨",
+      "url": "https://www.town.nishiwaga.lg.jp/material/files/group/14/20130705-142037.pdf#page=27",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "表示情報による選定外"
+    }
+  ],
+  "views": [
+    {
+      "rank": 5,
+      "time": "2026-12-30T01:53:05+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    },
+    {
+      "rank": 8,
+      "time": "2026-12-30T01:53:05+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    },
+    {
+      "rank": 9,
+      "time": "2026-12-30T01:53:05+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "count": 12,
+  "status": "ok",
+  "links": {
+    "root": {
+      "url": "https://www.town.nishiwaga.lg.jp/gyomutorenrakusaki/2260.html",
+      "time": "2026-12-30T01:53:01+09:00",
+      "method": "curl",
+      "status": "ok",
+      "http": 200,
+      "redirect": "https://www.town.nishiwaga.lg.jp/gyomutorenrakusaki/2260.html",
+      "sha256": "5de0c14847ee1d62d035060c30f3739919689eb95faccc483fbfe5651b9cdf23",
+      "content_type": "text/html",
+      "ocr_pages": [],
+      "curl_code": 0
+    },
+    "candidates": [
+      {
+        "url": "https://www.town.nishiwaga.lg.jp/soshikikarasagasu/kyoikuiinkai_shogaigakushuuka/index.html",
+        "label": "教育委員会生涯学習課",
+        "priority": 1,
+        "old": false,
+        "fetch": {
+          "url": "https://www.town.nishiwaga.lg.jp/soshikikarasagasu/kyoikuiinkai_shogaigakushuuka/index.html",
+          "time": "2026-12-30T01:53:06+09:00",
+          "method": "curl",
+          "status": "ok",
+          "http": 200,
+          "redirect": "https://www.town.nishiwaga.lg.jp/soshikikarasagasu/kyoikuiinkai_shogaigakushuuka/index.html",
+          "sha256": "e9be3e42766244409560f91dcbeca4eca02221424d985dc5bb5493e4010d8802",
+          "content_type": "text/html",
+          "ocr_pages": [],
+          "curl_code": 0,
+          "matches": 0
+        },
+        "reason": "関連語未検出"
+      }
+    ]
+  },
+  "decision": {
+    "note": "再探索12件（延べ）。復興調査体制・施工条件・収蔵。該否案内の原文は未採録。"
+  }
+}

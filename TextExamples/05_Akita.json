@@ -479,7 +479,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.fujisato.akita.jp/bunka/c135/bunkasonota/211",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },
@@ -602,7 +602,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.ikawa.akita.jp/soshiki/5.html",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },

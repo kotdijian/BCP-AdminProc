@@ -1,0 +1,225 @@
+{
+  "uid": "06341",
+  "query": [
+    "site:town.oishida.yamagata.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+    "site:town.oishida.yamagata.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+    "山形県 \"大石田町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+    "site:town.oishida.yamagata.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+  ],
+  "time": "2026-12-30T01:53:01+09:00",
+  "service": "web.run system2_search_query",
+  "searches": [
+    {
+      "query": "site:town.oishida.yamagata.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "time": "2026-12-30T01:53:01+09:00",
+      "count": 1,
+      "status": "ok"
+    },
+    {
+      "query": "site:town.oishida.yamagata.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "time": "2026-12-30T01:53:02+09:00",
+      "count": 1,
+      "status": "ok"
+    },
+    {
+      "query": "山形県 \"大石田町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "time": "2026-12-30T01:53:03+09:00",
+      "count": 3,
+      "status": "ok"
+    },
+    {
+      "query": "site:town.oishida.yamagata.jp (\"埋蔵文化財\" OR \"包蔵地\")",
+      "time": "2026-12-30T01:53:04+09:00",
+      "count": 5,
+      "status": "ok"
+    }
+  ],
+  "hits": [
+    {
+      "rank": 1,
+      "search": 1,
+      "position": 1,
+      "title": "新しく「ストレッチ＆リンパ教室」",
+      "url": "https://www.town.oishida.yamagata.jp/chousei/oshiraseban/2022.files/R4.9.10-2.pdf#page=2",
+      "old": false,
+      "domain": true,
+      "score": 9,
+      "reason": "催事・報告会等、一部本文未取得"
+    },
+    {
+      "rank": 2,
+      "search": 2,
+      "position": 1,
+      "title": "No.802-職員配置図",
+      "url": "https://www.town.oishida.yamagata.jp/chousei/kouhou/2023/kouhou802.files/R5syokuinhaichi.pdf#page=3",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 3,
+      "search": 3,
+      "position": 1,
+      "title": "年報2014-No6 - 東北芸術工科大学 文化財保存修復研究センター",
+      "url": "https://expydoc.com/doc/8423463/%E5%B9%B4%E5%A0%B12014-no6---%E6%9D%B1%E5%8C%97%E8%8A%B8%E8%A1%93%E5%B7%A5%E7%A7%91%E5%A4%A7%E5%AD%A6-%E6%96%87%E5%8C%96%E8%B2%A1%E4%BF%9D%E5%AD%98%E4%BF%AE%E5%BE%A9%E7%A0%94%E7%A9%B6%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 4,
+      "search": 3,
+      "position": 2,
+      "title": "居住リフォーム業界の企業売上ランキング | 業界別ランキング100",
+      "url": "https://houjin.goo.to/corporations/categories/s-residential-renovation-industry/rankings/sales-ranking/page8",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 5,
+      "search": 3,
+      "position": 3,
+      "title": "居住リフォーム業界の会社・企業一覧 | 建設・工事業界の会社・企業情報",
+      "url": "https://houjin.goo.to/corporations/categories/construction-construction/s-residential-renovation-industry/page8",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 6,
+      "search": 4,
+      "position": 1,
+      "title": "Page header wit",
+      "url": "https://www.town.oishida.yamagata.jp/chousei/kouhou/2018/koho201806.files/744.pdf#page=6",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "催事・報告会等、一部本文未取得"
+    },
+    {
+      "rank": 7,
+      "search": 4,
+      "position": 2,
+      "title": "おおいしだものがたり　第七十話　平安時代の箆（へら）状木製品について",
+      "url": "https://www.town.oishida.yamagata.jp/mobile/chousei/oishidastory/oishidastory61-70/200606-01.html",
+      "old": false,
+      "domain": true,
+      "score": 9,
+      "reason": "本文未取得"
+    },
+    {
+      "rank": 8,
+      "search": 4,
+      "position": 3,
+      "title": "○大石田町内全域を学区と",
+      "url": "https://www.town.oishida.yamagata.jp/life/kekkokosodatekyouiku/kyouiku/soukyokaigi.files/03_R4-2siryou1.pdf#page=8",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 9,
+      "search": 4,
+      "position": 4,
+      "title": "○町民の学習活動を支援し、その成果を発表する場及び活用する場を確保することによ",
+      "url": "https://www.town.oishida.yamagata.jp/life/kekkokosodatekyouiku/kyouiku/kyouikuhousinn.files/kyoikuhousinR7.pdf#page=10",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 10,
+      "search": 4,
+      "position": 5,
+      "title": "新しく「ストレッチ＆リンパ教室」",
+      "url": "https://www.town.oishida.yamagata.jp/chousei/oshiraseban/2022.files/R4.9.10-2.pdf#page=2",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "重複"
+    }
+  ],
+  "views": [
+    {
+      "rank": 1,
+      "time": "2026-12-30T01:53:05+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    },
+    {
+      "rank": 7,
+      "time": "2026-12-30T01:53:05+09:00",
+      "method": "web.open",
+      "status": "error",
+      "content_type": null,
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    },
+    {
+      "rank": 6,
+      "time": "2026-12-30T01:53:05+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "count": 10,
+  "status": "ok",
+  "links": {
+    "root": {
+      "url": "https://www.town.oishida.yamagata.jp/life/gakushuusports/sports/syougai2026030514211.html",
+      "time": "2026-12-30T01:53:01+09:00",
+      "method": "curl",
+      "status": "ok",
+      "http": 200,
+      "redirect": "https://www.town.oishida.yamagata.jp/life/gakushuusports/sports/syougai2026030514211.html",
+      "sha256": "1260773d12c9df6b8e9bcf4a0c8aea3ef1925164f37edd22d83689f026ca48c7",
+      "content_type": "text/html",
+      "ocr_pages": [],
+      "curl_code": 0
+    },
+    "candidates": [
+      {
+        "url": "https://www.town.oishida.yamagata.jp/life/gakushuusports/index.html",
+        "label": "生涯学習・スポーツ",
+        "priority": 1,
+        "old": false,
+        "fetch": {
+          "url": "https://www.town.oishida.yamagata.jp/life/gakushuusports/index.html",
+          "time": "2026-12-30T01:53:05+09:00",
+          "method": "curl",
+          "status": "ok",
+          "http": 200,
+          "redirect": "https://www.town.oishida.yamagata.jp/life/gakushuusports/index.html",
+          "sha256": "64a29e307cb2a7a47a1dd65c8202403c41766d6ff00c4a757159ea8693ac84ee",
+          "content_type": "text/html",
+          "ocr_pages": [],
+          "curl_code": 0,
+          "matches": 0
+        },
+        "reason": "関連語未検出"
+      }
+    ]
+  },
+  "decision": {
+    "note": "再探索10件（延べ）。催事・報告会等、一部本文未取得。該否案内の原文は未採録。"
+  }
+}
