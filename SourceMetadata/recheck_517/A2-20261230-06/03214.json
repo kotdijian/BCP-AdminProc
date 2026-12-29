@@ -1,0 +1,46 @@
+{
+  "uid": "03214",
+  "time": "2026-12-30T01:29:51+09:00",
+  "query": "site:www.city.hachimantai.lg.jp \"八幡平市\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "ok",
+  "count": 2,
+  "hits": [
+    {
+      "title": "令和４年八幡平市議会第４回定例会",
+      "rank": 1,
+      "url": "https://www.city.hachimantai.lg.jp/shigikai/kaigiroku/r04/r041206.html",
+      "reason": "既存資料と同一URL"
+    },
+    {
+      "title": "八幡平市議会　平成２２年９月（第３回）定例会〖　４号　〗〔９月９日（木）〕",
+      "rank": 2,
+      "url": "https://www.city.hachimantai.lg.jp/shigikai/kaigiroku/h22/h2209t3-4.html",
+      "reason": "検索表示から案内候補を特定できず"
+    }
+  ],
+  "views": [],
+  "decision": {
+    "rank": -1,
+    "title": "令和4年八幡平市議会第4回定例会 文化スポーツ課長答弁",
+    "quote": "埋蔵文化財の包蔵地につきましては、事業実施、その場所での実施等があるときには、当課のほうで確認というか、まず地図等の確認で相談がございます。その際にも、きちっと担当者のほうも現場のほうを一緒に確認したりということをしておりました。",
+    "note": "議会での当時の地図確認と現場確認の説明。"
+  },
+  "prior": {
+    "url": "https://www.city.hachimantai.lg.jp/shigikai/kaigiroku/r04/r041206.html",
+    "time": "2026-12-30T01:29:51+09:00",
+    "method": "curl + HTMLParser",
+    "ocr_pages": [],
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.city.hachimantai.lg.jp/shigikai/kaigiroku/r04/r041206.html",
+    "sha256": "f5e7f449d43ef2f2f0d56ed0306277facf604122e44a80de0fd65cd88c806b64",
+    "content_type": "text/html",
+    "curl_code": 0,
+    "pages": 1,
+    "matches": 8,
+    "match_pages": [
+      1
+    ]
+  }
+}

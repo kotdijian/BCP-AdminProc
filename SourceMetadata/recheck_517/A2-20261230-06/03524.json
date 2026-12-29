@@ -1,0 +1,73 @@
+{
+  "uid": "03524",
+  "time": "2026-12-30T01:29:51+09:00",
+  "query": "site:www.town.ichinohe.iwate.jp \"一戸町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "ok",
+  "count": 3,
+  "hits": [
+    {
+      "title": "第３編　基本計画",
+      "rank": 1,
+      "url": "https://www.town.ichinohe.iwate.jp/material/files/group/15/kyouikukihonnkeikaku10.pdf#page=23",
+      "reason": "本文確認範囲で採録見送り。試掘等の件数・事業実績"
+    },
+    {
+      "title": "| 事業名 | 事業内容 | 事業費（千円） |",
+      "rank": 2,
+      "url": "https://www.town.ichinohe.iwate.jp/material/files/group/36/R04_hyoukahoukokusho.pdf#page=53",
+      "reason": "本文確認範囲で採録見送り。試掘等の件数・事業実績"
+    },
+    {
+      "title": "<table id=\"e1\">",
+      "rank": 3,
+      "url": "https://www.town.ichinohe.iwate.jp/material/files/group/36/R04_hyoukahoukokusho.pdf#page=54",
+      "reason": "候補上限外"
+    }
+  ],
+  "views": [
+    {
+      "rank": 1,
+      "time": "2026-12-30T01:29:52+09:00",
+      "method": "web.open 検索結果参照",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    },
+    {
+      "rank": 2,
+      "time": "2026-12-30T01:29:52+09:00",
+      "method": "web.open 検索結果参照",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "prior": {
+    "url": "https://www.town.ichinohe.iwate.jp/material/files/group/2/R4kessan_shuyou.pdf#page=88",
+    "time": "2026-12-30T01:29:51+09:00",
+    "method": "curl + pdftotext -layout",
+    "ocr_pages": [],
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.town.ichinohe.iwate.jp/material/files/group/2/R4kessan_shuyou.pdf#page=88",
+    "sha256": "4c2ddc0a64a9576b4cbcb41eed359095647c704901a0f78d15ab24e8ecf41435",
+    "content_type": "application/pdf",
+    "curl_code": 0,
+    "pages": 118,
+    "matches": 3,
+    "match_pages": [
+      88,
+      115
+    ]
+  },
+  "decision": {
+    "note": "元資料の該当箇所・前後を抽出。代替検索3件。試掘等の件数・事業実績"
+  }
+}

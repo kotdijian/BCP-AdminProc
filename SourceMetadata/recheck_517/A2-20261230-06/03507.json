@@ -1,0 +1,30 @@
+{
+  "uid": "03507",
+  "time": "2026-12-30T01:29:51+09:00",
+  "query": "site:cms.town.hirono.iwate.jp \"洋野町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "zero",
+  "count": 0,
+  "hits": [],
+  "views": [],
+  "prior": {
+    "url": "https://cms.town.hirono.iwate.jp/doc/2022051900076/",
+    "time": "2026-12-30T01:29:51+09:00",
+    "method": "curl + HTMLParser",
+    "ocr_pages": [],
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://cms.town.hirono.iwate.jp/doc/2022051900076/",
+    "sha256": "31b93dd68a78512539f286c0494a10205a81f0250e933d69d00a6ec39fc24aeb",
+    "content_type": "text/html",
+    "curl_code": 0,
+    "pages": 1,
+    "matches": 1,
+    "match_pages": [
+      1
+    ]
+  },
+  "decision": {
+    "note": "元資料の該当箇所・前後を抽出。代替検索0件。講演資料"
+  }
+}

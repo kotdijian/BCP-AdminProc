@@ -1,0 +1,30 @@
+{
+  "batch_id": "A2-20261230-06",
+  "base": "3603db0b1c1b873735fe248fa6e443980701fc32",
+  "group": "A2",
+  "scope": "前回候補URLを再取得し埋蔵文化財・包蔵地の前後や表を確認。公式ドメインで代替資料を各1式上位5件、関連性上位2資料まで本文確認。同一資料は再取得の補完に使用。検索断片のみの採録不可。取得不能・未確定は留保。",
+  "references": {
+    "02384": "https://www.town.tsuruta.lg.jp/info/document/R4umezawasyoboshuyoryo2-1.pdf#page=6",
+    "02425": "https://www.kazamaura.jp/5-%E3%80%90%E4%BB%95%E6%A7%98%E6%9B%B8%EF%BC%88%E5%A4%96%E6%A7%8B%E5%B7%A5%E4%BA%8B%EF%BC%89%E3%80%91%E4%B8%8B%E9%A2%A8%E5%91%82%E6%B8%A9%E6%B3%89%E6%96%BD%E8%A8%AD%E7%AD%89%E5%BB%BA%E8%A8%AD/#page=2",
+    "02443": "https://www.town.takko.lg.jp/_resources/content/10879/20251204-192647.pdf#page=60",
+    "02446": "https://www.town.hashikami.lg.jp/index.cfm/9%2C23134%2Cc%2Chtml/23134/20250325-083919.pdf#page=18",
+    "03214": "https://www.city.hachimantai.lg.jp/shigikai/kaigiroku/r04/r041206.html",
+    "03303": "https://town.iwate.iwate.jp/town/wp-content/uploads/2023/03/eeec352f73def55a6af90b561b77c6e5-2.pdf#page=72",
+    "03483": "https://www.town.iwaizumi.lg.jp/docs/2024012300024/file_contents/03siryo1_youkyuusuijyun.pdf#page=5",
+    "03485": "https://www.vill.fudai.iwate.jp/fs/7/2/9/5/_/_____________.pdf#page=55",
+    "03507": "https://cms.town.hirono.iwate.jp/doc/2022051900076/",
+    "03524": "https://www.town.ichinohe.iwate.jp/material/files/group/2/R4kessan_shuyou.pdf#page=88"
+  },
+  "queries": {
+    "02384": "site:www.town.tsuruta.lg.jp \"鶴田町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "02425": "site:www.kazamaura.jp \"風間浦村\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "02443": "site:www.town.takko.lg.jp \"田子町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "02446": "site:www.town.hashikami.lg.jp \"階上町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "03214": "site:www.city.hachimantai.lg.jp \"八幡平市\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "03303": "site:town.iwate.iwate.jp \"岩手町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "03483": "site:www.town.iwaizumi.lg.jp \"岩泉町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "03485": "site:www.vill.fudai.iwate.jp \"普代村\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "03507": "site:cms.town.hirono.iwate.jp \"洋野町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "03524": "site:www.town.ichinohe.iwate.jp \"一戸町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)"
+  }
+}

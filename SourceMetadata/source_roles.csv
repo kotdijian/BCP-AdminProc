@@ -1297,6 +1297,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 03214,03214-S0002,prefecture_reference,,,,additional_39,232,0,,unknown,
 03214,03214-S0003,prefecture_reference_2,,,,additional_39,232,0,,unknown,
 03214,03214-S0004,article93_evidence,,未確認,2026-12-29,reclassified_municipality,232,0,,unknown,
+03214,03214-S0005,additional_check,令和4年八幡平市議会第4回定例会 文化スポーツ課長答弁,再検索・原文収録（対象限定）,2026-12-30,,,1,A2-20261230-06 議会での当時の地図確認と現場確認の説明。,automatic,2026-12-30
 03215,03215-S0001,primary,埋蔵文化財に関するお問い合わせは教育委員会事務局歴史遺産課へ／奥州市公式ホームページ,本文抽出・暫定,2026-12-28,additional_39,233,0,,unknown,
 03215,03215-S0001,collected_in_reclassification,,本文抽出・暫定,,reclassified_municipality,233,0,,unknown,
 03215,03215-S0002,related,,,,additional_39,233,0,,unknown,
@@ -1328,6 +1329,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 03303,03303-S0002,prefecture_reference,,,,additional_39,237,0,,unknown,
 03303,03303-S0003,prefecture_reference_2,,,,additional_39,237,0,,unknown,
 03303,03303-S0004,article93_evidence,,未確認,2026-12-29,reclassified_municipality,237,0,,unknown,
+03303,03303-S0005,additional_check,岩手町給水装置工事施行要領,再検索・原文収録（対象限定）,2026-12-30,,,1,A2-20261230-06 PDF72頁。給水装置工事の申込者の役割に限定。,automatic,2026-12-30
 03321,03321-S0001,primary,紫波町内における埋蔵文化財の取り扱いについて｜文化財｜生涯学習課｜組織から探す｜紫波町役場,本文抽出・暫定,2026-12-28,additional_39,238,0,,unknown,
 03321,03321-S0001,collected_in_reclassification,,本文抽出・暫定,,reclassified_municipality,238,0,,unknown,
 03321,03321-S0002,related,,,,additional_39,238,0,,unknown,

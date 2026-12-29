@@ -1,0 +1,40 @@
+{
+  "uid": "03303",
+  "time": "2026-12-30T01:29:51+09:00",
+  "query": "site:town.iwate.iwate.jp \"岩手町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "ok",
+  "count": 1,
+  "hits": [
+    {
+      "title": "岩手町議会会議録　平成16年第１回定例会",
+      "rank": 1,
+      "url": "https://town.iwate.iwate.jp/gikai/kaigiroku/H16/H16T1-text.htm",
+      "reason": "検索表示から案内候補を特定できず"
+    }
+  ],
+  "views": [],
+  "decision": {
+    "rank": -1,
+    "title": "岩手町給水装置工事施行要領",
+    "quote": "４　急傾斜地、埋蔵文化財等に係る許可又は届出等を必要とする事項については、申込者が取得又は届出等を行うこと。",
+    "note": "PDF72頁。給水装置工事の申込者の役割に限定。"
+  },
+  "prior": {
+    "url": "https://town.iwate.iwate.jp/town/wp-content/uploads/2023/03/eeec352f73def55a6af90b561b77c6e5-2.pdf#page=72",
+    "time": "2026-12-30T01:29:51+09:00",
+    "method": "curl + pdftotext -layout",
+    "ocr_pages": [],
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://town.iwate.iwate.jp/town/wp-content/uploads/2023/03/eeec352f73def55a6af90b561b77c6e5-2.pdf#page=72",
+    "sha256": "eb97bf614db4e8039737563773290e9f0c1038910c3d5da46e028e9964a024f0",
+    "content_type": "application/pdf",
+    "curl_code": 0,
+    "pages": 125,
+    "matches": 1,
+    "match_pages": [
+      72
+    ]
+  }
+}

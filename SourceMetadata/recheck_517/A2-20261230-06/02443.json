@@ -1,0 +1,30 @@
+{
+  "uid": "02443",
+  "time": "2026-12-30T01:29:51+09:00",
+  "query": "site:www.town.takko.lg.jp \"田子町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "zero",
+  "count": 0,
+  "hits": [],
+  "views": [],
+  "prior": {
+    "url": "https://www.town.takko.lg.jp/_resources/content/10879/20251204-192647.pdf#page=60",
+    "time": "2026-12-30T01:29:51+09:00",
+    "method": "curl + pdftotext -layout",
+    "ocr_pages": [],
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.town.takko.lg.jp/_resources/content/10879/20251204-192647.pdf#page=60",
+    "sha256": "a6dfe6f321ddf6116e21f74f75cf03ffd7ca57a165f074dee3c58cdbbd57c49a",
+    "content_type": "application/pdf",
+    "curl_code": 0,
+    "pages": 69,
+    "matches": 4,
+    "match_pages": [
+      60
+    ]
+  },
+  "decision": {
+    "note": "元資料の該当箇所・前後を抽出。代替検索0件。巡視業務"
+  }
+}

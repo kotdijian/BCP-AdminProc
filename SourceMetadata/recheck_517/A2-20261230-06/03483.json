@@ -1,0 +1,30 @@
+{
+  "uid": "03483",
+  "time": "2026-12-30T01:29:51+09:00",
+  "query": "site:www.town.iwaizumi.lg.jp \"岩泉町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "zero",
+  "count": 0,
+  "hits": [],
+  "views": [],
+  "prior": {
+    "url": "https://www.town.iwaizumi.lg.jp/docs/2024012300024/file_contents/03siryo1_youkyuusuijyun.pdf#page=5",
+    "time": "2026-12-30T01:29:51+09:00",
+    "method": "curl + pdftotext -layout",
+    "ocr_pages": [],
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.town.iwaizumi.lg.jp/docs/2024012300024/file_contents/03siryo1_youkyuusuijyun.pdf#page=5",
+    "sha256": "98011552396c320677c8c6c1227e33e7f79b16f68c9139c65738452e27aa799d",
+    "content_type": "application/pdf",
+    "curl_code": 0,
+    "pages": 16,
+    "matches": 1,
+    "match_pages": [
+      5
+    ]
+  },
+  "decision": {
+    "note": "元資料の該当箇所・前後を抽出。代替検索0件。事業地の個別判定"
+  }
+}

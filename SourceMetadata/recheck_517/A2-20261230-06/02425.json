@@ -1,0 +1,30 @@
+{
+  "uid": "02425",
+  "time": "2026-12-30T01:29:51+09:00",
+  "query": "site:www.kazamaura.jp \"風間浦村\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "zero",
+  "count": 0,
+  "hits": [],
+  "views": [],
+  "prior": {
+    "url": "https://www.kazamaura.jp/5-%E3%80%90%E4%BB%95%E6%A7%98%E6%9B%B8%EF%BC%88%E5%A4%96%E6%A7%8B%E5%B7%A5%E4%BA%8B%EF%BC%89%E3%80%91%E4%B8%8B%E9%A2%A8%E5%91%82%E6%B8%A9%E6%B3%89%E6%96%BD%E8%A8%AD%E7%AD%89%E5%BB%BA%E8%A8%AD/#page=2",
+    "time": "2026-12-30T01:29:51+09:00",
+    "method": "curl + pdftotext -layout",
+    "ocr_pages": [],
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.kazamaura.jp/cms/wp-content/uploads/2019/05/7dcfadbeca66cad57abc6484211e288f.pdf",
+    "sha256": "7608806b5016d5462b07cff08259c8815730e149b68a43e43a3441bde9009857",
+    "content_type": "application/pdf",
+    "curl_code": 0,
+    "pages": 14,
+    "matches": 1,
+    "match_pages": [
+      2
+    ]
+  },
+  "decision": {
+    "note": "元資料の該当箇所・前後を抽出。代替検索0件。工事条件表"
+  }
+}

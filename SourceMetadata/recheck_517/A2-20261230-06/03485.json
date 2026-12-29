@@ -1,0 +1,30 @@
+{
+  "uid": "03485",
+  "time": "2026-12-30T01:29:51+09:00",
+  "query": "site:www.vill.fudai.iwate.jp \"普代村\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "zero",
+  "count": 0,
+  "hits": [],
+  "views": [],
+  "prior": {
+    "url": "https://www.vill.fudai.iwate.jp/fs/7/2/9/5/_/_____________.pdf#page=55",
+    "time": "2026-12-30T01:29:51+09:00",
+    "method": "curl + pdftotext -layout",
+    "ocr_pages": [],
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.vill.fudai.iwate.jp/fs/7/2/9/5/_/_____________.pdf#page=55",
+    "sha256": "c3c9a613938341dfce3460b39f5496f8253ac0dae957a8a469c2bee6cba651f4",
+    "content_type": "application/pdf",
+    "curl_code": 0,
+    "pages": 275,
+    "matches": 1,
+    "match_pages": [
+      55
+    ]
+  },
+  "decision": {
+    "note": "元資料の該当箇所・前後を抽出。代替検索0件。施設整備"
+  }
+}

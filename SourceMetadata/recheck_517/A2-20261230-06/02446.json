@@ -1,0 +1,74 @@
+{
+  "uid": "02446",
+  "time": "2026-12-30T01:29:51+09:00",
+  "query": "site:www.town.hashikami.lg.jp \"階上町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "ok",
+  "count": 5,
+  "hits": [
+    {
+      "title": "令和３年度　事業点検・評価シート",
+      "rank": 1,
+      "url": "https://www.town.hashikami.lg.jp/index.cfm/9%2C3679%2Cc%2Chtml/3679/20211112-085233.pdf#page=41",
+      "reason": "検索表示から案内候補を特定できず"
+    },
+    {
+      "title": "# 令和7年度（令和6年度実施分）事業点検・評価シート",
+      "rank": 2,
+      "url": "https://www.town.hashikami.lg.jp/index.cfm/9%2C3679%2Cc%2Chtml/3679/20251127-091816.pdf#page=40",
+      "reason": "検索表示から案内候補を特定できず"
+    },
+    {
+      "title": "令和6年度　事業点検・評価シート",
+      "rank": 3,
+      "url": "https://www.town.hashikami.lg.jp/index.cfm/9.6515%2C3679%2Cc%2Chtml/3679/20241128-182223.pdf#page=35",
+      "reason": "本文確認範囲で採録見送り。記録保存方針・調査事業"
+    },
+    {
+      "title": "# 令和4年度　事業点検・評価シート",
+      "rank": 4,
+      "url": "https://www.town.hashikami.lg.jp/index.cfm/9%2C3679%2Cc%2Chtml/3679/20221125-102032.pdf#page=38",
+      "reason": "検索表示から案内候補を特定できず"
+    },
+    {
+      "title": "令和5年度　事業点検・評価シート",
+      "rank": 5,
+      "url": "https://www.town.hashikami.lg.jp/index.cfm/9%2C3679%2Cc%2Chtml/3679/20231128-182543.pdf#page=35",
+      "reason": "検索表示から案内候補を特定できず"
+    }
+  ],
+  "views": [
+    {
+      "rank": 3,
+      "time": "2026-12-30T01:29:52+09:00",
+      "method": "web.open 検索結果参照",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "prior": {
+    "url": "https://www.town.hashikami.lg.jp/index.cfm/9%2C23134%2Cc%2Chtml/23134/20250325-083919.pdf#page=18",
+    "time": "2026-12-30T01:29:51+09:00",
+    "method": "curl + pdftotext -layout",
+    "ocr_pages": [],
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.town.hashikami.lg.jp/index.cfm/9%2C23134%2Cc%2Chtml/23134/20250325-083919.pdf#page=18",
+    "sha256": "38f49bf1badd31bfd2ecbf1bfb71847b6982b17ab1258d50984de331faef2980",
+    "content_type": "application/pdf",
+    "curl_code": 0,
+    "pages": 22,
+    "matches": 4,
+    "match_pages": [
+      16,
+      18
+    ]
+  },
+  "decision": {
+    "note": "元資料の該当箇所・前後を抽出。代替検索5件。記録保存方針・調査事業"
+  }
+}

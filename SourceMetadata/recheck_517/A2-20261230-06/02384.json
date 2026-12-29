@@ -1,0 +1,66 @@
+{
+  "uid": "02384",
+  "time": "2026-12-30T01:29:51+09:00",
+  "query": "site:www.town.tsuruta.lg.jp \"鶴田町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "ok",
+  "count": 2,
+  "hits": [
+    {
+      "title": "①富士見小プロポーザル（R6再募集）",
+      "rank": 1,
+      "url": "https://www.town.tsuruta.lg.jp/info/document/fujimi_bosyuyoryo.pdf#page=5",
+      "reason": "本文確認範囲で採録見送り。特定用地の判定"
+    },
+    {
+      "title": "旧富士見小学校施設利活用事業",
+      "rank": 2,
+      "url": "https://www.town.tsuruta.lg.jp/info/document/kyufujimishoproposalyouryou2.pdf#page=5",
+      "reason": "本文確認範囲で採録見送り。特定用地の判定"
+    }
+  ],
+  "views": [
+    {
+      "rank": 1,
+      "time": "2026-12-30T01:29:52+09:00",
+      "method": "web.open 検索結果参照",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    },
+    {
+      "rank": 2,
+      "time": "2026-12-30T01:29:52+09:00",
+      "method": "web.open 検索結果参照",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "prior": {
+    "url": "https://www.town.tsuruta.lg.jp/info/document/R4umezawasyoboshuyoryo2-1.pdf#page=6",
+    "time": "2026-12-30T01:29:51+09:00",
+    "method": "curl + pdftotext -layout",
+    "ocr_pages": [],
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.town.tsuruta.lg.jp/info/document/R4umezawasyoboshuyoryo2-1.pdf#page=6",
+    "sha256": "e16430303c6277810397f44b79473851e2ba50cf0719ce3d5014116f5fc4f18b",
+    "content_type": "application/pdf",
+    "curl_code": 0,
+    "pages": 13,
+    "matches": 2,
+    "match_pages": [
+      6
+    ]
+  },
+  "decision": {
+    "note": "元資料の該当箇所・前後を抽出。代替検索2件。特定用地の判定"
+  }
+}
