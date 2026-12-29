@@ -1,0 +1,230 @@
+{
+  "uid": "40609",
+  "municipality": "赤村",
+  "group": "M4",
+  "title": "赤村 農業委員会 各種手続",
+  "url": "https://www.akamura.net/government/committee.html",
+  "note": "教育委員会・産業建設課のお知らせ、各種申請から農地法4条・5条の必要書類PDFを確認。遺跡照会方法は未特定。",
+  "next_step": "農地転用以外の開発相談資料と教育委員会の配布様式から該否照会先を探す。",
+  "steps": [
+    {
+      "id": "a",
+      "query": "福岡県 赤村 教育委員会 文化財 社会教育 担当 公式サイト",
+      "count": 5,
+      "results": [
+        {
+          "rank": 1,
+          "title": "福岡県教育委員会 - 福岡県庁ホームページ",
+          "url": "https://www.pref.fukuoka.lg.jp/soshiki/2100000-2.html"
+        },
+        {
+          "rank": 2,
+          "title": "福岡県教育委員会事務局（本庁）の主な業務等 - 福岡県教育委員会 - 福岡県庁ホームページ",
+          "url": "https://www.pref.fukuoka.lg.jp/site/kyouiku/kyouiku-honchousoshiki.html"
+        },
+        {
+          "rank": 3,
+          "title": "福岡県教育委員会の委員・会議・開催予定のご案内 - 福岡県庁ホームページ",
+          "url": "https://www.pref.fukuoka.lg.jp/site/kyouiku/kenkyouigaiyou.html"
+        },
+        {
+          "rank": 4,
+          "title": "【40福岡県】問い合わせ先",
+          "url": "https://www.mext.go.jp/content/20260708-mxt_shuugaku-000018840_40.pdf#page=1"
+        },
+        {
+          "rank": 5,
+          "title": "文化財保護課 - 福岡県庁ホームページ",
+          "url": "https://www.pref.fukuoka.lg.jp/soshiki/2114107/"
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "query": "site:aka1126.net 教育委員会 社会教育 文化財 申請書",
+      "count": 0,
+      "results": []
+    },
+    {
+      "id": "c",
+      "query": "site:aka1126.net \"埋蔵文化財\" 包蔵地 工事 届出 開発",
+      "count": 0,
+      "results": []
+    },
+    {
+      "id": "e",
+      "query": "site:aka1126.net 開発行為 事前協議 申請書 土地利用 手引き",
+      "count": 0,
+      "results": []
+    },
+    {
+      "id": "d",
+      "source": "https://www.aka1126.net/",
+      "url": "https://www.aka1126.net/",
+      "title": null,
+      "format": null,
+      "redirect": null,
+      "result": "取得不能"
+    },
+    {
+      "id": "f",
+      "query": "福岡県 赤村役場 公式ホームページ URL 教育委員会 村役場",
+      "count": 5,
+      "results": [
+        {
+          "rank": 1,
+          "title": "赤村公式ホームページ",
+          "url": "https://www.akamura.net/"
+        },
+        {
+          "rank": 2,
+          "title": "赤村公式ホームページ",
+          "url": "https://www.akamura.net//"
+        },
+        {
+          "rank": 3,
+          "title": "【40福岡県】問い合わせ先",
+          "url": "https://www.mext.go.jp/content/20260708-mxt_shuugaku-000018840_40.pdf#page=1"
+        },
+        {
+          "rank": 4,
+          "title": "リンク集 | 赤村役場",
+          "url": "https://www.akamura.net/government/link.html"
+        },
+        {
+          "rank": 5,
+          "title": "暮らしの便利帳 行政情報 | 赤村役場",
+          "url": "https://www.akamura.net/government/"
+        }
+      ]
+    },
+    {
+      "id": "g",
+      "source": "https://www.akamura.net/",
+      "url": "https://www.akamura.net/",
+      "title": "赤村公式ホームページ",
+      "format": "text/html",
+      "redirect": null,
+      "result": "表示"
+    },
+    {
+      "id": "h",
+      "query": "site:akamura.net 教育委員会 \"文化財\" 申請書 開発 埋蔵",
+      "count": 3,
+      "results": [
+        {
+          "rank": 1,
+          "title": "01",
+          "url": "https://www.akamura.net/img/government/202105.pdf#page=11"
+        },
+        {
+          "rank": 2,
+          "title": "赤村文書規則",
+          "url": "https://www.akamura.net/reiki/reiki_honbun/q089RG00000342.html"
+        },
+        {
+          "rank": 3,
+          "title": "アクセスマップ｜赤村の観光",
+          "url": "https://www.akamura.net/sightseeing/access.html"
+        }
+      ]
+    },
+    {
+      "id": "i",
+      "source": "https://www.akamura.net/government/",
+      "url": "https://www.akamura.net/government/",
+      "title": "暮らしの便利帳 行政情報 | 赤村役場",
+      "format": "text/html",
+      "redirect": null,
+      "result": "表示"
+    },
+    {
+      "id": "j",
+      "source": "https://www.akamura.net/government/",
+      "link_id": 17,
+      "url": "https://www.akamura.net/government/resident.html",
+      "title": "住民の皆さんへ | 赤村役場",
+      "format": "text/html",
+      "redirect": null,
+      "result": "表示"
+    },
+    {
+      "id": "k",
+      "source": "https://www.akamura.net/government/",
+      "link_id": 28,
+      "url": "https://www.akamura.net/government/news_kyouiku/",
+      "title": "教育委員会のお知らせ | 赤村役場",
+      "format": "text/html",
+      "redirect": null,
+      "result": "表示"
+    },
+    {
+      "id": "l",
+      "source": "https://www.akamura.net/",
+      "link_id": 2,
+      "url": "https://www.akamura.net/government/news_864/",
+      "title": "前ガ原分譲地残り４区画！！ | 赤村役場",
+      "format": "text/html",
+      "redirect": null,
+      "result": "表示"
+    },
+    {
+      "id": "m",
+      "query": "site:akamura.net \"埋蔵文化財\" 遺跡 建設 申請",
+      "count": 0,
+      "results": []
+    },
+    {
+      "id": "n",
+      "source": "https://www.akamura.net/government/news_864/",
+      "link_id": 24,
+      "url": "https://www.akamura.net/government/news_sangyou/",
+      "title": "産業建設課のお知らせ | 赤村役場",
+      "format": "text/html",
+      "redirect": null,
+      "result": "表示"
+    },
+    {
+      "id": "o",
+      "source": "https://www.akamura.net/government/resident.html",
+      "link_id": 85,
+      "url": "https://www.akamura.net/government/committee.html",
+      "title": "農業委員会 | 赤村役場",
+      "format": "text/html",
+      "redirect": null,
+      "result": "表示"
+    },
+    {
+      "id": "p",
+      "source": "https://www.akamura.net/government/committee.html",
+      "link_id": 28,
+      "url": "https://www.akamura.net/pdf/6.4jyouhituyou.pdf",
+      "title": "<4D6963726F736F667420576F7264202D208745945F926E964091E682538FF0905C90BF82C9954B977682",
+      "format": "application/pdf",
+      "redirect": null,
+      "result": "表示"
+    },
+    {
+      "id": "q",
+      "source": "https://www.akamura.net/government/committee.html",
+      "link_id": 31,
+      "url": "https://www.akamura.net/pdf/8.5jyouhituyou.pdf",
+      "title": "<4D6963726F736F667420576F7264202D208747945F926E964091E682548FF0905C90BF82C9954B977682",
+      "format": "application/pdf",
+      "redirect": null,
+      "result": "表示"
+    }
+  ],
+  "batch_id": "M4-20261230-03",
+  "checked_on": "2026-12-30",
+  "previous": {
+    "group": "M4",
+    "batch_id": "",
+    "assignee": "user",
+    "updated_on": "",
+    "status": "pending",
+    "outcome": "",
+    "evidence": "",
+    "next_step": ""
+  }
+}

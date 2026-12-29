@@ -1,0 +1,229 @@
+{
+  "uid": "30422",
+  "municipality": "太地町",
+  "group": "M3",
+  "title": "太地町 役場案内",
+  "url": "https://www.town.taiji.lg.jp/tyousei/taiji-town/yakuba.html",
+  "note": "町の組織案内は検索結果に教育委員会社会教育係の記載。別ドメインも本文取得不能。県の窓口一覧は教育委員会。",
+  "next_step": "役場案内から社会教育係の文化財手続と農地転用時の事前協議資料に進めるか確認。",
+  "steps": [
+    {
+      "id": "a",
+      "query": "和歌山県 太地町 教育委員会 文化財 社会教育 担当 公式サイト",
+      "count": 5,
+      "results": [
+        {
+          "rank": 1,
+          "title": "各市町村文化財主管課一覧表 | 和歌山県",
+          "url": "https://www.pref.wakayama.lg.jp/faq/sk_list/bunkazai.html"
+        },
+        {
+          "rank": 2,
+          "title": "都道府県教育委員会の部（2）",
+          "url": "https://www.mext.go.jp/content/20261105-mxt_syoto01-000034638_05.pdf#page=54"
+        },
+        {
+          "rank": 3,
+          "title": "和歌山県内市町村文化財担当部署 一覧",
+          "url": "https://www.pref.wakayama.lg.jp/prefg/500700/d00203835_d/fil/shityouson-tantou.pdf#page=1"
+        },
+        {
+          "rank": 4,
+          "title": "太地町教育委員会",
+          "url": "https://reserva.be/kouminkan30/about"
+        },
+        {
+          "rank": 5,
+          "title": "太地町 公式サイト",
+          "url": "https://town.taiji.wakayama.jp/tyousei/taiji-town/yakuba.html"
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "query": "site:town.taiji.lg.jp 教育委員会 社会教育 文化財 申請書",
+      "count": 5,
+      "results": [
+        {
+          "rank": 1,
+          "title": "太地町 公式サイト",
+          "url": "https://www.town.taiji.lg.jp/tyousei/taiji-town/yakuba.html"
+        },
+        {
+          "rank": 2,
+          "title": "太地町 公式サイト",
+          "url": "https://www.town.taiji.lg.jp/lifestage/nyugaku/index.html"
+        },
+        {
+          "rank": 3,
+          "title": "太地町 公式サイト",
+          "url": "https://town.taiji.lg.jp/lifestage/nyugaku/nyuugaku002.html"
+        },
+        {
+          "rank": 4,
+          "title": "太地町 公式サイト",
+          "url": "https://town.taiji.lg.jp/lifestage/nyugaku/"
+        },
+        {
+          "rank": 5,
+          "title": "太地町 公式サイト",
+          "url": "https://town.taiji.lg.jp/lifestage/syussei005.html"
+        }
+      ]
+    },
+    {
+      "id": "c",
+      "query": "site:town.taiji.lg.jp \"埋蔵文化財\" 包蔵地 工事 届出 開発",
+      "count": 0,
+      "results": []
+    },
+    {
+      "id": "e",
+      "query": "site:town.taiji.lg.jp 開発行為 事前協議 申請書 土地利用 手引き",
+      "count": 5,
+      "results": [
+        {
+          "rank": 1,
+          "title": "太地町 公式サイト",
+          "url": "https://www.town.taiji.lg.jp/tyousei/taiji-town/yakuba.html"
+        },
+        {
+          "rank": 2,
+          "title": "旧グリーンピア施設使用申請書",
+          "url": "https://town.taiji.lg.jp/tyousei/shisetsu/files/sinseikinixyuurei.pdf#page=1"
+        },
+        {
+          "rank": 3,
+          "title": "<4D6963726F736F667420576F7264202D2091BE926E92AC97DF98618255944E91E6825089F192E897E189",
+          "url": "https://town.taiji.lg.jp/gikai/files/1nitimeR060312.pdf#page=8"
+        },
+        {
+          "rank": 4,
+          "title": "旧グリーンピア施設利用許可（変更）申請書",
+          "url": "https://town.taiji.lg.jp/tyousei/shisetsu/files/sinseisixyo.pdf#page=1"
+        },
+        {
+          "rank": 5,
+          "title": "太地町 公式サイト",
+          "url": "https://www.town.taiji.lg.jp/sangyo/"
+        }
+      ]
+    },
+    {
+      "id": "d",
+      "source": "https://www.town.taiji.lg.jp/tyousei/taiji-town/yakuba.html",
+      "url": "https://www.town.taiji.lg.jp/tyousei/taiji-town/yakuba.html",
+      "title": null,
+      "format": null,
+      "redirect": null,
+      "result": "取得不能"
+    },
+    {
+      "id": "f",
+      "source": "https://town.taiji.wakayama.jp/tyousei/taiji-town/yakuba.html",
+      "url": "https://town.taiji.wakayama.jp/tyousei/taiji-town/yakuba.html",
+      "title": null,
+      "format": null,
+      "redirect": null,
+      "result": "取得不能"
+    },
+    {
+      "id": "g",
+      "source": "https://www.town.taiji.lg.jp/tyousei/taiji-town/yakuba.html",
+      "url": "https://www.town.taiji.lg.jp/tyousei/taiji-town/yakuba.html",
+      "title": null,
+      "format": null,
+      "redirect": null,
+      "result": "取得不能"
+    },
+    {
+      "id": "h",
+      "query": "site:town.taiji.wakayama.jp 教育委員会 文化財 申請書",
+      "count": 5,
+      "results": [
+        {
+          "rank": 1,
+          "title": "太地町 公式サイト",
+          "url": "https://town.taiji.wakayama.jp/lifestage/nyugaku/nyuugaku002.html"
+        },
+        {
+          "rank": 2,
+          "title": "太地町 公式サイト",
+          "url": "https://www.town.taiji.wakayama.jp/tyousei/taiji-town/yakuba.html"
+        },
+        {
+          "rank": 3,
+          "title": "太地町 公式サイト",
+          "url": "https://www.town.taiji.wakayama.jp/lifestage/nyugaku/"
+        },
+        {
+          "rank": 4,
+          "title": "太地町 公式サイト",
+          "url": "https://www.town.taiji.wakayama.jp/lifestage/nyugaku/nyuugaku901.html"
+        },
+        {
+          "rank": 5,
+          "title": "太地町 公式サイト",
+          "url": "https://town.taiji.wakayama.jp/lifestage/nyugaku/"
+        }
+      ]
+    },
+    {
+      "id": "i",
+      "source": "https://www.pref.wakayama.lg.jp/prefg/500700/d00203835_d/fil/shityouson-tantou.pdf#page=1",
+      "url": "https://www.pref.wakayama.lg.jp/prefg/500700/d00203835_d/fil/shityouson-tantou.pdf#page=1",
+      "title": "和歌山県内市町村文化財担当部署 一覧",
+      "format": "application/pdf",
+      "redirect": null,
+      "result": "表示"
+    },
+    {
+      "id": "j",
+      "source": "https://town.taiji.wakayama.jp/lifestage/nyugaku/nyuugaku002.html",
+      "url": "https://town.taiji.wakayama.jp/lifestage/nyugaku/nyuugaku002.html",
+      "title": null,
+      "format": null,
+      "redirect": null,
+      "result": "取得不能"
+    },
+    {
+      "id": "k",
+      "source": "https://www.town.taiji.lg.jp/tyousei/taiji-town/yakuba.html",
+      "url": "https://www.town.taiji.lg.jp/tyousei/taiji-town/yakuba.html",
+      "title": null,
+      "format": null,
+      "redirect": null,
+      "result": "取得不能"
+    },
+    {
+      "id": "l",
+      "source": "https://town.taiji.lg.jp/gikai/files/1nitimeR060312.pdf#page=8",
+      "url": "https://town.taiji.lg.jp/gikai/files/1nitimeR060312.pdf#page=8",
+      "title": "<4D6963726F736F667420576F7264202D2091BE926E92AC97DF98618255944E91E6825089F192E897E189",
+      "format": "application/pdf",
+      "redirect": null,
+      "result": "表示"
+    },
+    {
+      "id": "m",
+      "source": "https://town.taiji.lg.jp/tyousei/taiji-town/yakuba.html",
+      "url": "https://town.taiji.lg.jp/tyousei/taiji-town/yakuba.html",
+      "title": null,
+      "format": null,
+      "redirect": null,
+      "result": "取得不能"
+    }
+  ],
+  "batch_id": "M4-20261230-03",
+  "checked_on": "2026-12-30",
+  "previous": {
+    "group": "M4",
+    "batch_id": "",
+    "assignee": "user",
+    "updated_on": "",
+    "status": "pending",
+    "outcome": "",
+    "evidence": "",
+    "next_step": ""
+  }
+}

@@ -1,0 +1,290 @@
+{
+  "uid": "41209",
+  "municipality": "嬉野市",
+  "group": "M3",
+  "title": "嬉野市 各種申請書ダウンロード",
+  "url": "https://www.city.ureshino.lg.jp/shinseisho.html",
+  "note": "社会教育課から申請書一覧のリンクを確認。検索結果はあるが一覧本文が取得不能。新庁舎建設計画の該否は個別事例。",
+  "next_step": "申請書一覧を開き、社会教育課・歴史民俗資料館の文化財関係様式と事前照会票を確認。",
+  "steps": [
+    {
+      "id": "a",
+      "query": "佐賀県 嬉野市 教育委員会 文化財 社会教育 担当 公式サイト",
+      "count": 5,
+      "results": [
+        {
+          "rank": 1,
+          "title": "嬉野市｜問い合わせ窓口連絡先一覧",
+          "url": "https://www.city.ureshino.lg.jp/shisei/soshiki/382.html"
+        },
+        {
+          "rank": 2,
+          "title": "嬉野市｜教育委員会について",
+          "url": "https://www.city.ureshino.lg.jp/edu/about.html"
+        },
+        {
+          "rank": 3,
+          "title": "嬉野市｜社会教育について",
+          "url": "https://www.city.ureshino.lg.jp/kenko/bunka/_24831/1022.html"
+        },
+        {
+          "rank": 4,
+          "title": "嬉野市｜教育委員会について",
+          "url": "https://www.city.ureshino.lg.jp/edu/about.html?media=pc"
+        },
+        {
+          "rank": 5,
+          "title": "嬉野市｜会議開催のお知らせ",
+          "url": "https://www.city.ureshino.lg.jp/shisei/kaigi/_29435/_31987.html"
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "query": "site:city.ureshino.lg.jp 教育委員会 社会教育 文化財 申請書",
+      "count": 5,
+      "results": [
+        {
+          "rank": 1,
+          "title": "嬉野市｜教育委員会について",
+          "url": "https://www.city.ureshino.lg.jp/edu/about.html"
+        },
+        {
+          "rank": 2,
+          "title": "嬉野市｜教育委員会の組織",
+          "url": "https://www.city.ureshino.lg.jp/edu/about/_14079.html"
+        },
+        {
+          "rank": 3,
+          "title": "嬉野市｜教育委員会について",
+          "url": "https://www.city.ureshino.lg.jp/edu/about.html?media=pc"
+        },
+        {
+          "rank": 4,
+          "title": "嬉野市｜社会教育について",
+          "url": "https://www.city.ureshino.lg.jp/kenko/bunka/_24831/1022.html"
+        },
+        {
+          "rank": 5,
+          "title": "嬉野市｜問い合わせ窓口連絡先一覧",
+          "url": "https://www.city.ureshino.lg.jp/shisei/soshiki/382.html"
+        }
+      ]
+    },
+    {
+      "id": "c",
+      "query": "site:city.ureshino.lg.jp \"埋蔵文化財\" 包蔵地 工事 届出 開発",
+      "count": 5,
+      "results": [
+        {
+          "rank": 1,
+          "title": "平 成 2 6 年 第 ４ 回 嬉 野 市 議 会 定 例 会 会 議 録 招 集 年 月 日 | 平成26年12月５日 | | | | | --- | --- | --",
+          "url": "https://www.city.ureshino.lg.jp/var/rev0/0013/4035/H26.12.12kaigiroku.pdf#page=50"
+        },
+        {
+          "rank": 2,
+          "title": "嬉野市新庁舎建設基本計画",
+          "url": "https://www.city.ureshino.lg.jp/var/rev0/0049/5092/123530135240.pdf#page=16"
+        },
+        {
+          "rank": 3,
+          "title": "基本計画(案)",
+          "url": "https://www.city.ureshino.lg.jp/var/rev0/0034/6233/123425111719.pdf#page=16"
+        },
+        {
+          "rank": 4,
+          "title": "基本計画(案) 2023 年1 月13 日 嬉野市新庁舎建設基本",
+          "url": "https://www.city.ureshino.lg.jp/var/rev0/0036/1890/12323135013.pdf#page=16"
+        },
+        {
+          "rank": 5,
+          "title": "それによりまして今回補正予算をお願いしているところでございます。",
+          "url": "https://www.city.ureshino.lg.jp/var/rev0/0013/3902/201913113514.pdf#page=78"
+        }
+      ]
+    },
+    {
+      "id": "e",
+      "query": "site:city.ureshino.lg.jp 開発行為 事前協議 申請書 土地利用 手引き",
+      "count": 5,
+      "results": [
+        {
+          "rank": 1,
+          "title": "嬉野市｜問い合わせ窓口連絡先一覧",
+          "url": "https://www.city.ureshino.lg.jp/shisei/soshiki/382.html"
+        },
+        {
+          "rank": 2,
+          "title": "会 議 録",
+          "url": "https://www.city.ureshino.lg.jp/var/rev0/0038/2134/12391510938.pdf#page=8"
+        },
+        {
+          "rank": 3,
+          "title": "嬉野市立地適正化計画 ## （2）届出の対象となる行為 **都市計画区域内の都市機能誘導区域外*",
+          "url": "https://www.city.ureshino.lg.jp/var/rev0/0013/3786/2018118133045.pdf#page=96"
+        },
+        {
+          "rank": 4,
+          "title": "第７章 誘導施策 第７章誘導施策 「５－２ ３.施策実施方針」に基づき、都市機能誘導区域や居住誘導",
+          "url": "https://www.city.ureshino.lg.jp/var/rev0/0014/3528/201841982727.pdf#page=5"
+        },
+        {
+          "rank": 5,
+          "title": "第７章 誘導施策 第７章誘導施策 「５－２ ３.施策実施方針」に基づき、都市機能誘導区域や居住誘導",
+          "url": "https://www.city.ureshino.lg.jp/var/rev0/0014/3528/201841982727.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "id": "d",
+      "source": "https://www.city.ureshino.lg.jp/shisei/keikaku/_24668/_28392.html?media=pc",
+      "url": "https://www.city.ureshino.lg.jp/shisei/keikaku/_24668/_28392.html?media=pc",
+      "title": null,
+      "format": null,
+      "redirect": null,
+      "result": "取得不能"
+    },
+    {
+      "id": "f",
+      "source": "https://www.city.ureshino.lg.jp/shisei/soshiki/382.html",
+      "url": "https://www.city.ureshino.lg.jp/shisei/soshiki/382.html",
+      "title": null,
+      "format": null,
+      "redirect": null,
+      "result": "取得不能"
+    },
+    {
+      "id": "g",
+      "source": "https://www.city.ureshino.lg.jp/edu/about/_14079.html",
+      "url": "https://www.city.ureshino.lg.jp/edu/about/_14079.html",
+      "title": "嬉野市｜教育委員会の組織",
+      "format": "text/html",
+      "redirect": null,
+      "result": "表示"
+    },
+    {
+      "id": "h",
+      "source": "https://www.city.ureshino.lg.jp/var/rev0/0049/5092/123530135240.pdf#page=16",
+      "url": "https://www.city.ureshino.lg.jp/var/rev0/0049/5092/123530135240.pdf#page=16",
+      "title": "嬉野市新庁舎建設基本計画",
+      "format": "application/pdf",
+      "redirect": null,
+      "result": "表示"
+    },
+    {
+      "id": "i",
+      "source": "https://www.city.ureshino.lg.jp/edu/about/_14079.html",
+      "link_id": 7,
+      "url": "https://www.city.ureshino.lg.jp/tantoka.html",
+      "title": "嬉野市｜担当課から探す",
+      "format": "text/html",
+      "redirect": null,
+      "result": "表示"
+    },
+    {
+      "id": "j",
+      "source": "https://www.city.ureshino.lg.jp/tantoka.html",
+      "link_id": 32,
+      "url": "https://www.city.ureshino.lg.jp/tantoka/_24690.html",
+      "title": "嬉野市｜社会教育課",
+      "format": "text/html",
+      "redirect": null,
+      "result": "表示"
+    },
+    {
+      "id": "k",
+      "source": "https://www.city.ureshino.lg.jp/tantoka.html",
+      "link_id": 21,
+      "url": "https://www.city.ureshino.lg.jp/shinseisho.html",
+      "title": null,
+      "format": null,
+      "redirect": null,
+      "result": "取得不能"
+    },
+    {
+      "id": "l",
+      "query": "site:city.ureshino.lg.jp/shinseisho.html 申請書 文化財 届け出",
+      "count": 5,
+      "results": [
+        {
+          "rank": 1,
+          "title": "嬉野市｜各種申請書ダウンロード",
+          "url": "https://www.city.ureshino.lg.jp/shinseisho.html"
+        },
+        {
+          "rank": 2,
+          "title": "嬉野市｜問い合わせ窓口連絡先一覧",
+          "url": "https://www.city.ureshino.lg.jp/shisei/soshiki/382.html"
+        },
+        {
+          "rank": 3,
+          "title": "嬉野市｜市役所窓口の開庁時間は？",
+          "url": "https://www.city.ureshino.lg.jp/kurashi/koseki/_21065/_20681.html?media=pc"
+        },
+        {
+          "rank": 4,
+          "title": "嬉野市｜市に提出される申請書等への押印の見直し",
+          "url": "https://www.city.ureshino.lg.jp/shisei/keikaku/_24668/_32828.html"
+        },
+        {
+          "rank": 5,
+          "title": "嬉野市｜下水道各種様式",
+          "url": "https://www.city.ureshino.lg.jp/shinseisho/_21882.html"
+        }
+      ]
+    },
+    {
+      "id": "m",
+      "source": "https://www.city.ureshino.lg.jp/shinseisho.html",
+      "url": "https://www.city.ureshino.lg.jp/shinseisho.html",
+      "title": null,
+      "format": null,
+      "redirect": null,
+      "result": "取得不能"
+    },
+    {
+      "id": "n",
+      "query": "site:city.ureshino.lg.jp \"埋蔵文化財\" 申請書 発掘 届出 確認 文化財 問い合わせ",
+      "count": 5,
+      "results": [
+        {
+          "rank": 1,
+          "title": "令和５・６年度 一般競争（指名競争参加資格申請受付簿",
+          "url": "https://www.city.ureshino.lg.jp/var/rev0/0041/4820/124819102241.pdf#page=10"
+        },
+        {
+          "rank": 2,
+          "title": "〖注意〗契約等の際は財政課に提出された原本を確認下さい。（営業品目等については抜粋",
+          "url": "https://www.city.ureshino.lg.jp/var/rev0/0048/2853/125101516389.pdf#page=17"
+        },
+        {
+          "rank": 3,
+          "title": "令和５・６年度 一般競争（指名競争参加資格申請受付簿",
+          "url": "https://www.city.ureshino.lg.jp/var/rev0/0041/4820/124819102241.pdf#page=3"
+        },
+        {
+          "rank": 4,
+          "title": "それによりまして今回補正予算をお願いしているところでございます。",
+          "url": "https://www.city.ureshino.lg.jp/var/rev0/0013/3902/201913113514.pdf#page=78"
+        },
+        {
+          "rank": 5,
+          "title": "№ | 事業名・取組名 | 事業・取組の概要",
+          "url": "https://www.city.ureshino.lg.jp/var/rev0/0014/2690/20151116215813.pdf#page=2"
+        }
+      ]
+    }
+  ],
+  "batch_id": "M4-20261230-03",
+  "checked_on": "2026-12-30",
+  "previous": {
+    "group": "M4",
+    "batch_id": "",
+    "assignee": "user",
+    "updated_on": "",
+    "status": "pending",
+    "outcome": "",
+    "evidence": "",
+    "next_step": ""
+  }
+}

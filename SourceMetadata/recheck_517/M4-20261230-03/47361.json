@@ -1,0 +1,279 @@
+{
+  "uid": "47361",
+  "municipality": "久米島町",
+  "group": "M4",
+  "title": "久米島博物館 各種案内",
+  "url": "https://www.town.kumejima.okinawa.jp/categories/soshiki/hakubutu/",
+  "note": "博物館から町の文化財・具志川城跡PDF、地域指定一覧を確認。包蔵地域の記載のみでは事前照会方法を特定できず。",
+  "next_step": "景観・土地利用の事前協議窓口と博物館の配布資料から開発時の該否確認案内を探す。",
+  "steps": [
+    {
+      "id": "a",
+      "query": "沖縄県 久米島町 教育委員会 文化財 社会教育 担当 公式サイト",
+      "count": 5,
+      "results": [
+        {
+          "rank": 1,
+          "title": "4 問い合わせ先 久米島町教育委員会教育課 担当：前里 住 所：〒901-3121 沖縄県島尻",
+          "url": "https://www.town.kumejima.okinawa.jp/docs/2026021300019/file_contents/01_koukoku.pdf#page=2"
+        },
+        {
+          "rank": 2,
+          "title": "教育委員会のしごと | 久米島町",
+          "url": "https://www.town.kumejima.okinawa.jp/docs/kyoikuwork/"
+        },
+        {
+          "rank": 3,
+          "title": "各種案内（教育委員会） | 久米島町",
+          "url": "https://www.town.kumejima.okinawa.jp/docs/kyoikuinfo/"
+        },
+        {
+          "rank": 4,
+          "title": "文化財および天然記念物の適切な保護と活用の推進について | 久米島町",
+          "url": "https://www.town.kumejima.okinawa.jp/docs/2025121700019/"
+        },
+        {
+          "rank": 5,
+          "title": "久米島町教育委員会の事務に関する点検・評価報告書 | 久米島町",
+          "url": "https://www.town.kumejima.okinawa.jp/docs/tenkenhyouka/"
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "query": "site:town.kumejima.okinawa.jp 教育委員会 社会教育 文化財 申請書",
+      "count": 5,
+      "results": [
+        {
+          "rank": 1,
+          "title": "各種案内（教育委員会） | 久米島町",
+          "url": "https://www.town.kumejima.okinawa.jp/docs/kyoikuinfo/"
+        },
+        {
+          "rank": 2,
+          "title": "教育委員会のしごと | 久米島町",
+          "url": "https://www.town.kumejima.okinawa.jp/docs/kyoikuwork/"
+        },
+        {
+          "rank": 3,
+          "title": "お問合せ窓口 | 久米島町",
+          "url": "https://www.town.kumejima.okinawa.jp/docs/2017071200015/"
+        },
+        {
+          "rank": 4,
+          "title": "〖チケット残りわずか：久米島公演〗現代版組踊「月光の按司 ガサシワカチャラ」（12/19） | 久米島町",
+          "url": "https://www.town.kumejima.okinawa.jp/docs/2025110600023"
+        },
+        {
+          "rank": 5,
+          "title": "あじまー館 | 久米島町",
+          "url": "https://www.town.kumejima.okinawa.jp/docs/ajima/"
+        }
+      ]
+    },
+    {
+      "id": "c",
+      "query": "site:town.kumejima.okinawa.jp \"埋蔵文化財\" 包蔵地 工事 届出 開発",
+      "count": 5,
+      "results": [
+        {
+          "rank": 1,
+          "title": "地 域 指 定 年 度 ( 旧 ) | | 具志川村 | | (昭和49 年１月) ---",
+          "url": "https://www.town.kumejima.okinawa.jp/docs/2025020700011/file_contents/kisosiryou.pdf#page=10"
+        },
+        {
+          "rank": 2,
+          "title": "Microsoft Word - 8 Õ,12a,1kúeOú¿ûÇŽ_sanitized.docx",
+          "url": "https://www.town.kumejima.okinawa.jp/docs/2025032800013/file_contents/05.pdf#page=10"
+        },
+        {
+          "rank": 3,
+          "title": "あと はクリーンセンター、リサイクルセンターで使っている車輌の修繕費及び去年導入しました低温熱処理機の磁石がいくつか修繕が必要ということですので、それの取り替えに充てたい",
+          "url": "https://www.town.kumejima.okinawa.jp/docs/2017072800108/file_contents/23-12.pdf#page=124"
+        },
+        {
+          "rank": 4,
+          "title": "本案は委員長の報告のとおり認定することに賛成の方は挙手願います。",
+          "url": "https://www.town.kumejima.okinawa.jp/docs/2017072800108/file_contents/23-09.pdf#page=114"
+        },
+        {
+          "rank": 5,
+          "title": "野鳥カラスの一斉駆除を！",
+          "url": "https://www.town.kumejima.okinawa.jp/docs/2017073100092/file_contents/assembly_04.pdf#page=5"
+        }
+      ]
+    },
+    {
+      "id": "e",
+      "query": "site:town.kumejima.okinawa.jp 開発行為 事前協議 申請書 土地利用 手引き",
+      "count": 5,
+      "results": [
+        {
+          "rank": 1,
+          "title": "第11条 町長は、国、県等が実施する公共事業について、景観計画に定められた理念及び基本方針に則し、良好な景観の形成に配慮するよう協力を要請することができる。",
+          "url": "https://www.town.kumejima.okinawa.jp/docs/2025070900034/file_contents/2491318_20240529104256.pdf#page=3"
+        },
+        {
+          "rank": 2,
+          "title": "# 第III章 良好な景観の形成のための行為の制限に関する事項",
+          "url": "https://www.town.kumejima.okinawa.jp/docs/landscape_planning/file_contents/02-4.pdf#page=1"
+        },
+        {
+          "rank": 3,
+          "title": "（第3面） ## 届出対象行為の内容 <table id=\"e1\"> <tr> <th rows",
+          "url": "https://www.town.kumejima.okinawa.jp/docs/landscape_planning/file_contents/5-b_.pdf#page=3"
+        },
+        {
+          "rank": 4,
+          "title": "様式第5号の１（知事許可）",
+          "url": "https://www.town.kumejima.okinawa.jp/docs/2022070700022/file_contents/01.pdf#page=2"
+        },
+        {
+          "rank": 5,
+          "title": "様式第5号の1（知事許可）",
+          "url": "https://www.town.kumejima.okinawa.jp/docs/2022070700022/file_contents/26.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "id": "d",
+      "source": "https://www.town.kumejima.okinawa.jp/docs/hakubutsuwork/",
+      "url": "https://www.town.kumejima.okinawa.jp/docs/hakubutsuwork/",
+      "title": "博物館のしごと | 久米島町",
+      "format": "text/html",
+      "redirect": null,
+      "result": "表示"
+    },
+    {
+      "id": "f",
+      "source": "https://www.town.kumejima.okinawa.jp/docs/hakubutsuwork/",
+      "link_id": 24,
+      "url": "https://www.town.kumejima.okinawa.jp/categories/kanko/bunkazai/",
+      "title": "文化財 | 久米島町",
+      "format": "text/html",
+      "redirect": null,
+      "result": "表示"
+    },
+    {
+      "id": "g",
+      "source": "https://www.town.kumejima.okinawa.jp/categories/kanko/bunkazai/",
+      "link_id": 29,
+      "url": "https://www.town.kumejima.okinawa.jp/docs/2020032500017/",
+      "title": "町の文化財 | 久米島町",
+      "format": "text/html",
+      "redirect": null,
+      "result": "表示"
+    },
+    {
+      "id": "h",
+      "source": "https://www.town.kumejima.okinawa.jp/docs/2025020700011/file_contents/kisosiryou.pdf#page=10",
+      "url": "https://www.town.kumejima.okinawa.jp/docs/2025020700011/file_contents/kisosiryou.pdf#page=10",
+      "title": "地 域 指 定 年 度 ( 旧 ) | | 具志川村 | | (昭和49 年１月) ---",
+      "format": "application/pdf",
+      "redirect": null,
+      "result": "表示"
+    },
+    {
+      "id": "i",
+      "source": "https://www.town.kumejima.okinawa.jp/docs/2020032500017/",
+      "link_id": 30,
+      "url": "https://www.town.kumejima.okinawa.jp/docs/2020032500017/file_contents/11gushikawajouseki.pdf",
+      "title": "具志川城跡[PDF：3MB]",
+      "format": "application/pdf",
+      "redirect": null,
+      "result": "表示"
+    },
+    {
+      "id": "j",
+      "source": "https://www.town.kumejima.okinawa.jp/docs/kyoikuinfo/",
+      "url": "https://www.town.kumejima.okinawa.jp/docs/kyoikuinfo/",
+      "title": "各種案内（教育委員会） | 久米島町",
+      "format": "text/html",
+      "redirect": null,
+      "result": "表示"
+    },
+    {
+      "id": "k",
+      "source": "https://www.town.kumejima.okinawa.jp/docs/kyoikuinfo/",
+      "link_id": 26,
+      "url": "https://www.town.kumejima.okinawa.jp/docs/2021112600016/",
+      "title": null,
+      "format": null,
+      "redirect": null,
+      "result": "取得不能"
+    },
+    {
+      "id": "l",
+      "query": "site:town.kumejima.okinawa.jp/docs/2021112600016/ 久米島町 生涯学習 申請",
+      "count": 5,
+      "results": [
+        {
+          "rank": 1,
+          "title": "お問合せ窓口 | 久米島町",
+          "url": "https://www.town.kumejima.okinawa.jp/docs/2017071200015/"
+        },
+        {
+          "rank": 2,
+          "title": "教育委員会のしごと | 久米島町",
+          "url": "https://www.town.kumejima.okinawa.jp/docs/kyoikuwork/"
+        },
+        {
+          "rank": 3,
+          "title": "久米島町生涯学習教室・講座『みんなで米をつくろう』～楽しく学ぼうシマのこと！～ | 久米島町",
+          "url": "https://www.town.kumejima.okinawa.jp/docs/2024032800016/"
+        },
+        {
+          "rank": 4,
+          "title": "各種案内（教育委員会） | 久米島町",
+          "url": "https://www.town.kumejima.okinawa.jp/docs/kyoikuinfo/"
+        },
+        {
+          "rank": 5,
+          "title": "## 久米島町生涯学習教室・講座",
+          "url": "https://www.town.kumejima.okinawa.jp/docs/kouhou202403/file_contents/all.pdf#page=5"
+        }
+      ]
+    },
+    {
+      "id": "m",
+      "source": "https://www.town.kumejima.okinawa.jp/docs/2017071200015/",
+      "url": "https://www.town.kumejima.okinawa.jp/docs/2017071200015/",
+      "title": "お問合せ窓口 | 久米島町",
+      "format": "text/html",
+      "redirect": null,
+      "result": "表示"
+    },
+    {
+      "id": "n",
+      "source": "https://www.town.kumejima.okinawa.jp/docs/2017071200015/",
+      "link_id": 41,
+      "url": "https://www.town.kumejima.okinawa.jp/categories/soshiki/hakubutu/",
+      "title": "久米島博物館 | 久米島町",
+      "format": "text/html",
+      "redirect": null,
+      "result": "表示"
+    },
+    {
+      "id": "o",
+      "source": "https://www.town.kumejima.okinawa.jp/categories/soshiki/hakubutu/",
+      "link_id": 23,
+      "url": "https://www.town.kumejima.okinawa.jp/docs/hakubutsuinfo/",
+      "title": "各種案内（博物館） | 久米島町",
+      "format": "text/html",
+      "redirect": null,
+      "result": "表示"
+    }
+  ],
+  "batch_id": "M4-20261230-03",
+  "checked_on": "2026-12-30",
+  "previous": {
+    "group": "M4",
+    "batch_id": "",
+    "assignee": "user",
+    "updated_on": "",
+    "status": "pending",
+    "outcome": "",
+    "evidence": "",
+    "next_step": ""
+  }
+}

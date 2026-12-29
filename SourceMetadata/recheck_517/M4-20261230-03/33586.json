@@ -1,0 +1,229 @@
+{
+  "uid": "33586",
+  "municipality": "新庄村",
+  "group": "M3",
+  "title": "岡山県新庄村役場",
+  "url": "https://www.vill.shinjo.okayama.jp/",
+  "note": "村トップ未取得。県の開発手続一覧は教育委員会教育文化財係を担当として掲載。村広報・発掘報告で照会手順は未特定。",
+  "next_step": "教育文化財係の現行ページを開き、県の手続一覧に対応する村の事前照会票・連絡先を確認。",
+  "steps": [
+    {
+      "id": "a",
+      "query": "岡山県 新庄村 教育委員会 文化財 社会教育 担当 公式サイト",
+      "count": 5,
+      "results": [
+        {
+          "rank": 1,
+          "title": "# 関係法令・手続・規制内容・担当窓口一覧",
+          "url": "https://www.pref.okayama.lg.jp/uploaded/life/543452_8698145_misc.pdf#page=4"
+        },
+        {
+          "rank": 2,
+          "title": "新庄村埋蔵文化財発掘調査報告",
+          "url": "https://sitereports.nabunken.go.jp/files/attach/53/53561/132055_1_%E4%B8%AD%E3%83%8E%E8%B0%B7%E6%A8%AA%E7%A9%B4%E5%A2%93.pdf#page=5"
+        },
+        {
+          "rank": 3,
+          "title": "# 県教育委員会組織・分掌",
+          "url": "https://www.pref.okayama.jp/uploaded/attachment/306239.pdf#page=66"
+        },
+        {
+          "rank": 4,
+          "title": "都道府県教育委員会の部（3）",
+          "url": "https://www.mext.go.jp/content/20261105-mxt_syoto01-000034638_06.pdf#page=9"
+        },
+        {
+          "rank": 5,
+          "title": "新庄村歴史民俗資料館｜スポット｜岡山観光WEB〖公式〗- 岡山県の観光・旅行情報ならココ！",
+          "url": "https://www.okayama-kanko.jp/spot/detail_11703.html"
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "query": "site:vill.shinjo.okayama.jp 教育委員会 社会教育 文化財 申請書",
+      "count": 5,
+      "results": [
+        {
+          "rank": 1,
+          "title": "広報 ■人口動態■ 令和２年10月31日現在 （ ）内は先月比 男 ……… 428人(＋4） 女",
+          "url": "https://www.vill.shinjo.okayama.jp/assets/files/kouhou/No.465_p1-12.pdf#page=6"
+        },
+        {
+          "rank": 2,
+          "title": "広報 ■人口動態■ 令和２年10月31日現在 （ ）内は先月比 男 ……… 428人(＋4） 女",
+          "url": "https://www.vill.shinjo.okayama.jp/assets/files/kouhou/No.465_p1-12.pdf#page=5"
+        },
+        {
+          "rank": 3,
+          "title": "広報 ■人口動態■ 令和３年９月30日現在 （ ）内は先月比 男 ……… 418人(－1） 女 …",
+          "url": "https://www.vill.shinjo.okayama.jp/assets/files/kouhou/No.476_p1-16.pdf#page=6"
+        },
+        {
+          "rank": 4,
+          "title": "広報 ■人口動態■ 令和３年９月30日現在 （ ）内は先月比 男 ……… 418人(－1） 女 …",
+          "url": "https://www.vill.shinjo.okayama.jp/assets/files/kouhou/No.476_p1-16.pdf#page=9"
+        },
+        {
+          "rank": 5,
+          "title": "広報 ■人口動態■ 令和２年10月31日現在 （ ）内は先月比 男 ……… 428人(＋4） 女",
+          "url": "https://www.vill.shinjo.okayama.jp/assets/files/kouhou/No.465_p1-12.pdf#page=8"
+        }
+      ]
+    },
+    {
+      "id": "c",
+      "query": "site:vill.shinjo.okayama.jp \"埋蔵文化財\" 包蔵地 工事 届出 開発",
+      "count": 0,
+      "results": []
+    },
+    {
+      "id": "e",
+      "query": "site:vill.shinjo.okayama.jp 開発行為 事前協議 申請書 土地利用 手引き",
+      "count": 4,
+      "results": [
+        {
+          "rank": 1,
+          "title": "広報 ■人口動態■ 令和２年10月31日現在 （ ）内は先月比 男 ……… 428人(＋4） 女",
+          "url": "https://www.vill.shinjo.okayama.jp/assets/files/kouhou/No.465_p1-12.pdf#page=2"
+        },
+        {
+          "rank": 2,
+          "title": "広報 ■人口動態■ 令和２年10月31日現在 （ ）内は先月比 男 ……… 428人(＋4） 女",
+          "url": "https://www.vill.shinjo.okayama.jp/assets/files/kouhou/No.465_p1-12.pdf#page=6"
+        },
+        {
+          "rank": 3,
+          "title": "広報 ■人口動態■ 令和２年10月31日現在 （ ）内は先月比 男 ……… 428人(＋4） 女",
+          "url": "https://www.vill.shinjo.okayama.jp/assets/files/kouhou/No.465_p1-12.pdf#page=3"
+        },
+        {
+          "rank": 4,
+          "title": "広報 ■人口動態■ 令和２年10月31日現在 （ ）内は先月比 男 ……… 428人(＋4） 女",
+          "url": "https://www.vill.shinjo.okayama.jp/assets/files/kouhou/No.465_p1-12.pdf#page=1"
+        }
+      ]
+    },
+    {
+      "id": "d",
+      "source": "https://www.vill.shinjo.okayama.jp/",
+      "url": "https://www.vill.shinjo.okayama.jp/",
+      "title": null,
+      "format": null,
+      "redirect": null,
+      "result": "取得不能"
+    },
+    {
+      "id": "f",
+      "query": "岡山県 新庄村役場 ホームページ URL 教育委員会",
+      "count": 5,
+      "results": [
+        {
+          "rank": 1,
+          "title": "新庄村役場の会社情報 - Wantedly",
+          "url": "https://www.wantedly.com/companies/company_6801739"
+        },
+        {
+          "rank": 2,
+          "title": "新庄村役場／教育委員会｜iタウンページ",
+          "url": "https://itp.ne.jp/zenkoku/okayama/shinjoson/miyukimachi/337731856113250300"
+        },
+        {
+          "rank": 3,
+          "title": "新庄村役場／教育委員会｜iタウンページ",
+          "url": "https://itp.ne.jp/zenkoku/okayama/shinjoson/miyukimachi/330204853112340420"
+        },
+        {
+          "rank": 4,
+          "title": "新庄村役場｜ロケ地｜岡山観光WEB〖公式〗- 岡山県の観光・旅行情報ならココ！",
+          "url": "https://www.okayama-kanko.jp/fc/location/detail_13093.html"
+        },
+        {
+          "rank": 5,
+          "title": "人もまちもあたたかい。県北で始める看護の未来",
+          "url": "https://www.pref.okayama.jp/uploaded/life/1033016_9996675_misc.pdf#page=7"
+        }
+      ]
+    },
+    {
+      "id": "g",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/life/543452_8698145_misc.pdf#page=4",
+      "url": "https://www.pref.okayama.lg.jp/uploaded/life/543452_8698145_misc.pdf#page=4",
+      "title": "# 関係法令・手続・規制内容・担当窓口一覧",
+      "format": "application/pdf",
+      "redirect": null,
+      "result": "表示"
+    },
+    {
+      "id": "h",
+      "source": "https://www.vill.shinjo.okayama.jp/assets/files/kouhou/No.465_p1-12.pdf#page=6",
+      "url": "https://www.vill.shinjo.okayama.jp/assets/files/kouhou/No.465_p1-12.pdf#page=6",
+      "title": "広報 ■人口動態■ 令和２年10月31日現在 （ ）内は先月比 男 ……… 428人(＋4） 女",
+      "format": "application/pdf",
+      "redirect": null,
+      "result": "表示"
+    },
+    {
+      "id": "i",
+      "source": "http://www.vill.shinjo.okayama.jp/",
+      "url": "https://www.vill.shinjo.okayama.jp/",
+      "title": null,
+      "format": null,
+      "redirect": null,
+      "result": "取得不能"
+    },
+    {
+      "id": "j",
+      "query": "\"新庄村\" \"埋蔵文化財\" 教育委員会 真庭郡 発掘 照会 文化財 事前協議",
+      "count": 5,
+      "results": [
+        {
+          "rank": 1,
+          "title": "新庄村埋蔵文化財発掘調査報告",
+          "url": "https://sitereports.nabunken.go.jp/files/attach/53/53561/132055_1_%E4%B8%AD%E3%83%8E%E8%B0%B7%E6%A8%AA%E7%A9%B4%E5%A2%93.pdf#page=5"
+        },
+        {
+          "rank": 2,
+          "title": "新庄村埋蔵文化財発掘調査報告",
+          "url": "https://sitereports.nabunken.go.jp/files/attach/53/53561/132055_1_%E4%B8%AD%E3%83%8E%E8%B0%B7%E6%A8%AA%E7%A9%B4%E5%A2%93.pdf#page=14"
+        },
+        {
+          "rank": 3,
+          "title": "新庄村埋蔵文化財発掘調査報告",
+          "url": "https://sitereports.nabunken.go.jp/files/attach/53/53561/132055_1_%E4%B8%AD%E3%83%8E%E8%B0%B7%E6%A8%AA%E7%A9%B4%E5%A2%93.pdf#page=59"
+        },
+        {
+          "rank": 4,
+          "title": "# 関係法令・手続・規制内容・担当窓口一覧",
+          "url": "https://www.pref.okayama.lg.jp/uploaded/life/543452_8698145_misc.pdf#page=4"
+        },
+        {
+          "rank": 5,
+          "title": "新庄村埋蔵文化財発掘調査報告",
+          "url": "https://sitereports.nabunken.go.jp/files/attach/53/53561/132055_1_%E4%B8%AD%E3%83%8E%E8%B0%B7%E6%A8%AA%E7%A9%B4%E5%A2%93.pdf#page=4"
+        }
+      ]
+    },
+    {
+      "id": "k",
+      "source": "https://sitereports.nabunken.go.jp/files/attach/53/53561/132055_1_%E4%B8%AD%E3%83%8E%E8%B0%B7%E6%A8%AA%E7%A9%B4%E5%A2%93.pdf#page=5",
+      "url": "https://sitereports.nabunken.go.jp/files/attach/53/53561/132055_1_%E4%B8%AD%E3%83%8E%E8%B0%B7%E6%A8%AA%E7%A9%B4%E5%A2%93.pdf#page=5",
+      "title": "新庄村埋蔵文化財発掘調査報告",
+      "format": "application/pdf",
+      "redirect": null,
+      "result": "表示"
+    }
+  ],
+  "batch_id": "M4-20261230-03",
+  "checked_on": "2026-12-30",
+  "previous": {
+    "group": "M4",
+    "batch_id": "",
+    "assignee": "user",
+    "updated_on": "",
+    "status": "pending",
+    "outcome": "",
+    "evidence": "",
+    "next_step": ""
+  }
+}

@@ -1,0 +1,237 @@
+{
+  "uid": "39301",
+  "municipality": "東洋町",
+  "group": "M4",
+  "title": "東洋町 各課案内",
+  "url": "https://www.town.toyo.kochi.jp/contents/category.php",
+  "note": "教育委員会、社会教育・体育、町議会・復興関係資料を確認。復興事業の発掘調査支援は通常の工事前照会とは別。",
+  "next_step": "建設担当と教育委員会の協議資料から通常の民間開発の照会経路を探す。",
+  "steps": [
+    {
+      "id": "a",
+      "query": "高知県 東洋町 教育委員会 文化財 社会教育 担当 公式サイト",
+      "count": 4,
+      "results": [
+        {
+          "rank": 1,
+          "title": "教育委員会｜東洋町ホームページ",
+          "url": "https://www.town.toyo.kochi.jp/contents/t0005.php"
+        },
+        {
+          "rank": 2,
+          "title": "社会教育・体育｜東洋町ホームページ",
+          "url": "https://town.toyo.kochi.jp/contents/info0070.php"
+        },
+        {
+          "rank": 3,
+          "title": "学校ホームページ｜東洋町ホームページ",
+          "url": "https://www.town.toyo.kochi.jp/contents/info0656.php"
+        },
+        {
+          "rank": 4,
+          "title": "令和８年度 高知県 市町村（学校組合）教育委員会 連絡先 R8.2.5現在",
+          "url": "https://www.pref.kochi.lg.jp/doc/2026032400159/file_contents/file_2026324213225_1.pdf#page=1"
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "query": "site:town.toyo.kochi.jp 教育委員会 社会教育 文化財 申請書",
+      "count": 5,
+      "results": [
+        {
+          "rank": 1,
+          "title": "教育委員会｜東洋町ホームページ",
+          "url": "https://www.town.toyo.kochi.jp/contents/t0005.php"
+        },
+        {
+          "rank": 2,
+          "title": "# 第２節 社会教育施設・文化財対策",
+          "url": "https://www.town.toyo.kochi.jp/pbfile/m000010/pbf20250418084216_sxKTdmNl3tsH.pdf#page=126"
+        },
+        {
+          "rank": 3,
+          "title": "社会教育・体育｜東洋町ホームページ",
+          "url": "https://town.toyo.kochi.jp/contents/info0070.php"
+        },
+        {
+          "rank": 4,
+          "title": "東洋町文化財保護条例",
+          "url": "https://www.town.toyo.kochi.jp/joho/reiki_int/reiki_honbun/g900RG00000127.html"
+        },
+        {
+          "rank": 5,
+          "title": "各課案内｜東洋町ホームページ",
+          "url": "https://ftp.town.toyo.kochi.jp/contents/category.php"
+        }
+      ]
+    },
+    {
+      "id": "c",
+      "query": "site:town.toyo.kochi.jp \"埋蔵文化財\" 包蔵地 工事 届出 開発",
+      "count": 4,
+      "results": [
+        {
+          "rank": 1,
+          "title": "<4D6963726F736F667420576F7264202D20918D8D878C7689E68169955C8E8682A982E796DA8E9F816A70",
+          "url": "https://www.town.toyo.kochi.jp/pbfile/m000131/sougoukeikaku.pdf#page=100"
+        },
+        {
+          "rank": 2,
+          "title": "<4D6963726F736F667420576F7264202D20938C976D92AC959C8BBB8AEE967B95FB906A2888C42981408A",
+          "url": "https://www.town.toyo.kochi.jp/pbfile/m000751/pbf20250502171858_b96rMj2MIN1t.pdf#page=99"
+        },
+        {
+          "rank": 3,
+          "title": "<4D6963726F736F667420576F7264202D20938C976D92AC959C8BBB8AEE967B95FB906A2888C42981408A",
+          "url": "https://www.town.toyo.kochi.jp/pbfile/m000751/pbf20250502171858_b96rMj2MIN1t.pdf#page=97"
+        },
+        {
+          "rank": 4,
+          "title": "<table id=\"e1\">",
+          "url": "https://town.toyo.kochi.jp/pbfile/m000481/pbf20210331180813.pdf#page=41"
+        }
+      ]
+    },
+    {
+      "id": "e",
+      "query": "site:town.toyo.kochi.jp 開発行為 事前協議 申請書 土地利用 手引き",
+      "count": 5,
+      "results": [
+        {
+          "rank": 1,
+          "title": "各課案内｜東洋町ホームページ",
+          "url": "https://www.town.toyo.kochi.jp/contents/category.php"
+        },
+        {
+          "rank": 2,
+          "title": "令和３年第１回東洋町議会定例会会議録",
+          "url": "https://town.toyo.kochi.jp/gikai-toyo/pbfile/m000178/pbf20210607172835.pdf#page=98"
+        },
+        {
+          "rank": 3,
+          "title": "東洋町庁舎管理規則",
+          "url": "https://www.town.toyo.kochi.jp/joho/reiki_int/reiki_honbun/g900RG00000349.html"
+        },
+        {
+          "rank": 4,
+          "title": "リンク・情報の取り扱いについて｜東洋町ホームページ",
+          "url": "https://town.toyo.kochi.jp/contents/info0150.php"
+        },
+        {
+          "rank": 5,
+          "title": "電子入札の開始について｜東洋町ホームページ",
+          "url": "https://www.town.toyo.kochi.jp/contents/info0810.php"
+        }
+      ]
+    },
+    {
+      "id": "d",
+      "source": "https://www.town.toyo.kochi.jp/contents/info0070.php",
+      "url": "https://www.town.toyo.kochi.jp/contents/info0070.php",
+      "title": "社会教育・体育｜東洋町ホームページ",
+      "format": "text/html",
+      "redirect": null,
+      "result": "表示"
+    },
+    {
+      "id": "f",
+      "source": "https://www.town.toyo.kochi.jp/contents/category.php",
+      "url": "https://www.town.toyo.kochi.jp/contents/category.php",
+      "title": "各課案内｜東洋町ホームページ",
+      "format": "text/html",
+      "redirect": null,
+      "result": "表示"
+    },
+    {
+      "id": "g",
+      "source": "https://www.town.toyo.kochi.jp/pbfile/m000131/sougoukeikaku.pdf#page=100",
+      "url": "https://www.town.toyo.kochi.jp/pbfile/m000131/sougoukeikaku.pdf#page=100",
+      "title": "<4D6963726F736F667420576F7264202D20918D8D878C7689E68169955C8E8682A982E796DA8E9F816A70",
+      "format": "application/pdf",
+      "redirect": null,
+      "result": "表示"
+    },
+    {
+      "id": "h",
+      "source": "https://www.town.toyo.kochi.jp/pbfile/m000010/pbf20250418084216_sxKTdmNl3tsH.pdf#page=126",
+      "url": "https://www.town.toyo.kochi.jp/pbfile/m000010/pbf20250418084216_sxKTdmNl3tsH.pdf#page=126",
+      "title": "# 第２節 社会教育施設・文化財対策",
+      "format": "application/pdf",
+      "redirect": null,
+      "result": "表示"
+    },
+    {
+      "id": "i",
+      "source": "https://town.toyo.kochi.jp/gikai-toyo/pbfile/m000178/pbf20210607172835.pdf#page=98",
+      "url": "https://town.toyo.kochi.jp/gikai-toyo/pbfile/m000178/pbf20210607172835.pdf#page=98",
+      "title": "令和３年第１回東洋町議会定例会会議録",
+      "format": "application/pdf",
+      "redirect": null,
+      "result": "表示"
+    },
+    {
+      "id": "j",
+      "query": "site:town.toyo.kochi.jp 建設課 工事 申請 様式 事前相談 条例",
+      "count": 5,
+      "results": [
+        {
+          "rank": 1,
+          "title": "令和６年第３回東洋町議会定例会会議録",
+          "url": "https://town.toyo.kochi.jp/gikai-toyo/pbfile/m000246/pbf20250213163813_0qxYdPa3Dh0Y.pdf#page=171"
+        },
+        {
+          "rank": 2,
+          "title": "東洋町がんばる漁業支援事業費補助金｜東洋町ホームページ",
+          "url": "https://town.toyo.kochi.jp/contents/info0741.php"
+        },
+        {
+          "rank": 3,
+          "title": "競争入札心得",
+          "url": "https://web.town.toyo.kochi.jp/joho/reiki_int/reiki_honbun/g900RG00000653.html"
+        },
+        {
+          "rank": 4,
+          "title": "議会の組織｜東洋町議会",
+          "url": "https://www.town.toyo.kochi.jp/gikai-toyo/menu2-03.html"
+        },
+        {
+          "rank": 5,
+          "title": "Taro-h250702rinji",
+          "url": "https://web.town.toyo.kochi.jp/gikai-toyo/pbfile/m000007/h250702rinji.pdf#page=8"
+        }
+      ]
+    },
+    {
+      "id": "k",
+      "source": "https://www.town.toyo.kochi.jp/contents/info0070.php",
+      "link_id": 11,
+      "url": "https://www.town.toyo.kochi.jp/pbfile/m000070/kannourakouminkanjigyo.pdf",
+      "title": "<8CF696AF8AD98E968BC62E786C7378>",
+      "format": "application/pdf",
+      "redirect": null,
+      "result": "表示"
+    },
+    {
+      "id": "l",
+      "source": "https://www.town.toyo.kochi.jp/pbfile/m000751/pbf20250502171858_b96rMj2MIN1t.pdf#page=99",
+      "url": "https://www.town.toyo.kochi.jp/pbfile/m000751/pbf20250502171858_b96rMj2MIN1t.pdf#page=99",
+      "title": "<4D6963726F736F667420576F7264202D20938C976D92AC959C8BBB8AEE967B95FB906A2888C42981408A",
+      "format": "application/pdf",
+      "redirect": null,
+      "result": "表示"
+    }
+  ],
+  "batch_id": "M4-20261230-03",
+  "checked_on": "2026-12-30",
+  "previous": {
+    "group": "M4",
+    "batch_id": "M3-20261230-02",
+    "assignee": "user",
+    "updated_on": "2026-12-30",
+    "status": "pending",
+    "outcome": "",
+    "evidence": "SourceMetadata/recheck_517/M3-20261230-02/39301.json",
+    "next_step": "例規集や建設担当の事業者向け様式から、指定文化財以外の埋蔵文化財照会先を探す。"
+  }
+}

@@ -1,0 +1,227 @@
+{
+  "uid": "46303",
+  "municipality": "三島村",
+  "group": "M4",
+  "title": "三島村 申請書・様式いろいろ",
+  "url": "https://mishimamura.com/gyousei/yousiki/",
+  "note": "教育・文化・歴史から文化財・生物、行政様式、広報PDFを確認。埋蔵文化財保護事業の記載から照会方法は未特定。",
+  "next_step": "港湾・入札以外の工事手続や教育委員会の配布資料で、各島の事前照会方法を探す。",
+  "steps": [
+    {
+      "id": "a",
+      "query": "鹿児島県 三島村 教育委員会 文化財 社会教育 担当 公式サイト",
+      "count": 5,
+      "results": [
+        {
+          "rank": 1,
+          "title": "鹿児島県教育委員会／県内の市町村教育委員会の連絡先",
+          "url": "https://www.pref.kagoshima.jp/ba01/kyoiku/link/list_2050.html"
+        },
+        {
+          "rank": 2,
+          "title": "鹿児島県教育委員会／教育事務所",
+          "url": "https://www.pref.kagoshima.jp/ba01/kyoiku/soshiki/saihen/education_office_place.html"
+        },
+        {
+          "rank": 3,
+          "title": "三島村の文化財・生物 | 鹿児島県三島村",
+          "url": "https://mishimamura.com/education-culture-history/bunkazai/"
+        },
+        {
+          "rank": 4,
+          "title": "関連資料⑤ 各市町村文化財保護主管課一覧",
+          "url": "https://www.pref.kagoshima.jp/ba08/taikou/documents/84727_20220419155131-1.pdf#page=9"
+        },
+        {
+          "rank": 5,
+          "title": "教育・文化・歴史 | 鹿児島県三島村",
+          "url": "https://mishimamura.com/education-culture-history/"
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "query": "site:mishimamura.com 教育委員会 社会教育 文化財 申請書",
+      "count": 5,
+      "results": [
+        {
+          "rank": 1,
+          "title": "教育・文化・歴史 | 鹿児島県三島村",
+          "url": "https://mishimamura.com/education-culture-history/"
+        },
+        {
+          "rank": 2,
+          "title": "「しおかぜ留学生」の里親さん 大大大募集！！ | 鹿児島県三島村",
+          "url": "https://mishimamura.com/%E3%80%8C%E3%81%97%E3%81%8A%E3%81%8B%E3%81%9C%E7%95%99%E5%AD%A6%E7%94%9F%E3%80%8D%E3%81%AE%E9%87%8C%E8%A6%AA%E3%81%95%E3%82%93%E3%80%80%E5%A4%A7%E5%A4%A7%E5%A4%A7%E5%8B%9F%E9%9B%86%EF%BC%81%EF%BC%81/"
+        },
+        {
+          "rank": 3,
+          "title": "物品の購入、修繕および売り払い等に係る指名競争入札 | 鹿児島県三島村",
+          "url": "https://mishimamura.com/202611buppin/"
+        },
+        {
+          "rank": 4,
+          "title": "申請書・記入例（PDF） | 鹿児島県三島村",
+          "url": "https://mishimamura.com/toumin/%E5%AD%90%E8%82%B2%E3%81%A6%E6%94%AF%E6%8F%B4/%E3%81%B2%E3%81%A8%E3%82%8A%E8%A6%AA%E5%AE%B6%E5%BA%AD%E7%AD%89%E5%8C%BB%E7%99%82%E8%B2%BB%E5%8A%A9%E6%88%90%E5%88%B6%E5%BA%A6/14-2_%E6%A7%98%E5%BC%8F%E7%AC%AC8%E5%8F%B7%E7%94%B3%E8%AB%8B%E6%9B%B8%E3%83%BB%E8%A8%98%E5%85%A5%E4%BE%8B/"
+        },
+        {
+          "rank": 5,
+          "title": "Reiki-Base インターネット版 体系目次検索",
+          "url": "https://mishimamura.com/reiki_int/reiki_taikei/r_taikei_07.html"
+        }
+      ]
+    },
+    {
+      "id": "c",
+      "query": "site:mishimamura.com \"埋蔵文化財\" 包蔵地 工事 届出 開発",
+      "count": 2,
+      "results": [
+        {
+          "rank": 1,
+          "title": "00_hyoushi2021_201013",
+          "url": "https://mishimamura.com/system/wp-content/uploads/2019/11/00_hyoushi2021_201013.pdf#page=1"
+        },
+        {
+          "rank": 2,
+          "title": "広報みしま No.475 3",
+          "url": "https://mishimamura.com/system/wp-content/uploads/2020/09/201204.pdf#page=3"
+        }
+      ]
+    },
+    {
+      "id": "e",
+      "query": "site:mishimamura.com 開発行為 事前協議 申請書 土地利用 手引き",
+      "count": 5,
+      "results": [
+        {
+          "rank": 1,
+          "title": "申請書・様式いろいろ | 鹿児島県三島村",
+          "url": "https://mishimamura.com/gyousei/yousiki/"
+        },
+        {
+          "rank": 2,
+          "title": "申請書・記入例（PDF） | 鹿児島県三島村",
+          "url": "https://mishimamura.com/toumin/%E5%AD%90%E8%82%B2%E3%81%A6%E6%94%AF%E6%8F%B4/%E3%81%B2%E3%81%A8%E3%82%8A%E8%A6%AA%E5%AE%B6%E5%BA%AD%E7%AD%89%E5%8C%BB%E7%99%82%E8%B2%BB%E5%8A%A9%E6%88%90%E5%88%B6%E5%BA%A6/14-2_%E6%A7%98%E5%BC%8F%E7%AC%AC8%E5%8F%B7%E7%94%B3%E8%AB%8B%E6%9B%B8%E3%83%BB%E8%A8%98%E5%85%A5%E4%BE%8B/"
+        },
+        {
+          "rank": 3,
+          "title": "三島村交流機会創出事業業務委託",
+          "url": "https://mishimamura.com/system/wp-content/uploads/2022/07/adc2e65ab3799c2f5404d8ccbffe0641-3.pdf#page=2"
+        },
+        {
+          "rank": 4,
+          "title": "ミシマスキ！キャラクターデザイン利⽤許可申請書",
+          "url": "https://mishimamura.com/mishimasuki/file/chara_app.pdf#page=1"
+        },
+        {
+          "rank": 5,
+          "title": "三島村簡易水道事業給水条例",
+          "url": "https://mishimamura.com/reiki_int/reiki_honbun/q718RG00000248.html"
+        }
+      ]
+    },
+    {
+      "id": "d",
+      "source": "https://mishimamura.com/education-culture-history/",
+      "url": "https://mishimamura.com/education-culture-history/",
+      "title": "教育・文化・歴史 | 鹿児島県三島村",
+      "format": "text/html",
+      "redirect": null,
+      "result": "表示"
+    },
+    {
+      "id": "f",
+      "source": "https://mishimamura.com/education-culture-history/",
+      "link_id": 17,
+      "url": "https://mishimamura.com/education-culture-history/bunkazai/",
+      "title": "三島村の文化財・生物 | 鹿児島県三島村",
+      "format": "text/html",
+      "redirect": null,
+      "result": "表示"
+    },
+    {
+      "id": "g",
+      "source": "https://mishimamura.com/gyousei/yousiki/",
+      "url": "https://mishimamura.com/gyousei/yousiki/",
+      "title": "申請書・様式いろいろ | 鹿児島県三島村",
+      "format": "text/html",
+      "redirect": null,
+      "result": "表示"
+    },
+    {
+      "id": "h",
+      "source": "https://mishimamura.com/system/wp-content/uploads/2019/11/00_hyoushi2021_201013.pdf#page=1",
+      "url": "https://mishimamura.com/system/wp-content/uploads/2019/11/00_hyoushi2021_201013.pdf#page=1",
+      "title": "00_hyoushi2021_201013",
+      "format": "application/pdf",
+      "redirect": null,
+      "result": "表示"
+    },
+    {
+      "id": "i",
+      "source": "https://mishimamura.com/system/wp-content/uploads/2020/09/201204.pdf#page=3",
+      "url": "https://mishimamura.com/system/wp-content/uploads/2020/09/201204.pdf#page=3",
+      "title": "広報みしま No.475 3",
+      "format": "application/pdf",
+      "redirect": null,
+      "result": "表示"
+    },
+    {
+      "id": "j",
+      "source": "https://mishimamura.com/toumin/%E5%AD%90%E8%82%B2%E3%81%A6%E6%94%AF%E6%8F%B4/%E3%81%B2%E3%81%A8%E3%82%8A%E8%A6%AA%E5%AE%B6%E5%BA%AD%E7%AD%89%E5%8C%BB%E7%99%82%E8%B2%BB%E5%8A%A9%E6%88%90%E5%88%B6%E5%BA%A6/14-2_%E6%A7%98%E5%BC%8F%E7%AC%AC8%E5%8F%B7%E7%94%B3%E8%AB%8B%E6%9B%B8%E3%83%BB%E8%A8%98%E5%85%A5%E4%BE%8B/",
+      "url": "https://mishimamura.com/toumin/%E5%AD%90%E8%82%B2%E3%81%A6%E6%94%AF%E6%8F%B4/%E3%81%B2%E3%81%A8%E3%82%8A%E8%A6%AA%E5%AE%B6%E5%BA%AD%E7%AD%89%E5%8C%BB%E7%99%82%E8%B2%BB%E5%8A%A9%E6%88%90%E5%88%B6%E5%BA%A6/14-2_%E6%A7%98%E5%BC%8F%E7%AC%AC8%E5%8F%B7%E7%94%B3%E8%AB%8B%E6%9B%B8%E3%83%BB%E8%A8%98%E5%85%A5%E4%BE%8B/",
+      "title": "申請書・記入例（PDF） | 鹿児島県三島村",
+      "format": "text/html",
+      "redirect": null,
+      "result": "表示"
+    },
+    {
+      "id": "k",
+      "source": "https://mishimamura.com/education-culture-history/bunkazai/",
+      "link_id": 17,
+      "url": "https://mishimamura.com/education-culture-history/bunkazai/",
+      "title": "三島村の文化財・生物 | 鹿児島県三島村",
+      "format": "text/html",
+      "redirect": null,
+      "result": "表示"
+    },
+    {
+      "id": "l",
+      "query": "site:mishimamura.com \"埋蔵文化財\" 工事 届出 遺跡 発掘",
+      "count": 2,
+      "results": [
+        {
+          "rank": 1,
+          "title": "00_hyoushi2021_201013",
+          "url": "https://mishimamura.com/system/wp-content/uploads/2019/11/00_hyoushi2021_201013.pdf#page=1"
+        },
+        {
+          "rank": 2,
+          "title": "広報みしま No.475 3",
+          "url": "https://mishimamura.com/system/wp-content/uploads/2020/09/201204.pdf#page=3"
+        }
+      ]
+    },
+    {
+      "id": "o",
+      "source": "https://mishimamura.com/system/wp-content/uploads/2022/07/adc2e65ab3799c2f5404d8ccbffe0641-3.pdf#page=2",
+      "url": "https://mishimamura.com/system/wp-content/uploads/2022/07/adc2e65ab3799c2f5404d8ccbffe0641-3.pdf#page=2",
+      "title": "三島村交流機会創出事業業務委託",
+      "format": "application/pdf",
+      "redirect": null,
+      "result": "表示"
+    }
+  ],
+  "batch_id": "M4-20261230-03",
+  "checked_on": "2026-12-30",
+  "previous": {
+    "group": "M4",
+    "batch_id": "",
+    "assignee": "user",
+    "updated_on": "",
+    "status": "pending",
+    "outcome": "",
+    "evidence": "",
+    "next_step": ""
+  }
+}
