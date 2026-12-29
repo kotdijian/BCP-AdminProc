@@ -5,14 +5,54 @@
   "region_block": "北陸",
   "source_title": "埋蔵文化財包蔵地照会記載例一覧",
   "export_date": "2026-12-29",
-  "prefecture_retrieved_date": null,
+  "prefecture_retrieved_date": "2026-12-29",
   "prefecture_materials": [
     {
-      "kind": "prefecture_summary",
-      "text": "広域資料（既収集の要約）　県Web図　｜　GISの埋蔵文化財タブを案内",
+      "kind": "source_title",
+      "text": "富山県／文化財GIS",
       "links": [
         {
-          "text": "広域資料（既収集の要約）　県Web図　｜　GISの埋蔵文化財タブを案内",
+          "text": "富山県／文化財GIS",
+          "url": "https://www.pref.toyama.jp/3009/miryokukankou/bunka/bunkazai/kj00001541.html"
+        }
+      ]
+    },
+    {
+      "kind": "source_type",
+      "text": "GIS案内／本文確認",
+      "links": [
+        {
+          "text": "富山県／文化財GIS",
+          "url": "https://www.pref.toyama.jp/3009/miryokukankou/bunka/bunkazai/kj00001541.html"
+        }
+      ]
+    },
+    {
+      "kind": "excerpt",
+      "text": "特に境界付近の情報については必ず担当課の窓口でご確認ください。",
+      "links": [
+        {
+          "text": "富山県／文化財GIS",
+          "url": "https://www.pref.toyama.jp/3009/miryokukankou/bunka/bunkazai/kj00001541.html"
+        }
+      ]
+    },
+    {
+      "kind": "prefecture_summary",
+      "text": "地図情報利用時、特に境界付近は担当課窓口で必ず確認するよう求める。",
+      "links": [
+        {
+          "text": "富山県／文化財GIS",
+          "url": "https://www.pref.toyama.jp/3009/miryokukankou/bunka/bunkazai/kj00001541.html"
+        }
+      ]
+    },
+    {
+      "kind": "note",
+      "text": "境界等の注意。 地図提供に関する観測：県Web文化財GIS。 出典の確認状態：本文確認。",
+      "links": [
+        {
+          "text": "富山県／文化財GIS",
           "url": "https://www.pref.toyama.jp/3009/miryokukankou/bunka/bunkazai/kj00001541.html"
         }
       ]

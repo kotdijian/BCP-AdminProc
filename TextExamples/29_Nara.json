@@ -5,14 +5,54 @@
   "region_block": "近畿",
   "source_title": "埋蔵文化財包蔵地照会記載例一覧",
   "export_date": "2026-12-29",
-  "prefecture_retrieved_date": null,
+  "prefecture_retrieved_date": "2026-12-29",
   "prefecture_materials": [
     {
-      "kind": "prefecture_summary",
-      "text": "広域資料（既収集の要約）　研究観光用Web図　｜　法手続に用いる情報は市町村の遺跡台帳を閲覧",
+      "kind": "source_title",
+      "text": "橿原考古学研究所 ｜ 遺跡地図",
       "links": [
         {
-          "text": "広域資料（既収集の要約）　研究観光用Web図　｜　法手続に用いる情報は市町村の遺跡台帳を閲覧",
+          "text": "橿原考古学研究所 ｜ 遺跡地図",
+          "url": "https://www.kashikoken.jp/hakkutu/gis/"
+        }
+      ]
+    },
+    {
+      "kind": "source_type",
+      "text": "地図案内／本文確認",
+      "links": [
+        {
+          "text": "橿原考古学研究所 ｜ 遺跡地図",
+          "url": "https://www.kashikoken.jp/hakkutu/gis/"
+        }
+      ]
+    },
+    {
+      "kind": "excerpt",
+      "text": "文化財担当部局が備える遺跡台帳を閲覧してください。",
+      "links": [
+        {
+          "text": "橿原考古学研究所 ｜ 遺跡地図",
+          "url": "https://www.kashikoken.jp/hakkutu/gis/"
+        }
+      ]
+    },
+    {
+      "kind": "prefecture_summary",
+      "text": "オンライン地図について案内し、当該遺跡所在市町村の文化財担当部局の遺跡台帳を閲覧するよう求める。",
+      "links": [
+        {
+          "text": "橿原考古学研究所 ｜ 遺跡地図",
+          "url": "https://www.kashikoken.jp/hakkutu/gis/"
+        }
+      ]
+    },
+    {
+      "kind": "note",
+      "text": "地図利用上の記載。開発時の全件照会要請とは区別。 地図提供に関する観測：県立研究所Web遺跡地図・市町村遺跡台帳。 出典の確認状態：本文確認。",
+      "links": [
+        {
+          "text": "橿原考古学研究所 ｜ 遺跡地図",
           "url": "https://www.kashikoken.jp/hakkutu/gis/"
         }
       ]

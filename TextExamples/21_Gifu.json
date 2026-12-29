@@ -5,14 +5,54 @@
   "region_block": "東海（中部）",
   "source_title": "埋蔵文化財包蔵地照会記載例一覧",
   "export_date": "2026-12-29",
-  "prefecture_retrieved_date": null,
+  "prefecture_retrieved_date": "2026-12-29",
   "prefecture_materials": [
     {
-      "kind": "prefecture_summary",
-      "text": "広域資料（既収集の要約）　発掘済みのみ　｜　県センターの調査地点。包蔵地全体の確認には使用できない",
+      "kind": "source_title",
+      "text": "岐阜県発掘調査遺跡マップ（R5） - データセット - 岐阜県オープンデータカタログサイト",
       "links": [
         {
-          "text": "広域資料（既収集の要約）　発掘済みのみ　｜　県センターの調査地点。包蔵地全体の確認には使用できない",
+          "text": "岐阜県発掘調査遺跡マップ（R5） - データセット - 岐阜県オープンデータカタログサイト",
+          "url": "https://gifu-opendata.pref.gifu.lg.jp/dataset/c11148-005"
+        }
+      ]
+    },
+    {
+      "kind": "source_type",
+      "text": "オープンデータ案内／本文確認・関連資料",
+      "links": [
+        {
+          "text": "岐阜県発掘調査遺跡マップ（R5） - データセット - 岐阜県オープンデータカタログサイト",
+          "url": "https://gifu-opendata.pref.gifu.lg.jp/dataset/c11148-005"
+        }
+      ]
+    },
+    {
+      "kind": "excerpt",
+      "text": "遺跡の略位置とその概要",
+      "links": [
+        {
+          "text": "岐阜県発掘調査遺跡マップ（R5） - データセット - 岐阜県オープンデータカタログサイト",
+          "url": "https://gifu-opendata.pref.gifu.lg.jp/dataset/c11148-005"
+        }
+      ]
+    },
+    {
+      "kind": "prefecture_summary",
+      "text": "県文化財保護センターが調査した遺跡の概略位置・概要を地図に公開。公開資料は同センター調査遺跡が対象。",
+      "links": [
+        {
+          "text": "岐阜県発掘調査遺跡マップ（R5） - データセット - 岐阜県オープンデータカタログサイト",
+          "url": "https://gifu-opendata.pref.gifu.lg.jp/dataset/c11148-005"
+        }
+      ]
+    },
+    {
+      "kind": "note",
+      "text": "周知包蔵地全体の地図と同一視しない。一般照会要請は未確認。 地図提供に関する観測：県Web発掘調査遺跡マップ（調査遺跡に限定）。 出典の確認状態：本文確認・関連資料。",
+      "links": [
+        {
+          "text": "岐阜県発掘調査遺跡マップ（R5） - データセット - 岐阜県オープンデータカタログサイト",
           "url": "https://gifu-opendata.pref.gifu.lg.jp/dataset/c11148-005"
         }
       ]

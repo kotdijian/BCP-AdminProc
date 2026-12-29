@@ -5,15 +5,55 @@
   "region_block": "中国",
   "source_title": "埋蔵文化財包蔵地照会記載例一覧",
   "export_date": "2026-12-29",
-  "prefecture_retrieved_date": null,
+  "prefecture_retrieved_date": "2026-12-29",
   "prefecture_materials": [
     {
-      "kind": "prefecture_summary",
-      "text": "広域資料（既収集の要約）　県Web図・試用版　｜　とっとりWebマップで遺跡位置を公開",
+      "kind": "source_title",
+      "text": "鳥取県遺跡地図（とっとりジオマップ）について/とりネット/鳥取県公式サイト",
       "links": [
         {
-          "text": "広域資料（既収集の要約）　県Web図・試用版　｜　とっとりWebマップで遺跡位置を公開",
-          "url": "https://www.pref.tottori.lg.jp/322088.htm"
+          "text": "鳥取県遺跡地図（とっとりジオマップ）について/とりネット/鳥取県公式サイト",
+          "url": "https://www.pref.tottori.lg.jp/item/1419428.htm"
+        }
+      ]
+    },
+    {
+      "kind": "source_type",
+      "text": "地図案内／本文確認",
+      "links": [
+        {
+          "text": "鳥取県遺跡地図（とっとりジオマップ）について/とりネット/鳥取県公式サイト",
+          "url": "https://www.pref.tottori.lg.jp/item/1419428.htm"
+        }
+      ]
+    },
+    {
+      "kind": "excerpt",
+      "text": "該当する市町村の文化財担当部署",
+      "links": [
+        {
+          "text": "鳥取県遺跡地図（とっとりジオマップ）について/とりネット/鳥取県公式サイト",
+          "url": "https://www.pref.tottori.lg.jp/item/1419428.htm"
+        }
+      ]
+    },
+    {
+      "kind": "prefecture_summary",
+      "text": "工事等を行う場合、遺跡の有無や必要手続について該当市町村文化財担当部署に必ず問い合わせるよう求める。",
+      "links": [
+        {
+          "text": "鳥取県遺跡地図（とっとりジオマップ）について/とりネット/鳥取県公式サイト",
+          "url": "https://www.pref.tottori.lg.jp/item/1419428.htm"
+        }
+      ]
+    },
+    {
+      "kind": "note",
+      "text": "旧試用版に代わり現行案内を主資料とする。 地図提供に関する観測：県Web遺跡地図（とっとりジオマップ）。 出典の確認状態：本文確認。",
+      "links": [
+        {
+          "text": "鳥取県遺跡地図（とっとりジオマップ）について/とりネット/鳥取県公式サイト",
+          "url": "https://www.pref.tottori.lg.jp/item/1419428.htm"
         }
       ]
     }

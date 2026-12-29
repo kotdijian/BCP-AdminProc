@@ -5,14 +5,54 @@
   "region_block": "北陸",
   "source_title": "埋蔵文化財包蔵地照会記載例一覧",
   "export_date": "2026-12-29",
-  "prefecture_retrieved_date": null,
+  "prefecture_retrieved_date": "2026-12-29",
   "prefecture_materials": [
     {
-      "kind": "prefecture_summary",
-      "text": "広域資料（既収集の要約）　県Web図　｜　いしかわ文化財ナビで閲覧。留意事項を参照",
+      "kind": "source_title",
+      "text": "いしかわ文化財ナビ 利用規約",
       "links": [
         {
-          "text": "広域資料（既収集の要約）　県Web図　｜　いしかわ文化財ナビで閲覧。留意事項を参照",
+          "text": "いしかわ文化財ナビ 利用規約",
+          "url": "https://www.bunkazainavi.pref.ishikawa.lg.jp/detail"
+        }
+      ]
+    },
+    {
+      "kind": "source_type",
+      "text": "GIS利用規約／検索索引本文確認・直接取得不可",
+      "links": [
+        {
+          "text": "いしかわ文化財ナビ 利用規約",
+          "url": "https://www.bunkazainavi.pref.ishikawa.lg.jp/detail"
+        }
+      ]
+    },
+    {
+      "kind": "excerpt",
+      "text": "検索・閲覧できるWEBサービスです。",
+      "links": [
+        {
+          "text": "いしかわ文化財ナビ 利用規約",
+          "url": "https://www.bunkazainavi.pref.ishikawa.lg.jp/detail"
+        }
+      ]
+    },
+    {
+      "kind": "prefecture_summary",
+      "text": "県内の埋蔵文化財等を検索・閲覧できるWebサービスであることを規約が示す。",
+      "links": [
+        {
+          "text": "いしかわ文化財ナビ 利用規約",
+          "url": "https://www.bunkazainavi.pref.ishikawa.lg.jp/detail"
+        }
+      ]
+    },
+    {
+      "kind": "note",
+      "text": "利用規約本文は検索索引で確認。開発事業者への一般的な個別照会要請は未確認。 地図提供に関する観測：県Web文化財ナビ。 出典の確認状態：検索索引本文確認・直接取得不可。",
+      "links": [
+        {
+          "text": "いしかわ文化財ナビ 利用規約",
           "url": "https://www.bunkazainavi.pref.ishikawa.lg.jp/detail"
         }
       ]

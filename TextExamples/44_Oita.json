@@ -5,14 +5,54 @@
   "region_block": "九州",
   "source_title": "埋蔵文化財包蔵地照会記載例一覧",
   "export_date": "2026-12-29",
-  "prefecture_retrieved_date": null,
+  "prefecture_retrieved_date": "2026-12-29",
   "prefecture_materials": [
     {
-      "kind": "prefecture_summary",
-      "text": "広域資料（既収集の要約）　県図・市町村図　｜　県遺跡地図等の参照と県・市町村への照会",
+      "kind": "source_title",
+      "text": "埋蔵文化財Q＆A - 大分県ホームページ",
       "links": [
         {
-          "text": "広域資料（既収集の要約）　県図・市町村図　｜　県遺跡地図等の参照と県・市町村への照会",
+          "text": "埋蔵文化財Q＆A - 大分県ホームページ",
+          "url": "https://www.pref.oita.jp/site/kyoiku/2002343.html"
+        }
+      ]
+    },
+    {
+      "kind": "source_type",
+      "text": "FAQ／本文確認",
+      "links": [
+        {
+          "text": "埋蔵文化財Q＆A - 大分県ホームページ",
+          "url": "https://www.pref.oita.jp/site/kyoiku/2002343.html"
+        }
+      ]
+    },
+    {
+      "kind": "excerpt",
+      "text": "の埋蔵文化財担当係にご照会ください。",
+      "links": [
+        {
+          "text": "埋蔵文化財Q＆A - 大分県ホームページ",
+          "url": "https://www.pref.oita.jp/site/kyoiku/2002343.html"
+        }
+      ]
+    },
+    {
+      "kind": "prefecture_summary",
+      "text": "FAQのA1では県遺跡地図等を参照した上で県又は当該市町村教育委員会の担当係へ照会するよう案内。A2では地図参照の結果、予定地に包蔵地が含まれる可能性がある場合に位置と範囲を確認するよう求める。疑問時の問い合わせも案内する。",
+      "links": [
+        {
+          "text": "埋蔵文化財Q＆A - 大分県ホームページ",
+          "url": "https://www.pref.oita.jp/site/kyoiku/2002343.html"
+        }
+      ]
+    },
+    {
+      "kind": "note",
+      "text": "A1の一般的な照会案内と、A2の位置・範囲の確認条件をともに収録。 地図提供に関する観測：遺跡地図の参照・閲覧案内。 出典の確認状態：本文確認。",
+      "links": [
+        {
+          "text": "埋蔵文化財Q＆A - 大分県ホームページ",
           "url": "https://www.pref.oita.jp/site/kyoiku/2002343.html"
         }
       ]

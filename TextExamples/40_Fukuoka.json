@@ -5,14 +5,54 @@
   "region_block": "九州",
   "source_title": "埋蔵文化財包蔵地照会記載例一覧",
   "export_date": "2026-12-29",
-  "prefecture_retrieved_date": null,
+  "prefecture_retrieved_date": "2026-12-29",
   "prefecture_materials": [
     {
-      "kind": "prefecture_summary",
-      "text": "広域資料（既収集の要約）　市町村に照会　｜　地域の土地の取扱いを市町村に直接問合せ",
+      "kind": "source_title",
+      "text": "福岡県文化財データベース",
       "links": [
         {
-          "text": "広域資料（既収集の要約）　市町村に照会　｜　地域の土地の取扱いを市町村に直接問合せ",
+          "text": "福岡県文化財データベース",
+          "url": "https://www.fukuoka-bunkazai.jp/frmBuried.aspx"
+        }
+      ]
+    },
+    {
+      "kind": "source_type",
+      "text": "文化財DB案内／本文確認",
+      "links": [
+        {
+          "text": "福岡県文化財データベース",
+          "url": "https://www.fukuoka-bunkazai.jp/frmBuried.aspx"
+        }
+      ]
+    },
+    {
+      "kind": "excerpt",
+      "text": "当該市町村の文化財担当部署に直接お問い合せください。",
+      "links": [
+        {
+          "text": "福岡県文化財データベース",
+          "url": "https://www.fukuoka-bunkazai.jp/frmBuried.aspx"
+        }
+      ]
+    },
+    {
+      "kind": "prefecture_summary",
+      "text": "文化財データベースの包蔵地図と、対象土地の取扱いについて市町村文化財担当部署への直接問い合わせを案内する。",
+      "links": [
+        {
+          "text": "福岡県文化財データベース",
+          "url": "https://www.fukuoka-bunkazai.jp/frmBuried.aspx"
+        }
+      ]
+    },
+    {
+      "kind": "note",
+      "text": "土地の取扱いに関する注意。 地図提供に関する観測：県Web文化財データベース。 出典の確認状態：本文確認。",
+      "links": [
+        {
+          "text": "福岡県文化財データベース",
           "url": "https://www.fukuoka-bunkazai.jp/frmBuried.aspx"
         }
       ]

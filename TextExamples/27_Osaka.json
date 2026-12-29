@@ -5,14 +5,82 @@
   "region_block": "近畿",
   "source_title": "埋蔵文化財包蔵地照会記載例一覧",
   "export_date": "2026-12-29",
-  "prefecture_retrieved_date": null,
+  "prefecture_retrieved_date": "2026-12-29",
   "prefecture_materials": [
     {
-      "kind": "prefecture_summary",
-      "text": "広域資料（既収集の要約）　府市町村の共通資料　｜　市町村が把握し府と協議して登載。同一内容の資料を備える",
+      "kind": "source_title",
+      "text": "埋蔵文化財包蔵地（＝遺跡）に関する手続き",
       "links": [
         {
-          "text": "広域資料（既収集の要約）　府市町村の共通資料　｜　市町村が把握し府と協議して登載。同一内容の資料を備える",
+          "text": "埋蔵文化財包蔵地（＝遺跡）に関する手続き",
+          "url": "https://www.pref.osaka.lg.jp/documents/80684/k_0000-5176_1.pdf#page=1"
+        }
+      ]
+    },
+    {
+      "kind": "source_type",
+      "text": "手続フロー／本文確認",
+      "links": [
+        {
+          "text": "埋蔵文化財包蔵地（＝遺跡）に関する手続き",
+          "url": "https://www.pref.osaka.lg.jp/documents/80684/k_0000-5176_1.pdf#page=1"
+        }
+      ]
+    },
+    {
+      "kind": "excerpt",
+      "text": "隣接地については要協議",
+      "links": [
+        {
+          "text": "埋蔵文化財包蔵地（＝遺跡）に関する手続き",
+          "url": "https://www.pref.osaka.lg.jp/documents/80684/k_0000-5176_1.pdf#page=1"
+        }
+      ]
+    },
+    {
+      "kind": "prefecture_summary",
+      "text": "遺跡範囲該否の確認先として府地図情報提供システム又は市町村文化財担当への問い合わせを示す。隣接地は協議が必要とする。",
+      "links": [
+        {
+          "text": "埋蔵文化財包蔵地（＝遺跡）に関する手続き",
+          "url": "https://www.pref.osaka.lg.jp/documents/80684/k_0000-5176_1.pdf#page=1"
+        },
+        {
+          "text": "大阪府 埋蔵文化財関係資料（PDF）",
+          "url": "https://www.pref.osaka.lg.jp/documents/11437/maizou_kijun.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "kind": "note",
+      "text": "民間事業（93条）と公共事業（94条）の双方を記載したフロー。 地図提供に関する観測：府Web地図情報提供システム。 出典の確認状態：本文確認。",
+      "links": [
+        {
+          "text": "埋蔵文化財包蔵地（＝遺跡）に関する手続き",
+          "url": "https://www.pref.osaka.lg.jp/documents/80684/k_0000-5176_1.pdf#page=1"
+        },
+        {
+          "text": "大阪府 埋蔵文化財関係資料（PDF）",
+          "url": "https://www.pref.osaka.lg.jp/documents/11437/maizou_kijun.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "kind": "source_title",
+      "text": "大阪府 埋蔵文化財関係資料（PDF）",
+      "links": [
+        {
+          "text": "大阪府 埋蔵文化財関係資料（PDF）",
+          "url": "https://www.pref.osaka.lg.jp/documents/11437/maizou_kijun.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "kind": "source_type",
+      "text": "補足資料／本文確認",
+      "links": [
+        {
+          "text": "大阪府 埋蔵文化財関係資料（PDF）",
           "url": "https://www.pref.osaka.lg.jp/documents/11437/maizou_kijun.pdf#page=2"
         }
       ]

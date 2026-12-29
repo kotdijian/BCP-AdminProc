@@ -5,14 +5,54 @@
   "region_block": "北陸",
   "source_title": "埋蔵文化財包蔵地照会記載例一覧",
   "export_date": "2026-12-29",
-  "prefecture_retrieved_date": null,
+  "prefecture_retrieved_date": "2026-12-29",
   "prefecture_materials": [
     {
-      "kind": "prefecture_summary",
-      "text": "広域資料（既収集の要約）　県Web図　｜　遺跡地図等参照後に市町村へ照会",
+      "kind": "source_title",
+      "text": "埋蔵文化財Ｑ＆A - 新潟県ホームページ",
       "links": [
         {
-          "text": "広域資料（既収集の要約）　県Web図　｜　遺跡地図等参照後に市町村へ照会",
+          "text": "埋蔵文化財Ｑ＆A - 新潟県ホームページ",
+          "url": "https://www.pref.niigata.lg.jp/sec/bunka/maizoubunnkazai-qa.html"
+        }
+      ]
+    },
+    {
+      "kind": "source_type",
+      "text": "FAQ／本文確認",
+      "links": [
+        {
+          "text": "埋蔵文化財Ｑ＆A - 新潟県ホームページ",
+          "url": "https://www.pref.niigata.lg.jp/sec/bunka/maizoubunnkazai-qa.html"
+        }
+      ]
+    },
+    {
+      "kind": "excerpt",
+      "text": "当該市町村教育委員会の埋蔵文化財担当係にご照会ください。",
+      "links": [
+        {
+          "text": "埋蔵文化財Ｑ＆A - 新潟県ホームページ",
+          "url": "https://www.pref.niigata.lg.jp/sec/bunka/maizoubunnkazai-qa.html"
+        }
+      ]
+    },
+    {
+      "kind": "prefecture_summary",
+      "text": "県遺跡地図等を参照した上で当該市町村教育委員会の埋蔵文化財担当に照会するよう案内。",
+      "links": [
+        {
+          "text": "埋蔵文化財Ｑ＆A - 新潟県ホームページ",
+          "url": "https://www.pref.niigata.lg.jp/sec/bunka/maizoubunnkazai-qa.html"
+        }
+      ]
+    },
+    {
+      "kind": "note",
+      "text": "地図参照と照会を案内。 地図提供に関する観測：県遺跡地図の参照案内。 出典の確認状態：本文確認。",
+      "links": [
+        {
+          "text": "埋蔵文化財Ｑ＆A - 新潟県ホームページ",
           "url": "https://www.pref.niigata.lg.jp/sec/bunka/maizoubunnkazai-qa.html"
         }
       ]

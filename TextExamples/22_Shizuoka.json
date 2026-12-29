@@ -5,14 +5,54 @@
   "region_block": "東海（中部）",
   "source_title": "埋蔵文化財包蔵地照会記載例一覧",
   "export_date": "2026-12-29",
-  "prefecture_retrieved_date": null,
+  "prefecture_retrieved_date": "2026-12-29",
   "prefecture_materials": [
     {
-      "kind": "prefecture_summary",
-      "text": "広域資料（既収集の要約）　県Web図・市町常備　｜　概略検索可。建築計画段階で必ず市町へ",
+      "kind": "source_title",
+      "text": "ちょっと待って!!そこに遺跡はありませんか？｜静岡県公式ホームページ",
       "links": [
         {
-          "text": "広域資料（既収集の要約）　県Web図・市町常備　｜　概略検索可。建築計画段階で必ず市町へ",
+          "text": "ちょっと待って!!そこに遺跡はありませんか？｜静岡県公式ホームページ",
+          "url": "https://www.pref.shizuoka.jp/kankosports/bunkageijutsu/bunkazai/1002115/1020625.html"
+        }
+      ]
+    },
+    {
+      "kind": "source_type",
+      "text": "手続案内／本文確認",
+      "links": [
+        {
+          "text": "ちょっと待って!!そこに遺跡はありませんか？｜静岡県公式ホームページ",
+          "url": "https://www.pref.shizuoka.jp/kankosports/bunkageijutsu/bunkazai/1002115/1020625.html"
+        }
+      ]
+    },
+    {
+      "kind": "excerpt",
+      "text": "計画段階で必ず",
+      "links": [
+        {
+          "text": "ちょっと待って!!そこに遺跡はありませんか？｜静岡県公式ホームページ",
+          "url": "https://www.pref.shizuoka.jp/kankosports/bunkageijutsu/bunkazai/1002115/1020625.html"
+        }
+      ]
+    },
+    {
+      "kind": "prefecture_summary",
+      "text": "建築予定地の所在する市町教育委員会の文化財担当に計画段階で必ず遺跡の有無を問い合わせるよう求める。",
+      "links": [
+        {
+          "text": "ちょっと待って!!そこに遺跡はありませんか？｜静岡県公式ホームページ",
+          "url": "https://www.pref.shizuoka.jp/kankosports/bunkageijutsu/bunkazai/1002115/1020625.html"
+        }
+      ]
+    },
+    {
+      "kind": "note",
+      "text": "計画段階の要請。 地図提供に関する観測：県Web統合基盤GIS（概略位置）・市町教委に遺跡地図常備。 出典の確認状態：本文確認。",
+      "links": [
+        {
+          "text": "ちょっと待って!!そこに遺跡はありませんか？｜静岡県公式ホームページ",
           "url": "https://www.pref.shizuoka.jp/kankosports/bunkageijutsu/bunkazai/1002115/1020625.html"
         }
       ]

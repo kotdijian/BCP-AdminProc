@@ -5,14 +5,54 @@
   "region_block": "中国",
   "source_title": "埋蔵文化財包蔵地照会記載例一覧",
   "export_date": "2026-12-29",
-  "prefecture_retrieved_date": null,
+  "prefecture_retrieved_date": "2026-12-29",
   "prefecture_materials": [
     {
-      "kind": "prefecture_summary",
-      "text": "広域資料（既収集の要約）　県Web図　｜　開発予定地の自治体へ必ず確認。大学DBと県の案内を区別",
+      "kind": "source_title",
+      "text": "島根県：埋蔵文化財（トップ / くらし / 文化・スポーツ / 文化財 / 島根県の文化財 / 埋蔵文化財）",
       "links": [
         {
-          "text": "広域資料（既収集の要約）　県Web図　｜　開発予定地の自治体へ必ず確認。大学DBと県の案内を区別",
+          "text": "島根県：埋蔵文化財（トップ / くらし / 文化・スポーツ / 文化財 / 島根県の文化財 / 埋蔵文化財）",
+          "url": "https://www.pref.shimane.lg.jp/life/bunka/bunkazai/shimane/maizoubunnkazainohogo/"
+        }
+      ]
+    },
+    {
+      "kind": "source_type",
+      "text": "手続・地図案内／本文確認",
+      "links": [
+        {
+          "text": "島根県：埋蔵文化財（トップ / くらし / 文化・スポーツ / 文化財 / 島根県の文化財 / 埋蔵文化財）",
+          "url": "https://www.pref.shimane.lg.jp/life/bunka/bunkazai/shimane/maizoubunnkazainohogo/"
+        }
+      ]
+    },
+    {
+      "kind": "excerpt",
+      "text": "必ず開発予定地の自治体の埋蔵文化財主管課へお問合せください。",
+      "links": [
+        {
+          "text": "島根県：埋蔵文化財（トップ / くらし / 文化・スポーツ / 文化財 / 島根県の文化財 / 埋蔵文化財）",
+          "url": "https://www.pref.shimane.lg.jp/life/bunka/bunkazai/shimane/maizoubunnkazainohogo/"
+        }
+      ]
+    },
+    {
+      "kind": "prefecture_summary",
+      "text": "地図を公開するとともに確認は開発予定地の自治体の埋蔵文化財主管課へ必ず問い合わせるよう求める。",
+      "links": [
+        {
+          "text": "島根県：埋蔵文化財（トップ / くらし / 文化・スポーツ / 文化財 / 島根県の文化財 / 埋蔵文化財）",
+          "url": "https://www.pref.shimane.lg.jp/life/bunka/bunkazai/shimane/maizoubunnkazainohogo/"
+        }
+      ]
+    },
+    {
+      "kind": "note",
+      "text": "開発予定地の確認要請。 地図提供に関する観測：県Web遺跡地図。 出典の確認状態：本文確認。",
+      "links": [
+        {
+          "text": "島根県：埋蔵文化財（トップ / くらし / 文化・スポーツ / 文化財 / 島根県の文化財 / 埋蔵文化財）",
           "url": "https://www.pref.shimane.lg.jp/life/bunka/bunkazai/shimane/maizoubunnkazainohogo/"
         }
       ]

@@ -5,14 +5,54 @@
   "region_block": "関東",
   "source_title": "埋蔵文化財包蔵地照会記載例一覧",
   "export_date": "2026-12-29",
-  "prefecture_retrieved_date": null,
+  "prefecture_retrieved_date": "2026-12-29",
   "prefecture_materials": [
     {
-      "kind": "prefecture_summary",
-      "text": "広域資料（既収集の要約）　市町村公開方針　｜　県承認後に市町村が地図・一覧を公開。図書館・博物館でも閲覧",
+      "kind": "source_title",
+      "text": "２ 埋蔵文化財包蔵地の把握と周知に関する基準について",
       "links": [
         {
-          "text": "広域資料（既収集の要約）　市町村公開方針　｜　県承認後に市町村が地図・一覧を公開。図書館・博物館でも閲覧",
+          "text": "２ 埋蔵文化財包蔵地の把握と周知に関する基準について",
+          "url": "https://www.pref.nagano.lg.jp/bunkashinko/maibun/documents/haakusyu.pdf#page=5"
+        }
+      ]
+    },
+    {
+      "kind": "source_type",
+      "text": "行政基準／本文確認・制度資料",
+      "links": [
+        {
+          "text": "２ 埋蔵文化財包蔵地の把握と周知に関する基準について",
+          "url": "https://www.pref.nagano.lg.jp/bunkashinko/maibun/documents/haakusyu.pdf#page=5"
+        }
+      ]
+    },
+    {
+      "kind": "excerpt",
+      "text": "地図や一覧表をＷｅｂ上で公開し",
+      "links": [
+        {
+          "text": "２ 埋蔵文化財包蔵地の把握と周知に関する基準について",
+          "url": "https://www.pref.nagano.lg.jp/bunkashinko/maibun/documents/haakusyu.pdf#page=5"
+        }
+      ]
+    },
+    {
+      "kind": "prefecture_summary",
+      "text": "包蔵地の位置・範囲を住民が確認できる地図等の整備、閲覧場所の確保、Web公開、問い合わせ先の明示を求める行政基準。",
+      "links": [
+        {
+          "text": "２ 埋蔵文化財包蔵地の把握と周知に関する基準について",
+          "url": "https://www.pref.nagano.lg.jp/bunkashinko/maibun/documents/haakusyu.pdf#page=5"
+        }
+      ]
+    },
+    {
+      "kind": "note",
+      "text": "行政側の提供方針であり事業者の一般的な個別照会義務とは別。 地図提供に関する観測：地図・一覧の閲覧及びWeb公開を推進。 出典の確認状態：本文確認・制度資料。",
+      "links": [
+        {
+          "text": "２ 埋蔵文化財包蔵地の把握と周知に関する基準について",
           "url": "https://www.pref.nagano.lg.jp/bunkashinko/maibun/documents/haakusyu.pdf#page=5"
         }
       ]

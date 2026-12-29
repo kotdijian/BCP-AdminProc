@@ -5,15 +5,83 @@
   "region_block": "九州",
   "source_title": "埋蔵文化財包蔵地照会記載例一覧",
   "export_date": "2026-12-29",
-  "prefecture_retrieved_date": null,
+  "prefecture_retrieved_date": "2026-12-29",
   "prefecture_materials": [
     {
-      "kind": "prefecture_summary",
-      "text": "広域資料（既収集の要約）　県立センター地図　｜　遺跡の取扱いと発見時の相談。県全域の行政判断用地図は未確認",
+      "kind": "source_title",
+      "text": "鹿児島県教育委員会／埋蔵文化財の取扱いについて",
       "links": [
         {
-          "text": "広域資料（既収集の要約）　県立センター地図　｜　遺跡の取扱いと発見時の相談。県全域の行政判断用地図は未確認",
+          "text": "鹿児島県教育委員会／埋蔵文化財の取扱いについて",
           "url": "https://www.pref.kagoshima.jp/kyoiku-bunka/bunkazai/new/sinngikai/maizoubunnkazai.html"
+        }
+      ]
+    },
+    {
+      "kind": "source_type",
+      "text": "発見時の手続案内／本文確認・関連資料",
+      "links": [
+        {
+          "text": "鹿児島県教育委員会／埋蔵文化財の取扱いについて",
+          "url": "https://www.pref.kagoshima.jp/kyoiku-bunka/bunkazai/new/sinngikai/maizoubunnkazai.html"
+        }
+      ]
+    },
+    {
+      "kind": "excerpt",
+      "text": "土木工事中に埋蔵文化財が見つかったときは",
+      "links": [
+        {
+          "text": "鹿児島県教育委員会／埋蔵文化財の取扱いについて",
+          "url": "https://www.pref.kagoshima.jp/kyoiku-bunka/bunkazai/new/sinngikai/maizoubunnkazai.html"
+        }
+      ]
+    },
+    {
+      "kind": "prefecture_summary",
+      "text": "工事中の発見時にいったん工事を止め地元市町村教育委員会へ連絡するよう案内。別途県立埋蔵文化財センターの遺跡地図を確認した。",
+      "links": [
+        {
+          "text": "鹿児島県教育委員会／埋蔵文化財の取扱いについて",
+          "url": "https://www.pref.kagoshima.jp/kyoiku-bunka/bunkazai/new/sinngikai/maizoubunnkazai.html"
+        },
+        {
+          "text": "遺跡地図 - 〖鹿児島県立埋蔵文化財センター〗",
+          "url": "https://www2.jomon-no-mori.jp/kmai_public2/index.php?app=map&mode=area"
+        }
+      ]
+    },
+    {
+      "kind": "note",
+      "text": "発見時の連絡であり事前の包蔵地該否照会要請は未確認。 地図提供に関する観測：県立センターWeb遺跡地図。 出典の確認状態：本文確認・関連資料。",
+      "links": [
+        {
+          "text": "鹿児島県教育委員会／埋蔵文化財の取扱いについて",
+          "url": "https://www.pref.kagoshima.jp/kyoiku-bunka/bunkazai/new/sinngikai/maizoubunnkazai.html"
+        },
+        {
+          "text": "遺跡地図 - 〖鹿児島県立埋蔵文化財センター〗",
+          "url": "https://www2.jomon-no-mori.jp/kmai_public2/index.php?app=map&mode=area"
+        }
+      ]
+    },
+    {
+      "kind": "source_title",
+      "text": "遺跡地図 - 〖鹿児島県立埋蔵文化財センター〗",
+      "links": [
+        {
+          "text": "遺跡地図 - 〖鹿児島県立埋蔵文化財センター〗",
+          "url": "https://www2.jomon-no-mori.jp/kmai_public2/index.php?app=map&mode=area"
+        }
+      ]
+    },
+    {
+      "kind": "source_type",
+      "text": "補足資料／本文確認",
+      "links": [
+        {
+          "text": "遺跡地図 - 〖鹿児島県立埋蔵文化財センター〗",
+          "url": "https://www2.jomon-no-mori.jp/kmai_public2/index.php?app=map&mode=area"
         }
       ]
     }

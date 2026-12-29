@@ -5,14 +5,54 @@
   "region_block": "中国",
   "source_title": "埋蔵文化財包蔵地照会記載例一覧",
   "export_date": "2026-12-29",
-  "prefecture_retrieved_date": null,
+  "prefecture_retrieved_date": "2026-12-29",
   "prefecture_materials": [
     {
-      "kind": "prefecture_summary",
-      "text": "広域資料（既収集の要約）　県Web図　｜　遺跡・周辺の工事での取扱いと工事内容の協議",
+      "kind": "source_title",
+      "text": "埋蔵文化財（遺跡） - おかやま全県統合型GIS | 利用許諾 -",
       "links": [
         {
-          "text": "広域資料（既収集の要約）　県Web図　｜　遺跡・周辺の工事での取扱いと工事内容の協議",
+          "text": "埋蔵文化財（遺跡） - おかやま全県統合型GIS | 利用許諾 -",
+          "url": "https://www.gis.pref.okayama.jp/pref-okayama/Agreement?IsPost=False&MapId=15&RequestPage=%2Fpref-okayama%2FMap%3Fmid%3D15%26mpx%3D134.17425854709418%26mpy%3D34.665983483411765%26bsw%3D1320%26bsh%3D954"
+        }
+      ]
+    },
+    {
+      "kind": "source_type",
+      "text": "GIS利用許諾／検索索引本文確認・直接取得不可",
+      "links": [
+        {
+          "text": "埋蔵文化財（遺跡） - おかやま全県統合型GIS | 利用許諾 -",
+          "url": "https://www.gis.pref.okayama.jp/pref-okayama/Agreement?IsPost=False&MapId=15&RequestPage=%2Fpref-okayama%2FMap%3Fmid%3D15%26mpx%3D134.17425854709418%26mpy%3D34.665983483411765%26bsw%3D1320%26bsh%3D954"
+        }
+      ]
+    },
+    {
+      "kind": "excerpt",
+      "text": "遺跡の範囲についても、現状で確定しないものが多くあります。",
+      "links": [
+        {
+          "text": "埋蔵文化財（遺跡） - おかやま全県統合型GIS | 利用許諾 -",
+          "url": "https://www.gis.pref.okayama.jp/pref-okayama/Agreement?IsPost=False&MapId=15&RequestPage=%2Fpref-okayama%2FMap%3Fmid%3D15%26mpx%3D134.17425854709418%26mpy%3D34.665983483411765%26bsw%3D1320%26bsh%3D954"
+        }
+      ]
+    },
+    {
+      "kind": "prefecture_summary",
+      "text": "県統合GISの遺跡情報について、掲載遺跡以外にも未発見遺跡の存在が想定され、遺跡の範囲も確定していないものが多いと説明。",
+      "links": [
+        {
+          "text": "埋蔵文化財（遺跡） - おかやま全県統合型GIS | 利用許諾 -",
+          "url": "https://www.gis.pref.okayama.jp/pref-okayama/Agreement?IsPost=False&MapId=15&RequestPage=%2Fpref-okayama%2FMap%3Fmid%3D15%26mpx%3D134.17425854709418%26mpy%3D34.665983483411765%26bsw%3D1320%26bsh%3D954"
+        }
+      ]
+    },
+    {
+      "kind": "note",
+      "text": "利用条件本文は検索索引で確認。個別照会要請の一般的範囲は未確認。 地図提供に関する観測：県Web統合GIS。 出典の確認状態：検索索引本文確認・直接取得不可。",
+      "links": [
+        {
+          "text": "埋蔵文化財（遺跡） - おかやま全県統合型GIS | 利用許諾 -",
           "url": "https://www.gis.pref.okayama.jp/pref-okayama/Agreement?IsPost=False&MapId=15&RequestPage=%2Fpref-okayama%2FMap%3Fmid%3D15%26mpx%3D134.17425854709418%26mpy%3D34.665983483411765%26bsw%3D1320%26bsh%3D954"
         }
       ]

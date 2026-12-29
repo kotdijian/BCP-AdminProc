@@ -5,8 +5,59 @@
   "region_block": "関東",
   "source_title": "埋蔵文化財包蔵地照会記載例一覧",
   "export_date": "2026-12-29",
-  "prefecture_retrieved_date": null,
-  "prefecture_materials": [],
+  "prefecture_retrieved_date": "2026-12-29",
+  "prefecture_materials": [
+    {
+      "kind": "source_title",
+      "text": "開発時の埋蔵文化財取扱い手続きについて - 群馬県ホームページ(文化遺産課)",
+      "links": [
+        {
+          "text": "開発時の埋蔵文化財取扱い手続きについて - 群馬県ホームページ(文化遺産課)",
+          "url": "https://www.pref.gunma.jp/page/5194.html"
+        }
+      ]
+    },
+    {
+      "kind": "source_type",
+      "text": "手続案内／本文確認",
+      "links": [
+        {
+          "text": "開発時の埋蔵文化財取扱い手続きについて - 群馬県ホームページ(文化遺産課)",
+          "url": "https://www.pref.gunma.jp/page/5194.html"
+        }
+      ]
+    },
+    {
+      "kind": "excerpt",
+      "text": "市町村教育委員会に確認してください。",
+      "links": [
+        {
+          "text": "開発時の埋蔵文化財取扱い手続きについて - 群馬県ホームページ(文化遺産課)",
+          "url": "https://www.pref.gunma.jp/page/5194.html"
+        }
+      ]
+    },
+    {
+      "kind": "prefecture_summary",
+      "text": "事業地内に遺跡があるか否かを市町村教育委員会に事前確認するよう求める。地図上の範囲は確定的ではない。",
+      "links": [
+        {
+          "text": "開発時の埋蔵文化財取扱い手続きについて - 群馬県ホームページ(文化遺産課)",
+          "url": "https://www.pref.gunma.jp/page/5194.html"
+        }
+      ]
+    },
+    {
+      "kind": "note",
+      "text": "事業地の有無確認の呼びかけ。 地図提供に関する観測：遺跡地図の案内。 出典の確認状態：本文確認。",
+      "links": [
+        {
+          "text": "開発時の埋蔵文化財取扱い手続きについて - 群馬県ホームページ(文化遺産課)",
+          "url": "https://www.pref.gunma.jp/page/5194.html"
+        }
+      ]
+    }
+  ],
   "section_notes": [],
   "municipalities": [
     {

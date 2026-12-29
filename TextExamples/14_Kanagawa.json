@@ -5,8 +5,59 @@
   "region_block": "関東",
   "source_title": "埋蔵文化財包蔵地照会記載例一覧",
   "export_date": "2026-12-29",
-  "prefecture_retrieved_date": null,
-  "prefecture_materials": [],
+  "prefecture_retrieved_date": "2026-12-29",
+  "prefecture_materials": [
+    {
+      "kind": "source_title",
+      "text": "神奈川県環境影響評価技術指針解説（令和4年1月1日改定）第16 文化財",
+      "links": [
+        {
+          "text": "神奈川県環境影響評価技術指針解説（令和4年1月1日改定）第16 文化財",
+          "url": "https://www.pref.kanagawa.jp/documents/20665/16bunkazai.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "kind": "source_type",
+      "text": "環境影響評価技術資料／本文確認・限定資料",
+      "links": [
+        {
+          "text": "神奈川県環境影響評価技術指針解説（令和4年1月1日改定）第16 文化財",
+          "url": "https://www.pref.kanagawa.jp/documents/20665/16bunkazai.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "kind": "excerpt",
+      "text": "周知の埋蔵文化財包蔵地の確認",
+      "links": [
+        {
+          "text": "神奈川県環境影響評価技術指針解説（令和4年1月1日改定）第16 文化財",
+          "url": "https://www.pref.kanagawa.jp/documents/20665/16bunkazai.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "kind": "prefecture_summary",
+      "text": "環境影響評価対象事業の調査手順図で周知の包蔵地の確認に教育委員会への事前相談を位置付ける。",
+      "links": [
+        {
+          "text": "神奈川県環境影響評価技術指針解説（令和4年1月1日改定）第16 文化財",
+          "url": "https://www.pref.kanagawa.jp/documents/20665/16bunkazai.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "kind": "note",
+      "text": "環境影響評価対象事業の記述。すべての開発事業への一般的照会要請は未確認。 地図提供に関する観測：この資料から一般公開状況は未確認。 出典の確認状態：本文確認・限定資料。",
+      "links": [
+        {
+          "text": "神奈川県環境影響評価技術指針解説（令和4年1月1日改定）第16 文化財",
+          "url": "https://www.pref.kanagawa.jp/documents/20665/16bunkazai.pdf#page=2"
+        }
+      ]
+    }
+  ],
   "section_notes": [],
   "municipalities": [
     {

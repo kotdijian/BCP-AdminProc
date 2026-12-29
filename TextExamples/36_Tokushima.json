@@ -5,14 +5,54 @@
   "region_block": "四国",
   "source_title": "埋蔵文化財包蔵地照会記載例一覧",
   "export_date": "2026-12-29",
-  "prefecture_retrieved_date": null,
+  "prefecture_retrieved_date": "2026-12-29",
   "prefecture_materials": [
     {
-      "kind": "prefecture_summary",
-      "text": "広域資料（既収集の要約）　県・市町村窓口　｜　包蔵地内の工事は市町村又は県へ",
+      "kind": "source_title",
+      "text": "徳島県遺跡地図について｜徳島県ホームページ",
       "links": [
         {
-          "text": "広域資料（既収集の要約）　県・市町村窓口　｜　包蔵地内の工事は市町村又は県へ",
+          "text": "徳島県遺跡地図について｜徳島県ホームページ",
+          "url": "https://www.pref.tokushima.lg.jp/ippannokata/kyoiku/bunka/2006013000035/"
+        }
+      ]
+    },
+    {
+      "kind": "source_type",
+      "text": "地図案内／本文確認",
+      "links": [
+        {
+          "text": "徳島県遺跡地図について｜徳島県ホームページ",
+          "url": "https://www.pref.tokushima.lg.jp/ippannokata/kyoiku/bunka/2006013000035/"
+        }
+      ]
+    },
+    {
+      "kind": "excerpt",
+      "text": "周知の埋蔵文化財包蔵地内で土木工事等を行う場合は",
+      "links": [
+        {
+          "text": "徳島県遺跡地図について｜徳島県ホームページ",
+          "url": "https://www.pref.tokushima.lg.jp/ippannokata/kyoiku/bunka/2006013000035/"
+        }
+      ]
+    },
+    {
+      "kind": "prefecture_summary",
+      "text": "包蔵地内で土木工事等を行う場合は事前に市町村教育委員会又は県文化資源活用課に問い合わせるよう求める。",
+      "links": [
+        {
+          "text": "徳島県遺跡地図について｜徳島県ホームページ",
+          "url": "https://www.pref.tokushima.lg.jp/ippannokata/kyoiku/bunka/2006013000035/"
+        }
+      ]
+    },
+    {
+      "kind": "note",
+      "text": "包蔵地内事業を対象とする文言。 地図提供に関する観測：県文化資源活用課・市町村教委で閲覧。 出典の確認状態：本文確認。",
+      "links": [
+        {
+          "text": "徳島県遺跡地図について｜徳島県ホームページ",
           "url": "https://www.pref.tokushima.lg.jp/ippannokata/kyoiku/bunka/2006013000035/"
         }
       ]

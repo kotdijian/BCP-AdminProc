@@ -5,14 +5,54 @@
   "region_block": "四国",
   "source_title": "埋蔵文化財包蔵地照会記載例一覧",
   "export_date": "2026-12-29",
-  "prefecture_retrieved_date": null,
+  "prefecture_retrieved_date": "2026-12-29",
   "prefecture_materials": [
     {
-      "kind": "prefecture_summary",
-      "text": "広域資料（既収集の要約）　県Web図　｜　開発に関する有無照会様式と文化財地図情報システム",
+      "kind": "source_title",
+      "text": "埋蔵文化財に関する諸手続き（開発事業者） | 高知県",
       "links": [
         {
-          "text": "広域資料（既収集の要約）　県Web図　｜　開発に関する有無照会様式と文化財地図情報システム",
+          "text": "埋蔵文化財に関する諸手続き（開発事業者） | 高知県",
+          "url": "https://www.pref.kochi.lg.jp/doc/2022041200070/"
+        }
+      ]
+    },
+    {
+      "kind": "source_type",
+      "text": "手続・様式案内／本文確認",
+      "links": [
+        {
+          "text": "埋蔵文化財に関する諸手続き（開発事業者） | 高知県",
+          "url": "https://www.pref.kochi.lg.jp/doc/2022041200070/"
+        }
+      ]
+    },
+    {
+      "kind": "excerpt",
+      "text": "埋蔵文化財の所在の有無及びその取扱いについて",
+      "links": [
+        {
+          "text": "埋蔵文化財に関する諸手続き（開発事業者） | 高知県",
+          "url": "https://www.pref.kochi.lg.jp/doc/2022041200070/"
+        }
+      ]
+    },
+    {
+      "kind": "prefecture_summary",
+      "text": "開発（建設工事等を含む）をしようとする者は、市町村又は市町村教育委員会経由で県に提出するよう説明し、開発事業立案時の所在の有無・取扱いの照会様式を公開する。",
+      "links": [
+        {
+          "text": "埋蔵文化財に関する諸手続き（開発事業者） | 高知県",
+          "url": "https://www.pref.kochi.lg.jp/doc/2022041200070/"
+        }
+      ]
+    },
+    {
+      "kind": "note",
+      "text": "地図公開と照会様式公開を区別。 地図提供に関する観測：照会様式の公開。 出典の確認状態：本文確認。",
+      "links": [
+        {
+          "text": "埋蔵文化財に関する諸手続き（開発事業者） | 高知県",
           "url": "https://www.pref.kochi.lg.jp/doc/2022041200070/"
         }
       ]

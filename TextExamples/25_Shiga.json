@@ -5,14 +5,54 @@
   "region_block": "近畿",
   "source_title": "埋蔵文化財包蔵地照会記載例一覧",
   "export_date": "2026-12-29",
-  "prefecture_retrieved_date": null,
+  "prefecture_retrieved_date": "2026-12-29",
   "prefecture_materials": [
     {
-      "kind": "prefecture_summary",
-      "text": "広域資料（既収集の要約）　県図・利用停止表示　｜　県センターに利用不可の表示。市町での抜粋公開とは別",
+      "kind": "source_title",
+      "text": "埋蔵文化財センター｜滋賀県",
       "links": [
         {
-          "text": "広域資料（既収集の要約）　県図・利用停止表示　｜　県センターに利用不可の表示。市町での抜粋公開とは別",
+          "text": "埋蔵文化財センター｜滋賀県",
+          "url": "https://www.pref.shiga.lg.jp/sd00/2584.html"
+        }
+      ]
+    },
+    {
+      "kind": "source_type",
+      "text": "センター案内／本文確認・関連資料",
+      "links": [
+        {
+          "text": "埋蔵文化財センター｜滋賀県",
+          "url": "https://www.pref.shiga.lg.jp/sd00/2584.html"
+        }
+      ]
+    },
+    {
+      "kind": "excerpt",
+      "text": "滋賀県遺跡地図※ただいまご利用になれません。",
+      "links": [
+        {
+          "text": "埋蔵文化財センター｜滋賀県",
+          "url": "https://www.pref.shiga.lg.jp/sd00/2584.html"
+        }
+      ]
+    },
+    {
+      "kind": "prefecture_summary",
+      "text": "埋蔵文化財センターのページに県遺跡地図の利用不可表示がある。",
+      "links": [
+        {
+          "text": "埋蔵文化財センター｜滋賀県",
+          "url": "https://www.pref.shiga.lg.jp/sd00/2584.html"
+        }
+      ]
+    },
+    {
+      "kind": "note",
+      "text": "当日の案内表示に基づく。一般の個別照会要請は未確認。 地図提供に関する観測：県Web遺跡地図（利用不可表示）。 出典の確認状態：本文確認・関連資料。",
+      "links": [
+        {
+          "text": "埋蔵文化財センター｜滋賀県",
           "url": "https://www.pref.shiga.lg.jp/sd00/2584.html"
         }
       ]

@@ -5,8 +5,87 @@
   "region_block": "関東",
   "source_title": "埋蔵文化財包蔵地照会記載例一覧",
   "export_date": "2026-12-29",
-  "prefecture_retrieved_date": null,
-  "prefecture_materials": [],
+  "prefecture_retrieved_date": "2026-12-29",
+  "prefecture_materials": [
+    {
+      "kind": "source_title",
+      "text": "千葉県埋蔵文化財取扱要綱・改正に係る基準（平成18年10月施行分）",
+      "links": [
+        {
+          "text": "千葉県埋蔵文化財取扱要綱・改正に係る基準（平成18年10月施行分）",
+          "url": "https://apply.e-tumo.jp/pref-chiba-d/downloadForm/downloader?fileId=3536c8be98d800ca5aaaf360c4435a1e410535372b1f793aaae6f80ae6b6e64d5504372d6501632989339ae3bfdd0844da5ab14f8d810e479efc15f290327d5fd5136aa063d9def4a320035277c3fb7993405de834dd9c96a9de89a95c8d967ea8925ba3803f5c4b541304801dff30df91a631df1b63194d801a441546484e194758b0fd128fcbcce23dfefa059744c7ae2f9ae4e25e444e20250523080507#page=17"
+        }
+      ]
+    },
+    {
+      "kind": "source_type",
+      "text": "取扱要綱・改正説明／本文確認・制度資料",
+      "links": [
+        {
+          "text": "千葉県埋蔵文化財取扱要綱・改正に係る基準（平成18年10月施行分）",
+          "url": "https://apply.e-tumo.jp/pref-chiba-d/downloadForm/downloader?fileId=3536c8be98d800ca5aaaf360c4435a1e410535372b1f793aaae6f80ae6b6e64d5504372d6501632989339ae3bfdd0844da5ab14f8d810e479efc15f290327d5fd5136aa063d9def4a320035277c3fb7993405de834dd9c96a9de89a95c8d967ea8925ba3803f5c4b541304801dff30df91a631df1b63194d801a441546484e194758b0fd128fcbcce23dfefa059744c7ae2f9ae4e25e444e20250523080507#page=17"
+        }
+      ]
+    },
+    {
+      "kind": "excerpt",
+      "text": "原則として廃止し，手続きの簡素化を図るものであること。",
+      "links": [
+        {
+          "text": "千葉県埋蔵文化財取扱要綱・改正に係る基準（平成18年10月施行分）",
+          "url": "https://apply.e-tumo.jp/pref-chiba-d/downloadForm/downloader?fileId=3536c8be98d800ca5aaaf360c4435a1e410535372b1f793aaae6f80ae6b6e64d5504372d6501632989339ae3bfdd0844da5ab14f8d810e479efc15f290327d5fd5136aa063d9def4a320035277c3fb7993405de834dd9c96a9de89a95c8d967ea8925ba3803f5c4b541304801dff30df91a631df1b63194d801a441546484e194758b0fd128fcbcce23dfefa059744c7ae2f9ae4e25e444e20250523080507#page=17"
+        }
+      ]
+    },
+    {
+      "kind": "prefecture_summary",
+      "text": "平成18年10月施行の取扱要綱改正の説明は、民間開発事業者に例外なく文書で照会させる行政指導を原則廃止したと明記。公共事業については第94条に基づく事前協議を充実する。",
+      "links": [
+        {
+          "text": "千葉県埋蔵文化財取扱要綱・改正に係る基準（平成18年10月施行分）",
+          "url": "https://apply.e-tumo.jp/pref-chiba-d/downloadForm/downloader?fileId=3536c8be98d800ca5aaaf360c4435a1e410535372b1f793aaae6f80ae6b6e64d5504372d6501632989339ae3bfdd0844da5ab14f8d810e479efc15f290327d5fd5136aa063d9def4a320035277c3fb7993405de834dd9c96a9de89a95c8d967ea8925ba3803f5c4b541304801dff30df91a631df1b63194d801a441546484e194758b0fd128fcbcce23dfefa059744c7ae2f9ae4e25e444e20250523080507#page=17"
+        },
+        {
+          "text": "ちば情報マップ | 利用許諾",
+          "url": "https://map.pref.chiba.lg.jp/pref-chiba/Agreement?IsPost=False&MapId=30&RequestPage=%2Fpref-chiba%2FMAP%3Flinkid%3Db88b39f4-6fcd-4f05-81c3-7bfd82efdab1%26mid%3D30%26"
+        }
+      ]
+    },
+    {
+      "kind": "note",
+      "text": "改正時の制度資料であり現行の全受付運用を保証しない。地図案内の本文直接取得不可。 地図提供に関する観測：県Web遺跡地図の案内（検索索引）。 出典の確認状態：本文確認・制度資料。",
+      "links": [
+        {
+          "text": "千葉県埋蔵文化財取扱要綱・改正に係る基準（平成18年10月施行分）",
+          "url": "https://apply.e-tumo.jp/pref-chiba-d/downloadForm/downloader?fileId=3536c8be98d800ca5aaaf360c4435a1e410535372b1f793aaae6f80ae6b6e64d5504372d6501632989339ae3bfdd0844da5ab14f8d810e479efc15f290327d5fd5136aa063d9def4a320035277c3fb7993405de834dd9c96a9de89a95c8d967ea8925ba3803f5c4b541304801dff30df91a631df1b63194d801a441546484e194758b0fd128fcbcce23dfefa059744c7ae2f9ae4e25e444e20250523080507#page=17"
+        },
+        {
+          "text": "ちば情報マップ | 利用許諾",
+          "url": "https://map.pref.chiba.lg.jp/pref-chiba/Agreement?IsPost=False&MapId=30&RequestPage=%2Fpref-chiba%2FMAP%3Flinkid%3Db88b39f4-6fcd-4f05-81c3-7bfd82efdab1%26mid%3D30%26"
+        }
+      ]
+    },
+    {
+      "kind": "source_title",
+      "text": "ちば情報マップ | 利用許諾",
+      "links": [
+        {
+          "text": "ちば情報マップ | 利用許諾",
+          "url": "https://map.pref.chiba.lg.jp/pref-chiba/Agreement?IsPost=False&MapId=30&RequestPage=%2Fpref-chiba%2FMAP%3Flinkid%3Db88b39f4-6fcd-4f05-81c3-7bfd82efdab1%26mid%3D30%26"
+        }
+      ]
+    },
+    {
+      "kind": "source_type",
+      "text": "補足資料／検索索引本文確認・直接取得不可",
+      "links": [
+        {
+          "text": "ちば情報マップ | 利用許諾",
+          "url": "https://map.pref.chiba.lg.jp/pref-chiba/Agreement?IsPost=False&MapId=30&RequestPage=%2Fpref-chiba%2FMAP%3Flinkid%3Db88b39f4-6fcd-4f05-81c3-7bfd82efdab1%26mid%3D30%26"
+        }
+      ]
+    }
+  ],
   "section_notes": [],
   "municipalities": [
     {

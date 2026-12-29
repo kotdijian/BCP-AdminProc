@@ -5,14 +5,82 @@
   "region_block": "東北",
   "source_title": "埋蔵文化財包蔵地照会記載例一覧",
   "export_date": "2026-12-29",
-  "prefecture_retrieved_date": null,
+  "prefecture_retrieved_date": "2026-12-29",
   "prefecture_materials": [
     {
-      "kind": "prefecture_summary",
-      "text": "広域資料（既収集の要約）　県Web図　｜　包蔵地・指定文化財を地図・文字・写真で公開。照会範囲は未確定",
+      "kind": "source_title",
+      "text": "文化財保護Ⅲ",
       "links": [
         {
-          "text": "広域資料（既収集の要約）　県Web図　｜　包蔵地・指定文化財を地図・文字・写真で公開。照会範囲は未確定",
+          "text": "文化財保護Ⅲ",
+          "url": "https://www.pref.akita.lg.jp/uploads/public/archive_0000009699_00/%E6%83%85%E3%82%BB%E6%B8%88/%E6%96%87%E5%8C%96%E8%B2%A1%E4%BF%9D%E8%AD%B7%E2%85%A2.pdf#page=41"
+        }
+      ]
+    },
+    {
+      "kind": "source_type",
+      "text": "行政資料（手順図）／本文確認・関連資料",
+      "links": [
+        {
+          "text": "文化財保護Ⅲ",
+          "url": "https://www.pref.akita.lg.jp/uploads/public/archive_0000009699_00/%E6%83%85%E3%82%BB%E6%B8%88/%E6%96%87%E5%8C%96%E8%B2%A1%E4%BF%9D%E8%AD%B7%E2%85%A2.pdf#page=41"
+        }
+      ]
+    },
+    {
+      "kind": "excerpt",
+      "text": "埋蔵文化財包蔵地の有無および取り扱いの協議",
+      "links": [
+        {
+          "text": "文化財保護Ⅲ",
+          "url": "https://www.pref.akita.lg.jp/uploads/public/archive_0000009699_00/%E6%83%85%E3%82%BB%E6%B8%88/%E6%96%87%E5%8C%96%E8%B2%A1%E4%BF%9D%E8%AD%B7%E2%85%A2.pdf#page=41"
+        }
+      ]
+    },
+    {
+      "kind": "prefecture_summary",
+      "text": "県の保護行政資料の工程図では、開発計画に続いて包蔵地の有無と取扱いの協議を位置付ける。県の文化財地図サービスの案内も存在する。",
+      "links": [
+        {
+          "text": "文化財保護Ⅲ",
+          "url": "https://www.pref.akita.lg.jp/uploads/public/archive_0000009699_00/%E6%83%85%E3%82%BB%E6%B8%88/%E6%96%87%E5%8C%96%E8%B2%A1%E4%BF%9D%E8%AD%B7%E2%85%A2.pdf#page=41"
+        },
+        {
+          "text": "秋田県遺跡地図情報ガイド | 秋田県遺跡地図情報",
+          "url": "https://common3.pref.akita.lg.jp/heritage-map/guide/index.html"
+        }
+      ]
+    },
+    {
+      "kind": "note",
+      "text": "工程図は事業者向けの一律の照会要請文とは区別。地図案内は検索索引で確認。 地図提供に関する観測：県Web文化財地図（案内の検索索引）。 出典の確認状態：本文確認・関連資料。",
+      "links": [
+        {
+          "text": "文化財保護Ⅲ",
+          "url": "https://www.pref.akita.lg.jp/uploads/public/archive_0000009699_00/%E6%83%85%E3%82%BB%E6%B8%88/%E6%96%87%E5%8C%96%E8%B2%A1%E4%BF%9D%E8%AD%B7%E2%85%A2.pdf#page=41"
+        },
+        {
+          "text": "秋田県遺跡地図情報ガイド | 秋田県遺跡地図情報",
+          "url": "https://common3.pref.akita.lg.jp/heritage-map/guide/index.html"
+        }
+      ]
+    },
+    {
+      "kind": "source_title",
+      "text": "秋田県遺跡地図情報ガイド | 秋田県遺跡地図情報",
+      "links": [
+        {
+          "text": "秋田県遺跡地図情報ガイド | 秋田県遺跡地図情報",
+          "url": "https://common3.pref.akita.lg.jp/heritage-map/guide/index.html"
+        }
+      ]
+    },
+    {
+      "kind": "source_type",
+      "text": "補足資料／検索索引本文確認・直接取得不可",
+      "links": [
+        {
+          "text": "秋田県遺跡地図情報ガイド | 秋田県遺跡地図情報",
           "url": "https://common3.pref.akita.lg.jp/heritage-map/guide/index.html"
         }
       ]

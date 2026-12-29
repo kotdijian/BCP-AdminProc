@@ -5,14 +5,54 @@
   "region_block": "東北",
   "source_title": "埋蔵文化財包蔵地照会記載例一覧",
   "export_date": "2026-12-29",
-  "prefecture_retrieved_date": null,
+  "prefecture_retrieved_date": "2026-12-29",
   "prefecture_materials": [
     {
-      "kind": "prefecture_summary",
-      "text": "広域資料（既収集の要約）　県Web図・SHP　｜　事業前に市町村へ必ず問合せ。広域計画を例示",
+      "kind": "source_title",
+      "text": "岩手県 - 岩手県の埋蔵文化財",
       "links": [
         {
-          "text": "広域資料（既収集の要約）　県Web図・SHP　｜　事業前に市町村へ必ず問合せ。広域計画を例示",
+          "text": "岩手県 - 岩手県の埋蔵文化財",
+          "url": "https://www.pref.iwate.jp/kyouikubunka/bunka/bunkazai/1006815.html"
+        }
+      ]
+    },
+    {
+      "kind": "source_type",
+      "text": "案内／本文確認",
+      "links": [
+        {
+          "text": "岩手県 - 岩手県の埋蔵文化財",
+          "url": "https://www.pref.iwate.jp/kyouikubunka/bunka/bunkazai/1006815.html"
+        }
+      ]
+    },
+    {
+      "kind": "excerpt",
+      "text": "本地図のみで遺跡の有無を判断せずに",
+      "links": [
+        {
+          "text": "岩手県 - 岩手県の埋蔵文化財",
+          "url": "https://www.pref.iwate.jp/kyouikubunka/bunka/bunkazai/1006815.html"
+        }
+      ]
+    },
+    {
+      "kind": "prefecture_summary",
+      "text": "地図だけで遺跡の有無を判断せず、事業実施前に地元市町村教育委員会へ必ず問い合わせるよう求める。",
+      "links": [
+        {
+          "text": "岩手県 - 岩手県の埋蔵文化財",
+          "url": "https://www.pref.iwate.jp/kyouikubunka/bunka/bunkazai/1006815.html"
+        }
+      ]
+    },
+    {
+      "kind": "note",
+      "text": "地図の精度・範囲の留保あり。 地図提供に関する観測：県Web地図・地理データ。 出典の確認状態：本文確認。",
+      "links": [
+        {
+          "text": "岩手県 - 岩手県の埋蔵文化財",
           "url": "https://www.pref.iwate.jp/kyouikubunka/bunka/bunkazai/1006815.html"
         }
       ]

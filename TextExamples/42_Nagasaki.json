@@ -5,14 +5,82 @@
   "region_block": "九州",
   "source_title": "埋蔵文化財包蔵地照会記載例一覧",
   "export_date": "2026-12-29",
-  "prefecture_retrieved_date": null,
+  "prefecture_retrieved_date": "2026-12-29",
   "prefecture_materials": [
     {
-      "kind": "prefecture_summary",
-      "text": "広域資料（既収集の要約）　県Web図　｜　一時休止の告知でシステムを確認。現在の稼働状況は別途確認",
+      "kind": "source_title",
+      "text": "文化財の広場本文 - 長崎県ホームページ",
       "links": [
         {
-          "text": "広域資料（既収集の要約）　県Web図　｜　一時休止の告知でシステムを確認。現在の稼働状況は別途確認",
+          "text": "文化財の広場本文 - 長崎県ホームページ",
+          "url": "https://www.pref.nagasaki.lg.jp/bunrui/kanko-kyoiku-bunka/bukazai-sekaiisan/bunkazai/bunkazainohiroba/body.html"
+        }
+      ]
+    },
+    {
+      "kind": "source_type",
+      "text": "文化財案内／本文確認",
+      "links": [
+        {
+          "text": "文化財の広場本文 - 長崎県ホームページ",
+          "url": "https://www.pref.nagasaki.lg.jp/bunrui/kanko-kyoiku-bunka/bukazai-sekaiisan/bunkazai/bunkazainohiroba/body.html"
+        }
+      ]
+    },
+    {
+      "kind": "excerpt",
+      "text": "必ず該当する地区の市町文化財担当部局にご相談ください",
+      "links": [
+        {
+          "text": "文化財の広場本文 - 長崎県ホームページ",
+          "url": "https://www.pref.nagasaki.lg.jp/bunrui/kanko-kyoiku-bunka/bukazai-sekaiisan/bunkazai/bunkazainohiroba/body.html"
+        }
+      ]
+    },
+    {
+      "kind": "prefecture_summary",
+      "text": "県文化財ページに遺跡地図の案内と該当地区の市町文化財担当部局への相談の注意を掲載。地図の一時休止に関する別の告知も確認した。",
+      "links": [
+        {
+          "text": "文化財の広場本文 - 長崎県ホームページ",
+          "url": "https://www.pref.nagasaki.lg.jp/bunrui/kanko-kyoiku-bunka/bukazai-sekaiisan/bunkazai/bunkazainohiroba/body.html"
+        },
+        {
+          "text": "「長崎県遺跡地図」システムメンテナンスに伴うサイトの一時休止について - 長崎県ホームページ",
+          "url": "https://www.pref.nagasaki.jp/doc/56759.html"
+        }
+      ]
+    },
+    {
+      "kind": "note",
+      "text": "地図の実稼働は未確認。相談の適用条件は原資料を参照。 地図提供に関する観測：県Web遺跡地図（休止告知あり）。 出典の確認状態：本文確認。",
+      "links": [
+        {
+          "text": "文化財の広場本文 - 長崎県ホームページ",
+          "url": "https://www.pref.nagasaki.lg.jp/bunrui/kanko-kyoiku-bunka/bukazai-sekaiisan/bunkazai/bunkazainohiroba/body.html"
+        },
+        {
+          "text": "「長崎県遺跡地図」システムメンテナンスに伴うサイトの一時休止について - 長崎県ホームページ",
+          "url": "https://www.pref.nagasaki.jp/doc/56759.html"
+        }
+      ]
+    },
+    {
+      "kind": "source_title",
+      "text": "「長崎県遺跡地図」システムメンテナンスに伴うサイトの一時休止について - 長崎県ホームページ",
+      "links": [
+        {
+          "text": "「長崎県遺跡地図」システムメンテナンスに伴うサイトの一時休止について - 長崎県ホームページ",
+          "url": "https://www.pref.nagasaki.jp/doc/56759.html"
+        }
+      ]
+    },
+    {
+      "kind": "source_type",
+      "text": "補足資料／本文確認",
+      "links": [
+        {
+          "text": "「長崎県遺跡地図」システムメンテナンスに伴うサイトの一時休止について - 長崎県ホームページ",
           "url": "https://www.pref.nagasaki.jp/doc/56759.html"
         }
       ]

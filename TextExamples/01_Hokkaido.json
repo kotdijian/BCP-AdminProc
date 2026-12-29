@@ -5,14 +5,54 @@
   "region_block": "北海道",
   "source_title": "埋蔵文化財包蔵地照会記載例一覧",
   "export_date": "2026-12-29",
-  "prefecture_retrieved_date": null,
+  "prefecture_retrieved_date": "2026-12-29",
   "prefecture_materials": [
     {
-      "kind": "prefecture_summary",
-      "text": "広域資料（既収集の要約）　道Web図　｜　境界は照会。包蔵地と隣接地の工事は必ず連絡",
+      "kind": "source_title",
+      "text": "北の遺跡案内 - 教育庁生涯学習推進局文化財・博物館課",
       "links": [
         {
-          "text": "広域資料（既収集の要約）　道Web図　｜　境界は照会。包蔵地と隣接地の工事は必ず連絡",
+          "text": "北の遺跡案内 - 教育庁生涯学習推進局文化財・博物館課",
+          "url": "https://www.dokyoi.pref.hokkaido.lg.jp/hk/bnh/kitanoisekiannai.html"
+        }
+      ]
+    },
+    {
+      "kind": "source_type",
+      "text": "案内／本文確認",
+      "links": [
+        {
+          "text": "北の遺跡案内 - 教育庁生涯学習推進局文化財・博物館課",
+          "url": "https://www.dokyoi.pref.hokkaido.lg.jp/hk/bnh/kitanoisekiannai.html"
+        }
+      ]
+    },
+    {
+      "kind": "excerpt",
+      "text": "埋蔵文化財包蔵地及びその隣接地で土木工事等を計画される際には、必ず",
+      "links": [
+        {
+          "text": "北の遺跡案内 - 教育庁生涯学習推進局文化財・博物館課",
+          "url": "https://www.dokyoi.pref.hokkaido.lg.jp/hk/bnh/kitanoisekiannai.html"
+        }
+      ]
+    },
+    {
+      "kind": "prefecture_summary",
+      "text": "包蔵地及び隣接地で土木工事等を計画する場合は市町村又は道の文化財担当へ連絡を求める。境界近傍についても問い合わせを案内。",
+      "links": [
+        {
+          "text": "北の遺跡案内 - 教育庁生涯学習推進局文化財・博物館課",
+          "url": "https://www.dokyoi.pref.hokkaido.lg.jp/hk/bnh/kitanoisekiannai.html"
+        }
+      ]
+    },
+    {
+      "kind": "note",
+      "text": "対象は包蔵地・隣接地。 地図提供に関する観測：道Web遺跡地図。 出典の確認状態：本文確認。",
+      "links": [
+        {
+          "text": "北の遺跡案内 - 教育庁生涯学習推進局文化財・博物館課",
           "url": "https://www.dokyoi.pref.hokkaido.lg.jp/hk/bnh/kitanoisekiannai.html"
         }
       ]

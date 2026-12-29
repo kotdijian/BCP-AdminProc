@@ -5,14 +5,54 @@
   "region_block": "中国",
   "source_title": "埋蔵文化財包蔵地照会記載例一覧",
   "export_date": "2026-12-29",
-  "prefecture_retrieved_date": null,
+  "prefecture_retrieved_date": "2026-12-29",
   "prefecture_materials": [
     {
-      "kind": "prefecture_summary",
-      "text": "広域資料（既収集の要約）　県オープンデータ　｜　最新情報は各市町に確認",
+      "kind": "source_title",
+      "text": "山口県遺跡地図 - データセット - CKAN",
       "links": [
         {
-          "text": "広域資料（既収集の要約）　県オープンデータ　｜　最新情報は各市町に確認",
+          "text": "山口県遺跡地図 - データセット - CKAN",
+          "url": "https://yamaguchi-opendata.jp/ckan/dataset/iseki-test"
+        }
+      ]
+    },
+    {
+      "kind": "source_type",
+      "text": "オープンデータ案内／本文確認",
+      "links": [
+        {
+          "text": "山口県遺跡地図 - データセット - CKAN",
+          "url": "https://yamaguchi-opendata.jp/ckan/dataset/iseki-test"
+        }
+      ]
+    },
+    {
+      "kind": "excerpt",
+      "text": "最新の情報については、各市町の文化財保護担当課に確認をお願いします。",
+      "links": [
+        {
+          "text": "山口県遺跡地図 - データセット - CKAN",
+          "url": "https://yamaguchi-opendata.jp/ckan/dataset/iseki-test"
+        }
+      ]
+    },
+    {
+      "kind": "prefecture_summary",
+      "text": "遺跡地図データを公開し、最新情報は各市町の文化財保護担当課で確認するよう求める。",
+      "links": [
+        {
+          "text": "山口県遺跡地図 - データセット - CKAN",
+          "url": "https://yamaguchi-opendata.jp/ckan/dataset/iseki-test"
+        }
+      ]
+    },
+    {
+      "kind": "note",
+      "text": "最新情報についての確認。 地図提供に関する観測：県遺跡地図オープンデータ。 出典の確認状態：本文確認。",
+      "links": [
+        {
+          "text": "山口県遺跡地図 - データセット - CKAN",
           "url": "https://yamaguchi-opendata.jp/ckan/dataset/iseki-test"
         }
       ]

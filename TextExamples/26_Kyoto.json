@@ -5,14 +5,54 @@
   "region_block": "近畿",
   "source_title": "埋蔵文化財包蔵地照会記載例一覧",
   "export_date": "2026-12-29",
-  "prefecture_retrieved_date": null,
+  "prefecture_retrieved_date": "2026-12-29",
   "prefecture_materials": [
     {
-      "kind": "prefecture_summary",
-      "text": "広域資料（既収集の要約）　府Web図　｜　最新・詳細は市町村等へ。相楽東部３町村は広域連合教委",
+      "kind": "source_title",
+      "text": "京都府内の埋蔵文化財 | 京都府教育委員会 文化財保護課",
       "links": [
         {
-          "text": "広域資料（既収集の要約）　府Web図　｜　最新・詳細は市町村等へ。相楽東部３町村は広域連合教委",
+          "text": "京都府内の埋蔵文化財 | 京都府教育委員会 文化財保護課",
+          "url": "https://www.kyoto-be.ne.jp/bunkazai/cms/?page_id=1431"
+        }
+      ]
+    },
+    {
+      "kind": "source_type",
+      "text": "案内／本文確認",
+      "links": [
+        {
+          "text": "京都府内の埋蔵文化財 | 京都府教育委員会 文化財保護課",
+          "url": "https://www.kyoto-be.ne.jp/bunkazai/cms/?page_id=1431"
+        }
+      ]
+    },
+    {
+      "kind": "excerpt",
+      "text": "最新の情報及び詳細な範囲は各市町村教育委員会等",
+      "links": [
+        {
+          "text": "京都府内の埋蔵文化財 | 京都府教育委員会 文化財保護課",
+          "url": "https://www.kyoto-be.ne.jp/bunkazai/cms/?page_id=1431"
+        }
+      ]
+    },
+    {
+      "kind": "prefecture_summary",
+      "text": "県内包蔵地を公開し、最新の情報及び詳細な範囲は市町村教育委員会等で確認するよう案内。包蔵地内の取扱いも説明。",
+      "links": [
+        {
+          "text": "京都府内の埋蔵文化財 | 京都府教育委員会 文化財保護課",
+          "url": "https://www.kyoto-be.ne.jp/bunkazai/cms/?page_id=1431"
+        }
+      ]
+    },
+    {
+      "kind": "note",
+      "text": "最新情報・詳細範囲の確認と包蔵地内の手続を区別。 地図提供に関する観測：府Web遺跡地図。 出典の確認状態：本文確認。",
+      "links": [
+        {
+          "text": "京都府内の埋蔵文化財 | 京都府教育委員会 文化財保護課",
           "url": "https://www.kyoto-be.ne.jp/bunkazai/cms/?page_id=1431"
         }
       ]

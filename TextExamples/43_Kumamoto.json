@@ -5,14 +5,54 @@
   "region_block": "九州",
   "source_title": "埋蔵文化財包蔵地照会記載例一覧",
   "export_date": "2026-12-29",
-  "prefecture_retrieved_date": null,
+  "prefecture_retrieved_date": "2026-12-29",
   "prefecture_materials": [
     {
-      "kind": "prefecture_summary",
-      "text": "広域資料（既収集の要約）　県Web図・窓口　｜　熊本市域は市サービスを別に利用。県・市町村窓口も可",
+      "kind": "source_title",
+      "text": "熊本県遺跡地図を閲覧する - 熊本県ホームページ",
       "links": [
         {
-          "text": "広域資料（既収集の要約）　県Web図・窓口　｜　熊本市域は市サービスを別に利用。県・市町村窓口も可",
+          "text": "熊本県遺跡地図を閲覧する - 熊本県ホームページ",
+          "url": "https://www.pref.kumamoto.jp/soshiki/125/90282.html"
+        }
+      ]
+    },
+    {
+      "kind": "source_type",
+      "text": "地図案内／本文確認",
+      "links": [
+        {
+          "text": "熊本県遺跡地図を閲覧する - 熊本県ホームページ",
+          "url": "https://www.pref.kumamoto.jp/soshiki/125/90282.html"
+        }
+      ]
+    },
+    {
+      "kind": "excerpt",
+      "text": "該当する地区の市町村文化財担当部局あるいは熊本県文化課",
+      "links": [
+        {
+          "text": "熊本県遺跡地図を閲覧する - 熊本県ホームページ",
+          "url": "https://www.pref.kumamoto.jp/soshiki/125/90282.html"
+        }
+      ]
+    },
+    {
+      "kind": "prefecture_summary",
+      "text": "包蔵地内での工事等について市町村文化財担当又は県文化課に必ず相談するよう求める。熊本市の地図は対象外として別案内。",
+      "links": [
+        {
+          "text": "熊本県遺跡地図を閲覧する - 熊本県ホームページ",
+          "url": "https://www.pref.kumamoto.jp/soshiki/125/90282.html"
+        }
+      ]
+    },
+    {
+      "kind": "note",
+      "text": "地図における対象区域・相談条件を区別。 地図提供に関する観測：県Web遺跡地図（熊本市除く）。 出典の確認状態：本文確認。",
+      "links": [
+        {
+          "text": "熊本県遺跡地図を閲覧する - 熊本県ホームページ",
           "url": "https://www.pref.kumamoto.jp/soshiki/125/90282.html"
         }
       ]

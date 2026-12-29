@@ -5,8 +5,87 @@
   "region_block": "関東",
   "source_title": "埋蔵文化財包蔵地照会記載例一覧",
   "export_date": "2026-12-29",
-  "prefecture_retrieved_date": null,
-  "prefecture_materials": [],
+  "prefecture_retrieved_date": "2026-12-29",
+  "prefecture_materials": [
+    {
+      "kind": "source_title",
+      "text": "埋蔵文化財包蔵地の取扱いと手続き｜お知らせ｜とちぎの文化財",
+      "links": [
+        {
+          "text": "埋蔵文化財包蔵地の取扱いと手続き｜お知らせ｜とちぎの文化財",
+          "url": "https://bunkazai.pref.tochigi.lg.jp/information/502/"
+        }
+      ]
+    },
+    {
+      "kind": "source_type",
+      "text": "手続案内／本文確認",
+      "links": [
+        {
+          "text": "埋蔵文化財包蔵地の取扱いと手続き｜お知らせ｜とちぎの文化財",
+          "url": "https://bunkazai.pref.tochigi.lg.jp/information/502/"
+        }
+      ]
+    },
+    {
+      "kind": "excerpt",
+      "text": "この地図を基に、遺跡の有無や取り扱いを判断することとなります。",
+      "links": [
+        {
+          "text": "埋蔵文化財包蔵地の取扱いと手続き｜お知らせ｜とちぎの文化財",
+          "url": "https://bunkazai.pref.tochigi.lg.jp/information/502/"
+        }
+      ]
+    },
+    {
+      "kind": "prefecture_summary",
+      "text": "県の案内は遺跡地図を基礎に遺跡の有無・取扱いを判断することを説明する。企業立地ガイドでは事業計画が具体化したら市町と速やかに事前協議するよう案内。",
+      "links": [
+        {
+          "text": "埋蔵文化財包蔵地の取扱いと手続き｜お知らせ｜とちぎの文化財",
+          "url": "https://bunkazai.pref.tochigi.lg.jp/information/502/"
+        },
+        {
+          "text": "文化財保護法 詳細｜栃木県企業立地ガイド",
+          "url": "https://kigyoricchi.pref.tochigi.lg.jp/procedures/744/"
+        }
+      ]
+    },
+    {
+      "kind": "note",
+      "text": "企業立地ガイドの要請は資料の性格を区別。 地図提供に関する観測：県遺跡地図。 出典の確認状態：本文確認。",
+      "links": [
+        {
+          "text": "埋蔵文化財包蔵地の取扱いと手続き｜お知らせ｜とちぎの文化財",
+          "url": "https://bunkazai.pref.tochigi.lg.jp/information/502/"
+        },
+        {
+          "text": "文化財保護法 詳細｜栃木県企業立地ガイド",
+          "url": "https://kigyoricchi.pref.tochigi.lg.jp/procedures/744/"
+        }
+      ]
+    },
+    {
+      "kind": "source_title",
+      "text": "文化財保護法 詳細｜栃木県企業立地ガイド",
+      "links": [
+        {
+          "text": "文化財保護法 詳細｜栃木県企業立地ガイド",
+          "url": "https://kigyoricchi.pref.tochigi.lg.jp/procedures/744/"
+        }
+      ]
+    },
+    {
+      "kind": "source_type",
+      "text": "補足資料／本文確認",
+      "links": [
+        {
+          "text": "文化財保護法 詳細｜栃木県企業立地ガイド",
+          "url": "https://kigyoricchi.pref.tochigi.lg.jp/procedures/744/"
+        }
+      ]
+    }
+  ],
   "section_notes": [],
   "municipalities": [
     {

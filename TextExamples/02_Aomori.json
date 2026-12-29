@@ -5,14 +5,54 @@
   "region_block": "東北",
   "source_title": "埋蔵文化財包蔵地照会記載例一覧",
   "export_date": "2026-12-29",
-  "prefecture_retrieved_date": null,
+  "prefecture_retrieved_date": "2026-12-29",
   "prefecture_materials": [
     {
-      "kind": "prefecture_summary",
-      "text": "広域資料（既収集の要約）　県Web図　｜　開発計画時は必ず市町村又は県へ照会・協議",
+      "kind": "source_title",
+      "text": "青森県遺跡地図｜青森県庁ウェブサイト Aomori Prefectural Government",
       "links": [
         {
-          "text": "広域資料（既収集の要約）　県Web図　｜　開発計画時は必ず市町村又は県へ照会・協議",
+          "text": "青森県遺跡地図｜青森県庁ウェブサイト Aomori Prefectural Government",
+          "url": "https://www.pref.aomori.lg.jp/soshiki/kyoiku/e-bunka/isekitizu.html"
+        }
+      ]
+    },
+    {
+      "kind": "source_type",
+      "text": "案内／本文確認",
+      "links": [
+        {
+          "text": "青森県遺跡地図｜青森県庁ウェブサイト Aomori Prefectural Government",
+          "url": "https://www.pref.aomori.lg.jp/soshiki/kyoiku/e-bunka/isekitizu.html"
+        }
+      ]
+    },
+    {
+      "kind": "excerpt",
+      "text": "開発事業を計画される場合には、必ず",
+      "links": [
+        {
+          "text": "青森県遺跡地図｜青森県庁ウェブサイト Aomori Prefectural Government",
+          "url": "https://www.pref.aomori.lg.jp/soshiki/kyoiku/e-bunka/isekitizu.html"
+        }
+      ]
+    },
+    {
+      "kind": "prefecture_summary",
+      "text": "開発事業の計画時に当該市町村教育委員会又は県教育委員会文化財保護課へ照会・協議するよう求める。",
+      "links": [
+        {
+          "text": "青森県遺跡地図｜青森県庁ウェブサイト Aomori Prefectural Government",
+          "url": "https://www.pref.aomori.lg.jp/soshiki/kyoiku/e-bunka/isekitizu.html"
+        }
+      ]
+    },
+    {
+      "kind": "note",
+      "text": "計画段階の要請。 地図提供に関する観測：県Web遺跡地図（PDF）。 出典の確認状態：本文確認。",
+      "links": [
+        {
+          "text": "青森県遺跡地図｜青森県庁ウェブサイト Aomori Prefectural Government",
           "url": "https://www.pref.aomori.lg.jp/soshiki/kyoiku/e-bunka/isekitizu.html"
         }
       ]

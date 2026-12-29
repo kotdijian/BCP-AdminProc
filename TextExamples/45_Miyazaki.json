@@ -5,14 +5,54 @@
   "region_block": "九州",
   "source_title": "埋蔵文化財包蔵地照会記載例一覧",
   "export_date": "2026-12-29",
-  "prefecture_retrieved_date": null,
+  "prefecture_retrieved_date": "2026-12-29",
   "prefecture_materials": [
     {
-      "kind": "prefecture_summary",
-      "text": "広域資料（既収集の要約）　届出資料　｜　県の届出案内。一般照会の対象や全県の包蔵地公開は未確認",
+      "kind": "source_title",
+      "text": "規制等の内容－7 文化財 2 埋蔵文化財についての規制（届出）",
       "links": [
         {
-          "text": "広域資料（既収集の要約）　届出資料　｜　県の届出案内。一般照会の対象や全県の包蔵地公開は未確認",
+          "text": "規制等の内容－7 文化財 2 埋蔵文化財についての規制（届出）",
+          "url": "https://www.pref.miyazaki.lg.jp/documents/101521/101521_20250813181854-1.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "kind": "source_type",
+      "text": "規制・届出案内／本文確認・関連資料",
+      "links": [
+        {
+          "text": "規制等の内容－7 文化財 2 埋蔵文化財についての規制（届出）",
+          "url": "https://www.pref.miyazaki.lg.jp/documents/101521/101521_20250813181854-1.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "kind": "excerpt",
+      "text": "周知の埋蔵文化財包蔵地において土木工事等を行おうとする場合は",
+      "links": [
+        {
+          "text": "規制等の内容－7 文化財 2 埋蔵文化財についての規制（届出）",
+          "url": "https://www.pref.miyazaki.lg.jp/documents/101521/101521_20250813181854-1.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "kind": "prefecture_summary",
+      "text": "包蔵地での工事に関する第93条の届出及び相談窓口（県・関係市町村教育委員会）を掲載。",
+      "links": [
+        {
+          "text": "規制等の内容－7 文化財 2 埋蔵文化財についての規制（届出）",
+          "url": "https://www.pref.miyazaki.lg.jp/documents/101521/101521_20250813181854-1.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "kind": "note",
+      "text": "法定届出案内。一般の事業計画時の該否照会要請は未確認。 地図提供に関する観測：提供方法は未確認。 出典の確認状態：本文確認・関連資料。",
+      "links": [
+        {
+          "text": "規制等の内容－7 文化財 2 埋蔵文化財についての規制（届出）",
           "url": "https://www.pref.miyazaki.lg.jp/documents/101521/101521_20250813181854-1.pdf#page=2"
         }
       ]

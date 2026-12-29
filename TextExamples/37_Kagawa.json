@@ -5,14 +5,54 @@
   "region_block": "四国",
   "source_title": "埋蔵文化財包蔵地照会記載例一覧",
   "export_date": "2026-12-29",
-  "prefecture_retrieved_date": null,
+  "prefecture_retrieved_date": "2026-12-29",
   "prefecture_materials": [
     {
-      "kind": "prefecture_summary",
-      "text": "広域資料（既収集の要約）　県PDF図　｜　図と相談を選択。大規模開発なら区域外でも相談",
+      "kind": "source_title",
+      "text": "埋蔵文化財の取扱いと手続き｜香川県教育委員会",
       "links": [
         {
-          "text": "広域資料（既収集の要約）　県PDF図　｜　図と相談を選択。大規模開発なら区域外でも相談",
+          "text": "埋蔵文化財の取扱いと手続き｜香川県教育委員会",
+          "url": "https://www.pref.kagawa.lg.jp/kenkyoui/bunkazai/1020650/1020676/1020677.html"
+        }
+      ]
+    },
+    {
+      "kind": "source_type",
+      "text": "手続案内／本文確認",
+      "links": [
+        {
+          "text": "埋蔵文化財の取扱いと手続き｜香川県教育委員会",
+          "url": "https://www.pref.kagawa.lg.jp/kenkyoui/bunkazai/1020650/1020676/1020677.html"
+        }
+      ]
+    },
+    {
+      "kind": "excerpt",
+      "text": "遺跡の有無に関わらず市町の文化財担当課に相談してください。",
+      "links": [
+        {
+          "text": "埋蔵文化財の取扱いと手続き｜香川県教育委員会",
+          "url": "https://www.pref.kagawa.lg.jp/kenkyoui/bunkazai/1020650/1020676/1020677.html"
+        }
+      ]
+    },
+    {
+      "kind": "prefecture_summary",
+      "text": "一般の土木工事では計画地内の遺跡有無を県遺跡地図で確認するか、市町の文化財担当課に相談するよう案内。大規模開発では遺跡有無にかかわらず相談するよう求める。",
+      "links": [
+        {
+          "text": "埋蔵文化財の取扱いと手続き｜香川県教育委員会",
+          "url": "https://www.pref.kagawa.lg.jp/kenkyoui/bunkazai/1020650/1020676/1020677.html"
+        }
+      ]
+    },
+    {
+      "kind": "note",
+      "text": "大規模開発に係る無条件相談を一般規模と区別。 地図提供に関する観測：県遺跡地図案内。 出典の確認状態：本文確認。",
+      "links": [
+        {
+          "text": "埋蔵文化財の取扱いと手続き｜香川県教育委員会",
           "url": "https://www.pref.kagawa.lg.jp/kenkyoui/bunkazai/1020650/1020676/1020677.html"
         }
       ]

@@ -5,14 +5,82 @@
   "region_block": "北陸",
   "source_title": "埋蔵文化財包蔵地照会記載例一覧",
   "export_date": "2026-12-29",
-  "prefecture_retrieved_date": null,
+  "prefecture_retrieved_date": "2026-12-29",
   "prefecture_materials": [
     {
-      "kind": "prefecture_summary",
-      "text": "広域資料（既収集の要約）　県Web図　｜　福井の文化財に遺跡地図の入口",
+      "kind": "source_title",
+      "text": "センターの仕事 | 福井県ホームページ",
       "links": [
         {
-          "text": "広域資料（既収集の要約）　県Web図　｜　福井の文化財に遺跡地図の入口",
+          "text": "センターの仕事 | 福井県ホームページ",
+          "url": "https://www.pref.fukui.lg.jp/doc/maibun-c/sigoto.html"
+        }
+      ]
+    },
+    {
+      "kind": "source_type",
+      "text": "センター案内／本文確認",
+      "links": [
+        {
+          "text": "センターの仕事 | 福井県ホームページ",
+          "url": "https://www.pref.fukui.lg.jp/doc/maibun-c/sigoto.html"
+        }
+      ]
+    },
+    {
+      "kind": "excerpt",
+      "text": "遺跡・史跡周辺で工事等を計画している場合は",
+      "links": [
+        {
+          "text": "センターの仕事 | 福井県ホームページ",
+          "url": "https://www.pref.fukui.lg.jp/doc/maibun-c/sigoto.html"
+        }
+      ]
+    },
+    {
+      "kind": "prefecture_summary",
+      "text": "遺跡・史跡周辺で工事を計画する場合は事前に各市町の文化財担当又は県の担当に照会するよう求める。",
+      "links": [
+        {
+          "text": "センターの仕事 | 福井県ホームページ",
+          "url": "https://www.pref.fukui.lg.jp/doc/maibun-c/sigoto.html"
+        },
+        {
+          "text": "埋蔵文化財遺跡地図 | 福井県文化財ページ",
+          "url": "https://bunkazai.pref.fukui.lg.jp/buried_map"
+        }
+      ]
+    },
+    {
+      "kind": "note",
+      "text": "対象は遺跡・史跡周辺。 地図提供に関する観測：県Web遺跡地図。 出典の確認状態：本文確認。",
+      "links": [
+        {
+          "text": "センターの仕事 | 福井県ホームページ",
+          "url": "https://www.pref.fukui.lg.jp/doc/maibun-c/sigoto.html"
+        },
+        {
+          "text": "埋蔵文化財遺跡地図 | 福井県文化財ページ",
+          "url": "https://bunkazai.pref.fukui.lg.jp/buried_map"
+        }
+      ]
+    },
+    {
+      "kind": "source_title",
+      "text": "埋蔵文化財遺跡地図 | 福井県文化財ページ",
+      "links": [
+        {
+          "text": "埋蔵文化財遺跡地図 | 福井県文化財ページ",
+          "url": "https://bunkazai.pref.fukui.lg.jp/buried_map"
+        }
+      ]
+    },
+    {
+      "kind": "source_type",
+      "text": "補足資料／本文確認",
+      "links": [
+        {
+          "text": "埋蔵文化財遺跡地図 | 福井県文化財ページ",
           "url": "https://bunkazai.pref.fukui.lg.jp/buried_map"
         }
       ]

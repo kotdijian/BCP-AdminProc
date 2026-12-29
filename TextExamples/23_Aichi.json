@@ -5,14 +5,82 @@
   "region_block": "東海（中部）",
   "source_title": "埋蔵文化財包蔵地照会記載例一覧",
   "export_date": "2026-12-29",
-  "prefecture_retrieved_date": null,
+  "prefecture_retrieved_date": "2026-12-29",
   "prefecture_materials": [
     {
-      "kind": "prefecture_summary",
-      "text": "広域資料（既収集の要約）　県Web図　｜　マップあいちの埋蔵文化財表示。作図誤差に注意",
+      "kind": "source_title",
+      "text": "文化財の保存と活用―守り伝える歴史の香り― - 愛知県",
       "links": [
         {
-          "text": "広域資料（既収集の要約）　県Web図　｜　マップあいちの埋蔵文化財表示。作図誤差に注意",
+          "text": "文化財の保存と活用―守り伝える歴史の香り― - 愛知県",
+          "url": "https://www.pref.aichi.jp/soshiki/bunkazai/0000009001.html"
+        }
+      ]
+    },
+    {
+      "kind": "source_type",
+      "text": "文化財保護案内／本文確認・関連資料",
+      "links": [
+        {
+          "text": "文化財の保存と活用―守り伝える歴史の香り― - 愛知県",
+          "url": "https://www.pref.aichi.jp/soshiki/bunkazai/0000009001.html"
+        }
+      ]
+    },
+    {
+      "kind": "excerpt",
+      "text": "遺跡を開発する場合は、届出・通知が必要です。",
+      "links": [
+        {
+          "text": "文化財の保存と活用―守り伝える歴史の香り― - 愛知県",
+          "url": "https://www.pref.aichi.jp/soshiki/bunkazai/0000009001.html"
+        }
+      ]
+    },
+    {
+      "kind": "prefecture_summary",
+      "text": "土木工事等で遺跡を開発する場合の届出・通知を案内し、民間と公共事業の調査対応機関を区別する。県GISの入口を確認。",
+      "links": [
+        {
+          "text": "文化財の保存と活用―守り伝える歴史の香り― - 愛知県",
+          "url": "https://www.pref.aichi.jp/soshiki/bunkazai/0000009001.html"
+        },
+        {
+          "text": "マップあいち",
+          "url": "https://maps.pref.aichi.jp/map/view/map.jsp?mid=20055"
+        }
+      ]
+    },
+    {
+      "kind": "note",
+      "text": "一般の開発事業に対する個別照会要請は未確認。 地図提供に関する観測：県GIS入口（地図表示未確認）。 出典の確認状態：本文確認・関連資料。",
+      "links": [
+        {
+          "text": "文化財の保存と活用―守り伝える歴史の香り― - 愛知県",
+          "url": "https://www.pref.aichi.jp/soshiki/bunkazai/0000009001.html"
+        },
+        {
+          "text": "マップあいち",
+          "url": "https://maps.pref.aichi.jp/map/view/map.jsp?mid=20055"
+        }
+      ]
+    },
+    {
+      "kind": "source_title",
+      "text": "マップあいち",
+      "links": [
+        {
+          "text": "マップあいち",
+          "url": "https://maps.pref.aichi.jp/map/view/map.jsp?mid=20055"
+        }
+      ]
+    },
+    {
+      "kind": "source_type",
+      "text": "補足資料／入口確認・地図本文未確認",
+      "links": [
+        {
+          "text": "マップあいち",
           "url": "https://maps.pref.aichi.jp/map/view/map.jsp?mid=20055"
         }
       ]

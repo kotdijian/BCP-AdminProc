@@ -5,15 +5,55 @@
   "region_block": "東北",
   "source_title": "埋蔵文化財包蔵地照会記載例一覧",
   "export_date": "2026-12-29",
-  "prefecture_retrieved_date": null,
+  "prefecture_retrieved_date": "2026-12-29",
   "prefecture_materials": [
     {
-      "kind": "prefecture_summary",
-      "text": "広域資料（既収集の要約）　閲覧方針　｜　常時閲覧できる状態での管理を規定。県全域の現行Web図は未確認",
+      "kind": "source_title",
+      "text": "埋蔵文化財発掘調査等取扱い基準（平成12年4月）",
       "links": [
         {
-          "text": "広域資料（既収集の要約）　閲覧方針　｜　常時閲覧できる状態での管理を規定。県全域の現行Web図は未確認",
-          "url": "https://wwwcms.pref.fukushima.jp/uploaded/attachment/640529.pdf#page=3"
+          "text": "埋蔵文化財発掘調査等取扱い基準（平成12年4月）",
+          "url": "https://www.pref.fukushima.lg.jp/uploaded/attachment/640529.pdf#page=3"
+        }
+      ]
+    },
+    {
+      "kind": "source_type",
+      "text": "行政基準／本文確認・関連資料",
+      "links": [
+        {
+          "text": "埋蔵文化財発掘調査等取扱い基準（平成12年4月）",
+          "url": "https://www.pref.fukushima.lg.jp/uploaded/attachment/640529.pdf#page=3"
+        }
+      ]
+    },
+    {
+      "kind": "excerpt",
+      "text": "常時閲覧可能な状態で管理し",
+      "links": [
+        {
+          "text": "埋蔵文化財発掘調査等取扱い基準（平成12年4月）",
+          "url": "https://www.pref.fukushima.lg.jp/uploaded/attachment/640529.pdf#page=3"
+        }
+      ]
+    },
+    {
+      "kind": "prefecture_summary",
+      "text": "平成12年4月の取扱い基準は、決定された遺跡について県・市町村が地図等を常時閲覧可能にし周知措置に努めること、開発との調整で所在の有無を確認することを示す。",
+      "links": [
+        {
+          "text": "埋蔵文化財発掘調査等取扱い基準（平成12年4月）",
+          "url": "https://www.pref.fukushima.lg.jp/uploaded/attachment/640529.pdf#page=3"
+        }
+      ]
+    },
+    {
+      "kind": "note",
+      "text": "行政の措置に関する基準であり、事業者への一般的な個別照会要請は未確認。 地図提供に関する観測：地図等の常時閲覧を図る方針。 出典の確認状態：本文確認・関連資料。",
+      "links": [
+        {
+          "text": "埋蔵文化財発掘調査等取扱い基準（平成12年4月）",
+          "url": "https://www.pref.fukushima.lg.jp/uploaded/attachment/640529.pdf#page=3"
         }
       ]
     }

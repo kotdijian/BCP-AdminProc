@@ -4,6 +4,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 01000,01000-S0002,related,,,,national_prefecture,2
 01000,01000-S0003,article93_evidence,,法令原則のみ,2026-12-29,reclassified_prefecture,2
 01000,01000-S0004,department_evidence,,公式資料確認,2026-12-29,reclassified_prefecture,2
+01000,01000-S0001,prefecture_recheck,北の遺跡案内 - 教育庁生涯学習推進局文化財・博物館課,本文確認,2026-12-29,,
 01100,01100-S0001,map_or_map_entry,,,,additional_39,2
 01100,01100-S0001,primary,埋蔵文化財に関する手続き／札幌市,本文抽出・暫定,2026-12-28,additional_39,2
 01100,01100-S0001,additional_check,,,,reclassified_municipality,2
@@ -976,6 +977,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 02000,02000-S0001,collected_in_reclassification,,既収集要旨に基づく暫定,,reclassified_prefecture,3
 02000,02000-S0002,article93_evidence,,法令原則のみ,2026-12-29,reclassified_prefecture,3
 02000,02000-S0003,department_evidence,,公式資料確認,2026-12-29,reclassified_prefecture,3
+02000,02000-S0001,prefecture_recheck,青森県遺跡地図｜青森県庁ウェブサイト Aomori Prefectural Government,本文確認,2026-12-29,,
 02201,02201-S0001,primary,14　市からのお知らせ　　　　　　　　　　　　　　　　　　　　　　　　　令和8年（2026年）12月号　広報あおもり,本文抽出・暫定,2026-12-28,additional_39,181
 02201,02201-S0001,collected_in_reclassification,,本文抽出・暫定,,reclassified_municipality,181
 02201,02201-S0002,related,,,,additional_39,181
@@ -1171,6 +1173,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 03000,03000-S0002,related,,,,national_prefecture,4
 03000,03000-S0003,article93_evidence,,関連資料確認,2026-12-29,reclassified_prefecture,4
 03000,03000-S0004,department_evidence,,公式資料確認,2026-12-29,reclassified_prefecture,4
+03000,03000-S0001,prefecture_recheck,岩手県 - 岩手県の埋蔵文化財,本文確認,2026-12-29,,
 03201,03201-S0001,map_or_map_entry,,,,additional_39,221
 03201,03201-S0001,primary,埋蔵文化財の有無をご確認ください｜盛岡市公式ホームページ,本文抽出・暫定,2026-12-28,additional_39,221
 03201,03201-S0001,collected_in_reclassification,,本文抽出・暫定,,reclassified_municipality,221
@@ -1377,6 +1380,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 04000,04000-S0002,related,,,,national_prefecture,5
 04000,04000-S0003,article93_evidence,,関連資料確認,2026-12-29,reclassified_prefecture,5
 04000,04000-S0004,department_evidence,,公式資料確認,2026-12-29,reclassified_prefecture,5
+04000,04000-S0001,prefecture_recheck,宮城県遺跡地図情報トップ - 宮城県公式ウェブサイト,本文確認,2026-12-29,,
 04100,04100-S0001,primary,埋蔵文化財に関する手続き｜仙台市,本文抽出・暫定,2026-12-28,additional_39,254
 04100,04100-S0001,additional_check,,,,reclassified_municipality,254
 04100,04100-S0001,collected_in_reclassification,,本文抽出・暫定,,reclassified_municipality,254
@@ -1609,6 +1613,8 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 05000,05000-S0001,primary,秋田県遺跡地図情報ガイド | 秋田県遺跡地図情報,入口・抄録併用,,national_prefecture,6
 05000,05000-S0001,collected_in_reclassification,,既収集要旨に基づく暫定,,reclassified_prefecture,6
 05000,05000-S0002,article93_evidence,,法令原則のみ,2026-12-29,reclassified_prefecture,6
+05000,05000-S0003,prefecture_recheck,文化財保護Ⅲ,本文確認・関連資料,2026-12-29,,
+05000,05000-S0001,prefecture_recheck_support,秋田県遺跡地図情報ガイド | 秋田県遺跡地図情報,検索索引本文確認・直接取得不可,2026-12-29,,
 05201,05201-S0001,primary,埋蔵文化財の取り扱いについて｜秋田市公式サイト,本文抽出・暫定,2026-12-28,additional_39,289
 05201,05201-S0001,collected_in_reclassification,,本文抽出・暫定,,reclassified_municipality,289
 05201,05201-S0002,related,,,,additional_39,289
@@ -1734,6 +1740,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 06000,06000-S0001,collected_in_reclassification,,既収集要旨に基づく暫定,,reclassified_prefecture,7
 06000,06000-S0002,related,,,,national_prefecture,7
 06000,06000-S0003,article93_evidence,,法令原則のみ,2026-12-29,reclassified_prefecture,7
+06000,06000-S0001,prefecture_recheck,埋蔵文化財の取扱いFAQ | 山形県,本文確認,2026-12-29,,
 06201,06201-S0001,primary,山形市　PDF（資料名要確認）,本文抽出・暫定,2026-12-28,additional_39,314
 06201,06201-S0001,collected_in_reclassification,,本文抽出・暫定,,reclassified_municipality,314
 06201,06201-S0002,related,,,,additional_39,314
@@ -1935,6 +1942,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 07000,07000-S0002,related,,,,national_prefecture,8
 07000,07000-S0003,article93_evidence,,関連資料確認,2026-12-29,reclassified_prefecture,8
 07000,07000-S0004,department_evidence,,公式資料確認,2026-12-29,reclassified_prefecture,8
+07000,07000-S0005,prefecture_recheck,埋蔵文化財発掘調査等取扱い基準（平成12年4月）,本文確認・関連資料,2026-12-29,,
 07201,07201-S0001,map_or_map_entry,,,,additional_39,349
 07201,07201-S0001,primary,周知の埋蔵文化財包蔵地について／福島市公式ホームページ,本文抽出・暫定,2026-12-28,additional_39,349
 07201,07201-S0001,collected_in_reclassification,,本文抽出・暫定,,reclassified_municipality,349
@@ -2274,6 +2282,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 08000,08000-S0001,collected_in_reclassification,,既収集要旨に基づく暫定,,reclassified_prefecture,9
 08000,08000-S0002,related,,,,national_prefecture,9
 08000,08000-S0003,article93_evidence,,法令原則のみ,2026-12-29,reclassified_prefecture,9
+08000,08000-S0001,prefecture_recheck,埋蔵文化財の取扱い・土木工事を行う場合の遺跡の取扱い – 茨城県教育委員会,本文確認,2026-12-29,,
 08201,08201-S0001,map_or_map_entry,,,,capital_7,2
 08201,08201-S0001,primary,遺跡がある場所での工事には届出が必要です - 教育委員会 - 水戸市ホームページ,本文,2026-12-28,capital_7,2
 08201,08201-S0001,collected_in_reclassification,,本文,,reclassified_municipality,408
@@ -2495,6 +2504,8 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 09000,09000-S0001,collected_in_reclassification,,既収集要旨に基づく暫定,,reclassified_prefecture,10
 09000,09000-S0002,related,,,,national_prefecture,10
 09000,09000-S0003,article93_evidence,,法令原則のみ,2026-12-29,reclassified_prefecture,10
+09000,09000-S0001,prefecture_recheck,埋蔵文化財包蔵地の取扱いと手続き｜お知らせ｜とちぎの文化財,本文確認,2026-12-29,,
+09000,09000-S0002,prefecture_recheck_support,文化財保護法 詳細｜栃木県企業立地ガイド,本文確認,2026-12-29,,
 09201,09201-S0001,primary,埋蔵文化財包蔵地｜宇都宮市公式Webサイト,本文,2026-12-28,capital_7,46
 09201,09201-S0001,collected_in_reclassification,,本文,,reclassified_municipality,452
 09201,09201-S0002,related,,,,capital_7,46
@@ -2634,6 +2645,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 10000,10000-S0001,collected_in_reclassification,,既収集要旨に基づく暫定,,reclassified_prefecture,11
 10000,10000-S0002,related,,,,national_prefecture,11
 10000,10000-S0003,article93_evidence,,関連資料確認,2026-12-29,reclassified_prefecture,11
+10000,10000-S0001,prefecture_recheck,開発時の埋蔵文化財取扱い手続きについて - 群馬県ホームページ(文化遺産課),本文確認,2026-12-29,,
 10201,10201-S0001,primary,埋蔵文化財申請書／前橋市,本文,2026-12-28,capital_7,71
 10201,10201-S0001,collected_in_reclassification,,本文,,reclassified_municipality,477
 10201,10201-S0002,prefecture_reference,,,,capital_7,71
@@ -2808,6 +2820,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 11000,11000-S0002,related,,,,national_prefecture,12
 11000,11000-S0003,article93_evidence,,法令原則のみ,2026-12-29,reclassified_prefecture,12
 11000,11000-S0004,department_evidence,,公式資料確認,2026-12-29,reclassified_prefecture,12
+11000,11000-S0001,prefecture_recheck,史跡・埋蔵文化財担当 - 埼玉県教育委員会,本文確認,2026-12-29,,
 11100,11100-S0001,primary,さいたま市／埋蔵文化財に関する手続き,本文,2026-12-28,capital_7,106
 11100,11100-S0001,collected_in_reclassification,,本文,,reclassified_municipality,512
 11100,11100-S0002,map_or_map_entry,,,,capital_7,106
@@ -3123,6 +3136,8 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 12000,12000-S0003,additional_check,,,,reclassified_prefecture,13
 12000,12000-S0004,article93_evidence,,法令原則のみ,2026-12-29,reclassified_prefecture,13
 12000,12000-S0005,department_evidence,,公式資料確認,2026-12-29,reclassified_prefecture,13
+12000,12000-S0006,prefecture_recheck,千葉県埋蔵文化財取扱要綱・改正に係る基準（平成18年10月施行分）,本文確認・制度資料,2026-12-29,,
+12000,12000-S0001,prefecture_recheck_support,ちば情報マップ | 利用許諾,検索索引本文確認・直接取得不可,2026-12-29,,
 12100,12100-S0001,primary,千葉市：埋蔵文化財の取り扱いについて,本文,2026-12-28,capital_7,169
 12100,12100-S0001,collected_in_reclassification,,本文,,reclassified_municipality,575
 12100,12100-S0002,prefecture_reference,,,,capital_7,169
@@ -3382,6 +3397,8 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 13000,13000-S0002,related,,,,national_prefecture,14
 13000,13000-S0002,additional_check,,,,reclassified_prefecture,14
 13000,13000-S0003,article93_evidence,,法令原則のみ,2026-12-29,reclassified_prefecture,14
+13000,13000-S0002,prefecture_recheck,都内の文化財情報|文化財|東京都教育委員会,検索索引本文確認・直接取得不可,2026-12-29,,
+13000,13000-S0001,prefecture_recheck_support,サーバーメンテナンスのお知らせ | 東京都遺跡地図情報インターネット提供サービス,本文確認,2026-12-29,,
 13101,13101-S0001,collected_in_reclassification,,本文,,reclassified_municipality,629
 13101,13101-S0001,department_evidence,,既収集記載・暫定,2026-12-29,reclassified_municipality,629
 13101,13101-S0001,primary,埋蔵文化財のお問い合わせ／千代田区文化財サイト,本文,2026-12-28,tokyo,2
@@ -3728,6 +3745,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 14000,14000-S0002,related,,,,national_prefecture,15
 14000,14000-S0003,article93_evidence,,法令原則のみ,2026-12-29,reclassified_prefecture,15
 14000,14000-S0004,department_evidence,,公式資料確認,2026-12-29,reclassified_prefecture,15
+14000,14000-S0001,prefecture_recheck,神奈川県環境影響評価技術指針解説（令和4年1月1日改定）第16 文化財,本文確認・限定資料,2026-12-29,,
 14100,14100-S0001,primary,埋蔵文化財の確認・手続　横浜市,本文,2026-12-28,capital_7,223
 14100,14100-S0001,additional_check,,,,reclassified_municipality,691
 14100,14100-S0001,collected_in_reclassification,,本文,,reclassified_municipality,691
@@ -3894,6 +3912,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 15000,15000-S0002,related,,,,national_prefecture,16
 15000,15000-S0003,article93_evidence,,関連資料確認,2026-12-29,reclassified_prefecture,16
 15000,15000-S0003,department_evidence,,公式資料確認,2026-12-29,reclassified_prefecture,16
+15000,15000-S0001,prefecture_recheck,埋蔵文化財Ｑ＆A - 新潟県ホームページ,本文確認,2026-12-29,,
 15100,15100-S0001,map_or_map_entry,,,,additional_39,408
 15100,15100-S0001,primary,新潟市内で開発事業等（建築・土木工事等）を計画されている方へ　新潟市,本文抽出・暫定,2026-12-28,additional_39,408
 15100,15100-S0001,additional_check,,,,reclassified_municipality,724
@@ -4078,6 +4097,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 16000,16000-S0002,related,,,,national_prefecture,17
 16000,16000-S0003,article93_evidence,,法令原則のみ,2026-12-29,reclassified_prefecture,17
 16000,16000-S0004,department_evidence,,公式資料確認,2026-12-29,reclassified_prefecture,17
+16000,16000-S0001,prefecture_recheck,富山県／文化財GIS,本文確認,2026-12-29,,
 16201,16201-S0001,primary,富山市　案内等（資料名要確認）,本文抽出・暫定,2026-12-28,additional_39,438
 16201,16201-S0001,collected_in_reclassification,,本文抽出・暫定,,reclassified_municipality,754
 16201,16201-S0002,related,,,,additional_39,438
@@ -4172,6 +4192,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 17000,17000-S0002,related,,,,national_prefecture,18
 17000,17000-S0003,article93_evidence,,法令原則のみ,2026-12-29,reclassified_prefecture,18
 17000,17000-S0004,department_evidence,,公式資料確認,2026-12-29,reclassified_prefecture,18
+17000,17000-S0001,prefecture_recheck,いしかわ文化財ナビ 利用規約,検索索引本文確認・直接取得不可,2026-12-29,,
 17201,17201-S0001,map_or_map_entry,,,,additional_39,453
 17201,17201-S0001,primary,金沢市遺跡地図／金沢市公式ホームページ いいね金沢,本文抽出・暫定,2026-12-28,additional_39,453
 17201,17201-S0001,collected_in_reclassification,,本文抽出・暫定,,reclassified_municipality,769
@@ -4293,6 +4314,8 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 18000,18000-S0002,related,,,,national_prefecture,19
 18000,18000-S0003,article93_evidence,,法令原則のみ,2026-12-29,reclassified_prefecture,19
 18000,18000-S0004,department_evidence,,公式資料確認,2026-12-29,reclassified_prefecture,19
+18000,18000-S0002,prefecture_recheck,センターの仕事 | 福井県ホームページ,本文確認,2026-12-29,,
+18000,18000-S0001,prefecture_recheck_support,埋蔵文化財遺跡地図 | 福井県文化財ページ,本文確認,2026-12-29,,
 18201,18201-S0001,map_or_map_entry,,,,additional_39,472
 18201,18201-S0001,primary,〖文化財保護課〗埋蔵文化財関係の手続き,本文抽出・暫定,2026-12-28,additional_39,472
 18201,18201-S0001,collected_in_reclassification,,本文抽出・暫定,,reclassified_municipality,788
@@ -4408,6 +4431,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 19000,19000-S0002,related,,,,national_prefecture,20
 19000,19000-S0003,article93_evidence,,関連資料確認,2026-12-29,reclassified_prefecture,20
 19000,19000-S0004,department_evidence,,公式資料確認,2026-12-29,reclassified_prefecture,20
+19000,19000-S0001,prefecture_recheck,山梨県埋蔵文化財事務取扱要項,本文確認・制度資料,2026-12-29,,
 19201,19201-S0001,primary,遺跡（埋蔵文化財包蔵地）における土木工事等の取り扱いについて／甲府市,本文,2026-12-28,capital_7,256
 19201,19201-S0001,collected_in_reclassification,,本文,,reclassified_municipality,805
 19201,19201-S0002,map_or_map_entry,,,,capital_7,256
@@ -4539,6 +4563,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 20000,20000-S0001,primary,埋蔵文化財包蔵地の把握と周知に関する基準について,本文・案内,,national_prefecture,21
 20000,20000-S0001,collected_in_reclassification,,既収集要旨に基づく暫定,,reclassified_prefecture,21
 20000,20000-S0002,article93_evidence,,関連資料確認,2026-12-29,reclassified_prefecture,21
+20000,20000-S0001,prefecture_recheck,２ 埋蔵文化財包蔵地の把握と周知に関する基準について,本文確認・制度資料,2026-12-29,,
 20201,20201-S0001,map_or_map_entry,,,,additional_39,489
 20201,20201-S0001,primary,埋蔵文化財包蔵地の確認方法 - 長野市公式ホームページ,本文抽出・暫定,2026-12-28,additional_39,489
 20201,20201-S0001,collected_in_reclassification,,本文抽出・暫定,,reclassified_municipality,832
@@ -4933,6 +4958,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 21000,21000-S0001,primary,岐阜県発掘調査遺跡マップ（R5） - データセット - 岐阜県オープンデータカタログサイト,本文・案内,,national_prefecture,22
 21000,21000-S0001,collected_in_reclassification,,既収集要旨に基づく暫定,,reclassified_prefecture,22
 21000,21000-S0002,article93_evidence,,法令原則のみ,2026-12-29,reclassified_prefecture,22
+21000,21000-S0001,prefecture_recheck,岐阜県発掘調査遺跡マップ（R5） - データセット - 岐阜県オープンデータカタログサイト,本文確認・関連資料,2026-12-29,,
 21201,21201-S0001,primary,開発事業（土木工事等）に伴う埋蔵文化財の取り扱いについて｜岐阜市公式ホームページ-Gifu city,本文抽出・暫定,2026-12-28,additional_39,566
 21201,21201-S0001,collected_in_reclassification,,本文抽出・暫定,,reclassified_municipality,909
 21201,21201-S0002,related,,,,additional_39,566
@@ -5140,6 +5166,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 22000,22000-S0001,primary,ちょっと待って!!そこに遺跡はありませんか？｜静岡県公式ホームページ,本文・案内,,national_prefecture,23
 22000,22000-S0001,collected_in_reclassification,,既収集要旨に基づく暫定,,reclassified_prefecture,23
 22000,22000-S0002,article93_evidence,,法令原則のみ,2026-12-29,reclassified_prefecture,23
+22000,22000-S0001,prefecture_recheck,ちょっと待って!!そこに遺跡はありませんか？｜静岡県公式ホームページ,本文確認,2026-12-29,,
 22100,22100-S0001,primary,静岡市報　令和５年３月23日号外別冊,本文抽出・暫定,2026-12-28,additional_39,608
 22100,22100-S0001,collected_in_reclassification,,本文抽出・暫定,,reclassified_municipality,951
 22100,22100-S0002,related,,,,additional_39,608
@@ -5325,6 +5352,8 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 23000,23000-S0001,collected_in_reclassification,,既収集要旨に基づく暫定,,reclassified_prefecture,24
 23000,23000-S0002,article93_evidence,,法令原則のみ,2026-12-29,reclassified_prefecture,24
 23000,23000-S0003,department_evidence,,公式資料確認,2026-12-29,reclassified_prefecture,24
+23000,23000-S0004,prefecture_recheck,文化財の保存と活用―守り伝える歴史の香り― - 愛知県,本文確認・関連資料,2026-12-29,,
+23000,23000-S0001,prefecture_recheck_support,マップあいち,入口確認・地図本文未確認,2026-12-29,,
 23100,23100-S0001,map_or_map_entry,,,,additional_39,643
 23100,23100-S0001,primary,周知の埋蔵文化財包蔵地｜名古屋市公式ウェブサイト,本文抽出・暫定,2026-12-28,additional_39,643
 23100,23100-S0001,additional_check,,,,reclassified_municipality,986
@@ -5618,6 +5647,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 24000,24000-S0003,additional_check,,,,reclassified_prefecture,25
 24000,24000-S0004,article93_evidence,,関連資料確認,2026-12-29,reclassified_prefecture,25
 24000,24000-S0005,department_evidence,,公式資料確認,2026-12-29,reclassified_prefecture,25
+24000,24000-S0006,prefecture_recheck,改訂 埋蔵文化財保護の手引き 三重県埋蔵文化財センター,本文確認・行政資料,2026-12-29,,
 24201,24201-S0001,primary,埋蔵文化財の保護について｜津市公式ウェブサイト－Official Website of Tsu City,本文抽出・暫定,2026-12-28,additional_39,697
 24201,24201-S0001,collected_in_reclassification,,本文抽出・暫定,,reclassified_municipality,1040
 24201,24201-S0002,related,,,,additional_39,697
@@ -5792,6 +5822,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 25000,25000-S0001,primary,埋蔵文化財センター｜滋賀県,本文・案内,,national_prefecture,26
 25000,25000-S0001,collected_in_reclassification,,既収集要旨に基づく暫定,,reclassified_prefecture,26
 25000,25000-S0002,article93_evidence,,法令原則のみ,2026-12-29,reclassified_prefecture,26
+25000,25000-S0001,prefecture_recheck,埋蔵文化財センター｜滋賀県,本文確認・関連資料,2026-12-29,,
 25201,25201-S0001,primary,埋蔵文化財の取り扱いについて／大津市,本文抽出・暫定,2026-12-28,additional_39,726
 25201,25201-S0001,collected_in_reclassification,,本文抽出・暫定,,reclassified_municipality,1069
 25201,25201-S0002,related,,,,additional_39,726
@@ -5908,6 +5939,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 26000,26000-S0001,collected_in_reclassification,,既収集要旨に基づく暫定,,reclassified_prefecture,27
 26000,26000-S0002,related,,,,national_prefecture,27
 26000,26000-S0003,article93_evidence,,法令原則のみ,2026-12-29,reclassified_prefecture,27
+26000,26000-S0001,prefecture_recheck,京都府内の埋蔵文化財 | 京都府教育委員会 文化財保護課,本文確認,2026-12-29,,
 26100,26100-S0001,map_or_map_entry,,,,additional_39,745
 26100,26100-S0001,primary,京都市：史跡近接地（埋蔵文化財包蔵地）での土地の相続・売買、建築計画について,本文抽出・暫定,2026-12-28,additional_39,745
 26100,26100-S0001,additional_check,,,,reclassified_municipality,1088
@@ -6090,6 +6122,8 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 27000,27000-S0002,additional_check,,,,reclassified_prefecture,28
 27000,27000-S0003,article93_evidence,,関連資料確認,2026-12-29,reclassified_prefecture,28
 27000,27000-S0004,department_evidence,,公式資料確認,2026-12-29,reclassified_prefecture,28
+27000,27000-S0002,prefecture_recheck,埋蔵文化財包蔵地（＝遺跡）に関する手続き,本文確認,2026-12-29,,
+27000,27000-S0001,prefecture_recheck_support,大阪府 埋蔵文化財関係資料（PDF）,本文確認,2026-12-29,,
 27100,27100-S0001,map_or_map_entry,,,,additional_39,771
 27100,27100-S0001,primary,大阪市　案内等（資料名要確認）,本文抽出・暫定,2026-12-28,additional_39,771
 27100,27100-S0001,collected_in_reclassification,,本文抽出・暫定,,reclassified_municipality,1114
@@ -6340,6 +6374,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 28000,28000-S0001,department_evidence,,公式資料確認,2026-12-29,reclassified_prefecture,29
 28000,28000-S0002,related,,,,national_prefecture,29
 28000,28000-S0003,article93_evidence,,法令原則のみ,2026-12-29,reclassified_prefecture,29
+28000,28000-S0001,prefecture_recheck,埋蔵文化財｜埋蔵文化財｜文化財課 ｜ 兵庫県教育委員会,本文確認,2026-12-29,,
 28100,28100-S0001,map_or_map_entry,,,,additional_39,814
 28100,28100-S0001,primary,神戸市：埋蔵文化財に関する手続き,本文抽出・暫定,2026-12-28,additional_39,814
 28100,28100-S0001,collected_in_reclassification,,本文抽出・暫定,,reclassified_municipality,1157
@@ -6601,6 +6636,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 29000,29000-S0001,collected_in_reclassification,,既収集要旨に基づく暫定,,reclassified_prefecture,30
 29000,29000-S0002,related,,,,national_prefecture,30
 29000,29000-S0003,article93_evidence,,関連資料確認,2026-12-29,reclassified_prefecture,30
+29000,29000-S0001,prefecture_recheck,橿原考古学研究所 ｜ 遺跡地図,本文確認,2026-12-29,,
 29201,29201-S0001,map_or_map_entry,,,,additional_39,855
 29201,29201-S0001,primary,周知の埋蔵文化財包蔵地（遺跡）の確認 - 文化財 - 奈良市ホームページ（文化財課）,本文抽出・暫定,2026-12-28,additional_39,855
 29201,29201-S0001,collected_in_reclassification,,本文抽出・暫定,,reclassified_municipality,1198
@@ -6838,6 +6874,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 30000,30000-S0001,primary,周知の埋蔵文化財包蔵地の概要と和歌山県埋蔵文化財包蔵地所在地図 | 和歌山県教育委員会,本文・案内,,national_prefecture,31
 30000,30000-S0001,collected_in_reclassification,,既収集要旨に基づく暫定,,reclassified_prefecture,31
 30000,30000-S0002,article93_evidence,,法令原則のみ,2026-12-29,reclassified_prefecture,31
+30000,30000-S0001,prefecture_recheck,周知の埋蔵文化財包蔵地の概要と和歌山県埋蔵文化財包蔵地所在地図 | 和歌山県教育委員会,本文確認,2026-12-29,,
 30201,30201-S0001,map_or_map_entry,,,,additional_39,894
 30201,30201-S0001,primary,埋蔵文化財包蔵地内における土木工事等の手続きについて｜和歌山市,本文抽出・暫定,2026-12-28,additional_39,894
 30201,30201-S0001,collected_in_reclassification,,本文抽出・暫定,,reclassified_municipality,1237
@@ -6997,6 +7034,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 31000,31000-S0001,collected_in_reclassification,,既収集要旨に基づく暫定,,reclassified_prefecture,32
 31000,31000-S0002,related,,,,national_prefecture,32
 31000,31000-S0003,article93_evidence,,関連資料確認,2026-12-29,reclassified_prefecture,32
+31000,31000-S0004,prefecture_recheck,鳥取県遺跡地図（とっとりジオマップ）について/とりネット/鳥取県公式サイト,本文確認,2026-12-29,,
 31201,31201-S0001,map_or_map_entry,,,,additional_39,924
 31201,31201-S0001,primary,埋蔵文化財包蔵地での工事手続きについて - 鳥取市公式ウェブサイト（文化財課）,本文抽出・暫定,2026-12-28,additional_39,924
 31201,31201-S0001,collected_in_reclassification,,本文抽出・暫定,,reclassified_municipality,1267
@@ -7111,6 +7149,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 32000,32000-S0002,related,,,,national_prefecture,33
 32000,32000-S0003,article93_evidence,,関連資料確認,2026-12-29,reclassified_prefecture,33
 32000,32000-S0004,department_evidence,,公式資料確認,2026-12-29,reclassified_prefecture,33
+32000,32000-S0001,prefecture_recheck,島根県：埋蔵文化財（トップ / くらし / 文化・スポーツ / 文化財 / 島根県の文化財 / 埋蔵文化財）,本文確認,2026-12-29,,
 32201,32201-S0001,primary,埋蔵文化財の手続きについて／松江市ホームページ,本文抽出・暫定,2026-12-28,additional_39,943
 32201,32201-S0001,collected_in_reclassification,,本文抽出・暫定,,reclassified_municipality,1286
 32201,32201-S0002,related,,,,additional_39,943
@@ -7229,6 +7268,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 33000,33000-S0002,related,,,,national_prefecture,34
 33000,33000-S0002,additional_check,,,,reclassified_prefecture,34
 33000,33000-S0003,article93_evidence,,法令原則のみ,2026-12-29,reclassified_prefecture,34
+33000,33000-S0001,prefecture_recheck,埋蔵文化財（遺跡） - おかやま全県統合型GIS | 利用許諾 -,検索索引本文確認・直接取得不可,2026-12-29,,
 33100,33100-S0001,map_or_map_entry,,,,additional_39,962
 33100,33100-S0001,primary,土木工事等を行う場合の埋蔵文化財の手続き | 岡山市,本文抽出・暫定,2026-12-28,additional_39,962
 33100,33100-S0001,collected_in_reclassification,,本文抽出・暫定,,reclassified_municipality,1305
@@ -7399,6 +7439,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 34000,34000-S0001,collected_in_reclassification,,既収集要旨に基づく暫定,,reclassified_prefecture,35
 34000,34000-S0002,article93_evidence,,法令原則のみ,2026-12-29,reclassified_prefecture,35
 34000,34000-S0003,department_evidence,,公式資料確認,2026-12-29,reclassified_prefecture,35
+34000,34000-S0001,prefecture_recheck,広島県の文化財 - お知らせ（広島県遺跡地図について） - 広島県の文化財 | 広島県教育委員会,本文確認,2026-12-29,,
 34100,34100-S0001,primary,埋蔵文化財等の手続きについて（市域内での土木工事等を行う方、不動産鑑定の方はこちらをご覧ください）｜広島市公式ウェブサイト,関連記載・要照合,2026-12-28,additional_39,989
 34100,34100-S0001,additional_check,,,,reclassified_municipality,1332
 34100,34100-S0001,collected_in_reclassification,,関連記載・要照合,,reclassified_municipality,1332
@@ -7520,6 +7561,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 35000,35000-S0001,collected_in_reclassification,,既収集要旨に基づく暫定,,reclassified_prefecture,36
 35000,35000-S0002,article93_evidence,,法令原則のみ,2026-12-29,reclassified_prefecture,36
 35000,35000-S0003,department_evidence,,公式資料確認,2026-12-29,reclassified_prefecture,36
+35000,35000-S0001,prefecture_recheck,山口県遺跡地図 - データセット - CKAN,本文確認,2026-12-29,,
 35201,35201-S0001,primary,下関市　PDF（資料名要確認）,本文抽出・暫定,2026-12-28,additional_39,1012
 35201,35201-S0001,collected_in_reclassification,,本文抽出・暫定,,reclassified_municipality,1355
 35201,35201-S0002,related,,,,additional_39,1012
@@ -7620,6 +7662,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 36000,36000-S0002,related,,,,national_prefecture,37
 36000,36000-S0003,article93_evidence,,関連資料確認,2026-12-29,reclassified_prefecture,37
 36000,36000-S0003,department_evidence,,公式資料確認,2026-12-29,reclassified_prefecture,37
+36000,36000-S0001,prefecture_recheck,徳島県遺跡地図について｜徳島県ホームページ,本文確認,2026-12-29,,
 36201,36201-S0001,primary,土木工事等に伴う埋蔵文化財（遺跡）の取り扱いについて：徳島市公式ウェブサイト,本文抽出・暫定,2026-12-28,additional_39,1031
 36201,36201-S0001,collected_in_reclassification,,本文抽出・暫定,,reclassified_municipality,1374
 36201,36201-S0002,related,,,,additional_39,1031
@@ -7760,6 +7803,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 37000,37000-S0002,related,,,,national_prefecture,38
 37000,37000-S0003,article93_evidence,,法令原則のみ,2026-12-29,reclassified_prefecture,38
 37000,37000-S0004,department_evidence,,公式資料確認,2026-12-29,reclassified_prefecture,38
+37000,37000-S0001,prefecture_recheck,埋蔵文化財の取扱いと手続き｜香川県教育委員会,本文確認,2026-12-29,,
 37201,37201-S0001,primary,埋蔵文化財の試掘調査及び工事立会の依頼について｜高松市,本文抽出・暫定,2026-12-28,additional_39,1055
 37201,37201-S0001,collected_in_reclassification,,本文抽出・暫定,,reclassified_municipality,1398
 37201,37201-S0002,related,,,,additional_39,1055
@@ -7872,6 +7916,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 38000,38000-S0003,additional_check,,,,reclassified_prefecture,39
 38000,38000-S0004,article93_evidence,,法令原則のみ,2026-12-29,reclassified_prefecture,39
 38000,38000-S0005,department_evidence,,公式資料確認,2026-12-29,reclassified_prefecture,39
+38000,38000-S0001,prefecture_recheck,文化財保護課の仕事 - えひめの文化財（たから） - 愛媛県庁公式ホームページ,本文確認・関連資料,2026-12-29,,
 38201,38201-S0001,primary,周知の埋蔵文化財包蔵地内で工事を行う際の手続き　松山市公式ホームページ PCサイト,本文抽出・暫定,2026-12-28,additional_39,1072
 38201,38201-S0001,collected_in_reclassification,,本文抽出・暫定,,reclassified_municipality,1415
 38201,38201-S0002,related,,,,additional_39,1072
@@ -8003,6 +8048,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 39000,39000-S0001,collected_in_reclassification,,既収集要旨に基づく暫定,,reclassified_prefecture,40
 39000,39000-S0002,related,,,,national_prefecture,40
 39000,39000-S0003,department_evidence,,公式資料確認,2026-12-29,reclassified_prefecture,40
+39000,39000-S0001,prefecture_recheck,埋蔵文化財に関する諸手続き（開発事業者） | 高知県,本文確認,2026-12-29,,
 39201,39201-S0001,primary,市内遺跡地図・埋蔵文化財届出等様式 - 高知市ホームページ（民権・文化財課）,本文抽出・暫定,2026-12-28,additional_39,1092
 39201,39201-S0001,collected_in_reclassification,,本文抽出・暫定,,reclassified_municipality,1435
 39201,39201-S0002,related,,,,additional_39,1092
@@ -8194,6 +8240,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 40000,40000-S0001,department_evidence,,公式資料確認,2026-12-29,reclassified_prefecture,41
 40000,40000-S0002,related,,,,national_prefecture,41
 40000,40000-S0003,article93_evidence,,法令原則のみ,2026-12-29,reclassified_prefecture,41
+40000,40000-S0001,prefecture_recheck,福岡県文化財データベース,本文確認,2026-12-29,,
 40100,40100-S0001,primary,北九州市教育委員会　様,本文抽出・暫定,2026-12-28,additional_39,1126
 40100,40100-S0001,collected_in_reclassification,,本文抽出・暫定,,reclassified_municipality,1469
 40100,40100-S0002,related,,,,additional_39,1126
@@ -8574,6 +8621,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 41000,41000-S0001,collected_in_reclassification,,既収集要旨に基づく暫定,,reclassified_prefecture,42
 41000,41000-S0002,related,,,,national_prefecture,42
 41000,41000-S0003,article93_evidence,,関連資料確認,2026-12-29,reclassified_prefecture,42
+41000,41000-S0001,prefecture_recheck,工事（開発）前の埋蔵文化財の手続き / 佐賀県,本文確認,2026-12-29,,
 41201,41201-S0001,map_or_map_entry,,,,additional_39,1186
 41201,41201-S0001,primary,埋蔵文化財の照会と届出について／佐賀市公式ホームページ,本文抽出・暫定,2026-12-28,additional_39,1186
 41201,41201-S0001,collected_in_reclassification,,本文抽出・暫定,,reclassified_municipality,1529
@@ -8718,6 +8766,8 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 42000,42000-S0001,primary,「長崎県遺跡地図」システムメンテナンスに伴うサイトの一時休止について - 長崎県ホームページ,本文・案内,,national_prefecture,43
 42000,42000-S0001,collected_in_reclassification,,既収集要旨に基づく暫定,,reclassified_prefecture,43
 42000,42000-S0002,article93_evidence,,法令原則のみ,2026-12-29,reclassified_prefecture,43
+42000,42000-S0003,prefecture_recheck,文化財の広場本文 - 長崎県ホームページ,本文確認,2026-12-29,,
+42000,42000-S0001,prefecture_recheck_support,「長崎県遺跡地図」システムメンテナンスに伴うサイトの一時休止について - 長崎県ホームページ,本文確認,2026-12-29,,
 42201,42201-S0001,map_or_map_entry,,,,additional_39,1206
 42201,42201-S0001,primary,埋蔵文化財のお問い合わせについて - 長崎市ウェブサイト（文化財課）,本文抽出・暫定,2026-12-28,additional_39,1206
 42201,42201-S0001,collected_in_reclassification,,本文抽出・暫定,,reclassified_municipality,1549
@@ -8826,6 +8876,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 43000,43000-S0001,primary,熊本県遺跡地図を閲覧する - 熊本県ホームページ,本文・案内,,national_prefecture,44
 43000,43000-S0001,collected_in_reclassification,,既収集要旨に基づく暫定,,reclassified_prefecture,44
 43000,43000-S0002,article93_evidence,,法令原則のみ,2026-12-29,reclassified_prefecture,44
+43000,43000-S0001,prefecture_recheck,熊本県遺跡地図を閲覧する - 熊本県ホームページ,本文確認,2026-12-29,,
 43100,43100-S0001,map_or_map_entry,,,,additional_39,1227
 43100,43100-S0001,primary,遺跡（埋蔵文化財包蔵地）の中で建築・開発等を行う時には / 熊本市公式サイト,本文抽出・暫定,2026-12-28,additional_39,1227
 43100,43100-S0001,collected_in_reclassification,,本文抽出・暫定,,reclassified_municipality,1570
@@ -9049,6 +9100,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 44000,44000-S0001,primary,埋蔵文化財Q＆A - 大分県ホームページ,本文・案内,,national_prefecture,45
 44000,44000-S0001,collected_in_reclassification,,既収集要旨に基づく暫定,,reclassified_prefecture,45
 44000,44000-S0002,article93_evidence,,法令原則のみ,2026-12-29,reclassified_prefecture,45
+44000,44000-S0001,prefecture_recheck,埋蔵文化財Q＆A - 大分県ホームページ,本文確認,2026-12-29,,
 44201,44201-S0001,map_or_map_entry,,,,additional_39,1272
 44201,44201-S0001,primary,大分市／埋蔵文化財を包蔵する土地（遺跡のある地域）で建築や土木工事等を行う場合の届出（新様式）,本文抽出・暫定,2026-12-28,additional_39,1272
 44201,44201-S0001,collected_in_reclassification,,本文抽出・暫定,,reclassified_municipality,1615
@@ -9144,6 +9196,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 45000,45000-S0002,related,,,,national_prefecture,46
 45000,45000-S0003,article93_evidence,,法令原則のみ,2026-12-29,reclassified_prefecture,46
 45000,45000-S0004,department_evidence,,公式資料確認,2026-12-29,reclassified_prefecture,46
+45000,45000-S0001,prefecture_recheck,規制等の内容－7 文化財 2 埋蔵文化財についての規制（届出）,本文確認・関連資料,2026-12-29,,
 45201,45201-S0001,primary,埋蔵文化財事務手続き - 宮崎市 [Miyazaki City],本文抽出・暫定,2026-12-28,additional_39,1290
 45201,45201-S0001,collected_in_reclassification,,本文抽出・暫定,,reclassified_municipality,1633
 45201,45201-S0002,related,,,,additional_39,1290
@@ -9301,6 +9354,8 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 46000,46000-S0002,related,,,,national_prefecture,47
 46000,46000-S0003,article93_evidence,,法令原則のみ,2026-12-29,reclassified_prefecture,47
 46000,46000-S0004,department_evidence,,公式資料確認,2026-12-29,reclassified_prefecture,47
+46000,46000-S0001,prefecture_recheck,鹿児島県教育委員会／埋蔵文化財の取扱いについて,本文確認・関連資料,2026-12-29,,
+46000,46000-S0002,prefecture_recheck_support,遺跡地図 - 〖鹿児島県立埋蔵文化財センター〗,本文確認,2026-12-29,,
 46201,46201-S0001,map_or_map_entry,,,,additional_39,1316
 46201,46201-S0001,primary,土地の売買、開発、建築を計画しているが、埋蔵文化財の包蔵地（遺跡）に該当しているか教えてください。｜鹿児島市,本文抽出・暫定,2026-12-28,additional_39,1316
 46201,46201-S0001,collected_in_reclassification,,本文抽出・暫定,,reclassified_municipality,1659
@@ -9564,6 +9619,8 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 47000,47000-S0001,collected_in_reclassification,,既収集要旨に基づく暫定,,reclassified_prefecture,48
 47000,47000-S0002,related,,,,national_prefecture,48
 47000,47000-S0003,article93_evidence,,法令原則のみ,2026-12-29,reclassified_prefecture,48
+47000,47000-S0001,prefecture_recheck,沖縄県地図情報システム | 利用許諾,検索索引本文確認・直接取得不可,2026-12-29,,
+47000,47000-S0004,prefecture_recheck_support,遺跡分布地図｜沖縄県公式ホームページ,本文確認,2026-12-29,,
 47201,47201-S0001,primary,開発行為と埋蔵文化財｜那覇市公式ホームページ,本文抽出・暫定,2026-12-28,additional_39,1359
 47201,47201-S0001,collected_in_reclassification,,本文抽出・暫定,,reclassified_municipality,1702
 47201,47201-S0002,related,,,,additional_39,1359

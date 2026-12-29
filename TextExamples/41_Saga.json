@@ -5,14 +5,54 @@
   "region_block": "九州",
   "source_title": "埋蔵文化財包蔵地照会記載例一覧",
   "export_date": "2026-12-29",
-  "prefecture_retrieved_date": null,
+  "prefecture_retrieved_date": "2026-12-29",
   "prefecture_materials": [
     {
-      "kind": "prefecture_summary",
-      "text": "広域資料（既収集の要約）　県Web図　｜　まず県図。判断できない場合は市町へ",
+      "kind": "source_title",
+      "text": "工事（開発）前の埋蔵文化財の手続き / 佐賀県",
       "links": [
         {
-          "text": "広域資料（既収集の要約）　県Web図　｜　まず県図。判断できない場合は市町へ",
+          "text": "工事（開発）前の埋蔵文化財の手続き / 佐賀県",
+          "url": "https://www.pref.saga.lg.jp/kiji0031401/index.html"
+        }
+      ]
+    },
+    {
+      "kind": "source_type",
+      "text": "手続案内／本文確認",
+      "links": [
+        {
+          "text": "工事（開発）前の埋蔵文化財の手続き / 佐賀県",
+          "url": "https://www.pref.saga.lg.jp/kiji0031401/index.html"
+        }
+      ]
+    },
+    {
+      "kind": "excerpt",
+      "text": "念のため、工事着工前に市町文化財担当課へお問い合わせください。",
+      "links": [
+        {
+          "text": "工事（開発）前の埋蔵文化財の手続き / 佐賀県",
+          "url": "https://www.pref.saga.lg.jp/kiji0031401/index.html"
+        }
+      ]
+    },
+    {
+      "kind": "prefecture_summary",
+      "text": "地図で包蔵地を確認する方法と判断困難時の問い合わせを案内し、包蔵地外でも念のため工事着工前に市町担当への問い合わせを促す。",
+      "links": [
+        {
+          "text": "工事（開発）前の埋蔵文化財の手続き / 佐賀県",
+          "url": "https://www.pref.saga.lg.jp/kiji0031401/index.html"
+        }
+      ]
+    },
+    {
+      "kind": "note",
+      "text": "包蔵地外の念のための問い合わせと強制表現を区別。 地図提供に関する観測：県Web遺跡地図。 出典の確認状態：本文確認。",
+      "links": [
+        {
+          "text": "工事（開発）前の埋蔵文化財の手続き / 佐賀県",
           "url": "https://www.pref.saga.lg.jp/kiji0031401/index.html"
         }
       ]

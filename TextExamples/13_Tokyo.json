@@ -5,8 +5,87 @@
   "region_block": "関東",
   "source_title": "埋蔵文化財包蔵地照会記載例一覧",
   "export_date": "2026-12-29",
-  "prefecture_retrieved_date": null,
-  "prefecture_materials": [],
+  "prefecture_retrieved_date": "2026-12-29",
+  "prefecture_materials": [
+    {
+      "kind": "source_title",
+      "text": "都内の文化財情報|文化財|東京都教育委員会",
+      "links": [
+        {
+          "text": "都内の文化財情報|文化財|東京都教育委員会",
+          "url": "https://www.kyoiku.metro.tokyo.lg.jp/ja/lifelong/cultural_property/resource"
+        }
+      ]
+    },
+    {
+      "kind": "source_type",
+      "text": "案内／検索索引本文確認・直接取得不可",
+      "links": [
+        {
+          "text": "都内の文化財情報|文化財|東京都教育委員会",
+          "url": "https://www.kyoiku.metro.tokyo.lg.jp/ja/lifelong/cultural_property/resource"
+        }
+      ]
+    },
+    {
+      "kind": "excerpt",
+      "text": "所在地の区市町村教育委員会にご相談ください。",
+      "links": [
+        {
+          "text": "都内の文化財情報|文化財|東京都教育委員会",
+          "url": "https://www.kyoiku.metro.tokyo.lg.jp/ja/lifelong/cultural_property/resource"
+        }
+      ]
+    },
+    {
+      "kind": "prefecture_summary",
+      "text": "都教育委員会の文化財情報ページは、土木工事等の開発行為を行う場合、所在地の区市町村教育委員会に相談するよう求める。別途、都の遺跡地図サービスの休止告知を直接確認。",
+      "links": [
+        {
+          "text": "都内の文化財情報|文化財|東京都教育委員会",
+          "url": "https://www.kyoiku.metro.tokyo.lg.jp/ja/lifelong/cultural_property/resource"
+        },
+        {
+          "text": "サーバーメンテナンスのお知らせ | 東京都遺跡地図情報インターネット提供サービス",
+          "url": "https://tokyo-iseki.metro.tokyo.lg.jp/"
+        }
+      ]
+    },
+    {
+      "kind": "note",
+      "text": "案内本文は検索索引で確認。地図サービス自体の表示は未確認。 地図提供に関する観測：都Web遺跡地図（2026-12-28〜2027-01-04休止告知）。 出典の確認状態：検索索引本文確認・直接取得不可。",
+      "links": [
+        {
+          "text": "都内の文化財情報|文化財|東京都教育委員会",
+          "url": "https://www.kyoiku.metro.tokyo.lg.jp/ja/lifelong/cultural_property/resource"
+        },
+        {
+          "text": "サーバーメンテナンスのお知らせ | 東京都遺跡地図情報インターネット提供サービス",
+          "url": "https://tokyo-iseki.metro.tokyo.lg.jp/"
+        }
+      ]
+    },
+    {
+      "kind": "source_title",
+      "text": "サーバーメンテナンスのお知らせ | 東京都遺跡地図情報インターネット提供サービス",
+      "links": [
+        {
+          "text": "サーバーメンテナンスのお知らせ | 東京都遺跡地図情報インターネット提供サービス",
+          "url": "https://tokyo-iseki.metro.tokyo.lg.jp/"
+        }
+      ]
+    },
+    {
+      "kind": "source_type",
+      "text": "補足資料／本文確認",
+      "links": [
+        {
+          "text": "サーバーメンテナンスのお知らせ | 東京都遺跡地図情報インターネット提供サービス",
+          "url": "https://tokyo-iseki.metro.tokyo.lg.jp/"
+        }
+      ]
+    }
+  ],
   "section_notes": [
     {
       "before_municipality_code": "13361",

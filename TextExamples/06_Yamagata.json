@@ -5,14 +5,54 @@
   "region_block": "東北",
   "source_title": "埋蔵文化財包蔵地照会記載例一覧",
   "export_date": "2026-12-29",
-  "prefecture_retrieved_date": null,
+  "prefecture_retrieved_date": "2026-12-29",
   "prefecture_materials": [
     {
-      "kind": "prefecture_summary",
-      "text": "広域資料（既収集の要約）　県Web図　｜　山形の宝マップ等参照後に県・市町村へ照会",
+      "kind": "source_title",
+      "text": "埋蔵文化財の取扱いFAQ | 山形県",
       "links": [
         {
-          "text": "広域資料（既収集の要約）　県Web図　｜　山形の宝マップ等参照後に県・市町村へ照会",
+          "text": "埋蔵文化財の取扱いFAQ | 山形県",
+          "url": "https://www.pref.yamagata.jp/020077/bunkyo/bunka/bunkazai/bunkazainewstop/maibun_procedure/maibun_faq.html"
+        }
+      ]
+    },
+    {
+      "kind": "source_type",
+      "text": "FAQ／本文確認",
+      "links": [
+        {
+          "text": "埋蔵文化財の取扱いFAQ | 山形県",
+          "url": "https://www.pref.yamagata.jp/020077/bunkyo/bunka/bunkazai/bunkazainewstop/maibun_procedure/maibun_faq.html"
+        }
+      ]
+    },
+    {
+      "kind": "excerpt",
+      "text": "『山形の宝マップ』などを参照の上",
+      "links": [
+        {
+          "text": "埋蔵文化財の取扱いFAQ | 山形県",
+          "url": "https://www.pref.yamagata.jp/020077/bunkyo/bunka/bunkazai/bunkazainewstop/maibun_procedure/maibun_faq.html"
+        }
+      ]
+    },
+    {
+      "kind": "prefecture_summary",
+      "text": "地図等を参照して県又は当該市町村の文化財担当課へ照会するよう案内。",
+      "links": [
+        {
+          "text": "埋蔵文化財の取扱いFAQ | 山形県",
+          "url": "https://www.pref.yamagata.jp/020077/bunkyo/bunka/bunkazai/bunkazainewstop/maibun_procedure/maibun_faq.html"
+        }
+      ]
+    },
+    {
+      "kind": "note",
+      "text": "地図の参照と照会を連続して案内。 地図提供に関する観測：県Web遺跡地図。 出典の確認状態：本文確認。",
+      "links": [
+        {
+          "text": "埋蔵文化財の取扱いFAQ | 山形県",
           "url": "https://www.pref.yamagata.jp/020077/bunkyo/bunka/bunkazai/bunkazainewstop/maibun_procedure/maibun_faq.html"
         }
       ]

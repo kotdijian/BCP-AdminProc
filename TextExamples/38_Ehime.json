@@ -5,14 +5,54 @@
   "region_block": "四国",
   "source_title": "埋蔵文化財包蔵地照会記載例一覧",
   "export_date": "2026-12-29",
-  "prefecture_retrieved_date": null,
+  "prefecture_retrieved_date": "2026-12-29",
   "prefecture_materials": [
     {
-      "kind": "prefecture_summary",
-      "text": "広域資料（既収集の要約）　関連資料のみ　｜　県の事業と連絡先。市独自図を県全域の公開に算入しない",
+      "kind": "source_title",
+      "text": "文化財保護課の仕事 - えひめの文化財（たから） - 愛媛県庁公式ホームページ",
       "links": [
         {
-          "text": "広域資料（既収集の要約）　関連資料のみ　｜　県の事業と連絡先。市独自図を県全域の公開に算入しない",
+          "text": "文化財保護課の仕事 - えひめの文化財（たから） - 愛媛県庁公式ホームページ",
+          "url": "https://www.pref.ehime.jp/site/ehimenotakara/138690.html"
+        }
+      ]
+    },
+    {
+      "kind": "source_type",
+      "text": "担当業務紹介／本文確認・関連資料",
+      "links": [
+        {
+          "text": "文化財保護課の仕事 - えひめの文化財（たから） - 愛媛県庁公式ホームページ",
+          "url": "https://www.pref.ehime.jp/site/ehimenotakara/138690.html"
+        }
+      ]
+    },
+    {
+      "kind": "excerpt",
+      "text": "開発事業に先立ち、埋蔵文化財の状態を確認するための発掘調査",
+      "links": [
+        {
+          "text": "文化財保護課の仕事 - えひめの文化財（たから） - 愛媛県庁公式ホームページ",
+          "url": "https://www.pref.ehime.jp/site/ehimenotakara/138690.html"
+        }
+      ]
+    },
+    {
+      "kind": "prefecture_summary",
+      "text": "文化財保護課の業務として開発前の確認調査等を説明する。",
+      "links": [
+        {
+          "text": "文化財保護課の仕事 - えひめの文化財（たから） - 愛媛県庁公式ホームページ",
+          "url": "https://www.pref.ehime.jp/site/ehimenotakara/138690.html"
+        }
+      ]
+    },
+    {
+      "kind": "note",
+      "text": "行政業務の紹介であり、事業者への一般的な照会要請は未確認。 地図提供に関する観測：県全域の提供方法は未確認。 出典の確認状態：本文確認・関連資料。",
+      "links": [
+        {
+          "text": "文化財保護課の仕事 - えひめの文化財（たから） - 愛媛県庁公式ホームページ",
           "url": "https://www.pref.ehime.jp/site/ehimenotakara/138690.html"
         }
       ]

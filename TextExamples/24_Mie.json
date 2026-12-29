@@ -5,15 +5,55 @@
   "region_block": "東海（中部）",
   "source_title": "埋蔵文化財包蔵地照会記載例一覧",
   "export_date": "2026-12-29",
-  "prefecture_retrieved_date": null,
+  "prefecture_retrieved_date": "2026-12-29",
   "prefecture_materials": [
     {
-      "kind": "prefecture_summary",
-      "text": "広域資料（既収集の要約）　関連資料のみ　｜　センターの業務案内。指定文化財検索を包蔵地図に算入しない",
+      "kind": "source_title",
+      "text": "改訂 埋蔵文化財保護の手引き 三重県埋蔵文化財センター",
       "links": [
         {
-          "text": "広域資料（既収集の要約）　関連資料のみ　｜　センターの業務案内。指定文化財検索を包蔵地図に算入しない",
-          "url": "https://www.pref.mie.lg.jp/maibun/hp/05141001447.htm"
+          "text": "改訂 埋蔵文化財保護の手引き 三重県埋蔵文化財センター",
+          "url": "https://www.bunka.pref.mie.lg.jp/Miebunka/media/00834501/00834904.pdf#page=10"
+        }
+      ]
+    },
+    {
+      "kind": "source_type",
+      "text": "保護の手引き／本文確認・行政資料",
+      "links": [
+        {
+          "text": "改訂 埋蔵文化財保護の手引き 三重県埋蔵文化財センター",
+          "url": "https://www.bunka.pref.mie.lg.jp/Miebunka/media/00834501/00834904.pdf#page=10"
+        }
+      ]
+    },
+    {
+      "kind": "excerpt",
+      "text": "開発計画地内における埋蔵文化財の有無の照会",
+      "links": [
+        {
+          "text": "改訂 埋蔵文化財保護の手引き 三重県埋蔵文化財センター",
+          "url": "https://www.bunka.pref.mie.lg.jp/Miebunka/media/00834501/00834904.pdf#page=10"
+        }
+      ]
+    },
+    {
+      "kind": "prefecture_summary",
+      "text": "民間開発について包蔵地の有無の照会・保護及び取扱いの事前協議をするよう各市町村が周知する必要があると説明。県センターでも全市町の関係資料を閲覧できる。",
+      "links": [
+        {
+          "text": "改訂 埋蔵文化財保護の手引き 三重県埋蔵文化財センター",
+          "url": "https://www.bunka.pref.mie.lg.jp/Miebunka/media/00834501/00834904.pdf#page=10"
+        }
+      ]
+    },
+    {
+      "kind": "note",
+      "text": "行政に対する周知方針の記述。 地図提供に関する観測：県センターで全市町の資料閲覧。 出典の確認状態：本文確認・行政資料。",
+      "links": [
+        {
+          "text": "改訂 埋蔵文化財保護の手引き 三重県埋蔵文化財センター",
+          "url": "https://www.bunka.pref.mie.lg.jp/Miebunka/media/00834501/00834904.pdf#page=10"
         }
       ]
     }

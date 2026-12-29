@@ -5,14 +5,54 @@
   "region_block": "近畿",
   "source_title": "埋蔵文化財包蔵地照会記載例一覧",
   "export_date": "2026-12-29",
-  "prefecture_retrieved_date": null,
+  "prefecture_retrieved_date": "2026-12-29",
   "prefecture_materials": [
     {
-      "kind": "prefecture_summary",
-      "text": "広域資料（既収集の要約）　県Web図　｜　地図で位置・範囲を確認。不明時の問合せ先も案内",
+      "kind": "source_title",
+      "text": "周知の埋蔵文化財包蔵地の概要と和歌山県埋蔵文化財包蔵地所在地図 | 和歌山県教育委員会",
       "links": [
         {
-          "text": "広域資料（既収集の要約）　県Web図　｜　地図で位置・範囲を確認。不明時の問合せ先も案内",
+          "text": "周知の埋蔵文化財包蔵地の概要と和歌山県埋蔵文化財包蔵地所在地図 | 和歌山県教育委員会",
+          "url": "https://www.pref.wakayama.lg.jp/prefg/500700/maizou/houzouchi.html"
+        }
+      ]
+    },
+    {
+      "kind": "source_type",
+      "text": "地図・手続案内／本文確認",
+      "links": [
+        {
+          "text": "周知の埋蔵文化財包蔵地の概要と和歌山県埋蔵文化財包蔵地所在地図 | 和歌山県教育委員会",
+          "url": "https://www.pref.wakayama.lg.jp/prefg/500700/maizou/houzouchi.html"
+        }
+      ]
+    },
+    {
+      "kind": "excerpt",
+      "text": "必ずその対象地が周知の埋蔵文化財包蔵地に該当するかどうかを事前に確認",
+      "links": [
+        {
+          "text": "周知の埋蔵文化財包蔵地の概要と和歌山県埋蔵文化財包蔵地所在地図 | 和歌山県教育委員会",
+          "url": "https://www.pref.wakayama.lg.jp/prefg/500700/maizou/houzouchi.html"
+        }
+      ]
+    },
+    {
+      "kind": "prefecture_summary",
+      "text": "工事計画時に対象地が包蔵地かどうかを事前確認するよう求める。県の所在地図と市町村文化財担当への問い合わせを案内する。",
+      "links": [
+        {
+          "text": "周知の埋蔵文化財包蔵地の概要と和歌山県埋蔵文化財包蔵地所在地図 | 和歌山県教育委員会",
+          "url": "https://www.pref.wakayama.lg.jp/prefg/500700/maizou/houzouchi.html"
+        }
+      ]
+    },
+    {
+      "kind": "note",
+      "text": "確認自体の要請と、問い合わせの呼びかけを区別。 地図提供に関する観測：県Web包蔵地所在地図。 出典の確認状態：本文確認。",
+      "links": [
+        {
+          "text": "周知の埋蔵文化財包蔵地の概要と和歌山県埋蔵文化財包蔵地所在地図 | 和歌山県教育委員会",
           "url": "https://www.pref.wakayama.lg.jp/prefg/500700/maizou/houzouchi.html"
         }
       ]

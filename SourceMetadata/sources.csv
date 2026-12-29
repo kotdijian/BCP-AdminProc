@@ -1259,6 +1259,7 @@ uid,source_id,url
 04606,04606-S0004,https://www.pref.miyagi.jp/soshiki/kyou-soumu/kaigiroku-r7-m12.html
 05000,05000-S0001,https://common3.pref.akita.lg.jp/heritage-map/guide/index.html
 05000,05000-S0002,https://laws.e-gov.go.jp/law/350CO0000000267/
+05000,05000-S0003,https://www.pref.akita.lg.jp/uploads/public/archive_0000009699_00/%E6%83%85%E3%82%BB%E6%B8%88/%E6%96%87%E5%8C%96%E8%B2%A1%E4%BF%9D%E8%AD%B7%E2%85%A2.pdf#page=41
 05201,05201-S0001,https://www.city.akita.lg.jp/kurashi/rekishi-bunka/1011795/1010789/1002240.html
 05201,05201-S0002,https://www.city.akita.lg.jp/kurashi/rekishi-bunka/1011795/1010789/1002241.html
 05201,05201-S0003,https://common3.pref.akita.lg.jp/heritage-map/guide/index.html
@@ -1507,6 +1508,7 @@ uid,source_id,url
 07000,07000-S0002,https://www.pref.fukushima.jp/site/edu/bunkazai24.html
 07000,07000-S0003,https://wwwcms.pref.fukushima.jp/uploaded/attachment/640510.pdf
 07000,07000-S0004,https://www.pref.fukushima.lg.jp/sec/17.html
+07000,07000-S0005,https://www.pref.fukushima.lg.jp/uploaded/attachment/640529.pdf#page=3
 07201,07201-S0001,https://www.city.fukushima.fukushima.jp/soshiki/7/1032/2/3/17107.html
 07201,07201-S0002,https://www.city.fukushima.fukushima.jp/faq/kanko-bunka-sports/2/1386.html
 07201,07201-S0003,https://wwwcms.pref.fukushima.jp/uploaded/attachment/640529.pdf#page=3
@@ -2413,6 +2415,7 @@ uid,source_id,url
 12000,12000-S0003,https://www.pref.chiba.lg.jp/kyouiku/bunkazai/faq/004.html
 12000,12000-S0004,https://laws.e-gov.go.jp/law/350CO0000000267/
 12000,12000-S0005,https://www.pref.chiba.lg.jp/kyouiku/bunkazai/index.html
+12000,12000-S0006,https://apply.e-tumo.jp/pref-chiba-d/downloadForm/downloader?fileId=3536c8be98d800ca5aaaf360c4435a1e410535372b1f793aaae6f80ae6b6e64d5504372d6501632989339ae3bfdd0844da5ab14f8d810e479efc15f290327d5fd5136aa063d9def4a320035277c3fb7993405de834dd9c96a9de89a95c8d967ea8925ba3803f5c4b541304801dff30df91a631df1b63194d801a441546484e194758b0fd128fcbcce23dfefa059744c7ae2f9ae4e25e444e20250523080507#page=17
 12100,12100-S0001,https://www.city.chiba.jp/kyoiku/shogaigakushu/bunkazai/maizoubunkazai/maibuntoriatukai.html
 12100,12100-S0002,https://www.pref.chiba.lg.jp/kyouiku/bunkazai/fukyu/index.html
 12100,12100-S0003,https://laws.e-gov.go.jp/law/350CO0000000267/
@@ -4056,6 +4059,7 @@ uid,source_id,url
 23000,23000-S0001,https://maps.pref.aichi.jp/map/view/map.jsp?mid=20055
 23000,23000-S0002,https://laws.e-gov.go.jp/law/350CO0000000267/
 23000,23000-S0003,https://www.pref.aichi.jp/uploaded/life/637229_2934435_misc.pdf
+23000,23000-S0004,https://www.pref.aichi.jp/soshiki/bunkazai/0000009001.html
 23100,23100-S0001,https://www.city.nagoya.jp/kankou/rekishi/1017268/1034463/1017217.html
 23100,23100-S0002,https://faq.city.nagoya.jp/faq/detail.aspx?id=983
 23100,23100-S0003,https://maps.pref.aichi.jp/map/view/map.jsp?mid=20055
@@ -4269,6 +4273,7 @@ uid,source_id,url
 24000,24000-S0003,https://www.bunka.pref.mie.lg.jp/bunkazai/49829039802.htm
 24000,24000-S0004,https://www.town.toin.lg.jp/material/files/group/1/setumeisyo-p.pdf
 24000,24000-S0005,https://www.pref.mie.lg.jp/SHABUN/
+24000,24000-S0006,https://www.bunka.pref.mie.lg.jp/Miebunka/media/00834501/00834904.pdf#page=10
 24201,24201-S0001,https://www.info.city.tsu.mie.jp/kosodate_kyouiku/kyouikuiinkai/1004357/1004663/1004673.html
 24201,24201-S0002,https://www.info.city.tsu.mie.jp/_res/projects/default_project/_page_/001/004/673/syoukai.pdf#page=1
 24201,24201-S0003,https://www.pref.mie.lg.jp/maibun/hp/05141001447.htm
@@ -5319,6 +5324,7 @@ uid,source_id,url
 31000,31000-S0001,https://www.pref.tottori.lg.jp/322088.htm
 31000,31000-S0002,https://www.pref.tottori.lg.jp/item/1385117.htm
 31000,31000-S0003,https://www.pref.tottori.lg.jp/secure/1157438/31soumu_gian_02.pdf
+31000,31000-S0004,https://www.pref.tottori.lg.jp/item/1419428.htm
 31201,31201-S0001,https://www.city.tottori.lg.jp/page/6250.html
 31201,31201-S0002,https://www.city.tottori.lg.jp/page/6251.html
 31201,31201-S0003,https://www.pref.tottori.lg.jp/322088.htm
@@ -6628,6 +6634,7 @@ uid,source_id,url
 41441,41441-S0005,https://www.pref.saga.lg.jp/kiji0031899/index.html
 42000,42000-S0001,https://www.pref.nagasaki.jp/doc/56759.html
 42000,42000-S0002,https://laws.e-gov.go.jp/law/350CO0000000267/
+42000,42000-S0003,https://www.pref.nagasaki.lg.jp/bunrui/kanko-kyoiku-bunka/bukazai-sekaiisan/bunkazai/bunkazainohiroba/body.html
 42201,42201-S0001,https://www.city.nagasaki.lg.jp/page/3593.html
 42201,42201-S0002,https://www.city.nagasaki.lg.jp/uploaded/attachment/16133.pdf#page=19
 42201,42201-S0003,https://www.pref.nagasaki.jp/doc/56759.html
@@ -7272,6 +7279,7 @@ uid,source_id,url
 47000,47000-S0001,https://gis.pref.okinawa.jp/pref-okinawa/Agreement?IsPost=False&MapId=6&RequestPage=%2Fpref-okinawa%2FMAP%3FAPI%3D1%26ffid%3D468-34%26fid%3D468-34%26gprj%3D3%26itr%3D1%26lid%3D34%26mid%3D6%26mps%3D2500%26mpx%3D127.7636246%26mpy%3D26.310534895%26mtl%3D34%26mtp%3Dpfm%26siz%3D1226%252C2233%26uid%3D468
 47000,47000-S0002,https://www.pref.okinawa.lg.jp/bunkakoryu/bunkageijutsu/1009673/1009695/1009696.html
 47000,47000-S0003,https://laws.e-gov.go.jp/law/350CO0000000267/
+47000,47000-S0004,https://www.pref.okinawa.jp/bunkakoryu/bunkageijutsu/1009673/1009695/1009696.html
 47201,47201-S0001,https://www.city.naha.okinawa.jp/kankou-bunka/bunkazai/1003533/1003524.html
 47201,47201-S0002,https://www.city.naha.okinawa.jp/_res/projects/default_project/_page_/001/002/000/2026_all_2.pdf#page=47
 47201,47201-S0003,https://gis.pref.okinawa.jp/pref-okinawa/Agreement?IsPost=False&MapId=6&RequestPage=%2Fpref-okinawa%2FMAP%3FAPI%3D1%26ffid%3D468-34%26fid%3D468-34%26gprj%3D3%26itr%3D1%26lid%3D34%26mid%3D6%26mps%3D2500%26mpx%3D127.7636246%26mpy%3D26.310534895%26mtl%3D34%26mtp%3Dpfm%26siz%3D1226%252C2233%26uid%3D468

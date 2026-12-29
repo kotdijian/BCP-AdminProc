@@ -5,8 +5,59 @@
   "region_block": "関東",
   "source_title": "埋蔵文化財包蔵地照会記載例一覧",
   "export_date": "2026-12-29",
-  "prefecture_retrieved_date": null,
-  "prefecture_materials": [],
+  "prefecture_retrieved_date": "2026-12-29",
+  "prefecture_materials": [
+    {
+      "kind": "source_title",
+      "text": "山梨県埋蔵文化財事務取扱要項",
+      "links": [
+        {
+          "text": "山梨県埋蔵文化財事務取扱要項",
+          "url": "https://www.pref.yamanashi.jp/documents/7049/maibunjimutori.pdf#page=1"
+        }
+      ]
+    },
+    {
+      "kind": "source_type",
+      "text": "取扱要項／本文確認・制度資料",
+      "links": [
+        {
+          "text": "山梨県埋蔵文化財事務取扱要項",
+          "url": "https://www.pref.yamanashi.jp/documents/7049/maibunjimutori.pdf#page=1"
+        }
+      ]
+    },
+    {
+      "kind": "excerpt",
+      "text": "埋蔵文化財包蔵地の周知の徹底を図るための処置",
+      "links": [
+        {
+          "text": "山梨県埋蔵文化財事務取扱要項",
+          "url": "https://www.pref.yamanashi.jp/documents/7049/maibunjimutori.pdf#page=1"
+        }
+      ]
+    },
+    {
+      "kind": "prefecture_summary",
+      "text": "県と市町村が相互に包蔵地の周知徹底のための措置を講じることを第2条で定める。",
+      "links": [
+        {
+          "text": "山梨県埋蔵文化財事務取扱要項",
+          "url": "https://www.pref.yamanashi.jp/documents/7049/maibunjimutori.pdf#page=1"
+        }
+      ]
+    },
+    {
+      "kind": "note",
+      "text": "行政の周知措置の規定。事業者への一般的な個別照会要請は未確認。 地図提供に関する観測：周知の徹底を規定（提供手段は未確認）。 出典の確認状態：本文確認・制度資料。",
+      "links": [
+        {
+          "text": "山梨県埋蔵文化財事務取扱要項",
+          "url": "https://www.pref.yamanashi.jp/documents/7049/maibunjimutori.pdf#page=1"
+        }
+      ]
+    }
+  ],
   "section_notes": [],
   "municipalities": [
     {

@@ -5,14 +5,54 @@
   "region_block": "中国",
   "source_title": "埋蔵文化財包蔵地照会記載例一覧",
   "export_date": "2026-12-29",
-  "prefecture_retrieved_date": null,
+  "prefecture_retrieved_date": "2026-12-29",
   "prefecture_materials": [
     {
-      "kind": "prefecture_summary",
-      "text": "広域資料（既収集の要約）　県Web図　｜　未記載地に未確認の可能性。開発計画時は早期に市町又は県へ",
+      "kind": "source_title",
+      "text": "広島県の文化財 - お知らせ（広島県遺跡地図について） - 広島県の文化財 | 広島県教育委員会",
       "links": [
         {
-          "text": "広域資料（既収集の要約）　県Web図　｜　未記載地に未確認の可能性。開発計画時は早期に市町又は県へ",
+          "text": "広島県の文化財 - お知らせ（広島県遺跡地図について） - 広島県の文化財 | 広島県教育委員会",
+          "url": "https://www.pref.hiroshima.lg.jp/site/bunkazai/bunkazai-map-map.html"
+        }
+      ]
+    },
+    {
+      "kind": "source_type",
+      "text": "地図案内／本文確認",
+      "links": [
+        {
+          "text": "広島県の文化財 - お知らせ（広島県遺跡地図について） - 広島県の文化財 | 広島県教育委員会",
+          "url": "https://www.pref.hiroshima.lg.jp/site/bunkazai/bunkazai-map-map.html"
+        }
+      ]
+    },
+    {
+      "kind": "excerpt",
+      "text": "土木工事等の開発行為を計画された場合には，できるだけ早く",
+      "links": [
+        {
+          "text": "広島県の文化財 - お知らせ（広島県遺跡地図について） - 広島県の文化財 | 広島県教育委員会",
+          "url": "https://www.pref.hiroshima.lg.jp/site/bunkazai/bunkazai-map-map.html"
+        }
+      ]
+    },
+    {
+      "kind": "prefecture_summary",
+      "text": "土木工事等の開発を計画した場合には早い段階で開発予定地の文化財担当に問い合わせるよう案内。",
+      "links": [
+        {
+          "text": "広島県の文化財 - お知らせ（広島県遺跡地図について） - 広島県の文化財 | 広島県教育委員会",
+          "url": "https://www.pref.hiroshima.lg.jp/site/bunkazai/bunkazai-map-map.html"
+        }
+      ]
+    },
+    {
+      "kind": "note",
+      "text": "早期確認の要請。 地図提供に関する観測：県Web遺跡地図。 出典の確認状態：本文確認。",
+      "links": [
+        {
+          "text": "広島県の文化財 - お知らせ（広島県遺跡地図について） - 広島県の文化財 | 広島県教育委員会",
           "url": "https://www.pref.hiroshima.lg.jp/site/bunkazai/bunkazai-map-map.html"
         }
       ]

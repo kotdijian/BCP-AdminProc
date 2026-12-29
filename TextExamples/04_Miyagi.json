@@ -5,14 +5,54 @@
   "region_block": "東北",
   "source_title": "埋蔵文化財包蔵地照会記載例一覧",
   "export_date": "2026-12-29",
-  "prefecture_retrieved_date": null,
+  "prefecture_retrieved_date": "2026-12-29",
   "prefecture_materials": [
     {
-      "kind": "prefecture_summary",
-      "text": "広域資料（既収集の要約）　県Web図　｜　範囲内・周辺での手続要否は必ず照会。手続不要の特例範囲を図示",
+      "kind": "source_title",
+      "text": "宮城県遺跡地図情報トップ - 宮城県公式ウェブサイト",
       "links": [
         {
-          "text": "広域資料（既収集の要約）　県Web図　｜　範囲内・周辺での手続要否は必ず照会。手続不要の特例範囲を図示",
+          "text": "宮城県遺跡地図情報トップ - 宮城県公式ウェブサイト",
+          "url": "https://www.pref.miyagi.jp/site/maizou/bunkazaimap.html"
+        }
+      ]
+    },
+    {
+      "kind": "source_type",
+      "text": "案内／本文確認",
+      "links": [
+        {
+          "text": "宮城県遺跡地図情報トップ - 宮城県公式ウェブサイト",
+          "url": "https://www.pref.miyagi.jp/site/maizou/bunkazaimap.html"
+        }
+      ]
+    },
+    {
+      "kind": "excerpt",
+      "text": "照会して確認して下さい。",
+      "links": [
+        {
+          "text": "宮城県遺跡地図情報トップ - 宮城県公式ウェブサイト",
+          "url": "https://www.pref.miyagi.jp/site/maizou/bunkazaimap.html"
+        }
+      ]
+    },
+    {
+      "kind": "prefecture_summary",
+      "text": "遺跡・指定文化財の区域内や周辺での開発等について、地元市町村教育委員会又は県文化財保護課に必ず照会して確認するよう案内。",
+      "links": [
+        {
+          "text": "宮城県遺跡地図情報トップ - 宮城県公式ウェブサイト",
+          "url": "https://www.pref.miyagi.jp/site/maizou/bunkazaimap.html"
+        }
+      ]
+    },
+    {
+      "kind": "note",
+      "text": "対象区域・周辺についての注意。 地図提供に関する観測：県Web遺跡地図。 出典の確認状態：本文確認。",
+      "links": [
+        {
+          "text": "宮城県遺跡地図情報トップ - 宮城県公式ウェブサイト",
           "url": "https://www.pref.miyagi.jp/site/maizou/bunkazaimap.html"
         }
       ]
