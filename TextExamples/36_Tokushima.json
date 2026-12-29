@@ -333,7 +333,7 @@
       "source_catalog": {
         "collected_url": "https://www.vill.sanagochi.lg.jp/contact.html",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },
@@ -377,7 +377,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.kamiyama.lg.jp/docs/2025070800204/",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },
@@ -407,7 +407,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.tokushima-mugi.lg.jp/doc/2024122600076/",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },
@@ -422,7 +422,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.minami.lg.jp/docs/6395265.html",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },
@@ -575,7 +575,7 @@
       "source_catalog": {
         "collected_url": "https://www.kamiita.ed.jp/%E7%B5%84%E7%B9%94%E6%A6%82%E8%A6%81",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },
@@ -590,7 +590,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.tokushima-tsurugi.lg.jp/reiki_int/reiki_honbun/r097RG00000136.html",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },

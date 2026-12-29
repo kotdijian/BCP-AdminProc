@@ -1,0 +1,116 @@
+{
+  "uid": "36468",
+  "query": [
+    "site:town.tokushima-tsurugi.lg.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+    "site:town.tokushima-tsurugi.lg.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+    "徳島県 \"つるぎ町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+    "site:town.tokushima-tsurugi.lg.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+  ],
+  "time": "2026-12-30T01:57:55+09:00",
+  "service": "web.run system2_search_query",
+  "searches": [
+    {
+      "query": "site:town.tokushima-tsurugi.lg.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "time": "2026-12-30T01:57:55+09:00",
+      "count": 0,
+      "status": "zero"
+    },
+    {
+      "query": "site:town.tokushima-tsurugi.lg.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "time": "2026-12-30T01:57:58+09:00",
+      "count": 1,
+      "status": "ok"
+    },
+    {
+      "query": "徳島県 \"つるぎ町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "time": "2026-12-30T01:57:59+09:00",
+      "count": 2,
+      "status": "ok"
+    },
+    {
+      "query": "site:town.tokushima-tsurugi.lg.jp (\"埋蔵文化財\" OR \"包蔵地\")",
+      "time": "2026-12-30T01:58:00+09:00",
+      "count": 1,
+      "status": "ok"
+    }
+  ],
+  "hits": [
+    {
+      "rank": 1,
+      "search": 2,
+      "position": 1,
+      "title": "世界農業遺産｜『にし阿波の傾斜地農耕システム』について - つるぎ町",
+      "url": "https://www.town.tokushima-tsurugi.lg.jp/docs/294781.html",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 2,
+      "search": 3,
+      "position": 1,
+      "title": "水曜日が休みの仕事の求人 | Indeed (インディード)",
+      "url": "https://jp.indeed.com/q-%E6%B0%B4%E6%9B%9C%E6%97%A5%E3%81%8C%E4%BC%91%E3%81%BF%E3%81%AE%E4%BB%95%E4%BA%8B-%E6%B1%82%E4%BA%BA.html?q=%E6%B0%B4%E6%9B%9C%E6%97%A5%E3%81%8C%E4%BC%91%E3%81%BF%E3%81%AE%E4%BB%95%E4%BA%8B&vjk=3f2ffa86c80df82a",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 3,
+      "search": 3,
+      "position": 2,
+      "title": "・厚生労働省編職業分類の改定について(◆令和04年04月14日職発第414005号)",
+      "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc6704&dataType=1",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 4,
+      "search": 4,
+      "position": 1,
+      "title": "Taro-02_計画書表紙・目次",
+      "url": "https://www.town.tokushima-tsurugi.lg.jp/fs/6/0/0/1/3/0/_/%E7%AC%AC4%E5%9B%9E%E5%A4%89%E6%9B%B4%28%E4%BB%A4%E5%92%8C7%E5%B9%B46%E6%9C%88%29%20%E3%81%A4%E3%82%8B%E3%81%8E%E7%94%BA%E9%81%8E%E7%96%8E%E5%9C%B0%E5%9F%9F%E6%8C%81%E7%B6%9A%E7%9A%84%E7%99%BA%E5%B1%95%E8%A8%88%E7%94%BB.pdf#page=41",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "調査推進方針"
+    }
+  ],
+  "views": [
+    {
+      "rank": 4,
+      "time": "2026-12-30T01:58:01+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "count": 4,
+  "status": "ok",
+  "links": {
+    "root": {
+      "url": "https://www.town.tokushima-tsurugi.lg.jp/reiki_int/reiki_honbun/r097RG00000136.html",
+      "time": "2026-12-30T01:57:55+09:00",
+      "method": "curl",
+      "status": "ok",
+      "http": 200,
+      "redirect": "https://www.town.tokushima-tsurugi.lg.jp/reiki_int/reiki_honbun/r097RG00000136.html",
+      "sha256": "58be6f925fdaf46389dfe96177e4f039d36a2c17d5591e34ff6b2a1638f812e8",
+      "content_type": "text/html",
+      "ocr_pages": [],
+      "curl_code": 0
+    },
+    "candidates": []
+  },
+  "decision": {
+    "note": "再探索4件（延べ）。調査推進方針。該否案内の原文は未採録。"
+  }
+}

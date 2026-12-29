@@ -1,0 +1,93 @@
+{
+  "uid": "36405",
+  "query": [
+    "site:town.kamiita.lg.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+    "site:town.kamiita.lg.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+    "徳島県 \"上板町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+    "site:town.kamiita.lg.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+  ],
+  "time": "2026-12-30T01:57:55+09:00",
+  "service": "web.run system2_search_query",
+  "searches": [
+    {
+      "query": "site:town.kamiita.lg.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "time": "2026-12-30T01:57:55+09:00",
+      "count": 0,
+      "status": "zero"
+    },
+    {
+      "query": "site:town.kamiita.lg.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "time": "2026-12-30T01:57:58+09:00",
+      "count": 0,
+      "status": "zero"
+    },
+    {
+      "query": "徳島県 \"上板町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "time": "2026-12-30T01:57:59+09:00",
+      "count": 3,
+      "status": "ok"
+    },
+    {
+      "query": "site:town.kamiita.lg.jp (\"埋蔵文化財\" OR \"包蔵地\")",
+      "time": "2026-12-30T01:58:00+09:00",
+      "count": 0,
+      "status": "zero"
+    }
+  ],
+  "hits": [
+    {
+      "rank": 1,
+      "search": 3,
+      "position": 1,
+      "title": "・厚生労働省編職業分類の改定について(◆令和04年04月14日職発第414005号)",
+      "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc6704&dataType=1",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 2,
+      "search": 3,
+      "position": 2,
+      "title": "有限会社タヤの求人・仕事・採用｜スタンバイでお仕事探し(10ページ目)",
+      "url": "https://jp.stanby.com/r_%E6%9C%89%E9%99%90%E4%BC%9A%E7%A4%BE%E3%82%BF%E3%83%A4%E3%81%AE%E6%B1%82%E4%BA%BA/10",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 3,
+      "search": 3,
+      "position": 3,
+      "title": "はじめ工業の求人 | Indeed (インディード)",
+      "url": "https://jp.indeed.com/q-%E3%81%AF%E3%81%98%E3%82%81%E5%B7%A5%E6%A5%AD-%E6%B1%82%E4%BA%BA.html?q=%E3%81%AF%E3%81%98%E3%82%81%E5%B7%A5%E6%A5%AD",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    }
+  ],
+  "views": [],
+  "count": 3,
+  "status": "ok",
+  "links": {
+    "root": {
+      "url": "https://www.kamiita.ed.jp/%E7%B5%84%E7%B9%94%E6%A6%82%E8%A6%81",
+      "time": "2026-12-30T01:57:55+09:00",
+      "method": "curl",
+      "status": "ok",
+      "http": 200,
+      "redirect": "https://www.kamiita.ed.jp/%E7%B5%84%E7%B9%94%E6%A6%82%E8%A6%81",
+      "sha256": "ee9bb5ff3aa68c3a29ce75101111e3fb639e32de3f9fac6476389dd836d9c047",
+      "content_type": "text/html",
+      "ocr_pages": [],
+      "curl_code": 0
+    },
+    "candidates": []
+  },
+  "decision": {
+    "note": "再探索3件（延べ）。地元案内候補なし。該否案内の原文は未採録。"
+  }
+}

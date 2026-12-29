@@ -1,0 +1,192 @@
+{
+  "uid": "36342",
+  "query": [
+    "site:town.kamiyama.lg.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+    "site:town.kamiyama.lg.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+    "徳島県 \"神山町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+    "site:town.kamiyama.lg.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+  ],
+  "time": "2026-12-30T01:57:55+09:00",
+  "service": "web.run system2_search_query",
+  "searches": [
+    {
+      "query": "site:town.kamiyama.lg.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "time": "2026-12-30T01:57:55+09:00",
+      "count": 0,
+      "status": "zero"
+    },
+    {
+      "query": "site:town.kamiyama.lg.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "time": "2026-12-30T01:57:58+09:00",
+      "count": 1,
+      "status": "ok"
+    },
+    {
+      "query": "徳島県 \"神山町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "time": "2026-12-30T01:57:59+09:00",
+      "count": 3,
+      "status": "ok"
+    },
+    {
+      "query": "site:town.kamiyama.lg.jp (\"埋蔵文化財\" OR \"包蔵地\")",
+      "time": "2026-12-30T01:58:00+09:00",
+      "count": 3,
+      "status": "ok"
+    }
+  ],
+  "hits": [
+    {
+      "rank": 1,
+      "search": 2,
+      "position": 1,
+      "title": "（地震災害対策計画）",
+      "url": "https://www.town.kamiyama.lg.jp/office/soumu/image/%E7%A5%9E%E5%B1%B1%E7%94%BA%E5%9C%B0%E5%9F%9F%E9%98%B2%E7%81%BD%E8%A8%88%E7%94%BB%EF%BC%88%E5%9C%B0%E9%9C%87%E7%81%BD%E5%AE%B3%E5%AF%BE%E7%AD%96%E8%A8%88%E7%94%BB%EF%BC%89.pdf#page=39",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 2,
+      "search": 3,
+      "position": 1,
+      "title": "広報とくしま　テキスト版　2024年9月1日号：徳島市公式ウェブサイト",
+      "url": "https://www.city.tokushima.tokushima.jp/smph/shisei/koho_kocho/kohoshi/text/2024/0901.html",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 3,
+      "search": 3,
+      "position": 2,
+      "title": "総務省 地域情報化アドバイザー検索 2022",
+      "url": "https://code4sabae.github.io/ictadvisors/index_2022.html",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 4,
+      "search": 3,
+      "position": 3,
+      "title": "# おすすめの厳選講座【国内】",
+      "url": "https://www.nhk-cul.co.jp/information/2019_Autumn_tabiza.pdf#page=3",
+      "old": false,
+      "domain": false,
+      "score": 1,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 5,
+      "search": 4,
+      "position": 1,
+      "title": "ＯＴＦ　議会だより　かみやま　２５号／○議会だより　かみやま　　　　Ｐ２－１３",
+      "url": "https://www.town.kamiyama.lg.jp/docs/2025111400011/file_contents/2025111400011_office_gikaijumukyoku_file_1eb382c6becc7296ab53b4b317f6400c.pdf#page=6",
+      "old": false,
+      "domain": true,
+      "score": 9,
+      "reason": "測量委託費"
+    },
+    {
+      "rank": 6,
+      "search": 4,
+      "position": 2,
+      "title": "Adobe Photoshop PDF",
+      "url": "https://www.town.kamiyama.lg.jp/docs/2025111400011/file_contents/2025111400011_office_gikaijumukyoku_file_23.pdf#page=5",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "測量委託費"
+    },
+    {
+      "rank": 7,
+      "search": 4,
+      "position": 3,
+      "title": "９月定例会は、平成２６年９月１０日から１８日まで９日間の会期で開催し",
+      "url": "https://www.town.kamiyama.lg.jp/office/gikaijumukyoku/file/23.pdf#page=5",
+      "old": false,
+      "domain": true,
+      "score": 9,
+      "reason": "測量委託費"
+    }
+  ],
+  "views": [
+    {
+      "rank": 5,
+      "time": "2026-12-30T01:58:01+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    },
+    {
+      "rank": 7,
+      "time": "2026-12-30T01:58:01+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    },
+    {
+      "rank": 6,
+      "time": "2026-12-30T01:58:01+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "count": 7,
+  "status": "ok",
+  "links": {
+    "root": {
+      "url": "https://www.town.kamiyama.lg.jp/docs/2025070800204/",
+      "time": "2026-12-30T01:57:55+09:00",
+      "method": "curl",
+      "status": "ok",
+      "http": 200,
+      "redirect": "https://www.town.kamiyama.lg.jp/docs/2025070800204/",
+      "sha256": "674e6ae1bc958f9e5d0f876d0cc1bbfcc410972f14aa9d34c1089c2743a4a9fb",
+      "content_type": "text/html",
+      "ocr_pages": [],
+      "curl_code": 0
+    },
+    "candidates": [
+      {
+        "url": "https://www.town.kamiyama.lg.jp/category/bunya/bunka/bunkazai/",
+        "label": "文化財",
+        "priority": 1,
+        "old": false,
+        "fetch": {
+          "url": "https://www.town.kamiyama.lg.jp/category/bunya/bunka/bunkazai/",
+          "time": "2026-12-30T01:58:00+09:00",
+          "method": "curl",
+          "status": "ok",
+          "http": 200,
+          "redirect": "https://www.town.kamiyama.lg.jp/category/bunya/bunka/bunkazai/",
+          "sha256": "a86dfad846a9c6d84112dc0c51b2bca3890af71dbbd2faa4aeca18c75a34bdc6",
+          "content_type": "text/html",
+          "ocr_pages": [],
+          "curl_code": 0,
+          "matches": 0
+        },
+        "reason": "関連語未検出"
+      }
+    ]
+  },
+  "decision": {
+    "note": "再探索7件（延べ）。測量委託費。該否案内の原文は未採録。"
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "uid": "38204",
+  "query": [
+    "site:cms.city.yawatahama.ehime.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+    "site:cms.city.yawatahama.ehime.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+    "愛媛県 \"八幡浜市\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+    "site:cms.city.yawatahama.ehime.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+  ],
+  "time": "2026-12-30T01:57:55+09:00",
+  "service": "web.run system2_search_query",
+  "searches": [
+    {
+      "query": "site:cms.city.yawatahama.ehime.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "time": "2026-12-30T01:57:55+09:00",
+      "count": 0,
+      "status": "zero"
+    },
+    {
+      "query": "site:cms.city.yawatahama.ehime.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "time": "2026-12-30T01:57:58+09:00",
+      "count": 1,
+      "status": "ok"
+    },
+    {
+      "query": "愛媛県 \"八幡浜市\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "time": "2026-12-30T01:57:59+09:00",
+      "count": 2,
+      "status": "ok"
+    },
+    {
+      "query": "site:cms.city.yawatahama.ehime.jp (\"埋蔵文化財\" OR \"包蔵地\")",
+      "time": "2026-12-30T01:58:00+09:00",
+      "count": 0,
+      "status": "zero"
+    }
+  ],
+  "hits": [
+    {
+      "rank": 1,
+      "search": 2,
+      "position": 1,
+      "title": "保内庁舎・関連施設案内 | 八幡浜市",
+      "url": "https://cms.city.yawatahama.ehime.jp/intro/honai-chosha/",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 2,
+      "search": 3,
+      "position": 1,
+      "title": "<table id=\"e1\">",
+      "url": "https://www.i-rekihaku.jp/about/documents/h26nenpou.pdf#page=58",
+      "old": false,
+      "domain": false,
+      "score": 1,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 3,
+      "search": 3,
+      "position": 2,
+      "title": "愛と笑顔あふれる愛媛を目指して！",
+      "url": "https://www.pref.ehime.jp/uploaded/attachment/89930.pdf#page=4",
+      "old": false,
+      "domain": false,
+      "score": 1,
+      "reason": "別ドメイン・優先外"
+    }
+  ],
+  "views": [],
+  "count": 3,
+  "status": "ok",
+  "links": {
+    "root": {
+      "url": "https://cms.city.yawatahama.ehime.jp/gikai/2026112700049/",
+      "time": "2026-12-30T01:57:55+09:00",
+      "method": "curl",
+      "status": "ok",
+      "http": 200,
+      "redirect": "https://cms.city.yawatahama.ehime.jp/gikai/2026112700049/",
+      "sha256": "f5545116f65dea77de373e806b2ec08aa4124e2859f1ef9c2e2ed05551522357",
+      "content_type": "text/html",
+      "ocr_pages": [],
+      "curl_code": 0
+    },
+    "candidates": []
+  },
+  "decision": {
+    "note": "再探索3件（延べ）。地元案内候補なし。該否案内の原文は未採録。"
+  }
+}

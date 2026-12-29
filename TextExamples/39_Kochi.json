@@ -191,16 +191,45 @@
       "municipality_code": "39205",
       "municipality_name": "土佐市",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-30",
       "heading_text": "39205　土佐市（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.city.tosa.lg.jp/download/?fid=51579&id=5142&t=LD#page=3",
-        "additional_check_url": null,
-        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
+        "additional_check_url": "https://www.city.tosa.lg.jp/life/detail.php?hdnKey=4151",
+        "source_status": "再検索・原文収録"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "遺跡のある土地で土木工事等を行う際の手続きについて｜土佐市",
+          "links": [
+            {
+              "text": "遺跡のある土地で土木工事等を行う際の手続きについて｜土佐市",
+              "url": "https://www.city.tosa.lg.jp/life/detail.php?hdnKey=4151"
+            }
+          ]
+        },
+        {
+          "kind": "source_type",
+          "text": "ウェブ資料"
+        },
+        {
+          "kind": "excerpt",
+          "text": "土佐市内の埋蔵文化財を包蔵する土地を発掘する場合は、発掘に着手する日の６０日前までに文化庁長官に届け出なければなりません（文化財保護法第９２条及び第９３条）。窓口が市町村教育委員会となっておりますので、該当の場合は土佐市教育委員会事務局生涯学習課まで届出様式（埋蔵文化財発掘の届出）をご提出ください。\n遺跡名等の詳細についてのお問い合わせにつきましても、下記までお願いいたします。\n［お問い合わせ先］市生涯学習課（TEL:０８８－８５２－７６９６）\n土佐市の埋蔵文化財包蔵地（地図）（PDF：541KB）\n埋蔵文化財発掘の届出（法93条）（Word：23KB）",
+          "links": [
+            {
+              "text": "ウェブ資料",
+              "url": "https://www.city.tosa.lg.jp/life/detail.php?hdnKey=4151"
+            }
+          ]
+        },
+        {
+          "kind": "note",
+          "text": "既知ページの再確認。遺跡名等の問い合わせ先と地図・届出様式のリンク表示を採録。地図自体の注記は未判定。"
+        }
+      ]
     },
     {
       "municipality_code": "39206",
@@ -213,7 +242,7 @@
       "source_catalog": {
         "collected_url": "https://www.city.susaki.lg.jp/life/detail.php?hdnKey=383",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },
@@ -439,7 +468,7 @@
       "source_catalog": {
         "collected_url": "https://www.kitagawamura.jp/life/dtl.php?hdnKey=1904",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },

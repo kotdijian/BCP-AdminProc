@@ -1,0 +1,193 @@
+{
+  "uid": "36321",
+  "query": [
+    "site:vill.sanagochi.lg.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+    "site:vill.sanagochi.lg.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+    "徳島県 \"佐那河内村\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+    "site:vill.sanagochi.lg.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+  ],
+  "time": "2026-12-30T01:57:55+09:00",
+  "service": "web.run system2_search_query",
+  "searches": [
+    {
+      "query": "site:vill.sanagochi.lg.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "time": "2026-12-30T01:57:55+09:00",
+      "count": 0,
+      "status": "zero"
+    },
+    {
+      "query": "site:vill.sanagochi.lg.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "time": "2026-12-30T01:57:58+09:00",
+      "count": 1,
+      "status": "ok"
+    },
+    {
+      "query": "徳島県 \"佐那河内村\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "time": "2026-12-30T01:57:59+09:00",
+      "count": 3,
+      "status": "ok"
+    },
+    {
+      "query": "site:vill.sanagochi.lg.jp (\"埋蔵文化財\" OR \"包蔵地\")",
+      "time": "2026-12-30T01:58:00+09:00",
+      "count": 5,
+      "status": "ok"
+    }
+  ],
+  "hits": [
+    {
+      "rank": 1,
+      "search": 2,
+      "position": 1,
+      "title": "<5461726F2D89DF91618C7689E681694832368F6495CF95AA816A2E6A7464>",
+      "url": "https://www.vill.sanagochi.lg.jp/docs/2013071100027/file_contents/1.pdf#page=27",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 2,
+      "search": 3,
+      "position": 1,
+      "title": "広報とくしま　テキスト版　2024年9月1日号：徳島市公式ウェブサイト",
+      "url": "https://www.city.tokushima.tokushima.jp/smph/shisei/koho_kocho/kohoshi/text/2024/0901.html",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 3,
+      "search": 3,
+      "position": 2,
+      "title": "徳島県事務決裁規程",
+      "url": "https://reiki.pref.tokushima.lg.jp/reiki_honbun/o001RG00000034_328.html",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 4,
+      "search": 3,
+      "position": 3,
+      "title": "大学名  | 種類  | 活動名  | 実施期間  | 実施場所  | 活動概要  | 参加要件等  | 問合せ先",
+      "url": "https://www.janu.jp/other/pdf/p07.pdf#page=9",
+      "old": false,
+      "domain": false,
+      "score": 1,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 5,
+      "search": 4,
+      "position": 1,
+      "title": "佐那河内村「古文書」入門講座のご案内",
+      "url": "https://www.vill.sanagochi.lg.jp/docs/2025121200021/file_contents/20231115.pdf#page=25",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "調査実績・略歴"
+    },
+    {
+      "rank": 6,
+      "search": 4,
+      "position": 2,
+      "title": "ある、大木が昇り竜を",
+      "url": "https://www.vill.sanagochi.lg.jp/docs/2020022700014/file_contents/20240715.pdf#page=30",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "調査実績・略歴"
+    },
+    {
+      "rank": 7,
+      "search": 4,
+      "position": 3,
+      "title": "広報2025 March / No.624佐歌河内3月号佐那河内村広報誌",
+      "url": "https://www.vill.sanagochi.lg.jp/docs/2020022700014/file_contents/20250315.pdf#page=20",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "調査実績・略歴"
+    },
+    {
+      "rank": 8,
+      "search": 4,
+      "position": 4,
+      "title": "第49回 ふるさとづくり納涼夏まつり",
+      "url": "https://www.vill.sanagochi.lg.jp/docs/2025121200021/file_contents/20240715.pdf#page=30",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 9,
+      "search": 4,
+      "position": 5,
+      "title": "　夜中に降り出した雨も朝方にはあがり、",
+      "url": "https://www.vill.sanagochi.lg.jp/docs/2020061300015/file_contents/20250315.pdf#page=20",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "表示情報による選定外"
+    }
+  ],
+  "views": [
+    {
+      "rank": 5,
+      "time": "2026-12-30T01:58:01+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    },
+    {
+      "rank": 6,
+      "time": "2026-12-30T01:58:01+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    },
+    {
+      "rank": 7,
+      "time": "2026-12-30T01:58:01+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "count": 9,
+  "status": "ok",
+  "links": {
+    "root": {
+      "url": "https://www.vill.sanagochi.lg.jp/contact.html",
+      "time": "2026-12-30T01:57:55+09:00",
+      "method": "curl",
+      "status": "ok",
+      "http": 200,
+      "redirect": "https://www.vill.sanagochi.lg.jp/contact.html",
+      "sha256": "1450b404b490428ce9cb52ba85190f58741acfca78f6a7d205295cbc97186663",
+      "content_type": "text/html",
+      "ocr_pages": [],
+      "curl_code": 0
+    },
+    "candidates": []
+  },
+  "decision": {
+    "note": "再探索9件（延べ）。調査実績・略歴。該否案内の原文は未採録。"
+  }
+}

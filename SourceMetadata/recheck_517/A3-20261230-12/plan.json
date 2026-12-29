@@ -1,0 +1,128 @@
+{
+  "batch_id": "A3-20261230-12",
+  "base": "4e91b65bab69c366e0590a29336d287f198ac469",
+  "group": "A3",
+  "scope": "4式各上位5件。前回取得URLを照合し未取得の公式案内・添付・様式を優先。登録先のリンクも調査し、検索候補を最大3件開き、必要時にリンクや該当頁を追跡。検索断片のみでは採録しない。",
+  "queries": {
+    "36321": [
+      "site:vill.sanagochi.lg.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "site:vill.sanagochi.lg.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "徳島県 \"佐那河内村\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "site:vill.sanagochi.lg.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+    ],
+    "36342": [
+      "site:town.kamiyama.lg.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "site:town.kamiyama.lg.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "徳島県 \"神山町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "site:town.kamiyama.lg.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+    ],
+    "36383": [
+      "site:town.tokushima-mugi.lg.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "site:town.tokushima-mugi.lg.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "徳島県 \"牟岐町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "site:town.tokushima-mugi.lg.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+    ],
+    "36387": [
+      "site:town.minami.lg.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "site:town.minami.lg.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "徳島県 \"美波町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "site:town.minami.lg.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+    ],
+    "36405": [
+      "site:town.kamiita.lg.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "site:town.kamiita.lg.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "徳島県 \"上板町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "site:town.kamiita.lg.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+    ],
+    "36468": [
+      "site:town.tokushima-tsurugi.lg.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "site:town.tokushima-tsurugi.lg.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "徳島県 \"つるぎ町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "site:town.tokushima-tsurugi.lg.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+    ],
+    "38204": [
+      "site:cms.city.yawatahama.ehime.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "site:cms.city.yawatahama.ehime.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "愛媛県 \"八幡浜市\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "site:cms.city.yawatahama.ehime.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+    ],
+    "39205": [
+      "site:city.tosa.lg.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "site:city.tosa.lg.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "高知県 \"土佐市\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "site:city.tosa.lg.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+    ],
+    "39206": [
+      "site:city.susaki.lg.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "site:city.susaki.lg.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "高知県 \"須崎市\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "site:city.susaki.lg.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+    ],
+    "39305": [
+      "site:kitagawamura.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "site:kitagawamura.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "高知県 \"北川村\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "site:kitagawamura.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+    ]
+  },
+  "references": {
+    "36321": "https://www.vill.sanagochi.lg.jp/contact.html",
+    "36342": "https://www.town.kamiyama.lg.jp/docs/2025070800204/",
+    "36383": "https://www.town.tokushima-mugi.lg.jp/doc/2024122600076/",
+    "36387": "https://www.town.minami.lg.jp/docs/6395265.html",
+    "36405": "https://www.kamiita.ed.jp/%E7%B5%84%E7%B9%94%E6%A6%82%E8%A6%81",
+    "36468": "https://www.town.tokushima-tsurugi.lg.jp/reiki_int/reiki_honbun/r097RG00000136.html",
+    "38204": "https://cms.city.yawatahama.ehime.jp/gikai/2026112700049/",
+    "39205": "https://www.city.tosa.lg.jp/download/?fid=51579&id=5142&t=LD",
+    "39206": "https://www.city.susaki.lg.jp/life/detail.php?hdnKey=383",
+    "39305": "https://www.kitagawamura.jp/life/dtl.php?hdnKey=1904"
+  },
+  "previous": {
+    "36321": [
+      "https://www.vill.sanagochi.lg.jp/contact.html"
+    ],
+    "36342": [
+      "https://www.town.kamiyama.lg.jp/docs/2025070800204/"
+    ],
+    "36383": [
+      "https://www.town.tokushima-mugi.lg.jp/doc/2024122600076/"
+    ],
+    "36387": [
+      "https://www.town.minami.lg.jp/docs/6395265.html"
+    ],
+    "36405": [
+      "https://www.kamiita.ed.jp/%E7%B5%84%E7%B9%94%E6%A6%82%E8%A6%81"
+    ],
+    "36468": [
+      "https://www.town.tokushima-tsurugi.lg.jp/reiki_int/reiki_honbun/r097RG00000136.html"
+    ],
+    "38204": [
+      "https://cms.city.yawatahama.ehime.jp/gikai/2026112700049/"
+    ],
+    "39205": [
+      "https://www.city.tosa.lg.jp/download/?fid=13371&id=2371&t=LD",
+      "https://www.city.tosa.lg.jp/download/?fid=14873&id=2371&t=LD",
+      "https://www.city.tosa.lg.jp/download/?fid=51579&id=5142&t=LD",
+      "https://www.city.tosa.lg.jp/life/detail.php?hdnKey=4151"
+    ],
+    "39206": [
+      "https://www.city.susaki.lg.jp/download/?fid=23655&id=4443&t=LD",
+      "https://www.city.susaki.lg.jp/life/detail.php?hdnKey=383"
+    ],
+    "39305": [
+      "https://www.kitagawamura.jp/life/dtl.php?hdnKey=1904"
+    ]
+  },
+  "domains": {
+    "36321": "vill.sanagochi.lg.jp",
+    "36342": "town.kamiyama.lg.jp",
+    "36383": "town.tokushima-mugi.lg.jp",
+    "36387": "town.minami.lg.jp",
+    "36405": "town.kamiita.lg.jp",
+    "36468": "town.tokushima-tsurugi.lg.jp",
+    "38204": "cms.city.yawatahama.ehime.jp",
+    "39205": "city.tosa.lg.jp",
+    "39206": "city.susaki.lg.jp",
+    "39305": "kitagawamura.jp"
+  }
+}

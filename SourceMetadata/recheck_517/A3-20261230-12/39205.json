@@ -1,0 +1,238 @@
+{
+  "uid": "39205",
+  "query": [
+    "site:city.tosa.lg.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+    "site:city.tosa.lg.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+    "高知県 \"土佐市\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+    "site:city.tosa.lg.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+  ],
+  "time": "2026-12-30T01:57:55+09:00",
+  "service": "web.run system2_search_query",
+  "searches": [
+    {
+      "query": "site:city.tosa.lg.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "time": "2026-12-30T01:57:55+09:00",
+      "count": 3,
+      "status": "ok"
+    },
+    {
+      "query": "site:city.tosa.lg.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "time": "2026-12-30T01:57:58+09:00",
+      "count": 2,
+      "status": "ok"
+    },
+    {
+      "query": "高知県 \"土佐市\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "time": "2026-12-30T01:57:59+09:00",
+      "count": 2,
+      "status": "ok"
+    },
+    {
+      "query": "site:city.tosa.lg.jp (\"埋蔵文化財\" OR \"包蔵地\")",
+      "time": "2026-12-30T01:58:00+09:00",
+      "count": 5,
+      "status": "ok"
+    }
+  ],
+  "hits": [
+    {
+      "rank": 1,
+      "search": 1,
+      "position": 1,
+      "title": "遺跡のある土地で土木工事等を行う際の手続きについて｜土佐市",
+      "url": "https://www.city.tosa.lg.jp/life/detail.php?hdnKey=4151",
+      "old": true,
+      "domain": true,
+      "score": 12,
+      "reason": "既知ページの再確認。遺跡名等の問い合わせ先と地図・届出様式のリンク表示を採録。地図自体の注記は未判定。"
+    },
+    {
+      "rank": 2,
+      "search": 1,
+      "position": 2,
+      "title": "令和３年7月総会　（定例農業委員会）議　事　録土佐市農業委員会1",
+      "url": "https://www.city.tosa.lg.jp/download/?fid=36834&id=820&t=LD#page=8",
+      "old": false,
+      "domain": true,
+      "score": 9,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 3,
+      "search": 1,
+      "position": 3,
+      "title": "1421_30_01_20…J…›†[Šp",
+      "url": "https://www.city.tosa.lg.jp/download/?fid=3133&id=28&t=KH#page=10",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 4,
+      "search": 2,
+      "position": 1,
+      "title": "## 防災・減災に関する項目別対応マトリクス（64ページ）",
+      "url": "https://www.city.tosa.lg.jp/download/?fid=47417&id=2371&t=LD#page=66",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 5,
+      "search": 2,
+      "position": 2,
+      "title": "PowerPoint プレゼンテーション",
+      "url": "https://www.city.tosa.lg.jp/download/?fid=52289&id=5748&t=LD#page=6",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 6,
+      "search": 3,
+      "position": 1,
+      "title": "高知県埋蔵文化財年報16",
+      "url": "https://www.pref.kochi.lg.jp/doc/2020032700318/file_contents/file_2020461134233_1.pdf#page=5",
+      "old": false,
+      "domain": false,
+      "score": 17,
+      "reason": "照会実績等"
+    },
+    {
+      "rank": 7,
+      "search": 3,
+      "position": 2,
+      "title": "I　高知県における埋蔵文化財保護行政の現状",
+      "url": "https://www.pref.kochi.lg.jp/doc/2018011700060/file_contents/file_201821493456_1.pdf#page=3",
+      "old": false,
+      "domain": false,
+      "score": 17,
+      "reason": "照会実績等"
+    },
+    {
+      "rank": 8,
+      "search": 4,
+      "position": 1,
+      "title": "遺跡のある土地で土木工事等を行う際の手続きについて｜土佐市",
+      "url": "https://www.city.tosa.lg.jp/life/detail.php?hdnKey=4151",
+      "old": true,
+      "domain": true,
+      "score": 12,
+      "reason": "重複"
+    },
+    {
+      "rank": 9,
+      "search": 4,
+      "position": 2,
+      "title": "土佐市の区域は古くから人が住み着き、中世には蓮池氏、太平氏などの有力",
+      "url": "https://www.city.tosa.lg.jp/download/?fid=47417&id=2371&t=LD#page=84",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 10,
+      "search": 4,
+      "position": 3,
+      "title": "居徳遺跡群の出土遺物１－１　木胎漆器（いとくいせきぐんのしゅつどいぶつ　もくたいしっき）｜土佐市",
+      "url": "https://www.city.tosa.lg.jp/life/detail.php?hdnKey=4746",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 11,
+      "search": 4,
+      "position": 4,
+      "title": "土佐市行政振興計画（後期5カ年）",
+      "url": "https://www.city.tosa.lg.jp/download/?fid=14873&id=2371&t=LD#page=18",
+      "old": true,
+      "domain": true,
+      "score": 0,
+      "reason": "取得履歴あり"
+    },
+    {
+      "rank": 12,
+      "search": 4,
+      "position": 5,
+      "title": "居徳遺跡群の出土遺物２ー１　土偶（頭部片）（いとくいせきぐんのしゅつどいぶつ　どぐう　とうぶへん）｜土佐市",
+      "url": "https://www.city.tosa.lg.jp/life/detail.php?hdnKey=4754",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "表示情報による選定外"
+    }
+  ],
+  "views": [
+    {
+      "rank": 6,
+      "time": "2026-12-30T01:58:01+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    },
+    {
+      "rank": 7,
+      "time": "2026-12-30T01:58:01+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    },
+    {
+      "rank": 1,
+      "time": "2026-12-30T01:58:01+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "text/html",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "count": 12,
+  "status": "ok",
+  "links": {
+    "root": {
+      "url": "https://www.city.tosa.lg.jp/download/?fid=51579&id=5142&t=LD",
+      "time": "2026-12-30T01:57:55+09:00",
+      "method": "curl",
+      "status": "ok",
+      "http": 200,
+      "redirect": "https://www.city.tosa.lg.jp/download/",
+      "sha256": "e31f73f67d9763a14dd8567532e3c5c887c6f67dbbacc77306bf1091e5fce7e8",
+      "content_type": "text/html",
+      "ocr_pages": [],
+      "curl_code": 0
+    },
+    "candidates": []
+  },
+  "supplement": {
+    "rank": 1,
+    "url": "https://www.city.tosa.lg.jp/download/?fid=28361&id=4151&t=LD",
+    "time": "2026-12-30T01:58:24+09:00",
+    "method": "web.click",
+    "content_type": "application/pdf",
+    "status": "ok",
+    "note": "地図PDF1頁、本文抽出なし。採録元は掲載ページ。"
+  },
+  "decision": {
+    "rank": 1,
+    "title": "遺跡のある土地で土木工事等を行う際の手続きについて｜土佐市",
+    "quote": "土佐市内の埋蔵文化財を包蔵する土地を発掘する場合は、発掘に着手する日の６０日前までに文化庁長官に届け出なければなりません（文化財保護法第９２条及び第９３条）。窓口が市町村教育委員会となっておりますので、該当の場合は土佐市教育委員会事務局生涯学習課まで届出様式（埋蔵文化財発掘の届出）をご提出ください。\n遺跡名等の詳細についてのお問い合わせにつきましても、下記までお願いいたします。\n［お問い合わせ先］市生涯学習課（TEL:０８８－８５２－７６９６）\n土佐市の埋蔵文化財包蔵地（地図）（PDF：541KB）\n埋蔵文化財発掘の届出（法93条）（Word：23KB）",
+    "note": "既知ページの再確認。遺跡名等の問い合わせ先と地図・届出様式のリンク表示を採録。地図自体の注記は未判定。"
+  }
+}

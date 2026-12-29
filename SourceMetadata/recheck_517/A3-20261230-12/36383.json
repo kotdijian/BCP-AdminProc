@@ -1,0 +1,171 @@
+{
+  "uid": "36383",
+  "query": [
+    "site:town.tokushima-mugi.lg.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+    "site:town.tokushima-mugi.lg.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+    "徳島県 \"牟岐町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+    "site:town.tokushima-mugi.lg.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+  ],
+  "time": "2026-12-30T01:57:55+09:00",
+  "service": "web.run system2_search_query",
+  "searches": [
+    {
+      "query": "site:town.tokushima-mugi.lg.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "time": "2026-12-30T01:57:55+09:00",
+      "count": 0,
+      "status": "zero"
+    },
+    {
+      "query": "site:town.tokushima-mugi.lg.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "time": "2026-12-30T01:57:58+09:00",
+      "count": 0,
+      "status": "zero"
+    },
+    {
+      "query": "徳島県 \"牟岐町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "time": "2026-12-30T01:57:59+09:00",
+      "count": 4,
+      "status": "ok"
+    },
+    {
+      "query": "site:town.tokushima-mugi.lg.jp (\"埋蔵文化財\" OR \"包蔵地\")",
+      "time": "2026-12-30T01:58:00+09:00",
+      "count": 3,
+      "status": "ok"
+    }
+  ],
+  "hits": [
+    {
+      "rank": 1,
+      "search": 3,
+      "position": 1,
+      "title": "平成28年11月定例会｜徳島県議会",
+      "url": "https://www.pref.tokushima.lg.jp/gikai/iinkai/situgi/h28/1611_2.html",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 2,
+      "search": 3,
+      "position": 2,
+      "title": "八戸の歩き方ブログ｜青森八戸の乗り物、通信ネタ: 路線バス アーカイブ",
+      "url": "https://8nohe.info/blog/archives/cat2/index.html",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 3,
+      "search": 3,
+      "position": 3,
+      "title": "第196回国会　予算委員会第八分科会　第2号（平成30年2月26日（月曜日））",
+      "url": "https://www.shugiin.go.jp/internet/itdb_kaigiroku.nsf/html/kaigiroku%2B/003819620180226002.htm",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 4,
+      "search": 3,
+      "position": 4,
+      "title": "第196回国会　予算委員会第八分科会　第2号（平成30年2月26日（月曜日））",
+      "url": "https://www.shugiin.go.jp/Internet/itdb_kaigiroku.nsf/html/kaigiroku%2B/003819620180226002.htm",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 5,
+      "search": 4,
+      "position": 1,
+      "title": "牟岐町では多くの田んぼで稲",
+      "url": "https://www.town.tokushima-mugi.lg.jp/doc/2012090500030/file_contents/2012090500030_docs_2012090500030_file_contents_tyotyogian.pdf#page=1",
+      "old": false,
+      "domain": true,
+      "score": 9,
+      "reason": "調査費・保存行為・企画展"
+    },
+    {
+      "rank": 6,
+      "search": 4,
+      "position": 2,
+      "title": "牟岐町伝統的建造物群保存地区保存条例",
+      "url": "https://www.town.tokushima-mugi.lg.jp/reiki/reiki_honbun/o020RG00000354.html",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "調査費・保存行為・企画展"
+    },
+    {
+      "rank": 7,
+      "search": 4,
+      "position": 3,
+      "title": "8● 発",
+      "url": "https://www.town.tokushima-mugi.lg.jp/doc/2022082500023/file_contents/2022082500023_docs_2022082500023_file_contents_157.pdf#page=23",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "調査費・保存行為・企画展"
+    }
+  ],
+  "views": [
+    {
+      "rank": 5,
+      "time": "2026-12-30T01:58:01+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    },
+    {
+      "rank": 6,
+      "time": "2026-12-30T01:58:01+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "text/html",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    },
+    {
+      "rank": 7,
+      "time": "2026-12-30T01:58:01+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "count": 7,
+  "status": "ok",
+  "links": {
+    "root": {
+      "url": "https://www.town.tokushima-mugi.lg.jp/doc/2024122600076/",
+      "time": "2026-12-30T01:57:55+09:00",
+      "method": "curl",
+      "status": "ok",
+      "http": 200,
+      "redirect": "https://www.town.tokushima-mugi.lg.jp/doc/2024122600076/",
+      "sha256": "07e2745d7e4e7c7ebb0da7479ea559da3a6ce9dc5340c9c5eef8aa1745723cc8",
+      "content_type": "text/html",
+      "ocr_pages": [],
+      "curl_code": 0
+    },
+    "candidates": []
+  },
+  "decision": {
+    "note": "再探索7件（延べ）。調査費・保存行為・企画展。該否案内の原文は未採録。"
+  }
+}

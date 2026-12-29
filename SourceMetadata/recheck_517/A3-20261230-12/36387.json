@@ -1,0 +1,192 @@
+{
+  "uid": "36387",
+  "query": [
+    "site:town.minami.lg.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+    "site:town.minami.lg.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+    "徳島県 \"美波町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+    "site:town.minami.lg.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+  ],
+  "time": "2026-12-30T01:57:55+09:00",
+  "service": "web.run system2_search_query",
+  "searches": [
+    {
+      "query": "site:town.minami.lg.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "time": "2026-12-30T01:57:55+09:00",
+      "count": 0,
+      "status": "zero"
+    },
+    {
+      "query": "site:town.minami.lg.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "time": "2026-12-30T01:57:58+09:00",
+      "count": 1,
+      "status": "ok"
+    },
+    {
+      "query": "徳島県 \"美波町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "time": "2026-12-30T01:57:59+09:00",
+      "count": 3,
+      "status": "ok"
+    },
+    {
+      "query": "site:town.minami.lg.jp (\"埋蔵文化財\" OR \"包蔵地\")",
+      "time": "2026-12-30T01:58:00+09:00",
+      "count": 3,
+      "status": "ok"
+    }
+  ],
+  "hits": [
+    {
+      "rank": 1,
+      "search": 2,
+      "position": 1,
+      "title": "<table id=\"e1\">",
+      "url": "https://www.town.minami.lg.jp/fs/5/5/8/7/4/3/_/240318_%E3%83%91%E3%83%96%E3%83%AA%E3%83%83%E3%82%AF%E3%82%B3%E3%83%A1%E3%83%B3%E3%83%88%E3%81%AE%E5%AE%9F%E6%96%BD%E7%B5%90%E6%9E%9C.pdf#page=6",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 2,
+      "search": 3,
+      "position": 1,
+      "title": "徳島県　県政情報　組織　観光スポーツ文化部 · RSSAmp",
+      "url": "https://rssamp.com/pref-tokushima-lg-jp-124",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 3,
+      "search": 3,
+      "position": 2,
+      "title": "未分類 | あきつブログ | ページ 2",
+      "url": "https://biwakobunkakan.jp/wordpress/category/%E6%9C%AA%E5%88%86%E9%A1%9E/page/2/",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 4,
+      "search": 3,
+      "position": 3,
+      "title": "事業 学校 工事の転職・求人・中途採用情報｜転職エージェントはリクルートエージェント",
+      "url": "https://www.r-agent.com/job_search/kw/%E4%BA%8B%E6%A5%AD%20%E5%AD%A6%E6%A0%A1%20%E5%B7%A5%E4%BA%8B/",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 5,
+      "search": 4,
+      "position": 1,
+      "title": "真新し",
+      "url": "https://www.town.minami.lg.jp/fs/2/0/7/5/4/1/_/050-all.pdf#page=14",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "発掘成果・講演"
+    },
+    {
+      "rank": 6,
+      "search": 4,
+      "position": 2,
+      "title": "、約六千年前の縄文遺跡が田井地区で発見されました。そこからは道具を作った工房跡や土器の破片、石斧、石匙、耳飾りなど三万余点が出土しました。その多くが現地では調達できない素材であるため、海上をルートとした交流が当時から発達していたのだと、新聞紙上を賑わしました。",
+      "url": "https://www.town.minami.lg.jp/fs/2/0/9/1/5/6/_/032-13.pdf#page=1",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "発掘成果・講演"
+    },
+    {
+      "rank": 7,
+      "search": 4,
+      "position": 3,
+      "title": "18美波町臨時会1",
+      "url": "https://www.town.minami.lg.jp/fs/2/1/0/7/2/4/_/18-12.pdf#page=54",
+      "old": false,
+      "domain": true,
+      "score": 9,
+      "reason": "発掘成果・講演"
+    }
+  ],
+  "views": [
+    {
+      "rank": 7,
+      "time": "2026-12-30T01:58:01+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    },
+    {
+      "rank": 5,
+      "time": "2026-12-30T01:58:01+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    },
+    {
+      "rank": 6,
+      "time": "2026-12-30T01:58:01+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "count": 7,
+  "status": "ok",
+  "links": {
+    "root": {
+      "url": "https://www.town.minami.lg.jp/docs/6395265.html",
+      "time": "2026-12-30T01:57:55+09:00",
+      "method": "curl",
+      "status": "ok",
+      "http": 200,
+      "redirect": "https://www.town.minami.lg.jp/docs/6395265.html",
+      "sha256": "143b37aa606c42ca404f302ca6963b39e4ec99f9a4a8045cecac497f867d11bd",
+      "content_type": "text/html",
+      "ocr_pages": [],
+      "curl_code": 0
+    },
+    "candidates": [
+      {
+        "url": "https://www.town.minami.lg.jp/kosodate/shogai/",
+        "label": "生涯学習",
+        "priority": 1,
+        "old": false,
+        "fetch": {
+          "url": "https://www.town.minami.lg.jp/kosodate/shogai/",
+          "time": "2026-12-30T01:57:59+09:00",
+          "method": "curl",
+          "status": "ok",
+          "http": 200,
+          "redirect": "https://www.town.minami.lg.jp/kosodate/shogai/",
+          "sha256": "b14fc721ae8b7c09a970e969a90023fdbe50ca73110b36eccf83cc46ad20eb05",
+          "content_type": "text/html",
+          "ocr_pages": [],
+          "curl_code": 0,
+          "matches": 0
+        },
+        "reason": "関連語未検出"
+      }
+    ]
+  },
+  "decision": {
+    "note": "再探索7件（延べ）。発掘成果・講演。該否案内の原文は未採録。"
+  }
+}
