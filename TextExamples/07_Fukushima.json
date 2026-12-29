@@ -547,7 +547,7 @@
       "source_catalog": {
         "collected_url": "https://www.vill.otama.fukushima.jp/gyousei_jouhou/gaiyou/jigyou/kyoui_shougaigakusyu/",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },
@@ -606,7 +606,7 @@
       "source_catalog": {
         "collected_url": "https://www.vill.tenei.fukushima.jp/soshiki/8/",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },
@@ -621,7 +621,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.shimogo.fukushima.jp/organization/kyouiku/2/186.html",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },
@@ -651,7 +651,7 @@
       "source_catalog": {
         "collected_url": "https://esdcenter.jp/kyoten_tadamikyoi/",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },
@@ -835,31 +835,89 @@
       "municipality_code": "07422",
       "municipality_name": "湯川村",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-30",
       "heading_text": "07422　湯川村（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.vill.yugawa.fukushima.jp/soshiki/1.html",
-        "additional_check_url": null,
-        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
+        "additional_check_url": "https://www.vill.yugawa.fukushima.jp/uploaded/attachment/4226.pdf#page=121",
+        "source_status": "再検索・原文収録（対象限定）"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "第六次湯川村振興計画",
+          "links": [
+            {
+              "text": "第六次湯川村振興計画",
+              "url": "https://www.vill.yugawa.fukushima.jp/uploaded/attachment/4226.pdf#page=121"
+            }
+          ]
+        },
+        {
+          "kind": "source_type",
+          "text": "PDF"
+        },
+        {
+          "kind": "excerpt",
+          "text": "◇　埋蔵文化財包蔵地内での開発事業に対し、法令に基づき関係部署や業者との調整を円滑に進めていきます。",
+          "links": [
+            {
+              "text": "PDF",
+              "url": "https://www.vill.yugawa.fukushima.jp/uploaded/attachment/4226.pdf#page=121"
+            }
+          ]
+        },
+        {
+          "kind": "note",
+          "text": "包蔵地内での調整方針。個別照会の対象範囲は未確定。"
+        }
+      ]
     },
     {
       "municipality_code": "07423",
       "municipality_name": "柳津町",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-30",
       "heading_text": "07423　柳津町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.town.yanaizu.fukushima.jp/soshiki/",
-        "additional_check_url": null,
-        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
+        "additional_check_url": "https://www.town.yanaizu.fukushima.jp/docs/2023122600017/file_contents/yanaizurekimachi.pdf#page=99",
+        "source_status": "再検索・原文収録（対象限定）"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "柳津町歴史的風致維持向上計画（案）",
+          "links": [
+            {
+              "text": "柳津町歴史的風致維持向上計画（案）",
+              "url": "https://www.town.yanaizu.fukushima.jp/docs/2023122600017/file_contents/yanaizurekimachi.pdf#page=99"
+            }
+          ]
+        },
+        {
+          "kind": "source_type",
+          "text": "PDF"
+        },
+        {
+          "kind": "excerpt",
+          "text": "本町における周知の埋蔵文化財包蔵地は33ヶ所ある。埋蔵文化財包蔵地内における開発行為を行う場合は、文化財保護法第93条または第94条に基づく届出等の提出を求める。工事に際しては試掘調査（あるいは立合調査）を経て発掘調査を実施し、重要遺跡が発見された場合は、福島県教育委員会へ適切に届出を行い、指導や助言を受けながら保存と活用に努める。",
+          "links": [
+            {
+              "text": "PDF",
+              "url": "https://www.town.yanaizu.fukushima.jp/docs/2023122600017/file_contents/yanaizurekimachi.pdf#page=99"
+            }
+          ]
+        },
+        {
+          "kind": "note",
+          "text": "計画案。届出条件と確認調査の記載。"
+        }
+      ]
     },
     {
       "municipality_code": "07444",
@@ -892,7 +950,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.kaneyama.fukushima.jp/soshiki/",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },
@@ -985,7 +1043,7 @@
       "source_catalog": {
         "collected_url": "https://www.vill.izumizaki.fukushima.jp/kyoiku-bunka-sports/kyoikuiinkai/page000607.html",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },
@@ -1066,16 +1124,45 @@
       "municipality_code": "07482",
       "municipality_name": "矢祭町",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-30",
       "heading_text": "07482　矢祭町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.town.yamatsuri.fukushima.jp/sp/page/page000027.html",
-        "additional_check_url": null,
-        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
+        "additional_check_url": "https://www.town.yamatsuri.fukushima.jp/data/doc/1771464375_doc_33_0.pdf#page=14",
+        "source_status": "再検索・原文収録（対象限定）"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "役場庁舎（複合施設）整備に係る候補地の評価",
+          "links": [
+            {
+              "text": "役場庁舎（複合施設）整備に係る候補地の評価",
+              "url": "https://www.town.yamatsuri.fukushima.jp/data/doc/1771464375_doc_33_0.pdf#page=14"
+            }
+          ]
+        },
+        {
+          "kind": "source_type",
+          "text": "PDF"
+        },
+        {
+          "kind": "excerpt",
+          "text": "本町は、全域が都市計画区域外であるが、埋蔵文化財包蔵地や農業振興地域、森林地域、自然公園地域等、開発を抑制すべき区域がある。場所によって手続きにより開発が認められる場合もあるが、認められない可能性もあり、基本的には候補地から避けるべき区域である。なお、公表データと実際の区域にずれがある場合があるため、候補地選定後に確認が必要である。本資料では現時点での一般公表データに基づき評価を実施した。",
+          "links": [
+            {
+              "text": "PDF",
+              "url": "https://www.town.yamatsuri.fukushima.jp/data/doc/1771464375_doc_33_0.pdf#page=14"
+            }
+          ]
+        },
+        {
+          "kind": "note",
+          "text": "PDF14頁。役場庁舎候補地の選定に限る。公表データとのずれに関する注意。"
+        }
+      ]
     },
     {
       "municipality_code": "07483",
@@ -1088,7 +1175,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.hanawa.fukushima.jp/section.php?code=16",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },

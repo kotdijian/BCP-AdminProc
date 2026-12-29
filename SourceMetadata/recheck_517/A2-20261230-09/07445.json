@@ -1,0 +1,30 @@
+{
+  "uid": "07445",
+  "time": "2026-12-30T01:31:53+09:00",
+  "query": "site:www.town.kaneyama.fukushima.jp \"金山町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "zero",
+  "count": 0,
+  "hits": [],
+  "views": [],
+  "prior": {
+    "url": "https://www.town.kaneyama.fukushima.jp/uploaded/life/9355_83856_misc.pdf#page=4",
+    "time": "2026-12-30T01:31:53+09:00",
+    "method": "curl + pdftotext -layout",
+    "ocr_pages": [],
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.town.kaneyama.fukushima.jp/uploaded/life/9355_83856_misc.pdf#page=4",
+    "sha256": "d100b9433450a8300308613af69b779a81bf2383d292ae2d164d9452f4a0fb1d",
+    "content_type": "application/pdf",
+    "curl_code": 0,
+    "pages": 14,
+    "matches": 1,
+    "match_pages": [
+      4
+    ]
+  },
+  "decision": {
+    "note": "元資料の該当箇所・前後を抽出。代替検索0件。試掘の個別事例"
+  }
+}

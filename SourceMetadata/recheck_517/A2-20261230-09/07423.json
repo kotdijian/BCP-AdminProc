@@ -1,0 +1,61 @@
+{
+  "uid": "07423",
+  "time": "2026-12-30T01:31:53+09:00",
+  "query": "site:www.town.yanaizu.fukushima.jp \"柳津町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "ok",
+  "count": 2,
+  "hits": [
+    {
+      "title": "（６）文化財の保存及び活用の普及・啓発に関する方針",
+      "rank": 1,
+      "url": "https://www.town.yanaizu.fukushima.jp/docs/2023122600017/file_contents/yanaizurekimachi.pdf#page=99",
+      "reason": "既存資料と同一URL"
+    },
+    {
+      "title": "<32343031313096F692C392AC97F082DC82BF955C8E8688C42E6169>",
+      "rank": 2,
+      "url": "https://www.town.yanaizu.fukushima.jp/docs/2024031900038/file_contents/yanaizurekimachi.pdf#page=101",
+      "reason": "本文確認範囲で採録見送り。選択資料を優先"
+    }
+  ],
+  "views": [
+    {
+      "rank": 2,
+      "time": "2026-12-30T01:31:54+09:00",
+      "method": "web.open 検索結果参照",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "decision": {
+    "rank": -1,
+    "title": "柳津町歴史的風致維持向上計画（案）",
+    "quote": "本町における周知の埋蔵文化財包蔵地は33ヶ所ある。埋蔵文化財包蔵地内における開発行為を行う場合は、文化財保護法第93条または第94条に基づく届出等の提出を求める。工事に際しては試掘調査（あるいは立合調査）を経て発掘調査を実施し、重要遺跡が発見された場合は、福島県教育委員会へ適切に届出を行い、指導や助言を受けながら保存と活用に努める。",
+    "note": "計画案。届出条件と確認調査の記載。"
+  },
+  "prior": {
+    "url": "https://www.town.yanaizu.fukushima.jp/docs/2023122600017/file_contents/yanaizurekimachi.pdf#page=99",
+    "time": "2026-12-30T01:31:53+09:00",
+    "method": "curl + pdftotext -layout",
+    "ocr_pages": [],
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.town.yanaizu.fukushima.jp/docs/2023122600017/file_contents/yanaizurekimachi.pdf#page=99",
+    "sha256": "92f61ca4bf98fb9dade26a3ea227674d422342a84a4a75e5423fc981eb72ef0d",
+    "content_type": "application/pdf",
+    "curl_code": 0,
+    "pages": 131,
+    "matches": 7,
+    "match_pages": [
+      4,
+      5,
+      99,
+      104
+    ]
+  }
+}

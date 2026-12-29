@@ -1,0 +1,30 @@
+{
+  "uid": "07367",
+  "time": "2026-12-30T01:32:15+09:00",
+  "query": "site:town.tadami.lg.jp \"只見町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "zero",
+  "count": 0,
+  "hits": [],
+  "views": [],
+  "prior": {
+    "url": "https://kanto.esdcenter.jp/rep170815/",
+    "time": "2026-12-30T01:31:53+09:00",
+    "method": "curl + HTMLParser",
+    "ocr_pages": [],
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://kanto.esdcenter.jp/rep170815/",
+    "sha256": "c3c8a43b9b8d25bb91c9417a63c7384e322ab364cdfb829ee7e9cedd1a227735",
+    "content_type": "text/html",
+    "curl_code": 0,
+    "pages": 1,
+    "matches": 6,
+    "match_pages": [
+      1
+    ]
+  },
+  "decision": {
+    "note": "元資料の該当箇所・前後を抽出。代替検索0件。外部団体の活動紹介"
+  }
+}

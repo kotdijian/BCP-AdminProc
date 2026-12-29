@@ -1,0 +1,37 @@
+{
+  "batch_id": "A2-20261230-09",
+  "base": "5cfbac0d6376b473215ab55ee4ba12338b04fcc9",
+  "group": "A2",
+  "scope": "前回候補URLを再取得し埋蔵文化財・包蔵地の前後や表を確認。公式ドメインで代替資料を各1式上位5件、関連性上位2資料まで本文確認。同一資料は再取得の補完に使用。検索断片のみの採録不可。取得不能・未確定は留保。",
+  "references": {
+    "07322": "https://www.vill.otama.fukushima.jp/gyousei_jouhou/other/otamasumatointatyenji/shintyokuzyoukyou/",
+    "07344": "https://www.vill.tenei.fukushima.jp/uploaded/attachment/3143.pdf#page=12",
+    "07362": "https://www.town.shimogo.fukushima.jp/material/files/group/12/shimogokasokeikaku.pdf#page=65",
+    "07367": "https://kanto.esdcenter.jp/rep170815/",
+    "07422": "https://www.vill.yugawa.fukushima.jp/uploaded/attachment/4632.pdf#page=11",
+    "07423": "https://www.town.yanaizu.fukushima.jp/docs/2023122600017/file_contents/yanaizurekimachi.pdf#page=99",
+    "07445": "https://www.town.kaneyama.fukushima.jp/uploaded/life/9355_83856_misc.pdf#page=4",
+    "07464": "https://www.vill.izumizaki.fukushima.jp/data/doc/1701736281_doc_10_0.pdf#page=1",
+    "07482": "https://www.town.yamatsuri.fukushima.jp/data/doc/1771464375_doc_33_0.pdf#page=14",
+    "07483": "https://www.town.hanawa.fukushima.jp/data/doc/1508978789_doc_35_0.pdf#page=4"
+  },
+  "queries": {
+    "07322": "site:www.vill.otama.fukushima.jp \"大玉村\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "07344": "site:www.vill.tenei.fukushima.jp \"天栄村\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "07362": "site:www.town.shimogo.fukushima.jp \"下郷町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "07367": "site:town.tadami.lg.jp \"只見町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "07422": "site:www.vill.yugawa.fukushima.jp \"湯川村\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "07423": "site:www.town.yanaizu.fukushima.jp \"柳津町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "07445": "site:www.town.kaneyama.fukushima.jp \"金山町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "07464": "site:www.vill.izumizaki.fukushima.jp \"泉崎村\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "07482": "site:www.town.yamatsuri.fukushima.jp \"矢祭町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "07483": "site:www.town.hanawa.fukushima.jp \"塙町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)"
+  },
+  "previous_query": {
+    "uid": "07367",
+    "query": "site:kanto.esdcenter.jp \"只見町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "time": "2026-12-30T01:31:53+09:00",
+    "count": 0,
+    "reason": "候補が外部団体であったため町ドメインを追加"
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "uid": "07422",
+  "time": "2026-12-30T01:31:53+09:00",
+  "query": "site:www.vill.yugawa.fukushima.jp \"湯川村\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "ok",
+  "count": 3,
+  "hits": [
+    {
+      "title": "計画地は「殿田遺跡」の埋蔵文化財包蔵地エリア内に含まれてい",
+      "rank": 1,
+      "url": "https://www.vill.yugawa.fukushima.jp/uploaded/attachment/4632.pdf#page=11",
+      "reason": "既存資料と同一URL"
+    },
+    {
+      "title": "　おいしいお米と",
+      "rank": 2,
+      "url": "https://www.vill.yugawa.fukushima.jp/uploaded/attachment/4226.pdf#page=121",
+      "reason": "包蔵地内での調整方針。個別照会の対象範囲は未確定。"
+    },
+    {
+      "title": "(平成28 年度",
+      "rank": 3,
+      "url": "https://www.vill.yugawa.fukushima.jp/uploaded/attachment/1402.pdf#page=105",
+      "reason": "本文確認範囲で採録見送り。選択資料を優先"
+    }
+  ],
+  "views": [
+    {
+      "rank": 2,
+      "time": "2026-12-30T01:31:54+09:00",
+      "method": "web.open 検索結果参照",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    },
+    {
+      "rank": 3,
+      "time": "2026-12-30T01:31:54+09:00",
+      "method": "web.open 検索結果参照",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "decision": {
+    "rank": 2,
+    "title": "第六次湯川村振興計画",
+    "quote": "◇　埋蔵文化財包蔵地内での開発事業に対し、法令に基づき関係部署や業者との調整を円滑に進めていきます。",
+    "note": "包蔵地内での調整方針。個別照会の対象範囲は未確定。"
+  },
+  "prior": {
+    "url": "https://www.vill.yugawa.fukushima.jp/uploaded/attachment/4632.pdf#page=11",
+    "time": "2026-12-30T01:31:53+09:00",
+    "method": "curl + pdftotext -layout",
+    "ocr_pages": [],
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.vill.yugawa.fukushima.jp/uploaded/attachment/4632.pdf#page=11",
+    "sha256": "ef67641f945dc91bac92cad4c793a3a5bad260a2c49e0ca214ae6031f48fce05",
+    "content_type": "application/pdf",
+    "curl_code": 0,
+    "pages": 43,
+    "matches": 4,
+    "match_pages": [
+      8,
+      11
+    ]
+  }
+}

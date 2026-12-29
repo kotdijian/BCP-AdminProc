@@ -1,0 +1,30 @@
+{
+  "uid": "07344",
+  "time": "2026-12-30T01:31:53+09:00",
+  "query": "site:www.vill.tenei.fukushima.jp \"天栄村\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "zero",
+  "count": 0,
+  "hits": [],
+  "views": [],
+  "prior": {
+    "url": "https://www.vill.tenei.fukushima.jp/uploaded/attachment/3143.pdf#page=12",
+    "time": "2026-12-30T01:31:53+09:00",
+    "method": "curl + pdftotext -layout",
+    "ocr_pages": [],
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.vill.tenei.fukushima.jp/uploaded/attachment/3143.pdf#page=12",
+    "sha256": "a047992652dc8c17c40bcc3b9d1ea6f5a0d744d0679e15a957d3bc553c1942c2",
+    "content_type": "application/pdf",
+    "curl_code": 0,
+    "pages": 57,
+    "matches": 1,
+    "match_pages": [
+      12
+    ]
+  },
+  "decision": {
+    "note": "元資料の該当箇所・前後を抽出。代替検索0件。個別試掘"
+  }
+}

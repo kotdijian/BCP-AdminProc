@@ -1,0 +1,49 @@
+{
+  "uid": "07322",
+  "time": "2026-12-30T01:31:53+09:00",
+  "query": "site:www.vill.otama.fukushima.jp \"大玉村\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "ok",
+  "count": 1,
+  "hits": [
+    {
+      "title": "個人情報取扱業務Webシステム: FrontJimu",
+      "rank": 1,
+      "url": "https://www.vill.otama.fukushima.jp/vill-otama-fukushima/listjimu.html",
+      "reason": "本文確認範囲で採録見送り。委託・事務一覧"
+    }
+  ],
+  "views": [
+    {
+      "rank": 1,
+      "time": "2026-12-30T01:31:54+09:00",
+      "method": "web.open 検索結果参照",
+      "status": "ok",
+      "content_type": "text/html",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "prior": {
+    "url": "https://www.vill.otama.fukushima.jp/gyousei_jouhou/other/otamasumatointatyenji/shintyokuzyoukyou/",
+    "time": "2026-12-30T01:31:53+09:00",
+    "method": "curl + HTMLParser",
+    "ocr_pages": [],
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.vill.otama.fukushima.jp/gyousei_jouhou/other/otamasumatointatyenji/shintyokuzyoukyou/",
+    "sha256": "3850a0bcac94e5e4b7f589792922de94f3d3358cd94785c5fcf1e36747be9d08",
+    "content_type": "text/html",
+    "curl_code": 0,
+    "pages": 1,
+    "matches": 1,
+    "match_pages": [
+      1
+    ]
+  },
+  "decision": {
+    "note": "元資料の該当箇所・前後を抽出。代替検索1件。委託・事務一覧"
+  }
+}

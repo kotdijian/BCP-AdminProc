@@ -1,0 +1,31 @@
+{
+  "uid": "07362",
+  "time": "2026-12-30T01:31:53+09:00",
+  "query": "site:www.town.shimogo.fukushima.jp \"下郷町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "zero",
+  "count": 0,
+  "hits": [],
+  "views": [],
+  "prior": {
+    "url": "https://www.town.shimogo.fukushima.jp/material/files/group/12/shimogokasokeikaku.pdf#page=65",
+    "time": "2026-12-30T01:31:53+09:00",
+    "method": "curl + pdftotext -layout",
+    "ocr_pages": [],
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.town.shimogo.fukushima.jp/material/files/group/12/shimogokasokeikaku.pdf#page=65",
+    "sha256": "35bc8204159597daaed3e93a64d30b7ffebea12e70deb75cf7029f713c89b002",
+    "content_type": "application/pdf",
+    "curl_code": 0,
+    "pages": 74,
+    "matches": 2,
+    "match_pages": [
+      64,
+      65
+    ]
+  },
+  "decision": {
+    "note": "元資料の該当箇所・前後を抽出。代替検索0件。保存方針"
+  }
+}

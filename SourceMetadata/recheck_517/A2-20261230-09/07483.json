@@ -1,0 +1,30 @@
+{
+  "uid": "07483",
+  "time": "2026-12-30T01:31:53+09:00",
+  "query": "site:www.town.hanawa.fukushima.jp \"塙町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "zero",
+  "count": 0,
+  "hits": [],
+  "views": [],
+  "prior": {
+    "url": "https://www.town.hanawa.fukushima.jp/data/doc/1508978789_doc_35_0.pdf#page=4",
+    "time": "2026-12-30T01:31:53+09:00",
+    "method": "curl + pdftotext -layout",
+    "ocr_pages": [],
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.town.hanawa.fukushima.jp/data/doc/1508978789_doc_35_0.pdf#page=4",
+    "sha256": "fb740aff812d3070264bc3feb54d541d6158864bb1baf9b251d2cd9907700707",
+    "content_type": "application/pdf",
+    "curl_code": 0,
+    "pages": 13,
+    "matches": 1,
+    "match_pages": [
+      4
+    ]
+  },
+  "decision": {
+    "note": "元資料の該当箇所・前後を抽出。代替検索0件。試掘予算"
+  }
+}

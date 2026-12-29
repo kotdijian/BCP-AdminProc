@@ -1,0 +1,34 @@
+{
+  "uid": "07482",
+  "time": "2026-12-30T01:31:53+09:00",
+  "query": "site:www.town.yamatsuri.fukushima.jp \"矢祭町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "zero",
+  "count": 0,
+  "hits": [],
+  "views": [],
+  "decision": {
+    "rank": -1,
+    "title": "役場庁舎（複合施設）整備に係る候補地の評価",
+    "quote": "本町は、全域が都市計画区域外であるが、埋蔵文化財包蔵地や農業振興地域、森林地域、自然公園地域等、開発を抑制すべき区域がある。場所によって手続きにより開発が認められる場合もあるが、認められない可能性もあり、基本的には候補地から避けるべき区域である。なお、公表データと実際の区域にずれがある場合があるため、候補地選定後に確認が必要である。本資料では現時点での一般公表データに基づき評価を実施した。",
+    "note": "PDF14頁。役場庁舎候補地の選定に限る。公表データとのずれに関する注意。"
+  },
+  "prior": {
+    "url": "https://www.town.yamatsuri.fukushima.jp/data/doc/1771464375_doc_33_0.pdf#page=14",
+    "time": "2026-12-30T01:31:53+09:00",
+    "method": "curl + pdftotext -layout",
+    "ocr_pages": [],
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.town.yamatsuri.fukushima.jp/data/doc/1771464375_doc_33_0.pdf#page=14",
+    "sha256": "c2bc5cedcfc9144a2f7e3acaf973f85e580fc85c8550e363b1638f5c40ad296c",
+    "content_type": "application/pdf",
+    "curl_code": 0,
+    "pages": 24,
+    "matches": 4,
+    "match_pages": [
+      14,
+      15
+    ]
+  }
+}

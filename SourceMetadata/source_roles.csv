@@ -2191,11 +2191,13 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 07422,07422-S0002,prefecture_reference,,,,additional_39,377,0,,unknown,
 07422,07422-S0003,prefecture_reference_2,,,,additional_39,377,0,,unknown,
 07422,07422-S0004,article93_evidence,,県公式手続確認・個別例外要照合,2026-12-29,reclassified_municipality,377,0,,unknown,
+07422,07422-S0005,additional_check,第六次湯川村振興計画,再検索・原文収録（対象限定）,2026-12-30,,,1,A2-20261230-09 包蔵地内での調整方針。個別照会の対象範囲は未確定。,automatic,2026-12-30
 07423,07423-S0001,primary,組織 | 赤べこ伝説発祥の地柳津町,照会文未確認,2026-12-28,additional_39,378,0,,unknown,
 07423,07423-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,378,0,,unknown,
 07423,07423-S0002,prefecture_reference,,,,additional_39,378,0,,unknown,
 07423,07423-S0003,prefecture_reference_2,,,,additional_39,378,0,,unknown,
 07423,07423-S0004,article93_evidence,,県公式手続確認・個別例外要照合,2026-12-29,reclassified_municipality,378,0,,unknown,
+07423,07423-S0005,additional_check,柳津町歴史的風致維持向上計画（案）,再検索・原文収録（対象限定）,2026-12-30,,,1,A2-20261230-09 計画案。届出条件と確認調査の記載。,automatic,2026-12-30
 07444,07444-S0001,primary,三島町　関連資料・探索先（資料名要確認）,照会文未確認,2026-12-28,additional_39,379,0,,unknown,
 07444,07444-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,379,0,,unknown,
 07444,07444-S0002,prefecture_reference,,,,additional_39,379,0,,unknown,
@@ -2253,6 +2255,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 07482,07482-S0002,prefecture_reference,,,,additional_39,388,0,,unknown,
 07482,07482-S0003,prefecture_reference_2,,,,additional_39,388,0,,unknown,
 07482,07482-S0004,article93_evidence,,県公式手続確認・個別例外要照合,2026-12-29,reclassified_municipality,388,0,,unknown,
+07482,07482-S0005,additional_check,役場庁舎（複合施設）整備に係る候補地の評価,再検索・原文収録（対象限定）,2026-12-30,,,1,A2-20261230-09 PDF14頁。役場庁舎候補地の選定に限る。公表データとのずれに関する注意。,automatic,2026-12-30
 07483,07483-S0001,primary,各課紹介 | 塙町公式ホームページ,照会文未確認,2026-12-28,additional_39,389,0,,unknown,
 07483,07483-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,389,0,,unknown,
 07483,07483-S0002,prefecture_reference,,,,additional_39,389,0,,unknown,
