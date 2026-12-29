@@ -440,7 +440,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.nyuzen.toyama.jp/gyosei/chosei/yakuba/2/2642.html",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },
@@ -455,7 +455,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.asahi.toyama.jp/soshiki/kyoiku/index.html",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     }

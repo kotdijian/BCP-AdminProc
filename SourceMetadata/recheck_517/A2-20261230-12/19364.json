@@ -1,0 +1,30 @@
+{
+  "uid": "19364",
+  "time": "2026-12-30T01:34:07+09:00",
+  "query": "site:www.town.hayakawa.yamanashi.jp \"早川町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "zero",
+  "count": 0,
+  "hits": [],
+  "views": [],
+  "prior": {
+    "url": "https://www.town.hayakawa.yamanashi.jp/town/images/kankyoutyousa336.pdf#page=4",
+    "time": "2026-12-30T01:34:07+09:00",
+    "method": "curl + pdftotext -layout",
+    "ocr_pages": [],
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.town.hayakawa.yamanashi.jp/town/images/kankyoutyousa336.pdf#page=4",
+    "sha256": "a45cc2a1f15c5207b10e0e6ce3eb21ca87cc0c7352c32370784e1058fda9a98d",
+    "content_type": "application/pdf",
+    "curl_code": 0,
+    "pages": 123,
+    "matches": 1,
+    "match_pages": [
+      4
+    ]
+  },
+  "decision": {
+    "note": "元資料の該当箇所・前後を抽出。代替検索0件。個別事業の実績"
+  }
+}

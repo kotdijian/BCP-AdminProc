@@ -1,0 +1,49 @@
+{
+  "uid": "17205",
+  "time": "2026-12-30T01:34:07+09:00",
+  "query": "site:www.city.suzu.lg.jp \"珠洲市\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "ok",
+  "count": 3,
+  "hits": [
+    {
+      "title": "観光交流課/芸術文化創造室 - 珠洲市ホームページ",
+      "rank": 1,
+      "url": "https://www.city.suzu.lg.jp/soshiki/8/",
+      "reason": "既存資料と同一URL"
+    },
+    {
+      "title": "観光交流課/芸術文化創造室 - 珠洲市ホームページ",
+      "rank": 2,
+      "url": "https://www.city.suzu.lg.jp/soshiki/8/index-2.html",
+      "reason": "検索表示から案内候補を特定できず"
+    },
+    {
+      "title": "珠洲市役所 - 珠洲市ホームページ",
+      "rank": 3,
+      "url": "https://www.city.suzu.lg.jp/soshiki/2.html",
+      "reason": "検索表示から案内候補を特定できず"
+    }
+  ],
+  "views": [],
+  "prior": {
+    "url": "https://www.city.suzu.lg.jp/soshiki/8/",
+    "time": "2026-12-30T01:34:07+09:00",
+    "method": "curl + HTMLParser",
+    "ocr_pages": [],
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.city.suzu.lg.jp/soshiki/8/",
+    "sha256": "8059d191a28c004ef0c336c04213cc66372be732e0d5f6ff1b33ab49816433f2",
+    "content_type": "text/html",
+    "curl_code": 0,
+    "pages": 1,
+    "matches": 2,
+    "match_pages": [
+      1
+    ]
+  },
+  "decision": {
+    "note": "元資料の該当箇所・前後を抽出。代替検索3件。委員会事務"
+  }
+}

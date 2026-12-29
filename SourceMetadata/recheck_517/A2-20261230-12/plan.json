@@ -1,0 +1,30 @@
+{
+  "batch_id": "A2-20261230-12",
+  "base": "469fd830ffedae047e9b25387eb81f67330bd0d1",
+  "group": "A2",
+  "scope": "前回候補URLを再取得し埋蔵文化財・包蔵地の前後や表を確認。公式ドメインで代替資料を各1式上位5件、関連性上位2資料まで本文確認。同一資料は再取得の補完に使用。検索断片のみの採録不可。取得不能・未確定は留保。",
+  "references": {
+    "15504": "https://www.vill.kariwa.niigata.jp/reiki_int/reiki_honbun/e478RG00000650.html",
+    "16342": "https://www.town.nyuzen.toyama.jp/gyosei/soshiki/kyoiku_iinkai/2/4/3/1336.html",
+    "16343": "https://www.town.asahi.toyama.jp/soshiki/maibunkan/index.html",
+    "17205": "https://www.city.suzu.lg.jp/soshiki/8/",
+    "17361": "https://www.town.tsubata.lg.jp/uploaded/attachment/3540.pdf#page=45",
+    "17365": "https://www.town.uchinada.lg.jp/uploaded/attachment/7113.pdf#page=21",
+    "19346": "https://www.town.ichikawamisato.yamanashi.jp/20life/14tax/files/2013-0909-1549.pdf#page=1",
+    "19364": "https://www.town.hayakawa.yamanashi.jp/town/images/kankyoutyousa336.pdf#page=4",
+    "20411": "https://www.vill-shimojo.jp/gyousei/gyousei-info/kakuka/shinkou_osirase/files/R5sinrinseibikeikaku.pdf#page=42",
+    "20416": "https://www.vill.nagano-toyooka.lg.jp/10sangyou/03ringyou/files01keikaku.pdf#page=40"
+  },
+  "queries": {
+    "15504": "site:www.vill.kariwa.niigata.jp \"刈羽村\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "16342": "site:www.town.nyuzen.toyama.jp \"入善町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "16343": "site:www.town.asahi.toyama.jp \"朝日町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "17205": "site:www.city.suzu.lg.jp \"珠洲市\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "17361": "site:www.town.tsubata.lg.jp \"津幡町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "17365": "site:www.town.uchinada.lg.jp \"内灘町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "19346": "site:www.town.ichikawamisato.yamanashi.jp \"市川三郷町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "19364": "site:www.town.hayakawa.yamanashi.jp \"早川町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "20411": "site:www.vill-shimojo.jp \"下條村\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "20416": "site:www.vill.nagano-toyooka.lg.jp \"豊丘村\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)"
+  }
+}

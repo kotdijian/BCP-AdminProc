@@ -1,0 +1,49 @@
+{
+  "uid": "16342",
+  "time": "2026-12-30T01:34:07+09:00",
+  "query": "site:www.town.nyuzen.toyama.jp \"入善町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "ok",
+  "count": 1,
+  "hits": [
+    {
+      "title": "# 特記仕様書（設備共通）",
+      "rank": 1,
+      "url": "https://www.town.nyuzen.toyama.jp/material/files/group/3/123Z-tyousyataiyou.pdf#page=6",
+      "reason": "本文確認範囲で採録見送り。町史・工事の中止"
+    }
+  ],
+  "views": [
+    {
+      "rank": 1,
+      "time": "2026-12-30T01:34:08+09:00",
+      "method": "web.open 検索結果参照",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "prior": {
+    "url": "https://www.town.nyuzen.toyama.jp/gyosei/soshiki/kyoiku_iinkai/2/4/3/1336.html",
+    "time": "2026-12-30T01:34:07+09:00",
+    "method": "curl + HTMLParser",
+    "ocr_pages": [],
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.town.nyuzen.toyama.jp/gyosei/soshiki/kyoiku_iinkai/2/4/3/1336.html",
+    "sha256": "35fcc9ec0ae6fedeacbc101d4251dd3bfd979c1f0ee7627a96a54139732e9d46",
+    "content_type": "text/html",
+    "curl_code": 0,
+    "pages": 1,
+    "matches": 2,
+    "match_pages": [
+      1
+    ]
+  },
+  "decision": {
+    "note": "元資料の該当箇所・前後を抽出。代替検索1件。町史・工事の中止"
+  }
+}

@@ -187,7 +187,7 @@
       "source_catalog": {
         "collected_url": "https://www.city.suzu.lg.jp/soshiki/120/",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },
@@ -384,16 +384,45 @@
       "municipality_code": "17361",
       "municipality_name": "津幡町",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-30",
       "heading_text": "17361　津幡町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.town.tsubata.lg.jp/soshiki/6.html",
-        "additional_check_url": null,
-        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
+        "additional_check_url": "https://www.town.tsubata.lg.jp/uploaded/attachment/2749.pdf#page=2",
+        "source_status": "再検索・原文収録（対象限定）"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "津幡町宅地開発指導要綱 第9条",
+          "links": [
+            {
+              "text": "津幡町宅地開発指導要綱 第9条",
+              "url": "https://www.town.tsubata.lg.jp/uploaded/attachment/2749.pdf#page=2"
+            }
+          ]
+        },
+        {
+          "kind": "source_type",
+          "text": "PDF"
+        },
+        {
+          "kind": "excerpt",
+          "text": "第９条 開発行為者は、開発行為等を行う場合は、あらかじめ教育委員会に埋蔵文化財等の保存\nについて指示を受けるものとする。\n２ 開発行為者は、開発行為に伴い埋蔵文化財等を発見したときは、直ちに工事を中止し教育委\n員会に届け出てその指示を受けなければならない",
+          "links": [
+            {
+              "text": "PDF",
+              "url": "https://www.town.tsubata.lg.jp/uploaded/attachment/2749.pdf#page=2"
+            }
+          ]
+        },
+        {
+          "kind": "note",
+          "text": "宅地開発指導要綱の適用範囲。"
+        }
+      ]
     },
     {
       "municipality_code": "17365",
@@ -406,7 +435,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.uchinada.lg.jp/soshiki/gakkoukyoiku/24455.html",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },

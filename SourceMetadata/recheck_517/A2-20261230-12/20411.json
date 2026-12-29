@@ -1,0 +1,33 @@
+{
+  "uid": "20411",
+  "time": "2026-12-30T01:34:07+09:00",
+  "query": "site:www.vill-shimojo.jp \"下條村\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "zero",
+  "count": 0,
+  "hits": [],
+  "views": [],
+  "decision": {
+    "rank": -1,
+    "title": "下條村森林整備計画（2）埋蔵文化財包蔵地に関する事項",
+    "quote": "埋蔵文化財包蔵地については、下條村教育委員会が管轄しているため、森林施業等を実施する場合は下條村教育委員会において下記図面を閲覧し、該当があれば教育委員会と調整の上、関係法令に基づき適正に実施されるよう留意する。",
+    "note": "森林施業等。村教育委員会で図面を閲覧し該当時に調整。"
+  },
+  "prior": {
+    "url": "https://www.vill-shimojo.jp/gyousei/gyousei-info/kakuka/shinkou_osirase/files/R5sinrinseibikeikaku.pdf#page=42",
+    "time": "2026-12-30T01:34:07+09:00",
+    "method": "curl + pdftotext -layout",
+    "ocr_pages": [],
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.vill-shimojo.jp/gyousei/gyousei-info/kakuka/shinkou_osirase/files/R5sinrinseibikeikaku.pdf#page=42",
+    "sha256": "f9b6884a14ac53547484407daf3816cdd4f6dfce46c3129887a0cb5c78d4795b",
+    "content_type": "application/pdf",
+    "curl_code": 0,
+    "pages": 45,
+    "matches": 2,
+    "match_pages": [
+      42
+    ]
+  }
+}

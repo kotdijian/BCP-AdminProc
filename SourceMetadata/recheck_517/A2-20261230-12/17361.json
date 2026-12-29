@@ -1,0 +1,77 @@
+{
+  "uid": "17361",
+  "time": "2026-12-30T01:34:07+09:00",
+  "query": "site:www.town.tsubata.lg.jp \"津幡町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "ok",
+  "count": 3,
+  "hits": [
+    {
+      "title": "〇津幡町宅地開発指導要綱",
+      "rank": 1,
+      "url": "https://www.town.tsubata.lg.jp/uploaded/attachment/2749.pdf#page=2",
+      "reason": "宅地開発指導要綱の適用範囲。"
+    },
+    {
+      "title": "平成 22 年第 7 回定例会津幡町議会会議録平成22年12月 3 日開会",
+      "rank": 2,
+      "url": "https://www.town.tsubata.lg.jp/uploaded/attachment/3540.pdf#page=45",
+      "reason": "既存資料と同一URL"
+    },
+    {
+      "title": "平成24年第２回定例会(12月会議)会議録",
+      "rank": 3,
+      "url": "https://www.town.tsubata.lg.jp/uploaded/attachment/3523.pdf#page=22",
+      "reason": "本文確認範囲で採録見送り。選択資料を優先"
+    }
+  ],
+  "views": [
+    {
+      "rank": 1,
+      "time": "2026-12-30T01:34:08+09:00",
+      "method": "web.open 検索結果参照",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    },
+    {
+      "rank": 3,
+      "time": "2026-12-30T01:34:08+09:00",
+      "method": "web.open 検索結果参照",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "decision": {
+    "rank": 1,
+    "title": "津幡町宅地開発指導要綱 第9条",
+    "quote": "第９条 開発行為者は、開発行為等を行う場合は、あらかじめ教育委員会に埋蔵文化財等の保存\nについて指示を受けるものとする。\n２ 開発行為者は、開発行為に伴い埋蔵文化財等を発見したときは、直ちに工事を中止し教育委\n員会に届け出てその指示を受けなければならない",
+    "note": "宅地開発指導要綱の適用範囲。"
+  },
+  "prior": {
+    "url": "https://www.town.tsubata.lg.jp/uploaded/attachment/3540.pdf#page=45",
+    "time": "2026-12-30T01:34:07+09:00",
+    "method": "curl + pdftotext -layout",
+    "ocr_pages": [],
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.town.tsubata.lg.jp/uploaded/attachment/3540.pdf#page=45",
+    "sha256": "4fab3d9bb58c607001225d2e9fb789874add822b4b7804e2b2140ed7d7d2a43c",
+    "content_type": "application/pdf",
+    "curl_code": 0,
+    "pages": 130,
+    "matches": 9,
+    "match_pages": [
+      34,
+      45,
+      103
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "uid": "20416",
+  "time": "2026-12-30T01:34:07+09:00",
+  "query": "site:www.vill.nagano-toyooka.lg.jp \"豊丘村\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "ok",
+  "count": 2,
+  "hits": [
+    {
+      "title": "林業・鳥獣被害｜産業・仕事｜豊丘村ホームページ",
+      "rank": 1,
+      "url": "https://www.vill.nagano-toyooka.lg.jp/10sangyou/03ringyou/",
+      "reason": "検索表示から案内候補を特定できず"
+    },
+    {
+      "title": "林業・鳥獣被害｜産業・仕事｜豊丘村ホームページ",
+      "rank": 2,
+      "url": "https://www.vill.nagano-toyooka.lg.jp/10sangyou/03ringyou/index.html",
+      "reason": "検索表示から案内候補を特定できず"
+    }
+  ],
+  "views": [],
+  "decision": {
+    "rank": -1,
+    "title": "豊丘村森林整備計画（2）埋蔵文化財包蔵地に関する事項",
+    "quote": "埋蔵文化財包蔵地において森林施業を実施する場合には、豊丘村教育委員会と調整の上、関係法令に基づき適正に実施されるよう留意すること。（別添：位置図参照）",
+    "note": "森林施業。別添位置図と調整先を記載。"
+  },
+  "prior": {
+    "url": "https://www.vill.nagano-toyooka.lg.jp/10sangyou/03ringyou/files01keikaku.pdf#page=40",
+    "time": "2026-12-30T01:34:07+09:00",
+    "method": "curl + pdftotext -layout",
+    "ocr_pages": [],
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.vill.nagano-toyooka.lg.jp/10sangyou/03ringyou/files01keikaku.pdf#page=40",
+    "sha256": "74c3a97c4480e4b75d963fdb54f48650ed6a2b6cae2a00e16b24e046f389faf1",
+    "content_type": "application/pdf",
+    "curl_code": 0,
+    "pages": 44,
+    "matches": 2,
+    "match_pages": [
+      40
+    ]
+  }
+}

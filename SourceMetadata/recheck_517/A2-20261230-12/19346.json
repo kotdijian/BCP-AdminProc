@@ -1,0 +1,37 @@
+{
+  "uid": "19346",
+  "time": "2026-12-30T01:34:07+09:00",
+  "query": "site:www.town.ichikawamisato.yamanashi.jp \"市川三郷町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "ok",
+  "count": 1,
+  "hits": [
+    {
+      "title": "# No.158　広報 2018年11月1日",
+      "rank": 1,
+      "url": "https://www.town.ichikawamisato.yamanashi.jp/40administration/02public/2018/files/2018-11.pdf#page=7",
+      "reason": "検索表示から案内候補を特定できず"
+    }
+  ],
+  "views": [],
+  "prior": {
+    "url": "https://www.town.ichikawamisato.yamanashi.jp/20life/14tax/files/2013-0909-1549.pdf#page=1",
+    "time": "2026-12-30T01:34:07+09:00",
+    "method": "curl + pdftotext -layout",
+    "ocr_pages": [],
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.town.ichikawamisato.yamanashi.jp/20life/14tax/files/2013-0909-1549.pdf#page=1",
+    "sha256": "a58f2a32e5bdffdd091f3e3edd9975fc721992385ad210642748f8e9e23a8182",
+    "content_type": "application/pdf",
+    "curl_code": 0,
+    "pages": 1,
+    "matches": 1,
+    "match_pages": [
+      1
+    ]
+  },
+  "decision": {
+    "note": "元資料の該当箇所・前後を抽出。代替検索1件。物件固有の条件"
+  }
+}

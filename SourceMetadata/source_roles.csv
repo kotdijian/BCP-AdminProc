@@ -4376,6 +4376,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 17361,17361-S0002,prefecture_reference,,,,additional_39,465,0,,unknown,
 17361,17361-S0003,prefecture_reference_2,,,,additional_39,465,0,,unknown,
 17361,17361-S0004,article93_evidence,,未確認,2026-12-29,reclassified_municipality,781,0,,unknown,
+17361,17361-S0005,additional_check,津幡町宅地開発指導要綱 第9条,再検索・原文収録（対象限定）,2026-12-30,,,1,A2-20261230-12 宅地開発指導要綱の適用範囲。,automatic,2026-12-30
 17365,17365-S0001,primary,令和8年第2回教育委員会定例会 - 内灘町公式ホームページ,照会文未確認,2026-12-28,additional_39,466,0,,unknown,
 17365,17365-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,782,0,,unknown,
 17365,17365-S0002,prefecture_reference,,,,additional_39,466,0,,unknown,
@@ -4918,6 +4919,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 20411,20411-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,877,0,,unknown,
 20411,20411-S0002,prefecture_reference,,,,additional_39,534,0,,unknown,
 20411,20411-S0003,article93_evidence,,未確認,2026-12-29,reclassified_municipality,877,0,,unknown,
+20411,20411-S0004,additional_check,下條村森林整備計画（2）埋蔵文化財包蔵地に関する事項,再検索・原文収録（対象限定）,2026-12-30,,,1,A2-20261230-12 森林施業等。村教育委員会で図面を閲覧し該当時に調整。,automatic,2026-12-30
 20412,20412-S0001,primary,うるぎ教育フォーラム,照会文未確認,2026-12-28,additional_39,535,0,,unknown,
 20412,20412-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,878,0,,unknown,
 20412,20412-S0002,prefecture_reference,,,,additional_39,535,0,,unknown,
@@ -4941,6 +4943,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 20416,20416-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,882,0,,unknown,
 20416,20416-S0002,prefecture_reference,,,,additional_39,539,0,,unknown,
 20416,20416-S0003,article93_evidence,,未確認,2026-12-29,reclassified_municipality,882,0,,unknown,
+20416,20416-S0004,additional_check,豊丘村森林整備計画（2）埋蔵文化財包蔵地に関する事項,再検索・原文収録（対象限定）,2026-12-30,,,1,A2-20261230-12 森林施業。別添位置図と調整先を記載。,automatic,2026-12-30
 20417,20417-S0001,primary,役場各課連絡先 – 大鹿村,照会文未確認,2026-12-28,additional_39,540,0,,unknown,
 20417,20417-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,883,0,,unknown,
 20417,20417-S0002,prefecture_reference,,,,additional_39,540,0,,unknown,

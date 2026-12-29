@@ -1,14 +1,14 @@
 # 全国調査の再開地点
 
-2026-12-30 JST ｜ 資料収集・整備 ｜ A2-20261230-11 完了
+2026-12-30 JST ｜ 資料収集・整備 ｜ A2-20261230-12 完了
 
-最新入力版 [ac0a6a2](https://github.com/kotdijian/BCP-AdminProc/commit/ac0a6a2f2cb2e2b16f4a199b99bc1ab45401e607)。再開時は最新mainを確認。全国1,788自治体中、原文あり1,309（都道府県47、市区町村1,262）、なし479。該否照会の要請の判定は保留。
+最新入力版 [469fd83](https://github.com/kotdijian/BCP-AdminProc/commit/469fd830ffedae047e9b25387eb81f67330bd0d1)。再開時は最新mainを確認。全国1,788自治体中、原文あり1,312（都道府県47、市区町村1,265）、なし476。該否照会の要請の判定は保留。
 
-[TASKS.csv](TASKS.csv) は開始時の517件を固定。done 202（collected 38、no_excerpt 164）、pending 315。自動未着手262（A1 0、A2 96、A3 153、A4 10、A5 3）、個別精査18（M1 8、M2 10）、ユーザー35（M3 10、M4 25）。
+[TASKS.csv](TASKS.csv) は開始時の517件を固定。done 212（collected 41、no_excerpt 171）、pending 305。自動未着手252（A1 0、A2 86、A3 153、A4 10、A5 3）、個別精査18（M1 8、M2 10）、ユーザー35（M3 10、M4 25）。
 
 ## 次の一手
 
-A2の未着手先頭10件（15504 刈羽村〜20416 豊丘村） [手順](scripts/README.md) 参照。M1・M2は別バッチ。M3・M4は元表P・Q列をUIDで照合。未入力は保留。既収録分の取得方法再点検・再分類・比較分析は保留。
+A2の未着手先頭10件（20429 王滝村〜22306 西伊豆町） [手順](scripts/README.md) 参照。M1・M2は別バッチ。M3・M4は元表P・Q列をUIDで照合。未入力は保留。既収録分の取得方法再点検・再分類・比較分析は保留。
 
 ## A1の記録
 
@@ -44,3 +44,4 @@ A2の未着手先頭10件（15504 刈羽村〜20416 豊丘村） [手順](script
 |[A2-20261230-09](SourceMetadata/recheck_517/A2-20261230-09/plan.json)|10|10|6|7|4|3|
 |[A2-20261230-10](SourceMetadata/recheck_517/A2-20261230-10/plan.json)|10|10|13|5|7|4|
 |[A2-20261230-11](SourceMetadata/recheck_517/A2-20261230-11/plan.json)|10|10|17|3|7|1|
+|[A2-20261230-12](SourceMetadata/recheck_517/A2-20261230-12/plan.json)|10|10|13|4|3|3|

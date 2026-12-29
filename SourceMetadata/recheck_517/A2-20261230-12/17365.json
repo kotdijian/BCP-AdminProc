@@ -1,0 +1,30 @@
+{
+  "uid": "17365",
+  "time": "2026-12-30T01:34:07+09:00",
+  "query": "site:www.town.uchinada.lg.jp \"内灘町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "zero",
+  "count": 0,
+  "hits": [],
+  "views": [],
+  "prior": {
+    "url": "https://www.town.uchinada.lg.jp/uploaded/attachment/7113.pdf#page=21",
+    "time": "2026-12-30T01:34:07+09:00",
+    "method": "curl + pdftotext -layout",
+    "ocr_pages": [],
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.town.uchinada.lg.jp/uploaded/attachment/7113.pdf#page=21",
+    "sha256": "4f0f3107863072f605c18abcd657122456a6569ea8b120f1b00ab17f7957b9e9",
+    "content_type": "application/pdf",
+    "curl_code": 0,
+    "pages": 32,
+    "matches": 1,
+    "match_pages": [
+      21
+    ]
+  },
+  "decision": {
+    "note": "元資料の該当箇所・前後を抽出。代替検索0件。会場"
+  }
+}

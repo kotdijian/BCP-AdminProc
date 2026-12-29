@@ -1336,16 +1336,45 @@
       "municipality_code": "20411",
       "municipality_name": "下條村",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-30",
       "heading_text": "20411　下條村（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.vill-shimojo.jp/gyousei/mura/bunkazai/",
-        "additional_check_url": null,
-        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
+        "additional_check_url": "https://www.vill-shimojo.jp/gyousei/gyousei-info/kakuka/shinkou_osirase/files/R5sinrinseibikeikaku.pdf#page=42",
+        "source_status": "再検索・原文収録（対象限定）"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "下條村森林整備計画（2）埋蔵文化財包蔵地に関する事項",
+          "links": [
+            {
+              "text": "下條村森林整備計画（2）埋蔵文化財包蔵地に関する事項",
+              "url": "https://www.vill-shimojo.jp/gyousei/gyousei-info/kakuka/shinkou_osirase/files/R5sinrinseibikeikaku.pdf#page=42"
+            }
+          ]
+        },
+        {
+          "kind": "source_type",
+          "text": "PDF"
+        },
+        {
+          "kind": "excerpt",
+          "text": "埋蔵文化財包蔵地については、下條村教育委員会が管轄しているため、森林施業等を実施する場合は下條村教育委員会において下記図面を閲覧し、該当があれば教育委員会と調整の上、関係法令に基づき適正に実施されるよう留意する。",
+          "links": [
+            {
+              "text": "PDF",
+              "url": "https://www.vill-shimojo.jp/gyousei/gyousei-info/kakuka/shinkou_osirase/files/R5sinrinseibikeikaku.pdf#page=42"
+            }
+          ]
+        },
+        {
+          "kind": "note",
+          "text": "森林施業等。村教育委員会で図面を閲覧し該当時に調整。"
+        }
+      ]
     },
     {
       "municipality_code": "20412",
@@ -1450,16 +1479,45 @@
       "municipality_code": "20416",
       "municipality_name": "豊丘村",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-30",
       "heading_text": "20416　豊丘村（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.vill.nagano-toyooka.lg.jp/11child/05kyouiku/05kyouiku-iin/",
-        "additional_check_url": null,
-        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
+        "additional_check_url": "https://www.vill.nagano-toyooka.lg.jp/10sangyou/03ringyou/files01keikaku.pdf#page=40",
+        "source_status": "再検索・原文収録（対象限定）"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "豊丘村森林整備計画（2）埋蔵文化財包蔵地に関する事項",
+          "links": [
+            {
+              "text": "豊丘村森林整備計画（2）埋蔵文化財包蔵地に関する事項",
+              "url": "https://www.vill.nagano-toyooka.lg.jp/10sangyou/03ringyou/files01keikaku.pdf#page=40"
+            }
+          ]
+        },
+        {
+          "kind": "source_type",
+          "text": "PDF"
+        },
+        {
+          "kind": "excerpt",
+          "text": "埋蔵文化財包蔵地において森林施業を実施する場合には、豊丘村教育委員会と調整の上、関係法令に基づき適正に実施されるよう留意すること。（別添：位置図参照）",
+          "links": [
+            {
+              "text": "PDF",
+              "url": "https://www.vill.nagano-toyooka.lg.jp/10sangyou/03ringyou/files01keikaku.pdf#page=40"
+            }
+          ]
+        },
+        {
+          "kind": "note",
+          "text": "森林施業。別添位置図と調整先を記載。"
+        }
+      ]
     },
     {
       "municipality_code": "20417",
