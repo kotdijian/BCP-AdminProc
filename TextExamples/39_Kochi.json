@@ -100,7 +100,7 @@
       "source_catalog": {
         "collected_url": "https://www.city.muroto.kochi.jp/kyoiku/kyoi/pages/pages008.html",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },
@@ -394,7 +394,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.nahari.kochi.jp/download/?fid=3849&id=98&t=KH#page=27",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },
@@ -424,7 +424,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.yasuda.kochi.jp/mail/?hdnKey=1089",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },
@@ -606,7 +606,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.niyodogawa.lg.jp/kanko/life_dtl.php?hdnKey=1432",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },
@@ -614,16 +614,45 @@
       "municipality_code": "39401",
       "municipality_name": "中土佐町",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-30",
       "heading_text": "39401　中土佐町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.town.nakatosa.lg.jp/soshiki/",
-        "additional_check_url": null,
-        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
+        "additional_check_url": "https://www.town.nakatosa.lg.jp/download/?fid=13541&id=380&t=LD#page=47",
+        "source_status": "再検索・原文収録（対象限定）"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "四万十川流域の文化的景観「上流域の農山村と流通・往来」保存活用計画",
+          "links": [
+            {
+              "text": "四万十川流域の文化的景観「上流域の農山村と流通・往来」保存活用計画",
+              "url": "https://www.town.nakatosa.lg.jp/download/?fid=13541&id=380&t=LD#page=47"
+            }
+          ]
+        },
+        {
+          "kind": "source_type",
+          "text": "ウェブ資料"
+        },
+        {
+          "kind": "excerpt",
+          "text": "文化財保護法　埋蔵文化財　届出　・周知の埋蔵文化財包蔵地を発掘しようとする場合に、文化庁長官に届出を行う必要がある。　過料",
+          "links": [
+            {
+              "text": "ウェブ資料",
+              "url": "https://www.town.nakatosa.lg.jp/download/?fid=13541&id=380&t=LD#page=47"
+            }
+          ]
+        },
+        {
+          "kind": "note",
+          "text": "令和5年3月の計画中の規制表。原資料の記載であり、現行の手続先等を検証したものではない。"
+        }
+      ]
     },
     {
       "municipality_code": "39402",

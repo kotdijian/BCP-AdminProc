@@ -1,0 +1,37 @@
+{
+  "uid": "37364",
+  "time": "2026-12-30T01:38:00+09:00",
+  "query": "site:www.town.naoshima.lg.jp \"直島町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "ok",
+  "count": 1,
+  "hits": [
+    {
+      "title": "直島町土地開発事業の調整に関する条例施行規則",
+      "rank": 1,
+      "url": "https://www.town.naoshima.lg.jp/reiki_int/reiki_honbun/o124RG00000356.html",
+      "reason": "検索表示から案内候補を特定できず"
+    }
+  ],
+  "views": [],
+  "prior": {
+    "url": "https://www.town.naoshima.lg.jp/torikumi/kyukyu/item/bosai_ippan.pdf#page=133",
+    "time": "2026-12-30T01:37:59+09:00",
+    "method": "curl + pdftotext -layout",
+    "ocr_pages": [],
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.town.naoshima.lg.jp/torikumi/kyukyu/item/bosai_ippan.pdf#page=133",
+    "sha256": "6dcb2780d3c4566b4c9cc208b370b4c56dfe7f6454a80ddb2dffbeeb019ec5dc",
+    "content_type": "application/pdf",
+    "curl_code": 0,
+    "pages": 160,
+    "matches": 4,
+    "match_pages": [
+      133
+    ]
+  },
+  "decision": {
+    "note": "元資料の該当箇所・前後を抽出。代替検索1件。災害復旧"
+  }
+}

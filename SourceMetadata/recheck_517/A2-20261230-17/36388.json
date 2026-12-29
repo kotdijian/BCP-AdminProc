@@ -1,0 +1,30 @@
+{
+  "uid": "36388",
+  "time": "2026-12-30T01:38:00+09:00",
+  "query": "site:www.town.kaiyo.lg.jp \"海陽町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "zero",
+  "count": 0,
+  "hits": [],
+  "views": [],
+  "prior": {
+    "url": "https://www.town.kaiyo.lg.jp/_files/00622592/20250313gikai.pdf#page=49",
+    "time": "2026-12-30T01:37:59+09:00",
+    "method": "curl + pdftotext -layout",
+    "ocr_pages": [],
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.town.kaiyo.lg.jp/_files/00622592/20250313gikai.pdf#page=49",
+    "sha256": "07e054d2a22db912ad73ce7e3dbffdded4dd3875217c1a425b5b5df576549130",
+    "content_type": "application/pdf",
+    "curl_code": 0,
+    "pages": 62,
+    "matches": 1,
+    "match_pages": [
+      49
+    ]
+  },
+  "decision": {
+    "note": "元資料の該当箇所・前後を抽出。代替検索0件。遊歩道の個別検討"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "uid": "39401",
+  "time": "2026-12-30T01:38:00+09:00",
+  "query": "site:www.town.nakatosa.lg.jp \"中土佐町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "ok",
+  "count": 1,
+  "hits": [
+    {
+      "title": "中土佐町文化的景観保存活用計画（R503）.indd",
+      "rank": 1,
+      "url": "https://www.town.nakatosa.lg.jp/download/?fid=13541&id=380&t=LD#page=47",
+      "reason": "既存資料と同一URL"
+    }
+  ],
+  "views": [],
+  "decision": {
+    "rank": -1,
+    "title": "四万十川流域の文化的景観「上流域の農山村と流通・往来」保存活用計画",
+    "quote": "文化財保護法　埋蔵文化財　届出　・周知の埋蔵文化財包蔵地を発掘しようとする場合に、文化庁長官に届出を行う必要がある。　過料",
+    "note": "令和5年3月の計画中の規制表。原資料の記載であり、現行の手続先等を検証したものではない。"
+  },
+  "prior": {
+    "url": "https://www.town.nakatosa.lg.jp/download/?fid=13541&id=380&t=LD#page=47",
+    "time": "2026-12-30T01:37:59+09:00",
+    "method": "curl + pdftotext -layout",
+    "ocr_pages": [],
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.town.nakatosa.lg.jp/download/",
+    "sha256": "923fa8b7f073ae065af1cac5c290e328895fdc735f95f3db8725bb6c2cd9bd96",
+    "content_type": "application/pdf",
+    "curl_code": 0,
+    "pages": 69,
+    "matches": 2,
+    "match_pages": [
+      8,
+      47
+    ]
+  }
+}

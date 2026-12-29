@@ -437,7 +437,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.kaiyo.lg.jp/soshiki/",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },
@@ -481,7 +481,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.kitajima.lg.jp/reiki/reiki_honbun/o025RG00000342.html",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },

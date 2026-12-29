@@ -1,0 +1,30 @@
+{
+  "uid": "36402",
+  "time": "2026-12-30T01:38:00+09:00",
+  "query": "site:www.town.kitajima.lg.jp \"北島町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "zero",
+  "count": 0,
+  "hits": [],
+  "views": [],
+  "prior": {
+    "url": "https://www.town.kitajima.lg.jp/reiki/reiki_honbun/o025RG00000313.html?id=j4",
+    "time": "2026-12-30T01:37:59+09:00",
+    "method": "curl + HTMLParser",
+    "ocr_pages": [],
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.town.kitajima.lg.jp/reiki/reiki_honbun/o025RG00000313.html",
+    "sha256": "860e6d3f55bf3850e02f2d9ff6a78ea685b1a863eaae4c1ffc95c719ba3e58c8",
+    "content_type": "text/html",
+    "curl_code": 0,
+    "pages": 1,
+    "matches": 1,
+    "match_pages": [
+      1
+    ]
+  },
+  "decision": {
+    "note": "元資料の該当箇所・前後を抽出。代替検索0件。事務分掌"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "uid": "38442",
+  "time": "2026-12-30T01:38:00+09:00",
+  "query": "site:www.town.ikata.ehime.jp \"伊方町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "ok",
+  "count": 1,
+  "hits": [
+    {
+      "title": "伊方町再生可能エネルギー発電施設の適正な設置及び維持管理に関する条例",
+      "rank": 1,
+      "url": "https://www.town.ikata.ehime.jp/reiki_int/reiki_honbun/r099RG00001069.html",
+      "reason": "検索表示から案内候補を特定できず"
+    }
+  ],
+  "views": [],
+  "prior": {
+    "url": "https://www.town.ikata.ehime.jp/uploaded/attachment/12404.pdf#page=17",
+    "time": "2026-12-30T01:37:59+09:00",
+    "method": "curl + pdftotext -layout",
+    "ocr_pages": [],
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.town.ikata.ehime.jp/uploaded/attachment/12404.pdf#page=17",
+    "sha256": "9293efe7d8c31c1d9248b4d5ce02a8f6eb95c1aab8e50ce01daa8f188e8b5c87",
+    "content_type": "application/pdf",
+    "curl_code": 0,
+    "pages": 29,
+    "matches": 2,
+    "match_pages": [
+      10,
+      17
+    ]
+  },
+  "decision": {
+    "note": "元資料の該当箇所・前後を抽出。代替検索1件。施工条件"
+  }
+}

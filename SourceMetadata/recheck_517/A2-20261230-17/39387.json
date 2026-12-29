@@ -1,0 +1,30 @@
+{
+  "uid": "39387",
+  "time": "2026-12-30T01:38:00+09:00",
+  "query": "site:www.town.niyodogawa.lg.jp \"仁淀川町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "zero",
+  "count": 0,
+  "hits": [],
+  "views": [],
+  "prior": {
+    "url": "https://www.town.niyodogawa.lg.jp/download/?fid=9780&id=1688&t=LD#page=42",
+    "time": "2026-12-30T01:37:59+09:00",
+    "method": "curl + pdftotext -layout",
+    "ocr_pages": [],
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.town.niyodogawa.lg.jp/download/",
+    "sha256": "6938ced7b6afd89e4cd131dac34f6188c1581159b24515cec79f46afa83bf995",
+    "content_type": "application/pdf",
+    "curl_code": 0,
+    "pages": 80,
+    "matches": 1,
+    "match_pages": [
+      42
+    ]
+  },
+  "decision": {
+    "note": "元資料の該当箇所・前後を抽出。代替検索0件。施設名"
+  }
+}

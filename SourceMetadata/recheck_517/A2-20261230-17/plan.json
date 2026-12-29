@@ -1,0 +1,30 @@
+{
+  "batch_id": "A2-20261230-17",
+  "base": "6b342617cbd0f7f53f1a1f3d729e38bf190d7a90",
+  "group": "A2",
+  "scope": "前回候補URLを再取得し埋蔵文化財・包蔵地の前後や表を確認。公式ドメインで代替資料を各1式上位5件、関連性上位2資料まで本文確認。同一資料は再取得の補完に使用。検索断片のみの採録不可。取得不能・未確定は留保。",
+  "references": {
+    "36388": "https://www.town.kaiyo.lg.jp/_files/00622592/20250313gikai.pdf#page=49",
+    "36402": "https://www.town.kitajima.lg.jp/reiki/reiki_honbun/o025RG00000313.html?id=j4",
+    "37322": "https://www.town.tonosho.kagawa.jp/material/files/group/5/jisin06.pdf#page=191",
+    "37364": "https://www.town.naoshima.lg.jp/torikumi/kyukyu/item/bosai_ippan.pdf#page=133",
+    "38442": "https://www.town.ikata.ehime.jp/uploaded/attachment/12404.pdf#page=17",
+    "39202": "https://www.city.muroto.kochi.jp/pbfile/m002899/pbf20240905141837.pdf#page=12",
+    "39302": "https://www.town.nahari.kochi.jp/download/?fid=388&id=1150&t=LD#page=79",
+    "39304": "https://www.town.yasuda.kochi.jp/download/?fid=3525&id=1643&t=LD#page=159",
+    "39387": "https://www.town.niyodogawa.lg.jp/download/?fid=9780&id=1688&t=LD#page=42",
+    "39401": "https://www.town.nakatosa.lg.jp/download/?fid=13541&id=380&t=LD#page=47"
+  },
+  "queries": {
+    "36388": "site:www.town.kaiyo.lg.jp \"海陽町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "36402": "site:www.town.kitajima.lg.jp \"北島町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "37322": "site:www.town.tonosho.kagawa.jp \"土庄町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "37364": "site:www.town.naoshima.lg.jp \"直島町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "38442": "site:www.town.ikata.ehime.jp \"伊方町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "39202": "site:www.city.muroto.kochi.jp \"室戸市\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "39302": "site:www.town.nahari.kochi.jp \"奈半利町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "39304": "site:www.town.yasuda.kochi.jp \"安田町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "39387": "site:www.town.niyodogawa.lg.jp \"仁淀川町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "39401": "site:www.town.nakatosa.lg.jp \"中土佐町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)"
+  }
+}

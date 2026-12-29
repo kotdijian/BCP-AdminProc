@@ -1,0 +1,49 @@
+{
+  "uid": "37322",
+  "time": "2026-12-30T01:38:00+09:00",
+  "query": "site:www.town.tonosho.kagawa.jp \"土庄町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "zero",
+  "count": 0,
+  "hits": [],
+  "views": [],
+  "attempts": [
+    {
+      "url": "https://www.town.tonosho.kagawa.jp/material/files/group/5/jisin06.pdf#page=191",
+      "time": "2026-12-30T01:37:59+09:00",
+      "method": "curl",
+      "ocr_pages": [],
+      "status": "error",
+      "http": 200,
+      "redirect": "https://www.town.tonosho.kagawa.jp/material/files/group/5/jisin06.pdf#page=191",
+      "sha256": null,
+      "content_type": null,
+      "curl_code": 28,
+      "pages": 0,
+      "matches": 0,
+      "match_pages": []
+    }
+  ],
+  "retry": "110秒上限で再取得",
+  "prior": {
+    "url": "https://www.town.tonosho.kagawa.jp/material/files/group/5/jisin06.pdf#page=191",
+    "time": "2026-12-30T01:38:32+09:00",
+    "method": "curl + pdftotext -layout",
+    "ocr_pages": [],
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.town.tonosho.kagawa.jp/material/files/group/5/jisin06.pdf#page=191",
+    "sha256": "a0f7474a20e574b7f41dbf93ee15436d30d339636f369a18d40582b66de2530c",
+    "content_type": "application/pdf",
+    "curl_code": 0,
+    "pages": 238,
+    "matches": 7,
+    "match_pages": [
+      191,
+      210
+    ]
+  },
+  "decision": {
+    "note": "元資料の該当箇所・前後を抽出。代替検索0件。災害後の業務量推定・復旧"
+  }
+}

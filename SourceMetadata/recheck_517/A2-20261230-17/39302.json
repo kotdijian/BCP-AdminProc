@@ -1,0 +1,30 @@
+{
+  "uid": "39302",
+  "time": "2026-12-30T01:38:00+09:00",
+  "query": "site:www.town.nahari.kochi.jp \"奈半利町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "zero",
+  "count": 0,
+  "hits": [],
+  "views": [],
+  "prior": {
+    "url": "https://www.town.nahari.kochi.jp/download/?fid=388&id=1150&t=LD#page=79",
+    "time": "2026-12-30T01:37:59+09:00",
+    "method": "curl + pdftotext -layout",
+    "ocr_pages": [],
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.town.nahari.kochi.jp/download/",
+    "sha256": "8a2f55a39b6df0866692181702217c70e1201c4069419980fe11bffa529117fd",
+    "content_type": "application/pdf",
+    "curl_code": 0,
+    "pages": 116,
+    "matches": 1,
+    "match_pages": [
+      79
+    ]
+  },
+  "decision": {
+    "note": "元資料の該当箇所・前後を抽出。代替検索0件。保護方針"
+  }
+}

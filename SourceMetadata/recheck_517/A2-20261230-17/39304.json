@@ -1,0 +1,30 @@
+{
+  "uid": "39304",
+  "time": "2026-12-30T01:38:00+09:00",
+  "query": "site:www.town.yasuda.kochi.jp \"安田町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "zero",
+  "count": 0,
+  "hits": [],
+  "views": [],
+  "prior": {
+    "url": "https://www.town.yasuda.kochi.jp/download/?fid=3525&id=1643&t=LD#page=159",
+    "time": "2026-12-30T01:37:59+09:00",
+    "method": "curl + pdftotext -layout",
+    "ocr_pages": [],
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.town.yasuda.kochi.jp/download/",
+    "sha256": "f73e1d0ce32fe77274e831699429df862dd03743821833f11bdbb32014180773",
+    "content_type": "application/pdf",
+    "curl_code": 0,
+    "pages": 173,
+    "matches": 2,
+    "match_pages": [
+      159
+    ]
+  },
+  "decision": {
+    "note": "元資料の該当箇所・前後を抽出。代替検索0件。災害対応"
+  }
+}
