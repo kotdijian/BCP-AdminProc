@@ -1,10 +1,11 @@
 {
-  "schema_version": "1.0",
+  "schema_version": "1.1",
   "prefecture_code": "32",
   "prefecture_name": "島根県",
   "region_block": "中国",
   "source_title": "埋蔵文化財包蔵地照会記載例一覧",
   "export_date": "2026-12-29",
+  "prefecture_retrieved_date": null,
   "prefecture_materials": [
     {
       "kind": "prefecture_summary",
@@ -23,6 +24,7 @@
       "municipality_code": "32201",
       "municipality_name": "松江市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "32201　松江市",
       "heading_status": null,
       "heading_links": [
@@ -51,6 +53,7 @@
       "municipality_code": "32202",
       "municipality_name": "浜田市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "32202　浜田市",
       "heading_status": null,
       "heading_links": [
@@ -79,6 +82,7 @@
       "municipality_code": "32203",
       "municipality_name": "出雲市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "32203　出雲市",
       "heading_status": null,
       "heading_links": [
@@ -107,6 +111,7 @@
       "municipality_code": "32204",
       "municipality_name": "益田市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "32204　益田市",
       "heading_status": null,
       "heading_links": [
@@ -135,6 +140,7 @@
       "municipality_code": "32205",
       "municipality_name": "大田市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "32205　大田市（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -149,6 +155,7 @@
       "municipality_code": "32206",
       "municipality_name": "安来市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "32206　安来市",
       "heading_status": null,
       "heading_links": [
@@ -177,6 +184,7 @@
       "municipality_code": "32207",
       "municipality_name": "江津市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "32207　江津市",
       "heading_status": null,
       "heading_links": [
@@ -205,6 +213,7 @@
       "municipality_code": "32209",
       "municipality_name": "雲南市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "32209　雲南市",
       "heading_status": null,
       "heading_links": [
@@ -233,6 +242,7 @@
       "municipality_code": "32343",
       "municipality_name": "奥出雲町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "32343　奥出雲町",
       "heading_status": null,
       "heading_links": [
@@ -261,6 +271,7 @@
       "municipality_code": "32386",
       "municipality_name": "飯南町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "32386　飯南町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -275,6 +286,7 @@
       "municipality_code": "32441",
       "municipality_name": "川本町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "32441　川本町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -289,6 +301,7 @@
       "municipality_code": "32448",
       "municipality_name": "美郷町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "32448　美郷町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -303,6 +316,7 @@
       "municipality_code": "32449",
       "municipality_name": "邑南町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "32449　邑南町",
       "heading_status": null,
       "heading_links": [
@@ -331,6 +345,7 @@
       "municipality_code": "32501",
       "municipality_name": "津和野町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "32501　津和野町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -345,6 +360,7 @@
       "municipality_code": "32505",
       "municipality_name": "吉賀町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "32505　吉賀町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -359,6 +375,7 @@
       "municipality_code": "32525",
       "municipality_name": "海士町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "32525　海士町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -373,6 +390,7 @@
       "municipality_code": "32526",
       "municipality_name": "西ノ島町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "32526　西ノ島町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -387,6 +405,7 @@
       "municipality_code": "32527",
       "municipality_name": "知夫村",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "32527　知夫村（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -401,6 +420,7 @@
       "municipality_code": "32528",
       "municipality_name": "隠岐の島町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "32528　隠岐の島町",
       "heading_status": null,
       "heading_links": [

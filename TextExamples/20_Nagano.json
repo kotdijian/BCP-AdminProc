@@ -1,10 +1,11 @@
 {
-  "schema_version": "1.0",
+  "schema_version": "1.1",
   "prefecture_code": "20",
   "prefecture_name": "長野県",
   "region_block": "関東",
   "source_title": "埋蔵文化財包蔵地照会記載例一覧",
   "export_date": "2026-12-29",
+  "prefecture_retrieved_date": null,
   "prefecture_materials": [
     {
       "kind": "prefecture_summary",
@@ -23,6 +24,7 @@
       "municipality_code": "20201",
       "municipality_name": "長野市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "20201　長野市",
       "heading_status": null,
       "heading_links": [
@@ -51,6 +53,7 @@
       "municipality_code": "20202",
       "municipality_name": "松本市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "20202　松本市",
       "heading_status": null,
       "heading_links": [
@@ -79,6 +82,7 @@
       "municipality_code": "20203",
       "municipality_name": "上田市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "20203　上田市",
       "heading_status": null,
       "heading_links": [
@@ -107,6 +111,7 @@
       "municipality_code": "20204",
       "municipality_name": "岡谷市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "20204　岡谷市",
       "heading_status": null,
       "heading_links": [
@@ -135,6 +140,7 @@
       "municipality_code": "20205",
       "municipality_name": "飯田市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "20205　飯田市",
       "heading_status": null,
       "heading_links": [
@@ -163,6 +169,7 @@
       "municipality_code": "20206",
       "municipality_name": "諏訪市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "20206　諏訪市",
       "heading_status": null,
       "heading_links": [
@@ -191,6 +198,7 @@
       "municipality_code": "20207",
       "municipality_name": "須坂市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "20207　須坂市",
       "heading_status": null,
       "heading_links": [
@@ -219,6 +227,7 @@
       "municipality_code": "20208",
       "municipality_name": "小諸市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "20208　小諸市",
       "heading_status": null,
       "heading_links": [
@@ -247,6 +256,7 @@
       "municipality_code": "20209",
       "municipality_name": "伊那市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "20209　伊那市",
       "heading_status": null,
       "heading_links": [
@@ -275,6 +285,7 @@
       "municipality_code": "20210",
       "municipality_name": "駒ヶ根市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "20210　駒ヶ根市",
       "heading_status": null,
       "heading_links": [
@@ -303,6 +314,7 @@
       "municipality_code": "20211",
       "municipality_name": "中野市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "20211　中野市",
       "heading_status": null,
       "heading_links": [
@@ -331,6 +343,7 @@
       "municipality_code": "20212",
       "municipality_name": "大町市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "20212　大町市",
       "heading_status": null,
       "heading_links": [
@@ -359,6 +372,7 @@
       "municipality_code": "20213",
       "municipality_name": "飯山市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "20213　飯山市",
       "heading_status": null,
       "heading_links": [
@@ -387,6 +401,7 @@
       "municipality_code": "20214",
       "municipality_name": "茅野市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "20214　茅野市",
       "heading_status": null,
       "heading_links": [
@@ -415,6 +430,7 @@
       "municipality_code": "20215",
       "municipality_name": "塩尻市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "20215　塩尻市",
       "heading_status": null,
       "heading_links": [
@@ -443,6 +459,7 @@
       "municipality_code": "20217",
       "municipality_name": "佐久市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "20217　佐久市",
       "heading_status": null,
       "heading_links": [
@@ -471,6 +488,7 @@
       "municipality_code": "20218",
       "municipality_name": "千曲市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "20218　千曲市",
       "heading_status": null,
       "heading_links": [
@@ -499,6 +517,7 @@
       "municipality_code": "20219",
       "municipality_name": "東御市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "20219　東御市",
       "heading_status": null,
       "heading_links": [
@@ -527,6 +546,7 @@
       "municipality_code": "20220",
       "municipality_name": "安曇野市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "20220　安曇野市",
       "heading_status": null,
       "heading_links": [
@@ -555,6 +575,7 @@
       "municipality_code": "20303",
       "municipality_name": "小海町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "20303　小海町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -569,6 +590,7 @@
       "municipality_code": "20304",
       "municipality_name": "川上村",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "20304　川上村",
       "heading_status": null,
       "heading_links": [
@@ -597,6 +619,7 @@
       "municipality_code": "20305",
       "municipality_name": "南牧村",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "20305　南牧村（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -611,6 +634,7 @@
       "municipality_code": "20306",
       "municipality_name": "南相木村",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "20306　南相木村（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -625,6 +649,7 @@
       "municipality_code": "20307",
       "municipality_name": "北相木村",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "20307　北相木村（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -639,6 +664,7 @@
       "municipality_code": "20309",
       "municipality_name": "佐久穂町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "20309　佐久穂町",
       "heading_status": null,
       "heading_links": [
@@ -667,6 +693,7 @@
       "municipality_code": "20321",
       "municipality_name": "軽井沢町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "20321　軽井沢町",
       "heading_status": null,
       "heading_links": [
@@ -695,6 +722,7 @@
       "municipality_code": "20323",
       "municipality_name": "御代田町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "20323　御代田町",
       "heading_status": null,
       "heading_links": [
@@ -723,6 +751,7 @@
       "municipality_code": "20324",
       "municipality_name": "立科町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "20324　立科町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -737,6 +766,7 @@
       "municipality_code": "20349",
       "municipality_name": "青木村",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "20349　青木村",
       "heading_status": null,
       "heading_links": [
@@ -765,6 +795,7 @@
       "municipality_code": "20350",
       "municipality_name": "長和町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "20350　長和町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -779,6 +810,7 @@
       "municipality_code": "20361",
       "municipality_name": "下諏訪町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "20361　下諏訪町",
       "heading_status": null,
       "heading_links": [
@@ -807,6 +839,7 @@
       "municipality_code": "20362",
       "municipality_name": "富士見町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "20362　富士見町",
       "heading_status": null,
       "heading_links": [
@@ -835,6 +868,7 @@
       "municipality_code": "20363",
       "municipality_name": "原村",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "20363　原村",
       "heading_status": null,
       "heading_links": [
@@ -863,6 +897,7 @@
       "municipality_code": "20382",
       "municipality_name": "辰野町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "20382　辰野町",
       "heading_status": null,
       "heading_links": [
@@ -891,6 +926,7 @@
       "municipality_code": "20383",
       "municipality_name": "箕輪町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "20383　箕輪町",
       "heading_status": null,
       "heading_links": [
@@ -919,6 +955,7 @@
       "municipality_code": "20384",
       "municipality_name": "飯島町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "20384　飯島町",
       "heading_status": null,
       "heading_links": [
@@ -947,6 +984,7 @@
       "municipality_code": "20385",
       "municipality_name": "南箕輪村",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "20385　南箕輪村",
       "heading_status": null,
       "heading_links": [
@@ -975,6 +1013,7 @@
       "municipality_code": "20386",
       "municipality_name": "中川村",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "20386　中川村",
       "heading_status": null,
       "heading_links": [
@@ -1003,6 +1042,7 @@
       "municipality_code": "20388",
       "municipality_name": "宮田村",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "20388　宮田村",
       "heading_status": null,
       "heading_links": [
@@ -1031,6 +1071,7 @@
       "municipality_code": "20402",
       "municipality_name": "松川町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "20402　松川町",
       "heading_status": null,
       "heading_links": [
@@ -1059,6 +1100,7 @@
       "municipality_code": "20403",
       "municipality_name": "高森町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "20403　高森町",
       "heading_status": null,
       "heading_links": [
@@ -1087,6 +1129,7 @@
       "municipality_code": "20404",
       "municipality_name": "阿南町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "20404　阿南町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -1101,6 +1144,7 @@
       "municipality_code": "20407",
       "municipality_name": "阿智村",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "20407　阿智村（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -1115,6 +1159,7 @@
       "municipality_code": "20409",
       "municipality_name": "平谷村",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "20409　平谷村（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -1129,6 +1174,7 @@
       "municipality_code": "20410",
       "municipality_name": "根羽村",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "20410　根羽村（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -1143,6 +1189,7 @@
       "municipality_code": "20411",
       "municipality_name": "下條村",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "20411　下條村（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -1157,6 +1204,7 @@
       "municipality_code": "20412",
       "municipality_name": "売木村",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "20412　売木村（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -1171,6 +1219,7 @@
       "municipality_code": "20413",
       "municipality_name": "天龍村",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "20413　天龍村（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -1185,6 +1234,7 @@
       "municipality_code": "20414",
       "municipality_name": "泰阜村",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "20414　泰阜村（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -1199,6 +1249,7 @@
       "municipality_code": "20415",
       "municipality_name": "喬木村",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "20415　喬木村",
       "heading_status": null,
       "heading_links": [
@@ -1227,6 +1278,7 @@
       "municipality_code": "20416",
       "municipality_name": "豊丘村",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "20416　豊丘村（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -1241,6 +1293,7 @@
       "municipality_code": "20417",
       "municipality_name": "大鹿村",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "20417　大鹿村（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -1255,6 +1308,7 @@
       "municipality_code": "20422",
       "municipality_name": "上松町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "20422　上松町",
       "heading_status": null,
       "heading_links": [
@@ -1283,6 +1337,7 @@
       "municipality_code": "20423",
       "municipality_name": "南木曽町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "20423　南木曽町",
       "heading_status": null,
       "heading_links": [
@@ -1311,6 +1366,7 @@
       "municipality_code": "20425",
       "municipality_name": "木祖村",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "20425　木祖村（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -1325,6 +1381,7 @@
       "municipality_code": "20429",
       "municipality_name": "王滝村",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "20429　王滝村（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -1339,6 +1396,7 @@
       "municipality_code": "20430",
       "municipality_name": "大桑村",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "20430　大桑村（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -1353,6 +1411,7 @@
       "municipality_code": "20432",
       "municipality_name": "木曽町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "20432　木曽町",
       "heading_status": null,
       "heading_links": [
@@ -1381,6 +1440,7 @@
       "municipality_code": "20446",
       "municipality_name": "麻績村",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "20446　麻績村（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -1395,6 +1455,7 @@
       "municipality_code": "20448",
       "municipality_name": "生坂村",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "20448　生坂村（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -1409,6 +1470,7 @@
       "municipality_code": "20450",
       "municipality_name": "山形村",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "20450　山形村",
       "heading_status": null,
       "heading_links": [
@@ -1437,6 +1499,7 @@
       "municipality_code": "20451",
       "municipality_name": "朝日村",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "20451　朝日村",
       "heading_status": null,
       "heading_links": [
@@ -1465,6 +1528,7 @@
       "municipality_code": "20452",
       "municipality_name": "筑北村",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "20452　筑北村（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -1479,6 +1543,7 @@
       "municipality_code": "20481",
       "municipality_name": "池田町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "20481　池田町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -1493,6 +1558,7 @@
       "municipality_code": "20482",
       "municipality_name": "松川村",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "20482　松川村（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -1507,6 +1573,7 @@
       "municipality_code": "20485",
       "municipality_name": "白馬村",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "20485　白馬村",
       "heading_status": null,
       "heading_links": [
@@ -1535,6 +1602,7 @@
       "municipality_code": "20486",
       "municipality_name": "小谷村",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "20486　小谷村（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -1549,6 +1617,7 @@
       "municipality_code": "20521",
       "municipality_name": "坂城町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "20521　坂城町",
       "heading_status": null,
       "heading_links": [
@@ -1577,6 +1646,7 @@
       "municipality_code": "20541",
       "municipality_name": "小布施町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "20541　小布施町",
       "heading_status": null,
       "heading_links": [
@@ -1605,6 +1675,7 @@
       "municipality_code": "20543",
       "municipality_name": "高山村",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "20543　高山村",
       "heading_status": null,
       "heading_links": [
@@ -1633,6 +1704,7 @@
       "municipality_code": "20561",
       "municipality_name": "山ノ内町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "20561　山ノ内町",
       "heading_status": null,
       "heading_links": [
@@ -1661,6 +1733,7 @@
       "municipality_code": "20562",
       "municipality_name": "木島平村",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "20562　木島平村",
       "heading_status": null,
       "heading_links": [
@@ -1689,6 +1762,7 @@
       "municipality_code": "20563",
       "municipality_name": "野沢温泉村",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "20563　野沢温泉村（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -1703,6 +1777,7 @@
       "municipality_code": "20583",
       "municipality_name": "信濃町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "20583　信濃町",
       "heading_status": null,
       "heading_links": [
@@ -1731,6 +1806,7 @@
       "municipality_code": "20588",
       "municipality_name": "小川村",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "20588　小川村（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -1745,6 +1821,7 @@
       "municipality_code": "20590",
       "municipality_name": "飯綱町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "20590　飯綱町",
       "heading_status": null,
       "heading_links": [
@@ -1773,6 +1850,7 @@
       "municipality_code": "20602",
       "municipality_name": "栄村",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "20602　栄村（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],

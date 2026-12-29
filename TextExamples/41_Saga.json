@@ -1,10 +1,11 @@
 {
-  "schema_version": "1.0",
+  "schema_version": "1.1",
   "prefecture_code": "41",
   "prefecture_name": "佐賀県",
   "region_block": "九州",
   "source_title": "埋蔵文化財包蔵地照会記載例一覧",
   "export_date": "2026-12-29",
+  "prefecture_retrieved_date": null,
   "prefecture_materials": [
     {
       "kind": "prefecture_summary",
@@ -23,6 +24,7 @@
       "municipality_code": "41201",
       "municipality_name": "佐賀市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "41201　佐賀市",
       "heading_status": null,
       "heading_links": [
@@ -51,6 +53,7 @@
       "municipality_code": "41202",
       "municipality_name": "唐津市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "41202　唐津市",
       "heading_status": null,
       "heading_links": [
@@ -79,6 +82,7 @@
       "municipality_code": "41203",
       "municipality_name": "鳥栖市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "41203　鳥栖市",
       "heading_status": null,
       "heading_links": [
@@ -107,6 +111,7 @@
       "municipality_code": "41204",
       "municipality_name": "多久市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "41204　多久市",
       "heading_status": null,
       "heading_links": [
@@ -135,6 +140,7 @@
       "municipality_code": "41205",
       "municipality_name": "伊万里市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "41205　伊万里市",
       "heading_status": null,
       "heading_links": [
@@ -163,6 +169,7 @@
       "municipality_code": "41206",
       "municipality_name": "武雄市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "41206　武雄市",
       "heading_status": null,
       "heading_links": [
@@ -191,6 +198,7 @@
       "municipality_code": "41207",
       "municipality_name": "鹿島市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "41207　鹿島市",
       "heading_status": null,
       "heading_links": [
@@ -219,6 +227,7 @@
       "municipality_code": "41208",
       "municipality_name": "小城市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "41208　小城市",
       "heading_status": null,
       "heading_links": [
@@ -247,6 +256,7 @@
       "municipality_code": "41209",
       "municipality_name": "嬉野市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "41209　嬉野市（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -261,6 +271,7 @@
       "municipality_code": "41210",
       "municipality_name": "神埼市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "41210　神埼市",
       "heading_status": null,
       "heading_links": [
@@ -289,6 +300,7 @@
       "municipality_code": "41327",
       "municipality_name": "吉野ヶ里町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "41327　吉野ヶ里町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -303,6 +315,7 @@
       "municipality_code": "41341",
       "municipality_name": "基山町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "41341　基山町",
       "heading_status": null,
       "heading_links": [
@@ -331,6 +344,7 @@
       "municipality_code": "41345",
       "municipality_name": "上峰町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "41345　上峰町",
       "heading_status": null,
       "heading_links": [
@@ -359,6 +373,7 @@
       "municipality_code": "41346",
       "municipality_name": "みやき町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "41346　みやき町",
       "heading_status": null,
       "heading_links": [
@@ -387,6 +402,7 @@
       "municipality_code": "41387",
       "municipality_name": "玄海町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "41387　玄海町",
       "heading_status": null,
       "heading_links": [
@@ -415,6 +431,7 @@
       "municipality_code": "41401",
       "municipality_name": "有田町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "41401　有田町",
       "heading_status": null,
       "heading_links": [
@@ -443,6 +460,7 @@
       "municipality_code": "41423",
       "municipality_name": "大町町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "41423　大町町",
       "heading_status": null,
       "heading_links": [
@@ -471,6 +489,7 @@
       "municipality_code": "41424",
       "municipality_name": "江北町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "41424　江北町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -485,6 +504,7 @@
       "municipality_code": "41425",
       "municipality_name": "白石町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "41425　白石町",
       "heading_status": null,
       "heading_links": [
@@ -513,6 +533,7 @@
       "municipality_code": "41441",
       "municipality_name": "太良町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "41441　太良町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],

@@ -1,10 +1,11 @@
 {
-  "schema_version": "1.0",
+  "schema_version": "1.1",
   "prefecture_code": "18",
   "prefecture_name": "福井県",
   "region_block": "北陸",
   "source_title": "埋蔵文化財包蔵地照会記載例一覧",
   "export_date": "2026-12-29",
+  "prefecture_retrieved_date": null,
   "prefecture_materials": [
     {
       "kind": "prefecture_summary",
@@ -23,6 +24,7 @@
       "municipality_code": "18201",
       "municipality_name": "福井市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "18201　福井市",
       "heading_status": null,
       "heading_links": [
@@ -51,6 +53,7 @@
       "municipality_code": "18202",
       "municipality_name": "敦賀市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "18202　敦賀市",
       "heading_status": null,
       "heading_links": [
@@ -79,6 +82,7 @@
       "municipality_code": "18204",
       "municipality_name": "小浜市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "18204　小浜市",
       "heading_status": null,
       "heading_links": [
@@ -107,6 +111,7 @@
       "municipality_code": "18205",
       "municipality_name": "大野市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "18205　大野市",
       "heading_status": null,
       "heading_links": [
@@ -135,6 +140,7 @@
       "municipality_code": "18206",
       "municipality_name": "勝山市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "18206　勝山市",
       "heading_status": null,
       "heading_links": [
@@ -163,6 +169,7 @@
       "municipality_code": "18207",
       "municipality_name": "鯖江市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "18207　鯖江市",
       "heading_status": null,
       "heading_links": [
@@ -191,6 +198,7 @@
       "municipality_code": "18208",
       "municipality_name": "あわら市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "18208　あわら市",
       "heading_status": null,
       "heading_links": [
@@ -219,6 +227,7 @@
       "municipality_code": "18209",
       "municipality_name": "越前市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "18209　越前市",
       "heading_status": null,
       "heading_links": [
@@ -247,6 +256,7 @@
       "municipality_code": "18210",
       "municipality_name": "坂井市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "18210　坂井市",
       "heading_status": null,
       "heading_links": [
@@ -275,6 +285,7 @@
       "municipality_code": "18322",
       "municipality_name": "永平寺町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "18322　永平寺町",
       "heading_status": null,
       "heading_links": [
@@ -303,6 +314,7 @@
       "municipality_code": "18382",
       "municipality_name": "池田町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "18382　池田町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -317,6 +329,7 @@
       "municipality_code": "18404",
       "municipality_name": "南越前町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "18404　南越前町",
       "heading_status": null,
       "heading_links": [
@@ -345,6 +358,7 @@
       "municipality_code": "18423",
       "municipality_name": "越前町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "18423　越前町",
       "heading_status": null,
       "heading_links": [
@@ -373,6 +387,7 @@
       "municipality_code": "18442",
       "municipality_name": "美浜町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "18442　美浜町",
       "heading_status": null,
       "heading_links": [
@@ -401,6 +416,7 @@
       "municipality_code": "18481",
       "municipality_name": "高浜町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "18481　高浜町",
       "heading_status": null,
       "heading_links": [
@@ -429,6 +445,7 @@
       "municipality_code": "18483",
       "municipality_name": "おおい町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "18483　おおい町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -443,6 +460,7 @@
       "municipality_code": "18501",
       "municipality_name": "若狭町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "18501　若狭町",
       "heading_status": null,
       "heading_links": [

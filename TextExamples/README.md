@@ -5,7 +5,7 @@
 - 47都道府県のJSONファイル、計1,741区市町村（東京都62区市町村、島嶼部9町村を含む）。
 - 政令指定都市は市単位。自治体コードは5桁の文字列、都道府県コードは2桁の文字列（先頭ゼロを保持）。
 - ファイル名は `NN_Prefecture.json`。ファイルと自治体配列はコード昇順。地域ブロックは総務省地域別表章ガイドライン類型Ⅰによる原資料の区分を保持。
-- UTF-8、BOMなし。空欄は `null` または空配列。原文の省略記号、表記、改行境界（段落単位）、原資料の順序を保持。
+- UTF-8、BOMなし。スキーマ版 `1.1`。空欄は `null` または空配列。原文の省略記号、表記、改行境界（段落単位）、原資料の順序を保持。
 
 `municipality_code` は他のCSVデータ群の5桁 `uid` と一致する。都道府県レベルの記録は2桁の `prefecture_code` に `000` を付したUIDで結合する。出典の正規化明細は[SourceMetadata](../SourceMetadata/README.md)、行政属性は[AdminMetadata](../AdminMetadata/README.md)、判定・集計は[Analysis](../Analysis/README.md)を参照する。
 
@@ -16,11 +16,19 @@
 | `schema_version` | JSON構造の版 |
 | `prefecture_code`, `prefecture_name`, `region_block` | 都道府県と地域ブロック |
 | `source_title`, `export_date` | 収録資料群の名称と構造化・出力日 |
+| `prefecture_retrieved_date` | 都道府県レベルの資料の取得日（YYYY-MM-DD、未記録はnull） |
 | `prefecture_materials` | 都道府県レベルの記載・要約。原資料に該当記載がない場合は空配列 |
 | `section_notes` | 都道府県内の補足注記（`before_municipality_code` で挿入位置を指定） |
 | `municipality_count`, `municipalities` | 市区町村件数とレコード配列 |
 
-各 `municipalities[]` には、`municipality_code`・`municipality_name`・`municipality_type`・`heading_text`・`heading_status`・`heading_links`・`source_catalog`・`paragraphs` を格納する。 `heading_status` は原資料に明記された「照会文未確認」の表示を保持するもので、`null` は照会文の確認済みを意味しない。 `source_catalog` は自治体コードにより対応付けた既収集出典URL、追加確認URL、資料の確認区分（`collected_url`, `additional_check_url`, `source_status`）。個別の段落との対応が明示されていない場合、URLを段落に自動割当しない。
+各 `municipalities[]` には、`municipality_code`・`municipality_name`・`municipality_type`・`retrieved_date`・`heading_text`・`heading_status`・`heading_links`・`source_catalog`・`paragraphs` を格納する。 `heading_status` は原資料に明記された「照会文未確認」の表示を保持するもので、`null` は照会文の確認済みを意味しない。 `source_catalog` は自治体コードにより対応付けた既収集出典URL、追加確認URL、資料の確認区分（`collected_url`, `additional_check_url`, `source_status`）。個別の段落との対応が明示されていない場合、URLを段落に自動割当しない。
+
+### 取得日（スキーマ版1.1）
+
+- 自治体レコードの `retrieved_date` はYYYY-MM-DD形式の文字列、未記録の場合はnull。都道府県資料の取得日はファイル直下の `prefecture_retrieved_date` に記録する。時刻は収録しない。
+- 既存データは [SourceMetadata/observations.csv](../SourceMetadata/observations.csv) の `checked_on` を自治体UIDで照合して転記した。市区町村は `municipality_code` とUIDを直接結合し、都道府県は `prefecture_code` に `000` を付す。
+- 2026-12-28の確認日1,732件、2026-12-29の確認日9件（計1,741市区町村）。都道府県の資料確認日は47件とも未記録のためnull。権限・部局等の別調査日で代用しない。
+- 既存の確認日は自治体単位の収集・探索記録を取得日の代替として採用したものであり、個別資料・段落の実取得日や原文の確認済みを保証しない。`export_date` は構造化・出力日で、取得日とは区別する。
 
 ### 段落の種類
 

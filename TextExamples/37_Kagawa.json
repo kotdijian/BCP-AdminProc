@@ -1,10 +1,11 @@
 {
-  "schema_version": "1.0",
+  "schema_version": "1.1",
   "prefecture_code": "37",
   "prefecture_name": "香川県",
   "region_block": "四国",
   "source_title": "埋蔵文化財包蔵地照会記載例一覧",
   "export_date": "2026-12-29",
+  "prefecture_retrieved_date": null,
   "prefecture_materials": [
     {
       "kind": "prefecture_summary",
@@ -23,6 +24,7 @@
       "municipality_code": "37201",
       "municipality_name": "高松市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "37201　高松市",
       "heading_status": null,
       "heading_links": [
@@ -51,6 +53,7 @@
       "municipality_code": "37202",
       "municipality_name": "丸亀市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "37202　丸亀市",
       "heading_status": null,
       "heading_links": [
@@ -79,6 +82,7 @@
       "municipality_code": "37203",
       "municipality_name": "坂出市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "37203　坂出市",
       "heading_status": null,
       "heading_links": [
@@ -107,6 +111,7 @@
       "municipality_code": "37204",
       "municipality_name": "善通寺市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "37204　善通寺市",
       "heading_status": null,
       "heading_links": [
@@ -135,6 +140,7 @@
       "municipality_code": "37205",
       "municipality_name": "観音寺市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "37205　観音寺市",
       "heading_status": null,
       "heading_links": [
@@ -163,6 +169,7 @@
       "municipality_code": "37206",
       "municipality_name": "さぬき市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "37206　さぬき市",
       "heading_status": null,
       "heading_links": [
@@ -191,6 +198,7 @@
       "municipality_code": "37207",
       "municipality_name": "東かがわ市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "37207　東かがわ市",
       "heading_status": null,
       "heading_links": [
@@ -219,6 +227,7 @@
       "municipality_code": "37208",
       "municipality_name": "三豊市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "37208　三豊市",
       "heading_status": null,
       "heading_links": [
@@ -247,6 +256,7 @@
       "municipality_code": "37322",
       "municipality_name": "土庄町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "37322　土庄町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -261,6 +271,7 @@
       "municipality_code": "37324",
       "municipality_name": "小豆島町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "37324　小豆島町",
       "heading_status": null,
       "heading_links": [
@@ -289,6 +300,7 @@
       "municipality_code": "37341",
       "municipality_name": "三木町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "37341　三木町",
       "heading_status": null,
       "heading_links": [
@@ -317,6 +329,7 @@
       "municipality_code": "37364",
       "municipality_name": "直島町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "37364　直島町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -331,6 +344,7 @@
       "municipality_code": "37386",
       "municipality_name": "宇多津町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "37386　宇多津町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -345,6 +359,7 @@
       "municipality_code": "37387",
       "municipality_name": "綾川町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "37387　綾川町",
       "heading_status": null,
       "heading_links": [
@@ -373,6 +388,7 @@
       "municipality_code": "37403",
       "municipality_name": "琴平町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "37403　琴平町",
       "heading_status": null,
       "heading_links": [
@@ -401,6 +417,7 @@
       "municipality_code": "37404",
       "municipality_name": "多度津町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "37404　多度津町",
       "heading_status": null,
       "heading_links": [
@@ -429,6 +446,7 @@
       "municipality_code": "37406",
       "municipality_name": "まんのう町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "37406　まんのう町",
       "heading_status": null,
       "heading_links": [

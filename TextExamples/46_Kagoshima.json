@@ -1,10 +1,11 @@
 {
-  "schema_version": "1.0",
+  "schema_version": "1.1",
   "prefecture_code": "46",
   "prefecture_name": "鹿児島県",
   "region_block": "九州",
   "source_title": "埋蔵文化財包蔵地照会記載例一覧",
   "export_date": "2026-12-29",
+  "prefecture_retrieved_date": null,
   "prefecture_materials": [
     {
       "kind": "prefecture_summary",
@@ -23,6 +24,7 @@
       "municipality_code": "46201",
       "municipality_name": "鹿児島市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "46201　鹿児島市",
       "heading_status": null,
       "heading_links": [
@@ -51,6 +53,7 @@
       "municipality_code": "46203",
       "municipality_name": "鹿屋市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "46203　鹿屋市",
       "heading_status": null,
       "heading_links": [
@@ -79,6 +82,7 @@
       "municipality_code": "46204",
       "municipality_name": "枕崎市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "46204　枕崎市",
       "heading_status": null,
       "heading_links": [
@@ -107,6 +111,7 @@
       "municipality_code": "46206",
       "municipality_name": "阿久根市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "46206　阿久根市（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -121,6 +126,7 @@
       "municipality_code": "46208",
       "municipality_name": "出水市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "46208　出水市",
       "heading_status": null,
       "heading_links": [
@@ -149,6 +155,7 @@
       "municipality_code": "46210",
       "municipality_name": "指宿市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "46210　指宿市",
       "heading_status": null,
       "heading_links": [
@@ -177,6 +184,7 @@
       "municipality_code": "46213",
       "municipality_name": "西之表市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "46213　西之表市",
       "heading_status": null,
       "heading_links": [
@@ -205,6 +213,7 @@
       "municipality_code": "46214",
       "municipality_name": "垂水市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "46214　垂水市",
       "heading_status": null,
       "heading_links": [
@@ -233,6 +242,7 @@
       "municipality_code": "46215",
       "municipality_name": "薩摩川内市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "46215　薩摩川内市",
       "heading_status": null,
       "heading_links": [
@@ -261,6 +271,7 @@
       "municipality_code": "46216",
       "municipality_name": "日置市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "46216　日置市",
       "heading_status": null,
       "heading_links": [
@@ -289,6 +300,7 @@
       "municipality_code": "46217",
       "municipality_name": "曽於市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "46217　曽於市",
       "heading_status": null,
       "heading_links": [
@@ -317,6 +329,7 @@
       "municipality_code": "46218",
       "municipality_name": "霧島市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "46218　霧島市",
       "heading_status": null,
       "heading_links": [
@@ -345,6 +358,7 @@
       "municipality_code": "46219",
       "municipality_name": "いちき串木野市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "46219　いちき串木野市（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -359,6 +373,7 @@
       "municipality_code": "46220",
       "municipality_name": "南さつま市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "46220　南さつま市",
       "heading_status": null,
       "heading_links": [
@@ -387,6 +402,7 @@
       "municipality_code": "46221",
       "municipality_name": "志布志市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "46221　志布志市",
       "heading_status": null,
       "heading_links": [
@@ -415,6 +431,7 @@
       "municipality_code": "46222",
       "municipality_name": "奄美市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "46222　奄美市",
       "heading_status": null,
       "heading_links": [
@@ -443,6 +460,7 @@
       "municipality_code": "46223",
       "municipality_name": "南九州市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "46223　南九州市",
       "heading_status": null,
       "heading_links": [
@@ -471,6 +489,7 @@
       "municipality_code": "46224",
       "municipality_name": "伊佐市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "46224　伊佐市",
       "heading_status": null,
       "heading_links": [
@@ -499,6 +518,7 @@
       "municipality_code": "46225",
       "municipality_name": "姶良市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "46225　姶良市",
       "heading_status": null,
       "heading_links": [
@@ -527,6 +547,7 @@
       "municipality_code": "46303",
       "municipality_name": "三島村",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "46303　三島村（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -541,6 +562,7 @@
       "municipality_code": "46304",
       "municipality_name": "十島村",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "46304　十島村（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -555,6 +577,7 @@
       "municipality_code": "46392",
       "municipality_name": "さつま町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "46392　さつま町",
       "heading_status": null,
       "heading_links": [
@@ -583,6 +606,7 @@
       "municipality_code": "46404",
       "municipality_name": "長島町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "46404　長島町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -597,6 +621,7 @@
       "municipality_code": "46452",
       "municipality_name": "湧水町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "46452　湧水町",
       "heading_status": null,
       "heading_links": [
@@ -625,6 +650,7 @@
       "municipality_code": "46468",
       "municipality_name": "大崎町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "46468　大崎町",
       "heading_status": null,
       "heading_links": [
@@ -653,6 +679,7 @@
       "municipality_code": "46482",
       "municipality_name": "東串良町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "46482　東串良町",
       "heading_status": null,
       "heading_links": [
@@ -681,6 +708,7 @@
       "municipality_code": "46490",
       "municipality_name": "錦江町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "46490　錦江町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -695,6 +723,7 @@
       "municipality_code": "46491",
       "municipality_name": "南大隅町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "46491　南大隅町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -709,6 +738,7 @@
       "municipality_code": "46492",
       "municipality_name": "肝付町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "46492　肝付町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -723,6 +753,7 @@
       "municipality_code": "46501",
       "municipality_name": "中種子町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "46501　中種子町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -737,6 +768,7 @@
       "municipality_code": "46502",
       "municipality_name": "南種子町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "46502　南種子町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -751,6 +783,7 @@
       "municipality_code": "46505",
       "municipality_name": "屋久島町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "46505　屋久島町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -765,6 +798,7 @@
       "municipality_code": "46523",
       "municipality_name": "大和村",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "46523　大和村（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -779,6 +813,7 @@
       "municipality_code": "46524",
       "municipality_name": "宇検村",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "46524　宇検村（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -793,6 +828,7 @@
       "municipality_code": "46525",
       "municipality_name": "瀬戸内町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "46525　瀬戸内町",
       "heading_status": null,
       "heading_links": [
@@ -821,6 +857,7 @@
       "municipality_code": "46527",
       "municipality_name": "龍郷町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "46527　龍郷町",
       "heading_status": null,
       "heading_links": [
@@ -849,6 +886,7 @@
       "municipality_code": "46529",
       "municipality_name": "喜界町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "46529　喜界町",
       "heading_status": null,
       "heading_links": [
@@ -877,6 +915,7 @@
       "municipality_code": "46530",
       "municipality_name": "徳之島町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "46530　徳之島町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -891,6 +930,7 @@
       "municipality_code": "46531",
       "municipality_name": "天城町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "46531　天城町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -905,6 +945,7 @@
       "municipality_code": "46532",
       "municipality_name": "伊仙町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "46532　伊仙町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -919,6 +960,7 @@
       "municipality_code": "46533",
       "municipality_name": "和泊町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "46533　和泊町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -933,6 +975,7 @@
       "municipality_code": "46534",
       "municipality_name": "知名町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "46534　知名町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -947,6 +990,7 @@
       "municipality_code": "46535",
       "municipality_name": "与論町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "46535　与論町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],

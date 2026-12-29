@@ -1,10 +1,11 @@
 {
-  "schema_version": "1.0",
+  "schema_version": "1.1",
   "prefecture_code": "16",
   "prefecture_name": "富山県",
   "region_block": "北陸",
   "source_title": "埋蔵文化財包蔵地照会記載例一覧",
   "export_date": "2026-12-29",
+  "prefecture_retrieved_date": null,
   "prefecture_materials": [
     {
       "kind": "prefecture_summary",
@@ -23,6 +24,7 @@
       "municipality_code": "16201",
       "municipality_name": "富山市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "16201　富山市",
       "heading_status": null,
       "heading_links": [
@@ -51,6 +53,7 @@
       "municipality_code": "16202",
       "municipality_name": "高岡市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "16202　高岡市",
       "heading_status": null,
       "heading_links": [
@@ -79,6 +82,7 @@
       "municipality_code": "16204",
       "municipality_name": "魚津市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "16204　魚津市（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -93,6 +97,7 @@
       "municipality_code": "16205",
       "municipality_name": "氷見市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "16205　氷見市",
       "heading_status": null,
       "heading_links": [
@@ -121,6 +126,7 @@
       "municipality_code": "16206",
       "municipality_name": "滑川市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "16206　滑川市",
       "heading_status": null,
       "heading_links": [
@@ -149,6 +155,7 @@
       "municipality_code": "16207",
       "municipality_name": "黒部市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "16207　黒部市（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -163,6 +170,7 @@
       "municipality_code": "16208",
       "municipality_name": "砺波市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "16208　砺波市",
       "heading_status": null,
       "heading_links": [
@@ -191,6 +199,7 @@
       "municipality_code": "16209",
       "municipality_name": "小矢部市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "16209　小矢部市",
       "heading_status": null,
       "heading_links": [
@@ -219,6 +228,7 @@
       "municipality_code": "16210",
       "municipality_name": "南砺市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "16210　南砺市",
       "heading_status": null,
       "heading_links": [
@@ -247,6 +257,7 @@
       "municipality_code": "16211",
       "municipality_name": "射水市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "16211　射水市",
       "heading_status": null,
       "heading_links": [
@@ -275,6 +286,7 @@
       "municipality_code": "16321",
       "municipality_name": "舟橋村",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "16321　舟橋村（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -289,6 +301,7 @@
       "municipality_code": "16322",
       "municipality_name": "上市町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "16322　上市町",
       "heading_status": null,
       "heading_links": [
@@ -317,6 +330,7 @@
       "municipality_code": "16323",
       "municipality_name": "立山町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "16323　立山町",
       "heading_status": null,
       "heading_links": [
@@ -345,6 +359,7 @@
       "municipality_code": "16342",
       "municipality_name": "入善町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "16342　入善町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -359,6 +374,7 @@
       "municipality_code": "16343",
       "municipality_name": "朝日町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "16343　朝日町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],

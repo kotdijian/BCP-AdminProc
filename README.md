@@ -74,7 +74,7 @@ BCP-AdminProc/
 | --- | --- |
 | 文字コード | UTF-8、BOMなし |
 | CSV | カンマ区切り、ヘッダーは英語snake_case。カンマ、引用符、改行を含むフィールドはCSV規則に従って引用する |
-| JSON | 都道府県別 `NN_Prefecture.json`、スキーマ版 `1.0` |
+| JSON | 都道府県別 `NN_Prefecture.json`、スキーマ版 `1.1` |
 | ID | 文字列。CSV読込時にUID・都道府県コード・各IDを数値化しない |
 | 日付 | YYYY-MM-DD（既収集値がない場合は空欄） |
 | 欠損・未確認 | CSVの欠損は空欄、JSONはnullまたは空配列。未確認・暫定・不可は明示的な状態値で区別。強度NAは未判定の空欄や強度0と区別 |
@@ -95,6 +95,7 @@ BCP-AdminProc/
 | `region_block` | string | 総務省の地域別表章ガイドライン類型Ⅰによる地域ブロック |
 | `source_title` | string | 収録資料群の名称 |
 | `export_date` | string | 構造化・出力日（YYYY-MM-DD） |
+| `prefecture_retrieved_date` | string / null | 都道府県レベルの資料の取得日（YYYY-MM-DD、未記録はnull） |
 | `prefecture_materials` | array | 都道府県レベルの記載・要約。未収録の場合は空配列 |
 | `section_notes` | array | 補足注記。必要に応じて `before_municipality_code` で挿入位置を指定 |
 | `municipality_count` | integer | 市区町村レコード件数 |
@@ -107,11 +108,14 @@ BCP-AdminProc/
 | `municipality_code` | string | 5桁自治体コード（結合キー） |
 | `municipality_name` | string | 自治体名 |
 | `municipality_type` | string | 政令指定市・特別区・市町村の別 |
+| `retrieved_date` | string / null | 自治体の記載例の取得日（YYYY-MM-DD、未記録はnull） |
 | `heading_text` | string | 記載例の見出し文字列 |
 | `heading_status` | string / null | 見出しで明示された未確認状態。nullは確認済みを意味しない |
 | `heading_links` | array | 見出しに紐付くリンク |
 | `source_catalog` | object | 出典カタログ：`collected_url`（既収集出典URL）、`additional_check_url`（追加確認URL）、`source_status`（確認区分）。URLは未収録時にnull |
 | `paragraphs` | array | 記載例・資料情報・注記の段落配列。未収録の場合は空配列 |
+
+取得日の既存データは `SourceMetadata/observations.csv` の `checked_on` を5桁UIDで照合して記録した（市区町村は `municipality_code`、都道府県は `prefecture_code` に `000` を付す）。取得日として用いた確認日は自治体単位の調査記録であり、個々の資料・段落の取得や原文確認を保証するものではない。確認日を持つ市区町村は1,741件（2026-12-28：1,732件、2026-12-29：9件）。都道府県47件の資料確認日は未記録のため `prefecture_retrieved_date` はnullとする。行政権限・部局等の別調査日や `export_date` では補完しない。今後は日付のみを記録し、時刻は保持しない。
 
 段落要素は `kind`（種別）、`text`（本文）、存在する場合は `links`（`text` と `url` のオブジェクト配列）を持つ。`kind` は `excerpt`（記載例・抜粋）、`source_title`（資料名・出典）、`source_type`（資料種別）、`subheading`（小見出し）、`note`（注記）等。都道府県要約には `prefecture_summary` を用いる。これらは資料の構造区分であり、分析上の分類を示さない。
 

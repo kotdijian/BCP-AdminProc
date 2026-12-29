@@ -1,10 +1,11 @@
 {
-  "schema_version": "1.0",
+  "schema_version": "1.1",
   "prefecture_code": "47",
   "prefecture_name": "沖縄県",
   "region_block": "沖縄",
   "source_title": "埋蔵文化財包蔵地照会記載例一覧",
   "export_date": "2026-12-29",
+  "prefecture_retrieved_date": null,
   "prefecture_materials": [
     {
       "kind": "prefecture_summary",
@@ -23,6 +24,7 @@
       "municipality_code": "47201",
       "municipality_name": "那覇市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "47201　那覇市",
       "heading_status": null,
       "heading_links": [
@@ -51,6 +53,7 @@
       "municipality_code": "47205",
       "municipality_name": "宜野湾市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "47205　宜野湾市",
       "heading_status": null,
       "heading_links": [
@@ -79,6 +82,7 @@
       "municipality_code": "47207",
       "municipality_name": "石垣市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "47207　石垣市",
       "heading_status": null,
       "heading_links": [
@@ -107,6 +111,7 @@
       "municipality_code": "47208",
       "municipality_name": "浦添市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "47208　浦添市",
       "heading_status": null,
       "heading_links": [
@@ -135,6 +140,7 @@
       "municipality_code": "47209",
       "municipality_name": "名護市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "47209　名護市",
       "heading_status": null,
       "heading_links": [
@@ -163,6 +169,7 @@
       "municipality_code": "47210",
       "municipality_name": "糸満市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "47210　糸満市",
       "heading_status": null,
       "heading_links": [
@@ -191,6 +198,7 @@
       "municipality_code": "47211",
       "municipality_name": "沖縄市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "47211　沖縄市",
       "heading_status": null,
       "heading_links": [
@@ -219,6 +227,7 @@
       "municipality_code": "47212",
       "municipality_name": "豊見城市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "47212　豊見城市",
       "heading_status": null,
       "heading_links": [
@@ -247,6 +256,7 @@
       "municipality_code": "47213",
       "municipality_name": "うるま市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "47213　うるま市",
       "heading_status": null,
       "heading_links": [
@@ -275,6 +285,7 @@
       "municipality_code": "47214",
       "municipality_name": "宮古島市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "47214　宮古島市",
       "heading_status": null,
       "heading_links": [
@@ -303,6 +314,7 @@
       "municipality_code": "47215",
       "municipality_name": "南城市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "47215　南城市",
       "heading_status": null,
       "heading_links": [
@@ -331,6 +343,7 @@
       "municipality_code": "47301",
       "municipality_name": "国頭村",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "47301　国頭村（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -345,6 +358,7 @@
       "municipality_code": "47302",
       "municipality_name": "大宜味村",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "47302　大宜味村",
       "heading_status": null,
       "heading_links": [
@@ -373,6 +387,7 @@
       "municipality_code": "47303",
       "municipality_name": "東村",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "47303　東村（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -387,6 +402,7 @@
       "municipality_code": "47306",
       "municipality_name": "今帰仁村",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "47306　今帰仁村（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -401,6 +417,7 @@
       "municipality_code": "47308",
       "municipality_name": "本部町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "47308　本部町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -415,6 +432,7 @@
       "municipality_code": "47311",
       "municipality_name": "恩納村",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "47311　恩納村",
       "heading_status": null,
       "heading_links": [
@@ -443,6 +461,7 @@
       "municipality_code": "47313",
       "municipality_name": "宜野座村",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "47313　宜野座村",
       "heading_status": null,
       "heading_links": [
@@ -471,6 +490,7 @@
       "municipality_code": "47314",
       "municipality_name": "金武町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "47314　金武町",
       "heading_status": null,
       "heading_links": [
@@ -499,6 +519,7 @@
       "municipality_code": "47315",
       "municipality_name": "伊江村",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "47315　伊江村",
       "heading_status": null,
       "heading_links": [
@@ -527,6 +548,7 @@
       "municipality_code": "47324",
       "municipality_name": "読谷村",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "47324　読谷村（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -541,6 +563,7 @@
       "municipality_code": "47325",
       "municipality_name": "嘉手納町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "47325　嘉手納町",
       "heading_status": null,
       "heading_links": [
@@ -569,6 +592,7 @@
       "municipality_code": "47326",
       "municipality_name": "北谷町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "47326　北谷町",
       "heading_status": null,
       "heading_links": [
@@ -597,6 +621,7 @@
       "municipality_code": "47327",
       "municipality_name": "北中城村",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "47327　北中城村",
       "heading_status": null,
       "heading_links": [
@@ -625,6 +650,7 @@
       "municipality_code": "47328",
       "municipality_name": "中城村",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "47328　中城村",
       "heading_status": null,
       "heading_links": [
@@ -653,6 +679,7 @@
       "municipality_code": "47329",
       "municipality_name": "西原町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "47329　西原町",
       "heading_status": null,
       "heading_links": [
@@ -681,6 +708,7 @@
       "municipality_code": "47348",
       "municipality_name": "与那原町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "47348　与那原町",
       "heading_status": null,
       "heading_links": [
@@ -709,6 +737,7 @@
       "municipality_code": "47350",
       "municipality_name": "南風原町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "47350　南風原町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -723,6 +752,7 @@
       "municipality_code": "47353",
       "municipality_name": "渡嘉敷村",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "47353　渡嘉敷村（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -737,6 +767,7 @@
       "municipality_code": "47354",
       "municipality_name": "座間味村",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "47354　座間味村（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -751,6 +782,7 @@
       "municipality_code": "47355",
       "municipality_name": "粟国村",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "47355　粟国村（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -765,6 +797,7 @@
       "municipality_code": "47356",
       "municipality_name": "渡名喜村",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "47356　渡名喜村（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -779,6 +812,7 @@
       "municipality_code": "47357",
       "municipality_name": "南大東村",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "47357　南大東村（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -793,6 +827,7 @@
       "municipality_code": "47358",
       "municipality_name": "北大東村",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "47358　北大東村（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -807,6 +842,7 @@
       "municipality_code": "47359",
       "municipality_name": "伊平屋村",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "47359　伊平屋村（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -821,6 +857,7 @@
       "municipality_code": "47360",
       "municipality_name": "伊是名村",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "47360　伊是名村（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -835,6 +872,7 @@
       "municipality_code": "47361",
       "municipality_name": "久米島町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "47361　久米島町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -849,6 +887,7 @@
       "municipality_code": "47362",
       "municipality_name": "八重瀬町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "47362　八重瀬町",
       "heading_status": null,
       "heading_links": [
@@ -877,6 +916,7 @@
       "municipality_code": "47375",
       "municipality_name": "多良間村",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "47375　多良間村（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -891,6 +931,7 @@
       "municipality_code": "47381",
       "municipality_name": "竹富町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "47381　竹富町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -905,6 +946,7 @@
       "municipality_code": "47382",
       "municipality_name": "与那国町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "47382　与那国町",
       "heading_status": null,
       "heading_links": [

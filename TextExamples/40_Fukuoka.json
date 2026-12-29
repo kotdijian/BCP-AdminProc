@@ -1,10 +1,11 @@
 {
-  "schema_version": "1.0",
+  "schema_version": "1.1",
   "prefecture_code": "40",
   "prefecture_name": "福岡県",
   "region_block": "九州",
   "source_title": "埋蔵文化財包蔵地照会記載例一覧",
   "export_date": "2026-12-29",
+  "prefecture_retrieved_date": null,
   "prefecture_materials": [
     {
       "kind": "prefecture_summary",
@@ -23,6 +24,7 @@
       "municipality_code": "40100",
       "municipality_name": "北九州市",
       "municipality_type": "政令指定市",
+      "retrieved_date": "2026-12-28",
       "heading_text": "40100　北九州市",
       "heading_status": null,
       "heading_links": [
@@ -51,6 +53,7 @@
       "municipality_code": "40130",
       "municipality_name": "福岡市",
       "municipality_type": "政令指定市",
+      "retrieved_date": "2026-12-28",
       "heading_text": "40130　福岡市",
       "heading_status": null,
       "heading_links": [
@@ -79,6 +82,7 @@
       "municipality_code": "40202",
       "municipality_name": "大牟田市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "40202　大牟田市",
       "heading_status": null,
       "heading_links": [
@@ -107,6 +111,7 @@
       "municipality_code": "40203",
       "municipality_name": "久留米市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "40203　久留米市",
       "heading_status": null,
       "heading_links": [
@@ -135,6 +140,7 @@
       "municipality_code": "40204",
       "municipality_name": "直方市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "40204　直方市",
       "heading_status": null,
       "heading_links": [
@@ -163,6 +169,7 @@
       "municipality_code": "40205",
       "municipality_name": "飯塚市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "40205　飯塚市",
       "heading_status": null,
       "heading_links": [
@@ -191,6 +198,7 @@
       "municipality_code": "40206",
       "municipality_name": "田川市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "40206　田川市",
       "heading_status": null,
       "heading_links": [
@@ -219,6 +227,7 @@
       "municipality_code": "40207",
       "municipality_name": "柳川市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "40207　柳川市",
       "heading_status": null,
       "heading_links": [
@@ -247,6 +256,7 @@
       "municipality_code": "40210",
       "municipality_name": "八女市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "40210　八女市",
       "heading_status": null,
       "heading_links": [
@@ -275,6 +285,7 @@
       "municipality_code": "40211",
       "municipality_name": "筑後市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "40211　筑後市",
       "heading_status": null,
       "heading_links": [
@@ -303,6 +314,7 @@
       "municipality_code": "40212",
       "municipality_name": "大川市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "40212　大川市",
       "heading_status": null,
       "heading_links": [
@@ -331,6 +343,7 @@
       "municipality_code": "40213",
       "municipality_name": "行橋市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "40213　行橋市",
       "heading_status": null,
       "heading_links": [
@@ -359,6 +372,7 @@
       "municipality_code": "40214",
       "municipality_name": "豊前市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "40214　豊前市（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -373,6 +387,7 @@
       "municipality_code": "40215",
       "municipality_name": "中間市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "40215　中間市",
       "heading_status": null,
       "heading_links": [
@@ -401,6 +416,7 @@
       "municipality_code": "40216",
       "municipality_name": "小郡市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "40216　小郡市",
       "heading_status": null,
       "heading_links": [
@@ -429,6 +445,7 @@
       "municipality_code": "40217",
       "municipality_name": "筑紫野市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "40217　筑紫野市",
       "heading_status": null,
       "heading_links": [
@@ -457,6 +474,7 @@
       "municipality_code": "40218",
       "municipality_name": "春日市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "40218　春日市",
       "heading_status": null,
       "heading_links": [
@@ -485,6 +503,7 @@
       "municipality_code": "40219",
       "municipality_name": "大野城市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "40219　大野城市",
       "heading_status": null,
       "heading_links": [
@@ -513,6 +532,7 @@
       "municipality_code": "40220",
       "municipality_name": "宗像市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "40220　宗像市",
       "heading_status": null,
       "heading_links": [
@@ -541,6 +561,7 @@
       "municipality_code": "40221",
       "municipality_name": "太宰府市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "40221　太宰府市",
       "heading_status": null,
       "heading_links": [
@@ -569,6 +590,7 @@
       "municipality_code": "40223",
       "municipality_name": "古賀市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "40223　古賀市（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -583,6 +605,7 @@
       "municipality_code": "40224",
       "municipality_name": "福津市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "40224　福津市",
       "heading_status": null,
       "heading_links": [
@@ -611,6 +634,7 @@
       "municipality_code": "40225",
       "municipality_name": "うきは市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "40225　うきは市",
       "heading_status": null,
       "heading_links": [
@@ -639,6 +663,7 @@
       "municipality_code": "40226",
       "municipality_name": "宮若市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "40226　宮若市",
       "heading_status": null,
       "heading_links": [
@@ -667,6 +692,7 @@
       "municipality_code": "40227",
       "municipality_name": "嘉麻市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "40227　嘉麻市",
       "heading_status": null,
       "heading_links": [
@@ -695,6 +721,7 @@
       "municipality_code": "40228",
       "municipality_name": "朝倉市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "40228　朝倉市",
       "heading_status": null,
       "heading_links": [
@@ -723,6 +750,7 @@
       "municipality_code": "40229",
       "municipality_name": "みやま市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "40229　みやま市（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -737,6 +765,7 @@
       "municipality_code": "40230",
       "municipality_name": "糸島市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "40230　糸島市",
       "heading_status": null,
       "heading_links": [
@@ -765,6 +794,7 @@
       "municipality_code": "40231",
       "municipality_name": "那珂川市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "40231　那珂川市",
       "heading_status": null,
       "heading_links": [
@@ -793,6 +823,7 @@
       "municipality_code": "40341",
       "municipality_name": "宇美町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "40341　宇美町",
       "heading_status": null,
       "heading_links": [
@@ -821,6 +852,7 @@
       "municipality_code": "40342",
       "municipality_name": "篠栗町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "40342　篠栗町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -835,6 +867,7 @@
       "municipality_code": "40343",
       "municipality_name": "志免町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "40343　志免町",
       "heading_status": null,
       "heading_links": [
@@ -863,6 +896,7 @@
       "municipality_code": "40344",
       "municipality_name": "須恵町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "40344　須恵町",
       "heading_status": null,
       "heading_links": [
@@ -891,6 +925,7 @@
       "municipality_code": "40345",
       "municipality_name": "新宮町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "40345　新宮町",
       "heading_status": null,
       "heading_links": [
@@ -919,6 +954,7 @@
       "municipality_code": "40348",
       "municipality_name": "久山町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "40348　久山町",
       "heading_status": null,
       "heading_links": [
@@ -947,6 +983,7 @@
       "municipality_code": "40349",
       "municipality_name": "粕屋町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "40349　粕屋町",
       "heading_status": null,
       "heading_links": [
@@ -975,6 +1012,7 @@
       "municipality_code": "40381",
       "municipality_name": "芦屋町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "40381　芦屋町",
       "heading_status": null,
       "heading_links": [
@@ -1003,6 +1041,7 @@
       "municipality_code": "40382",
       "municipality_name": "水巻町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "40382　水巻町",
       "heading_status": null,
       "heading_links": [
@@ -1031,6 +1070,7 @@
       "municipality_code": "40383",
       "municipality_name": "岡垣町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "40383　岡垣町",
       "heading_status": null,
       "heading_links": [
@@ -1059,6 +1099,7 @@
       "municipality_code": "40384",
       "municipality_name": "遠賀町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "40384　遠賀町",
       "heading_status": null,
       "heading_links": [
@@ -1087,6 +1128,7 @@
       "municipality_code": "40401",
       "municipality_name": "小竹町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "40401　小竹町",
       "heading_status": null,
       "heading_links": [
@@ -1115,6 +1157,7 @@
       "municipality_code": "40402",
       "municipality_name": "鞍手町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "40402　鞍手町",
       "heading_status": null,
       "heading_links": [
@@ -1143,6 +1186,7 @@
       "municipality_code": "40421",
       "municipality_name": "桂川町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "40421　桂川町",
       "heading_status": null,
       "heading_links": [
@@ -1171,6 +1215,7 @@
       "municipality_code": "40447",
       "municipality_name": "筑前町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "40447　筑前町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -1185,6 +1230,7 @@
       "municipality_code": "40448",
       "municipality_name": "東峰村",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "40448　東峰村",
       "heading_status": null,
       "heading_links": [
@@ -1213,6 +1259,7 @@
       "municipality_code": "40503",
       "municipality_name": "大刀洗町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "40503　大刀洗町",
       "heading_status": null,
       "heading_links": [
@@ -1241,6 +1288,7 @@
       "municipality_code": "40522",
       "municipality_name": "大木町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "40522　大木町",
       "heading_status": null,
       "heading_links": [
@@ -1269,6 +1317,7 @@
       "municipality_code": "40544",
       "municipality_name": "広川町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "40544　広川町",
       "heading_status": null,
       "heading_links": [
@@ -1297,6 +1346,7 @@
       "municipality_code": "40601",
       "municipality_name": "香春町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "40601　香春町",
       "heading_status": null,
       "heading_links": [
@@ -1325,6 +1375,7 @@
       "municipality_code": "40602",
       "municipality_name": "添田町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "40602　添田町",
       "heading_status": null,
       "heading_links": [
@@ -1353,6 +1404,7 @@
       "municipality_code": "40604",
       "municipality_name": "糸田町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "40604　糸田町",
       "heading_status": null,
       "heading_links": [
@@ -1381,6 +1433,7 @@
       "municipality_code": "40605",
       "municipality_name": "川崎町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "40605　川崎町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -1395,6 +1448,7 @@
       "municipality_code": "40608",
       "municipality_name": "大任町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "40608　大任町",
       "heading_status": null,
       "heading_links": [
@@ -1423,6 +1477,7 @@
       "municipality_code": "40609",
       "municipality_name": "赤村",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "40609　赤村（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -1437,6 +1492,7 @@
       "municipality_code": "40610",
       "municipality_name": "福智町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "40610　福智町",
       "heading_status": null,
       "heading_links": [
@@ -1465,6 +1521,7 @@
       "municipality_code": "40621",
       "municipality_name": "苅田町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "40621　苅田町",
       "heading_status": null,
       "heading_links": [
@@ -1493,6 +1550,7 @@
       "municipality_code": "40625",
       "municipality_name": "みやこ町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "40625　みやこ町",
       "heading_status": null,
       "heading_links": [
@@ -1521,6 +1579,7 @@
       "municipality_code": "40642",
       "municipality_name": "吉富町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "40642　吉富町",
       "heading_status": null,
       "heading_links": [
@@ -1549,6 +1608,7 @@
       "municipality_code": "40646",
       "municipality_name": "上毛町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "40646　上毛町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -1563,6 +1623,7 @@
       "municipality_code": "40647",
       "municipality_name": "築上町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "40647　築上町",
       "heading_status": null,
       "heading_links": [

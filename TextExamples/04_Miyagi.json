@@ -1,10 +1,11 @@
 {
-  "schema_version": "1.0",
+  "schema_version": "1.1",
   "prefecture_code": "04",
   "prefecture_name": "宮城県",
   "region_block": "東北",
   "source_title": "埋蔵文化財包蔵地照会記載例一覧",
   "export_date": "2026-12-29",
+  "prefecture_retrieved_date": null,
   "prefecture_materials": [
     {
       "kind": "prefecture_summary",
@@ -23,6 +24,7 @@
       "municipality_code": "04100",
       "municipality_name": "仙台市",
       "municipality_type": "政令指定市",
+      "retrieved_date": "2026-12-28",
       "heading_text": "04100　仙台市",
       "heading_status": null,
       "heading_links": [
@@ -51,6 +53,7 @@
       "municipality_code": "04202",
       "municipality_name": "石巻市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "04202　石巻市",
       "heading_status": null,
       "heading_links": [
@@ -79,6 +82,7 @@
       "municipality_code": "04203",
       "municipality_name": "塩竈市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "04203　塩竈市",
       "heading_status": null,
       "heading_links": [
@@ -107,6 +111,7 @@
       "municipality_code": "04205",
       "municipality_name": "気仙沼市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "04205　気仙沼市",
       "heading_status": null,
       "heading_links": [
@@ -135,6 +140,7 @@
       "municipality_code": "04206",
       "municipality_name": "白石市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "04206　白石市",
       "heading_status": null,
       "heading_links": [
@@ -163,6 +169,7 @@
       "municipality_code": "04207",
       "municipality_name": "名取市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "04207　名取市",
       "heading_status": null,
       "heading_links": [
@@ -191,6 +198,7 @@
       "municipality_code": "04208",
       "municipality_name": "角田市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "04208　角田市",
       "heading_status": null,
       "heading_links": [
@@ -219,6 +227,7 @@
       "municipality_code": "04209",
       "municipality_name": "多賀城市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "04209　多賀城市",
       "heading_status": null,
       "heading_links": [
@@ -247,6 +256,7 @@
       "municipality_code": "04211",
       "municipality_name": "岩沼市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "04211　岩沼市",
       "heading_status": null,
       "heading_links": [
@@ -275,6 +285,7 @@
       "municipality_code": "04212",
       "municipality_name": "登米市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "04212　登米市",
       "heading_status": null,
       "heading_links": [
@@ -303,6 +314,7 @@
       "municipality_code": "04213",
       "municipality_name": "栗原市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "04213　栗原市",
       "heading_status": null,
       "heading_links": [
@@ -331,6 +343,7 @@
       "municipality_code": "04214",
       "municipality_name": "東松島市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "04214　東松島市",
       "heading_status": null,
       "heading_links": [
@@ -359,6 +372,7 @@
       "municipality_code": "04215",
       "municipality_name": "大崎市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "04215　大崎市",
       "heading_status": null,
       "heading_links": [
@@ -387,6 +401,7 @@
       "municipality_code": "04216",
       "municipality_name": "富谷市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "04216　富谷市",
       "heading_status": null,
       "heading_links": [
@@ -415,6 +430,7 @@
       "municipality_code": "04301",
       "municipality_name": "蔵王町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "04301　蔵王町",
       "heading_status": null,
       "heading_links": [
@@ -443,6 +459,7 @@
       "municipality_code": "04302",
       "municipality_name": "七ヶ宿町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "04302　七ヶ宿町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -457,6 +474,7 @@
       "municipality_code": "04321",
       "municipality_name": "大河原町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "04321　大河原町",
       "heading_status": null,
       "heading_links": [
@@ -485,6 +503,7 @@
       "municipality_code": "04322",
       "municipality_name": "村田町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "04322　村田町",
       "heading_status": null,
       "heading_links": [
@@ -513,6 +532,7 @@
       "municipality_code": "04323",
       "municipality_name": "柴田町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "04323　柴田町",
       "heading_status": null,
       "heading_links": [
@@ -541,6 +561,7 @@
       "municipality_code": "04324",
       "municipality_name": "川崎町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "04324　川崎町",
       "heading_status": null,
       "heading_links": [
@@ -569,6 +590,7 @@
       "municipality_code": "04341",
       "municipality_name": "丸森町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "04341　丸森町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -583,6 +605,7 @@
       "municipality_code": "04361",
       "municipality_name": "亘理町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "04361　亘理町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -597,6 +620,7 @@
       "municipality_code": "04362",
       "municipality_name": "山元町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "04362　山元町",
       "heading_status": null,
       "heading_links": [
@@ -625,6 +649,7 @@
       "municipality_code": "04401",
       "municipality_name": "松島町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "04401　松島町",
       "heading_status": null,
       "heading_links": [
@@ -653,6 +678,7 @@
       "municipality_code": "04404",
       "municipality_name": "七ヶ浜町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "04404　七ヶ浜町",
       "heading_status": null,
       "heading_links": [
@@ -681,6 +707,7 @@
       "municipality_code": "04406",
       "municipality_name": "利府町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "04406　利府町",
       "heading_status": null,
       "heading_links": [
@@ -709,6 +736,7 @@
       "municipality_code": "04421",
       "municipality_name": "大和町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "04421　大和町",
       "heading_status": null,
       "heading_links": [
@@ -737,6 +765,7 @@
       "municipality_code": "04422",
       "municipality_name": "大郷町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "04422　大郷町",
       "heading_status": null,
       "heading_links": [
@@ -765,6 +794,7 @@
       "municipality_code": "04424",
       "municipality_name": "大衡村",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "04424　大衡村",
       "heading_status": null,
       "heading_links": [
@@ -793,6 +823,7 @@
       "municipality_code": "04444",
       "municipality_name": "色麻町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "04444　色麻町",
       "heading_status": null,
       "heading_links": [
@@ -821,6 +852,7 @@
       "municipality_code": "04445",
       "municipality_name": "加美町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "04445　加美町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -835,6 +867,7 @@
       "municipality_code": "04501",
       "municipality_name": "涌谷町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "04501　涌谷町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -849,6 +882,7 @@
       "municipality_code": "04505",
       "municipality_name": "美里町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "04505　美里町",
       "heading_status": null,
       "heading_links": [
@@ -877,6 +911,7 @@
       "municipality_code": "04581",
       "municipality_name": "女川町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "04581　女川町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -891,6 +926,7 @@
       "municipality_code": "04606",
       "municipality_name": "南三陸町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "04606　南三陸町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],

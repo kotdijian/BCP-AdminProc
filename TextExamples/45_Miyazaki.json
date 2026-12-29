@@ -1,10 +1,11 @@
 {
-  "schema_version": "1.0",
+  "schema_version": "1.1",
   "prefecture_code": "45",
   "prefecture_name": "宮崎県",
   "region_block": "九州",
   "source_title": "埋蔵文化財包蔵地照会記載例一覧",
   "export_date": "2026-12-29",
+  "prefecture_retrieved_date": null,
   "prefecture_materials": [
     {
       "kind": "prefecture_summary",
@@ -23,6 +24,7 @@
       "municipality_code": "45201",
       "municipality_name": "宮崎市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "45201　宮崎市",
       "heading_status": null,
       "heading_links": [
@@ -51,6 +53,7 @@
       "municipality_code": "45202",
       "municipality_name": "都城市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "45202　都城市",
       "heading_status": null,
       "heading_links": [
@@ -79,6 +82,7 @@
       "municipality_code": "45203",
       "municipality_name": "延岡市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "45203　延岡市（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -93,6 +97,7 @@
       "municipality_code": "45204",
       "municipality_name": "日南市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "45204　日南市",
       "heading_status": null,
       "heading_links": [
@@ -121,6 +126,7 @@
       "municipality_code": "45205",
       "municipality_name": "小林市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "45205　小林市",
       "heading_status": null,
       "heading_links": [
@@ -149,6 +155,7 @@
       "municipality_code": "45206",
       "municipality_name": "日向市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "45206　日向市",
       "heading_status": null,
       "heading_links": [
@@ -177,6 +184,7 @@
       "municipality_code": "45207",
       "municipality_name": "串間市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "45207　串間市",
       "heading_status": null,
       "heading_links": [
@@ -205,6 +213,7 @@
       "municipality_code": "45208",
       "municipality_name": "西都市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "45208　西都市",
       "heading_status": null,
       "heading_links": [
@@ -233,6 +242,7 @@
       "municipality_code": "45209",
       "municipality_name": "えびの市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "45209　えびの市",
       "heading_status": null,
       "heading_links": [
@@ -261,6 +271,7 @@
       "municipality_code": "45341",
       "municipality_name": "三股町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "45341　三股町",
       "heading_status": null,
       "heading_links": [
@@ -289,6 +300,7 @@
       "municipality_code": "45361",
       "municipality_name": "高原町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "45361　高原町",
       "heading_status": null,
       "heading_links": [
@@ -317,6 +329,7 @@
       "municipality_code": "45382",
       "municipality_name": "国富町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "45382　国富町",
       "heading_status": null,
       "heading_links": [
@@ -345,6 +358,7 @@
       "municipality_code": "45383",
       "municipality_name": "綾町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "45383　綾町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -359,6 +373,7 @@
       "municipality_code": "45401",
       "municipality_name": "高鍋町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "45401　高鍋町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -373,6 +388,7 @@
       "municipality_code": "45402",
       "municipality_name": "新富町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "45402　新富町",
       "heading_status": null,
       "heading_links": [
@@ -401,6 +417,7 @@
       "municipality_code": "45403",
       "municipality_name": "西米良村",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "45403　西米良村（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -415,6 +432,7 @@
       "municipality_code": "45404",
       "municipality_name": "木城町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "45404　木城町",
       "heading_status": null,
       "heading_links": [
@@ -443,6 +461,7 @@
       "municipality_code": "45405",
       "municipality_name": "川南町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "45405　川南町",
       "heading_status": null,
       "heading_links": [
@@ -471,6 +490,7 @@
       "municipality_code": "45406",
       "municipality_name": "都農町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "45406　都農町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -485,6 +505,7 @@
       "municipality_code": "45421",
       "municipality_name": "門川町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "45421　門川町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -499,6 +520,7 @@
       "municipality_code": "45429",
       "municipality_name": "諸塚村",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "45429　諸塚村（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -513,6 +535,7 @@
       "municipality_code": "45430",
       "municipality_name": "椎葉村",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "45430　椎葉村（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -527,6 +550,7 @@
       "municipality_code": "45431",
       "municipality_name": "美郷町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "45431　美郷町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -541,6 +565,7 @@
       "municipality_code": "45441",
       "municipality_name": "高千穂町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "45441　高千穂町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -555,6 +580,7 @@
       "municipality_code": "45442",
       "municipality_name": "日之影町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "45442　日之影町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -569,6 +595,7 @@
       "municipality_code": "45443",
       "municipality_name": "五ヶ瀬町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "45443　五ヶ瀬町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],

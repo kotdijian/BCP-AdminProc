@@ -1,10 +1,11 @@
 {
-  "schema_version": "1.0",
+  "schema_version": "1.1",
   "prefecture_code": "26",
   "prefecture_name": "京都府",
   "region_block": "近畿",
   "source_title": "埋蔵文化財包蔵地照会記載例一覧",
   "export_date": "2026-12-29",
+  "prefecture_retrieved_date": null,
   "prefecture_materials": [
     {
       "kind": "prefecture_summary",
@@ -23,6 +24,7 @@
       "municipality_code": "26100",
       "municipality_name": "京都市",
       "municipality_type": "政令指定市",
+      "retrieved_date": "2026-12-28",
       "heading_text": "26100　京都市",
       "heading_status": null,
       "heading_links": [
@@ -51,6 +53,7 @@
       "municipality_code": "26201",
       "municipality_name": "福知山市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "26201　福知山市",
       "heading_status": null,
       "heading_links": [
@@ -79,6 +82,7 @@
       "municipality_code": "26202",
       "municipality_name": "舞鶴市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "26202　舞鶴市",
       "heading_status": null,
       "heading_links": [
@@ -107,6 +111,7 @@
       "municipality_code": "26203",
       "municipality_name": "綾部市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "26203　綾部市",
       "heading_status": null,
       "heading_links": [
@@ -135,6 +140,7 @@
       "municipality_code": "26204",
       "municipality_name": "宇治市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "26204　宇治市",
       "heading_status": null,
       "heading_links": [
@@ -163,6 +169,7 @@
       "municipality_code": "26205",
       "municipality_name": "宮津市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "26205　宮津市",
       "heading_status": null,
       "heading_links": [
@@ -191,6 +198,7 @@
       "municipality_code": "26206",
       "municipality_name": "亀岡市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "26206　亀岡市",
       "heading_status": null,
       "heading_links": [
@@ -219,6 +227,7 @@
       "municipality_code": "26207",
       "municipality_name": "城陽市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "26207　城陽市",
       "heading_status": null,
       "heading_links": [
@@ -247,6 +256,7 @@
       "municipality_code": "26208",
       "municipality_name": "向日市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "26208　向日市",
       "heading_status": null,
       "heading_links": [
@@ -275,6 +285,7 @@
       "municipality_code": "26209",
       "municipality_name": "長岡京市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "26209　長岡京市",
       "heading_status": null,
       "heading_links": [
@@ -303,6 +314,7 @@
       "municipality_code": "26210",
       "municipality_name": "八幡市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "26210　八幡市",
       "heading_status": null,
       "heading_links": [
@@ -331,6 +343,7 @@
       "municipality_code": "26211",
       "municipality_name": "京田辺市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "26211　京田辺市",
       "heading_status": null,
       "heading_links": [
@@ -359,6 +372,7 @@
       "municipality_code": "26212",
       "municipality_name": "京丹後市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "26212　京丹後市",
       "heading_status": null,
       "heading_links": [
@@ -387,6 +401,7 @@
       "municipality_code": "26213",
       "municipality_name": "南丹市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "26213　南丹市",
       "heading_status": null,
       "heading_links": [
@@ -415,6 +430,7 @@
       "municipality_code": "26214",
       "municipality_name": "木津川市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "26214　木津川市",
       "heading_status": null,
       "heading_links": [
@@ -443,6 +459,7 @@
       "municipality_code": "26303",
       "municipality_name": "大山崎町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "26303　大山崎町",
       "heading_status": null,
       "heading_links": [
@@ -471,6 +488,7 @@
       "municipality_code": "26322",
       "municipality_name": "久御山町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "26322　久御山町",
       "heading_status": null,
       "heading_links": [
@@ -499,6 +517,7 @@
       "municipality_code": "26343",
       "municipality_name": "井手町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "26343　井手町",
       "heading_status": null,
       "heading_links": [
@@ -527,6 +546,7 @@
       "municipality_code": "26344",
       "municipality_name": "宇治田原町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "26344　宇治田原町",
       "heading_status": null,
       "heading_links": [
@@ -555,6 +575,7 @@
       "municipality_code": "26364",
       "municipality_name": "笠置町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "26364　笠置町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -569,6 +590,7 @@
       "municipality_code": "26365",
       "municipality_name": "和束町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "26365　和束町",
       "heading_status": null,
       "heading_links": [
@@ -597,6 +619,7 @@
       "municipality_code": "26366",
       "municipality_name": "精華町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "26366　精華町",
       "heading_status": null,
       "heading_links": [
@@ -625,6 +648,7 @@
       "municipality_code": "26367",
       "municipality_name": "南山城村",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "26367　南山城村",
       "heading_status": null,
       "heading_links": [
@@ -653,6 +677,7 @@
       "municipality_code": "26407",
       "municipality_name": "京丹波町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "26407　京丹波町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -667,6 +692,7 @@
       "municipality_code": "26463",
       "municipality_name": "伊根町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "26463　伊根町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -681,6 +707,7 @@
       "municipality_code": "26465",
       "municipality_name": "与謝野町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "26465　与謝野町",
       "heading_status": null,
       "heading_links": [

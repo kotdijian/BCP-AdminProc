@@ -1,10 +1,11 @@
 {
-  "schema_version": "1.0",
+  "schema_version": "1.1",
   "prefecture_code": "43",
   "prefecture_name": "熊本県",
   "region_block": "九州",
   "source_title": "埋蔵文化財包蔵地照会記載例一覧",
   "export_date": "2026-12-29",
+  "prefecture_retrieved_date": null,
   "prefecture_materials": [
     {
       "kind": "prefecture_summary",
@@ -23,6 +24,7 @@
       "municipality_code": "43100",
       "municipality_name": "熊本市",
       "municipality_type": "政令指定市",
+      "retrieved_date": "2026-12-28",
       "heading_text": "43100　熊本市",
       "heading_status": null,
       "heading_links": [
@@ -51,6 +53,7 @@
       "municipality_code": "43202",
       "municipality_name": "八代市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "43202　八代市",
       "heading_status": null,
       "heading_links": [
@@ -79,6 +82,7 @@
       "municipality_code": "43203",
       "municipality_name": "人吉市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "43203　人吉市",
       "heading_status": null,
       "heading_links": [
@@ -107,6 +111,7 @@
       "municipality_code": "43204",
       "municipality_name": "荒尾市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "43204　荒尾市",
       "heading_status": null,
       "heading_links": [
@@ -135,6 +140,7 @@
       "municipality_code": "43205",
       "municipality_name": "水俣市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "43205　水俣市",
       "heading_status": null,
       "heading_links": [
@@ -163,6 +169,7 @@
       "municipality_code": "43206",
       "municipality_name": "玉名市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "43206　玉名市",
       "heading_status": null,
       "heading_links": [
@@ -191,6 +198,7 @@
       "municipality_code": "43208",
       "municipality_name": "山鹿市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "43208　山鹿市",
       "heading_status": null,
       "heading_links": [
@@ -219,6 +227,7 @@
       "municipality_code": "43210",
       "municipality_name": "菊池市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "43210　菊池市（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -233,6 +242,7 @@
       "municipality_code": "43211",
       "municipality_name": "宇土市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "43211　宇土市（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -247,6 +257,7 @@
       "municipality_code": "43212",
       "municipality_name": "上天草市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "43212　上天草市",
       "heading_status": null,
       "heading_links": [
@@ -275,6 +286,7 @@
       "municipality_code": "43213",
       "municipality_name": "宇城市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "43213　宇城市",
       "heading_status": null,
       "heading_links": [
@@ -303,6 +315,7 @@
       "municipality_code": "43214",
       "municipality_name": "阿蘇市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "43214　阿蘇市",
       "heading_status": null,
       "heading_links": [
@@ -331,6 +344,7 @@
       "municipality_code": "43215",
       "municipality_name": "天草市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "43215　天草市",
       "heading_status": null,
       "heading_links": [
@@ -359,6 +373,7 @@
       "municipality_code": "43216",
       "municipality_name": "合志市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "43216　合志市",
       "heading_status": null,
       "heading_links": [
@@ -387,6 +402,7 @@
       "municipality_code": "43348",
       "municipality_name": "美里町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "43348　美里町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -401,6 +417,7 @@
       "municipality_code": "43364",
       "municipality_name": "玉東町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "43364　玉東町",
       "heading_status": null,
       "heading_links": [
@@ -429,6 +446,7 @@
       "municipality_code": "43367",
       "municipality_name": "南関町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "43367　南関町",
       "heading_status": null,
       "heading_links": [
@@ -457,6 +475,7 @@
       "municipality_code": "43368",
       "municipality_name": "長洲町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "43368　長洲町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -471,6 +490,7 @@
       "municipality_code": "43369",
       "municipality_name": "和水町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "43369　和水町",
       "heading_status": null,
       "heading_links": [
@@ -499,6 +519,7 @@
       "municipality_code": "43403",
       "municipality_name": "大津町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "43403　大津町",
       "heading_status": null,
       "heading_links": [
@@ -527,6 +548,7 @@
       "municipality_code": "43404",
       "municipality_name": "菊陽町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "43404　菊陽町",
       "heading_status": null,
       "heading_links": [
@@ -555,6 +577,7 @@
       "municipality_code": "43423",
       "municipality_name": "南小国町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "43423　南小国町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -569,6 +592,7 @@
       "municipality_code": "43424",
       "municipality_name": "小国町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "43424　小国町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -583,6 +607,7 @@
       "municipality_code": "43425",
       "municipality_name": "産山村",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "43425　産山村（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -597,6 +622,7 @@
       "municipality_code": "43428",
       "municipality_name": "高森町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "43428　高森町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -611,6 +637,7 @@
       "municipality_code": "43432",
       "municipality_name": "西原村",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "43432　西原村",
       "heading_status": null,
       "heading_links": [
@@ -639,6 +666,7 @@
       "municipality_code": "43433",
       "municipality_name": "南阿蘇村",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "43433　南阿蘇村（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -653,6 +681,7 @@
       "municipality_code": "43441",
       "municipality_name": "御船町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "43441　御船町",
       "heading_status": null,
       "heading_links": [
@@ -681,6 +710,7 @@
       "municipality_code": "43442",
       "municipality_name": "嘉島町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "43442　嘉島町",
       "heading_status": null,
       "heading_links": [
@@ -709,6 +739,7 @@
       "municipality_code": "43443",
       "municipality_name": "益城町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "43443　益城町",
       "heading_status": null,
       "heading_links": [
@@ -737,6 +768,7 @@
       "municipality_code": "43444",
       "municipality_name": "甲佐町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "43444　甲佐町",
       "heading_status": null,
       "heading_links": [
@@ -765,6 +797,7 @@
       "municipality_code": "43447",
       "municipality_name": "山都町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "43447　山都町",
       "heading_status": null,
       "heading_links": [
@@ -793,6 +826,7 @@
       "municipality_code": "43468",
       "municipality_name": "氷川町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "43468　氷川町",
       "heading_status": null,
       "heading_links": [
@@ -821,6 +855,7 @@
       "municipality_code": "43482",
       "municipality_name": "芦北町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "43482　芦北町",
       "heading_status": null,
       "heading_links": [
@@ -849,6 +884,7 @@
       "municipality_code": "43484",
       "municipality_name": "津奈木町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "43484　津奈木町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -863,6 +899,7 @@
       "municipality_code": "43501",
       "municipality_name": "錦町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "43501　錦町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -877,6 +914,7 @@
       "municipality_code": "43505",
       "municipality_name": "多良木町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "43505　多良木町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -891,6 +929,7 @@
       "municipality_code": "43506",
       "municipality_name": "湯前町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "43506　湯前町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -905,6 +944,7 @@
       "municipality_code": "43507",
       "municipality_name": "水上村",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "43507　水上村（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -919,6 +959,7 @@
       "municipality_code": "43510",
       "municipality_name": "相良村",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "43510　相良村（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -933,6 +974,7 @@
       "municipality_code": "43511",
       "municipality_name": "五木村",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "43511　五木村（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -947,6 +989,7 @@
       "municipality_code": "43512",
       "municipality_name": "山江村",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "43512　山江村（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -961,6 +1004,7 @@
       "municipality_code": "43513",
       "municipality_name": "球磨村",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "43513　球磨村（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -975,6 +1019,7 @@
       "municipality_code": "43514",
       "municipality_name": "あさぎり町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "43514　あさぎり町",
       "heading_status": null,
       "heading_links": [
@@ -1003,6 +1048,7 @@
       "municipality_code": "43531",
       "municipality_name": "苓北町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "43531　苓北町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],

@@ -1,10 +1,11 @@
 {
-  "schema_version": "1.0",
+  "schema_version": "1.1",
   "prefecture_code": "25",
   "prefecture_name": "滋賀県",
   "region_block": "近畿",
   "source_title": "埋蔵文化財包蔵地照会記載例一覧",
   "export_date": "2026-12-29",
+  "prefecture_retrieved_date": null,
   "prefecture_materials": [
     {
       "kind": "prefecture_summary",
@@ -23,6 +24,7 @@
       "municipality_code": "25201",
       "municipality_name": "大津市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "25201　大津市",
       "heading_status": null,
       "heading_links": [
@@ -51,6 +53,7 @@
       "municipality_code": "25202",
       "municipality_name": "彦根市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "25202　彦根市",
       "heading_status": null,
       "heading_links": [
@@ -79,6 +82,7 @@
       "municipality_code": "25203",
       "municipality_name": "長浜市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "25203　長浜市",
       "heading_status": null,
       "heading_links": [
@@ -107,6 +111,7 @@
       "municipality_code": "25204",
       "municipality_name": "近江八幡市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "25204　近江八幡市",
       "heading_status": null,
       "heading_links": [
@@ -135,6 +140,7 @@
       "municipality_code": "25206",
       "municipality_name": "草津市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "25206　草津市",
       "heading_status": null,
       "heading_links": [
@@ -163,6 +169,7 @@
       "municipality_code": "25207",
       "municipality_name": "守山市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "25207　守山市",
       "heading_status": null,
       "heading_links": [
@@ -191,6 +198,7 @@
       "municipality_code": "25208",
       "municipality_name": "栗東市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "25208　栗東市",
       "heading_status": null,
       "heading_links": [
@@ -219,6 +227,7 @@
       "municipality_code": "25209",
       "municipality_name": "甲賀市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "25209　甲賀市",
       "heading_status": null,
       "heading_links": [
@@ -247,6 +256,7 @@
       "municipality_code": "25210",
       "municipality_name": "野洲市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "25210　野洲市（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -261,6 +271,7 @@
       "municipality_code": "25211",
       "municipality_name": "湖南市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "25211　湖南市",
       "heading_status": null,
       "heading_links": [
@@ -289,6 +300,7 @@
       "municipality_code": "25212",
       "municipality_name": "高島市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "25212　高島市",
       "heading_status": null,
       "heading_links": [
@@ -317,6 +329,7 @@
       "municipality_code": "25213",
       "municipality_name": "東近江市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "25213　東近江市",
       "heading_status": null,
       "heading_links": [
@@ -345,6 +358,7 @@
       "municipality_code": "25214",
       "municipality_name": "米原市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "25214　米原市",
       "heading_status": null,
       "heading_links": [
@@ -373,6 +387,7 @@
       "municipality_code": "25383",
       "municipality_name": "日野町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "25383　日野町",
       "heading_status": null,
       "heading_links": [
@@ -401,6 +416,7 @@
       "municipality_code": "25384",
       "municipality_name": "竜王町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "25384　竜王町",
       "heading_status": null,
       "heading_links": [
@@ -429,6 +445,7 @@
       "municipality_code": "25425",
       "municipality_name": "愛荘町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "25425　愛荘町",
       "heading_status": null,
       "heading_links": [
@@ -457,6 +474,7 @@
       "municipality_code": "25441",
       "municipality_name": "豊郷町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "25441　豊郷町",
       "heading_status": null,
       "heading_links": [
@@ -485,6 +503,7 @@
       "municipality_code": "25442",
       "municipality_name": "甲良町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "25442　甲良町",
       "heading_status": null,
       "heading_links": [
@@ -513,6 +532,7 @@
       "municipality_code": "25443",
       "municipality_name": "多賀町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "25443　多賀町",
       "heading_status": null,
       "heading_links": [

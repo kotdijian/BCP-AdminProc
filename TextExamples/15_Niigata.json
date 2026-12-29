@@ -1,10 +1,11 @@
 {
-  "schema_version": "1.0",
+  "schema_version": "1.1",
   "prefecture_code": "15",
   "prefecture_name": "新潟県",
   "region_block": "北陸",
   "source_title": "埋蔵文化財包蔵地照会記載例一覧",
   "export_date": "2026-12-29",
+  "prefecture_retrieved_date": null,
   "prefecture_materials": [
     {
       "kind": "prefecture_summary",
@@ -23,6 +24,7 @@
       "municipality_code": "15100",
       "municipality_name": "新潟市",
       "municipality_type": "政令指定市",
+      "retrieved_date": "2026-12-28",
       "heading_text": "15100　新潟市",
       "heading_status": null,
       "heading_links": [
@@ -51,6 +53,7 @@
       "municipality_code": "15202",
       "municipality_name": "長岡市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "15202　長岡市",
       "heading_status": null,
       "heading_links": [
@@ -79,6 +82,7 @@
       "municipality_code": "15204",
       "municipality_name": "三条市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "15204　三条市",
       "heading_status": null,
       "heading_links": [
@@ -107,6 +111,7 @@
       "municipality_code": "15205",
       "municipality_name": "柏崎市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "15205　柏崎市",
       "heading_status": null,
       "heading_links": [
@@ -135,6 +140,7 @@
       "municipality_code": "15206",
       "municipality_name": "新発田市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "15206　新発田市",
       "heading_status": null,
       "heading_links": [
@@ -163,6 +169,7 @@
       "municipality_code": "15208",
       "municipality_name": "小千谷市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "15208　小千谷市",
       "heading_status": null,
       "heading_links": [
@@ -191,6 +198,7 @@
       "municipality_code": "15209",
       "municipality_name": "加茂市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "15209　加茂市（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -205,6 +213,7 @@
       "municipality_code": "15210",
       "municipality_name": "十日町市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "15210　十日町市（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -219,6 +228,7 @@
       "municipality_code": "15211",
       "municipality_name": "見附市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "15211　見附市",
       "heading_status": null,
       "heading_links": [
@@ -247,6 +257,7 @@
       "municipality_code": "15212",
       "municipality_name": "村上市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "15212　村上市",
       "heading_status": null,
       "heading_links": [
@@ -275,6 +286,7 @@
       "municipality_code": "15213",
       "municipality_name": "燕市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "15213　燕市（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -289,6 +301,7 @@
       "municipality_code": "15216",
       "municipality_name": "糸魚川市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "15216　糸魚川市",
       "heading_status": null,
       "heading_links": [
@@ -317,6 +330,7 @@
       "municipality_code": "15217",
       "municipality_name": "妙高市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "15217　妙高市（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -331,6 +345,7 @@
       "municipality_code": "15218",
       "municipality_name": "五泉市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "15218　五泉市",
       "heading_status": null,
       "heading_links": [
@@ -359,6 +374,7 @@
       "municipality_code": "15222",
       "municipality_name": "上越市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "15222　上越市",
       "heading_status": null,
       "heading_links": [
@@ -387,6 +403,7 @@
       "municipality_code": "15223",
       "municipality_name": "阿賀野市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "15223　阿賀野市",
       "heading_status": null,
       "heading_links": [
@@ -415,6 +432,7 @@
       "municipality_code": "15224",
       "municipality_name": "佐渡市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "15224　佐渡市",
       "heading_status": null,
       "heading_links": [
@@ -443,6 +461,7 @@
       "municipality_code": "15225",
       "municipality_name": "魚沼市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "15225　魚沼市",
       "heading_status": null,
       "heading_links": [
@@ -471,6 +490,7 @@
       "municipality_code": "15226",
       "municipality_name": "南魚沼市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "15226　南魚沼市",
       "heading_status": null,
       "heading_links": [
@@ -499,6 +519,7 @@
       "municipality_code": "15227",
       "municipality_name": "胎内市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "15227　胎内市（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -513,6 +534,7 @@
       "municipality_code": "15307",
       "municipality_name": "聖籠町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "15307　聖籠町",
       "heading_status": null,
       "heading_links": [
@@ -541,6 +563,7 @@
       "municipality_code": "15342",
       "municipality_name": "弥彦村",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "15342　弥彦村（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -555,6 +578,7 @@
       "municipality_code": "15361",
       "municipality_name": "田上町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "15361　田上町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -569,6 +593,7 @@
       "municipality_code": "15385",
       "municipality_name": "阿賀町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "15385　阿賀町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -583,6 +608,7 @@
       "municipality_code": "15405",
       "municipality_name": "出雲崎町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "15405　出雲崎町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -597,6 +623,7 @@
       "municipality_code": "15461",
       "municipality_name": "湯沢町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "15461　湯沢町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -611,6 +638,7 @@
       "municipality_code": "15482",
       "municipality_name": "津南町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "15482　津南町",
       "heading_status": null,
       "heading_links": [
@@ -639,6 +667,7 @@
       "municipality_code": "15504",
       "municipality_name": "刈羽村",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "15504　刈羽村（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -653,6 +682,7 @@
       "municipality_code": "15581",
       "municipality_name": "関川村",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "15581　関川村（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -667,6 +697,7 @@
       "municipality_code": "15586",
       "municipality_name": "粟島浦村",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "15586　粟島浦村（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],

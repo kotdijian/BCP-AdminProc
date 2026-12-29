@@ -1,10 +1,11 @@
 {
-  "schema_version": "1.0",
+  "schema_version": "1.1",
   "prefecture_code": "28",
   "prefecture_name": "兵庫県",
   "region_block": "近畿",
   "source_title": "埋蔵文化財包蔵地照会記載例一覧",
   "export_date": "2026-12-29",
+  "prefecture_retrieved_date": null,
   "prefecture_materials": [
     {
       "kind": "prefecture_summary",
@@ -23,6 +24,7 @@
       "municipality_code": "28100",
       "municipality_name": "神戸市",
       "municipality_type": "政令指定市",
+      "retrieved_date": "2026-12-28",
       "heading_text": "28100　神戸市",
       "heading_status": null,
       "heading_links": [
@@ -51,6 +53,7 @@
       "municipality_code": "28201",
       "municipality_name": "姫路市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "28201　姫路市",
       "heading_status": null,
       "heading_links": [
@@ -79,6 +82,7 @@
       "municipality_code": "28202",
       "municipality_name": "尼崎市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "28202　尼崎市",
       "heading_status": null,
       "heading_links": [
@@ -107,6 +111,7 @@
       "municipality_code": "28203",
       "municipality_name": "明石市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "28203　明石市",
       "heading_status": null,
       "heading_links": [
@@ -135,6 +140,7 @@
       "municipality_code": "28204",
       "municipality_name": "西宮市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "28204　西宮市",
       "heading_status": null,
       "heading_links": [
@@ -163,6 +169,7 @@
       "municipality_code": "28205",
       "municipality_name": "洲本市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "28205　洲本市",
       "heading_status": null,
       "heading_links": [
@@ -191,6 +198,7 @@
       "municipality_code": "28206",
       "municipality_name": "芦屋市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "28206　芦屋市",
       "heading_status": null,
       "heading_links": [
@@ -219,6 +227,7 @@
       "municipality_code": "28207",
       "municipality_name": "伊丹市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "28207　伊丹市",
       "heading_status": null,
       "heading_links": [
@@ -247,6 +256,7 @@
       "municipality_code": "28208",
       "municipality_name": "相生市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "28208　相生市",
       "heading_status": null,
       "heading_links": [
@@ -275,6 +285,7 @@
       "municipality_code": "28209",
       "municipality_name": "豊岡市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "28209　豊岡市",
       "heading_status": null,
       "heading_links": [
@@ -303,6 +314,7 @@
       "municipality_code": "28210",
       "municipality_name": "加古川市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "28210　加古川市",
       "heading_status": null,
       "heading_links": [
@@ -331,6 +343,7 @@
       "municipality_code": "28212",
       "municipality_name": "赤穂市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "28212　赤穂市（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -345,6 +358,7 @@
       "municipality_code": "28213",
       "municipality_name": "西脇市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "28213　西脇市",
       "heading_status": null,
       "heading_links": [
@@ -373,6 +387,7 @@
       "municipality_code": "28214",
       "municipality_name": "宝塚市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "28214　宝塚市",
       "heading_status": null,
       "heading_links": [
@@ -401,6 +416,7 @@
       "municipality_code": "28215",
       "municipality_name": "三木市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "28215　三木市",
       "heading_status": null,
       "heading_links": [
@@ -429,6 +445,7 @@
       "municipality_code": "28216",
       "municipality_name": "高砂市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "28216　高砂市",
       "heading_status": null,
       "heading_links": [
@@ -457,6 +474,7 @@
       "municipality_code": "28217",
       "municipality_name": "川西市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "28217　川西市",
       "heading_status": null,
       "heading_links": [
@@ -485,6 +503,7 @@
       "municipality_code": "28218",
       "municipality_name": "小野市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "28218　小野市",
       "heading_status": null,
       "heading_links": [
@@ -513,6 +532,7 @@
       "municipality_code": "28219",
       "municipality_name": "三田市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "28219　三田市",
       "heading_status": null,
       "heading_links": [
@@ -541,6 +561,7 @@
       "municipality_code": "28220",
       "municipality_name": "加西市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "28220　加西市",
       "heading_status": null,
       "heading_links": [
@@ -569,6 +590,7 @@
       "municipality_code": "28221",
       "municipality_name": "丹波篠山市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "28221　丹波篠山市",
       "heading_status": null,
       "heading_links": [
@@ -597,6 +619,7 @@
       "municipality_code": "28222",
       "municipality_name": "養父市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "28222　養父市",
       "heading_status": null,
       "heading_links": [
@@ -625,6 +648,7 @@
       "municipality_code": "28223",
       "municipality_name": "丹波市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "28223　丹波市",
       "heading_status": null,
       "heading_links": [
@@ -653,6 +677,7 @@
       "municipality_code": "28224",
       "municipality_name": "南あわじ市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "28224　南あわじ市",
       "heading_status": null,
       "heading_links": [
@@ -681,6 +706,7 @@
       "municipality_code": "28225",
       "municipality_name": "朝来市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "28225　朝来市",
       "heading_status": null,
       "heading_links": [
@@ -709,6 +735,7 @@
       "municipality_code": "28226",
       "municipality_name": "淡路市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "28226　淡路市",
       "heading_status": null,
       "heading_links": [
@@ -737,6 +764,7 @@
       "municipality_code": "28227",
       "municipality_name": "宍粟市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "28227　宍粟市",
       "heading_status": null,
       "heading_links": [
@@ -765,6 +793,7 @@
       "municipality_code": "28228",
       "municipality_name": "加東市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "28228　加東市（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -779,6 +808,7 @@
       "municipality_code": "28229",
       "municipality_name": "たつの市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "28229　たつの市",
       "heading_status": null,
       "heading_links": [
@@ -807,6 +837,7 @@
       "municipality_code": "28301",
       "municipality_name": "猪名川町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "28301　猪名川町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -821,6 +852,7 @@
       "municipality_code": "28365",
       "municipality_name": "多可町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "28365　多可町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -835,6 +867,7 @@
       "municipality_code": "28381",
       "municipality_name": "稲美町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "28381　稲美町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -849,6 +882,7 @@
       "municipality_code": "28382",
       "municipality_name": "播磨町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "28382　播磨町",
       "heading_status": null,
       "heading_links": [
@@ -877,6 +911,7 @@
       "municipality_code": "28442",
       "municipality_name": "市川町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "28442　市川町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -891,6 +926,7 @@
       "municipality_code": "28443",
       "municipality_name": "福崎町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "28443　福崎町",
       "heading_status": null,
       "heading_links": [
@@ -919,6 +955,7 @@
       "municipality_code": "28446",
       "municipality_name": "神河町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "28446　神河町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -933,6 +970,7 @@
       "municipality_code": "28464",
       "municipality_name": "太子町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "28464　太子町",
       "heading_status": null,
       "heading_links": [
@@ -961,6 +999,7 @@
       "municipality_code": "28481",
       "municipality_name": "上郡町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "28481　上郡町",
       "heading_status": null,
       "heading_links": [
@@ -989,6 +1028,7 @@
       "municipality_code": "28501",
       "municipality_name": "佐用町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "28501　佐用町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -1003,6 +1043,7 @@
       "municipality_code": "28585",
       "municipality_name": "香美町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "28585　香美町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -1017,6 +1058,7 @@
       "municipality_code": "28586",
       "municipality_name": "新温泉町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "28586　新温泉町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],

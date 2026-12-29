@@ -1,10 +1,11 @@
 {
-  "schema_version": "1.0",
+  "schema_version": "1.1",
   "prefecture_code": "27",
   "prefecture_name": "大阪府",
   "region_block": "近畿",
   "source_title": "埋蔵文化財包蔵地照会記載例一覧",
   "export_date": "2026-12-29",
+  "prefecture_retrieved_date": null,
   "prefecture_materials": [
     {
       "kind": "prefecture_summary",
@@ -23,6 +24,7 @@
       "municipality_code": "27100",
       "municipality_name": "大阪市",
       "municipality_type": "政令指定市",
+      "retrieved_date": "2026-12-28",
       "heading_text": "27100　大阪市",
       "heading_status": null,
       "heading_links": [
@@ -51,6 +53,7 @@
       "municipality_code": "27140",
       "municipality_name": "堺市",
       "municipality_type": "政令指定市",
+      "retrieved_date": "2026-12-28",
       "heading_text": "27140　堺市（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -65,6 +68,7 @@
       "municipality_code": "27202",
       "municipality_name": "岸和田市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "27202　岸和田市",
       "heading_status": null,
       "heading_links": [
@@ -93,6 +97,7 @@
       "municipality_code": "27203",
       "municipality_name": "豊中市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "27203　豊中市",
       "heading_status": null,
       "heading_links": [
@@ -121,6 +126,7 @@
       "municipality_code": "27204",
       "municipality_name": "池田市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "27204　池田市",
       "heading_status": null,
       "heading_links": [
@@ -149,6 +155,7 @@
       "municipality_code": "27205",
       "municipality_name": "吹田市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "27205　吹田市",
       "heading_status": null,
       "heading_links": [
@@ -177,6 +184,7 @@
       "municipality_code": "27206",
       "municipality_name": "泉大津市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "27206　泉大津市",
       "heading_status": null,
       "heading_links": [
@@ -205,6 +213,7 @@
       "municipality_code": "27207",
       "municipality_name": "高槻市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "27207　高槻市",
       "heading_status": null,
       "heading_links": [
@@ -233,6 +242,7 @@
       "municipality_code": "27208",
       "municipality_name": "貝塚市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "27208　貝塚市",
       "heading_status": null,
       "heading_links": [
@@ -261,6 +271,7 @@
       "municipality_code": "27209",
       "municipality_name": "守口市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "27209　守口市",
       "heading_status": null,
       "heading_links": [
@@ -289,6 +300,7 @@
       "municipality_code": "27210",
       "municipality_name": "枚方市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "27210　枚方市",
       "heading_status": null,
       "heading_links": [
@@ -317,6 +329,7 @@
       "municipality_code": "27211",
       "municipality_name": "茨木市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "27211　茨木市",
       "heading_status": null,
       "heading_links": [
@@ -345,6 +358,7 @@
       "municipality_code": "27212",
       "municipality_name": "八尾市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "27212　八尾市",
       "heading_status": null,
       "heading_links": [
@@ -373,6 +387,7 @@
       "municipality_code": "27213",
       "municipality_name": "泉佐野市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "27213　泉佐野市",
       "heading_status": null,
       "heading_links": [
@@ -401,6 +416,7 @@
       "municipality_code": "27214",
       "municipality_name": "富田林市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "27214　富田林市",
       "heading_status": null,
       "heading_links": [
@@ -429,6 +445,7 @@
       "municipality_code": "27215",
       "municipality_name": "寝屋川市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "27215　寝屋川市",
       "heading_status": null,
       "heading_links": [
@@ -457,6 +474,7 @@
       "municipality_code": "27216",
       "municipality_name": "河内長野市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "27216　河内長野市",
       "heading_status": null,
       "heading_links": [
@@ -485,6 +503,7 @@
       "municipality_code": "27217",
       "municipality_name": "松原市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "27217　松原市",
       "heading_status": null,
       "heading_links": [
@@ -513,6 +532,7 @@
       "municipality_code": "27218",
       "municipality_name": "大東市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "27218　大東市",
       "heading_status": null,
       "heading_links": [
@@ -541,6 +561,7 @@
       "municipality_code": "27219",
       "municipality_name": "和泉市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "27219　和泉市",
       "heading_status": null,
       "heading_links": [
@@ -569,6 +590,7 @@
       "municipality_code": "27220",
       "municipality_name": "箕面市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "27220　箕面市",
       "heading_status": null,
       "heading_links": [
@@ -597,6 +619,7 @@
       "municipality_code": "27221",
       "municipality_name": "柏原市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "27221　柏原市",
       "heading_status": null,
       "heading_links": [
@@ -625,6 +648,7 @@
       "municipality_code": "27222",
       "municipality_name": "羽曳野市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "27222　羽曳野市",
       "heading_status": null,
       "heading_links": [
@@ -653,6 +677,7 @@
       "municipality_code": "27223",
       "municipality_name": "門真市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "27223　門真市",
       "heading_status": null,
       "heading_links": [
@@ -681,6 +706,7 @@
       "municipality_code": "27224",
       "municipality_name": "摂津市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "27224　摂津市",
       "heading_status": null,
       "heading_links": [
@@ -709,6 +735,7 @@
       "municipality_code": "27225",
       "municipality_name": "高石市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "27225　高石市",
       "heading_status": null,
       "heading_links": [
@@ -737,6 +764,7 @@
       "municipality_code": "27226",
       "municipality_name": "藤井寺市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "27226　藤井寺市",
       "heading_status": null,
       "heading_links": [
@@ -765,6 +793,7 @@
       "municipality_code": "27227",
       "municipality_name": "東大阪市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "27227　東大阪市",
       "heading_status": null,
       "heading_links": [
@@ -793,6 +822,7 @@
       "municipality_code": "27228",
       "municipality_name": "泉南市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "27228　泉南市",
       "heading_status": null,
       "heading_links": [
@@ -821,6 +851,7 @@
       "municipality_code": "27229",
       "municipality_name": "四條畷市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "27229　四條畷市",
       "heading_status": null,
       "heading_links": [
@@ -849,6 +880,7 @@
       "municipality_code": "27230",
       "municipality_name": "交野市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "27230　交野市",
       "heading_status": null,
       "heading_links": [
@@ -877,6 +909,7 @@
       "municipality_code": "27231",
       "municipality_name": "大阪狭山市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "27231　大阪狭山市",
       "heading_status": null,
       "heading_links": [
@@ -905,6 +938,7 @@
       "municipality_code": "27232",
       "municipality_name": "阪南市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "27232　阪南市（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -919,6 +953,7 @@
       "municipality_code": "27301",
       "municipality_name": "島本町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "27301　島本町",
       "heading_status": null,
       "heading_links": [
@@ -947,6 +982,7 @@
       "municipality_code": "27321",
       "municipality_name": "豊能町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "27321　豊能町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -961,6 +997,7 @@
       "municipality_code": "27322",
       "municipality_name": "能勢町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "27322　能勢町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -975,6 +1012,7 @@
       "municipality_code": "27341",
       "municipality_name": "忠岡町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "27341　忠岡町",
       "heading_status": null,
       "heading_links": [
@@ -1003,6 +1041,7 @@
       "municipality_code": "27361",
       "municipality_name": "熊取町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "27361　熊取町",
       "heading_status": null,
       "heading_links": [
@@ -1031,6 +1070,7 @@
       "municipality_code": "27362",
       "municipality_name": "田尻町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "27362　田尻町",
       "heading_status": null,
       "heading_links": [
@@ -1059,6 +1099,7 @@
       "municipality_code": "27366",
       "municipality_name": "岬町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "27366　岬町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -1073,6 +1114,7 @@
       "municipality_code": "27381",
       "municipality_name": "太子町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "27381　太子町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -1087,6 +1129,7 @@
       "municipality_code": "27382",
       "municipality_name": "河南町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "27382　河南町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -1101,6 +1144,7 @@
       "municipality_code": "27383",
       "municipality_name": "千早赤阪村",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "27383　千早赤阪村",
       "heading_status": null,
       "heading_links": [

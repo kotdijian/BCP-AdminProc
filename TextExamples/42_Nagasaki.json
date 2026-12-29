@@ -1,10 +1,11 @@
 {
-  "schema_version": "1.0",
+  "schema_version": "1.1",
   "prefecture_code": "42",
   "prefecture_name": "長崎県",
   "region_block": "九州",
   "source_title": "埋蔵文化財包蔵地照会記載例一覧",
   "export_date": "2026-12-29",
+  "prefecture_retrieved_date": null,
   "prefecture_materials": [
     {
       "kind": "prefecture_summary",
@@ -23,6 +24,7 @@
       "municipality_code": "42201",
       "municipality_name": "長崎市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "42201　長崎市",
       "heading_status": null,
       "heading_links": [
@@ -51,6 +53,7 @@
       "municipality_code": "42202",
       "municipality_name": "佐世保市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "42202　佐世保市（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -65,6 +68,7 @@
       "municipality_code": "42203",
       "municipality_name": "島原市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "42203　島原市",
       "heading_status": null,
       "heading_links": [
@@ -93,6 +97,7 @@
       "municipality_code": "42204",
       "municipality_name": "諫早市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "42204　諫早市",
       "heading_status": null,
       "heading_links": [
@@ -121,6 +126,7 @@
       "municipality_code": "42205",
       "municipality_name": "大村市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "42205　大村市",
       "heading_status": null,
       "heading_links": [
@@ -149,6 +155,7 @@
       "municipality_code": "42207",
       "municipality_name": "平戸市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "42207　平戸市",
       "heading_status": null,
       "heading_links": [
@@ -177,6 +184,7 @@
       "municipality_code": "42208",
       "municipality_name": "松浦市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "42208　松浦市",
       "heading_status": null,
       "heading_links": [
@@ -205,6 +213,7 @@
       "municipality_code": "42209",
       "municipality_name": "対馬市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "42209　対馬市",
       "heading_status": null,
       "heading_links": [
@@ -233,6 +242,7 @@
       "municipality_code": "42210",
       "municipality_name": "壱岐市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "42210　壱岐市",
       "heading_status": null,
       "heading_links": [
@@ -261,6 +271,7 @@
       "municipality_code": "42211",
       "municipality_name": "五島市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "42211　五島市",
       "heading_status": null,
       "heading_links": [
@@ -289,6 +300,7 @@
       "municipality_code": "42212",
       "municipality_name": "西海市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "42212　西海市",
       "heading_status": null,
       "heading_links": [
@@ -317,6 +329,7 @@
       "municipality_code": "42213",
       "municipality_name": "雲仙市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "42213　雲仙市",
       "heading_status": null,
       "heading_links": [
@@ -345,6 +358,7 @@
       "municipality_code": "42214",
       "municipality_name": "南島原市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "42214　南島原市",
       "heading_status": null,
       "heading_links": [
@@ -373,6 +387,7 @@
       "municipality_code": "42307",
       "municipality_name": "長与町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "42307　長与町",
       "heading_status": null,
       "heading_links": [
@@ -401,6 +416,7 @@
       "municipality_code": "42308",
       "municipality_name": "時津町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "42308　時津町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -415,6 +431,7 @@
       "municipality_code": "42321",
       "municipality_name": "東彼杵町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "42321　東彼杵町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -429,6 +446,7 @@
       "municipality_code": "42322",
       "municipality_name": "川棚町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "42322　川棚町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -443,6 +461,7 @@
       "municipality_code": "42323",
       "municipality_name": "波佐見町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "42323　波佐見町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -457,6 +476,7 @@
       "municipality_code": "42383",
       "municipality_name": "小値賀町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "42383　小値賀町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -471,6 +491,7 @@
       "municipality_code": "42391",
       "municipality_name": "佐々町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "42391　佐々町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -485,6 +506,7 @@
       "municipality_code": "42411",
       "municipality_name": "新上五島町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "42411　新上五島町",
       "heading_status": null,
       "heading_links": [

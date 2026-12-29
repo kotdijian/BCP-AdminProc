@@ -1,10 +1,11 @@
 {
-  "schema_version": "1.0",
+  "schema_version": "1.1",
   "prefecture_code": "44",
   "prefecture_name": "大分県",
   "region_block": "九州",
   "source_title": "埋蔵文化財包蔵地照会記載例一覧",
   "export_date": "2026-12-29",
+  "prefecture_retrieved_date": null,
   "prefecture_materials": [
     {
       "kind": "prefecture_summary",
@@ -23,6 +24,7 @@
       "municipality_code": "44201",
       "municipality_name": "大分市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "44201　大分市",
       "heading_status": null,
       "heading_links": [
@@ -51,6 +53,7 @@
       "municipality_code": "44202",
       "municipality_name": "別府市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "44202　別府市",
       "heading_status": null,
       "heading_links": [
@@ -79,6 +82,7 @@
       "municipality_code": "44203",
       "municipality_name": "中津市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "44203　中津市（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -93,6 +97,7 @@
       "municipality_code": "44204",
       "municipality_name": "日田市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "44204　日田市",
       "heading_status": null,
       "heading_links": [
@@ -121,6 +126,7 @@
       "municipality_code": "44205",
       "municipality_name": "佐伯市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "44205　佐伯市",
       "heading_status": null,
       "heading_links": [
@@ -149,6 +155,7 @@
       "municipality_code": "44206",
       "municipality_name": "臼杵市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "44206　臼杵市",
       "heading_status": null,
       "heading_links": [
@@ -177,6 +184,7 @@
       "municipality_code": "44207",
       "municipality_name": "津久見市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "44207　津久見市（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -191,6 +199,7 @@
       "municipality_code": "44208",
       "municipality_name": "竹田市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "44208　竹田市",
       "heading_status": null,
       "heading_links": [
@@ -219,6 +228,7 @@
       "municipality_code": "44209",
       "municipality_name": "豊後高田市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "44209　豊後高田市",
       "heading_status": null,
       "heading_links": [
@@ -247,6 +257,7 @@
       "municipality_code": "44210",
       "municipality_name": "杵築市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "44210　杵築市",
       "heading_status": null,
       "heading_links": [
@@ -275,6 +286,7 @@
       "municipality_code": "44211",
       "municipality_name": "宇佐市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "44211　宇佐市",
       "heading_status": null,
       "heading_links": [
@@ -303,6 +315,7 @@
       "municipality_code": "44212",
       "municipality_name": "豊後大野市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "44212　豊後大野市",
       "heading_status": null,
       "heading_links": [
@@ -331,6 +344,7 @@
       "municipality_code": "44213",
       "municipality_name": "由布市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "44213　由布市",
       "heading_status": null,
       "heading_links": [
@@ -359,6 +373,7 @@
       "municipality_code": "44214",
       "municipality_name": "国東市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "44214　国東市（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -373,6 +388,7 @@
       "municipality_code": "44322",
       "municipality_name": "姫島村",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "44322　姫島村（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -387,6 +403,7 @@
       "municipality_code": "44341",
       "municipality_name": "日出町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "44341　日出町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -401,6 +418,7 @@
       "municipality_code": "44461",
       "municipality_name": "九重町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "44461　九重町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -415,6 +433,7 @@
       "municipality_code": "44462",
       "municipality_name": "玖珠町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "44462　玖珠町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],

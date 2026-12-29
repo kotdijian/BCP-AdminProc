@@ -1,10 +1,11 @@
 {
-  "schema_version": "1.0",
+  "schema_version": "1.1",
   "prefecture_code": "34",
   "prefecture_name": "広島県",
   "region_block": "中国",
   "source_title": "埋蔵文化財包蔵地照会記載例一覧",
   "export_date": "2026-12-29",
+  "prefecture_retrieved_date": null,
   "prefecture_materials": [
     {
       "kind": "prefecture_summary",
@@ -23,6 +24,7 @@
       "municipality_code": "34100",
       "municipality_name": "広島市",
       "municipality_type": "政令指定市",
+      "retrieved_date": "2026-12-28",
       "heading_text": "34100　広島市",
       "heading_status": null,
       "heading_links": [
@@ -51,6 +53,7 @@
       "municipality_code": "34202",
       "municipality_name": "呉市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "34202　呉市",
       "heading_status": null,
       "heading_links": [
@@ -79,6 +82,7 @@
       "municipality_code": "34203",
       "municipality_name": "竹原市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "34203　竹原市",
       "heading_status": null,
       "heading_links": [
@@ -107,6 +111,7 @@
       "municipality_code": "34204",
       "municipality_name": "三原市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "34204　三原市",
       "heading_status": null,
       "heading_links": [
@@ -135,6 +140,7 @@
       "municipality_code": "34205",
       "municipality_name": "尾道市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "34205　尾道市",
       "heading_status": null,
       "heading_links": [
@@ -163,6 +169,7 @@
       "municipality_code": "34207",
       "municipality_name": "福山市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "34207　福山市（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -177,6 +184,7 @@
       "municipality_code": "34208",
       "municipality_name": "府中市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "34208　府中市",
       "heading_status": null,
       "heading_links": [
@@ -205,6 +213,7 @@
       "municipality_code": "34209",
       "municipality_name": "三次市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "34209　三次市",
       "heading_status": null,
       "heading_links": [
@@ -233,6 +242,7 @@
       "municipality_code": "34210",
       "municipality_name": "庄原市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "34210　庄原市",
       "heading_status": null,
       "heading_links": [
@@ -261,6 +271,7 @@
       "municipality_code": "34211",
       "municipality_name": "大竹市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "34211　大竹市",
       "heading_status": null,
       "heading_links": [
@@ -289,6 +300,7 @@
       "municipality_code": "34212",
       "municipality_name": "東広島市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "34212　東広島市",
       "heading_status": null,
       "heading_links": [
@@ -317,6 +329,7 @@
       "municipality_code": "34213",
       "municipality_name": "廿日市市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "34213　廿日市市",
       "heading_status": null,
       "heading_links": [
@@ -345,6 +358,7 @@
       "municipality_code": "34214",
       "municipality_name": "安芸高田市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "34214　安芸高田市",
       "heading_status": null,
       "heading_links": [
@@ -373,6 +387,7 @@
       "municipality_code": "34215",
       "municipality_name": "江田島市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "34215　江田島市",
       "heading_status": null,
       "heading_links": [
@@ -401,6 +416,7 @@
       "municipality_code": "34302",
       "municipality_name": "府中町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "34302　府中町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -415,6 +431,7 @@
       "municipality_code": "34304",
       "municipality_name": "海田町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "34304　海田町",
       "heading_status": null,
       "heading_links": [
@@ -443,6 +460,7 @@
       "municipality_code": "34307",
       "municipality_name": "熊野町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "34307　熊野町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -457,6 +475,7 @@
       "municipality_code": "34309",
       "municipality_name": "坂町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "34309　坂町",
       "heading_status": null,
       "heading_links": [
@@ -485,6 +504,7 @@
       "municipality_code": "34368",
       "municipality_name": "安芸太田町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "34368　安芸太田町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -499,6 +519,7 @@
       "municipality_code": "34369",
       "municipality_name": "北広島町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "34369　北広島町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -513,6 +534,7 @@
       "municipality_code": "34431",
       "municipality_name": "大崎上島町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "34431　大崎上島町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -527,6 +549,7 @@
       "municipality_code": "34462",
       "municipality_name": "世羅町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "34462　世羅町",
       "heading_status": null,
       "heading_links": [
@@ -555,6 +578,7 @@
       "municipality_code": "34545",
       "municipality_name": "神石高原町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "34545　神石高原町",
       "heading_status": null,
       "heading_links": [

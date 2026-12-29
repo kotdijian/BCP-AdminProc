@@ -1,10 +1,11 @@
 {
-  "schema_version": "1.0",
+  "schema_version": "1.1",
   "prefecture_code": "21",
   "prefecture_name": "岐阜県",
   "region_block": "東海（中部）",
   "source_title": "埋蔵文化財包蔵地照会記載例一覧",
   "export_date": "2026-12-29",
+  "prefecture_retrieved_date": null,
   "prefecture_materials": [
     {
       "kind": "prefecture_summary",
@@ -23,6 +24,7 @@
       "municipality_code": "21201",
       "municipality_name": "岐阜市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "21201　岐阜市",
       "heading_status": null,
       "heading_links": [
@@ -51,6 +53,7 @@
       "municipality_code": "21202",
       "municipality_name": "大垣市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "21202　大垣市（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -65,6 +68,7 @@
       "municipality_code": "21203",
       "municipality_name": "高山市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "21203　高山市（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -79,6 +83,7 @@
       "municipality_code": "21204",
       "municipality_name": "多治見市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "21204　多治見市",
       "heading_status": null,
       "heading_links": [
@@ -107,6 +112,7 @@
       "municipality_code": "21205",
       "municipality_name": "関市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "21205　関市",
       "heading_status": null,
       "heading_links": [
@@ -135,6 +141,7 @@
       "municipality_code": "21206",
       "municipality_name": "中津川市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "21206　中津川市",
       "heading_status": null,
       "heading_links": [
@@ -163,6 +170,7 @@
       "municipality_code": "21207",
       "municipality_name": "美濃市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "21207　美濃市",
       "heading_status": null,
       "heading_links": [
@@ -191,6 +199,7 @@
       "municipality_code": "21208",
       "municipality_name": "瑞浪市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "21208　瑞浪市",
       "heading_status": null,
       "heading_links": [
@@ -219,6 +228,7 @@
       "municipality_code": "21209",
       "municipality_name": "羽島市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "21209　羽島市",
       "heading_status": null,
       "heading_links": [
@@ -247,6 +257,7 @@
       "municipality_code": "21210",
       "municipality_name": "恵那市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "21210　恵那市",
       "heading_status": null,
       "heading_links": [
@@ -275,6 +286,7 @@
       "municipality_code": "21211",
       "municipality_name": "美濃加茂市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "21211　美濃加茂市（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -289,6 +301,7 @@
       "municipality_code": "21212",
       "municipality_name": "土岐市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "21212　土岐市",
       "heading_status": null,
       "heading_links": [
@@ -317,6 +330,7 @@
       "municipality_code": "21213",
       "municipality_name": "各務原市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "21213　各務原市",
       "heading_status": null,
       "heading_links": [
@@ -345,6 +359,7 @@
       "municipality_code": "21214",
       "municipality_name": "可児市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "21214　可児市",
       "heading_status": null,
       "heading_links": [
@@ -373,6 +388,7 @@
       "municipality_code": "21215",
       "municipality_name": "山県市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "21215　山県市（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -387,6 +403,7 @@
       "municipality_code": "21216",
       "municipality_name": "瑞穂市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "21216　瑞穂市",
       "heading_status": null,
       "heading_links": [
@@ -415,6 +432,7 @@
       "municipality_code": "21217",
       "municipality_name": "飛騨市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "21217　飛騨市（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -429,6 +447,7 @@
       "municipality_code": "21218",
       "municipality_name": "本巣市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "21218　本巣市",
       "heading_status": null,
       "heading_links": [
@@ -457,6 +476,7 @@
       "municipality_code": "21219",
       "municipality_name": "郡上市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "21219　郡上市",
       "heading_status": null,
       "heading_links": [
@@ -485,6 +505,7 @@
       "municipality_code": "21220",
       "municipality_name": "下呂市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "21220　下呂市",
       "heading_status": null,
       "heading_links": [
@@ -513,6 +534,7 @@
       "municipality_code": "21221",
       "municipality_name": "海津市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "21221　海津市",
       "heading_status": null,
       "heading_links": [
@@ -541,6 +563,7 @@
       "municipality_code": "21302",
       "municipality_name": "岐南町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "21302　岐南町",
       "heading_status": null,
       "heading_links": [
@@ -569,6 +592,7 @@
       "municipality_code": "21303",
       "municipality_name": "笠松町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "21303　笠松町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -583,6 +607,7 @@
       "municipality_code": "21341",
       "municipality_name": "養老町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "21341　養老町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -597,6 +622,7 @@
       "municipality_code": "21361",
       "municipality_name": "垂井町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "21361　垂井町",
       "heading_status": null,
       "heading_links": [
@@ -625,6 +651,7 @@
       "municipality_code": "21362",
       "municipality_name": "関ケ原町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "21362　関ケ原町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -639,6 +666,7 @@
       "municipality_code": "21381",
       "municipality_name": "神戸町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "21381　神戸町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -653,6 +681,7 @@
       "municipality_code": "21382",
       "municipality_name": "輪之内町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "21382　輪之内町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -667,6 +696,7 @@
       "municipality_code": "21383",
       "municipality_name": "安八町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "21383　安八町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -681,6 +711,7 @@
       "municipality_code": "21401",
       "municipality_name": "揖斐川町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "21401　揖斐川町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -695,6 +726,7 @@
       "municipality_code": "21403",
       "municipality_name": "大野町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "21403　大野町",
       "heading_status": null,
       "heading_links": [
@@ -723,6 +755,7 @@
       "municipality_code": "21404",
       "municipality_name": "池田町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "21404　池田町",
       "heading_status": null,
       "heading_links": [
@@ -751,6 +784,7 @@
       "municipality_code": "21421",
       "municipality_name": "北方町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "21421　北方町",
       "heading_status": null,
       "heading_links": [
@@ -779,6 +813,7 @@
       "municipality_code": "21501",
       "municipality_name": "坂祝町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "21501　坂祝町",
       "heading_status": null,
       "heading_links": [
@@ -807,6 +842,7 @@
       "municipality_code": "21502",
       "municipality_name": "富加町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "21502　富加町",
       "heading_status": null,
       "heading_links": [
@@ -835,6 +871,7 @@
       "municipality_code": "21503",
       "municipality_name": "川辺町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "21503　川辺町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -849,6 +886,7 @@
       "municipality_code": "21504",
       "municipality_name": "七宗町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "21504　七宗町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -863,6 +901,7 @@
       "municipality_code": "21505",
       "municipality_name": "八百津町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "21505　八百津町",
       "heading_status": null,
       "heading_links": [
@@ -891,6 +930,7 @@
       "municipality_code": "21506",
       "municipality_name": "白川町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "21506　白川町",
       "heading_status": null,
       "heading_links": [
@@ -919,6 +959,7 @@
       "municipality_code": "21507",
       "municipality_name": "東白川村",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "21507　東白川村（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -933,6 +974,7 @@
       "municipality_code": "21521",
       "municipality_name": "御嵩町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "21521　御嵩町",
       "heading_status": null,
       "heading_links": [
@@ -961,6 +1003,7 @@
       "municipality_code": "21604",
       "municipality_name": "白川村",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "21604　白川村（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],

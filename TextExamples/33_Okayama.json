@@ -1,10 +1,11 @@
 {
-  "schema_version": "1.0",
+  "schema_version": "1.1",
   "prefecture_code": "33",
   "prefecture_name": "岡山県",
   "region_block": "中国",
   "source_title": "埋蔵文化財包蔵地照会記載例一覧",
   "export_date": "2026-12-29",
+  "prefecture_retrieved_date": null,
   "prefecture_materials": [
     {
       "kind": "prefecture_summary",
@@ -23,6 +24,7 @@
       "municipality_code": "33100",
       "municipality_name": "岡山市",
       "municipality_type": "政令指定市",
+      "retrieved_date": "2026-12-28",
       "heading_text": "33100　岡山市",
       "heading_status": null,
       "heading_links": [
@@ -51,6 +53,7 @@
       "municipality_code": "33202",
       "municipality_name": "倉敷市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "33202　倉敷市",
       "heading_status": null,
       "heading_links": [
@@ -79,6 +82,7 @@
       "municipality_code": "33203",
       "municipality_name": "津山市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "33203　津山市",
       "heading_status": null,
       "heading_links": [
@@ -107,6 +111,7 @@
       "municipality_code": "33204",
       "municipality_name": "玉野市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "33204　玉野市",
       "heading_status": null,
       "heading_links": [
@@ -135,6 +140,7 @@
       "municipality_code": "33205",
       "municipality_name": "笠岡市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "33205　笠岡市（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -149,6 +155,7 @@
       "municipality_code": "33207",
       "municipality_name": "井原市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "33207　井原市",
       "heading_status": null,
       "heading_links": [
@@ -177,6 +184,7 @@
       "municipality_code": "33208",
       "municipality_name": "総社市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "33208　総社市",
       "heading_status": null,
       "heading_links": [
@@ -205,6 +213,7 @@
       "municipality_code": "33209",
       "municipality_name": "高梁市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "33209　高梁市（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -219,6 +228,7 @@
       "municipality_code": "33210",
       "municipality_name": "新見市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "33210　新見市",
       "heading_status": null,
       "heading_links": [
@@ -247,6 +257,7 @@
       "municipality_code": "33211",
       "municipality_name": "備前市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "33211　備前市",
       "heading_status": null,
       "heading_links": [
@@ -275,6 +286,7 @@
       "municipality_code": "33212",
       "municipality_name": "瀬戸内市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "33212　瀬戸内市",
       "heading_status": null,
       "heading_links": [
@@ -303,6 +315,7 @@
       "municipality_code": "33213",
       "municipality_name": "赤磐市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "33213　赤磐市",
       "heading_status": null,
       "heading_links": [
@@ -331,6 +344,7 @@
       "municipality_code": "33214",
       "municipality_name": "真庭市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "33214　真庭市",
       "heading_status": null,
       "heading_links": [
@@ -359,6 +373,7 @@
       "municipality_code": "33215",
       "municipality_name": "美作市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "33215　美作市",
       "heading_status": null,
       "heading_links": [
@@ -387,6 +402,7 @@
       "municipality_code": "33216",
       "municipality_name": "浅口市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "33216　浅口市",
       "heading_status": null,
       "heading_links": [
@@ -415,6 +431,7 @@
       "municipality_code": "33346",
       "municipality_name": "和気町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "33346　和気町",
       "heading_status": null,
       "heading_links": [
@@ -443,6 +460,7 @@
       "municipality_code": "33423",
       "municipality_name": "早島町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "33423　早島町",
       "heading_status": null,
       "heading_links": [
@@ -471,6 +489,7 @@
       "municipality_code": "33445",
       "municipality_name": "里庄町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "33445　里庄町",
       "heading_status": null,
       "heading_links": [
@@ -499,6 +518,7 @@
       "municipality_code": "33461",
       "municipality_name": "矢掛町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "33461　矢掛町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -513,6 +533,7 @@
       "municipality_code": "33586",
       "municipality_name": "新庄村",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "33586　新庄村（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -527,6 +548,7 @@
       "municipality_code": "33606",
       "municipality_name": "鏡野町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "33606　鏡野町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -541,6 +563,7 @@
       "municipality_code": "33622",
       "municipality_name": "勝央町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "33622　勝央町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -555,6 +578,7 @@
       "municipality_code": "33623",
       "municipality_name": "奈義町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "33623　奈義町",
       "heading_status": null,
       "heading_links": [
@@ -583,6 +607,7 @@
       "municipality_code": "33643",
       "municipality_name": "西粟倉村",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "33643　西粟倉村（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -597,6 +622,7 @@
       "municipality_code": "33663",
       "municipality_name": "久米南町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "33663　久米南町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -611,6 +637,7 @@
       "municipality_code": "33666",
       "municipality_name": "美咲町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "33666　美咲町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -625,6 +652,7 @@
       "municipality_code": "33681",
       "municipality_name": "吉備中央町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "33681　吉備中央町",
       "heading_status": null,
       "heading_links": [

@@ -1,10 +1,11 @@
 {
-  "schema_version": "1.0",
+  "schema_version": "1.1",
   "prefecture_code": "38",
   "prefecture_name": "愛媛県",
   "region_block": "四国",
   "source_title": "埋蔵文化財包蔵地照会記載例一覧",
   "export_date": "2026-12-29",
+  "prefecture_retrieved_date": null,
   "prefecture_materials": [
     {
       "kind": "prefecture_summary",
@@ -23,6 +24,7 @@
       "municipality_code": "38201",
       "municipality_name": "松山市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "38201　松山市",
       "heading_status": null,
       "heading_links": [
@@ -51,6 +53,7 @@
       "municipality_code": "38202",
       "municipality_name": "今治市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "38202　今治市",
       "heading_status": null,
       "heading_links": [
@@ -79,6 +82,7 @@
       "municipality_code": "38203",
       "municipality_name": "宇和島市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "38203　宇和島市",
       "heading_status": null,
       "heading_links": [
@@ -107,6 +111,7 @@
       "municipality_code": "38204",
       "municipality_name": "八幡浜市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "38204　八幡浜市（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -121,6 +126,7 @@
       "municipality_code": "38205",
       "municipality_name": "新居浜市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "38205　新居浜市",
       "heading_status": null,
       "heading_links": [
@@ -149,6 +155,7 @@
       "municipality_code": "38206",
       "municipality_name": "西条市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "38206　西条市",
       "heading_status": null,
       "heading_links": [
@@ -177,6 +184,7 @@
       "municipality_code": "38207",
       "municipality_name": "大洲市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "38207　大洲市",
       "heading_status": null,
       "heading_links": [
@@ -205,6 +213,7 @@
       "municipality_code": "38210",
       "municipality_name": "伊予市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "38210　伊予市",
       "heading_status": null,
       "heading_links": [
@@ -233,6 +242,7 @@
       "municipality_code": "38213",
       "municipality_name": "四国中央市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "38213　四国中央市（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -247,6 +257,7 @@
       "municipality_code": "38214",
       "municipality_name": "西予市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "38214　西予市",
       "heading_status": null,
       "heading_links": [
@@ -275,6 +286,7 @@
       "municipality_code": "38215",
       "municipality_name": "東温市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "38215　東温市",
       "heading_status": null,
       "heading_links": [
@@ -303,6 +315,7 @@
       "municipality_code": "38356",
       "municipality_name": "上島町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "38356　上島町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -317,6 +330,7 @@
       "municipality_code": "38386",
       "municipality_name": "久万高原町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "38386　久万高原町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -331,6 +345,7 @@
       "municipality_code": "38401",
       "municipality_name": "松前町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "38401　松前町",
       "heading_status": null,
       "heading_links": [
@@ -359,6 +374,7 @@
       "municipality_code": "38402",
       "municipality_name": "砥部町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "38402　砥部町",
       "heading_status": null,
       "heading_links": [
@@ -387,6 +403,7 @@
       "municipality_code": "38422",
       "municipality_name": "内子町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "38422　内子町",
       "heading_status": null,
       "heading_links": [
@@ -415,6 +432,7 @@
       "municipality_code": "38442",
       "municipality_name": "伊方町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "38442　伊方町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -429,6 +447,7 @@
       "municipality_code": "38484",
       "municipality_name": "松野町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "38484　松野町",
       "heading_status": null,
       "heading_links": [
@@ -457,6 +476,7 @@
       "municipality_code": "38488",
       "municipality_name": "鬼北町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "38488　鬼北町",
       "heading_status": null,
       "heading_links": [
@@ -485,6 +505,7 @@
       "municipality_code": "38506",
       "municipality_name": "愛南町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "38506　愛南町",
       "heading_status": null,
       "heading_links": [

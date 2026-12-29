@@ -1,10 +1,11 @@
 {
-  "schema_version": "1.0",
+  "schema_version": "1.1",
   "prefecture_code": "17",
   "prefecture_name": "石川県",
   "region_block": "北陸",
   "source_title": "埋蔵文化財包蔵地照会記載例一覧",
   "export_date": "2026-12-29",
+  "prefecture_retrieved_date": null,
   "prefecture_materials": [
     {
       "kind": "prefecture_summary",
@@ -23,6 +24,7 @@
       "municipality_code": "17201",
       "municipality_name": "金沢市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "17201　金沢市",
       "heading_status": null,
       "heading_links": [
@@ -51,6 +53,7 @@
       "municipality_code": "17202",
       "municipality_name": "七尾市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "17202　七尾市",
       "heading_status": null,
       "heading_links": [
@@ -79,6 +82,7 @@
       "municipality_code": "17203",
       "municipality_name": "小松市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "17203　小松市",
       "heading_status": null,
       "heading_links": [
@@ -107,6 +111,7 @@
       "municipality_code": "17204",
       "municipality_name": "輪島市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "17204　輪島市",
       "heading_status": null,
       "heading_links": [
@@ -135,6 +140,7 @@
       "municipality_code": "17205",
       "municipality_name": "珠洲市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "17205　珠洲市（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -149,6 +155,7 @@
       "municipality_code": "17206",
       "municipality_name": "加賀市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "17206　加賀市",
       "heading_status": null,
       "heading_links": [
@@ -177,6 +184,7 @@
       "municipality_code": "17207",
       "municipality_name": "羽咋市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "17207　羽咋市",
       "heading_status": null,
       "heading_links": [
@@ -205,6 +213,7 @@
       "municipality_code": "17209",
       "municipality_name": "かほく市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "17209　かほく市",
       "heading_status": null,
       "heading_links": [
@@ -233,6 +242,7 @@
       "municipality_code": "17210",
       "municipality_name": "白山市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "17210　白山市",
       "heading_status": null,
       "heading_links": [
@@ -261,6 +271,7 @@
       "municipality_code": "17211",
       "municipality_name": "能美市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "17211　能美市",
       "heading_status": null,
       "heading_links": [
@@ -289,6 +300,7 @@
       "municipality_code": "17212",
       "municipality_name": "野々市市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "17212　野々市市",
       "heading_status": null,
       "heading_links": [
@@ -317,6 +329,7 @@
       "municipality_code": "17324",
       "municipality_name": "川北町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "17324　川北町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -331,6 +344,7 @@
       "municipality_code": "17361",
       "municipality_name": "津幡町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "17361　津幡町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -345,6 +359,7 @@
       "municipality_code": "17365",
       "municipality_name": "内灘町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "17365　内灘町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -359,6 +374,7 @@
       "municipality_code": "17384",
       "municipality_name": "志賀町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "17384　志賀町",
       "heading_status": null,
       "heading_links": [
@@ -387,6 +403,7 @@
       "municipality_code": "17386",
       "municipality_name": "宝達志水町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "17386　宝達志水町",
       "heading_status": null,
       "heading_links": [
@@ -415,6 +432,7 @@
       "municipality_code": "17407",
       "municipality_name": "中能登町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "17407　中能登町",
       "heading_status": null,
       "heading_links": [
@@ -443,6 +461,7 @@
       "municipality_code": "17461",
       "municipality_name": "穴水町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "17461　穴水町",
       "heading_status": null,
       "heading_links": [
@@ -471,6 +490,7 @@
       "municipality_code": "17463",
       "municipality_name": "能登町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "17463　能登町",
       "heading_status": null,
       "heading_links": [

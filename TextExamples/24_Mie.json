@@ -1,10 +1,11 @@
 {
-  "schema_version": "1.0",
+  "schema_version": "1.1",
   "prefecture_code": "24",
   "prefecture_name": "三重県",
   "region_block": "東海（中部）",
   "source_title": "埋蔵文化財包蔵地照会記載例一覧",
   "export_date": "2026-12-29",
+  "prefecture_retrieved_date": null,
   "prefecture_materials": [
     {
       "kind": "prefecture_summary",
@@ -23,6 +24,7 @@
       "municipality_code": "24201",
       "municipality_name": "津市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "24201　津市",
       "heading_status": null,
       "heading_links": [
@@ -51,6 +53,7 @@
       "municipality_code": "24202",
       "municipality_name": "四日市市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "24202　四日市市",
       "heading_status": null,
       "heading_links": [
@@ -79,6 +82,7 @@
       "municipality_code": "24203",
       "municipality_name": "伊勢市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "24203　伊勢市",
       "heading_status": null,
       "heading_links": [
@@ -107,6 +111,7 @@
       "municipality_code": "24204",
       "municipality_name": "松阪市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "24204　松阪市",
       "heading_status": null,
       "heading_links": [
@@ -135,6 +140,7 @@
       "municipality_code": "24205",
       "municipality_name": "桑名市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "24205　桑名市",
       "heading_status": null,
       "heading_links": [
@@ -163,6 +169,7 @@
       "municipality_code": "24207",
       "municipality_name": "鈴鹿市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "24207　鈴鹿市",
       "heading_status": null,
       "heading_links": [
@@ -191,6 +198,7 @@
       "municipality_code": "24208",
       "municipality_name": "名張市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "24208　名張市",
       "heading_status": null,
       "heading_links": [
@@ -219,6 +227,7 @@
       "municipality_code": "24209",
       "municipality_name": "尾鷲市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "24209　尾鷲市（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -233,6 +242,7 @@
       "municipality_code": "24210",
       "municipality_name": "亀山市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "24210　亀山市",
       "heading_status": null,
       "heading_links": [
@@ -261,6 +271,7 @@
       "municipality_code": "24211",
       "municipality_name": "鳥羽市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "24211　鳥羽市",
       "heading_status": null,
       "heading_links": [
@@ -289,6 +300,7 @@
       "municipality_code": "24212",
       "municipality_name": "熊野市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "24212　熊野市（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -303,6 +315,7 @@
       "municipality_code": "24214",
       "municipality_name": "いなべ市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "24214　いなべ市",
       "heading_status": null,
       "heading_links": [
@@ -331,6 +344,7 @@
       "municipality_code": "24215",
       "municipality_name": "志摩市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "24215　志摩市",
       "heading_status": null,
       "heading_links": [
@@ -359,6 +373,7 @@
       "municipality_code": "24216",
       "municipality_name": "伊賀市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "24216　伊賀市",
       "heading_status": null,
       "heading_links": [
@@ -387,6 +402,7 @@
       "municipality_code": "24303",
       "municipality_name": "木曽岬町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "24303　木曽岬町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -401,6 +417,7 @@
       "municipality_code": "24324",
       "municipality_name": "東員町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "24324　東員町",
       "heading_status": null,
       "heading_links": [
@@ -429,6 +446,7 @@
       "municipality_code": "24341",
       "municipality_name": "菰野町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "24341　菰野町",
       "heading_status": null,
       "heading_links": [
@@ -457,6 +475,7 @@
       "municipality_code": "24343",
       "municipality_name": "朝日町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "24343　朝日町",
       "heading_status": null,
       "heading_links": [
@@ -485,6 +504,7 @@
       "municipality_code": "24344",
       "municipality_name": "川越町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "24344　川越町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -499,6 +519,7 @@
       "municipality_code": "24441",
       "municipality_name": "多気町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "24441　多気町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -513,6 +534,7 @@
       "municipality_code": "24442",
       "municipality_name": "明和町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "24442　明和町",
       "heading_status": null,
       "heading_links": [
@@ -541,6 +563,7 @@
       "municipality_code": "24443",
       "municipality_name": "大台町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "24443　大台町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -555,6 +578,7 @@
       "municipality_code": "24461",
       "municipality_name": "玉城町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "24461　玉城町",
       "heading_status": null,
       "heading_links": [
@@ -583,6 +607,7 @@
       "municipality_code": "24470",
       "municipality_name": "度会町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "24470　度会町",
       "heading_status": null,
       "heading_links": [
@@ -611,6 +636,7 @@
       "municipality_code": "24471",
       "municipality_name": "大紀町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "24471　大紀町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -625,6 +651,7 @@
       "municipality_code": "24472",
       "municipality_name": "南伊勢町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "24472　南伊勢町",
       "heading_status": null,
       "heading_links": [
@@ -653,6 +680,7 @@
       "municipality_code": "24543",
       "municipality_name": "紀北町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "24543　紀北町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -667,6 +695,7 @@
       "municipality_code": "24561",
       "municipality_name": "御浜町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "24561　御浜町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -681,6 +710,7 @@
       "municipality_code": "24562",
       "municipality_name": "紀宝町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "24562　紀宝町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],

@@ -1,10 +1,11 @@
 {
-  "schema_version": "1.0",
+  "schema_version": "1.1",
   "prefecture_code": "22",
   "prefecture_name": "静岡県",
   "region_block": "東海（中部）",
   "source_title": "埋蔵文化財包蔵地照会記載例一覧",
   "export_date": "2026-12-29",
+  "prefecture_retrieved_date": null,
   "prefecture_materials": [
     {
       "kind": "prefecture_summary",
@@ -23,6 +24,7 @@
       "municipality_code": "22100",
       "municipality_name": "静岡市",
       "municipality_type": "政令指定市",
+      "retrieved_date": "2026-12-28",
       "heading_text": "22100　静岡市",
       "heading_status": null,
       "heading_links": [
@@ -51,6 +53,7 @@
       "municipality_code": "22130",
       "municipality_name": "浜松市",
       "municipality_type": "政令指定市",
+      "retrieved_date": "2026-12-28",
       "heading_text": "22130　浜松市",
       "heading_status": null,
       "heading_links": [
@@ -79,6 +82,7 @@
       "municipality_code": "22203",
       "municipality_name": "沼津市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "22203　沼津市",
       "heading_status": null,
       "heading_links": [
@@ -107,6 +111,7 @@
       "municipality_code": "22205",
       "municipality_name": "熱海市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "22205　熱海市",
       "heading_status": null,
       "heading_links": [
@@ -135,6 +140,7 @@
       "municipality_code": "22206",
       "municipality_name": "三島市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "22206　三島市",
       "heading_status": null,
       "heading_links": [
@@ -163,6 +169,7 @@
       "municipality_code": "22207",
       "municipality_name": "富士宮市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "22207　富士宮市",
       "heading_status": null,
       "heading_links": [
@@ -191,6 +198,7 @@
       "municipality_code": "22208",
       "municipality_name": "伊東市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "22208　伊東市",
       "heading_status": null,
       "heading_links": [
@@ -219,6 +227,7 @@
       "municipality_code": "22209",
       "municipality_name": "島田市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "22209　島田市",
       "heading_status": null,
       "heading_links": [
@@ -247,6 +256,7 @@
       "municipality_code": "22210",
       "municipality_name": "富士市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "22210　富士市",
       "heading_status": null,
       "heading_links": [
@@ -275,6 +285,7 @@
       "municipality_code": "22211",
       "municipality_name": "磐田市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "22211　磐田市",
       "heading_status": null,
       "heading_links": [
@@ -303,6 +314,7 @@
       "municipality_code": "22212",
       "municipality_name": "焼津市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "22212　焼津市",
       "heading_status": null,
       "heading_links": [
@@ -331,6 +343,7 @@
       "municipality_code": "22213",
       "municipality_name": "掛川市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "22213　掛川市",
       "heading_status": null,
       "heading_links": [
@@ -359,6 +372,7 @@
       "municipality_code": "22214",
       "municipality_name": "藤枝市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "22214　藤枝市",
       "heading_status": null,
       "heading_links": [
@@ -387,6 +401,7 @@
       "municipality_code": "22215",
       "municipality_name": "御殿場市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "22215　御殿場市",
       "heading_status": null,
       "heading_links": [
@@ -415,6 +430,7 @@
       "municipality_code": "22216",
       "municipality_name": "袋井市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "22216　袋井市",
       "heading_status": null,
       "heading_links": [
@@ -443,6 +459,7 @@
       "municipality_code": "22219",
       "municipality_name": "下田市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "22219　下田市",
       "heading_status": null,
       "heading_links": [
@@ -471,6 +488,7 @@
       "municipality_code": "22220",
       "municipality_name": "裾野市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "22220　裾野市",
       "heading_status": null,
       "heading_links": [
@@ -499,6 +517,7 @@
       "municipality_code": "22221",
       "municipality_name": "湖西市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "22221　湖西市",
       "heading_status": null,
       "heading_links": [
@@ -527,6 +546,7 @@
       "municipality_code": "22222",
       "municipality_name": "伊豆市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "22222　伊豆市",
       "heading_status": null,
       "heading_links": [
@@ -555,6 +575,7 @@
       "municipality_code": "22223",
       "municipality_name": "御前崎市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "22223　御前崎市",
       "heading_status": null,
       "heading_links": [
@@ -583,6 +604,7 @@
       "municipality_code": "22224",
       "municipality_name": "菊川市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "22224　菊川市",
       "heading_status": null,
       "heading_links": [
@@ -611,6 +633,7 @@
       "municipality_code": "22225",
       "municipality_name": "伊豆の国市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "22225　伊豆の国市",
       "heading_status": null,
       "heading_links": [
@@ -639,6 +662,7 @@
       "municipality_code": "22226",
       "municipality_name": "牧之原市",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "22226　牧之原市（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -653,6 +677,7 @@
       "municipality_code": "22301",
       "municipality_name": "東伊豆町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "22301　東伊豆町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -667,6 +692,7 @@
       "municipality_code": "22302",
       "municipality_name": "河津町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "22302　河津町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -681,6 +707,7 @@
       "municipality_code": "22304",
       "municipality_name": "南伊豆町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "22304　南伊豆町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -695,6 +722,7 @@
       "municipality_code": "22305",
       "municipality_name": "松崎町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "22305　松崎町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -709,6 +737,7 @@
       "municipality_code": "22306",
       "municipality_name": "西伊豆町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "22306　西伊豆町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -723,6 +752,7 @@
       "municipality_code": "22325",
       "municipality_name": "函南町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "22325　函南町",
       "heading_status": null,
       "heading_links": [
@@ -751,6 +781,7 @@
       "municipality_code": "22341",
       "municipality_name": "清水町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "22341　清水町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -765,6 +796,7 @@
       "municipality_code": "22342",
       "municipality_name": "長泉町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "22342　長泉町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -779,6 +811,7 @@
       "municipality_code": "22344",
       "municipality_name": "小山町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "22344　小山町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -793,6 +826,7 @@
       "municipality_code": "22424",
       "municipality_name": "吉田町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "22424　吉田町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
@@ -807,6 +841,7 @@
       "municipality_code": "22429",
       "municipality_name": "川根本町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "22429　川根本町",
       "heading_status": null,
       "heading_links": [
@@ -835,6 +870,7 @@
       "municipality_code": "22461",
       "municipality_name": "森町",
       "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
       "heading_text": "22461　森町",
       "heading_status": null,
       "heading_links": [
