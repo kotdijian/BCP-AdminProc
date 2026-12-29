@@ -260,7 +260,7 @@
       "source_catalog": {
         "collected_url": "https://www.city.kaminoyama.yamagata.jp/soshiki/2.html",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },
@@ -476,7 +476,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.nakayama.yamagata.jp/soshiki/somu_kouho/shomukouhou/SectionList/368.html",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },
@@ -638,7 +638,7 @@
       "source_catalog": {
         "collected_url": "https://town.mogami.lg.jp/child/09life-study/01life-study.php",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },
@@ -653,7 +653,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.funagata.yamagata.jp/megami/900/040/20210904112844.html",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },
@@ -681,16 +681,45 @@
       "municipality_code": "06365",
       "municipality_name": "大蔵村",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-30",
       "heading_text": "06365　大蔵村（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.vill.ohkura.yamagata.jp/kosodate_kyoiku/kyoikuiinkai/index.html",
-        "additional_check_url": null,
-        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
+        "additional_check_url": "https://www.vill.ohkura.yamagata.jp/material/files/group/2/ohkura671.pdf#page=2",
+        "source_status": "再検索・原文収録（対象限定）"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "上竹野遺跡 ただいま発掘調査中！",
+          "links": [
+            {
+              "text": "上竹野遺跡 ただいま発掘調査中！",
+              "url": "https://www.vill.ohkura.yamagata.jp/material/files/group/2/ohkura671.pdf#page=2"
+            }
+          ]
+        },
+        {
+          "kind": "source_type",
+          "text": "PDF"
+        },
+        {
+          "kind": "excerpt",
+          "text": "埋蔵文化財包蔵地、いわゆる遺跡内で工事を計画する場合は、所管する教育委員会への届出や協議が必要となります。",
+          "links": [
+            {
+              "text": "PDF",
+              "url": "https://www.vill.ohkura.yamagata.jp/material/files/group/2/ohkura671.pdf#page=2"
+            }
+          ]
+        },
+        {
+          "kind": "note",
+          "text": "PDF2頁。多段組のうち一般的な手続説明を抜粋。"
+        }
+      ]
     },
     {
       "municipality_code": "06366",
@@ -733,7 +762,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.takahata.yamagata.jp/soshiki/1.html",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },
@@ -748,7 +777,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.kawanishi.yamagata.jp/kyoiku/kyoikuiinkai/kyouikuiinnmeibo.html",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },
@@ -778,7 +807,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.shirataka.lg.jp/1249.htm",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },

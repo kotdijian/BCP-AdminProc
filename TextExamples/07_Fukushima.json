@@ -466,16 +466,45 @@
       "municipality_code": "07301",
       "municipality_name": "桑折町",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-30",
       "heading_text": "07301　桑折町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.town.koori.fukushima.jp/soshiki/9/",
-        "additional_check_url": null,
-        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
+        "additional_check_url": "https://www.town.koori.fukushima.jp/uploaded/attachment/2139.pdf#page=5",
+        "source_status": "再検索・原文収録（対象限定）"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "桑折町歴史的風致維持向上計画 第5章",
+          "links": [
+            {
+              "text": "桑折町歴史的風致維持向上計画 第5章",
+              "url": "https://www.town.koori.fukushima.jp/uploaded/attachment/2139.pdf#page=5"
+            }
+          ]
+        },
+        {
+          "kind": "source_type",
+          "text": "PDF"
+        },
+        {
+          "kind": "excerpt",
+          "text": "本町における周知の埋蔵文化財包蔵地は、98か所存在する。これらは、地域の歴史を語る重要な歴史的資料であり、文化財保護法に基づく保護が要求される。「桑折町埋蔵文化財地図」の改訂の際には、この地図を全世帯に配布し、周知を図ってきた。周知の埋蔵文化財包蔵地において土木工事等を行う際の届け出や、それ以外の場所で遺構が発見された場合の届出等について、その義務を徹底するとともに、福島県教育委員会の指導助言を受けながら、開発に係る関係者と十分な協議の上、保存を行っていく。",
+          "links": [
+            {
+              "text": "PDF",
+              "url": "https://www.town.koori.fukushima.jp/uploaded/attachment/2139.pdf#page=5"
+            }
+          ]
+        },
+        {
+          "kind": "note",
+          "text": "地図の全世帯配布実績と届出方針。"
+        }
+      ]
     },
     {
       "municipality_code": "07303",
@@ -503,7 +532,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.kawamata.lg.jp/soshiki/9/",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },

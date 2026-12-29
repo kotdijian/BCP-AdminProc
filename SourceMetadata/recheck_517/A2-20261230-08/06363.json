@@ -1,0 +1,67 @@
+{
+  "uid": "06363",
+  "time": "2026-12-30T01:31:16+09:00",
+  "query": "site:www.town.funagata.yamagata.jp \"舟形町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "ok",
+  "count": 4,
+  "hits": [
+    {
+      "title": "西ノ前遺跡｜縄文の女神サイト",
+      "rank": 1,
+      "url": "https://www.town.funagata.yamagata.jp/megami/020/20210903160937.html",
+      "reason": "既存資料と同一URL"
+    },
+    {
+      "title": "Public  Relations  Funagata",
+      "rank": 2,
+      "url": "https://www.town.funagata.yamagata.jp/s006/sugata/010/010/170/540/kouhou755all.pdf#page=8",
+      "reason": "検索表示から案内候補を特定できず"
+    },
+    {
+      "title": "特集①：西ノ前遺跡をわたしたちの誇りに",
+      "rank": 3,
+      "url": "https://www.town.funagata.yamagata.jp/s006/sugata/010/010/090/kouhou201305-p1_24.pdf#page=2",
+      "reason": "本文確認範囲で採録見送り。登録経緯"
+    },
+    {
+      "title": "Public  Relations  Funagata",
+      "rank": 4,
+      "url": "https://www.town.funagata.yamagata.jp/s006/sugata/010/010/170/040/kouhou20210723all.pdf#page=8",
+      "reason": "検索表示から案内候補を特定できず"
+    }
+  ],
+  "views": [
+    {
+      "rank": 3,
+      "time": "2026-12-30T01:31:17+09:00",
+      "method": "web.open 検索結果参照",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "prior": {
+    "url": "https://www.town.funagata.yamagata.jp/megami/020/20210903160937.html",
+    "time": "2026-12-30T01:31:16+09:00",
+    "method": "curl + HTMLParser",
+    "ocr_pages": [],
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.town.funagata.yamagata.jp/megami/020/20210903160937.html",
+    "sha256": "35ad2ea3b4e3428dce052c29f79dc987f90f0291c614f701553cc45597801713",
+    "content_type": "text/html",
+    "curl_code": 0,
+    "pages": 1,
+    "matches": 3,
+    "match_pages": [
+      1
+    ]
+  },
+  "decision": {
+    "note": "元資料の該当箇所・前後を抽出。代替検索4件。登録経緯"
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "uid": "07308",
+  "time": "2026-12-30T01:31:16+09:00",
+  "query": "site:www.town.kawamata.lg.jp \"川俣町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "ok",
+  "count": 4,
+  "hits": [
+    {
+      "title": "川俣町公有財産利活用事業（旧富田小学校） 提案要件書",
+      "rank": 1,
+      "url": "https://www.town.kawamata.lg.jp/uploaded/attachment/21988.pdf#page=3",
+      "reason": "本文確認範囲で採録見送り。特定用地の判定"
+    },
+    {
+      "title": "川俣町公有財産利活用事業（旧富田小学校） 提案要件書",
+      "rank": 2,
+      "url": "https://www.town.kawamata.lg.jp/uploaded/attachment/21988.pdf#page=9",
+      "reason": "本文確認範囲で採録見送り。特定用地の判定"
+    },
+    {
+      "title": "町からみなさんへの大切なお知らせです。",
+      "rank": 3,
+      "url": "https://www.town.kawamata.lg.jp/data/kouhoushi/pdf/202012/202012-16.pdf#page=1",
+      "reason": "検索表示から案内候補を特定できず"
+    },
+    {
+      "title": "2020 年 （令和2 年） | 755 No. --- |",
+      "rank": 4,
+      "url": "https://www.town.kawamata.lg.jp/data/kouhoushi/pdf/202012/202012.pdf#page=13",
+      "reason": "検索表示から案内候補を特定できず"
+    }
+  ],
+  "views": [
+    {
+      "rank": 1,
+      "time": "2026-12-30T01:31:17+09:00",
+      "method": "web.open 検索結果参照",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    },
+    {
+      "rank": 2,
+      "time": "2026-12-30T01:31:17+09:00",
+      "method": "web.open 検索結果参照",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "prior": {
+    "url": "https://www.town.kawamata.lg.jp/uploaded/attachment/11002.pdf#page=19",
+    "time": "2026-12-30T01:31:16+09:00",
+    "method": "curl + pdftotext -layout",
+    "ocr_pages": [],
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.town.kawamata.lg.jp/uploaded/attachment/11002.pdf#page=19",
+    "sha256": "ffd90a9cf40ca41b68c980b0e7fddea41874f3c850d089e3a6aeaf66ad32f1e6",
+    "content_type": "application/pdf",
+    "curl_code": 0,
+    "pages": 24,
+    "matches": 2,
+    "match_pages": [
+      12,
+      19
+    ]
+  },
+  "decision": {
+    "note": "元資料の該当箇所・前後を抽出。代替検索4件。特定用地の判定"
+  }
+}

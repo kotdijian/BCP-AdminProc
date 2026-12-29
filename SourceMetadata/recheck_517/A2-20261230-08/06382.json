@@ -1,0 +1,49 @@
+{
+  "uid": "06382",
+  "time": "2026-12-30T01:31:16+09:00",
+  "query": "site:town.kawanishi.yamagata.jp \"川西町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "ok",
+  "count": 3,
+  "hits": [
+    {
+      "title": "K A W A N I S H I   P U B L I C   R E L A T I O N S",
+      "rank": 1,
+      "url": "https://www.town.kawanishi.yamagata.jp/choho/2013-1015-1419.pdf#page=6",
+      "reason": "検索表示から案内候補を特定できず"
+    },
+    {
+      "title": "## 主要課題・計画（P）・進捗状況（平成26年度末現在）",
+      "rank": 2,
+      "url": "https://www.town.kawanishi.yamagata.jp/machinojoho/gyozaisei/h26naibuhyoka.pdf#page=6",
+      "reason": "検索表示から案内候補を特定できず"
+    },
+    {
+      "title": "cover　フレンドリ",
+      "rank": 3,
+      "url": "https://www.town.kawanishi.yamagata.jp/choho/08kawanishi.pdf#page=2",
+      "reason": "検索表示から案内候補を特定できず"
+    }
+  ],
+  "views": [],
+  "prior": {
+    "url": "https://town.kawanishi.yamagata.jp/reiki_int/reiki_honbun/c430RG00000245.html?id=j10",
+    "time": "2026-12-30T01:31:16+09:00",
+    "method": "curl + HTMLParser",
+    "ocr_pages": [],
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://town.kawanishi.yamagata.jp/reiki_int/reiki_honbun/c430RG00000245.html",
+    "sha256": "d4ffcf08eca99b8a9dba0138a26ff8ae730964e7319998d68bdb558f30f93f78",
+    "content_type": "text/html",
+    "curl_code": 0,
+    "pages": 1,
+    "matches": 8,
+    "match_pages": [
+      1
+    ]
+  },
+  "decision": {
+    "note": "元資料の該当箇所・前後を抽出。代替検索3件。施設条例"
+  }
+}

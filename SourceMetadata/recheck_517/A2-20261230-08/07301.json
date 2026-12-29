@@ -1,0 +1,75 @@
+{
+  "uid": "07301",
+  "time": "2026-12-30T01:31:16+09:00",
+  "query": "site:www.town.koori.fukushima.jp \"桑折町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "ok",
+  "count": 3,
+  "hits": [
+    {
+      "title": "桑折町歴史的風致維持向上計画_第５章",
+      "rank": 1,
+      "url": "https://www.town.koori.fukushima.jp/uploaded/attachment/2139.pdf#page=5",
+      "reason": "地図の全世帯配布実績と届出方針。"
+    },
+    {
+      "title": "の方針本町には、史跡１件、重要文化財(建造物)１件、県重要文化財(建造物)１件、県重要文化財(美術工芸品)５件、県重要文化財(考古資料)２件、町指定文化財２５件がある。平成 24 年(2012) 2 月、本町は東日本大震災と原発事故災害からの復興を実現するため",
+      "rank": 2,
+      "url": "https://www.town.koori.fukushima.jp/material/files/group/5/18500_70442_misc.pdf#page=5",
+      "reason": "本文確認範囲で採録見送り。選択資料を優先"
+    },
+    {
+      "title": "桑折町歴史的風致維持向上計画_第５章",
+      "rank": 3,
+      "url": "https://www.town.koori.fukushima.jp/uploaded/attachment/2139.pdf#page=17",
+      "reason": "候補上限外"
+    }
+  ],
+  "views": [
+    {
+      "rank": 1,
+      "time": "2026-12-30T01:31:17+09:00",
+      "method": "web.open 検索結果参照",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    },
+    {
+      "rank": 2,
+      "time": "2026-12-30T01:31:17+09:00",
+      "method": "web.open 検索結果参照",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "decision": {
+    "rank": 1,
+    "title": "桑折町歴史的風致維持向上計画 第5章",
+    "quote": "本町における周知の埋蔵文化財包蔵地は、98か所存在する。これらは、地域の歴史を語る重要な歴史的資料であり、文化財保護法に基づく保護が要求される。「桑折町埋蔵文化財地図」の改訂の際には、この地図を全世帯に配布し、周知を図ってきた。周知の埋蔵文化財包蔵地において土木工事等を行う際の届け出や、それ以外の場所で遺構が発見された場合の届出等について、その義務を徹底するとともに、福島県教育委員会の指導助言を受けながら、開発に係る関係者と十分な協議の上、保存を行っていく。",
+    "note": "地図の全世帯配布実績と届出方針。"
+  },
+  "prior": {
+    "url": "https://www.town.koori.fukushima.jp/uploaded/attachment/2158.pdf#page=40",
+    "time": "2026-12-30T01:31:16+09:00",
+    "method": "curl + pdftotext -layout",
+    "ocr_pages": [],
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.town.koori.fukushima.jp/uploaded/attachment/2158.pdf#page=40",
+    "sha256": "f7e9bceb7b137b74ffc5e61f8c339bf6d0eb94bd1aee3982388df1c644396b77",
+    "content_type": "application/pdf",
+    "curl_code": 0,
+    "pages": 53,
+    "matches": 2,
+    "match_pages": [
+      40
+    ]
+  }
+}

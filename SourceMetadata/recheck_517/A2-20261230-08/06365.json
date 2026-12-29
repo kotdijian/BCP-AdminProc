@@ -1,0 +1,33 @@
+{
+  "uid": "06365",
+  "time": "2026-12-30T01:31:16+09:00",
+  "query": "site:www.vill.ohkura.yamagata.jp \"大蔵村\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "zero",
+  "count": 0,
+  "hits": [],
+  "views": [],
+  "decision": {
+    "rank": -1,
+    "title": "上竹野遺跡 ただいま発掘調査中！",
+    "quote": "埋蔵文化財包蔵地、いわゆる遺跡内で工事を計画する場合は、所管する教育委員会への届出や協議が必要となります。",
+    "note": "PDF2頁。多段組のうち一般的な手続説明を抜粋。"
+  },
+  "prior": {
+    "url": "https://www.vill.ohkura.yamagata.jp/material/files/group/2/ohkura671.pdf#page=2",
+    "time": "2026-12-30T01:31:16+09:00",
+    "method": "curl + pdftotext -layout",
+    "ocr_pages": [],
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.vill.ohkura.yamagata.jp/material/files/group/2/ohkura671.pdf#page=2",
+    "sha256": "bc9650ecb4dea984aec85f5dccea12fbf1f6e98bee0fd9c0eb7b7295af7ce89e",
+    "content_type": "application/pdf",
+    "curl_code": 0,
+    "pages": 9,
+    "matches": 7,
+    "match_pages": [
+      2
+    ]
+  }
+}

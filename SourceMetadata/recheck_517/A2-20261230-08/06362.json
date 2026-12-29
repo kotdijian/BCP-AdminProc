@@ -1,0 +1,30 @@
+{
+  "uid": "06362",
+  "time": "2026-12-30T01:31:16+09:00",
+  "query": "site:town.mogami.lg.jp \"最上町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "zero",
+  "count": 0,
+  "hits": [],
+  "views": [],
+  "prior": {
+    "url": "https://town.mogami.lg.jp/culture/01rekishi-shiseki/25rekishi-mizukida.php",
+    "time": "2026-12-30T01:31:16+09:00",
+    "method": "curl + HTMLParser",
+    "ocr_pages": [],
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://town.mogami.lg.jp/culture/01rekishi-shiseki/25rekishi-mizukida.php",
+    "sha256": "3adb230527b5c70b70058717cbf6b8b685ab25842614533454b4fdae5eb1fa55",
+    "content_type": "text/html",
+    "curl_code": 0,
+    "pages": 1,
+    "matches": 1,
+    "match_pages": [
+      1
+    ]
+  },
+  "decision": {
+    "note": "元資料の該当箇所・前後を抽出。代替検索0件。資料提供"
+  }
+}

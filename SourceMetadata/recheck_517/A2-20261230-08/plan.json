@@ -1,0 +1,30 @@
+{
+  "batch_id": "A2-20261230-08",
+  "base": "c175cb32d7ba3dbd370634f646564165bf832d39",
+  "group": "A2",
+  "scope": "前回候補URLを再取得し埋蔵文化財・包蔵地の前後や表を確認。公式ドメインで代替資料を各1式上位5件、関連性上位2資料まで本文確認。同一資料は再取得の補完に使用。検索断片のみの採録不可。取得不能・未確定は留保。",
+  "references": {
+    "06207": "https://www.city.kaminoyama.yamagata.jp/uploaded/life/36863_102876_misc.pdf#page=10",
+    "06302": "https://www.town.nakayama.yamagata.jp/material/files/group/2/gikai22.pdf#page=6",
+    "06362": "https://town.mogami.lg.jp/culture/01rekishi-shiseki/25rekishi-mizukida.php",
+    "06363": "https://www.town.funagata.yamagata.jp/megami/020/20210903160937.html",
+    "06365": "https://www.vill.ohkura.yamagata.jp/material/files/group/2/ohkura671.pdf#page=2",
+    "06381": "https://www.town.takahata.yamagata.jp/soshiki/14/1023.html",
+    "06382": "https://town.kawanishi.yamagata.jp/reiki_int/reiki_honbun/c430RG00000245.html?id=j10",
+    "06402": "https://www.town.shirataka.lg.jp/secure/4620/chapter2-hajimeni.pdf#page=2",
+    "07301": "https://www.town.koori.fukushima.jp/uploaded/attachment/2158.pdf#page=40",
+    "07308": "https://www.town.kawamata.lg.jp/uploaded/attachment/11002.pdf#page=19"
+  },
+  "queries": {
+    "06207": "site:www.city.kaminoyama.yamagata.jp \"上山市\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "06302": "site:www.town.nakayama.yamagata.jp \"中山町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "06362": "site:town.mogami.lg.jp \"最上町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "06363": "site:www.town.funagata.yamagata.jp \"舟形町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "06365": "site:www.vill.ohkura.yamagata.jp \"大蔵村\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "06381": "site:www.town.takahata.yamagata.jp \"高畠町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "06382": "site:town.kawanishi.yamagata.jp \"川西町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "06402": "site:www.town.shirataka.lg.jp \"白鷹町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "07301": "site:www.town.koori.fukushima.jp \"桑折町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "07308": "site:www.town.kawamata.lg.jp \"川俣町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)"
+  }
+}

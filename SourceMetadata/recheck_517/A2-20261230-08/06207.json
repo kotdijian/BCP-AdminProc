@@ -1,0 +1,38 @@
+{
+  "uid": "06207",
+  "time": "2026-12-30T01:31:16+09:00",
+  "query": "site:www.city.kaminoyama.yamagata.jp \"上山市\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "ok",
+  "count": 1,
+  "hits": [
+    {
+      "title": "中身.indd",
+      "rank": 1,
+      "url": "https://www.city.kaminoyama.yamagata.jp/uploaded/life/36863_102876_misc.pdf#page=10",
+      "reason": "既存資料と同一URL"
+    }
+  ],
+  "views": [],
+  "prior": {
+    "url": "https://www.city.kaminoyama.yamagata.jp/uploaded/life/36863_102876_misc.pdf#page=10",
+    "time": "2026-12-30T01:31:16+09:00",
+    "method": "curl + pdftotext -layout",
+    "ocr_pages": [],
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.city.kaminoyama.yamagata.jp/uploaded/life/36863_102876_misc.pdf#page=10",
+    "sha256": "a088de452659c3f33ad10abc4fb331c25ad60749fdefd73ca14d663c32d62f51",
+    "content_type": "application/pdf",
+    "curl_code": 0,
+    "pages": 17,
+    "matches": 4,
+    "match_pages": [
+      10,
+      16
+    ]
+  },
+  "decision": {
+    "note": "元資料の該当箇所・前後を抽出。代替検索1件。史跡周辺の範囲"
+  }
+}

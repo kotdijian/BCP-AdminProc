@@ -1,0 +1,61 @@
+{
+  "uid": "06381",
+  "time": "2026-12-30T01:31:16+09:00",
+  "query": "site:www.town.takahata.yamagata.jp \"高畠町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "ok",
+  "count": 3,
+  "hits": [
+    {
+      "title": "表題不明",
+      "rank": 1,
+      "url": "https://www.town.takahata.yamagata.jp/reiki/index_031.html",
+      "reason": "検索表示から案内候補を特定できず"
+    },
+    {
+      "title": "広報7月号2013高印.indd",
+      "rank": 2,
+      "url": "https://www.town.takahata.yamagata.jp/uploaded/attachment/1826.pdf#page=4",
+      "reason": "本文確認範囲で採録見送り。資料館紹介"
+    },
+    {
+      "title": "広報7月号2013高印.indd",
+      "rank": 3,
+      "url": "https://www.town.takahata.yamagata.jp/uploaded/attachment/1823.pdf#page=15",
+      "reason": "検索表示から案内候補を特定できず"
+    }
+  ],
+  "views": [
+    {
+      "rank": 2,
+      "time": "2026-12-30T01:31:17+09:00",
+      "method": "web.open 検索結果参照",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "prior": {
+    "url": "https://www.town.takahata.yamagata.jp/soshiki/14/1023.html",
+    "time": "2026-12-30T01:31:16+09:00",
+    "method": "curl + HTMLParser",
+    "ocr_pages": [],
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.town.takahata.yamagata.jp/soshiki/14/1023.html",
+    "sha256": "d801b2fb2247dcd0bebb8b19b4b3ed11f073d0521411636a428cd4d5fbb09f0d",
+    "content_type": "text/html",
+    "curl_code": 0,
+    "pages": 1,
+    "matches": 1,
+    "match_pages": [
+      1
+    ]
+  },
+  "decision": {
+    "note": "元資料の該当箇所・前後を抽出。代替検索3件。資料館紹介"
+  }
+}

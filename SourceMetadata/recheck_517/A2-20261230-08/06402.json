@@ -1,0 +1,30 @@
+{
+  "uid": "06402",
+  "time": "2026-12-30T01:31:16+09:00",
+  "query": "site:www.town.shirataka.lg.jp \"白鷹町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "zero",
+  "count": 0,
+  "hits": [],
+  "views": [],
+  "prior": {
+    "url": "https://www.town.shirataka.lg.jp/secure/4620/chapter2-hajimeni.pdf#page=2",
+    "time": "2026-12-30T01:31:16+09:00",
+    "method": "curl + pdftotext -layout",
+    "ocr_pages": [],
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.town.shirataka.lg.jp/secure/4620/chapter2-hajimeni.pdf#page=2",
+    "sha256": "ff30a29e358e9358476fafa8856b87f310dfa2be9cf6fbceb34254e39e6666c3",
+    "content_type": "application/pdf",
+    "curl_code": 0,
+    "pages": 4,
+    "matches": 3,
+    "match_pages": [
+      2
+    ]
+  },
+  "decision": {
+    "note": "元資料の該当箇所・前後を抽出。代替検索0件。台帳作成史"
+  }
+}
