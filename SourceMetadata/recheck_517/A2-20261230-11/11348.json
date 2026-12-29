@@ -1,0 +1,95 @@
+{
+  "uid": "11348",
+  "time": "2026-12-30T01:33:30+09:00",
+  "query": "site:www.town.hatoyama.saitama.jp \"鳩山町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "ok",
+  "count": 5,
+  "hits": [
+    {
+      "title": "国史跡指定範囲と周辺の埋蔵文化財包蔵地（石田遺跡）",
+      "rank": 1,
+      "url": "https://www.town.hatoyama.saitama.jp/data/doc/1764293856_doc_71_0.pdf#page=15",
+      "reason": "既存資料と同一URL"
+    },
+    {
+      "title": "## 2　主な関連法令等",
+      "rank": 2,
+      "url": "https://www.town.hatoyama.saitama.jp/data/doc/1764293856_doc_71_0.pdf#page=14",
+      "reason": "既存資料と同一URL"
+    },
+    {
+      "title": "鳩山",
+      "rank": 3,
+      "url": "https://www.town.hatoyama.saitama.jp/data/doc/1770362433_doc_71_0.pdf#page=14",
+      "reason": "本文確認範囲で採録見送り。個別区域と法令一覧"
+    },
+    {
+      "title": "# 鳩山太陽光発電所　法令と工事概要",
+      "rank": 4,
+      "url": "https://www.town.hatoyama.saitama.jp/data/doc/1662005669_doc_5_0.pdf#page=7",
+      "reason": "本文確認範囲で採録見送り。個別区域と法令一覧"
+    },
+    {
+      "title": "様式第1 号(第2 条関係)",
+      "rank": 5,
+      "url": "https://www.town.hatoyama.saitama.jp/data/doc/1662000189_doc_5_0.pdf#page=6",
+      "reason": "候補上限外"
+    }
+  ],
+  "views": [
+    {
+      "rank": 3,
+      "time": "2026-12-30T01:33:31+09:00",
+      "method": "web.open 検索結果参照",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    },
+    {
+      "rank": 4,
+      "time": "2026-12-30T01:33:31+09:00",
+      "method": "web.open 検索結果参照",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "prior": {
+    "url": "https://www.town.hatoyama.saitama.jp/data/doc/1764293856_doc_71_0.pdf#page=14",
+    "time": "2026-12-30T01:33:29+09:00",
+    "method": "curl + pdftotext -layout",
+    "ocr_pages": [],
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.town.hatoyama.saitama.jp/data/doc/1764293856_doc_71_0.pdf#page=14",
+    "sha256": "5f3fda685cb9f7b545144b819bb372f5084dd0a4ab2f1c9255e5dbc3d4b95f3b",
+    "content_type": "application/pdf",
+    "curl_code": 0,
+    "pages": 141,
+    "matches": 21,
+    "match_pages": [
+      14,
+      15,
+      16,
+      22,
+      106,
+      108,
+      110,
+      113,
+      114,
+      116,
+      139,
+      141
+    ]
+  },
+  "decision": {
+    "note": "元資料の該当箇所・前後を抽出。代替検索5件。個別区域と法令一覧"
+  }
+}

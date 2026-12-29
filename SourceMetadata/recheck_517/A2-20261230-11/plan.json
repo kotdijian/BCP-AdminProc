@@ -1,0 +1,30 @@
+{
+  "batch_id": "A2-20261230-11",
+  "base": "ac0a6a2f2cb2e2b16f4a199b99bc1ab45401e607",
+  "group": "A2",
+  "scope": "前回候補URLを再取得し埋蔵文化財・包蔵地の前後や表を確認。公式ドメインで代替資料を各1式上位5件、関連性上位2資料まで本文確認。同一資料は再取得の補完に使用。検索断片のみの採録不可。取得不能・未確定は留保。",
+  "references": {
+    "11327": "https://www.town.ogose.saitama.jp/material/files/group/14/r6jimukyokutenkentaisyour5.pdf#page=27",
+    "11348": "https://www.town.hatoyama.saitama.jp/data/doc/1764293856_doc_71_0.pdf#page=14",
+    "11362": "https://www.town.minano.saitama.jp/wp-content/uploads/2017/04/a5b4103f3a5ed15c31a0b915354706c7.pdf#page=7",
+    "12227": "https://www.city.urayasu.lg.jp/_res/projects/default_project/_page_/001/034/842/sekkeihenkougaido.pdf#page=11",
+    "12443": "https://www.town.onjuku.chiba.jp/content/files/kikakuzaiseika/kikaku/koukikihonkeikaku/kouki_keikaku_onjuku.pdf#page=62",
+    "14363": "https://town.matsuda.kanagawa.jp/uploaded/attachment/17037.pdf#page=20",
+    "14366": "https://www.town.kaisei.kanagawa.jp/div/suidou/pdf/kouikikapabukome/1kihonnkeikaku.pdf#page=20",
+    "15227": "https://www.city.tainai.niigata.jp/kurashi/kyoiku/bunkazai/documents/chiikikeikakuhonbunkanzenban.pdf#page=58",
+    "15361": "https://www.town.tagami.niigata.jp/fs/3/7/4/2/2/_/R02tennkennhyouka.pdf#page=18",
+    "15385": "https://www.town.aga.niigata.jp/material/files/group/14/R5agamachinokyoiku.pdf#page=12"
+  },
+  "queries": {
+    "11327": "site:www.town.ogose.saitama.jp \"越生町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "11348": "site:www.town.hatoyama.saitama.jp \"鳩山町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "11362": "site:www.town.minano.saitama.jp \"皆野町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "12227": "site:www.city.urayasu.lg.jp \"浦安市\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "12443": "site:www.town.onjuku.chiba.jp \"御宿町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "14363": "site:town.matsuda.kanagawa.jp \"松田町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "14366": "site:www.town.kaisei.kanagawa.jp \"開成町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "15227": "site:www.city.tainai.niigata.jp \"胎内市\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "15361": "site:www.town.tagami.niigata.jp \"田上町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "15385": "site:www.town.aga.niigata.jp \"阿賀町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)"
+  }
+}

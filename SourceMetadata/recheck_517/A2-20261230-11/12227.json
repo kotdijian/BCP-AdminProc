@@ -1,0 +1,50 @@
+{
+  "uid": "12227",
+  "time": "2026-12-30T01:33:30+09:00",
+  "query": "site:www.city.urayasu.lg.jp \"浦安市\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "ok",
+  "count": 1,
+  "hits": [
+    {
+      "title": "公文書（完結文書）の目録",
+      "rank": 1,
+      "url": "https://www.city.urayasu.lg.jp/_res/projects/default_project/_page_/001/047/110/6kyoudohakubutukan.pdf#page=22",
+      "reason": "本文確認範囲で採録見送り。公文書の表題・設計変更"
+    }
+  ],
+  "views": [
+    {
+      "rank": 1,
+      "time": "2026-12-30T01:33:31+09:00",
+      "method": "web.open 検索結果参照",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "prior": {
+    "url": "https://www.city.urayasu.lg.jp/_res/projects/default_project/_page_/001/034/842/sekkeihenkougaido.pdf#page=11",
+    "time": "2026-12-30T01:33:29+09:00",
+    "method": "curl + pdftotext -layout",
+    "ocr_pages": [],
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.city.urayasu.lg.jp/_res/projects/default_project/_page_/001/034/842/sekkeihenkougaido.pdf#page=11",
+    "sha256": "82ac7c6421b01d3d7a4cfb3bb93e3306c42b68938c66560fd94860272524fc65",
+    "content_type": "application/pdf",
+    "curl_code": 0,
+    "pages": 20,
+    "matches": 2,
+    "match_pages": [
+      11,
+      13
+    ]
+  },
+  "decision": {
+    "note": "元資料の該当箇所・前後を抽出。代替検索1件。公文書の表題・設計変更"
+  }
+}

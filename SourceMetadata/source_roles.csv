@@ -3173,6 +3173,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 11362,11362-S0001,collected_in_reclassification,,照会文未確認・関連資料,,reclassified_municipality,564,0,,unknown,
 11362,11362-S0002,prefecture_reference,,,,capital_7,158,0,,unknown,
 11362,11362-S0003,article93_evidence,,未確認,2026-12-29,reclassified_municipality,564,0,,unknown,
+11362,11362-S0004,additional_check,皆野町太陽光発電施設の設置に関するガイドライン,再検索・原文収録（対象限定）,2026-12-30,,,1,A2-20261230-11 PDF7頁。太陽光発電関係の表を列ごとに整理。,automatic,2026-12-30
 11363,11363-S0001,primary,埋蔵文化財調査について | 長瀞町役場,本文,2026-12-28,capital_7,159,0,,unknown,
 11363,11363-S0001,collected_in_reclassification,,本文,,reclassified_municipality,565,0,,unknown,
 11363,11363-S0002,map_or_map_entry,,,,capital_7,159,0,,unknown,

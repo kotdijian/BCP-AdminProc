@@ -644,7 +644,7 @@
       "source_catalog": {
         "collected_url": "https://www.city.tainai.niigata.jp/sangyo/syuugakuryokou.html",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },
@@ -728,7 +728,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.tagami.niigata.jp/docs/8628.html",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },
@@ -743,7 +743,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.aga.niigata.jp/agamachi_soshiki/shakai_kyoiku/index.html",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },

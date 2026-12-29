@@ -1385,7 +1385,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.ogose.saitama.jp/kamei/shogaigakushu/index.html",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": [
         {
@@ -1561,7 +1561,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.hatoyama.saitama.jp/gyousei/soshiki/gyoumu/syogaigakusyu.html",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": [
         {
@@ -1640,25 +1640,43 @@
       "municipality_code": "11362",
       "municipality_name": "皆野町",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-30",
       "heading_text": "11362　皆野町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.town.minano.saitama.jp/section/kyoiku/43/",
-        "additional_check_url": null,
-        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
+        "additional_check_url": "https://www.town.minano.saitama.jp/wp-content/uploads/2017/04/a5b4103f3a5ed15c31a0b915354706c7.pdf#page=7",
+        "source_status": "再検索・原文収録（対象限定）"
       },
       "paragraphs": [
         {
           "kind": "source_title",
-          "text": "社会教育推進の重点 | 秩父音頭のふる里 皆野町 埼玉県秩父郡皆野町ホームページ",
+          "text": "皆野町太陽光発電施設の設置に関するガイドライン",
           "links": [
             {
-              "text": "社会教育推進の重点 | 秩父音頭のふる里 皆野町 埼玉県秩父郡皆野町ホームページ",
-              "url": "https://www.town.minano.saitama.jp/section/kyoiku/43/"
+              "text": "皆野町太陽光発電施設の設置に関するガイドライン",
+              "url": "https://www.town.minano.saitama.jp/wp-content/uploads/2017/04/a5b4103f3a5ed15c31a0b915354706c7.pdf#page=7"
             }
           ]
+        },
+        {
+          "kind": "source_type",
+          "text": "PDF"
+        },
+        {
+          "kind": "excerpt",
+          "text": "文化財保護法（93）　周知の埋蔵文化財包蔵地（遺跡）の範囲内における建築・土木工事等　届出　皆野町教育委員会　0494-62-4563",
+          "links": [
+            {
+              "text": "PDF",
+              "url": "https://www.town.minano.saitama.jp/wp-content/uploads/2017/04/a5b4103f3a5ed15c31a0b915354706c7.pdf#page=7"
+            }
+          ]
+        },
+        {
+          "kind": "note",
+          "text": "PDF7頁。太陽光発電関係の表を列ごとに整理。"
         }
       ]
     },

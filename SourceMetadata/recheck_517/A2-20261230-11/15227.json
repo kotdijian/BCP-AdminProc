@@ -1,0 +1,54 @@
+{
+  "uid": "15227",
+  "time": "2026-12-30T01:33:30+09:00",
+  "query": "site:www.city.tainai.niigata.jp \"胎内市\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "ok",
+  "count": 1,
+  "hits": [
+    {
+      "title": "第7章　歴史文化遺産の保存・活用に関する措置",
+      "rank": 1,
+      "url": "https://www.city.tainai.niigata.jp/kurashi/kyoiku/bunkazai/documents/chiikikeikakuhonbunkanzenban.pdf#page=78",
+      "reason": "既存資料と同一URL"
+    }
+  ],
+  "views": [],
+  "prior": {
+    "url": "https://www.city.tainai.niigata.jp/kurashi/kyoiku/bunkazai/documents/chiikikeikakuhonbunkanzenban.pdf#page=58",
+    "time": "2026-12-30T01:33:29+09:00",
+    "method": "curl + pdftotext -layout",
+    "ocr_pages": [],
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.city.tainai.niigata.jp/kurashi/kyoiku/bunkazai/documents/chiikikeikakuhonbunkanzenban.pdf#page=58",
+    "sha256": "b282696ec9c7f9c32cd79cecb69f29457c982cfcd7a9be80c175badb38b5b2da",
+    "content_type": "application/pdf",
+    "curl_code": 0,
+    "pages": 181,
+    "matches": 102,
+    "match_pages": [
+      12,
+      26,
+      47,
+      48,
+      58,
+      78,
+      147,
+      155,
+      156,
+      157,
+      158,
+      159,
+      174,
+      175,
+      176,
+      177,
+      178,
+      179
+    ]
+  },
+  "decision": {
+    "note": "元資料の該当箇所・前後を抽出。代替検索1件。発掘・保存方針"
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "uid": "11327",
+  "time": "2026-12-30T01:33:30+09:00",
+  "query": "site:www.town.ogose.saitama.jp \"越生町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "ok",
+  "count": 5,
+  "hits": [
+    {
+      "title": "Microsoft Word - ②越生町開発行為等指導要綱　条文(P1-P11)",
+      "rank": 1,
+      "url": "https://www.town.ogose.saitama.jp/material/files/group/10/kaihatuyoukou.pdf#page=9",
+      "reason": "本文確認範囲で採録見送り。照会件数・地図整備方針"
+    },
+    {
+      "title": "令和6年度越生町教育委員会",
+      "rank": 2,
+      "url": "https://www.town.ogose.saitama.jp/material/files/group/14/r6jimukyokutenkentaisyour5.pdf#page=27",
+      "reason": "既存資料と同一URL"
+    },
+    {
+      "title": "越生表紙のみ.indd",
+      "rank": 3,
+      "url": "https://www.town.ogose.saitama.jp/material/files/group/3/dai6kouki_all.pdf#page=130",
+      "reason": "本文確認範囲で採録見送り。照会件数・地図整備方針"
+    },
+    {
+      "title": "越生町には、国指定２件、県指定１７件、町指定３７件、国登録５件をはじめとするさ",
+      "rank": 4,
+      "url": "https://www.town.ogose.saitama.jp/material/files/group/14/R6kyouikuyouranikkatsu6.pdf#page=34",
+      "reason": "候補上限外"
+    },
+    {
+      "title": "越 生 町 民 憲 章",
+      "rank": 5,
+      "url": "https://www.town.ogose.saitama.jp/material/files/group/14/R7kyouikuyouran.pdf#page=36",
+      "reason": "候補上限外"
+    }
+  ],
+  "views": [
+    {
+      "rank": 1,
+      "time": "2026-12-30T01:33:31+09:00",
+      "method": "web.open 検索結果参照",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    },
+    {
+      "rank": 3,
+      "time": "2026-12-30T01:33:31+09:00",
+      "method": "web.open 検索結果参照",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "prior": {
+    "url": "https://www.town.ogose.saitama.jp/material/files/group/14/r6jimukyokutenkentaisyour5.pdf#page=27",
+    "time": "2026-12-30T01:33:29+09:00",
+    "method": "curl + pdftotext -layout",
+    "ocr_pages": [],
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.town.ogose.saitama.jp/material/files/group/14/r6jimukyokutenkentaisyour5.pdf#page=27",
+    "sha256": "1abcce7dad7850b6739aa4ca56a1f1715da41fc9493309d811e239ad32f3bfdf",
+    "content_type": "application/pdf",
+    "curl_code": 0,
+    "pages": 38,
+    "matches": 3,
+    "match_pages": [
+      27
+    ]
+  },
+  "decision": {
+    "note": "元資料の該当箇所・前後を抽出。代替検索5件。照会件数・地図整備方針"
+  }
+}

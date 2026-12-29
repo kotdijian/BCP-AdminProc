@@ -1,0 +1,30 @@
+{
+  "uid": "14363",
+  "time": "2026-12-30T01:33:30+09:00",
+  "query": "site:town.matsuda.kanagawa.jp \"松田町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "zero",
+  "count": 0,
+  "hits": [],
+  "views": [],
+  "prior": {
+    "url": "https://town.matsuda.kanagawa.jp/uploaded/attachment/17037.pdf#page=20",
+    "time": "2026-12-30T01:33:29+09:00",
+    "method": "curl + pdftotext -layout",
+    "ocr_pages": [],
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://town.matsuda.kanagawa.jp/uploaded/attachment/17037.pdf#page=20",
+    "sha256": "f46f7890449880c9e65c5b0e76658b331d0cf37a554f09941336a82db583cd32",
+    "content_type": "application/pdf",
+    "curl_code": 0,
+    "pages": 141,
+    "matches": 3,
+    "match_pages": [
+      20
+    ]
+  },
+  "decision": {
+    "note": "元資料の該当箇所・前後を抽出。代替検索0件。個別事業の適用判定"
+  }
+}

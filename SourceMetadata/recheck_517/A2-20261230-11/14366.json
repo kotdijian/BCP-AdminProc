@@ -1,0 +1,49 @@
+{
+  "uid": "14366",
+  "time": "2026-12-30T01:33:30+09:00",
+  "query": "site:www.town.kaisei.kanagawa.jp \"開成町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "ok",
+  "count": 1,
+  "hits": [
+    {
+      "title": "<th>実施計画事業",
+      "rank": 1,
+      "url": "https://www.town.kaisei.kanagawa.jp/div/kikaku/pdf/keikaku/R4hyoukakekka.pdf#page=35",
+      "reason": "本文確認範囲で採録見送り。適用判定・届出実績"
+    }
+  ],
+  "views": [
+    {
+      "rank": 1,
+      "time": "2026-12-30T01:33:31+09:00",
+      "method": "web.open 検索結果参照",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "prior": {
+    "url": "https://www.town.kaisei.kanagawa.jp/div/suidou/pdf/kouikikapabukome/1kihonnkeikaku.pdf#page=20",
+    "time": "2026-12-30T01:33:29+09:00",
+    "method": "curl + pdftotext -layout",
+    "ocr_pages": [],
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.town.kaisei.kanagawa.jp/div/suidou/pdf/kouikikapabukome/1kihonnkeikaku.pdf#page=20",
+    "sha256": "f46f7890449880c9e65c5b0e76658b331d0cf37a554f09941336a82db583cd32",
+    "content_type": "application/pdf",
+    "curl_code": 0,
+    "pages": 141,
+    "matches": 3,
+    "match_pages": [
+      20
+    ]
+  },
+  "decision": {
+    "note": "元資料の該当箇所・前後を抽出。代替検索1件。適用判定・届出実績"
+  }
+}

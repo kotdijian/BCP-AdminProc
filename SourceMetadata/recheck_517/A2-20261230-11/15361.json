@@ -1,0 +1,56 @@
+{
+  "uid": "15361",
+  "time": "2026-12-30T01:33:30+09:00",
+  "query": "site:www.town.tagami.niigata.jp \"田上町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "ok",
+  "count": 2,
+  "hits": [
+    {
+      "title": "田上町教育委員会処務規程",
+      "rank": 1,
+      "url": "https://www.town.tagami.niigata.jp/reiki/reiki_honbun/e447RG00000190.html?id=j4",
+      "reason": "検索表示から案内候補を特定できず"
+    },
+    {
+      "title": "しては、加茂地域消防本部で購入する救助工作車の仕様の精査などに伴う防災対策事業費の増額、併せて第３表、地方債補正の限度額の増額をお願いするものであります。",
+      "rank": 2,
+      "url": "https://www.town.tagami.niigata.jp/fs/5/8/6/5/7/_/%E7%AC%AC%EF%BC%93%E5%9B%9E%E5%AE%9A%E4%BE%8B%E4%BC%9A.pdf#page=22",
+      "reason": "本文確認範囲で採録見送り。特定ほ場の試掘実績"
+    }
+  ],
+  "views": [
+    {
+      "rank": 2,
+      "time": "2026-12-30T01:33:31+09:00",
+      "method": "web.open 検索結果参照",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "prior": {
+    "url": "https://www.town.tagami.niigata.jp/fs/3/7/4/2/2/_/R02tennkennhyouka.pdf#page=18",
+    "time": "2026-12-30T01:33:29+09:00",
+    "method": "curl + pdftotext -layout",
+    "ocr_pages": [],
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.town.tagami.niigata.jp/fs/3/7/4/2/2/_/R02tennkennhyouka.pdf#page=18",
+    "sha256": "1a289710da1ac2aba18dc581947e9f0cae45aa0ae9ca08a7d589c112033fb90c",
+    "content_type": "application/pdf",
+    "curl_code": 0,
+    "pages": 31,
+    "matches": 4,
+    "match_pages": [
+      18,
+      30
+    ]
+  },
+  "decision": {
+    "note": "元資料の該当箇所・前後を抽出。代替検索2件。特定ほ場の試掘実績"
+  }
+}

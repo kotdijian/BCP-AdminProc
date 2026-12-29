@@ -1,0 +1,46 @@
+{
+  "uid": "11362",
+  "time": "2026-12-30T01:33:30+09:00",
+  "query": "site:www.town.minano.saitama.jp \"皆野町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "ok",
+  "count": 2,
+  "hits": [
+    {
+      "title": "<table id=\"e1\">",
+      "rank": 1,
+      "url": "https://www.town.minano.saitama.jp/wp-content/uploads/2017/04/a5b4103f3a5ed15c31a0b915354706c7.pdf#page=7",
+      "reason": "既存資料と同一URL"
+    },
+    {
+      "title": "皆野町太陽光発電設備の適正な設置等に関する条例施行規則",
+      "rank": 2,
+      "url": "https://www.town.minano.saitama.jp/reiki_int/reiki_honbun/e361RG00000973.html",
+      "reason": "検索表示から案内候補を特定できず"
+    }
+  ],
+  "views": [],
+  "decision": {
+    "rank": -1,
+    "title": "皆野町太陽光発電施設の設置に関するガイドライン",
+    "quote": "文化財保護法（93）　周知の埋蔵文化財包蔵地（遺跡）の範囲内における建築・土木工事等　届出　皆野町教育委員会　0494-62-4563",
+    "note": "PDF7頁。太陽光発電関係の表を列ごとに整理。"
+  },
+  "prior": {
+    "url": "https://www.town.minano.saitama.jp/wp-content/uploads/2017/04/a5b4103f3a5ed15c31a0b915354706c7.pdf#page=7",
+    "time": "2026-12-30T01:33:29+09:00",
+    "method": "curl + pdftotext -layout",
+    "ocr_pages": [],
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.town.minano.saitama.jp/wp-content/uploads/2017/04/a5b4103f3a5ed15c31a0b915354706c7.pdf#page=7",
+    "sha256": "5f3e54b59ef4a5db1fd4d8414daf1c9a4008d599132eb27e1faf9e1da9498ffb",
+    "content_type": "application/pdf",
+    "curl_code": 0,
+    "pages": 10,
+    "matches": 1,
+    "match_pages": [
+      7
+    ]
+  }
+}
