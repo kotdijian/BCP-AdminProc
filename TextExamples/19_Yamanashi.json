@@ -596,29 +596,53 @@
       "municipality_code": "19384",
       "municipality_name": "昭和町",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-29",
       "heading_text": "19384　昭和町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.town.showa.yamanashi.jp/uploaded/attachment/4714.pdf#page=19",
         "additional_check_url": null,
-        "source_status": "照会文未確認・関連資料"
+        "source_status": "PDF本文確認・関連記載のみ"
       },
       "paragraphs": [
         {
           "kind": "source_title",
-          "text": "昭和町　図13　町内の埋蔵文化財",
+          "text": "国土利用計画（昭和町計画）［第四次計画］説明資料",
           "links": [
             {
-              "text": "昭和町　図13　町内の埋蔵文化財",
+              "text": "国土利用計画（昭和町計画）［第四次計画］説明資料",
               "url": "https://www.town.showa.yamanashi.jp/uploaded/attachment/4714.pdf#page=19"
             }
           ]
         },
         {
+          "kind": "source_type",
+          "text": "計画説明資料（PDF 17,19頁）"
+        },
+        {
           "kind": "excerpt",
-          "text": "〔関連記載〕図13－昭和町内 埋蔵文化財（遺跡）"
+          "text": "また、町内には 40 箇所の埋蔵文化財（遺跡）が点在している。",
+          "links": [
+            {
+              "text": "PDF 17頁",
+              "url": "https://www.town.showa.yamanashi.jp/uploaded/attachment/4714.pdf#page=17"
+            }
+          ]
+        },
+        {
+          "kind": "excerpt",
+          "text": "図13－昭和町内 埋蔵文化財（遺跡）",
+          "links": [
+            {
+              "text": "PDF 19頁",
+              "url": "https://www.town.showa.yamanashi.jp/uploaded/attachment/4714.pdf#page=19"
+            }
+          ]
+        },
+        {
+          "kind": "note",
+          "text": "町内の遺跡一覧と分布図。 このPDFでは事業者への包蔵地該否の個別照会要請文を確認できなかった。"
         }
       ]
     },

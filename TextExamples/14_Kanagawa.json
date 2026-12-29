@@ -926,29 +926,53 @@
       "municipality_code": "14383",
       "municipality_name": "真鶴町",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-29",
       "heading_text": "14383　真鶴町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.town.manazuru.kanagawa.jp/material/files/group/28/20230501_kouhou.pdf#page=3",
         "additional_check_url": null,
-        "source_status": "照会文未確認・関連資料"
+        "source_status": "PDF本文確認・関連記載のみ"
       },
       "paragraphs": [
         {
           "kind": "source_title",
-          "text": "問い合わせ",
+          "text": "広報真鶴 令和5年5月号　公開型GIS「幸せをつくる真鶴時間マップ」の運用を開始しました",
           "links": [
             {
-              "text": "問い合わせ",
+              "text": "広報真鶴 令和5年5月号　公開型GIS「幸せをつくる真鶴時間マップ」の運用を開始しました",
+              "url": "https://www.town.manazuru.kanagawa.jp/material/files/group/28/20230501_kouhou.pdf#page=3"
+            }
+          ]
+        },
+        {
+          "kind": "source_type",
+          "text": "広報紙（PDF 3頁）"
+        },
+        {
+          "kind": "excerpt",
+          "text": "町が保有している情報をGISで公開することで、今までは町民や事業者の方が来庁して確認する必要があった情報を、いつでも・どこでもパソコンやスマートフォンで閲覧・検索できます。",
+          "links": [
+            {
+              "text": "PDF 3頁",
               "url": "https://www.town.manazuru.kanagawa.jp/material/files/group/28/20230501_kouhou.pdf#page=3"
             }
           ]
         },
         {
           "kind": "excerpt",
-          "text": "〔関連記載〕| まちづくり情報 | 埋蔵文化財 |"
+          "text": "まちづくり情報 | 埋蔵文化財",
+          "links": [
+            {
+              "text": "PDF 3頁",
+              "url": "https://www.town.manazuru.kanagawa.jp/material/files/group/28/20230501_kouhou.pdf#page=3"
+            }
+          ]
+        },
+        {
+          "kind": "note",
+          "text": "掲載マップ一覧の行を「分類 | 項目」の順に転記。GISの稼働状況は確認対象外。 このPDFでは事業者への包蔵地該否の個別照会要請文を確認できなかった。"
         }
       ]
     },

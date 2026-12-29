@@ -603,16 +603,75 @@
       "municipality_code": "24443",
       "municipality_name": "大台町",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-29",
       "heading_text": "24443　大台町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.odaitown.jp/material/files/group/7/20240821.pdf#page=17",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "PDF本文確認・関連記載のみ"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "大台町太陽光発電施設の設置に関するガイドライン",
+          "links": [
+            {
+              "text": "大台町太陽光発電施設の設置に関するガイドライン",
+              "url": "https://www.odaitown.jp/material/files/group/7/20240821.pdf#page=17"
+            }
+          ]
+        },
+        {
+          "kind": "source_type",
+          "text": "ガイドライン（PDF 7,9,17頁）"
+        },
+        {
+          "kind": "excerpt",
+          "text": "土木工事が埋蔵文化財に影響を及ぼす場合は、記録保存のための発掘調査を実施する必要があり、事業計画段階からの調整を要するため。",
+          "links": [
+            {
+              "text": "PDF 7頁",
+              "url": "https://www.odaitown.jp/material/files/group/7/20240821.pdf#page=7"
+            }
+          ]
+        },
+        {
+          "kind": "excerpt",
+          "text": "事業者は、太陽光発電施設を設置する場合において、別紙１に掲げる法規制に該当する場合は、発電施設の規模に関わらず、町の関係課及び関係行政機関と事前協議し、必要な手続きを行ってください。",
+          "links": [
+            {
+              "text": "PDF 9頁",
+              "url": "https://www.odaitown.jp/material/files/group/7/20240821.pdf#page=9"
+            }
+          ]
+        },
+        {
+          "kind": "excerpt",
+          "text": "周知の埋蔵文化財包蔵地内の土木工事は、規模に関わらず届出・通知が必要です。（民間事業者は届出、国、地方公共団体は通知）",
+          "links": [
+            {
+              "text": "PDF 17頁",
+              "url": "https://www.odaitown.jp/material/files/group/7/20240821.pdf#page=17"
+            }
+          ]
+        },
+        {
+          "kind": "excerpt",
+          "text": "工事中に遺跡を発見した場合は、届出・通知が必要です。",
+          "links": [
+            {
+              "text": "PDF 17頁",
+              "url": "https://www.odaitown.jp/material/files/group/7/20240821.pdf#page=17"
+            }
+          ]
+        },
+        {
+          "kind": "note",
+          "text": "7頁は区域に関する表、9頁は第6節、17頁は法令別の手続表。 このPDFでは事業者への包蔵地該否の個別照会要請文を確認できなかった。"
+        }
+      ]
     },
     {
       "municipality_code": "24461",

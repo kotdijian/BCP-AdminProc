@@ -621,16 +621,55 @@
       "municipality_code": "07407",
       "municipality_name": "磐梯町",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-29",
       "heading_text": "07407　磐梯町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.town.bandai.fukushima.jp/uploaded/attachment/1585.pdf#page=177",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "PDF本文確認・関連記載のみ"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "磐梯町歴史的風致維持向上計画",
+          "links": [
+            {
+              "text": "磐梯町歴史的風致維持向上計画",
+              "url": "https://www.town.bandai.fukushima.jp/uploaded/attachment/1585.pdf#page=177"
+            }
+          ]
+        },
+        {
+          "kind": "source_type",
+          "text": "計画書（PDF 176-177,181頁）"
+        },
+        {
+          "kind": "excerpt",
+          "text": "これらの地区を含め、町内の埋蔵文化財包蔵地については、常に現況を把握し、開発等を行う際には事前協議を通じて、包蔵地を避けた開発計画の策定に向けて、関係部局と連絡調整を図る。",
+          "links": [
+            {
+              "text": "PDF 176-177頁",
+              "url": "https://www.town.bandai.fukushima.jp/uploaded/attachment/1585.pdf#page=176"
+            }
+          ]
+        },
+        {
+          "kind": "excerpt",
+          "text": "周知の埋蔵文化財包蔵地において土木工事等を行う際の届出や、それ以外の場所における歴史を理解する上で重要な遺構が発見された場合の届出等について、その義務を徹底することにより保存を図る。",
+          "links": [
+            {
+              "text": "PDF 181頁",
+              "url": "https://www.town.bandai.fukushima.jp/uploaded/attachment/1585.pdf#page=181"
+            }
+          ]
+        },
+        {
+          "kind": "note",
+          "text": "町の部局間調整および重点区域の保存に関する記述。 このPDFでは事業者への包蔵地該否の個別照会要請文を確認できなかった。"
+        }
+      ]
     },
     {
       "municipality_code": "07408",

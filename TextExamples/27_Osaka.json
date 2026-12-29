@@ -121,16 +121,55 @@
       "municipality_code": "27140",
       "municipality_name": "堺市",
       "municipality_type": "政令指定市",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-29",
       "heading_text": "27140　堺市（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.city.sakai.lg.jp/kanko/rekishi/bunkazai/bunkazai/mozu_shiseki_iinkai/mozu_shiseki_iinkai_shiryou/shiryou_r8-1.files/keikaku_r8-2-1.pdf#page=12",
         "additional_check_url": "https://www.city.sakai.lg.jp/kanko/rekishi/bunkazai/bunkazai/oshirase/yuusou_kaishi.html",
-        "source_status": "照会文未確認"
+        "source_status": "PDF本文確認・関連記載のみ"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "国史跡四ツ池遺跡保存活用計画（案） 資料4-1",
+          "links": [
+            {
+              "text": "国史跡四ツ池遺跡保存活用計画（案） 資料4-1",
+              "url": "https://www.city.sakai.lg.jp/kanko/rekishi/bunkazai/bunkazai/mozu_shiseki_iinkai/mozu_shiseki_iinkai_shiryou/shiryou_r8-1.files/keikaku_r8-2-1.pdf#page=12"
+            }
+          ]
+        },
+        {
+          "kind": "source_type",
+          "text": "保存活用計画案（PDF 11-12頁）"
+        },
+        {
+          "kind": "excerpt",
+          "text": "文化財保護法　史跡・周知の埋蔵文化財包蔵地",
+          "links": [
+            {
+              "text": "PDF 11頁",
+              "url": "https://www.city.sakai.lg.jp/kanko/rekishi/bunkazai/bunkazai/mozu_shiseki_iinkai/mozu_shiseki_iinkai_shiryou/shiryou_r8-1.files/keikaku_r8-2-1.pdf#page=11"
+            }
+          ]
+        },
+        {
+          "kind": "excerpt",
+          "text": "埋蔵文化財地図（平成27（2015）年3月刊行）",
+          "links": [
+            {
+              "text": "PDF 12頁",
+              "url": "https://www.city.sakai.lg.jp/kanko/rekishi/bunkazai/bunkazai/mozu_shiseki_iinkai/mozu_shiseki_iinkai_shiryou/shiryou_r8-1.files/keikaku_r8-2-1.pdf#page=12"
+            }
+          ]
+        },
+        {
+          "kind": "note",
+          "text": "12頁は四ツ池遺跡周辺の図。平成27年3月は図の刊行年月。 このPDFでは事業者への包蔵地該否の個別照会要請文を確認できなかった。"
+        }
+      ]
     },
     {
       "municipality_code": "27202",

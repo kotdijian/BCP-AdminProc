@@ -428,16 +428,95 @@
       "municipality_code": "21215",
       "municipality_name": "山県市",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
-      "heading_text": "21215　山県市（照会文未確認）",
-      "heading_status": "照会文未確認",
+      "retrieved_date": "2026-12-29",
+      "heading_text": "21215　山県市",
+      "heading_status": null,
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.city.yamagata.gifu.jp/uploaded/attachment/9449.pdf#page=1",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "PDF本文確認・照会文あり"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "山県市内で土木工事等を行う予定のある方へ(埋蔵文化財の取扱い)",
+          "links": [
+            {
+              "text": "山県市内で土木工事等を行う予定のある方へ(埋蔵文化財の取扱い)",
+              "url": "https://www.city.yamagata.gifu.jp/uploaded/attachment/9449.pdf#page=1"
+            }
+          ]
+        },
+        {
+          "kind": "source_type",
+          "text": "手続フロー図（PDF 1頁）"
+        },
+        {
+          "kind": "excerpt",
+          "text": "①対象地は周知の埋蔵文化財包蔵地(遺跡)ですか？",
+          "links": [
+            {
+              "text": "PDF 1頁",
+              "url": "https://www.city.yamagata.gifu.jp/uploaded/attachment/9449.pdf#page=1"
+            }
+          ]
+        },
+        {
+          "kind": "excerpt",
+          "text": "※山県市教育委員会生涯学習課文化財調査室(以下｢生涯学習課｣という。)にお問い合わせください。",
+          "links": [
+            {
+              "text": "PDF 1頁",
+              "url": "https://www.city.yamagata.gifu.jp/uploaded/attachment/9449.pdf#page=1"
+            }
+          ]
+        },
+        {
+          "kind": "excerpt",
+          "text": "遺跡の範囲外",
+          "links": [
+            {
+              "text": "PDF 1頁",
+              "url": "https://www.city.yamagata.gifu.jp/uploaded/attachment/9449.pdf#page=1"
+            }
+          ]
+        },
+        {
+          "kind": "excerpt",
+          "text": "手続きは必要ありません。",
+          "links": [
+            {
+              "text": "PDF 1頁",
+              "url": "https://www.city.yamagata.gifu.jp/uploaded/attachment/9449.pdf#page=1"
+            }
+          ]
+        },
+        {
+          "kind": "excerpt",
+          "text": "遺跡の範囲内",
+          "links": [
+            {
+              "text": "PDF 1頁",
+              "url": "https://www.city.yamagata.gifu.jp/uploaded/attachment/9449.pdf#page=1"
+            }
+          ]
+        },
+        {
+          "kind": "excerpt",
+          "text": "②対象地で土地を発掘する工事を行う前に｢埋蔵文化財発掘の届出｣の提出をお願いします。(文化財保護法第93条第1項に基づく)",
+          "links": [
+            {
+              "text": "PDF 1頁",
+              "url": "https://www.city.yamagata.gifu.jp/uploaded/attachment/9449.pdf#page=1"
+            }
+          ]
+        },
+        {
+          "kind": "note",
+          "text": "①の同じ枠に質問と問い合わせ先がある。右矢印は「遺跡の範囲外」から手続不要へ、下矢印は「遺跡の範囲内」から②へ進む。"
+        }
+      ]
     },
     {
       "municipality_code": "21216",
@@ -721,16 +800,75 @@
       "municipality_code": "21382",
       "municipality_name": "輪之内町",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-29",
       "heading_text": "21382　輪之内町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://town.wanouchi.gifu.jp/wp-content/uploads/umetate-shinsei-flow.pdf#page=2",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "PDF本文確認・関連記載のみ"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "輪之内町埋立て等の規制に関する条例 申請フロー図",
+          "links": [
+            {
+              "text": "輪之内町埋立て等の規制に関する条例 申請フロー図",
+              "url": "https://town.wanouchi.gifu.jp/wp-content/uploads/umetate-shinsei-flow.pdf#page=2"
+            }
+          ]
+        },
+        {
+          "kind": "source_type",
+          "text": "申請フロー図（PDF 1-2頁）"
+        },
+        {
+          "kind": "excerpt",
+          "text": "埋立てを行おうとする場合",
+          "links": [
+            {
+              "text": "PDF 2頁",
+              "url": "https://town.wanouchi.gifu.jp/wp-content/uploads/umetate-shinsei-flow.pdf#page=2"
+            }
+          ]
+        },
+        {
+          "kind": "excerpt",
+          "text": "本条例以外の法令の制約の有無",
+          "links": [
+            {
+              "text": "PDF 2頁",
+              "url": "https://town.wanouchi.gifu.jp/wp-content/uploads/umetate-shinsei-flow.pdf#page=2"
+            }
+          ]
+        },
+        {
+          "kind": "excerpt",
+          "text": "文化財保護法の埋蔵文化財の有無　等",
+          "links": [
+            {
+              "text": "PDF 2頁",
+              "url": "https://town.wanouchi.gifu.jp/wp-content/uploads/umetate-shinsei-flow.pdf#page=2"
+            }
+          ]
+        },
+        {
+          "kind": "excerpt",
+          "text": "他法令との協議等",
+          "links": [
+            {
+              "text": "PDF 2頁",
+              "url": "https://town.wanouchi.gifu.jp/wp-content/uploads/umetate-shinsei-flow.pdf#page=2"
+            }
+          ]
+        },
+        {
+          "kind": "note",
+          "text": "2頁の制約の例示に埋蔵文化財がある。「有り」から他法令との協議等に進み、「無し」は特定事業の該当性確認に進む。 このPDFでは事業者への包蔵地該否の個別照会要請文を確認できなかった。"
+        }
+      ]
     },
     {
       "municipality_code": "21383",

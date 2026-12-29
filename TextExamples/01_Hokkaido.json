@@ -1031,16 +1031,65 @@
       "municipality_code": "01345",
       "municipality_name": "森町",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-29",
       "heading_text": "01345　森町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.town.hokkaido-mori.lg.jp/material/files/group/21/washinokiplan.pdf#page=18",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "PDF本文確認・関連記載のみ"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "史跡鷲ノ木遺跡整備基本計画",
+          "links": [
+            {
+              "text": "史跡鷲ノ木遺跡整備基本計画",
+              "url": "https://www.town.hokkaido-mori.lg.jp/material/files/group/21/washinokiplan.pdf#page=18"
+            }
+          ]
+        },
+        {
+          "kind": "source_type",
+          "text": "整備基本計画（PDF 16-19頁）"
+        },
+        {
+          "kind": "excerpt",
+          "text": "森町には現在 52 箇所の周知の埋蔵文化財包蔵地が所在する。",
+          "links": [
+            {
+              "text": "PDF 16頁",
+              "url": "https://www.town.hokkaido-mori.lg.jp/material/files/group/21/washinokiplan.pdf#page=16"
+            }
+          ]
+        },
+        {
+          "kind": "excerpt",
+          "text": "第３図　町内埋蔵文化財包蔵地位置図",
+          "links": [
+            {
+              "text": "PDF 17頁",
+              "url": "https://www.town.hokkaido-mori.lg.jp/material/files/group/21/washinokiplan.pdf#page=17"
+            }
+          ]
+        },
+        {
+          "kind": "excerpt",
+          "text": "表２　町内埋蔵文化財包蔵地一覧表（２）",
+          "links": [
+            {
+              "text": "PDF 18頁",
+              "url": "https://www.town.hokkaido-mori.lg.jp/material/files/group/21/washinokiplan.pdf#page=18"
+            }
+          ]
+        },
+        {
+          "kind": "note",
+          "text": "町内の分布と一覧を示す計画資料。 このPDFでは事業者への包蔵地該否の個別照会要請文を確認できなかった。"
+        }
+      ]
     },
     {
       "municipality_code": "01346",
