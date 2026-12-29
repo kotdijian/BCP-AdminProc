@@ -1,0 +1,33 @@
+{
+  "uid": "30391",
+  "time": "2026-12-30T01:36:22+09:00",
+  "query": "site:www.town.minabe.lg.jp \"みなべ町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "zero",
+  "count": 0,
+  "hits": [],
+  "views": [],
+  "decision": {
+    "rank": -1,
+    "title": "議会だよりみなべ Vol.70",
+    "quote": "埋蔵文化財包蔵地内で工事を行う場合、文化財保護法に基づく届出が必要となります。その届出により、調査の要否や方法を和歌山県文化遺産課が判断します。",
+    "note": "掲載当時の届出と判断主体についての説明。"
+  },
+  "prior": {
+    "url": "https://www.town.minabe.lg.jp/tyousei/15/02/files/70.pdf#page=7",
+    "time": "2026-12-30T01:36:21+09:00",
+    "method": "curl + pdftotext -layout",
+    "ocr_pages": [],
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.town.minabe.lg.jp/tyousei/15/02/files/70.pdf#page=7",
+    "sha256": "b5369dbc2c63ebacee9fd20f5ce6d544935f77a4893b1cf26afcd8b407ea54a7",
+    "content_type": "application/pdf",
+    "curl_code": 0,
+    "pages": 20,
+    "matches": 3,
+    "match_pages": [
+      7
+    ]
+  }
+}

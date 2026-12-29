@@ -1,0 +1,83 @@
+{
+  "uid": "29362",
+  "time": "2026-12-30T01:36:22+09:00",
+  "query": "site:www.town.miyake.lg.jp \"三宅町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "ok",
+  "count": 4,
+  "hits": [
+    {
+      "title": "三宅町開発行為等に関する指導要綱",
+      "rank": 1,
+      "url": "https://www.town.miyake.lg.jp/uploaded/attachment/3045.pdf#page=6",
+      "reason": "本文確認範囲で採録見送り。選択資料を優先"
+    },
+    {
+      "title": "　本日、議事日程に追加議案を上程",
+      "rank": 2,
+      "url": "https://www.town.miyake.lg.jp/uploaded/attachment/1327.pdf#page=33",
+      "reason": "候補上限外"
+    },
+    {
+      "title": "弘",
+      "rank": 3,
+      "url": "https://www.town.miyake.lg.jp/uploaded/attachment/4855.pdf#page=13",
+      "reason": "多段組の該当段。教育総務課への問い合わせと県地図での自己確認を併記。"
+    },
+    {
+      "title": "三宅町商業施設等立地促進条例施行規則",
+      "rank": 4,
+      "url": "https://www.town.miyake.lg.jp/uploaded/attachment/4206.pdf#page=3",
+      "reason": "検索表示から案内候補を特定できず"
+    }
+  ],
+  "views": [
+    {
+      "rank": 3,
+      "time": "2026-12-30T01:36:23+09:00",
+      "method": "web.open 検索結果参照",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    },
+    {
+      "rank": 1,
+      "time": "2026-12-30T01:36:23+09:00",
+      "method": "web.open 検索結果参照",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "decision": {
+    "rank": 3,
+    "title": "三宅町広報 埋蔵文化財包蔵地の事前確認案内",
+    "quote": "そのため、開発しようとする土地が「周知の埋蔵文化財包蔵地」に該当するかどうかを事前に調べる必要がありますので、必ず教育総務課にお問い合わせください。個人でも「奈良県遺跡地図Web」から調べることができます。",
+    "note": "多段組の該当段。教育総務課への問い合わせと県地図での自己確認を併記。"
+  },
+  "prior": {
+    "url": "https://www.town.miyake.lg.jp/uploaded/attachment/2883.pdf#page=39",
+    "time": "2026-12-30T01:36:21+09:00",
+    "method": "curl + pdftotext -layout",
+    "ocr_pages": [],
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.town.miyake.lg.jp/uploaded/attachment/2883.pdf#page=39",
+    "sha256": "1a40a568345ee570c7c99522a7add75e3e63cdfd5b34ec81d9cfd8d5d6f84d59",
+    "content_type": "application/pdf",
+    "curl_code": 0,
+    "pages": 120,
+    "matches": 3,
+    "match_pages": [
+      39,
+      43,
+      44
+    ]
+  }
+}

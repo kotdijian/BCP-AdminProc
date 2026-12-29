@@ -1,0 +1,87 @@
+{
+  "uid": "31386",
+  "time": "2026-12-30T01:36:22+09:00",
+  "query": "site:www.daisen.jp \"大山町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "ok",
+  "count": 5,
+  "hits": [
+    {
+      "title": "--- | --",
+      "rank": 1,
+      "url": "https://www.daisen.jp/user/filer_public/74/a3/74a39e66-026f-48cb-882f-1b7e6980306b/09guan-guang-ke.pdf#page=19",
+      "reason": "本文確認範囲で採録見送り。選択資料を優先"
+    },
+    {
+      "title": "大山町開発行為の手引き（R7.6）(溶け込み)県の要綱廃止、農振関係修正",
+      "rank": 2,
+      "url": "https://www.daisen.jp/user/filer_public/9a/74/9a746490-86af-4a14-9ca6-16360a7a2521/ooyamatyou-kaihatu-koui-no-tebiki.pdf#page=9",
+      "reason": "関係部署表から確認調査の担当欄を抜粋。"
+    },
+    {
+      "title": "大山町開発行為協議の手引",
+      "rank": 3,
+      "url": "https://www.daisen.jp/user/filer_public/92/de/92de5a89-7137-419f-8f53-87a102f08a31/da-shan-ting-kai-fa-xing-wei-noshou-yin-kir511.pdf#page=9",
+      "reason": "候補上限外"
+    },
+    {
+      "title": "大山町過疎地域持続的発展計画",
+      "rank": 4,
+      "url": "https://www.daisen.jp/user/filer_public/ee/5d/ee5d9e35-1b8d-43d3-ab48-7e78a65105a8/ooyamatyou-kaso-tiiki-zizokuteki-hatten-keikaku-r8r12-tousyo.pdf#page=36",
+      "reason": "候補上限外"
+    },
+    {
+      "title": "大山町開発行為協議の手引令和元年１１月鳥取県大山町",
+      "rank": 5,
+      "url": "https://www.daisen.jp/system/site/upload/live/23720/atc_1574947758.pdf#page=8",
+      "reason": "候補上限外"
+    }
+  ],
+  "views": [
+    {
+      "rank": 1,
+      "time": "2026-12-30T01:36:23+09:00",
+      "method": "web.open 検索結果参照",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    },
+    {
+      "rank": 2,
+      "time": "2026-12-30T01:36:23+09:00",
+      "method": "web.open 検索結果参照",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "decision": {
+    "rank": 2,
+    "title": "大山町開発行為の手引き（R7.6）",
+    "quote": "商工観光課文化財室 ☎ 0859-53-3136　〔略〕　◆埋蔵文化財の確認調査",
+    "note": "関係部署表から確認調査の担当欄を抜粋。"
+  },
+  "prior": {
+    "url": "https://www.daisen.jp/10/33/1/u105/",
+    "time": "2026-12-30T01:36:21+09:00",
+    "method": "curl + HTMLParser",
+    "ocr_pages": [],
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.daisen.jp/10/33/1/u105/",
+    "sha256": "b782dfac74c2b14388a928d44131f25855d560b534cf88b745a4228039c1c1ac",
+    "content_type": "text/html",
+    "curl_code": 0,
+    "pages": 1,
+    "matches": 4,
+    "match_pages": [
+      1
+    ]
+  }
+}

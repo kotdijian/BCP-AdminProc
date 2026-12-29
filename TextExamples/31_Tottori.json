@@ -202,7 +202,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.wakasa.tottori.jp/soshikikarasagasu/kyoikuiinkai/1/599.html",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },
@@ -275,7 +275,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.misasa.tottori.jp/315/319/446/1292/729/5837.html",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },
@@ -290,7 +290,7 @@
       "source_catalog": {
         "collected_url": "https://www.yurihama.jp/soshiki/20/",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },
@@ -334,7 +334,7 @@
       "source_catalog": {
         "collected_url": "https://www.e-hokuei.net/soshiki/3.html",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },
@@ -357,16 +357,45 @@
       "municipality_code": "31386",
       "municipality_name": "大山町",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-30",
       "heading_text": "31386　大山町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.daisen.jp/10/25/7/",
-        "additional_check_url": null,
-        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
+        "additional_check_url": "https://www.daisen.jp/user/filer_public/9a/74/9a746490-86af-4a14-9ca6-16360a7a2521/ooyamatyou-kaihatu-koui-no-tebiki.pdf#page=9",
+        "source_status": "再検索・原文収録（対象限定）"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "大山町開発行為の手引き（R7.6）",
+          "links": [
+            {
+              "text": "大山町開発行為の手引き（R7.6）",
+              "url": "https://www.daisen.jp/user/filer_public/9a/74/9a746490-86af-4a14-9ca6-16360a7a2521/ooyamatyou-kaihatu-koui-no-tebiki.pdf#page=9"
+            }
+          ]
+        },
+        {
+          "kind": "source_type",
+          "text": "PDF"
+        },
+        {
+          "kind": "excerpt",
+          "text": "商工観光課文化財室 ☎ 0859-53-3136　〔略〕　◆埋蔵文化財の確認調査",
+          "links": [
+            {
+              "text": "PDF",
+              "url": "https://www.daisen.jp/user/filer_public/9a/74/9a746490-86af-4a14-9ca6-16360a7a2521/ooyamatyou-kaihatu-koui-no-tebiki.pdf#page=9"
+            }
+          ]
+        },
+        {
+          "kind": "note",
+          "text": "関係部署表から確認調査の担当欄を抜粋。"
+        }
+      ]
     },
     {
       "municipality_code": "31389",

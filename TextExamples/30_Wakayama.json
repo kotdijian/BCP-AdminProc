@@ -665,16 +665,45 @@
       "municipality_code": "30391",
       "municipality_name": "みなべ町",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-30",
       "heading_text": "30391　みなべ町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.town.minabe.lg.jp/kosodate/08/2013092000016.html",
-        "additional_check_url": null,
-        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
+        "additional_check_url": "https://www.town.minabe.lg.jp/tyousei/15/02/files/70.pdf#page=7",
+        "source_status": "再検索・原文収録（対象限定）"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "議会だよりみなべ Vol.70",
+          "links": [
+            {
+              "text": "議会だよりみなべ Vol.70",
+              "url": "https://www.town.minabe.lg.jp/tyousei/15/02/files/70.pdf#page=7"
+            }
+          ]
+        },
+        {
+          "kind": "source_type",
+          "text": "PDF"
+        },
+        {
+          "kind": "excerpt",
+          "text": "埋蔵文化財包蔵地内で工事を行う場合、文化財保護法に基づく届出が必要となります。その届出により、調査の要否や方法を和歌山県文化遺産課が判断します。",
+          "links": [
+            {
+              "text": "PDF",
+              "url": "https://www.town.minabe.lg.jp/tyousei/15/02/files/70.pdf#page=7"
+            }
+          ]
+        },
+        {
+          "kind": "note",
+          "text": "掲載当時の届出と判断主体についての説明。"
+        }
+      ]
     },
     {
       "municipality_code": "30392",
@@ -789,7 +818,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.nachikatsuura.wakayama.jp/info/406",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },
@@ -812,16 +841,45 @@
       "municipality_code": "30424",
       "municipality_name": "古座川町",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-30",
       "heading_text": "30424　古座川町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.town.kozagawa.lg.jp/osirase/kozagawa_minwa.html",
-        "additional_check_url": null,
-        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
+        "additional_check_url": "https://www.town.kozagawa.lg.jp/pdf/kurasi/taiyoukou_sechisetumeitebiki.pdf#page=12",
+        "source_status": "再検索・原文収録（対象限定）"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "地上への太陽光発電設備設置に係わる説明会等の手引き",
+          "links": [
+            {
+              "text": "地上への太陽光発電設備設置に係わる説明会等の手引き",
+              "url": "https://www.town.kozagawa.lg.jp/pdf/kurasi/taiyoukou_sechisetumeitebiki.pdf#page=12"
+            }
+          ]
+        },
+        {
+          "kind": "source_type",
+          "text": "PDF"
+        },
+        {
+          "kind": "excerpt",
+          "text": "①埋蔵文化財を包蔵する土地として周知されている土地において土木工事等を実施する場合。②文化財保護法の規定による「土木工事のための埋蔵文化財発掘の届出」③土木工事を実施する６０日前までに届出④町教育委員会",
+          "links": [
+            {
+              "text": "PDF",
+              "url": "https://www.town.kozagawa.lg.jp/pdf/kurasi/taiyoukou_sechisetumeitebiki.pdf#page=12"
+            }
+          ]
+        },
+        {
+          "kind": "note",
+          "text": "リンク先のチェック表から参照される本文11頁（10）。"
+        }
+      ]
     },
     {
       "municipality_code": "30427",

@@ -1,0 +1,53 @@
+{
+  "uid": "29361",
+  "time": "2026-12-30T01:36:22+09:00",
+  "query": "site:www.town.nara-kawanishi.lg.jp \"川西町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "ok",
+  "count": 1,
+  "hits": [
+    {
+      "title": "川西町の文化財行政 | 奈良県川西町",
+      "rank": 1,
+      "url": "https://www.town.nara-kawanishi.lg.jp/0000002699.html",
+      "reason": "本文確認範囲で採録見送り。選択資料を優先"
+    }
+  ],
+  "views": [
+    {
+      "rank": 1,
+      "time": "2026-12-30T01:36:23+09:00",
+      "method": "web.open 検索結果参照",
+      "status": "ok",
+      "content_type": "text/html",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "decision": {
+    "rank": -1,
+    "title": "川西町開発事業等に関する指導要綱 第21条",
+    "quote": "第21条事業者は、埋蔵文化財包蔵地において開発事業を行う場合は、文化財保護法（昭和25年法律第214号）の規定により着工の60日前までに埋蔵文化財発掘届を町教育委員会に提出しなければならない。発掘調査をするときは、その費用は事業者が負担しなければならない。2前項に規定する地域以外で開発事業に際し埋蔵文化財等を発見したときは、工事を中止し、ただちに町教育委員会に届け出なければならない。",
+    "note": "PDF5〜6頁。要綱対象の事業に限定。"
+  },
+  "prior": {
+    "url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000003/3171/youkou.pdf#page=5",
+    "time": "2026-12-30T01:36:21+09:00",
+    "method": "curl + pdftotext -layout",
+    "ocr_pages": [],
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000003/3171/youkou.pdf#page=5",
+    "sha256": "114c753aad5f560c2f10600d923e3cecc8acae47e0da659152e386e5e1608145",
+    "content_type": "application/pdf",
+    "curl_code": 0,
+    "pages": 8,
+    "matches": 3,
+    "match_pages": [
+      5,
+      6
+    ]
+  }
+}

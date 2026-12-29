@@ -1,0 +1,30 @@
+{
+  "uid": "30421",
+  "time": "2026-12-30T01:36:22+09:00",
+  "query": "site:www.town.nachikatsuura.wakayama.jp \"那智勝浦町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "zero",
+  "count": 0,
+  "hits": [],
+  "views": [],
+  "prior": {
+    "url": "https://www.town.nachikatsuura.wakayama.jp/div/gikai/pdf/kaigiroku/kaigirokuR04-03-2.pdf#page=43",
+    "time": "2026-12-30T01:36:21+09:00",
+    "method": "curl + pdftotext -layout",
+    "ocr_pages": [],
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.town.nachikatsuura.wakayama.jp/div/gikai/pdf/kaigiroku/kaigirokuR04-03-2.pdf#page=43",
+    "sha256": "1056c20fae8742cadc06ce22e3eeef8566ff82ac08fdd2eb0e6770f967b44f18",
+    "content_type": "application/pdf",
+    "curl_code": 0,
+    "pages": 46,
+    "matches": 2,
+    "match_pages": [
+      43
+    ]
+  },
+  "decision": {
+    "note": "元資料の該当箇所・前後を抽出。代替検索0件。個別試掘"
+  }
+}

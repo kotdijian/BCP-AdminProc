@@ -1,0 +1,85 @@
+{
+  "uid": "31364",
+  "time": "2026-12-30T01:36:22+09:00",
+  "query": "site:www.town.misasa.tottori.jp \"三朝町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "ok",
+  "count": 5,
+  "hits": [
+    {
+      "title": "物件調書（南）.docx のコピー - Google ドキュメント",
+      "rank": 1,
+      "url": "https://www.town.misasa.tottori.jp/files/69248.pdf#page=1",
+      "reason": "本文確認範囲で採録見送り。不動産の個別判定"
+    },
+    {
+      "title": "<tr><th>項目</th><th col",
+      "rank": 2,
+      "url": "https://www.town.misasa.tottori.jp/files/62138.pdf#page=1",
+      "reason": "本文確認範囲で採録見送り。不動産の個別判定"
+    },
+    {
+      "title": "<table id=\"e1\">",
+      "rank": 3,
+      "url": "https://www.town.misasa.tottori.jp/files/52709.pdf#page=38",
+      "reason": "候補上限外"
+    },
+    {
+      "title": "<tr><th>項目</th><th col",
+      "rank": 4,
+      "url": "https://www.town.misasa.tottori.jp/files/62158.pdf#page=1",
+      "reason": "候補上限外"
+    },
+    {
+      "title": "物件調書（竹田保育園）.docx - Google ドキュメント",
+      "rank": 5,
+      "url": "https://www.town.misasa.tottori.jp/files/69249.pdf#page=1",
+      "reason": "候補上限外"
+    }
+  ],
+  "views": [
+    {
+      "rank": 1,
+      "time": "2026-12-30T01:36:23+09:00",
+      "method": "web.open 検索結果参照",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    },
+    {
+      "rank": 2,
+      "time": "2026-12-30T01:36:23+09:00",
+      "method": "web.open 検索結果参照",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "prior": {
+    "url": "https://www.town.misasa.tottori.jp/files/58080.pdf#page=16",
+    "time": "2026-12-30T01:36:21+09:00",
+    "method": "curl + pdftotext -layout",
+    "ocr_pages": [],
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.town.misasa.tottori.jp/files/58080.pdf#page=16",
+    "sha256": "01cb21845ab2ce970c2ef6e48bbc3b4b1ceeeed87be326701805a4de15897a13",
+    "content_type": "application/pdf",
+    "curl_code": 0,
+    "pages": 24,
+    "matches": 6,
+    "match_pages": [
+      15,
+      16
+    ]
+  },
+  "decision": {
+    "note": "元資料の該当箇所・前後を抽出。代替検索5件。不動産の個別判定"
+  }
+}

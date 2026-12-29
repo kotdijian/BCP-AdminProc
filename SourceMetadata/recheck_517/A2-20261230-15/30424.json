@@ -1,0 +1,41 @@
+{
+  "uid": "30424",
+  "time": "2026-12-30T01:36:22+09:00",
+  "query": "site:www.town.kozagawa.lg.jp \"古座川町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "ok",
+  "count": 1,
+  "hits": [
+    {
+      "title": "（９）指定文化財の現状変更",
+      "rank": 1,
+      "url": "https://www.town.kozagawa.lg.jp/pdf/kurasi/taiyoukou_sechisetumeitebiki.pdf#page=12",
+      "reason": "既存資料と同一URL"
+    }
+  ],
+  "views": [],
+  "decision": {
+    "rank": -1,
+    "title": "地上への太陽光発電設備設置に係わる説明会等の手引き",
+    "quote": "①埋蔵文化財を包蔵する土地として周知されている土地において土木工事等を実施する場合。②文化財保護法の規定による「土木工事のための埋蔵文化財発掘の届出」③土木工事を実施する６０日前までに届出④町教育委員会",
+    "note": "リンク先のチェック表から参照される本文11頁（10）。"
+  },
+  "prior": {
+    "url": "https://www.town.kozagawa.lg.jp/pdf/kurasi/taiyoukou_sechisetumeitebiki.pdf#page=12",
+    "time": "2026-12-30T01:36:21+09:00",
+    "method": "curl + pdftotext -layout",
+    "ocr_pages": [],
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.town.kozagawa.lg.jp/pdf/kurasi/taiyoukou_sechisetumeitebiki.pdf#page=12",
+    "sha256": "36bd119d051c7211c0bde9a2c52ff25af601849e106005b401d1fd968b611b0a",
+    "content_type": "application/pdf",
+    "curl_code": 0,
+    "pages": 18,
+    "matches": 4,
+    "match_pages": [
+      12,
+      15
+    ]
+  }
+}

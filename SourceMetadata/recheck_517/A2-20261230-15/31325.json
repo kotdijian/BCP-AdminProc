@@ -1,0 +1,37 @@
+{
+  "uid": "31325",
+  "time": "2026-12-30T01:36:22+09:00",
+  "query": "site:www.town.wakasa.tottori.jp \"若桜町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "ok",
+  "count": 1,
+  "hits": [
+    {
+      "title": "若桜町伝統的建造物群保存地区保存条例施行規則",
+      "rank": 1,
+      "url": "https://www.town.wakasa.tottori.jp/section/reiki_int/reiki_honbun/m013RG00000808.html",
+      "reason": "検索表示から案内候補を特定できず"
+    }
+  ],
+  "views": [],
+  "prior": {
+    "url": "https://www.town.wakasa.tottori.jp/material/files/group/5/81332144.pdf#page=5",
+    "time": "2026-12-30T01:36:21+09:00",
+    "method": "curl + pdftotext -layout",
+    "ocr_pages": [],
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.town.wakasa.tottori.jp/material/files/group/5/81332144.pdf#page=5",
+    "sha256": "88cdd8f9ca7c01fc79bb35d8de6c03fd09a7bbad0087f9b9da1d7b15326b288c",
+    "content_type": "application/pdf",
+    "curl_code": 0,
+    "pages": 19,
+    "matches": 1,
+    "match_pages": [
+      5
+    ]
+  },
+  "decision": {
+    "note": "元資料の該当箇所・前後を抽出。代替検索1件。登壇者所属"
+  }
+}

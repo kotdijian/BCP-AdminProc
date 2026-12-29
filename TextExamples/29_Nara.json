@@ -535,31 +535,89 @@
       "municipality_code": "29361",
       "municipality_name": "川西町",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-30",
       "heading_text": "29361　川西町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.town.nara-kawanishi.lg.jp/0000004160.html",
-        "additional_check_url": null,
-        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
+        "additional_check_url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000003/3171/youkou.pdf#page=5",
+        "source_status": "再検索・原文収録（対象限定）"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "川西町開発事業等に関する指導要綱 第21条",
+          "links": [
+            {
+              "text": "川西町開発事業等に関する指導要綱 第21条",
+              "url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000003/3171/youkou.pdf#page=5"
+            }
+          ]
+        },
+        {
+          "kind": "source_type",
+          "text": "PDF"
+        },
+        {
+          "kind": "excerpt",
+          "text": "第21条事業者は、埋蔵文化財包蔵地において開発事業を行う場合は、文化財保護法（昭和25年法律第214号）の規定により着工の60日前までに埋蔵文化財発掘届を町教育委員会に提出しなければならない。発掘調査をするときは、その費用は事業者が負担しなければならない。2前項に規定する地域以外で開発事業に際し埋蔵文化財等を発見したときは、工事を中止し、ただちに町教育委員会に届け出なければならない。",
+          "links": [
+            {
+              "text": "PDF",
+              "url": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000003/3171/youkou.pdf#page=5"
+            }
+          ]
+        },
+        {
+          "kind": "note",
+          "text": "PDF5〜6頁。要綱対象の事業に限定。"
+        }
+      ]
     },
     {
       "municipality_code": "29362",
       "municipality_name": "三宅町",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-30",
       "heading_text": "29362　三宅町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.town.miyake.lg.jp/soshiki/7-2.html",
-        "additional_check_url": null,
-        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
+        "additional_check_url": "https://www.town.miyake.lg.jp/uploaded/attachment/4855.pdf#page=13",
+        "source_status": "再検索・原文収録（対象限定）"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "三宅町広報 埋蔵文化財包蔵地の事前確認案内",
+          "links": [
+            {
+              "text": "三宅町広報 埋蔵文化財包蔵地の事前確認案内",
+              "url": "https://www.town.miyake.lg.jp/uploaded/attachment/4855.pdf#page=13"
+            }
+          ]
+        },
+        {
+          "kind": "source_type",
+          "text": "PDF"
+        },
+        {
+          "kind": "excerpt",
+          "text": "そのため、開発しようとする土地が「周知の埋蔵文化財包蔵地」に該当するかどうかを事前に調べる必要がありますので、必ず教育総務課にお問い合わせください。個人でも「奈良県遺跡地図Web」から調べることができます。",
+          "links": [
+            {
+              "text": "PDF",
+              "url": "https://www.town.miyake.lg.jp/uploaded/attachment/4855.pdf#page=13"
+            }
+          ]
+        },
+        {
+          "kind": "note",
+          "text": "多段組の該当段。教育総務課への問い合わせと県地図での自己確認を併記。"
+        }
+      ]
     },
     {
       "municipality_code": "29363",

@@ -1,0 +1,62 @@
+{
+  "uid": "31372",
+  "time": "2026-12-30T01:36:22+09:00",
+  "query": "site:www.e-hokuei.net \"北栄町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "ok",
+  "count": 3,
+  "hits": [
+    {
+      "title": "平成29年度主要施策の成果北　栄　町",
+      "rank": 1,
+      "url": "https://www.e-hokuei.net/secure/18042/%E2%98%85H29%E4%B8%BB%E8%A6%81%E6%96%BD%E7%AD%96%E3%81%AE%E6%88%90%E6%9E%9C%EF%BC%88%E5%AE%8C%E6%88%90%E7%89%88%EF%BC%89_compressed.pdf#page=98",
+      "reason": "本文確認範囲で採録見送り。照会対応の個別実績"
+    },
+    {
+      "title": "                   日時 令",
+      "rank": 2,
+      "url": "https://www.e-hokuei.net/secure/19819/%E4%BB%A4%E5%92%8C5%E5%B9%B4%E5%BA%A6%E7%AC%AC1%E5%9B%9E%E5%8C%97%E6%A0%84%E7%94%BA%E6%96%87%E5%8C%96%E8%B2%A1%E4%BF%9D%E8%AD%B7%E5%A7%94%E5%93%A1%E4%BC%9A%E8%B3%87%E6%96%99.pdf#page=4",
+      "reason": "検索表示から案内候補を特定できず"
+    },
+    {
+      "title": "表22　北栄町文化財保存・活用の体制",
+      "rank": 3,
+      "url": "https://www.e-hokuei.net/secure/15014/bunkazaihozonkatuyoukeikaku.pdf#page=70",
+      "reason": "検索表示から案内候補を特定できず"
+    }
+  ],
+  "views": [
+    {
+      "rank": 1,
+      "time": "2026-12-30T01:36:23+09:00",
+      "method": "web.open 検索結果参照",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "prior": {
+    "url": "https://www.e-hokuei.net/uploaded/attachment/6853.pdf#page=10",
+    "time": "2026-12-30T01:36:21+09:00",
+    "method": "curl + pdftotext -layout",
+    "ocr_pages": [],
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.e-hokuei.net/uploaded/attachment/6853.pdf#page=10",
+    "sha256": "88da6891545f11a9e086b752be844131cab6a77ee2cfe4a8b33f39b7402f8743",
+    "content_type": "application/pdf",
+    "curl_code": 0,
+    "pages": 27,
+    "matches": 4,
+    "match_pages": [
+      10,
+      12
+    ]
+  },
+  "decision": {
+    "note": "元資料の該当箇所・前後を抽出。代替検索3件。照会対応の個別実績"
+  }
+}

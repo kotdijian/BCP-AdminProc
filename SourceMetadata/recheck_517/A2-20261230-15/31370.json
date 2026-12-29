@@ -1,0 +1,43 @@
+{
+  "uid": "31370",
+  "time": "2026-12-30T01:36:22+09:00",
+  "query": "site:www.yurihama.jp \"湯梨浜町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "ok",
+  "count": 2,
+  "hits": [
+    {
+      "title": "第１回　湯梨浜町農業委員会農政部会議事録",
+      "rank": 1,
+      "url": "https://www.yurihama.jp/uploaded/attachment/11647.pdf#page=3",
+      "reason": "検索表示から案内候補を特定できず"
+    },
+    {
+      "title": "湯梨浜町松崎・長江地区町営住宅建替・新築事業",
+      "rank": 2,
+      "url": "https://www.yurihama.jp/uploaded/life/14218_34999_misc.pdf#page=8",
+      "reason": "検索表示から案内候補を特定できず"
+    }
+  ],
+  "views": [],
+  "prior": {
+    "url": "https://www.yurihama.jp/uploaded/life/14218_29517_misc.pdf#page=4",
+    "time": "2026-12-30T01:36:21+09:00",
+    "method": "curl + pdftotext -layout",
+    "ocr_pages": [],
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.yurihama.jp/uploaded/life/14218_29517_misc.pdf#page=4",
+    "sha256": "032c83296a634674ae5d4d5d4f2dab7c1d4d7b259e686e46468fb254a39852d5",
+    "content_type": "application/pdf",
+    "curl_code": 0,
+    "pages": 54,
+    "matches": 1,
+    "match_pages": [
+      8
+    ]
+  },
+  "decision": {
+    "note": "元資料の該当箇所・前後を抽出。代替検索2件。特定の住宅用地の仕様"
+  }
+}

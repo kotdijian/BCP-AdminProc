@@ -1,0 +1,30 @@
+{
+  "batch_id": "A2-20261230-15",
+  "base": "0b5fc9256399b485706291cf20d885e51b250677",
+  "group": "A2",
+  "scope": "前回候補URLを再取得し埋蔵文化財・包蔵地の前後や表を確認。公式ドメインで代替資料を各1式上位5件、関連性上位2資料まで本文確認。同一資料は再取得の補完に使用。検索断片のみの採録不可。取得不能・未確定は留保。",
+  "references": {
+    "29361": "https://www.town.nara-kawanishi.lg.jp/cmsfiles/contents/0000003/3171/youkou.pdf#page=5",
+    "29362": "https://www.town.miyake.lg.jp/uploaded/attachment/2883.pdf#page=39",
+    "30391": "https://www.town.minabe.lg.jp/tyousei/15/02/files/70.pdf#page=7",
+    "30421": "https://www.town.nachikatsuura.wakayama.jp/div/gikai/pdf/kaigiroku/kaigirokuR04-03-2.pdf#page=43",
+    "30424": "https://www.town.kozagawa.lg.jp/pdf/kurasi/taiyoukou_sechisetumeitebiki.pdf#page=12",
+    "31325": "https://www.town.wakasa.tottori.jp/material/files/group/5/81332144.pdf#page=5",
+    "31364": "https://www.town.misasa.tottori.jp/files/58080.pdf#page=16",
+    "31370": "https://www.yurihama.jp/uploaded/life/14218_29517_misc.pdf#page=4",
+    "31372": "https://www.e-hokuei.net/uploaded/attachment/6853.pdf#page=10",
+    "31386": "https://www.daisen.jp/10/33/1/u105/"
+  },
+  "queries": {
+    "29361": "site:www.town.nara-kawanishi.lg.jp \"川西町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "29362": "site:www.town.miyake.lg.jp \"三宅町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "30391": "site:www.town.minabe.lg.jp \"みなべ町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "30421": "site:www.town.nachikatsuura.wakayama.jp \"那智勝浦町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "30424": "site:www.town.kozagawa.lg.jp \"古座川町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "31325": "site:www.town.wakasa.tottori.jp \"若桜町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "31364": "site:www.town.misasa.tottori.jp \"三朝町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "31370": "site:www.yurihama.jp \"湯梨浜町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "31372": "site:www.e-hokuei.net \"北栄町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "31386": "site:www.daisen.jp \"大山町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)"
+  }
+}
