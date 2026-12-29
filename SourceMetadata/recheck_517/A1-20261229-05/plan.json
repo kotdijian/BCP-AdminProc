@@ -1,0 +1,20 @@
+{
+  "batch_id": "A1-20261229-05",
+  "base": "f0d183759797bd8502288fc42c85aeec647f37a4",
+  "search_base": "af76f5b6c5d6fda444c110961679952299c0d6b2",
+  "group": "A1",
+  "scope": "公式ドメインの案内・開発手続・例規を横断。旧PDF除外。各1式、上位5件以内、関連する新規候補の本文を各2件まで確認。検索結果だけで採録しない。",
+  "queries": {
+    "15209": "site:www.city.kamo.niigata.jp 加茂市 \"埋蔵文化財\" (開発 OR 工事 OR 照会 OR 事前協議 OR 要綱)",
+    "15210": "site:www.city.tokamachi.lg.jp 十日町市 \"埋蔵文化財\" (開発 OR 工事 OR 照会 OR 事前協議 OR 要綱)",
+    "15586": "site:www.vill.awashimaura.lg.jp 粟島浦村 \"埋蔵文化財\" (開発 OR 工事 OR 照会 OR 事前協議 OR 要綱)",
+    "16207": "site:www.city.kurobe.toyama.jp 黒部市 \"埋蔵文化財\" (開発 OR 工事 OR 照会 OR 事前協議 OR 要綱)",
+    "20303": "site:www.koumi-town.jp 小海町 \"埋蔵文化財\" (開発 OR 工事 OR 照会 OR 事前協議 OR 要綱)",
+    "20306": "site:www.minamiaiki.jp 南相木村 \"埋蔵文化財\" (開発 OR 工事 OR 照会 OR 事前協議 OR 要綱)",
+    "20425": "site:www.vill.kiso.nagano.jp 木祖村 \"埋蔵文化財\" (開発 OR 工事 OR 照会 OR 事前協議 OR 要綱)",
+    "20448": "site:www.village.ikusaka.nagano.jp 生坂村 \"埋蔵文化財\" (開発 OR 工事 OR 照会 OR 事前協議 OR 要綱)",
+    "20563": "site:www.vill.nozawaonsen.nagano.jp 野沢温泉村 \"埋蔵文化財\" (開発 OR 工事 OR 照会 OR 事前協議 OR 要綱)",
+    "08447": "site:www.town.ibaraki-kawachi.lg.jp 河内町 \"埋蔵文化財\" (開発 OR 工事 OR 照会 OR 事前協議 OR 要綱)"
+  },
+  "search_scope": "全82件を同じ入力版・検索条件で一括検索し、UID昇順で反映。"
+}

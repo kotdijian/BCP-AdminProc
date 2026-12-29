@@ -1,0 +1,26 @@
+{
+  "uid": "20303",
+  "time": "2026-12-29T23:31:04+09:00",
+  "query": "site:www.koumi-town.jp 小海町 \"埋蔵文化財\" (開発 OR 工事 OR 照会 OR 事前協議 OR 要綱)",
+  "service": "web.run system2_search_query",
+  "status": "ok",
+  "count": 2,
+  "hits": [
+    {
+      "title": "平成２９年第１回",
+      "rank": 1,
+      "url": "https://www.koumi-town.jp/office2/archives/files/pdf/29.1ippan.pdf#page=18",
+      "reason": "検索結果群の判断：個別開発事例"
+    },
+    {
+      "title": "平成２９年第１回",
+      "rank": 2,
+      "url": "https://www.koumi-town.jp/office2/archives/files/pdf/29.1ippan.pdf#page=17",
+      "reason": "検索結果群の判断：個別開発事例"
+    }
+  ],
+  "views": [],
+  "decision": {
+    "note": "検索結果の確認範囲で採録なし。個別開発事例"
+  }
+}

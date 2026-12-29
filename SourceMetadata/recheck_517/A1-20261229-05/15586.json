@@ -1,0 +1,38 @@
+{
+  "uid": "15586",
+  "time": "2026-12-29T23:31:04+09:00",
+  "query": "site:www.vill.awashimaura.lg.jp 粟島浦村 \"埋蔵文化財\" (開発 OR 工事 OR 照会 OR 事前協議 OR 要綱)",
+  "service": "web.run system2_search_query",
+  "status": "ok",
+  "count": 2,
+  "hits": [
+    {
+      "title": "ア）設計図書に工事着工時期が定められた場合、その期日までに受注者の責によらず施工できない",
+      "rank": 1,
+      "url": "https://www.vill.awashimaura.lg.jp/wp-content/uploads/2017/01/5879ae46194b9a3ba05d4e3d54aa0c65.pdf#page=14",
+      "reason": "検索結果群の判断：工事の停止・施工条件の明示項目。該否確認の案内は未特定"
+    },
+    {
+      "title": "③ 発注者は、書面による指示に基づき受注者が設計変更に関わり作成した資料を確認する。",
+      "rank": 2,
+      "url": "https://www.vill.awashimaura.lg.jp/wp-content/uploads/2017/01/5879ae46194b9a3ba05d4e3d54aa0c65.pdf#page=18",
+      "reason": "検索結果群の判断：工事の停止・施工条件の明示項目。該否確認の案内は未特定"
+    }
+  ],
+  "views": [
+    {
+      "rank": 2,
+      "time": "2026-12-29T23:32:10+09:00",
+      "method": "web.open 検索結果参照",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "decision": {
+    "note": "本文・検索結果の確認範囲で採録なし。工事の停止・施工条件の明示項目。該否確認の案内は未特定"
+  }
+}

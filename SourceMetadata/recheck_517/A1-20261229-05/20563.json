@@ -1,0 +1,20 @@
+{
+  "uid": "20563",
+  "time": "2026-12-29T23:31:04+09:00",
+  "query": "site:www.vill.nozawaonsen.nagano.jp 野沢温泉村 \"埋蔵文化財\" (開発 OR 工事 OR 照会 OR 事前協議 OR 要綱)",
+  "service": "web.run system2_search_query",
+  "status": "ok",
+  "count": 1,
+  "hits": [
+    {
+      "title": "イ　文化遺産の保護と活用",
+      "rank": 1,
+      "url": "https://www.vill.nozawaonsen.nagano.jp/www/contents/1050000000264/files/nozawaonsenkasokeikaku.pdf#page=46",
+      "reason": "検索結果群の判断：包蔵地数の紹介"
+    }
+  ],
+  "views": [],
+  "decision": {
+    "note": "検索結果の確認範囲で採録なし。包蔵地数の紹介"
+  }
+}

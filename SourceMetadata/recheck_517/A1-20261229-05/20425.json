@@ -1,0 +1,32 @@
+{
+  "uid": "20425",
+  "time": "2026-12-29T23:31:04+09:00",
+  "query": "site:www.vill.kiso.nagano.jp 木祖村 \"埋蔵文化財\" (開発 OR 工事 OR 照会 OR 事前協議 OR 要綱)",
+  "service": "web.run system2_search_query",
+  "status": "ok",
+  "count": 3,
+  "hits": [
+    {
+      "title": "別表（第4条、第18条関係）",
+      "rank": 1,
+      "url": "https://www.vill.kiso.nagano.jp/gyoseijoho/gikai/documents/gian/gian_35.pdf#page=7",
+      "reason": "検索結果群の判断：委託調査の分掌"
+    },
+    {
+      "title": "別表（第4条、第18条関係）",
+      "rank": 2,
+      "url": "https://www.vill.kiso.nagano.jp/gyoseijoho/gikai/documents/gian/gian_35.pdf#page=8",
+      "reason": "検索結果群の判断：委託調査の分掌"
+    },
+    {
+      "title": "<table id=\"e1\">",
+      "rank": 3,
+      "url": "https://www.vill.kiso.nagano.jp/gyoseijoho/gikai/documents/gian/gian_35.pdf#page=4",
+      "reason": "検索結果群の判断：委託調査の分掌"
+    }
+  ],
+  "views": [],
+  "decision": {
+    "note": "検索結果の確認範囲で採録なし。委託調査の分掌"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "uid": "16207",
+  "time": "2026-12-29T23:31:04+09:00",
+  "query": "site:www.city.kurobe.toyama.jp 黒部市 \"埋蔵文化財\" (開発 OR 工事 OR 照会 OR 事前協議 OR 要綱)",
+  "service": "web.run system2_search_query",
+  "status": "ok",
+  "count": 5,
+  "hits": [
+    {
+      "title": "入札日：平成24年8月1日～平成24年8月31",
+      "rank": 1,
+      "url": "https://www.city.kurobe.toyama.jp/attach/GU/3562/attach/8nyusatsu-kekka.pdf#page=1",
+      "reason": "検索結果群の判断：業務委託・調査実績"
+    },
+    {
+      "title": "平成 20 年度教育委員会事務の点検・評価",
+      "rank": 2,
+      "url": "https://www.city.kurobe.toyama.jp/attach/EDIT/015/015096.pdf#page=22",
+      "reason": "検索結果群の判断：業務委託・調査実績"
+    },
+    {
+      "title": "平成24年度　入札結果情報",
+      "rank": 3,
+      "url": "https://www.city.kurobe.toyama.jp/attach/EDIT/003/003161.pdf#page=1",
+      "reason": "検索結果群の判断：業務委託・調査実績"
+    },
+    {
+      "title": "<48323593FC8E448C8B89CA8FEE95F12E786C73>",
+      "rank": 4,
+      "url": "https://www.city.kurobe.toyama.jp/attach/EDIT/004/004502.pdf#page=4",
+      "reason": "検索結果群の判断：業務委託・調査実績"
+    },
+    {
+      "title": "問合せ：市民環境課（☎54－2",
+      "rank": 5,
+      "url": "https://www.city.kurobe.toyama.jp/contents/kouhou/201201/201201.pdf#page=11",
+      "reason": "検索結果群の判断：業務委託・調査実績"
+    }
+  ],
+  "views": [
+    {
+      "rank": 2,
+      "time": "2026-12-29T23:32:10+09:00",
+      "method": "web.open 検索結果参照",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "decision": {
+    "note": "本文・検索結果の確認範囲で採録なし。業務委託・調査実績"
+  }
+}

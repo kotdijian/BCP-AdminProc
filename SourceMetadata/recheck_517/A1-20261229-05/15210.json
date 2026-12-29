@@ -1,0 +1,67 @@
+{
+  "uid": "15210",
+  "time": "2026-12-29T23:31:04+09:00",
+  "query": "site:www.city.tokamachi.lg.jp 十日町市 \"埋蔵文化財\" (開発 OR 工事 OR 照会 OR 事前協議 OR 要綱)",
+  "service": "web.run system2_search_query",
+  "status": "ok",
+  "count": 5,
+  "hits": [
+    {
+      "title": "新しく学校を建設する場合の立地の検",
+      "rank": 1,
+      "url": "https://www.city.tokamachi.lg.jp/material/files/group/28/daigokaisiryounigakkoukennsetuyouti.pdf#page=2",
+      "reason": "検索結果群の判断：個別建設地・行政事業の説明"
+    },
+    {
+      "title": "6　文化財の保護と活用",
+      "rank": 2,
+      "url": "https://www.city.tokamachi.lg.jp/material/files/group/28/R5houkokusyo.pdf#page=15",
+      "reason": "検索結果群の判断：個別建設地・行政事業の説明"
+    },
+    {
+      "title": "十日町市過疎地域持続的発展計画",
+      "rank": 3,
+      "url": "https://www.city.tokamachi.lg.jp/material/files/group/3/03_kasokeikaku.pdf#page=58",
+      "reason": "検索結果群の判断：個別建設地・行政事業の説明"
+    },
+    {
+      "title": "6　文化財の保護と活用",
+      "rank": 4,
+      "url": "https://www.city.tokamachi.lg.jp/material/files/group/28/R4houkokusyo.pdf#page=14",
+      "reason": "検索結果群の判断：個別建設地・行政事業の説明"
+    },
+    {
+      "title": "学校を始めとした各種備にうついて総合的な日程計画を組む中で学校や住民が活動しやす",
+      "rank": 5,
+      "url": "https://www.city.tokamachi.lg.jp/section/kyusityousonkohoshi/page_nakasato/pdf/na_2002_04_10.pdf#page=5",
+      "reason": "検索結果群の判断：個別建設地・行政事業の説明"
+    }
+  ],
+  "views": [
+    {
+      "rank": 1,
+      "time": "2026-12-29T23:32:10+09:00",
+      "method": "web.open 検索結果参照",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    },
+    {
+      "rank": 5,
+      "time": "2026-12-29T23:32:10+09:00",
+      "method": "web.open 検索結果参照",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "decision": {
+    "note": "本文・検索結果の確認範囲で採録なし。個別建設地・行政事業の説明"
+  }
+}
