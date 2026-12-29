@@ -4925,6 +4925,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 20412,20412-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,878,0,,unknown,
 20412,20412-S0002,prefecture_reference,,,,additional_39,535,0,,unknown,
 20412,20412-S0003,article93_evidence,,未確認,2026-12-29,reclassified_municipality,878,0,,unknown,
+20412,20412-S0004,additional_check,売木村森林整備計画（埋蔵文化財包蔵地に関する事項）,再検索・原文収録,2026-12-30,,,1,A3-20261230-08 森林施業等に限定。位置図と登録地付近での教育委員会との調整。,automatic,2026-12-30
 20413,20413-S0001,primary,お問い合わせ – 天龍村,照会文未確認,2026-12-28,additional_39,536,0,,unknown,
 20413,20413-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,879,0,,unknown,
 20413,20413-S0002,prefecture_reference,,,,additional_39,536,0,,unknown,
@@ -5137,6 +5138,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 21211,21211-S0002,prefecture_reference,,,,additional_39,576,0,,unknown,
 21211,21211-S0003,article93_evidence,,未確認,2026-12-29,reclassified_municipality,919,0,,unknown,
 21211,21211-S0004,department_evidence,,公式資料・機械抽出暫定,2026-12-29,reclassified_municipality,919,0,,unknown,
+21211,21211-S0005,additional_check,埋蔵文化財の保護と取扱いについて（みのかも文化の森・美濃加茂市民ミュージアム）,再検索・原文収録,2026-12-30,,,1,A3-20261230-08 市民ミュージアムの照会先・回答方法別提出物。協議様式へのリンク表記を整形。,automatic,2026-12-30
 21212,21212-S0001,primary,埋蔵文化財に関する手続き概要｜土岐市公式ウェブサイト,本文抽出・暫定,2026-12-28,additional_39,577,0,,unknown,
 21212,21212-S0001,collected_in_reclassification,,本文抽出・暫定,,reclassified_municipality,920,0,,unknown,
 21212,21212-S0002,related,,,,additional_39,577,0,,unknown,

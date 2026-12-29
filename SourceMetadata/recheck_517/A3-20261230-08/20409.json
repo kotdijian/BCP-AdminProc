@@ -1,0 +1,127 @@
+{
+  "uid": "20409",
+  "query": [
+    "site:hirayamura.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+    "site:hirayamura.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+    "長野県 \"平谷村\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+    "site:hirayamura.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+  ],
+  "time": "2026-12-30T01:55:12+09:00",
+  "service": "web.run system2_search_query",
+  "searches": [
+    {
+      "query": "site:hirayamura.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "time": "2026-12-30T01:55:12+09:00",
+      "count": 0,
+      "status": "zero"
+    },
+    {
+      "query": "site:hirayamura.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "time": "2026-12-30T01:55:13+09:00",
+      "count": 0,
+      "status": "zero"
+    },
+    {
+      "query": "長野県 \"平谷村\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "time": "2026-12-30T01:55:14+09:00",
+      "count": 4,
+      "status": "ok"
+    },
+    {
+      "query": "site:hirayamura.jp (\"埋蔵文化財\" OR \"包蔵地\")",
+      "time": "2026-12-30T01:55:15+09:00",
+      "count": 1,
+      "status": "ok"
+    }
+  ],
+  "hits": [
+    {
+      "rank": 1,
+      "search": 3,
+      "position": 1,
+      "title": "レイヤー図鑑｜MAPRISE が重ねて見られる地図レイヤー | MAPRISE",
+      "url": "https://maprise.jp/ja/layers",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 2,
+      "search": 3,
+      "position": 2,
+      "title": "レイヤー図鑑｜MAPRISE が重ねて見られる地図レイヤー | MAPRISE",
+      "url": "https://maprise.jp/ja/layers/",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 3,
+      "search": 3,
+      "position": 3,
+      "title": "八戸の歩き方ブログ｜青森八戸の乗り物、通信ネタ: 路線バス アーカイブ",
+      "url": "https://8nohe.info/blog/archives/cat2/index.html",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 4,
+      "search": 3,
+      "position": 4,
+      "title": "注）改定概要は、現計画の構成に対して、特に、「主な拡充」「追加」を行う内容を",
+      "url": "https://www.pref.nara.jp/secure/308418/05_siryou3.pdf#page=2",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 5,
+      "search": 4,
+      "position": 1,
+      "title": "当村の森林は矢作川の上流に位置し、下流の２市３町１村の水",
+      "url": "https://www.hirayamura.jp/relays/download/357/1366/515//?file=%2Ffiles%2Flibs%2F3859%2F202303241430418592.pdf#page=41",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "森林施業時の発見後対応"
+    }
+  ],
+  "views": [
+    {
+      "rank": 5,
+      "time": "2026-12-30T01:55:16+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "count": 5,
+  "status": "ok",
+  "links": {
+    "root": {
+      "url": "https://hiraya-kids-village.jp/",
+      "time": "2026-12-30T01:55:12+09:00",
+      "method": "curl",
+      "status": "ok",
+      "http": 200,
+      "redirect": "https://hiraya-kids-village.jp/",
+      "sha256": "065050acb6fdd874147f05da7e63368dca89948d3247ae15e05a9a75d1335494",
+      "content_type": "text/html",
+      "ocr_pages": [],
+      "curl_code": 0
+    },
+    "candidates": []
+  },
+  "decision": {
+    "note": "再探索5件（延べ）。森林施業時の発見後対応。該否案内の原文は未採録。"
+  }
+}

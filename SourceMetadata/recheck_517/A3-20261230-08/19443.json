@@ -1,0 +1,115 @@
+{
+  "uid": "19443",
+  "query": [
+    "site:vill.tabayama.yamanashi.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+    "site:vill.tabayama.yamanashi.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+    "山梨県 \"丹波山村\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+    "site:vill.tabayama.yamanashi.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+  ],
+  "time": "2026-12-30T01:55:12+09:00",
+  "service": "web.run system2_search_query",
+  "searches": [
+    {
+      "query": "site:vill.tabayama.yamanashi.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "time": "2026-12-30T01:55:12+09:00",
+      "count": 0,
+      "status": "zero"
+    },
+    {
+      "query": "site:vill.tabayama.yamanashi.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "time": "2026-12-30T01:55:13+09:00",
+      "count": 1,
+      "status": "ok"
+    },
+    {
+      "query": "山梨県 \"丹波山村\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "time": "2026-12-30T01:55:14+09:00",
+      "count": 4,
+      "status": "ok"
+    },
+    {
+      "query": "site:vill.tabayama.yamanashi.jp (\"埋蔵文化財\" OR \"包蔵地\")",
+      "time": "2026-12-30T01:55:15+09:00",
+      "count": 0,
+      "status": "zero"
+    }
+  ],
+  "hits": [
+    {
+      "rank": 1,
+      "search": 2,
+      "position": 1,
+      "title": "大月市消防本部は、建築物を新築、増築等計画の段階で防火防災の観点からその安全性を確保できるよう、建築基準法第6条に基づく建築確認申請と同時に消防法第7条に基づく建築同意制度の効果的な運用を行い、建築面から火災予防の徹底を図るものとする。",
+      "url": "https://www.vill.tabayama.yamanashi.jp/gyousei/files/tabayama-bousai.pdf#page=40",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 2,
+      "search": 3,
+      "position": 1,
+      "title": "月刊　不動産流通のバックナンバー (30件表示) | 雑誌/電子書籍/定期購読の予約はFujisan",
+      "url": "https://www.fujisan.co.jp/product/1281680188/b/list/?limit=30",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 3,
+      "search": 3,
+      "position": 2,
+      "title": "前回までの都市工塾の講義概要 - 都市工塾",
+      "url": "https://toshikojuku.jimdofree.com/%E5%89%8D%E5%9B%9E%E3%81%BE%E3%81%A7%E3%81%AE%E9%83%BD%E5%B8%82%E5%B7%A5%E5%A1%BE%E3%81%AE%E8%AC%9B%E7%BE%A9%E6%A6%82%E8%A6%81/",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 4,
+      "search": 3,
+      "position": 3,
+      "title": "見出し不明 satonokaze.html",
+      "url": "https://www7b.biglobe.ne.jp/ogashi/satonokaze.html",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 5,
+      "search": 3,
+      "position": 4,
+      "title": "はてなアンテナ - sokkirokuのアンテナ",
+      "url": "https://a.hatena.ne.jp/sokkiroku/",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    }
+  ],
+  "views": [],
+  "count": 5,
+  "status": "ok",
+  "links": {
+    "root": {
+      "url": "https://www.vill.tabayama.yamanashi.jp/gyousei/soshiki.html",
+      "time": "2026-12-30T01:55:12+09:00",
+      "method": "curl",
+      "status": "ok",
+      "http": 200,
+      "redirect": "https://www.vill.tabayama.yamanashi.jp/gyousei/soshiki.html",
+      "sha256": "8b40d69d8581f2c5a179f1cdf09ea14b9ac1f61e1e2ec947f5e0165f02e08809",
+      "content_type": "text/html",
+      "ocr_pages": [],
+      "curl_code": 0
+    },
+    "candidates": []
+  },
+  "decision": {
+    "note": "再探索5件（延べ）。地元案内候補なし。該否案内の原文は未採録。"
+  }
+}

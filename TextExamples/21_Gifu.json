@@ -384,16 +384,45 @@
       "municipality_code": "21211",
       "municipality_name": "美濃加茂市",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-30",
       "heading_text": "21211　美濃加茂市（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.city.minokamo.lg.jp/soshiki/36/2736.html",
-        "additional_check_url": null,
-        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
+        "additional_check_url": "https://www.forest.minokamo.gifu.jp/cultural/bukazaihogo/index.html",
+        "source_status": "再検索・原文収録"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "埋蔵文化財の保護と取扱いについて（みのかも文化の森・美濃加茂市民ミュージアム）",
+          "links": [
+            {
+              "text": "埋蔵文化財の保護と取扱いについて（みのかも文化の森・美濃加茂市民ミュージアム）",
+              "url": "https://www.forest.minokamo.gifu.jp/cultural/bukazaihogo/index.html"
+            }
+          ]
+        },
+        {
+          "kind": "source_type",
+          "text": "ウェブ資料"
+        },
+        {
+          "kind": "excerpt",
+          "text": "しかしながら、埋蔵文化財という性格上、周知されている土地以外で新たに発見される場合もあります。以上をふまえ、照会はできるだけ早い段階で行われることが望まれます。\n周知の埋蔵文化財包蔵地を照会する・工事などを計画している場合\n工事などにより、計画予定地内に埋蔵文化財が所在しているかについての確認には、文化の森（別記問い合わせ先）へ照会してください。\nお問い合わせへの回答は、受付順に行っています。\nそのため、回答にお日にちを要する場合がありますので、ご了承ください。\n＜照会の方法＞\nA）文書による回答を必要とする場合、下記を提出してください。郵送でも可能です。\n* （様式)「開発等に伴う埋蔵文化財の分布調査について（協議）」（Word版・PDF版）\n* 位置図（S=1/2000〜4000などの詳細のわかるもの）\n* 工事計画図面一式（作成後の添付も可）\nB）その他の場合、下記をお知らせください（FAX）\n* 計画予定地の位置\n* 位置図（S=1/2000〜4000などの詳細のわかるもの）\n* 予定している区域の面積\n* 目的\n＊ただしB）の場合、その後の措置によってA）などの提出をお願いする場合があります。",
+          "links": [
+            {
+              "text": "ウェブ資料",
+              "url": "https://www.forest.minokamo.gifu.jp/cultural/bukazaihogo/index.html"
+            }
+          ]
+        },
+        {
+          "kind": "note",
+          "text": "市民ミュージアムの照会先・回答方法別提出物。協議様式へのリンク表記を整形。"
+        }
+      ]
     },
     {
       "municipality_code": "21212",
@@ -869,7 +898,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.sekigahara.gifu.jp/2558.htm",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },
@@ -978,7 +1007,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.anpachi.lg.jp/school/",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },

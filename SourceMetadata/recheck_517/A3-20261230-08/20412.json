@@ -1,0 +1,141 @@
+{
+  "uid": "20412",
+  "query": [
+    "site:urugi.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+    "site:urugi.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+    "長野県 \"売木村\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+    "site:urugi.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+  ],
+  "time": "2026-12-30T01:55:12+09:00",
+  "service": "web.run system2_search_query",
+  "searches": [
+    {
+      "query": "site:urugi.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "time": "2026-12-30T01:55:12+09:00",
+      "count": 0,
+      "status": "zero"
+    },
+    {
+      "query": "site:urugi.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "time": "2026-12-30T01:55:13+09:00",
+      "count": 0,
+      "status": "zero"
+    },
+    {
+      "query": "長野県 \"売木村\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "time": "2026-12-30T01:55:14+09:00",
+      "count": 5,
+      "status": "ok"
+    },
+    {
+      "query": "site:urugi.jp (\"埋蔵文化財\" OR \"包蔵地\")",
+      "time": "2026-12-30T01:55:15+09:00",
+      "count": 1,
+      "status": "ok"
+    }
+  ],
+  "hits": [
+    {
+      "rank": 1,
+      "search": 3,
+      "position": 1,
+      "title": "Teishoin's Digital Photo Log: 雑学 アーカイブ",
+      "url": "https://teishoin.net/blog/cat24/",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 2,
+      "search": 3,
+      "position": 2,
+      "title": "八戸の歩き方ブログ｜青森八戸の乗り物、通信ネタ: 路線バス アーカイブ",
+      "url": "https://8nohe.info/blog/archives/cat2/index.html",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 3,
+      "search": 3,
+      "position": 3,
+      "title": "入札事例: (12) 入札情報.net",
+      "url": "https://nyuusatsu.seesaa.net/category/26883062-12.html",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 4,
+      "search": 3,
+      "position": 4,
+      "title": "CiNii Books 内容検索 - 再開発",
+      "url": "https://ci.nii.ac.jp/books/contents?contents=%E5%86%8D%E9%96%8B%E7%99%BA&count=200&l=ja&p=6&sortorder=4",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 5,
+      "search": 3,
+      "position": 5,
+      "title": "東京都の落札実績（2026年度） | 入札予報DB",
+      "url": "https://nyusatsu-yoho.jp/org/130001/awards/2026/",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 6,
+      "search": 4,
+      "position": 1,
+      "title": "は体験できない自然に親しむ場を提供するとともに、都市と地域住民との交流の場としても有効的な活用が期待されることから、このような面にも配慮した適切な森林整備を行うとともに、遊歩道等の施設整備を行います。",
+      "url": "https://www.urugi.jp/wp-content/uploads/2023/04/%E5%A3%B2%E6%9C%A8%E6%9D%91%E6%A3%AE%E6%9E%97%E6%95%B4%E5%82%99%E8%A8%88%E7%94%BB.pdf#page=44",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "森林施業等に限定。位置図と登録地付近での教育委員会との調整。"
+    }
+  ],
+  "views": [
+    {
+      "rank": 6,
+      "time": "2026-12-30T01:55:16+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "count": 6,
+  "status": "ok",
+  "links": {
+    "root": {
+      "url": "https://sanson.urugi.jp/contact-forum.html",
+      "time": "2026-12-30T01:55:12+09:00",
+      "method": "curl",
+      "status": "ok",
+      "http": 200,
+      "redirect": "https://sanson.urugi.jp/contact-forum.html",
+      "sha256": "60a6a60819df730922e93361530cb0cd7d0b6a099f8334fda6889c2edacc0de0",
+      "content_type": "text/html",
+      "ocr_pages": [],
+      "curl_code": 0
+    },
+    "candidates": []
+  },
+  "decision": {
+    "rank": 6,
+    "title": "売木村森林整備計画（埋蔵文化財包蔵地に関する事項）",
+    "quote": "埋蔵文化財については、下記位置図のとおり登録されています。当該地付近で森林施業等を実施する場合には、売木村教育委員会と調整の上、関係法令に基づき適正に実施されるよう留意します。",
+    "note": "森林施業等に限定。位置図と登録地付近での教育委員会との調整。"
+  }
+}

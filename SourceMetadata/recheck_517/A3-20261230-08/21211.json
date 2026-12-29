@@ -1,0 +1,273 @@
+{
+  "uid": "21211",
+  "query": [
+    "site:city.minokamo.lg.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+    "site:city.minokamo.lg.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+    "岐阜県 \"美濃加茂市\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+    "site:city.minokamo.lg.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+  ],
+  "time": "2026-12-30T01:55:12+09:00",
+  "service": "web.run system2_search_query",
+  "searches": [
+    {
+      "query": "site:city.minokamo.lg.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "time": "2026-12-30T01:55:12+09:00",
+      "count": 3,
+      "status": "ok"
+    },
+    {
+      "query": "site:city.minokamo.lg.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "time": "2026-12-30T01:55:13+09:00",
+      "count": 4,
+      "status": "ok"
+    },
+    {
+      "query": "岐阜県 \"美濃加茂市\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "time": "2026-12-30T01:55:14+09:00",
+      "count": 4,
+      "status": "ok"
+    },
+    {
+      "query": "site:city.minokamo.lg.jp (\"埋蔵文化財\" OR \"包蔵地\")",
+      "time": "2026-12-30T01:55:15+09:00",
+      "count": 5,
+      "status": "ok"
+    }
+  ],
+  "hits": [
+    {
+      "rank": 1,
+      "search": 1,
+      "position": 1,
+      "title": "る条例（平成２６年美濃加茂市条例第３０号。以下「条例」という。）の施行に関し必要な事項を定めるものとする。(定義)第２条　この規則における用語の意義は、条例の例による。(区画形質の変更)第３条　条例第２条第１号に規定する区画形質の変更とは、次の各号に掲げる区分",
+      "url": "https://www.city.minokamo.lg.jp/uploaded/attachment/2514.pdf#page=7",
+      "old": false,
+      "domain": true,
+      "score": 9,
+      "reason": "他の候補を採用"
+    },
+    {
+      "rank": 2,
+      "search": 1,
+      "position": 2,
+      "title": "○牧野ふれあい広場について",
+      "url": "https://www.city.minokamo.lg.jp/uploaded/attachment/13922.pdf#page=3",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 3,
+      "search": 1,
+      "position": 3,
+      "title": "美濃加茂市規則第１号",
+      "url": "https://www.city.minokamo.lg.jp/uploaded/attachment/2513.pdf#page=7",
+      "old": false,
+      "domain": true,
+      "score": 9,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 4,
+      "search": 2,
+      "position": 1,
+      "title": "3－3　市街地整備・開発",
+      "url": "https://www.city.minokamo.lg.jp/uploaded/attachment/2747.pdf#page=18",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 5,
+      "search": 2,
+      "position": 2,
+      "title": "untitled",
+      "url": "https://www.city.minokamo.lg.jp/uploaded/attachment/2500.pdf#page=73",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 6,
+      "search": 2,
+      "position": 3,
+      "title": "市民協働部 - 美濃加茂市公式ホームページ",
+      "url": "https://www.city.minokamo.lg.jp/soshiki/1.html",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 7,
+      "search": 2,
+      "position": 4,
+      "title": "Information Board",
+      "url": "https://www.city.minokamo.lg.jp/uploaded/attachment/10590.pdf#page=11",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 8,
+      "search": 3,
+      "position": 1,
+      "title": "埋蔵文化財の保護と取扱いについて/ みのかも文化の森・美濃加茂市民ミュージアム",
+      "url": "https://www.forest.minokamo.gifu.jp/cultural/bukazaihogo/index.html",
+      "old": false,
+      "domain": false,
+      "score": 10,
+      "reason": "市民ミュージアムの照会先・回答方法別提出物。協議様式へのリンク表記を整形。"
+    },
+    {
+      "rank": 9,
+      "search": 3,
+      "position": 2,
+      "title": "みのかも文化の森・美濃加茂市民ミュージアム",
+      "url": "https://www.forest.minokamo.gifu.jp/jyouhou/toiawase.cfm",
+      "old": false,
+      "domain": false,
+      "score": 13,
+      "reason": "他の候補を採用"
+    },
+    {
+      "rank": 10,
+      "search": 3,
+      "position": 3,
+      "title": "〖2026年〗テント倉庫 - メーカー・企業95社の業務用製品ランキング | イプロスものづくり",
+      "url": "https://mono.ipros.com/category/561c39e00ead614f/index.html?p=1",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 11,
+      "search": 3,
+      "position": 4,
+      "title": "バス乗換案内 - NAVITIME",
+      "url": "https://www.navitime.co.jp/bustransit/",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 12,
+      "search": 4,
+      "position": 1,
+      "title": "令和7年度 当初予算",
+      "url": "https://www.city.minokamo.lg.jp/uploaded/attachment/17697.pdf#page=3",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 13,
+      "search": 4,
+      "position": 2,
+      "title": "序章　本計画の位置づけと定義",
+      "url": "https://www.city.minokamo.lg.jp/uploaded/life/14525_23124_misc.pdf#page=15",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 14,
+      "search": 4,
+      "position": 3,
+      "title": "○牧野ふれあい広場について",
+      "url": "https://www.city.minokamo.lg.jp/uploaded/attachment/13922.pdf#page=3",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "重複"
+    },
+    {
+      "rank": 15,
+      "search": 4,
+      "position": 4,
+      "title": "款項目　主な事業内容と成果　（担当課）",
+      "url": "https://www.city.minokamo.lg.jp/uploaded/attachment/6870.pdf#page=148",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 16,
+      "search": 4,
+      "position": 5,
+      "title": "蟷ｳ謌撰ｼ托ｼ伜ｹｴ蠎ｦ",
+      "url": "https://www.city.minokamo.lg.jp/uploaded/attachment/6865.pdf#page=133",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "表示情報による選定外"
+    }
+  ],
+  "views": [
+    {
+      "rank": 9,
+      "time": "2026-12-30T01:55:16+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "text/html",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    },
+    {
+      "rank": 8,
+      "time": "2026-12-30T01:55:16+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "text/html",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    },
+    {
+      "rank": 1,
+      "time": "2026-12-30T01:55:16+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "count": 16,
+  "status": "ok",
+  "links": {
+    "root": {
+      "url": "https://www.city.minokamo.lg.jp/soshiki/36/2736.html",
+      "time": "2026-12-30T01:55:12+09:00",
+      "method": "curl",
+      "status": "ok",
+      "http": 200,
+      "redirect": "https://www.city.minokamo.lg.jp/soshiki/36/2736.html",
+      "sha256": "eaf7d2a3fa42d35ec0262bb46eb8f9c4ea07d2cff03f603151887e397e721c08",
+      "content_type": "text/html",
+      "ocr_pages": [],
+      "curl_code": 0
+    },
+    "candidates": []
+  },
+  "decision": {
+    "rank": 8,
+    "title": "埋蔵文化財の保護と取扱いについて（みのかも文化の森・美濃加茂市民ミュージアム）",
+    "quote": "しかしながら、埋蔵文化財という性格上、周知されている土地以外で新たに発見される場合もあります。以上をふまえ、照会はできるだけ早い段階で行われることが望まれます。\n周知の埋蔵文化財包蔵地を照会する・工事などを計画している場合\n工事などにより、計画予定地内に埋蔵文化財が所在しているかについての確認には、文化の森（別記問い合わせ先）へ照会してください。\nお問い合わせへの回答は、受付順に行っています。\nそのため、回答にお日にちを要する場合がありますので、ご了承ください。\n＜照会の方法＞\nA）文書による回答を必要とする場合、下記を提出してください。郵送でも可能です。\n* （様式)「開発等に伴う埋蔵文化財の分布調査について（協議）」（Word版・PDF版）\n* 位置図（S=1/2000〜4000などの詳細のわかるもの）\n* 工事計画図面一式（作成後の添付も可）\nB）その他の場合、下記をお知らせください（FAX）\n* 計画予定地の位置\n* 位置図（S=1/2000〜4000などの詳細のわかるもの）\n* 予定している区域の面積\n* 目的\n＊ただしB）の場合、その後の措置によってA）などの提出をお願いする場合があります。",
+    "note": "市民ミュージアムの照会先・回答方法別提出物。協議様式へのリンク表記を整形。"
+  }
+}

@@ -1,14 +1,14 @@
 # 全国調査の再開地点
 
-2026-12-30 JST ｜ 資料収集・整備 ｜ A3-20261230-07 完了
+2026-12-30 JST ｜ 資料収集・整備 ｜ A3-20261230-08 完了
 
-最新入力版 [ea152ef](https://github.com/kotdijian/BCP-AdminProc/commit/ea152efcb49162afc08b8cc44a6fbda3bd7e312d)。再開時は最新mainを確認。全国1,788自治体中、原文あり1,340（都道府県47、市区町村1,293）、なし448。該否照会の判定は保留。
+最新入力版 [ed3a5bd](https://github.com/kotdijian/BCP-AdminProc/commit/ed3a5bd0453e3cecdb2ca1b67ea9d3128edef497)。再開時は最新mainを確認。全国1,788自治体中、原文あり1,342（都道府県47、市区町村1,295）、なし446。該否照会の判定は保留。
 
-[TASKS.csv](TASKS.csv) は開始時517件を固定。done 368（collected 69、no_excerpt 299）、pending 149。自動未着手96（A1 0、A2 0、A3 83、A4 10、A5 3）、個別精査18（M1 8、M2 10）、ユーザー35（M3 10、M4 25）。
+[TASKS.csv](TASKS.csv) は開始時517件を固定。done 378（collected 71、no_excerpt 307）、pending 139。自動未着手86（A1 0、A2 0、A3 73、A4 10、A5 3）、個別精査18（M1 8、M2 10）、ユーザー35（M3 10、M4 25）。
 
 ## 次の一手
 
-A3の未着手先頭10件（19443 丹波山村〜21383 安八町） [手順](scripts/README.md) を参照。M1・M2は別バッチ。M3・M4は元表P・Q列をUIDで照合。未入力は保留。既収録分の取得方法再点検・再分類・比較分析は保留。
+A3の未着手先頭10件（21503 川辺町〜29444 黒滝村） [手順](scripts/README.md) を参照。M1・M2は別バッチ。M3・M4は元表P・Q列をUIDで照合。未入力は保留。既収録分の取得方法再点検・再分類・比較分析は保留。
 
 ## A1の記録
 
@@ -71,3 +71,4 @@ A2は元資料29、代替22の計51自治体・51抜粋を追加。未採録155�
 |[A3-20261230-05](SourceMetadata/recheck_517/A3-20261230-05/plan.json)|10|82|18|10|0|
 |[A3-20261230-06](SourceMetadata/recheck_517/A3-20261230-06/plan.json)|10|70|12|5|0|
 |[A3-20261230-07](SourceMetadata/recheck_517/A3-20261230-07/plan.json)|10|66|14|5|0|
+|[A3-20261230-08](SourceMetadata/recheck_517/A3-20261230-08/plan.json)|10|64|7|3|2|

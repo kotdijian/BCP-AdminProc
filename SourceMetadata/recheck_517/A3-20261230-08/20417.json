@@ -1,0 +1,104 @@
+{
+  "uid": "20417",
+  "query": [
+    "site:vill.ooshika.nagano.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+    "site:vill.ooshika.nagano.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+    "長野県 \"大鹿村\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+    "site:vill.ooshika.nagano.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+  ],
+  "time": "2026-12-30T01:55:12+09:00",
+  "service": "web.run system2_search_query",
+  "searches": [
+    {
+      "query": "site:vill.ooshika.nagano.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "time": "2026-12-30T01:55:12+09:00",
+      "count": 0,
+      "status": "zero"
+    },
+    {
+      "query": "site:vill.ooshika.nagano.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "time": "2026-12-30T01:55:13+09:00",
+      "count": 0,
+      "status": "zero"
+    },
+    {
+      "query": "長野県 \"大鹿村\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "time": "2026-12-30T01:55:14+09:00",
+      "count": 4,
+      "status": "ok"
+    },
+    {
+      "query": "site:vill.ooshika.nagano.jp (\"埋蔵文化財\" OR \"包蔵地\")",
+      "time": "2026-12-30T01:55:15+09:00",
+      "count": 0,
+      "status": "zero"
+    }
+  ],
+  "hits": [
+    {
+      "rank": 1,
+      "search": 3,
+      "position": 1,
+      "title": "長野、設備施工管理・現場監督、転勤なしの求人・転職情報サイト〖はたらいく〗＜自分らしく働く＞",
+      "url": "https://www.hatalike.jp/prefectures/nagano/job_search/oc-construction/omc-0809/prf-3059/",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 2,
+      "search": 3,
+      "position": 2,
+      "title": "甲信越／「通勤」を含む転職・求人・中途採用情報(85ページ目) | マイナビ転職〖甲信越版〗",
+      "url": "https://tenshoku.mynavi.jp/koshinetsu/list/kw%E9%80%9A%E5%8B%A4/pg85/",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 3,
+      "search": 3,
+      "position": 3,
+      "title": "阿智 〜 の在庫検索結果 / 日本の古本屋",
+      "url": "https://www.kosho.or.jp/search/%E9%98%BF%E6%99%BA",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 4,
+      "search": 3,
+      "position": 4,
+      "title": "全体（PDFファイル）",
+      "url": "https://happylibus.com/doc/761724/%E5%85%A8%E4%BD%93%EF%BC%88pdf%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%EF%BC%89",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    }
+  ],
+  "views": [],
+  "count": 4,
+  "status": "ok",
+  "links": {
+    "root": {
+      "url": "https://www.vill.ooshika.nagano.jp/contact-telnumber/",
+      "time": "2026-12-30T01:55:12+09:00",
+      "method": "curl",
+      "status": "ok",
+      "http": 200,
+      "redirect": "https://www.vill.ooshika.nagano.jp/contact-telnumber/",
+      "sha256": "831e727b1579e3e18e98e51f812f3afa4da166ec76db1adf0b53397a0a8d48c1",
+      "content_type": "text/html",
+      "ocr_pages": [],
+      "curl_code": 0
+    },
+    "candidates": []
+  },
+  "decision": {
+    "note": "再探索4件（延べ）。地元案内候補なし。該否案内の原文は未採録。"
+  }
+}

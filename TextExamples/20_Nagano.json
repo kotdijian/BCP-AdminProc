@@ -1284,7 +1284,7 @@
       "source_catalog": {
         "collected_url": "https://hiraya-kids-village.jp/",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },
@@ -1380,16 +1380,45 @@
       "municipality_code": "20412",
       "municipality_name": "売木村",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-30",
       "heading_text": "20412　売木村（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://sanson.urugi.jp/contact-forum.html",
-        "additional_check_url": null,
-        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
+        "additional_check_url": "https://www.urugi.jp/wp-content/uploads/2023/04/%E5%A3%B2%E6%9C%A8%E6%9D%91%E6%A3%AE%E6%9E%97%E6%95%B4%E5%82%99%E8%A8%88%E7%94%BB.pdf#page=44",
+        "source_status": "再検索・原文収録"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "売木村森林整備計画（埋蔵文化財包蔵地に関する事項）",
+          "links": [
+            {
+              "text": "売木村森林整備計画（埋蔵文化財包蔵地に関する事項）",
+              "url": "https://www.urugi.jp/wp-content/uploads/2023/04/%E5%A3%B2%E6%9C%A8%E6%9D%91%E6%A3%AE%E6%9E%97%E6%95%B4%E5%82%99%E8%A8%88%E7%94%BB.pdf#page=44"
+            }
+          ]
+        },
+        {
+          "kind": "source_type",
+          "text": "PDF"
+        },
+        {
+          "kind": "excerpt",
+          "text": "埋蔵文化財については、下記位置図のとおり登録されています。当該地付近で森林施業等を実施する場合には、売木村教育委員会と調整の上、関係法令に基づき適正に実施されるよう留意します。",
+          "links": [
+            {
+              "text": "PDF",
+              "url": "https://www.urugi.jp/wp-content/uploads/2023/04/%E5%A3%B2%E6%9C%A8%E6%9D%91%E6%A3%AE%E6%9E%97%E6%95%B4%E5%82%99%E8%A8%88%E7%94%BB.pdf#page=44"
+            }
+          ]
+        },
+        {
+          "kind": "note",
+          "text": "森林施業等に限定。位置図と登録地付近での教育委員会との調整。"
+        }
+      ]
     },
     {
       "municipality_code": "20413",
@@ -1402,7 +1431,7 @@
       "source_catalog": {
         "collected_url": "https://www.vill-tenryu.jp/contact/",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },
@@ -1530,7 +1559,7 @@
       "source_catalog": {
         "collected_url": "https://www.vill.ooshika.nagano.jp/contact-telnumber/",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },
@@ -1863,7 +1892,7 @@
       "source_catalog": {
         "collected_url": "https://www.vill.matsukawa.nagano.jp/organization/detail.html?content=25",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },
@@ -2145,7 +2174,7 @@
       "source_catalog": {
         "collected_url": "https://www.vill.ogawa.nagano.jp/docs/6863.html",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },

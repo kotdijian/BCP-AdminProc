@@ -1,0 +1,160 @@
+{
+  "uid": "21362",
+  "query": [
+    "site:town.sekigahara.gifu.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+    "site:town.sekigahara.gifu.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+    "岐阜県 \"関ケ原町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+    "site:town.sekigahara.gifu.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+  ],
+  "time": "2026-12-30T01:55:12+09:00",
+  "service": "web.run system2_search_query",
+  "searches": [
+    {
+      "query": "site:town.sekigahara.gifu.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "time": "2026-12-30T01:55:12+09:00",
+      "count": 0,
+      "status": "zero"
+    },
+    {
+      "query": "site:town.sekigahara.gifu.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "time": "2026-12-30T01:55:13+09:00",
+      "count": 4,
+      "status": "ok"
+    },
+    {
+      "query": "岐阜県 \"関ケ原町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "time": "2026-12-30T01:55:14+09:00",
+      "count": 3,
+      "status": "ok"
+    },
+    {
+      "query": "site:town.sekigahara.gifu.jp (\"埋蔵文化財\" OR \"包蔵地\")",
+      "time": "2026-12-30T01:55:15+09:00",
+      "count": 1,
+      "status": "ok"
+    }
+  ],
+  "hits": [
+    {
+      "rank": 1,
+      "search": 2,
+      "position": 1,
+      "title": "○議 事 日 程（第２号）",
+      "url": "https://www.town.sekigahara.gifu.jp/secure/4945/2406giji2.pdf#page=32",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 2,
+      "search": 2,
+      "position": 2,
+      "title": "# 2｜関ケ原町の将来像と基本目標",
+      "url": "https://www.town.sekigahara.gifu.jp/secure/5871/02.pdf#page=3",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 3,
+      "search": 2,
+      "position": 3,
+      "title": "▼関ヶ原町総合計画の施策体系",
+      "url": "https://www.town.sekigahara.gifu.jp/secure/6854/keikakuR5.pdf#page=11",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 4,
+      "search": 2,
+      "position": 4,
+      "title": "2　関ヶ原町の将来像と基本目標",
+      "url": "https://www.town.sekigahara.gifu.jp/secure/6854/gaiyouR5.pdf#page=3",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 5,
+      "search": 3,
+      "position": 1,
+      "title": "レイヤー図鑑｜MAPRISE が重ねて見られる地図レイヤー | MAPRISE",
+      "url": "https://maprise.jp/ja/layers",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 6,
+      "search": 3,
+      "position": 2,
+      "title": "ファイル名：H270201 サイズ：735.62KB",
+      "url": "https://www.paperzz.com/doc/5315414/%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E5%90%8D%EF%BC%9Ah270201-%E3%82%B5%E3%82%A4%E3%82%BA%EF%BC%9A735.62kb",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 7,
+      "search": 3,
+      "position": 3,
+      "title": "Yanaizurekimachi Ahoi Ichiban | PDF",
+      "url": "https://www.scribd.com/document/979428938/yanaizurekimachi-ahoi-ichiban",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 8,
+      "search": 4,
+      "position": 1,
+      "title": "広報せきがはら_18頁用.indd",
+      "url": "https://www.town.sekigahara.gifu.jp/secure/6394/0308kouhou.pdf#page=2",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "講師所属"
+    }
+  ],
+  "views": [
+    {
+      "rank": 8,
+      "time": "2026-12-30T01:55:16+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "count": 8,
+  "status": "ok",
+  "links": {
+    "root": {
+      "url": "https://www.town.sekigahara.gifu.jp/2558.htm",
+      "time": "2026-12-30T01:55:12+09:00",
+      "method": "curl",
+      "status": "ok",
+      "http": 200,
+      "redirect": "https://www.town.sekigahara.gifu.jp/2558.htm",
+      "sha256": "7b0a8400c8c0a506257a8ff783b0427f870b13293f9636ea7612e23c0994b081",
+      "content_type": "text/html",
+      "ocr_pages": [],
+      "curl_code": 0
+    },
+    "candidates": []
+  },
+  "decision": {
+    "note": "再探索8件（延べ）。講師所属。該否案内の原文は未採録。"
+  }
+}
