@@ -1,0 +1,30 @@
+{
+  "uid": "01364",
+  "time": "2026-12-30T01:26:57+09:00",
+  "query": "site:www.town.otobe.lg.jp \"乙部町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "zero",
+  "count": 0,
+  "hits": [],
+  "views": [],
+  "prior": {
+    "url": "https://www.town.otobe.lg.jp/section/kikaku/diu5g100000008vh.html",
+    "time": "2026-12-30T01:26:57+09:00",
+    "method": "curl + HTMLParser",
+    "ocr_pages": [],
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.town.otobe.lg.jp/section/kikaku/diu5g100000008vh.html",
+    "sha256": "582373717c8a4ba554babb879ec33611dcf38c4c5e92d9ebab804bbb45f5b07a",
+    "content_type": "text/html",
+    "curl_code": 0,
+    "pages": 1,
+    "matches": 1,
+    "match_pages": [
+      1
+    ]
+  },
+  "decision": {
+    "note": "元資料の該当箇所・前後を抽出。代替検索0件。遺跡分布の紹介"
+  }
+}

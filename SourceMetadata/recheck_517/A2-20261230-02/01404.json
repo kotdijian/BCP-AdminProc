@@ -1,0 +1,30 @@
+{
+  "uid": "01404",
+  "time": "2026-12-30T01:26:57+09:00",
+  "query": "site:www.vill.kamoenai.hokkaido.jp \"神恵内村\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "zero",
+  "count": 0,
+  "hits": [],
+  "views": [],
+  "prior": {
+    "url": "https://www.vill.kamoenai.hokkaido.jp/reiki_int/reiki_honbun/a079RG00000196.html",
+    "time": "2026-12-30T01:26:57+09:00",
+    "method": "curl + HTMLParser",
+    "ocr_pages": [],
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.vill.kamoenai.hokkaido.jp/reiki_int/reiki_honbun/a079RG00000196.html",
+    "sha256": "4b9f7537869f184b49157aafb46dc85d5b08dbb3236d86e579e4d10b709d71e0",
+    "content_type": "text/html",
+    "curl_code": 0,
+    "pages": 1,
+    "matches": 4,
+    "match_pages": [
+      1
+    ]
+  },
+  "decision": {
+    "note": "元資料の該当箇所・前後を抽出。代替検索0件。指定文化財の所在変更"
+  }
+}

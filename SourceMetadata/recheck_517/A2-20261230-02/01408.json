@@ -1,0 +1,92 @@
+{
+  "uid": "01408",
+  "time": "2026-12-30T01:26:57+09:00",
+  "query": "site:www.town.yoichi.hokkaido.jp \"余市町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "ok",
+  "count": 5,
+  "hits": [
+    {
+      "title": "「新たな道の駅」を核とする交流拠点施設基本構想【概要版】　　　　　　　　　　　　　　　　北海道余市町",
+      "rank": 1,
+      "url": "https://www.town.yoichi.hokkaido.jp/kankou/spot/files/kousou_gaiyou.pdf#page=28",
+      "reason": "計画資料内の届出条件の説明。現行の照会先を示すものではない。"
+    },
+    {
+      "title": "余市町文化財保護条例",
+      "rank": 2,
+      "url": "https://www.town.yoichi.hokkaido.jp/reikishu/reiki_honbun/a083RG00000192.html?id=j3",
+      "reason": "検索表示から案内候補を特定できず"
+    },
+    {
+      "title": "余市町文化財保護条例",
+      "rank": 3,
+      "url": "https://www.town.yoichi.hokkaido.jp/reikishu/reiki_honbun/a083RG00000192.html?id=j5",
+      "reason": "検索表示から案内候補を特定できず"
+    },
+    {
+      "title": "「新たな道の駅」を核とする交流拠点施設基本構想　北海道余市町",
+      "rank": 4,
+      "url": "https://www.town.yoichi.hokkaido.jp/kankou/spot/files/kousou.pdf#page=42",
+      "reason": "本文確認範囲で採録見送り。選択資料を優先"
+    },
+    {
+      "title": "～北後志をつなぐ新たなSA･",
+      "rank": 5,
+      "url": "https://www.town.yoichi.hokkaido.jp/kankou/spot/files/kousou_gaiyou_00.pdf#page=28",
+      "reason": "既存資料と同一URL"
+    }
+  ],
+  "views": [
+    {
+      "rank": 1,
+      "time": "2026-12-30T01:26:58+09:00",
+      "method": "web.open 検索結果参照",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    },
+    {
+      "rank": 4,
+      "time": "2026-12-30T01:26:58+09:00",
+      "method": "web.open 検索結果参照",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "decision": {
+    "rank": 1,
+    "title": "「新たな道の駅」を核とする交流拠点施設基本構想　文化財保護法",
+    "quote": "土木工事等の目的で、周知の埋蔵文化財包蔵地を発掘する際は、着手日の60日前までに文化庁長官へ届け出ること、土地の所有者は、貝塚・古墳・住居跡などの遺跡を発見した場合も、その現状を変更することなく、遅滞なく文化庁長官に対して届け出ること等を定めている。",
+    "note": "計画資料内の届出条件の説明。現行の照会先を示すものではない。"
+  },
+  "prior": {
+    "url": "https://www.town.yoichi.hokkaido.jp/kankou/spot/files/kousou_gaiyou_00.pdf#page=28",
+    "time": "2026-12-30T01:26:57+09:00",
+    "method": "curl + pdftotext -layout",
+    "ocr_pages": [],
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.town.yoichi.hokkaido.jp/kankou/spot/files/kousou_gaiyou_00.pdf#page=28",
+    "sha256": "746c63a0b0152a6ebcd663d27babcf6125846b5a6d2ac1a9eb1a42be2025613c",
+    "content_type": "application/pdf",
+    "curl_code": 0,
+    "pages": 48,
+    "matches": 6,
+    "match_pages": [
+      13,
+      22,
+      23,
+      24,
+      25,
+      28
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "uid": "01401",
+  "time": "2026-12-30T01:26:57+09:00",
+  "query": "site:town.kyowa.hokkaido.jp \"共和町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "zero",
+  "count": 0,
+  "hits": [],
+  "views": [],
+  "prior": {
+    "url": "https://town.kyowa.hokkaido.jp/topics/detail.html?content=62",
+    "time": "2026-12-30T01:26:57+09:00",
+    "method": "curl + HTMLParser",
+    "ocr_pages": [],
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://town.kyowa.hokkaido.jp/topics/detail.html",
+    "sha256": "899063b3aa6805fc074873d8d30cb7ed9e1b7bb76be0f9f35df9b0e4d9862fe3",
+    "content_type": "text/html",
+    "curl_code": 0,
+    "pages": 1,
+    "matches": 1,
+    "match_pages": [
+      1
+    ]
+  },
+  "decision": {
+    "note": "元資料の該当箇所・前後を抽出。代替検索0件。講座報告"
+  }
+}

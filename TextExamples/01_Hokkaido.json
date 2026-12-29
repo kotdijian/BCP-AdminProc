@@ -1407,7 +1407,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.otobe.lg.jp/section/kyoui/index.html",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },
@@ -1473,16 +1473,45 @@
       "municipality_code": "01371",
       "municipality_name": "せたな町",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-30",
       "heading_text": "01371　せたな町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.town.setana.lg.jp/facility/shisetsu/post_164.html",
-        "additional_check_url": null,
-        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
+        "additional_check_url": "https://www.town.setana.lg.jp/01_%E3%81%9B%E3%81%9F%E3%81%AA%E7%94%BA%E5%86%8D%E7%94%9F%E5%8F%AF%E8%83%BD%E3%82%A8%E3%83%8D%E3%83%AB%E3%82%AE%E3%83%BC%E3%81%AB%E4%BF%82%E3%82%8B%E3%82%BE%E3%83%BC%E3%83%8B%E3%83%B3%E3%82%B0%E6%A1%88_%E6%9C%AC%E7%B7%A8_230111.pdf#page=13",
+        "source_status": "再検索・原文収録（対象限定）"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "せたな町 再生可能エネルギーに係るゾーニング（案）令和5年1月",
+          "links": [
+            {
+              "text": "せたな町 再生可能エネルギーに係るゾーニング（案）令和5年1月",
+              "url": "https://www.town.setana.lg.jp/01_%E3%81%9B%E3%81%9F%E3%81%AA%E7%94%BA%E5%86%8D%E7%94%9F%E5%8F%AF%E8%83%BD%E3%82%A8%E3%83%8D%E3%83%AB%E3%82%AE%E3%83%BC%E3%81%AB%E4%BF%82%E3%82%8B%E3%82%BE%E3%83%BC%E3%83%8B%E3%83%B3%E3%82%B0%E6%A1%88_%E6%9C%AC%E7%B7%A8_230111.pdf#page=13"
+            }
+          ]
+        },
+        {
+          "kind": "source_type",
+          "text": "PDF"
+        },
+        {
+          "kind": "excerpt",
+          "text": "埋蔵文化財包蔵地土木工事等届出手続　文化財保護法　埋蔵文化財包蔵地　●　●　せたな町教育委員会　教育庁生涯学習推進局",
+          "links": [
+            {
+              "text": "PDF",
+              "url": "https://www.town.setana.lg.jp/01_%E3%81%9B%E3%81%9F%E3%81%AA%E7%94%BA%E5%86%8D%E7%94%9F%E5%8F%AF%E8%83%BD%E3%82%A8%E3%83%8D%E3%83%AB%E3%82%AE%E3%83%BC%E3%81%AB%E4%BF%82%E3%82%8B%E3%82%BE%E3%83%BC%E3%83%8B%E3%83%B3%E3%82%B0%E6%A1%88_%E6%9C%AC%E7%B7%A8_230111.pdf#page=13"
+            }
+          ]
+        },
+        {
+          "kind": "note",
+          "text": "PDF13頁の表第5項。風力・太陽光に関する窓口。列ごとに改行を整理。"
+        }
+      ]
     },
     {
       "municipality_code": "01391",
@@ -1603,7 +1632,7 @@
       "source_catalog": {
         "collected_url": "https://www.vill.makkari.lg.jp/kurashi/kosodate_kyoiku/kyouiku/",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },
@@ -1653,7 +1682,7 @@
       "source_catalog": {
         "collected_url": "https://www.town-kyogoku.jp/soshiki/6.html",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },
@@ -1697,7 +1726,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.kyowa.hokkaido.jp/organization/detail.html?id=38",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },
@@ -1776,7 +1805,7 @@
       "source_catalog": {
         "collected_url": "https://www.vill.kamoenai.hokkaido.jp/reiki_int/reiki_honbun/a079RG00000196.html",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },
@@ -1848,16 +1877,45 @@
       "municipality_code": "01408",
       "municipality_name": "余市町",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-30",
       "heading_text": "01408　余市町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.town.yoichi.hokkaido.jp/reikishu/reiki_honbun/a083RG00000152.html?id=j8_k2",
-        "additional_check_url": null,
-        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
+        "additional_check_url": "https://www.town.yoichi.hokkaido.jp/kankou/spot/files/kousou_gaiyou.pdf#page=28",
+        "source_status": "再検索・原文収録（対象限定）"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "「新たな道の駅」を核とする交流拠点施設基本構想　文化財保護法",
+          "links": [
+            {
+              "text": "「新たな道の駅」を核とする交流拠点施設基本構想　文化財保護法",
+              "url": "https://www.town.yoichi.hokkaido.jp/kankou/spot/files/kousou_gaiyou.pdf#page=28"
+            }
+          ]
+        },
+        {
+          "kind": "source_type",
+          "text": "PDF"
+        },
+        {
+          "kind": "excerpt",
+          "text": "土木工事等の目的で、周知の埋蔵文化財包蔵地を発掘する際は、着手日の60日前までに文化庁長官へ届け出ること、土地の所有者は、貝塚・古墳・住居跡などの遺跡を発見した場合も、その現状を変更することなく、遅滞なく文化庁長官に対して届け出ること等を定めている。",
+          "links": [
+            {
+              "text": "PDF",
+              "url": "https://www.town.yoichi.hokkaido.jp/kankou/spot/files/kousou_gaiyou.pdf#page=28"
+            }
+          ]
+        },
+        {
+          "kind": "note",
+          "text": "計画資料内の届出条件の説明。現行の照会先を示すものではない。"
+        }
+      ]
     },
     {
       "municipality_code": "01409",
@@ -1905,7 +1963,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.naie.hokkaido.jp/shisetsu/gyosei/iinkai/",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },
@@ -1955,7 +2013,7 @@
       "source_catalog": {
         "collected_url": "https://www.maoi-net.jp/gyosei/kohyo_data/fuzokukikan_kaigi/bunkazaihogo.html",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },
@@ -1985,7 +2043,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.tsukigata.hokkaido.jp/soshiki/4-2.html",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },

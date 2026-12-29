@@ -1,0 +1,72 @@
+{
+  "uid": "01428",
+  "time": "2026-12-30T01:26:57+09:00",
+  "query": "site:www.maoi-net.jp \"長沼町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "ok",
+  "count": 3,
+  "hits": [
+    {
+      "title": "<table id=\"e1\">",
+      "rank": 1,
+      "url": "https://www.maoi-net.jp/files/00002700/00002706/taiyoukou_guideline.pdf#page=5",
+      "reason": "本文確認範囲で採録見送り。区域の存在と保護目的"
+    },
+    {
+      "title": "長沼町太陽光発電施設の設置に関する条例の制定について｜北海道長沼町[まおいネット]",
+      "rank": 2,
+      "url": "https://www.maoi-net.jp/kurashi/gomi_kankyo_animal/taiyokohatsuden/jorei.html",
+      "reason": "本文確認範囲で採録見送り。区域の存在と保護目的"
+    },
+    {
+      "title": "R3.8.indd",
+      "rank": 3,
+      "url": "https://www.maoi-net.jp/files/koho/pdf/290_51875380.pdf#page=7",
+      "reason": "検索表示から案内候補を特定できず"
+    }
+  ],
+  "views": [
+    {
+      "rank": 1,
+      "time": "2026-12-30T01:26:58+09:00",
+      "method": "web.open 検索結果参照",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    },
+    {
+      "rank": 2,
+      "time": "2026-12-30T01:26:58+09:00",
+      "method": "web.open 検索結果参照",
+      "status": "ok",
+      "content_type": "text/html",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "prior": {
+    "url": "https://www.maoi-net.jp/files/00007400/00007405/%E7%89%A9%E4%BB%B6%E8%AA%BF%E6%9B%B8.pdf#page=1",
+    "time": "2026-12-30T01:26:57+09:00",
+    "method": "curl + pdftotext -layout",
+    "ocr_pages": [],
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.maoi-net.jp/files/00007400/00007405/%E7%89%A9%E4%BB%B6%E8%AA%BF%E6%9B%B8.pdf#page=1",
+    "sha256": "19cf83cdbf471cb98baa653c44675a48d01759ef5dd5d828a965c510714a2161",
+    "content_type": "application/pdf",
+    "curl_code": 0,
+    "pages": 17,
+    "matches": 1,
+    "match_pages": [
+      1
+    ]
+  },
+  "decision": {
+    "note": "元資料の該当箇所・前後を抽出。代替検索3件。区域の存在と保護目的"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "batch_id": "A2-20261230-02",
+  "base": "74dcc503ec4f15891d72117550c80f7bed7db71d",
+  "group": "A2",
+  "scope": "前回候補URLを再取得し埋蔵文化財・包蔵地の前後や表を確認。公式ドメインで代替資料を各1式上位5件、関連性上位2資料まで本文確認。同一資料は再取得の補完に使用。検索断片のみの採録不可。取得不能・未確定は留保。",
+  "references": {
+    "01364": "https://www.town.otobe.lg.jp/section/kikaku/diu5g100000008vh.html",
+    "01371": "https://www.town.setana.lg.jp/01_%E3%81%9B%E3%81%9F%E3%81%AA%E7%94%BA%E5%86%8D%E7%94%9F%E5%8F%AF%E8%83%BD%E3%82%A8%E3%83%8D%E3%83%AB%E3%82%AE%E3%83%BC%E3%81%AB%E4%BF%82%E3%82%8B%E3%82%BE%E3%83%BC%E3%83%8B%E3%83%B3%E3%82%B0%E6%A1%88_%E6%9C%AC%E7%B7%A8_230111.pdf#page=13",
+    "01396": "https://www.vill.makkari.lg.jp/resources/output/contents/file/release/684/4359/625.pdf#page=12",
+    "01399": "https://www.town-kyogoku.jp/soshiki/15/",
+    "01401": "https://town.kyowa.hokkaido.jp/topics/detail.html?content=62",
+    "01404": "https://www.vill.kamoenai.hokkaido.jp/reiki_int/reiki_honbun/a079RG00000196.html",
+    "01408": "https://www.town.yoichi.hokkaido.jp/kankou/spot/files/kousou_gaiyou_00.pdf#page=28",
+    "01424": "https://www.town.naie.hokkaido.jp/file/contents/1457/17994/r3.9.pdf#page=5",
+    "01428": "https://www.maoi-net.jp/files/00007400/00007405/%E7%89%A9%E4%BB%B6%E8%AA%BF%E6%9B%B8.pdf#page=1",
+    "01430": "https://www.town.tsukigata.hokkaido.jp/uploaded/life/5375_5314_misc.pdf#page=1"
+  },
+  "queries": {
+    "01364": "site:www.town.otobe.lg.jp \"乙部町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "01371": "site:www.town.setana.lg.jp \"せたな町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "01396": "site:www.vill.makkari.lg.jp \"真狩村\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "01399": "site:www.town-kyogoku.jp \"京極町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "01401": "site:town.kyowa.hokkaido.jp \"共和町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "01404": "site:www.vill.kamoenai.hokkaido.jp \"神恵内村\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "01408": "site:www.town.yoichi.hokkaido.jp \"余市町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "01424": "site:www.town.naie.hokkaido.jp \"奈井江町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "01428": "site:www.maoi-net.jp \"長沼町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "01430": "site:www.town.tsukigata.hokkaido.jp \"月形町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)"
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "uid": "01430",
+  "time": "2026-12-30T01:26:57+09:00",
+  "query": "site:www.town.tsukigata.hokkaido.jp \"月形町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "ok",
+  "count": 2,
+  "hits": [
+    {
+      "title": "○月形町太陽光発電事業と地域との共生に関する条例",
+      "rank": 1,
+      "url": "https://www.town.tsukigata.hokkaido.jp/uploaded/life/5375_5314_misc.pdf#page=1",
+      "reason": "既存資料と同一URL"
+    },
+    {
+      "title": "月形町太陽光発電事業と地域との共生に関する条例の概要について",
+      "rank": 2,
+      "url": "https://www.town.tsukigata.hokkaido.jp/uploaded/life/5375_5313_misc.pdf#page=7",
+      "reason": "本文確認範囲で採録見送り。発電事業の区域列挙"
+    }
+  ],
+  "views": [
+    {
+      "rank": 2,
+      "time": "2026-12-30T01:26:58+09:00",
+      "method": "web.open 検索結果参照",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "prior": {
+    "url": "https://www.town.tsukigata.hokkaido.jp/uploaded/life/5375_5314_misc.pdf#page=1",
+    "time": "2026-12-30T01:26:57+09:00",
+    "method": "curl + pdftotext -layout",
+    "ocr_pages": [],
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.town.tsukigata.hokkaido.jp/uploaded/life/5375_5314_misc.pdf#page=1",
+    "sha256": "d5be53cdd673e15eecd150bb71e6f045c9cf982462259c30c729868e0348be1b",
+    "content_type": "application/pdf",
+    "curl_code": 0,
+    "pages": 3,
+    "matches": 1,
+    "match_pages": [
+      1
+    ]
+  },
+  "decision": {
+    "note": "元資料の該当箇所・前後を抽出。代替検索2件。発電事業の区域列挙"
+  }
+}

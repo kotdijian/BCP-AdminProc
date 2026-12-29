@@ -1,0 +1,30 @@
+{
+  "uid": "01399",
+  "time": "2026-12-30T01:26:57+09:00",
+  "query": "site:www.town-kyogoku.jp \"京極町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "zero",
+  "count": 0,
+  "hits": [],
+  "views": [],
+  "prior": {
+    "url": "https://www.town-kyogoku.jp/soshiki/15/",
+    "time": "2026-12-30T01:26:57+09:00",
+    "method": "curl + HTMLParser",
+    "ocr_pages": [],
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.town-kyogoku.jp/soshiki/15/",
+    "sha256": "42a67c0dddc8d96240e60ba5395841393ef01c03956e8c2338fc32e3b2fac9f9",
+    "content_type": "text/html",
+    "curl_code": 0,
+    "pages": 1,
+    "matches": 1,
+    "match_pages": [
+      1
+    ]
+  },
+  "decision": {
+    "note": "元資料の該当箇所・前後を抽出。代替検索0件。担当事務名"
+  }
+}
