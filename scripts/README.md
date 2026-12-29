@@ -111,3 +111,15 @@ done
 外部接続側で web.run system2_search_query 各1式、5件・3500トークン上限。既存URL以外で包蔵地・照会・事前相談・開発手続等の関連性が高い上位2件までを web.open で部分確認。掲載見出しは断片を含む。prior は既存候補、views は検索結果に対する取得記録。decision.rank の -1 は既存候補、正数は代替検索順位。判断は周辺文・適用範囲を点検して確定。原文では改行・空白を調整し、表の対象部分を取り出す。未採録は本工程の判断に限る。
 
 UIDごとにレビューしたJSONを1行ずつ並べ、python scripts/a2_batch.py "$batch" < reviewed.jsonl で検査と反映。保存記録からの再現は入力版に最新scriptsと該当ログをコピーし、python scripts/recheck517.py apply "$batch" を実行。python scripts/verify517.py "$base_dir" "$batch" で元データと照合する。検索再実行とは区別する。
+
+### A2全21回の最終照合
+
+A2完了時のチェックアウトで以下を実行。更新前の斜里町・安平町のレビューは個別JSONの review_history に保持。最終ログでUID順・対象外差分・出典・初期記録と45ファイルの一致を検査する。
+
+```sh
+base=$(mktemp -d)
+git archive 7eb426ec408047bae1f475ef0ce8af1c1f6bf429 | tar -x -C "$base"
+python scripts/verify_a2.py "$base"
+```
+
+再取得のタイムアウト時は土庄町・国頭村で110秒、斜里町で120秒まで延長。安平町といちき串木野市ではテキスト抽出不能のため該当頁を画像で確認。相良村の直接取得403は検索サービスからの閲覧で補完。竹富町のように掲載ページが案内へのリンクの場合、検索順位のURLを保ったまま supplement.url と decision.linked_url に本文のURLを保存。追加取得を検索順位に混ぜない。引用の表記と現在の行政運用は別途照合する。

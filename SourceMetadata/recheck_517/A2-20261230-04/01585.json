@@ -46,19 +46,49 @@
   "prior": {
     "url": "https://www.town.abira.lg.jp/webopen/info/16154/4-4rinmu.pdf#page=6",
     "time": "2026-12-30T01:28:35+09:00",
-    "method": "curl + pdftotext -layout",
+    "method": "curl + pdftotext 抽出不可、pdftoppm 5・6頁の画像確認",
     "ocr_pages": [],
-    "status": "error",
+    "status": "ok",
     "http": 200,
     "redirect": "https://www.town.abira.lg.jp/webopen/info/16154/4-4rinmu.pdf#page=6",
     "sha256": "83d87704b4e11643473e6bfba94a1676620703045e07daf0b476b92df4a3fb18",
     "content_type": "application/pdf",
     "curl_code": 0,
-    "pages": 1,
+    "pages": null,
     "matches": 0,
-    "match_pages": []
+    "match_pages": [],
+    "visual_pages": [
+      5,
+      6
+    ],
+    "reviewed": "2026-12-30T01:43:49+09:00"
   },
   "decision": {
-    "note": "元資料再抽出不能。代替検索2件。発電関係の区域列挙"
-  }
+    "rank": -1,
+    "title": "令和4年3月 営農懇談会資料 太陽光発電設備設置に係る関係法令手続き等について",
+    "quote": "12　文化財保護法に基づく埋蔵文化財包蔵地土木工事等届出、史跡・名勝・天然記念物指定地の現状変更許可　教育委員会事務局　社会教育Ｇ",
+    "note": "PDF5〜6頁を画像で確認。太陽光発電設備の関係法令表第12項。"
+  },
+  "review_history": [
+    {
+      "prior": {
+        "url": "https://www.town.abira.lg.jp/webopen/info/16154/4-4rinmu.pdf#page=6",
+        "time": "2026-12-30T01:28:35+09:00",
+        "method": "curl + pdftotext -layout",
+        "ocr_pages": [],
+        "status": "error",
+        "http": 200,
+        "redirect": "https://www.town.abira.lg.jp/webopen/info/16154/4-4rinmu.pdf#page=6",
+        "sha256": "83d87704b4e11643473e6bfba94a1676620703045e07daf0b476b92df4a3fb18",
+        "content_type": "application/pdf",
+        "curl_code": 0,
+        "pages": 1,
+        "matches": 0,
+        "match_pages": []
+      },
+      "decision": {
+        "note": "元資料再抽出不能。代替検索2件。発電関係の区域列挙"
+      }
+    }
+  ]
 }

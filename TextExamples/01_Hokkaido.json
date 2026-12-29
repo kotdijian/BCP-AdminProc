@@ -3323,16 +3323,45 @@
       "municipality_code": "01585",
       "municipality_name": "安平町",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-30",
       "heading_text": "01585　安平町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.town.abira.lg.jp/gyosei/soshiki",
-        "additional_check_url": null,
-        "source_status": "再検索・未収録"
+        "additional_check_url": "https://www.town.abira.lg.jp/webopen/info/16154/4-4rinmu.pdf#page=6",
+        "source_status": "再検索・原文収録（対象限定）"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "令和4年3月 営農懇談会資料 太陽光発電設備設置に係る関係法令手続き等について",
+          "links": [
+            {
+              "text": "令和4年3月 営農懇談会資料 太陽光発電設備設置に係る関係法令手続き等について",
+              "url": "https://www.town.abira.lg.jp/webopen/info/16154/4-4rinmu.pdf#page=6"
+            }
+          ]
+        },
+        {
+          "kind": "source_type",
+          "text": "PDF"
+        },
+        {
+          "kind": "excerpt",
+          "text": "12　文化財保護法に基づく埋蔵文化財包蔵地土木工事等届出、史跡・名勝・天然記念物指定地の現状変更許可　教育委員会事務局　社会教育Ｇ",
+          "links": [
+            {
+              "text": "PDF",
+              "url": "https://www.town.abira.lg.jp/webopen/info/16154/4-4rinmu.pdf#page=6"
+            }
+          ]
+        },
+        {
+          "kind": "note",
+          "text": "PDF5〜6頁を画像で確認。太陽光発電設備の関係法令表第12項。"
+        }
+      ]
     },
     {
       "municipality_code": "01586",

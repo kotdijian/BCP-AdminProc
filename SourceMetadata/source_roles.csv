@@ -806,6 +806,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 01585,01585-S0003,prefecture_reference_2,,,,additional_39,143,0,,unknown,
 01585,01585-S0004,article93_evidence,,未確認,2026-12-29,reclassified_municipality,143,0,,unknown,
 01585,01585-S0005,department_evidence,,公式資料・機械抽出暫定,2026-12-29,reclassified_municipality,143,0,,unknown,
+01585,01585-S0006,additional_check,令和4年3月 営農懇談会資料 太陽光発電設備設置に係る関係法令手続き等について,再検索・原文収録（対象限定）,2026-12-30,,,1,A2-20261230-04 PDF5〜6頁を画像で確認。太陽光発電設備の関係法令表第12項。,automatic,2026-12-30
 01586,01586-S0001,primary,行政組織図/むかわ町 - 北海道むかわ町公式ウェブサイト,照会文未確認,2026-12-28,additional_39,144,0,,unknown,
 01586,01586-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,144,0,,unknown,
 01586,01586-S0002,prefecture_reference,,,,additional_39,144,0,,unknown,

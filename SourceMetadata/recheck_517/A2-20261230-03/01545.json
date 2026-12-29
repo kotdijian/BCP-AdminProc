@@ -28,20 +28,51 @@
   ],
   "prior": {
     "url": "https://www.town.shari.hokkaido.jp/material/files/group/21/shougaikeikaku.pdf#page=68",
-    "time": "2026-12-30T01:27:48+09:00",
-    "method": "curl",
+    "time": "2026-12-30T01:30:16+09:00",
+    "method": "curl 120秒上限 + pdftotext -layout",
     "ocr_pages": [],
-    "status": "error",
+    "status": "ok",
     "http": 200,
     "redirect": "https://www.town.shari.hokkaido.jp/material/files/group/21/shougaikeikaku.pdf#page=68",
-    "sha256": null,
-    "content_type": null,
-    "curl_code": 28,
-    "pages": 0,
-    "matches": 0,
-    "match_pages": []
+    "sha256": "bcd075db2436021955bbd35afa7d554fedb21f1b8d3526b243235a5022f5f9ab",
+    "content_type": "application/pdf",
+    "curl_code": 0,
+    "pages": 107,
+    "matches": 15,
+    "match_pages": [
+      3,
+      22,
+      34,
+      35,
+      59,
+      68,
+      69,
+      97
+    ]
   },
   "decision": {
-    "note": "元資料再抽出不能。代替検索1件。代替は施設前の時刻表"
-  }
+    "note": "再取得成功。第3次斜里町生涯学習推進計画に事前協議への対応実績と道路工事等の調査事業。該否確認の具体的な方法は特定できず。"
+  },
+  "review_history": [
+    {
+      "prior": {
+        "url": "https://www.town.shari.hokkaido.jp/material/files/group/21/shougaikeikaku.pdf#page=68",
+        "time": "2026-12-30T01:27:48+09:00",
+        "method": "curl",
+        "ocr_pages": [],
+        "status": "error",
+        "http": 200,
+        "redirect": "https://www.town.shari.hokkaido.jp/material/files/group/21/shougaikeikaku.pdf#page=68",
+        "sha256": null,
+        "content_type": null,
+        "curl_code": 28,
+        "pages": 0,
+        "matches": 0,
+        "match_pages": []
+      },
+      "decision": {
+        "note": "元資料再抽出不能。代替検索1件。代替は施設前の時刻表"
+      }
+    }
+  ]
 }
