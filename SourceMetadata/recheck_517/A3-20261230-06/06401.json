@@ -1,0 +1,171 @@
+{
+  "uid": "06401",
+  "query": [
+    "site:town.oguni.yamagata.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+    "site:town.oguni.yamagata.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+    "山形県 \"小国町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+    "site:town.oguni.yamagata.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+  ],
+  "time": "2026-12-30T01:53:45+09:00",
+  "service": "web.run system2_search_query",
+  "searches": [
+    {
+      "query": "site:town.oguni.yamagata.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "time": "2026-12-30T01:53:45+09:00",
+      "count": 0,
+      "status": "zero"
+    },
+    {
+      "query": "site:town.oguni.yamagata.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "time": "2026-12-30T01:53:46+09:00",
+      "count": 3,
+      "status": "ok"
+    },
+    {
+      "query": "山形県 \"小国町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "time": "2026-12-30T01:53:47+09:00",
+      "count": 2,
+      "status": "ok"
+    },
+    {
+      "query": "site:town.oguni.yamagata.jp (\"埋蔵文化財\" OR \"包蔵地\")",
+      "time": "2026-12-30T01:53:48+09:00",
+      "count": 3,
+      "status": "ok"
+    }
+  ],
+  "hits": [
+    {
+      "rank": 1,
+      "search": 2,
+      "position": 1,
+      "title": "AP_13_04_oguni.indd",
+      "url": "https://www.town.oguni.yamagata.jp/uploaded/attachment/1133.pdf#page=12",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 2,
+      "search": 2,
+      "position": 2,
+      "title": "広報おくに　2012.4",
+      "url": "https://www.town.oguni.yamagata.jp/uploaded/attachment/1121.pdf#page=12",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 3,
+      "search": 2,
+      "position": 3,
+      "title": "山形県小国町",
+      "url": "https://www.town.oguni.yamagata.jp/uploaded/attachment/940.pdf#page=21",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 4,
+      "search": 3,
+      "position": 1,
+      "title": "昭和61年度広島大学統合移転地埋蔵文化財発掘調査の記録",
+      "url": "https://www.digital-museum.hiroshima-u.ac.jp/~main/images/e/e9/1987_%E5%9F%8B%E8%94%B5%E6%96%87%E5%8C%96%E8%B2%A1%E7%99%BA%E6%8E%98%E8%AA%BF%E6%9F%BB%E3%81%AE%E8%A8%98%E9%8C%B2_%E8%A5%BF%E3%82%AC%E3%82%AC%E3%83%A9%E9%81%BA%E8%B7%A1.pdf#page=19",
+      "old": false,
+      "domain": false,
+      "score": 5,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 5,
+      "search": 3,
+      "position": 2,
+      "title": "第186回国会　予算委員会第八分科会　第1号（平成26年2月26日（水曜日））",
+      "url": "https://www.shugiin.go.jp/internet/itdb_kaigirokua.nsf/html/kaigirokua/003818620140226001.htm",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 6,
+      "search": 4,
+      "position": 1,
+      "title": "●総合センター（教育振興課） ☎ 62-2141　●健康管理センター（健康福祉課） ☎ 61-1000",
+      "url": "https://www.town.oguni.yamagata.jp/uploaded/attachment/4482.pdf#page=3",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "巡回展示"
+    },
+    {
+      "rank": 7,
+      "search": 4,
+      "position": 2,
+      "title": "oguni_05.ec7",
+      "url": "https://www.town.oguni.yamagata.jp/uploaded/attachment/1047.pdf#page=8",
+      "old": true,
+      "domain": true,
+      "score": 0,
+      "reason": "取得履歴あり"
+    },
+    {
+      "rank": 8,
+      "search": 4,
+      "position": 3,
+      "title": "広報 None | | ２ ０ ２ ５ ９ N o . 8 5 1 --- | --- | ---",
+      "url": "https://www.town.oguni.yamagata.jp/uploaded/attachment/4476.pdf#page=14",
+      "old": false,
+      "domain": true,
+      "score": 9,
+      "reason": "巡回展示"
+    }
+  ],
+  "views": [
+    {
+      "rank": 8,
+      "time": "2026-12-30T01:53:49+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    },
+    {
+      "rank": 6,
+      "time": "2026-12-30T01:53:49+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "count": 8,
+  "status": "ok",
+  "links": {
+    "root": {
+      "url": "https://www.town.oguni.yamagata.jp/soshiki/soumu/2494.html",
+      "time": "2026-12-30T01:53:45+09:00",
+      "method": "curl",
+      "status": "ok",
+      "http": 200,
+      "redirect": "https://www.town.oguni.yamagata.jp/soshiki/soumu/2494.html",
+      "sha256": "5d805648bdb1973ce054107cf3af73e4c3d2a9481e04e8915fe7c751b13cb430",
+      "content_type": "text/html",
+      "ocr_pages": [],
+      "curl_code": 0
+    },
+    "candidates": []
+  },
+  "decision": {
+    "note": "再探索8件（延べ）。巡回展示。該否案内の原文は未採録。"
+  }
+}

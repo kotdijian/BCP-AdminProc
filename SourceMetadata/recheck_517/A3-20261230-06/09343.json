@@ -1,0 +1,104 @@
+{
+  "uid": "09343",
+  "query": [
+    "site:town.motegi.tochigi.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+    "site:town.motegi.tochigi.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+    "栃木県 \"茂木町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+    "site:town.motegi.tochigi.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+  ],
+  "time": "2026-12-30T01:53:45+09:00",
+  "service": "web.run system2_search_query",
+  "searches": [
+    {
+      "query": "site:town.motegi.tochigi.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "time": "2026-12-30T01:53:45+09:00",
+      "count": 0,
+      "status": "zero"
+    },
+    {
+      "query": "site:town.motegi.tochigi.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "time": "2026-12-30T01:53:46+09:00",
+      "count": 0,
+      "status": "zero"
+    },
+    {
+      "query": "栃木県 \"茂木町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "time": "2026-12-30T01:53:47+09:00",
+      "count": 4,
+      "status": "ok"
+    },
+    {
+      "query": "site:town.motegi.tochigi.jp (\"埋蔵文化財\" OR \"包蔵地\")",
+      "time": "2026-12-30T01:53:48+09:00",
+      "count": 0,
+      "status": "zero"
+    }
+  ],
+  "hits": [
+    {
+      "rank": 1,
+      "search": 3,
+      "position": 1,
+      "title": "業務委託(指定管理、一般業務委託、地方交通等々含む) | 業務委託＆無人化見聞録",
+      "url": "https://ameblo.jp/haioku-ya/entry-12958813125.html",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 2,
+      "search": 3,
+      "position": 2,
+      "title": "真岡鉄道（栃木県）の中古一戸建て・一軒家・中古住宅 物件情報（3ページ目） 〖goo住宅・不動産〗",
+      "url": "https://house.goo.ne.jp/sp/ikkodate/ensen_tochigi/111.html?p=3",
+      "old": false,
+      "domain": false,
+      "score": 6,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 3,
+      "search": 3,
+      "position": 3,
+      "title": "群馬県 前橋市 茂木町の博物館の求人 | Indeed (インディード)",
+      "url": "https://jp.indeed.com/q-%E5%8D%9A%E7%89%A9%E9%A4%A8-l-%E7%BE%A4%E9%A6%AC%E7%9C%8C-%E5%89%8D%E6%A9%8B%E5%B8%82-%E8%8C%82%E6%9C%A8%E7%94%BA-%E6%B1%82%E4%BA%BA.html",
+      "old": false,
+      "domain": false,
+      "score": 1,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 4,
+      "search": 3,
+      "position": 4,
+      "title": "第196回国会　決算行政監視委員会　第1号（平成30年5月15日（火曜日））",
+      "url": "https://www.shugiin.go.jp/internet/itdb_kaigiroku.nsf/html/kaigiroku/005819620180515001.htm",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    }
+  ],
+  "views": [],
+  "count": 4,
+  "status": "ok",
+  "links": {
+    "root": {
+      "url": "https://www.town.motegi.tochigi.jp/motegi/guidance.php",
+      "time": "2026-12-30T01:53:45+09:00",
+      "method": "curl",
+      "status": "ok",
+      "http": 200,
+      "redirect": "https://www.town.motegi.tochigi.jp/motegi/guidance.php",
+      "sha256": "298e8818ba3449c18ab6f04f4266c72d91e6787badc938129f7edcd0ac2933bd",
+      "content_type": "text/html",
+      "ocr_pages": [],
+      "curl_code": 0
+    },
+    "candidates": []
+  },
+  "decision": {
+    "note": "再探索4件（延べ）。地元案内候補なし。該否案内の原文は未採録。"
+  }
+}

@@ -1,0 +1,258 @@
+{
+  "uid": "07564",
+  "query": [
+    "site:vill.iitate.fukushima.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+    "site:vill.iitate.fukushima.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+    "福島県 \"飯舘村\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+    "site:vill.iitate.fukushima.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+  ],
+  "time": "2026-12-30T01:53:45+09:00",
+  "service": "web.run system2_search_query",
+  "searches": [
+    {
+      "query": "site:vill.iitate.fukushima.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "time": "2026-12-30T01:53:45+09:00",
+      "count": 1,
+      "status": "ok"
+    },
+    {
+      "query": "site:vill.iitate.fukushima.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "time": "2026-12-30T01:53:46+09:00",
+      "count": 3,
+      "status": "ok"
+    },
+    {
+      "query": "福島県 \"飯舘村\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "time": "2026-12-30T01:53:47+09:00",
+      "count": 5,
+      "status": "ok"
+    },
+    {
+      "query": "site:vill.iitate.fukushima.jp (\"埋蔵文化財\" OR \"包蔵地\")",
+      "time": "2026-12-30T01:53:48+09:00",
+      "count": 4,
+      "status": "ok"
+    }
+  ],
+  "hits": [
+    {
+      "rank": 1,
+      "search": 1,
+      "position": 1,
+      "title": "ä„7t",
+      "url": "https://www.vill.iitate.fukushima.jp/uploaded/attachment/16063.pdf#page=42",
+      "old": false,
+      "domain": true,
+      "score": 9,
+      "reason": "個別調査の指定状況把握・評価"
+    },
+    {
+      "rank": 2,
+      "search": 2,
+      "position": 1,
+      "title": "I章　年度別事業実施計画調査",
+      "url": "https://www.vill.iitate.fukushima.jp/uploaded/attachment/16882.pdf#page=39",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 3,
+      "search": 2,
+      "position": 2,
+      "title": "年度別事業実施計画作成業務",
+      "url": "https://www.vill.iitate.fukushima.jp/uploaded/attachment/16930.pdf#page=42",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 4,
+      "search": 2,
+      "position": 3,
+      "title": "１． 調査の目的 .....................................",
+      "url": "https://www.vill.iitate.fukushima.jp/uploaded/attachment/16643.pdf#page=7",
+      "old": false,
+      "domain": true,
+      "score": 9,
+      "reason": "個別調査の指定状況把握・評価"
+    },
+    {
+      "rank": 5,
+      "search": 3,
+      "position": 1,
+      "title": "は、多くの児童・生徒",
+      "url": "https://www.pref.fukushima.lg.jp/uploaded/attachment/661518.pdf#page=189",
+      "old": false,
+      "domain": false,
+      "score": 1,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 6,
+      "search": 3,
+      "position": 2,
+      "title": "１ 指定",
+      "url": "https://www.pref.fukushima.lg.jp/uploaded/attachment/714717.pdf#page=2",
+      "old": false,
+      "domain": false,
+      "score": 1,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 7,
+      "search": 3,
+      "position": 3,
+      "title": "し、以下の遺跡について実施した。",
+      "url": "https://www4.pref.fukushima.jp/uploaded/attachment/604279.pdf#page=2",
+      "old": false,
+      "domain": false,
+      "score": 1,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 8,
+      "search": 3,
+      "position": 4,
+      "title": "し、以下の遺跡について実施した。",
+      "url": "https://www.pref.fukushima.lg.jp/uploaded/attachment/604284.pdf#page=196",
+      "old": false,
+      "domain": false,
+      "score": 1,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 9,
+      "search": 3,
+      "position": 5,
+      "title": "以下の遺跡について実施した。",
+      "url": "https://www4.pref.fukushima.jp/uploaded/attachment/604284.pdf#page=196",
+      "old": false,
+      "domain": false,
+      "score": 1,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 10,
+      "search": 4,
+      "position": 1,
+      "title": "I章　年度別事業実施計画調査",
+      "url": "https://www.vill.iitate.fukushima.jp/uploaded/attachment/16882.pdf#page=39",
+      "old": false,
+      "domain": true,
+      "score": 9,
+      "reason": "個別調査の指定状況把握・評価"
+    },
+    {
+      "rank": 11,
+      "search": 4,
+      "position": 2,
+      "title": "ä„7t",
+      "url": "https://www.vill.iitate.fukushima.jp/uploaded/attachment/16063.pdf#page=42",
+      "old": false,
+      "domain": true,
+      "score": 9,
+      "reason": "重複"
+    },
+    {
+      "rank": 12,
+      "search": 4,
+      "position": 3,
+      "title": "年度別事業実施計画作成業務委",
+      "url": "https://www.vill.iitate.fukushima.jp/uploaded/attachment/16971.pdf#page=42",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 13,
+      "search": 4,
+      "position": 4,
+      "title": "１． 調査の目的 .....................................",
+      "url": "https://www.vill.iitate.fukushima.jp/uploaded/attachment/16643.pdf#page=7",
+      "old": false,
+      "domain": true,
+      "score": 9,
+      "reason": "重複"
+    }
+  ],
+  "views": [
+    {
+      "rank": 1,
+      "time": "2026-12-30T01:53:49+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    },
+    {
+      "rank": 4,
+      "time": "2026-12-30T01:53:49+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    },
+    {
+      "rank": 10,
+      "time": "2026-12-30T01:53:49+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "count": 13,
+  "status": "ok",
+  "links": {
+    "root": {
+      "url": "https://www.vill.iitate.fukushima.jp/soshiki/3.html",
+      "time": "2026-12-30T01:53:45+09:00",
+      "method": "curl",
+      "status": "ok",
+      "http": 200,
+      "redirect": "https://www.vill.iitate.fukushima.jp/soshiki/3.html",
+      "sha256": "f1fb14a6de96299761fc5070fd11edcab082990824614137af160bf1510b6599",
+      "content_type": "text/html",
+      "ocr_pages": [],
+      "curl_code": 0
+    },
+    "candidates": [
+      {
+        "url": "https://www.vill.iitate.fukushima.jp/soshiki/10/",
+        "label": "生涯学習課（公民館）",
+        "priority": 1,
+        "old": false,
+        "fetch": {
+          "url": "https://www.vill.iitate.fukushima.jp/soshiki/10/",
+          "time": "2026-12-30T01:53:49+09:00",
+          "method": "curl",
+          "status": "ok",
+          "http": 200,
+          "redirect": "https://www.vill.iitate.fukushima.jp/soshiki/10/",
+          "sha256": "3004377a238ccff30581e56c0b4c5d5251fa7cc6c0cb0ba11ac6de97cc19df19",
+          "content_type": "text/html",
+          "ocr_pages": [],
+          "curl_code": 0,
+          "matches": 0
+        },
+        "reason": "関連語未検出"
+      }
+    ]
+  },
+  "decision": {
+    "note": "再探索13件（延べ）。個別調査の指定状況把握・評価。該否案内の原文は未採録。"
+  }
+}

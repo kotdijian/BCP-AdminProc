@@ -1,0 +1,170 @@
+{
+  "uid": "10367",
+  "query": [
+    "site:town.kanna.gunma.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+    "site:town.kanna.gunma.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+    "群馬県 \"神流町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+    "site:town.kanna.gunma.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+  ],
+  "time": "2026-12-30T01:53:45+09:00",
+  "service": "web.run system2_search_query",
+  "searches": [
+    {
+      "query": "site:town.kanna.gunma.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "time": "2026-12-30T01:53:45+09:00",
+      "count": 0,
+      "status": "zero"
+    },
+    {
+      "query": "site:town.kanna.gunma.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "time": "2026-12-30T01:53:46+09:00",
+      "count": 3,
+      "status": "ok"
+    },
+    {
+      "query": "群馬県 \"神流町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "time": "2026-12-30T01:53:47+09:00",
+      "count": 2,
+      "status": "ok"
+    },
+    {
+      "query": "site:town.kanna.gunma.jp (\"埋蔵文化財\" OR \"包蔵地\")",
+      "time": "2026-12-30T01:53:48+09:00",
+      "count": 0,
+      "status": "zero"
+    }
+  ],
+  "hits": [
+    {
+      "rank": 1,
+      "search": 2,
+      "position": 1,
+      "title": "令和２年11月修正",
+      "url": "https://www.town.kanna.gunma.jp/material/files/group/2/176_137.pdf#page=157",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 2,
+      "search": 2,
+      "position": 2,
+      "title": "第４章 風水害応急対策計画",
+      "url": "https://www.town.kanna.gunma.jp/material/files/group/2/176_141.pdf#page=8",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 3,
+      "search": 2,
+      "position": 3,
+      "title": "第3章（前ページからの続き）",
+      "url": "https://www.town.kanna.gunma.jp/material/files/group/2/176_145.pdf#page=50",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 4,
+      "search": 3,
+      "position": 1,
+      "title": "太陽光発電事業の実施に係る主な関係法令と担当部局一覧",
+      "url": "https://www.pref.gunma.jp/uploaded/attachment/702754.pdf#page=1",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 5,
+      "search": 3,
+      "position": 2,
+      "title": "太陽光発電事業の実施に係る主な関係法令と担当部局一覧",
+      "url": "https://www.pref.gunma.jp/uploaded/attachment/664430.pdf#page=1",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    }
+  ],
+  "views": [],
+  "count": 5,
+  "status": "ok",
+  "links": {
+    "root": {
+      "url": "https://www.town.kanna.gunma.jp/soshiki/kyoikuiinkai/4/bunkazai/998.html",
+      "time": "2026-12-30T01:53:45+09:00",
+      "method": "curl",
+      "status": "ok",
+      "http": 200,
+      "redirect": "https://www.town.kanna.gunma.jp/soshiki/kyoikuiinkai/4/bunkazai/998.html",
+      "sha256": "a6030f3ed99220ee98cb3c646d0a0609df5b6b34aaf712bd24fde95c17ca7ee0",
+      "content_type": "text/html",
+      "ocr_pages": [],
+      "curl_code": 0
+    },
+    "candidates": [
+      {
+        "url": "https://www.town.kanna.gunma.jp/material/files/group/6/bunkazai_map.pdf",
+        "label": "神流町の文化財マップPDF版 (PDFファイル: 4.7MB)",
+        "priority": 2,
+        "old": false,
+        "fetch": {
+          "url": "https://www.town.kanna.gunma.jp/material/files/group/6/bunkazai_map.pdf",
+          "time": "2026-12-30T01:53:51+09:00",
+          "method": "curl",
+          "status": "error",
+          "http": 200,
+          "redirect": "https://www.town.kanna.gunma.jp/material/files/group/6/bunkazai_map.pdf",
+          "sha256": null,
+          "content_type": null,
+          "ocr_pages": [],
+          "curl_code": 28,
+          "matches": 0
+        },
+        "reason": "取得不能"
+      },
+      {
+        "url": "https://www.town.kanna.gunma.jp/material/files/group/6/bunkazai_map_1.jpg",
+        "label": "神流町の文化財マップJPEG版1 (JPEG: 8.5MB)",
+        "priority": 2,
+        "old": false,
+        "fetch": {
+          "url": "https://www.town.kanna.gunma.jp/material/files/group/6/bunkazai_map_1.jpg",
+          "time": "2026-12-30T01:54:04+09:00",
+          "method": "curl",
+          "status": "error",
+          "http": 200,
+          "redirect": "https://www.town.kanna.gunma.jp/material/files/group/6/bunkazai_map_1.jpg",
+          "sha256": null,
+          "content_type": null,
+          "ocr_pages": [],
+          "curl_code": 28,
+          "matches": 0
+        },
+        "reason": "取得不能"
+      },
+      {
+        "url": "https://www.town.kanna.gunma.jp/material/files/group/6/bunkazai_map_2.jpg",
+        "label": "神流町の文化財マップJPEG版2 (JPEG: 10.0MB)",
+        "priority": 2,
+        "old": false,
+        "reason": "候補上限外"
+      },
+      {
+        "url": "https://www.town.kanna.gunma.jp/soshiki/kyoikuiinkai/4/bunkazai/index.html",
+        "label": "文化財",
+        "priority": 1,
+        "old": false,
+        "reason": "候補上限外"
+      }
+    ]
+  },
+  "decision": {
+    "note": "再探索5件（延べ）。地元案内候補なし。該否案内の原文は未採録。"
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "uid": "06426",
+  "query": [
+    "site:town.mikawa.yamagata.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+    "site:town.mikawa.yamagata.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+    "山形県 \"三川町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+    "site:town.mikawa.yamagata.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+  ],
+  "time": "2026-12-30T01:53:45+09:00",
+  "service": "web.run system2_search_query",
+  "searches": [
+    {
+      "query": "site:town.mikawa.yamagata.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "time": "2026-12-30T01:53:45+09:00",
+      "count": 0,
+      "status": "zero"
+    },
+    {
+      "query": "site:town.mikawa.yamagata.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "time": "2026-12-30T01:53:46+09:00",
+      "count": 2,
+      "status": "ok"
+    },
+    {
+      "query": "山形県 \"三川町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "time": "2026-12-30T01:53:47+09:00",
+      "count": 3,
+      "status": "ok"
+    },
+    {
+      "query": "site:town.mikawa.yamagata.jp (\"埋蔵文化財\" OR \"包蔵地\")",
+      "time": "2026-12-30T01:53:48+09:00",
+      "count": 0,
+      "status": "zero"
+    }
+  ],
+  "hits": [
+    {
+      "rank": 1,
+      "search": 2,
+      "position": 1,
+      "title": "Reiki-Base インターネット版　体系目次検索",
+      "url": "https://www.town.mikawa.yamagata.jp/reiki_int/reiki_taikei/r_taikei_11_02.html",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 2,
+      "search": 2,
+      "position": 2,
+      "title": "あふれる笑顔 みんなが住みやすいまち",
+      "url": "https://www.town.mikawa.yamagata.jp/town/matisiryou/gaikyou.files/R6tyoseishiryou.pdf#page=7",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 3,
+      "search": 3,
+      "position": 1,
+      "title": "レイヤー図鑑｜MAPRISE が重ねて見られる地図レイヤー | MAPRISE",
+      "url": "https://maprise.jp/ja/layers/",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 4,
+      "search": 3,
+      "position": 2,
+      "title": "3章 新たな取組 2節 住宅再建・復興まちづくりの加速化の取組｜復興政策10年間の振り返り｜東日本大震災の教訓継承サイト",
+      "url": "https://www.reconstruction.go.jp/311kyoukun/archive/chapter3-verse2.html",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 5,
+      "search": 3,
+      "position": 3,
+      "title": "全体（PDFファイル）",
+      "url": "https://happylibus.com/doc/761724/%E5%85%A8%E4%BD%93%EF%BC%88pdf%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%EF%BC%89",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    }
+  ],
+  "views": [],
+  "count": 5,
+  "status": "ok",
+  "links": {
+    "root": {
+      "url": "https://www.town.mikawa.yamagata.jp/mikawa/soshikikikou.html",
+      "time": "2026-12-30T01:53:45+09:00",
+      "method": "curl",
+      "status": "ok",
+      "http": 200,
+      "redirect": "https://www.town.mikawa.yamagata.jp/mikawa/soshikikikou.html",
+      "sha256": "262cd092338d56174aafc5ece454efdcb104bd940709d58fa6e0570bcd47a44b",
+      "content_type": "text/html",
+      "ocr_pages": [],
+      "curl_code": 0
+    },
+    "candidates": []
+  },
+  "decision": {
+    "note": "再探索5件（延べ）。地元案内候補なし。該否案内の原文は未採録。"
+  }
+}

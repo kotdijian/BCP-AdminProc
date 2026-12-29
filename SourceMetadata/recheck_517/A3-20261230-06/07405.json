@@ -1,0 +1,300 @@
+{
+  "uid": "07405",
+  "query": [
+    "site:town.nishiaizu.fukushima.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+    "site:town.nishiaizu.fukushima.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+    "福島県 \"西会津町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+    "site:town.nishiaizu.fukushima.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+  ],
+  "time": "2026-12-30T01:53:45+09:00",
+  "service": "web.run system2_search_query",
+  "searches": [
+    {
+      "query": "site:town.nishiaizu.fukushima.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "time": "2026-12-30T01:53:45+09:00",
+      "count": 5,
+      "status": "ok"
+    },
+    {
+      "query": "site:town.nishiaizu.fukushima.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "time": "2026-12-30T01:53:46+09:00",
+      "count": 3,
+      "status": "ok"
+    },
+    {
+      "query": "福島県 \"西会津町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "time": "2026-12-30T01:53:47+09:00",
+      "count": 2,
+      "status": "ok"
+    },
+    {
+      "query": "site:town.nishiaizu.fukushima.jp (\"埋蔵文化財\" OR \"包蔵地\")",
+      "time": "2026-12-30T01:53:48+09:00",
+      "count": 5,
+      "status": "ok"
+    }
+  ],
+  "hits": [
+    {
+      "rank": 1,
+      "search": 1,
+      "position": 1,
+      "title": "埋蔵文化財包蔵地について - 会津坂下町",
+      "url": "https://cms2.town.nishiaizu.fukushima.jp/soshiki/30/11700.html",
+      "old": true,
+      "domain": true,
+      "score": 16,
+      "reason": "本文未取得"
+    },
+    {
+      "rank": 2,
+      "search": 1,
+      "position": 2,
+      "title": "Microsoft Word - è¥¿ä¼ıæ´¥çﬂºå¹³æ‹’28å¹´3æœ‹å®ıä¾‰ä¼ıï¼‹éŒ²è¦§çﬂ¨ï¼›",
+      "url": "https://www.town.nishiaizu.fukushima.jp/uploaded/attachment/1143.pdf#page=115",
+      "old": false,
+      "domain": true,
+      "score": 9,
+      "reason": "別町資料・プール届出遅延と台帳による今後の周知方針の議会答弁"
+    },
+    {
+      "rank": 3,
+      "search": 1,
+      "position": 3,
+      "title": "令和元年第９回西会津町議会定例会会議録",
+      "url": "https://www.town.nishiaizu.fukushima.jp/uploaded/attachment/4462.pdf#page=97",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 4,
+      "search": 1,
+      "position": 4,
+      "title": "Microsoft Word - 平成27年第5回_6月_定例会（閲覧用）.doc",
+      "url": "https://www.town.nishiaizu.fukushima.jp/uploaded/attachment/999.pdf#page=128",
+      "old": false,
+      "domain": true,
+      "score": 9,
+      "reason": "別町資料・プール届出遅延と台帳による今後の周知方針の議会答弁"
+    },
+    {
+      "rank": 5,
+      "search": 1,
+      "position": 5,
+      "title": "Microsoft Word - è¥¿ä¼ıæ´¥çﬂºå¹³æ‹’28å¹´3æœ‹å®ıä¾‰ä¼ıï¼‹éŒ²è¦§çﬂ¨ï¼›",
+      "url": "https://www.town.nishiaizu.fukushima.jp/uploaded/attachment/1143.pdf#page=111",
+      "old": false,
+      "domain": true,
+      "score": 9,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 6,
+      "search": 2,
+      "position": 1,
+      "title": "◎開議の宣告",
+      "url": "https://cms2.town.nishiaizu.fukushima.jp/uploaded/attachment/5543.pdf#page=21",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 7,
+      "search": 2,
+      "position": 2,
+      "title": "住宅等を建築するとき - 会津坂下町",
+      "url": "https://cms2.town.nishiaizu.fukushima.jp/soshiki/28/87.html",
+      "old": false,
+      "domain": true,
+      "score": 9,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 8,
+      "search": 2,
+      "position": 3,
+      "title": "遺跡分布図",
+      "url": "https://cms2.town.nishiaizu.fukushima.jp/uploaded/life/11700_20902_misc.pdf#page=1",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 9,
+      "search": 3,
+      "position": 1,
+      "title": "福島県内自治体の公文書管理・歴史公文書の保存及び利用・公文書館等・電子的管理に関する調査一覧",
+      "url": "https://www8.cao.go.jp/chosei/koubun/local/mieru/07.pdf#page=1",
+      "old": false,
+      "domain": false,
+      "score": 6,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 10,
+      "search": 3,
+      "position": 2,
+      "title": "<table id=\"e1\">",
+      "url": "https://www8.cao.go.jp/chosei/koubun/local/mieru/reiwa4nen_torikumiitiran.pdf#page=13",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 11,
+      "search": 4,
+      "position": 1,
+      "title": "…1BDdŽoŽﬁQŽ10÷.pdf",
+      "url": "https://cms2.town.nishiaizu.fukushima.jp/uploaded/attachment/11141.pdf#page=2",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 12,
+      "search": 4,
+      "position": 2,
+      "title": "埋蔵文化財包蔵地について - 会津坂下町",
+      "url": "https://cms2.town.nishiaizu.fukushima.jp/soshiki/30/11700.html",
+      "old": true,
+      "domain": true,
+      "score": 16,
+      "reason": "重複"
+    },
+    {
+      "rank": 13,
+      "search": 4,
+      "position": 3,
+      "title": "会津坂下町埋蔵文化財センター - 会津坂下町",
+      "url": "https://cms2.town.nishiaizu.fukushima.jp/soshiki/30/11654.html",
+      "old": false,
+      "domain": true,
+      "score": 8,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 14,
+      "search": 4,
+      "position": 4,
+      "title": "会津坂下町埋蔵文化財センター令和8年度企画展 - 会津坂下町",
+      "url": "https://cms2.town.nishiaizu.fukushima.jp/soshiki/30/19905.html",
+      "old": false,
+      "domain": true,
+      "score": 8,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 15,
+      "search": 4,
+      "position": 5,
+      "title": "令和元年第９回西会津町議会定例会会議録",
+      "url": "https://www.town.nishiaizu.fukushima.jp/uploaded/attachment/4462.pdf#page=97",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "重複"
+    }
+  ],
+  "views": [
+    {
+      "rank": 1,
+      "time": "2026-12-30T01:53:49+09:00",
+      "method": "web.open",
+      "status": "error",
+      "content_type": null,
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    },
+    {
+      "rank": 2,
+      "time": "2026-12-30T01:53:49+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    },
+    {
+      "rank": 4,
+      "time": "2026-12-30T01:53:49+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "count": 15,
+  "status": "ok",
+  "links": {
+    "root": {
+      "url": "https://www.town.nishiaizu.fukushima.jp/soshiki/1-2.html",
+      "time": "2026-12-30T01:53:45+09:00",
+      "method": "curl",
+      "status": "ok",
+      "http": 200,
+      "redirect": "https://www.town.nishiaizu.fukushima.jp/soshiki/1-2.html",
+      "sha256": "6f14f328fef91fbfbffa2f8f36d44b0947bd15f2c1bbf1e0cef1fa070e3a836e",
+      "content_type": "text/html",
+      "ocr_pages": [],
+      "curl_code": 0
+    },
+    "candidates": [
+      {
+        "url": "https://www.town.nishiaizu.fukushima.jp/life/3/25/",
+        "label": "生涯学習・公民館",
+        "priority": 1,
+        "old": false,
+        "fetch": {
+          "url": "https://www.town.nishiaizu.fukushima.jp/life/3/25/",
+          "time": "2026-12-30T01:53:50+09:00",
+          "method": "curl",
+          "status": "ok",
+          "http": 200,
+          "redirect": "https://www.town.nishiaizu.fukushima.jp/life/3/25/",
+          "sha256": "f47f77924b98597773509229d5aa90c6fb10f104ff242d56c868c53d7565eabf",
+          "content_type": "text/html",
+          "ocr_pages": [],
+          "curl_code": 0,
+          "matches": 0
+        },
+        "reason": "関連語未検出"
+      },
+      {
+        "url": "https://www.town.nishiaizu.fukushima.jp/soshiki/10/",
+        "label": "生涯学習課（公民館）",
+        "priority": 1,
+        "old": false,
+        "fetch": {
+          "url": "https://www.town.nishiaizu.fukushima.jp/soshiki/10/",
+          "time": "2026-12-30T01:53:54+09:00",
+          "method": "curl",
+          "status": "ok",
+          "http": 200,
+          "redirect": "https://www.town.nishiaizu.fukushima.jp/soshiki/10/",
+          "sha256": "03e50e34ac725284a88dca2f16b8614f34a7a0371b3273075c44cd9028f4fe57",
+          "content_type": "text/html",
+          "ocr_pages": [],
+          "curl_code": 0,
+          "matches": 0
+        },
+        "reason": "関連語未検出"
+      }
+    ]
+  },
+  "decision": {
+    "note": "再探索15件（延べ）。別町資料・プール届出遅延と台帳による今後の周知方針の議会答弁。該否案内の原文は未採録。"
+  }
+}

@@ -636,7 +636,7 @@
       "source_catalog": {
         "collected_url": "https://www.vill.hinoemata.lg.jp/kyoiku/",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },
@@ -715,7 +715,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.nishiaizu.fukushima.jp/soshiki/1-2.html",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },
@@ -1058,7 +1058,7 @@
       "source_catalog": {
         "collected_url": "https://www.vill-nakajima.jp/page/page000045.html",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },
@@ -1473,7 +1473,7 @@
       "source_catalog": {
         "collected_url": "https://www.kawauchimura.jp/kurashi/news/page001542.html",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },
@@ -1649,7 +1649,7 @@
       "source_catalog": {
         "collected_url": "https://www.vill.iitate.fukushima.jp/soshiki/3.html",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     }

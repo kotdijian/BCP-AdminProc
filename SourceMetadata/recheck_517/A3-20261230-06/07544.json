@@ -1,0 +1,149 @@
+{
+  "uid": "07544",
+  "query": [
+    "site:kawauchimura.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+    "site:kawauchimura.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+    "福島県 \"川内村\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+    "site:kawauchimura.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+  ],
+  "time": "2026-12-30T01:53:45+09:00",
+  "service": "web.run system2_search_query",
+  "searches": [
+    {
+      "query": "site:kawauchimura.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "time": "2026-12-30T01:53:45+09:00",
+      "count": 0,
+      "status": "zero"
+    },
+    {
+      "query": "site:kawauchimura.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "time": "2026-12-30T01:53:46+09:00",
+      "count": 1,
+      "status": "ok"
+    },
+    {
+      "query": "福島県 \"川内村\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "time": "2026-12-30T01:53:47+09:00",
+      "count": 4,
+      "status": "ok"
+    },
+    {
+      "query": "site:kawauchimura.jp (\"埋蔵文化財\" OR \"包蔵地\")",
+      "time": "2026-12-30T01:53:48+09:00",
+      "count": 1,
+      "status": "ok"
+    }
+  ],
+  "hits": [
+    {
+      "rank": 1,
+      "search": 2,
+      "position": 1,
+      "title": "川内村過疎地域持続的発展計画",
+      "url": "https://www.kawauchimura.jp/data/doc/1664242506_doc_41_0.pdf#page=26",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 2,
+      "search": 3,
+      "position": 1,
+      "title": "・農山漁村地域復興基盤総合整備事業：谷地中遺跡（南相馬市）　6,000㎡",
+      "url": "https://www.pref.fukushima.lg.jp/img/kyouiku/attachment/900282.pdf#page=133",
+      "old": false,
+      "domain": false,
+      "score": 6,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 3,
+      "search": 3,
+      "position": 2,
+      "title": "葛尾村　H24. 2. 15 策定　H24. 12. 14 策定",
+      "url": "https://www.bunka.go.jp/earthquake/pdf/bunkazaihogo_gyosei.pdf#page=146",
+      "old": false,
+      "domain": false,
+      "score": 13,
+      "reason": "復興時の調整経緯・調査経過"
+    },
+    {
+      "rank": 4,
+      "search": 3,
+      "position": 3,
+      "title": "継続的にレスキュー活動を実施し、福島県文化財センター白河館敷地内の仮保管施設に搬入してきた。",
+      "url": "https://www.bunka.go.jp/earthquake/pdf/bunkazaihogo_gyosei.pdf#page=141",
+      "old": false,
+      "domain": false,
+      "score": 6,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 5,
+      "search": 3,
+      "position": 4,
+      "title": "見出し不明 900271.pdf#page=8",
+      "url": "https://www.pref.fukushima.lg.jp/img/kyouiku/attachment/900271.pdf#page=8",
+      "old": false,
+      "domain": false,
+      "score": 1,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 6,
+      "search": 4,
+      "position": 1,
+      "title": "見出し不明 1500940803_doc_13_0.pdf#page=10",
+      "url": "https://www.kawauchimura.jp/data/doc/1500940803_doc_13_0.pdf#page=10",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "復興時の調整経緯・調査経過"
+    }
+  ],
+  "views": [
+    {
+      "rank": 3,
+      "time": "2026-12-30T01:53:49+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    },
+    {
+      "rank": 6,
+      "time": "2026-12-30T01:53:49+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "count": 6,
+  "status": "ok",
+  "links": {
+    "root": {
+      "url": "https://www.kawauchimura.jp/kurashi/news/page001542.html",
+      "time": "2026-12-30T01:53:45+09:00",
+      "method": "curl",
+      "status": "ok",
+      "http": 200,
+      "redirect": "https://www.kawauchimura.jp/kurashi/news/page001542.html",
+      "sha256": "fa75b886e63904b252cf2c63d6b29bbaf49f9d53b6774095284e8fb2e73d749c",
+      "content_type": "text/html",
+      "ocr_pages": [],
+      "curl_code": 0
+    },
+    "candidates": []
+  },
+  "decision": {
+    "note": "再探索6件（延べ）。復興時の調整経緯・調査経過。該否案内の原文は未採録。"
+  }
+}

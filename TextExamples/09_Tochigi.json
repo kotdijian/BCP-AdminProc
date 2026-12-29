@@ -593,7 +593,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.motegi.tochigi.jp/motegi/guidance.php",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": [
         {

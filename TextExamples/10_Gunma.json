@@ -491,7 +491,7 @@
       "source_catalog": {
         "collected_url": "https://uenomura.jp/etc/madoguchi.html",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": [
         {
@@ -517,7 +517,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.kanna.gunma.jp/soshiki/kyoikuiinkai/4/bunkazai/998.html",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": [
         {
