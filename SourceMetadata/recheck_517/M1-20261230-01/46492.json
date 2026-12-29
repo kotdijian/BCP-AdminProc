@@ -1,0 +1,130 @@
+{
+  "uid": "46492",
+  "query": [
+    "site:kimotsuki-town.jp 肝付町 第2種地区 表12 事前協議 史跡",
+    "site:kimotsuki-town.jp \"埋蔵文化財\" (照会 OR 確認 OR 開発 OR 相談 OR 遺跡地図)"
+  ],
+  "service": "web.run system2_search_query",
+  "time": "2026-12-30T02:23:30+09:00",
+  "hits": [
+    {
+      "rank": 1,
+      "search": 1,
+      "position": 1,
+      "url": "https://kimotsuki-town.jp/soshiki/somuka/2/3_1/1600.html",
+      "title": "各課連絡先・業務内容／肝付町",
+      "reason": "表題・表示情報による選外"
+    },
+    {
+      "rank": 2,
+      "search": 1,
+      "position": 2,
+      "url": "https://kimotsuki-town.jp/soshiki/rekishiminzoku/1/4/1665.html",
+      "title": "肝付氏歴代の墓(昭和44年7月28日指定)／肝付町",
+      "reason": "表題・表示情報による選外"
+    },
+    {
+      "rank": 3,
+      "search": 1,
+      "position": 3,
+      "url": "https://kimotsuki-town.jp/material/files/group/9/masterplan.pdf#page=10",
+      "title": "第１次肝付町総合振興計画  改訂版",
+      "reason": "表題・表示情報による選外"
+    },
+    {
+      "rank": 4,
+      "search": 1,
+      "position": 4,
+      "url": "https://kimotsuki-town.jp/jigyosha/machizukuri/2/2096.html",
+      "title": "都市計画法に基づく開発許可について／肝付町",
+      "reason": "表題・表示情報による選外"
+    },
+    {
+      "rank": 5,
+      "search": 1,
+      "position": 5,
+      "url": "https://kimotsuki-town.jp/material/files/group/36/kimotsukichou_nougyoushinkoukeikaku03.pdf#page=4",
+      "title": "（第3 次）",
+      "reason": "表題・表示情報による選外"
+    },
+    {
+      "rank": 6,
+      "search": 2,
+      "position": 1,
+      "url": "https://kimotsuki-town.jp/soshiki/somuka/2/3_1/1600.html",
+      "title": "各課連絡先・業務内容／肝付町",
+      "reason": "重複"
+    },
+    {
+      "rank": 7,
+      "search": 2,
+      "position": 2,
+      "url": "https://kimotsuki-town.jp/material/files/group/67/012.pdf#page=21",
+      "title": "untitled",
+      "reason": "指定資料と同じ。review参照"
+    }
+  ],
+  "views": [
+    {
+      "rank": 7,
+      "time": "2026-12-30T02:24:04+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "http": null,
+      "sha256": null,
+      "redirect": null,
+      "content_type": "application/pdf",
+      "ocr_pages": null
+    }
+  ],
+  "searches": [
+    {
+      "query": "site:kimotsuki-town.jp 肝付町 第2種地区 表12 事前協議 史跡",
+      "time": "2026-12-30T02:23:31+09:00",
+      "count": 5,
+      "status": "ok"
+    },
+    {
+      "query": "site:kimotsuki-town.jp \"埋蔵文化財\" (照会 OR 確認 OR 開発 OR 相談 OR 遺跡地図)",
+      "time": "2026-12-30T02:23:32+09:00",
+      "count": 2,
+      "status": "ok"
+    }
+  ],
+  "prior": {
+    "url": "https://kimotsuki-town.jp/material/files/group/67/012.pdf#page=21",
+    "time": "2026-12-30T02:23:30+09:00",
+    "method": "curl + pdftotext -layout",
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://kimotsuki-town.jp/material/files/group/67/012.pdf#page=21",
+    "sha256": "716ccaad4111e2c2a551c21f431d9d9fef0ff9d2d4db3ec5cf3ed427b509fc0a",
+    "content_type": "application/pdf",
+    "ocr_pages": [],
+    "curl_code": 0
+  },
+  "count": 7,
+  "status": "ok",
+  "direct": {
+    "url": "https://kimotsuki-town.jp/material/files/group/67/012.pdf#page=21",
+    "time": "2026-12-30T02:23:30+09:00",
+    "method": "curl + pdftotext -layout",
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://kimotsuki-town.jp/material/files/group/67/012.pdf#page=21",
+    "sha256": "716ccaad4111e2c2a551c21f431d9d9fef0ff9d2d4db3ec5cf3ed427b509fc0a",
+    "content_type": "application/pdf",
+    "ocr_pages": [],
+    "curl_code": 0
+  },
+  "review": "PDF第21頁（冊子47頁）の画像で本文・表12を確認。第1種地区の表11とは別。維持管理の伐採・耕作等には別条件あり。町全域への一般化不可。",
+  "decision": {
+    "rank": -1,
+    "title": "塚崎古墳群 第6章 保存管理「第2種地区の取扱基準・方針」及び表12",
+    "quote": "周知の埋蔵文化財包蔵地と同じ扱いとする（表12）。ただし、開発に当たっては町教育委員会との事前協議を要し、調査等により重要な遺構がない場合であれば認める。開発にあたっては、事前に町教育委員会及び県教育委員会と協議するとともに、事業着手前に、文化財保護法第93条に基づく届出、又は文化財保護法第94条に基づく通知が必要である。\n\n建築物の新築・増改築又は除却　事前に調査を行い、重要遺構が確認されなければ認める。ただし景観に十分留意するものとする。\n地下埋設物の設置・撤去　事前に調査を行い、重要遺構が確認されなければ認める。",
+    "note": "塚崎古墳群の第2種地区（周知の埋蔵文化財包蔵地地区）に限定。町教委との事前協議に加え、本文に町・県教委との協議及び93条届出又は94条通知。表12から建築物と地下埋設物の2行を抜粋。"
+  },
+  "image_pages": [
+    21
+  ]
+}

@@ -3609,6 +3609,7 @@ uid,source_id,url
 20305,20305-S0001,https://www.minamimakimura.jp/main/gov/
 20305,20305-S0002,https://www.pref.nagano.lg.jp/bunkashinko/maibun/documents/haakusyu.pdf#page=5
 20305,20305-S0003,https://www.pref.nagano.lg.jp/kyoiku/kyoiku/goannai/kaigiroku/h25/teireikai/documents/956-11_1.pdf
+20305,20305-S0004,https://www.minamimakimura.jp/reiki_int/reiki_honbun/e723RG00000430.html
 20306,20306-S0001,https://www.minamiaiki.jp/maiki-cms/datafiles/2022/03/0325621a911845f422804b227adbe1ea.pdf#page=2
 20306,20306-S0002,https://www.pref.nagano.lg.jp/bunkashinko/maibun/documents/haakusyu.pdf#page=5
 20306,20306-S0003,https://www.pref.nagano.lg.jp/kyoiku/kyoiku/goannai/kaigiroku/h25/teireikai/documents/956-11_1.pdf
@@ -3760,6 +3761,7 @@ uid,source_id,url
 20481,20481-S0001,https://www.ikedamachi.net/0000002838.html
 20481,20481-S0002,https://www.pref.nagano.lg.jp/bunkashinko/maibun/documents/haakusyu.pdf#page=5
 20481,20481-S0003,https://www.pref.nagano.lg.jp/kyoiku/kyoiku/goannai/kaigiroku/h25/teireikai/documents/956-11_1.pdf
+20481,20481-S0004,https://www.ikedamachi.net/cmsfiles/contents/0000002/2455/panfuret_.pdf#page=8
 20482,20482-S0001,https://www.vill.matsukawa.nagano.jp/organization/detail.html?content=25
 20482,20482-S0002,https://www.pref.nagano.lg.jp/bunkashinko/maibun/documents/haakusyu.pdf#page=5
 20482,20482-S0003,https://www.pref.nagano.lg.jp/kyoiku/kyoiku/goannai/kaigiroku/h25/teireikai/documents/956-11_1.pdf
@@ -4864,6 +4866,7 @@ uid,source_id,url
 27366,27366-S0001,https://www.town.misaki.osaka.jp/soshiki/kakuka.html
 27366,27366-S0002,https://www.pref.osaka.lg.jp/documents/11437/maizou_kijun.pdf#page=2
 27366,27366-S0003,https://www.pref.osaka.lg.jp/houbun/reiki/reiki_honbun/k201RG00001023.html
+27366,27366-S0004,https://www.town.misaki.osaka.jp/material/files/group/19/2youkouhonnbun.pdf#page=7
 27381,27381-S0001,https://www.town.taishi.osaka.jp/material/files/group/23/22757848.pdf#page=48
 27381,27381-S0002,https://www.pref.osaka.lg.jp/documents/11437/maizou_kijun.pdf#page=2
 27381,27381-S0003,https://www.pref.osaka.lg.jp/houbun/reiki/reiki_honbun/k201RG00001023.html
@@ -5160,10 +5163,12 @@ uid,source_id,url
 29342,29342-S0002,https://www.kashikoken.jp/hakkutu/gis/
 29342,29342-S0003,https://www.kashikoken.jp/IsekimapLL/
 29342,29342-S0004,https://www.pref.nara.jp/secure/304591/jorei%28R6.4.1%29.pdf
+29342,29342-S0005,https://www.town.heguri.nara.jp/uploaded/attachment/11056.pdf#page=11
 29343,29343-S0001,https://www.town.sango.nara.jp/soshiki/2/1576.html
 29343,29343-S0002,https://www.kashikoken.jp/hakkutu/gis/
 29343,29343-S0003,https://www.kashikoken.jp/IsekimapLL/
 29343,29343-S0004,https://www.pref.nara.jp/secure/304591/jorei%28R6.4.1%29.pdf
+29343,29343-S0005,https://www.town.sango.nara.jp/uploaded/attachment/9494.pdf#page=10
 29344,29344-S0001,https://www.town.ikaruga.nara.jp/0000000145.html
 29344,29344-S0002,https://www.town.ikaruga.nara.jp/reiki_int/reiki_honbun/k417RG00000408.html
 29344,29344-S0003,https://www.kashikoken.jp/hakkutu/gis/
@@ -6921,6 +6926,7 @@ uid,source_id,url
 43433,43433-S0001,https://www.vill.minamiaso.lg.jp/dynamic/info/pub/detail.aspx?c_id=29&id=111
 43433,43433-S0002,https://www.pref.kumamoto.jp/soshiki/125/90282.html
 43433,43433-S0003,https://laws.e-gov.go.jp/law/350CO0000000267/
+43433,43433-S0004,https://www.vill.minamiaso.lg.jp/kiji0034516/index.html
 43441,43441-S0001,https://www.town.mifune.kumamoto.jp/page4501.html
 43441,43441-S0002,https://www.town.mifune.kumamoto.jp/page4586.html?bk=slist
 43441,43441-S0003,https://www.pref.kumamoto.jp/soshiki/125/90282.html
@@ -7325,6 +7331,7 @@ uid,source_id,url
 46492,46492-S0002,https://www.pref.kagoshima.jp/kyoiku-bunka/bunkazai/new/sinngikai/maizoubunnkazai.html
 46492,46492-S0003,https://www2.jomon-no-mori.jp/kmai_public2/index.php?app=map&mode=area
 46492,46492-S0004,https://laws.e-gov.go.jp/law/350CO0000000267/
+46492,46492-S0005,https://kimotsuki-town.jp/material/files/group/67/012.pdf#page=21
 46501,46501-S0001,https://town.nakatane.kagoshima.jp/gyousei/machinojoho/gaiyo/soshikijoho/gyomunaiyo.html
 46501,46501-S0002,https://www.pref.kagoshima.jp/kyoiku-bunka/bunkazai/new/sinngikai/maizoubunnkazai.html
 46501,46501-S0003,https://www2.jomon-no-mori.jp/kmai_public2/index.php?app=map&mode=area

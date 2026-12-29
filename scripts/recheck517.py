@@ -78,7 +78,12 @@ def check(r):
     assert Q[u] == r["query"] and r["time"] and r["service"]
     assert r["status"] in ("zero", "ok", "error")
     routes = p["group"] in ("A4","A5")
+    manual = p["group"] in ("M1","M2")
     a3 = routes or p["group"] == "A3"
+    if manual:
+        assert r["direct"]["url"]==p["references"][u]==r["prior"]["url"]
+        assert r["review"] and r["direct"]["time"] and r["prior"]["time"]
+        assert len(set(v["rank"] for v in r["views"]))==len(r["views"])
     if routes:
         assert [v["url"] for v in r["routes"] if v["depth"] is None] == p["retry"][u]
         assert [v["url"] for v in r["routes"] if v["depth"]==0] == [p["tops"][u]]
@@ -90,20 +95,20 @@ def check(r):
             assert e["query"]==q and e["time"] and e["count"]==len(e["hits"])<=5
             assert e["status"]==("ok" if e["count"] else "zero")
             assert all(h["rank"]==i and h["reason"] for i,h in enumerate(e["hits"],1))
-    if a3:
-        assert len(r["searches"]) == len(Q[u]) == 4
+    if a3 or manual:
+        assert len(r["searches"]) == len(Q[u]) == (2 if manual else 4)
         assert [x["query"] for x in r["searches"]] == Q[u]
         for i,x in enumerate(r["searches"],1):
             assert x["status"] == ("ok" if x["count"] else "zero")
             assert x["count"] <= 5 and x["time"]
             assert [h["position"] for h in r["hits"] if h["search"]==i]==list(range(1,x["count"]+1))
         assert r["count"] == sum(x["count"] for x in r["searches"])
-    assert r["count"] == len(r["hits"]) <= (20 if a3 else 5)
+    assert r["count"] == len(r["hits"]) <= (10 if manual else 20 if a3 else 5)
     assert (r["status"] == "ok") == bool(r["count"])
     for i, h in enumerate(r["hits"], 1):
         assert i == h["rank"] and h["url"].startswith(("https://", "http://"))
         assert h["reason"] and h["title"]
-    assert len({v["rank"] for v in r["views"]}) <= (4 if routes else 3 if a3 else 2)
+    assert len({v["rank"] for v in r["views"]}) <= (5 if manual else 4 if routes else 3 if a3 else 2)
     for v in r["views"]:
         assert 1 <= v["rank"] <= r["count"] and v["status"] in ("ok", "error")
     d = r["decision"]
@@ -173,7 +178,7 @@ for u, r in logs.items():
     note = d["note"]
     day = r["time"][:10]
     cat = m["source_catalog"]
-    state = "再検索・未収録"
+    state = "個別精査・未収録" if p["group"] in ("M1","M2") else "再検索・未収録"
     if d.get("rank"):
         rank = d["rank"]
         url = r["prior"]["url"] if rank == -1 else r["hits"][rank-1]["url"]
@@ -191,6 +196,8 @@ for u, r in logs.items():
             by_id[sid] = dict(uid=u, source_id=sid, url=url)
             sources.append(by_id[sid])
         state = "再検索・原文収録" if p["group"] in ("A3","A4","A5") else "再検索・原文収録（対象限定）"
+        if p["group"] in ("M1","M2"):
+            state = "個別精査・原文収録"
         o["additional_check_source_id"] = sid
         cat["additional_check_url"] = url
         m["retrieved_date"] = date

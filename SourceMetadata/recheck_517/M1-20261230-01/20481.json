@@ -1,0 +1,154 @@
+{
+  "uid": "20481",
+  "query": [
+    "site:ikedamachi.net 池田町 開発 条例 文化財 事前調査",
+    "site:ikedamachi.net \"埋蔵文化財\" (照会 OR 確認 OR 開発 OR 相談 OR 遺跡地図)"
+  ],
+  "service": "web.run system2_search_query",
+  "time": "2026-12-30T02:23:30+09:00",
+  "hits": [
+    {
+      "rank": 1,
+      "search": 1,
+      "position": 1,
+      "url": "https://www.ikedamachi.net/cmsfiles/contents/0000002/2455/panfuret_.pdf#page=8",
+      "title": "見出し不明",
+      "reason": "指定資料と同じ。review参照"
+    },
+    {
+      "rank": 2,
+      "search": 1,
+      "position": 2,
+      "url": "https://www.ikedamachi.net/cmsfiles/contents/0000002/2455/jyourei.pdf#page=5",
+      "title": "○池田町の土地利用及び開発指導に関する条例",
+      "reason": "照合用。PDF第8頁の右列「文化財の保護」を画像で確認。同冊子の条例本文及び別掲条例第16条と照合。事前照会方法の明示なし。"
+    },
+    {
+      "rank": 3,
+      "search": 1,
+      "position": 3,
+      "url": "https://www.ikedamachi.net/cmsfiles/contents/0000002/2455/panfuret.pdf#page=8",
+      "title": "【令和３年改訂版】",
+      "reason": "表題・表示情報による選外"
+    },
+    {
+      "rank": 4,
+      "search": 1,
+      "position": 4,
+      "url": "https://www.ikedamachi.net/cmsfiles/contents/0000002/2455/youkou.pdf#page=1",
+      "title": "○池田町開発事業指導基準要綱",
+      "reason": "表題・表示情報による選外"
+    },
+    {
+      "rank": 5,
+      "search": 1,
+      "position": 5,
+      "url": "https://www.ikedamachi.net/cmsfiles/contents/0000002/2455/jyourei.pdf#page=1",
+      "title": "○池田町の土地利用及び開発指導に関する条例",
+      "reason": "重複"
+    },
+    {
+      "rank": 6,
+      "search": 2,
+      "position": 1,
+      "url": "https://www.ikedamachi.net/cmsfiles/contents/0000002/2455/panfuret.pdf#page=8",
+      "title": "【令和３年改訂版】",
+      "reason": "重複"
+    },
+    {
+      "rank": 7,
+      "search": 2,
+      "position": 2,
+      "url": "https://www.ikedamachi.net/cmsfiles/contents/0000002/2455/jyourei.pdf#page=5",
+      "title": "○池田町の土地利用及び開発指導に関する条例",
+      "reason": "重複"
+    },
+    {
+      "rank": 8,
+      "search": 2,
+      "position": 3,
+      "url": "https://www.ikedamachi.net/cmsfiles/contents/0000002/2212/22221.pdf#page=39",
+      "title": "令和13 年",
+      "reason": "表題・表示情報による選外"
+    },
+    {
+      "rank": 9,
+      "search": 2,
+      "position": 4,
+      "url": "https://www.ikedamachi.net/cmsfiles/contents/0000002/2455/panfuret_.pdf#page=8",
+      "title": "--------------------------------------------------------------------------------",
+      "reason": "指定資料と同じ。review参照"
+    },
+    {
+      "rank": 10,
+      "search": 2,
+      "position": 5,
+      "url": "https://www.ikedamachi.net/cmsfiles/contents/0000003/3393/R6.8.29.pdf#page=3",
+      "title": "30日（火）　池田小・会染小みどりの少年団交流会（松川）",
+      "reason": "表題・表示情報による選外"
+    }
+  ],
+  "views": [
+    {
+      "rank": 2,
+      "time": "2026-12-30T02:24:04+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "http": null,
+      "sha256": null,
+      "redirect": null,
+      "content_type": "application/pdf",
+      "ocr_pages": null
+    }
+  ],
+  "searches": [
+    {
+      "query": "site:ikedamachi.net 池田町 開発 条例 文化財 事前調査",
+      "time": "2026-12-30T02:23:31+09:00",
+      "count": 5,
+      "status": "ok"
+    },
+    {
+      "query": "site:ikedamachi.net \"埋蔵文化財\" (照会 OR 確認 OR 開発 OR 相談 OR 遺跡地図)",
+      "time": "2026-12-30T02:23:32+09:00",
+      "count": 5,
+      "status": "ok"
+    }
+  ],
+  "prior": {
+    "url": "https://www.ikedamachi.net/cmsfiles/contents/0000002/2455/panfuret_.pdf#page=8",
+    "time": "2026-12-30T02:23:30+09:00",
+    "method": "curl + pdftotext -layout",
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.ikedamachi.net/cmsfiles/contents/0000002/2455/panfuret_.pdf#page=8",
+    "sha256": "17672003bda2d474816b8a8189de890c35986ab2b236a22f88bc44effc88a99b",
+    "content_type": "application/pdf",
+    "ocr_pages": [],
+    "curl_code": 0
+  },
+  "count": 10,
+  "status": "ok",
+  "direct": {
+    "url": "https://www.ikedamachi.net/cmsfiles/contents/0000002/2455/panfuret_.pdf#page=8",
+    "time": "2026-12-30T02:23:30+09:00",
+    "method": "curl + pdftotext -layout",
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.ikedamachi.net/cmsfiles/contents/0000002/2455/panfuret_.pdf#page=8",
+    "sha256": "17672003bda2d474816b8a8189de890c35986ab2b236a22f88bc44effc88a99b",
+    "content_type": "application/pdf",
+    "ocr_pages": [],
+    "curl_code": 0
+  },
+  "review": "PDF第8頁の右列「文化財の保護」を画像で確認。同冊子の条例本文及び別掲条例第16条と照合。事前照会方法の明示なし。",
+  "decision": {
+    "rank": -1,
+    "title": "池田町の土地利用及び開発指導に関する条例 第16条（令和８年改定版パンフレット）",
+    "quote": "開発事業の施工に際し、埋蔵文化財について事前に調査するとともに、文化財が出土したときは、直ちに工事を中止し池田町教育委員会に届け出て、その指示に従う。",
+    "note": "令和8年改定版の冊子7頁右上。事前調査の主体は条例第16条の事業者。開発事業には建築等や土地の区画形質変更等が含まれる。町教委への届出は出土時。"
+  },
+  "image_pages": [
+    8
+  ]
+}

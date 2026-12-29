@@ -1,0 +1,139 @@
+{
+  "uid": "29402",
+  "query": [
+    "site:asukamura.jp 明日香村 埋蔵文化財 事前協議 企画",
+    "site:asukamura.jp \"埋蔵文化財\" (照会 OR 確認 OR 開発 OR 相談 OR 遺跡地図)"
+  ],
+  "service": "web.run system2_search_query",
+  "time": "2026-12-30T02:23:30+09:00",
+  "hits": [
+    {
+      "rank": 1,
+      "search": 1,
+      "position": 1,
+      "url": "https://www.asukamura.jp/gyosei_bunkazai_about_hakkutsu.html",
+      "title": "発掘等の手続き(発掘届)について | 明日香村 公式ホームページ",
+      "reason": "指定資料と同じ。review参照"
+    },
+    {
+      "rank": 2,
+      "search": 1,
+      "position": 2,
+      "url": "https://www.asukamura.jp/files/toshikeikaku_keikan_design_220610.pdf#page=28",
+      "title": "明日香景観デザインマニュアル",
+      "reason": "表題・表示情報による選外"
+    },
+    {
+      "rank": 3,
+      "search": 1,
+      "position": 3,
+      "url": "https://www.asukamura.jp/info_shisetsu_maizobunkatenji.html",
+      "title": "明日香村埋蔵文化財展示室 | 明日香村 公式ホームページ",
+      "reason": "表題・表示情報による選外"
+    },
+    {
+      "rank": 4,
+      "search": 1,
+      "position": 4,
+      "url": "https://www.asukamura.jp/files/toshikeikaku_keikan_design_220610.pdf#page=15",
+      "title": "明日香景観デザインマニュアル",
+      "reason": "重複"
+    },
+    {
+      "rank": 5,
+      "search": 1,
+      "position": 5,
+      "url": "https://www.asukamura.jp/files/gyosei_ippan_5_2026-02.pdf#page=30",
+      "title": "第５次明日香村総合計画後期基本計画策定にあたって",
+      "reason": "表題・表示情報による選外"
+    },
+    {
+      "rank": 6,
+      "search": 2,
+      "position": 1,
+      "url": "https://www.asukamura.jp/gyosei_bunkazai_about_hakkutsu.html",
+      "title": "発掘等の手続き(発掘届)について | 明日香村 公式ホームページ",
+      "reason": "指定資料と同じ。review参照"
+    },
+    {
+      "rank": 7,
+      "search": 2,
+      "position": 2,
+      "url": "https://www.asukamura.jp/files/kyoiku_houkoku_r5.pdf#page=23",
+      "title": "明日香村教育委員会事務事",
+      "reason": "表題・表示情報による選外"
+    },
+    {
+      "rank": 8,
+      "search": 2,
+      "position": 3,
+      "url": "https://www.asukamura.jp/files/kyoiku_houkoku_r7.pdf#page=44",
+      "title": "<tr><th rowspan=\"3\">（新",
+      "reason": "表題・表示情報による選外"
+    },
+    {
+      "rank": 9,
+      "search": 2,
+      "position": 4,
+      "url": "https://www.asukamura.jp/inquiry/index.html",
+      "title": "お問い合わせ | 明日香村 公式ホームページ",
+      "reason": "表題・表示情報による選外"
+    },
+    {
+      "rank": 10,
+      "search": 2,
+      "position": 5,
+      "url": "https://www.asukamura.jp/files/bunkazai_rekishi_01.pdf#page=62",
+      "title": "『奈良県遺跡地図』（奈良県教育委員会）によると、明日香村内に所",
+      "reason": "表題・表示情報による選外"
+    }
+  ],
+  "views": [],
+  "searches": [
+    {
+      "query": "site:asukamura.jp 明日香村 埋蔵文化財 事前協議 企画",
+      "time": "2026-12-30T02:23:31+09:00",
+      "count": 5,
+      "status": "ok"
+    },
+    {
+      "query": "site:asukamura.jp \"埋蔵文化財\" (照会 OR 確認 OR 開発 OR 相談 OR 遺跡地図)",
+      "time": "2026-12-30T02:23:32+09:00",
+      "count": 5,
+      "status": "ok"
+    }
+  ],
+  "prior": {
+    "url": "https://www.asukamura.jp/gyosei_bunkazai_about_hakkutsu.html",
+    "time": "2026-12-30T02:23:30+09:00",
+    "method": "curl",
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.asukamura.jp/gyosei_bunkazai_about_hakkutsu.html",
+    "sha256": "981758ae7523b3fa46b283fea0e53f751003a210849c88b7c39c01eb84f286aa",
+    "content_type": "text/html",
+    "ocr_pages": [],
+    "curl_code": 0
+  },
+  "count": 10,
+  "status": "ok",
+  "direct": {
+    "url": "https://www.asukamura.jp/gyosei_bunkazai_about_hakkutsu.html",
+    "time": "2026-12-30T02:23:30+09:00",
+    "method": "curl",
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.asukamura.jp/gyosei_bunkazai_about_hakkutsu.html",
+    "sha256": "981758ae7523b3fa46b283fea0e53f751003a210849c88b7c39c01eb84f286aa",
+    "content_type": "text/html",
+    "ocr_pages": [],
+    "curl_code": 0
+  },
+  "review": "村の手続ページで開発行為の定義・分布説明・窓口を確認。",
+  "decision": {
+    "rank": -1,
+    "title": "発掘等の手続き(発掘届)について（明日香村）",
+    "quote": "明日香村は、村全域にわたり埋蔵文化財包蔵地であり開発行為等を行う場合には、全域下記の手続きが必要です。\n事前協議\n開発行為を行う場合には企画段階で事前協議･調整を行って下さい。遺跡の分布状況や調査の概要等について説明します。\n※ 開発行為とは、建物などの建築、宅地造成、農地造成などの地下に対して影響を及ぼす行為をいう。\n埋蔵文化財発掘届\n工事着手の60日前までに｢埋蔵文化財発掘届｣を明日香村教育委員会文化財課に提出してください。",
+    "note": "村全域を包蔵地とする案内。地下に影響する行為について企画段階で協議・調整。工事着手60日前までの発掘届と区別。"
+  }
+}

@@ -793,16 +793,45 @@
       "municipality_code": "43433",
       "municipality_name": "南阿蘇村",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-30",
       "heading_text": "43433　南阿蘇村（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.vill.minamiaso.lg.jp/dynamic/info/pub/detail.aspx?c_id=29&id=111",
-        "additional_check_url": null,
-        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
+        "additional_check_url": "https://www.vill.minamiaso.lg.jp/kiji0034516/index.html",
+        "source_status": "個別精査・原文収録"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "南阿蘇村 土地開発・建築行為に関する総合案内（着手前確認事項・行政協議先）",
+          "links": [
+            {
+              "text": "南阿蘇村 土地開発・建築行為に関する総合案内（着手前確認事項・行政協議先）",
+              "url": "https://www.vill.minamiaso.lg.jp/kiji0034516/index.html"
+            }
+          ]
+        },
+        {
+          "kind": "source_type",
+          "text": "ウェブ資料"
+        },
+        {
+          "kind": "excerpt",
+          "text": "計画地が、次のいずれかに該当するか確認してください\n\n行為の種類　適用される地域・地目　手続き区分　事前協議窓口　問合せ先　根拠法令・条例　区域図・台帳の確認先\n掘削を伴う行為　周知の埋蔵文化財包蔵地　協議　教育委員会（文化財保護担当）　教育委員会　文化財保護法",
+          "links": [
+            {
+              "text": "ウェブ資料",
+              "url": "https://www.vill.minamiaso.lg.jp/kiji0034516/index.html"
+            }
+          ]
+        },
+        {
+          "kind": "note",
+          "text": "2026年4月1日更新。確認の指示と第2表の該当行を抜粋。掘削を伴う行為で周知の包蔵地が対象。事前協議窓口は教育委員会（文化財保護担当）。該当行の区域図・台帳リンクは空欄。"
+        }
+      ]
     },
     {
       "municipality_code": "43441",

@@ -149,3 +149,11 @@ A3全組の再適用検査は、入力版1a8e287の展開先を引数に python 
 4式の検索と必要な補足検索は外部の検索接続で実施。順位はA3と同じ。routes の parent は同一配列の index、depth が null なら再試行、0ならトップ。navigation は web.open と web.click による追加確認で r0 から順に再試行先、parent は経路のキー（2850113x は佐用町の検索通番13からのリンク）。browser はブラウザでの補完。取得元により接続状況は異なる。表示成功にはメンテナンス画面等も含み、HTTP応答・転送・ハッシュ等の不明値は null または省略。検索順位外でも経路確認で根拠を得た資料は個別に照合する。
 
 調査時はレビュー済みの自治体別JSONを1行ずつ `python scripts/batch45.py <batch_id>` の標準入力へ渡す。再現検査では当該 plan.json の base を展開し、完了版の scripts と当該ログディレクトリをコピーし、UID別JSONを各1行に圧縮して同じ処理を行う。データのみの再生成は `python scripts/recheck517.py apply <batch_id>`。未収録理由と手動再確認先は各ログの decision を参照。
+
+## M1・M2の個別精査
+
+入力版で `python scripts/manual_plan.py M1 <入力SHA> fetch` を実行。M2はM1反映後のSHAを指定する。計画を先に固定し、直接取得の作業用ファイルは .manual 内だけに保存。再取得は新しい作業場所で行う。指定資料の取得は direct、採録に使う指定先または別経路での表示は prior。取得方法は自動、文脈・採否は個別に確認。image_pages はPDF通番で目視確認したページ。画像確認とOCRは区別する。
+
+追加検索は外部接続の web.run で各2式、各上位5件まで。順位はA3と同じ。views に検索結果の本文確認、linked にリンクの照合を記録。parent はUIDに検索通番を連結（UID単独なら指定資料）。非提供の取得属性はnull又は省略。review は検討経緯、decision は採否と注記。rank=-1は指定資料、正数は検索通番。原文の改行・空白・表の列区切りを整え、非連続箇所は空行で区分。行政への照会を明記しない事前調査や地区・事業限定の協議も範囲を明記して採録。実績・出土後の対応・該当後の届出だけでは採録しない。
+
+レビュー済みJSONを1自治体1行で `python scripts/manual_batch.py <batch_id>` の標準入力に渡す。保存ログからの再生成は、plan.json の base の作業場所に完了版の scripts と該当バッチのログをコピーし、同ディレクトリの5桁UID別JSONを各1行に圧縮して同じ手順を実行。台帳と原文のみの再生成は `python scripts/recheck517.py apply <batch_id>`。

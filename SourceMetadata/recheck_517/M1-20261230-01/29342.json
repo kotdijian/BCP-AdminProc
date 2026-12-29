@@ -1,0 +1,162 @@
+{
+  "uid": "29342",
+  "query": [
+    "site:town.heguri.nara.jp 平群町 開発等指導要綱 踏査願",
+    "site:town.heguri.nara.jp \"埋蔵文化財\" (照会 OR 確認 OR 開発 OR 相談 OR 遺跡地図)"
+  ],
+  "service": "web.run system2_search_query",
+  "time": "2026-12-30T02:23:30+09:00",
+  "hits": [
+    {
+      "rank": 1,
+      "search": 1,
+      "position": 1,
+      "url": "https://www.town.heguri.nara.jp/soshiki/13/4076.html",
+      "title": "開発事業等 - 平群町ホームページ",
+      "reason": "照合用。町の開発事業等ページからPDFを照合。第31条の包蔵地内の発掘届と区域外の踏査願を分けて確認。宛先は原文表記。"
+    },
+    {
+      "rank": 2,
+      "search": 1,
+      "position": 2,
+      "url": "https://www.town.heguri.nara.jp/uploaded/attachment/11056.pdf#page=2",
+      "title": "平群町開発等に関する指導要綱",
+      "reason": "指定資料と同じ。review参照"
+    },
+    {
+      "rank": 3,
+      "search": 1,
+      "position": 3,
+      "url": "https://www.town.heguri.nara.jp/uploaded/attachment/11056.pdf#page=1",
+      "title": "平群町開発等に関する指導要綱",
+      "reason": "指定資料と同じ。review参照"
+    },
+    {
+      "rank": 4,
+      "search": 1,
+      "position": 4,
+      "url": "https://www.town.heguri.nara.jp/uploaded/attachment/11056.pdf#page=12",
+      "title": "平群町開発等に関する指導要綱",
+      "reason": "指定資料と同じ。review参照"
+    },
+    {
+      "rank": 5,
+      "search": 1,
+      "position": 5,
+      "url": "https://www.town.heguri.nara.jp/uploaded/attachment/11056.pdf#page=3",
+      "title": "平群町開発等に関する指導要綱",
+      "reason": "指定資料と同じ。review参照"
+    },
+    {
+      "rank": 6,
+      "search": 2,
+      "position": 1,
+      "url": "https://www.town.heguri.nara.jp/uploaded/attachment/9415.pdf#page=7",
+      "title": "平群議会295号.indd",
+      "reason": "表題・表示情報による選外"
+    },
+    {
+      "rank": 7,
+      "search": 2,
+      "position": 2,
+      "url": "https://www.town.heguri.nara.jp/uploaded/attachment/11056.pdf#page=11",
+      "title": "平群町開発等に関する指導要綱",
+      "reason": "指定資料と同じ。review参照"
+    },
+    {
+      "rank": 8,
+      "search": 2,
+      "position": 3,
+      "url": "https://www.town.heguri.nara.jp/uploaded/attachment/9642.pdf#page=10",
+      "title": "令和６年第１回平群町議会",
+      "reason": "表題・表示情報による選外"
+    },
+    {
+      "rank": 9,
+      "search": 2,
+      "position": 4,
+      "url": "https://www.town.heguri.nara.jp/uploaded/attachment/9601.pdf#page=12",
+      "title": "# 歴史をひもとく～ 三重・吉新・西宮の発掘調査",
+      "reason": "表題・表示情報による選外"
+    },
+    {
+      "rank": 10,
+      "search": 2,
+      "position": 5,
+      "url": "https://www.town.heguri.nara.jp/uploaded/attachment/11056.pdf#page=14",
+      "title": "平群町開発等に関する指導要綱",
+      "reason": "指定資料と同じ。review参照"
+    }
+  ],
+  "views": [
+    {
+      "rank": 1,
+      "time": "2026-12-30T02:24:04+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "http": null,
+      "sha256": null,
+      "redirect": null,
+      "content_type": "text/html",
+      "ocr_pages": null
+    }
+  ],
+  "searches": [
+    {
+      "query": "site:town.heguri.nara.jp 平群町 開発等指導要綱 踏査願",
+      "time": "2026-12-30T02:23:31+09:00",
+      "count": 5,
+      "status": "ok"
+    },
+    {
+      "query": "site:town.heguri.nara.jp \"埋蔵文化財\" (照会 OR 確認 OR 開発 OR 相談 OR 遺跡地図)",
+      "time": "2026-12-30T02:23:32+09:00",
+      "count": 5,
+      "status": "ok"
+    }
+  ],
+  "prior": {
+    "url": "https://www.town.heguri.nara.jp/uploaded/attachment/11056.pdf#page=11",
+    "time": "2026-12-30T02:23:30+09:00",
+    "method": "curl + pdftotext -layout",
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.town.heguri.nara.jp/uploaded/attachment/11056.pdf#page=11",
+    "sha256": "f46f70071fd303bcc303e3fcbbf9b65ff33c79df123d6f7da56010a11d62fc71",
+    "content_type": "application/pdf",
+    "ocr_pages": [],
+    "curl_code": 0
+  },
+  "count": 10,
+  "status": "ok",
+  "direct": {
+    "url": "https://www.town.heguri.nara.jp/uploaded/attachment/11056.pdf#page=11",
+    "time": "2026-12-30T02:23:30+09:00",
+    "method": "curl + pdftotext -layout",
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.town.heguri.nara.jp/uploaded/attachment/11056.pdf#page=11",
+    "sha256": "f46f70071fd303bcc303e3fcbbf9b65ff33c79df123d6f7da56010a11d62fc71",
+    "content_type": "application/pdf",
+    "ocr_pages": [],
+    "curl_code": 0
+  },
+  "linked": [
+    {
+      "parent": "293421",
+      "label": "平群町開発等に関する指導要綱 [PDFファイル／334KB]",
+      "url": "https://www.town.heguri.nara.jp/uploaded/attachment/11056.pdf",
+      "time": "2026-12-30T02:24:45+09:00",
+      "status": "ok",
+      "method": "web.click",
+      "content_type": "application/pdf"
+    }
+  ],
+  "review": "町の開発事業等ページからPDFを照合。第31条の包蔵地内の発掘届と区域外の踏査願を分けて確認。宛先は原文表記。",
+  "decision": {
+    "rank": -1,
+    "title": "平群町開発等に関する指導要綱 第31条第1・2項",
+    "quote": "第３１条 事業者は、埋蔵文化財包蔵地において開発事業等を行う場合は、文化財保護法（昭和２５年法律第２１４号）の規定により埋蔵文化財発掘届（県教育委員会宛）を町教育委員会に提出し、県教育委員会の指導に従わなければならない。\n２ 埋蔵文化財包蔵地以外で開発区域面積が１０，０００㎡を超える大規模開発事業等を行う場合、遺跡有無確認踏査願（県教育委員会宛）を町教育委員会に提出し、県教育委員会の指導に従わなければならない。",
+    "note": "包蔵地外で開発区域面積が10,000㎡を超える場合に県教委宛の踏査願を町教委へ提出。ちょうど10,000㎡は含まない。第2条の許可対象開発、延床500㎡以上の所定建築物等が対象で第3条に公共事業・自己居住用住宅等の特例。"
+  }
+}

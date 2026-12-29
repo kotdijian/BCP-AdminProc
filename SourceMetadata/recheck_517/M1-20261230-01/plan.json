@@ -1,0 +1,102 @@
+{
+  "batch_id": "M1-20261230-01",
+  "group": "M1",
+  "base": "be63295650bf4a754b2a5a526cf405c20b3976b3",
+  "names": {
+    "20305": "南牧村",
+    "20481": "池田町",
+    "27366": "岬町",
+    "29342": "平群町",
+    "29343": "三郷町",
+    "29402": "明日香村",
+    "43433": "南阿蘇村",
+    "46492": "肝付町"
+  },
+  "queries": {
+    "20305": [
+      "site:minamimakimura.jp 南牧村 美しいむらづくり条例 開発 文化財",
+      "site:minamimakimura.jp \"埋蔵文化財\" (照会 OR 確認 OR 開発 OR 相談 OR 遺跡地図)"
+    ],
+    "20481": [
+      "site:ikedamachi.net 池田町 開発 条例 文化財 事前調査",
+      "site:ikedamachi.net \"埋蔵文化財\" (照会 OR 確認 OR 開発 OR 相談 OR 遺跡地図)"
+    ],
+    "27366": [
+      "site:town.misaki.osaka.jp 岬町 宅地開発 指導要綱 文化財",
+      "site:town.misaki.osaka.jp \"埋蔵文化財\" (照会 OR 確認 OR 開発 OR 相談 OR 遺跡地図)"
+    ],
+    "29342": [
+      "site:town.heguri.nara.jp 平群町 開発等指導要綱 踏査願",
+      "site:town.heguri.nara.jp \"埋蔵文化財\" (照会 OR 確認 OR 開発 OR 相談 OR 遺跡地図)"
+    ],
+    "29343": [
+      "site:town.sango.nara.jp 三郷町 宅地開発指導要綱 文化財",
+      "site:town.sango.nara.jp \"埋蔵文化財\" (照会 OR 確認 OR 開発 OR 相談 OR 遺跡地図)"
+    ],
+    "29402": [
+      "site:asukamura.jp 明日香村 埋蔵文化財 事前協議 企画",
+      "site:asukamura.jp \"埋蔵文化財\" (照会 OR 確認 OR 開発 OR 相談 OR 遺跡地図)"
+    ],
+    "43433": [
+      "site:vill.minamiaso.lg.jp 南阿蘇村 土地開発 掘削 文化財",
+      "site:vill.minamiaso.lg.jp \"埋蔵文化財\" (照会 OR 確認 OR 開発 OR 相談 OR 遺跡地図)"
+    ],
+    "46492": [
+      "site:kimotsuki-town.jp 肝付町 第2種地区 表12 事前協議 史跡",
+      "site:kimotsuki-town.jp \"埋蔵文化財\" (照会 OR 確認 OR 開発 OR 相談 OR 遺跡地図)"
+    ]
+  },
+  "references": {
+    "20305": "https://www.minamimakimura.jp/reiki_int/reiki_honbun/e723RG00000430.html",
+    "20481": "https://www.ikedamachi.net/cmsfiles/contents/0000002/2455/panfuret_.pdf#page=8",
+    "27366": "https://www.town.misaki.osaka.jp/material/files/group/19/2youkouhonnbun.pdf#page=7",
+    "29342": "https://www.town.heguri.nara.jp/uploaded/attachment/11056.pdf#page=11",
+    "29343": "https://www.town.sango.nara.jp/uploaded/attachment/9494.pdf#page=10",
+    "29402": "https://www.asukamura.jp/gyosei_bunkazai_about_hakkutsu.html",
+    "43433": "https://www.vill.minamiaso.lg.jp/kiji0034516/index.html",
+    "46492": "https://kimotsuki-town.jp/material/files/group/67/012.pdf#page=21"
+  },
+  "focus": {
+    "20305": [
+      "HTML",
+      "美しいむらづくり条例第29条。事前調査の主体と行政への照会の記載を区別。",
+      "20305_0deb72d5c86c5acd"
+    ],
+    "20481": [
+      "PDF 8頁",
+      "条例第16条の文化財保護欄。複数列が混在するため画像で事前調査部分を照合。",
+      "20481_b45b445779fe7e76"
+    ],
+    "27366": [
+      "PDF 7頁",
+      "宅地開発等指導要綱第35条。周辺地域と包蔵地外500㎡以上の追加条件を区別。",
+      "27366_754a35676f3f0f38"
+    ],
+    "29342": [
+      "PDF 11頁",
+      "開発等指導要綱第31条第2項。包蔵地外1万㎡超の遺跡有無確認踏査願を確認。",
+      "29342_c1d3a0524139439a"
+    ],
+    "29343": [
+      "PDF 10頁",
+      "宅地開発指導要綱。1ha以上での県との協議について、前段の適用範囲を確認。",
+      "29343_180b0a4e5cc5cfc2"
+    ],
+    "29402": [
+      "HTML",
+      "事前協議の節。村全域と企画段階の記載、開発行為の定義を一緒に確認。",
+      "29402_2fa1df542577ad42"
+    ],
+    "43433": [
+      "HTML",
+      "土地開発・建築行為の総合案内。掘削を伴う行為の表で区域・手続・教育委員会の対応を照合。",
+      "43433_b4b3a7176ba1e3cd"
+    ],
+    "46492": [
+      "PDF 21頁",
+      "第2種地区の取扱基準。地区の限定条件と町教育委員会との事前協議を表12と照合。",
+      "46492_c19f7a6ae36eb0bd"
+    ]
+  },
+  "scope": "指定資料の前後・適用条件と公式掲載元を照合。公式ドメイン2式、各5件まで。追加本文は自治体あたり検索候補最大5件と掲載資料の直接リンクを確認。個別実績・分掌・該当後の届出だけは除外。限定条件、主体、方法、時点を区別し現行性が不明な場合は注記。"
+}

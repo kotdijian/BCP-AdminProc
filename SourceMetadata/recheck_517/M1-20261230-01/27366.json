@@ -1,0 +1,146 @@
+{
+  "uid": "27366",
+  "query": [
+    "site:town.misaki.osaka.jp 岬町 宅地開発 指導要綱 文化財",
+    "site:town.misaki.osaka.jp \"埋蔵文化財\" (照会 OR 確認 OR 開発 OR 相談 OR 遺跡地図)"
+  ],
+  "service": "web.run system2_search_query",
+  "time": "2026-12-30T02:23:30+09:00",
+  "hits": [
+    {
+      "rank": 1,
+      "search": 1,
+      "position": 1,
+      "url": "https://www.town.misaki.osaka.jp/soshiki/toshi_seibi/kenchiku/toshi/4954.html",
+      "title": "岬町宅地開発等指導要綱について／岬町",
+      "reason": "照合用。町の掲載ページから本文PDFの一致を確認。令和6年3月29日最終改正。第35条第3項は発見後の対応。"
+    },
+    {
+      "rank": 2,
+      "search": 1,
+      "position": 2,
+      "url": "https://www.town.misaki.osaka.jp/material/files/group/19/2youkouhonnbun.pdf#page=1",
+      "title": "２　要綱本文　P1～9【改正】(案)最終版",
+      "reason": "指定資料と同じ。review参照"
+    },
+    {
+      "rank": 3,
+      "search": 1,
+      "position": 3,
+      "url": "https://www.town.misaki.osaka.jp/material/files/group/19/1youkoumokuji.pdf#page=1",
+      "title": "# 岬町宅地開発等指導要綱",
+      "reason": "表題・表示情報による選外"
+    },
+    {
+      "rank": 4,
+      "search": 1,
+      "position": 4,
+      "url": "https://www.town.misaki.osaka.jp/material/files/group/19/1youkoumokuji.pdf#page=2",
+      "title": "岬町宅地開発等指導要綱",
+      "reason": "重複"
+    },
+    {
+      "rank": 5,
+      "search": 1,
+      "position": 5,
+      "url": "https://www.town.misaki.osaka.jp/material/files/group/19/88kinyurei.pdf#page=2",
+      "title": "様式第１号（事前協議書）（記入例）最新",
+      "reason": "表題・表示情報による選外"
+    },
+    {
+      "rank": 6,
+      "search": 2,
+      "position": 1,
+      "url": "https://www.town.misaki.osaka.jp/material/files/group/29/260902tei.pdf#page=16",
+      "title": "○奥野　学議長　竹原伸晃君。",
+      "reason": "表題・表示情報による選外"
+    },
+    {
+      "rank": 7,
+      "search": 2,
+      "position": 2,
+      "url": "https://www.town.misaki.osaka.jp/material/files/group/19/2youkouhonnbun.pdf#page=7",
+      "title": "２　要綱本文　P1～9【改正】(案)最終版",
+      "reason": "指定資料と同じ。review参照"
+    },
+    {
+      "rank": 8,
+      "search": 2,
+      "position": 3,
+      "url": "https://www.town.misaki.osaka.jp/material/files/group/29/r080304tei1.pdf#page=69",
+      "title": "そこで、町内にある文化財などの保存・修復はどのような状況なのでしょうか。",
+      "reason": "表題・表示情報による選外"
+    }
+  ],
+  "views": [
+    {
+      "rank": 1,
+      "time": "2026-12-30T02:24:04+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "http": null,
+      "sha256": null,
+      "redirect": null,
+      "content_type": "text/html",
+      "ocr_pages": null
+    }
+  ],
+  "searches": [
+    {
+      "query": "site:town.misaki.osaka.jp 岬町 宅地開発 指導要綱 文化財",
+      "time": "2026-12-30T02:23:31+09:00",
+      "count": 5,
+      "status": "ok"
+    },
+    {
+      "query": "site:town.misaki.osaka.jp \"埋蔵文化財\" (照会 OR 確認 OR 開発 OR 相談 OR 遺跡地図)",
+      "time": "2026-12-30T02:23:32+09:00",
+      "count": 3,
+      "status": "ok"
+    }
+  ],
+  "prior": {
+    "url": "https://www.town.misaki.osaka.jp/material/files/group/19/2youkouhonnbun.pdf#page=7",
+    "time": "2026-12-30T02:23:30+09:00",
+    "method": "curl + pdftotext -layout",
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.town.misaki.osaka.jp/material/files/group/19/2youkouhonnbun.pdf#page=7",
+    "sha256": "8509098358632b0041da97e5495ba1517d16ef948933dbeee19de1cd4db6a7d5",
+    "content_type": "application/pdf",
+    "ocr_pages": [],
+    "curl_code": 0
+  },
+  "count": 8,
+  "status": "ok",
+  "direct": {
+    "url": "https://www.town.misaki.osaka.jp/material/files/group/19/2youkouhonnbun.pdf#page=7",
+    "time": "2026-12-30T02:23:30+09:00",
+    "method": "curl + pdftotext -layout",
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.town.misaki.osaka.jp/material/files/group/19/2youkouhonnbun.pdf#page=7",
+    "sha256": "8509098358632b0041da97e5495ba1517d16ef948933dbeee19de1cd4db6a7d5",
+    "content_type": "application/pdf",
+    "ocr_pages": [],
+    "curl_code": 0
+  },
+  "linked": [
+    {
+      "parent": "273661",
+      "label": "岬町宅地開発等指導要綱　本文 (PDFファイル: 170.6KB)",
+      "url": "https://www.town.misaki.osaka.jp/material/files/group/19/2youkouhonnbun.pdf",
+      "time": "2026-12-30T02:24:45+09:00",
+      "status": "ok",
+      "method": "web.click",
+      "content_type": "application/pdf"
+    }
+  ],
+  "review": "町の掲載ページから本文PDFの一致を確認。令和6年3月29日最終改正。第35条第3項は発見後の対応。",
+  "decision": {
+    "rank": -1,
+    "title": "岬町宅地開発等指導要綱 第35条第1・2項",
+    "quote": "第35条開発者は、開発区域が埋蔵文化財包蔵地及びその周辺地域である場合は、本町教育委員会に届け出て協議しなければならない。\n２　開発者は、埋蔵文化財包蔵地以外の地域で500㎡以上の開発を行う場合で、本町教育委員会が埋蔵文化財の確認調査を実施する必要があると認めたときは、教育委員会と協議し、その指示に従わなければならない。",
+    "note": "第4・5条の適用範囲内。実測300㎡以上、住宅2戸以上、中高層、道路位置指定、高さ15m超の工作物等に合算・除外規定あり。包蔵地と周辺は町教委に届出・協議。包蔵地外は500㎡以上かつ町教委が確認調査を必要と認めた場合に協議。"
+  }
+}

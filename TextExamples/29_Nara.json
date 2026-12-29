@@ -447,31 +447,89 @@
       "municipality_code": "29342",
       "municipality_name": "平群町",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-30",
       "heading_text": "29342　平群町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.town.heguri.nara.jp/soshiki/1.html",
-        "additional_check_url": null,
-        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
+        "additional_check_url": "https://www.town.heguri.nara.jp/uploaded/attachment/11056.pdf#page=11",
+        "source_status": "個別精査・原文収録"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "平群町開発等に関する指導要綱 第31条第1・2項",
+          "links": [
+            {
+              "text": "平群町開発等に関する指導要綱 第31条第1・2項",
+              "url": "https://www.town.heguri.nara.jp/uploaded/attachment/11056.pdf#page=11"
+            }
+          ]
+        },
+        {
+          "kind": "source_type",
+          "text": "PDF"
+        },
+        {
+          "kind": "excerpt",
+          "text": "第３１条 事業者は、埋蔵文化財包蔵地において開発事業等を行う場合は、文化財保護法（昭和２５年法律第２１４号）の規定により埋蔵文化財発掘届（県教育委員会宛）を町教育委員会に提出し、県教育委員会の指導に従わなければならない。\n２ 埋蔵文化財包蔵地以外で開発区域面積が１０，０００㎡を超える大規模開発事業等を行う場合、遺跡有無確認踏査願（県教育委員会宛）を町教育委員会に提出し、県教育委員会の指導に従わなければならない。",
+          "links": [
+            {
+              "text": "PDF",
+              "url": "https://www.town.heguri.nara.jp/uploaded/attachment/11056.pdf#page=11"
+            }
+          ]
+        },
+        {
+          "kind": "note",
+          "text": "包蔵地外で開発区域面積が10,000㎡を超える場合に県教委宛の踏査願を町教委へ提出。ちょうど10,000㎡は含まない。第2条の許可対象開発、延床500㎡以上の所定建築物等が対象で第3条に公共事業・自己居住用住宅等の特例。"
+        }
+      ]
     },
     {
       "municipality_code": "29343",
       "municipality_name": "三郷町",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-30",
       "heading_text": "29343　三郷町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.town.sango.nara.jp/soshiki/2/1576.html",
-        "additional_check_url": null,
-        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
+        "additional_check_url": "https://www.town.sango.nara.jp/uploaded/attachment/9494.pdf#page=10",
+        "source_status": "個別精査・原文収録"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "三郷町宅地開発指導要綱 第24条第1項",
+          "links": [
+            {
+              "text": "三郷町宅地開発指導要綱 第24条第1項",
+              "url": "https://www.town.sango.nara.jp/uploaded/attachment/9494.pdf#page=10"
+            }
+          ]
+        },
+        {
+          "kind": "source_type",
+          "text": "PDF"
+        },
+        {
+          "kind": "excerpt",
+          "text": "第２４条 事業者は、周知の埋蔵文化財包蔵地（遺跡）内で開発事業を行うときは、開発区域の面積にかかわらず、文化財保護法（昭和２５年法律第２１４号）の規定に基づき、工事着手６０日前までに埋蔵文化財発掘届に必要な書類を添えて、町長を経由して、奈良県知事に提出し、その指示に従わなければならない。この場合において、開発区域の面積が１．０ヘクタール以上となる開発行為については、事前に奈良県の文化財担当課と協議を行い、その指示に従わなければならない。",
+          "links": [
+            {
+              "text": "PDF",
+              "url": "https://www.town.sango.nara.jp/uploaded/attachment/9494.pdf#page=10"
+            }
+          ]
+        },
+        {
+          "kind": "note",
+          "text": "令和7年4月1日施行。第3条の賃貸・分譲目的の建築等（実測500㎡以上、隣接合算規定あり）に第4条の公共事業等の除外あり。第24条の「この場合」は包蔵地内。面積を問わない届出に加え、1.0ha以上の開発行為は県文化財担当課と事前協議。区域外には拡張しない。"
+        }
+      ]
     },
     {
       "municipality_code": "29344",
@@ -730,16 +788,45 @@
       "municipality_code": "29402",
       "municipality_name": "明日香村",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-30",
       "heading_text": "29402　明日香村（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.asukamura.jp/inquiry/form_09.html",
-        "additional_check_url": null,
-        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
+        "additional_check_url": "https://www.asukamura.jp/gyosei_bunkazai_about_hakkutsu.html",
+        "source_status": "個別精査・原文収録"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "発掘等の手続き(発掘届)について（明日香村）",
+          "links": [
+            {
+              "text": "発掘等の手続き(発掘届)について（明日香村）",
+              "url": "https://www.asukamura.jp/gyosei_bunkazai_about_hakkutsu.html"
+            }
+          ]
+        },
+        {
+          "kind": "source_type",
+          "text": "ウェブ資料"
+        },
+        {
+          "kind": "excerpt",
+          "text": "明日香村は、村全域にわたり埋蔵文化財包蔵地であり開発行為等を行う場合には、全域下記の手続きが必要です。\n事前協議\n開発行為を行う場合には企画段階で事前協議･調整を行って下さい。遺跡の分布状況や調査の概要等について説明します。\n※ 開発行為とは、建物などの建築、宅地造成、農地造成などの地下に対して影響を及ぼす行為をいう。\n埋蔵文化財発掘届\n工事着手の60日前までに｢埋蔵文化財発掘届｣を明日香村教育委員会文化財課に提出してください。",
+          "links": [
+            {
+              "text": "ウェブ資料",
+              "url": "https://www.asukamura.jp/gyosei_bunkazai_about_hakkutsu.html"
+            }
+          ]
+        },
+        {
+          "kind": "note",
+          "text": "村全域を包蔵地とする案内。地下に影響する行為について企画段階で協議・調整。工事着手60日前までの発掘届と区別。"
+        }
+      ]
     },
     {
       "municipality_code": "29424",

@@ -1,0 +1,162 @@
+{
+  "uid": "29343",
+  "query": [
+    "site:town.sango.nara.jp 三郷町 宅地開発指導要綱 文化財",
+    "site:town.sango.nara.jp \"埋蔵文化財\" (照会 OR 確認 OR 開発 OR 相談 OR 遺跡地図)"
+  ],
+  "service": "web.run system2_search_query",
+  "time": "2026-12-30T02:23:30+09:00",
+  "hits": [
+    {
+      "rank": 1,
+      "search": 1,
+      "position": 1,
+      "url": "https://www.town.sango.nara.jp/soshiki/18/8547.html",
+      "title": "三郷町宅地開発指導要綱について（令和7年4月1日 改定） - 三郷町公式ホームページ",
+      "reason": "照合用。改定案内のリンク先と一致。第2条の開発事業と開発行為の定義、第3・4・24条及び附則を確認。"
+    },
+    {
+      "rank": 2,
+      "search": 1,
+      "position": 2,
+      "url": "https://www.town.sango.nara.jp/uploaded/attachment/9494.pdf#page=1",
+      "title": "Microsoft Word - \u0007\u000e†±",
+      "reason": "指定資料と同じ。review参照"
+    },
+    {
+      "rank": 3,
+      "search": 1,
+      "position": 3,
+      "url": "https://www.town.sango.nara.jp/uploaded/attachment/9494.pdf#page=4",
+      "title": "Microsoft Word - \u0007\u000e†±",
+      "reason": "指定資料と同じ。review参照"
+    },
+    {
+      "rank": 4,
+      "search": 1,
+      "position": 4,
+      "url": "https://www.town.sango.nara.jp/uploaded/attachment/9638.pdf#page=1",
+      "title": "Microsoft Word - ‰z\u0007\u000eúŒ",
+      "reason": "表題・表示情報による選外"
+    },
+    {
+      "rank": 5,
+      "search": 1,
+      "position": 5,
+      "url": "https://www.town.sango.nara.jp/uploaded/attachment/9494.pdf#page=2",
+      "title": "Microsoft Word - \u0007\u000e†±",
+      "reason": "指定資料と同じ。review参照"
+    },
+    {
+      "rank": 6,
+      "search": 2,
+      "position": 1,
+      "url": "https://www.town.sango.nara.jp/uploaded/attachment/3101.pdf#page=44",
+      "title": "## 4 点検評価・課題（CHECK）",
+      "reason": "表題・表示情報による選外"
+    },
+    {
+      "rank": 7,
+      "search": 2,
+      "position": 2,
+      "url": "https://www.town.sango.nara.jp/uploaded/attachment/2521.pdf#page=1",
+      "title": "右端",
+      "reason": "表題・表示情報による選外"
+    },
+    {
+      "rank": 8,
+      "search": 2,
+      "position": 3,
+      "url": "https://www.town.sango.nara.jp/uploaded/attachment/3101.pdf#page=43",
+      "title": "令和元年度　教育に関する事務の点検・評価シート",
+      "reason": "重複"
+    },
+    {
+      "rank": 9,
+      "search": 2,
+      "position": 4,
+      "url": "https://www.town.sango.nara.jp/uploaded/attachment/3884.pdf#page=19",
+      "title": "SANGO STATION",
+      "reason": "表題・表示情報による選外"
+    },
+    {
+      "rank": 10,
+      "search": 2,
+      "position": 5,
+      "url": "https://www.town.sango.nara.jp/uploaded/attachment/9494.pdf#page=10",
+      "title": "Microsoft Word - \u0007\u000e†±",
+      "reason": "指定資料と同じ。review参照"
+    }
+  ],
+  "views": [
+    {
+      "rank": 1,
+      "time": "2026-12-30T02:24:04+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "http": null,
+      "sha256": null,
+      "redirect": null,
+      "content_type": "text/html",
+      "ocr_pages": null
+    }
+  ],
+  "searches": [
+    {
+      "query": "site:town.sango.nara.jp 三郷町 宅地開発指導要綱 文化財",
+      "time": "2026-12-30T02:23:31+09:00",
+      "count": 5,
+      "status": "ok"
+    },
+    {
+      "query": "site:town.sango.nara.jp \"埋蔵文化財\" (照会 OR 確認 OR 開発 OR 相談 OR 遺跡地図)",
+      "time": "2026-12-30T02:23:32+09:00",
+      "count": 5,
+      "status": "ok"
+    }
+  ],
+  "prior": {
+    "url": "https://www.town.sango.nara.jp/uploaded/attachment/9494.pdf#page=10",
+    "time": "2026-12-30T02:23:30+09:00",
+    "method": "curl + pdftotext -layout",
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.town.sango.nara.jp/uploaded/attachment/9494.pdf#page=10",
+    "sha256": "b00765c9adbd100639a8bc61800be713ba11eb00b9e5283340e61d447cda6a98",
+    "content_type": "application/pdf",
+    "ocr_pages": [],
+    "curl_code": 0
+  },
+  "count": 10,
+  "status": "ok",
+  "direct": {
+    "url": "https://www.town.sango.nara.jp/uploaded/attachment/9494.pdf#page=10",
+    "time": "2026-12-30T02:23:30+09:00",
+    "method": "curl + pdftotext -layout",
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.town.sango.nara.jp/uploaded/attachment/9494.pdf#page=10",
+    "sha256": "b00765c9adbd100639a8bc61800be713ba11eb00b9e5283340e61d447cda6a98",
+    "content_type": "application/pdf",
+    "ocr_pages": [],
+    "curl_code": 0
+  },
+  "linked": [
+    {
+      "parent": "293431",
+      "label": "三郷町宅地開発指導要綱 [PDFファイル／321KB]",
+      "url": "https://www.town.sango.nara.jp/uploaded/attachment/9494.pdf",
+      "time": "2026-12-30T02:24:45+09:00",
+      "status": "ok",
+      "method": "web.click",
+      "content_type": "application/pdf"
+    }
+  ],
+  "review": "改定案内のリンク先と一致。第2条の開発事業と開発行為の定義、第3・4・24条及び附則を確認。",
+  "decision": {
+    "rank": -1,
+    "title": "三郷町宅地開発指導要綱 第24条第1項",
+    "quote": "第２４条 事業者は、周知の埋蔵文化財包蔵地（遺跡）内で開発事業を行うときは、開発区域の面積にかかわらず、文化財保護法（昭和２５年法律第２１４号）の規定に基づき、工事着手６０日前までに埋蔵文化財発掘届に必要な書類を添えて、町長を経由して、奈良県知事に提出し、その指示に従わなければならない。この場合において、開発区域の面積が１．０ヘクタール以上となる開発行為については、事前に奈良県の文化財担当課と協議を行い、その指示に従わなければならない。",
+    "note": "令和7年4月1日施行。第3条の賃貸・分譲目的の建築等（実測500㎡以上、隣接合算規定あり）に第4条の公共事業等の除外あり。第24条の「この場合」は包蔵地内。面積を問わない届出に加え、1.0ha以上の開発行為は県文化財担当課と事前協議。区域外には拡張しない。"
+  }
+}

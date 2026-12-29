@@ -4798,6 +4798,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 20305,20305-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,853,0,,unknown,
 20305,20305-S0002,prefecture_reference,,,,additional_39,510,0,,unknown,
 20305,20305-S0003,article93_evidence,,未確認,2026-12-29,reclassified_municipality,853,0,,unknown,
+20305,20305-S0004,additional_check,南牧村美しいむらづくり条例 第29条（文化財の保護）,個別精査・原文収録,2026-12-30,,,1,"M1-20261230-01 第7条の村内行為が対象。土地形質変更は1,000㎡超、建築等は地区別の敷地面積条件など。第8条で国・地方公共団体や通年自己居住住宅（店舗併用を除く）等を除外。事業者による事前調査で、教育委員会への届出は出土時。",automatic,2026-12-30
 20306,20306-S0001,primary,南相木村　関連資料・探索先（資料名要確認）,照会文未確認,2026-12-28,additional_39,511,0,,unknown,
 20306,20306-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,854,0,,unknown,
 20306,20306-S0002,prefecture_reference,,,,additional_39,511,0,,unknown,
@@ -5008,6 +5009,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 20481,20481-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,895,0,,unknown,
 20481,20481-S0002,prefecture_reference,,,,additional_39,552,0,,unknown,
 20481,20481-S0003,article93_evidence,,未確認,2026-12-29,reclassified_municipality,895,0,,unknown,
+20481,20481-S0004,additional_check,池田町の土地利用及び開発指導に関する条例 第16条（令和８年改定版パンフレット）,個別精査・原文収録,2026-12-30,,,1,M1-20261230-01 令和8年改定版の冊子7頁右上。事前調査の主体は条例第16条の事業者。開発事業には建築等や土地の区画形質変更等が含まれる。町教委への届出は出土時。,automatic,2026-12-30
 20482,20482-S0001,primary,学校教育係｜組織情報｜松川村,照会文未確認,2026-12-28,additional_39,553,0,,unknown,
 20482,20482-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,896,0,,unknown,
 20482,20482-S0002,prefecture_reference,,,,additional_39,553,0,,unknown,
@@ -6504,6 +6506,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 27366,27366-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,1153,0,,unknown,
 27366,27366-S0002,prefecture_reference,,,,additional_39,810,0,,unknown,
 27366,27366-S0003,article93_evidence,,現行条例確認,2026-12-29,reclassified_municipality,1153,0,,unknown,
+27366,27366-S0004,additional_check,岬町宅地開発等指導要綱 第35条第1・2項,個別精査・原文収録,2026-12-30,,,1,M1-20261230-01 第4・5条の適用範囲内。実測300㎡以上、住宅2戸以上、中高層、道路位置指定、高さ15m超の工作物等に合算・除外規定あり。包蔵地と周辺は町教委に届出・協議。包蔵地外は500㎡以上かつ町教委が確認調査を必要と認めた場合に協議。,automatic,2026-12-30
 27381,27381-S0001,primary,国指定史跡二子塚古墳保存活用計画（素案）,照会文未確認,2026-12-28,additional_39,811,0,,unknown,
 27381,27381-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,1154,0,,unknown,
 27381,27381-S0002,prefecture_reference,,,,additional_39,811,0,,unknown,
@@ -6890,11 +6893,13 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 29342,29342-S0002,prefecture_reference,,,,additional_39,868,0,,unknown,
 29342,29342-S0003,prefecture_reference_2,,,,additional_39,868,0,,unknown,
 29342,29342-S0004,article93_evidence,,条例資料確認（版時点）,2026-12-29,reclassified_municipality,1211,0,,unknown,
+29342,29342-S0005,additional_check,平群町開発等に関する指導要綱 第31条第1・2項,個別精査・原文収録,2026-12-30,,,1,"M1-20261230-01 包蔵地外で開発区域面積が10,000㎡を超える場合に県教委宛の踏査願を町教委へ提出。ちょうど10,000㎡は含まない。第2条の許可対象開発、延床500㎡以上の所定建築物等が対象で第3条に公共事業・自己居住用住宅等の特例。",automatic,2026-12-30
 29343,29343-S0001,primary,教育委員会 - 三郷町公式ホームページ,照会文未確認,2026-12-28,additional_39,869,0,,unknown,
 29343,29343-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,1212,0,,unknown,
 29343,29343-S0002,prefecture_reference,,,,additional_39,869,0,,unknown,
 29343,29343-S0003,prefecture_reference_2,,,,additional_39,869,0,,unknown,
 29343,29343-S0004,article93_evidence,,条例資料確認（版時点）,2026-12-29,reclassified_municipality,1212,0,,unknown,
+29343,29343-S0005,additional_check,三郷町宅地開発指導要綱 第24条第1項,個別精査・原文収録,2026-12-30,,,1,M1-20261230-01 令和7年4月1日施行。第3条の賃貸・分譲目的の建築等（実測500㎡以上、隣接合算規定あり）に第4条の公共事業等の除外あり。第24条の「この場合」は包蔵地内。面積を問わない届出に加え、1.0ha以上の開発行為は県文化財担当課と事前協議。区域外には拡張しない。,automatic,2026-12-30
 29344,29344-S0001,primary,斑鳩町文化財活用センター（愛称：斑鳩文化財センター） | 斑鳩町,本文抽出・暫定,2026-12-28,additional_39,870,0,,unknown,
 29344,29344-S0001,collected_in_reclassification,,本文抽出・暫定,,reclassified_municipality,1213,0,,unknown,
 29344,29344-S0002,related,,,,additional_39,870,0,,unknown,
@@ -6950,6 +6955,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 29402,29402-S0003,prefecture_reference_2,,,,additional_39,878,0,,unknown,
 29402,29402-S0004,article93_evidence,,条例資料確認（版時点）,2026-12-29,reclassified_municipality,1221,0,,unknown,
 29402,29402-S0005,department_evidence,,公式資料・機械抽出暫定,2026-12-29,reclassified_municipality,1221,0,,unknown,
+29402,29402-S0005,additional_check,発掘等の手続き(発掘届)について（明日香村）,個別精査・原文収録,2026-12-30,,,1,M1-20261230-01 村全域を包蔵地とする案内。地下に影響する行為について企画段階で協議・調整。工事着手60日前までの発掘届と区別。,automatic,2026-12-30
 29424,29424-S0001,primary,文化財講座を実施します！（ミニ銅鐸作り）11月26日開催／上牧町ホームページ,照会文未確認,2026-12-28,additional_39,879,0,,unknown,
 29424,29424-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,1222,0,,unknown,
 29424,29424-S0001,department_evidence,,公式資料・機械抽出暫定,2026-12-29,reclassified_municipality,1222,0,,unknown,
@@ -9231,6 +9237,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 43433,43433-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,1596,0,,unknown,
 43433,43433-S0002,prefecture_reference,,,,additional_39,1253,0,,unknown,
 43433,43433-S0003,article93_evidence,,未確認,2026-12-29,reclassified_municipality,1596,0,,unknown,
+43433,43433-S0004,additional_check,南阿蘇村 土地開発・建築行為に関する総合案内（着手前確認事項・行政協議先）,個別精査・原文収録,2026-12-30,,,1,M1-20261230-01 2026年4月1日更新。確認の指示と第2表の該当行を抜粋。掘削を伴う行為で周知の包蔵地が対象。事前協議窓口は教育委員会（文化財保護担当）。該当行の区域図・台帳リンクは空欄。,automatic,2026-12-30
 43441,43441-S0001,primary,埋蔵文化財発掘の届出（文化財保護法第93条第1項） / 御船町,本文抽出・暫定,2026-12-28,additional_39,1254,0,,unknown,
 43441,43441-S0001,collected_in_reclassification,,本文抽出・暫定,,reclassified_municipality,1597,0,,unknown,
 43441,43441-S0001,department_evidence,,既収集記載・暫定,2026-12-29,reclassified_municipality,1597,0,,unknown,
@@ -9769,6 +9776,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 46492,46492-S0002,prefecture_reference,,,,additional_39,1344,0,,unknown,
 46492,46492-S0003,prefecture_reference_2,,,,additional_39,1344,0,,unknown,
 46492,46492-S0004,article93_evidence,,未確認,2026-12-29,reclassified_municipality,1687,0,,unknown,
+46492,46492-S0005,additional_check,塚崎古墳群 第6章 保存管理「第2種地区の取扱基準・方針」及び表12,個別精査・原文収録,2026-12-30,,,1,M1-20261230-01 塚崎古墳群の第2種地区（周知の埋蔵文化財包蔵地地区）に限定。町教委との事前協議に加え、本文に町・県教委との協議及び93条届出又は94条通知。表12から建築物と地下埋設物の2行を抜粋。,automatic,2026-12-30
 46501,46501-S0001,primary,行政組織と主な業務内容｜鹿児島県中種子町,照会文未確認,2026-12-28,additional_39,1345,0,,unknown,
 46501,46501-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,1688,0,,unknown,
 46501,46501-S0002,prefecture_reference,,,,additional_39,1345,0,,unknown,

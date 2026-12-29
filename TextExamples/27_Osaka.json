@@ -1265,16 +1265,45 @@
       "municipality_code": "27366",
       "municipality_name": "岬町",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-30",
       "heading_text": "27366　岬町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.town.misaki.osaka.jp/soshiki/kakuka.html",
-        "additional_check_url": null,
-        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
+        "additional_check_url": "https://www.town.misaki.osaka.jp/material/files/group/19/2youkouhonnbun.pdf#page=7",
+        "source_status": "個別精査・原文収録"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "岬町宅地開発等指導要綱 第35条第1・2項",
+          "links": [
+            {
+              "text": "岬町宅地開発等指導要綱 第35条第1・2項",
+              "url": "https://www.town.misaki.osaka.jp/material/files/group/19/2youkouhonnbun.pdf#page=7"
+            }
+          ]
+        },
+        {
+          "kind": "source_type",
+          "text": "PDF"
+        },
+        {
+          "kind": "excerpt",
+          "text": "第35条開発者は、開発区域が埋蔵文化財包蔵地及びその周辺地域である場合は、本町教育委員会に届け出て協議しなければならない。\n２　開発者は、埋蔵文化財包蔵地以外の地域で500㎡以上の開発を行う場合で、本町教育委員会が埋蔵文化財の確認調査を実施する必要があると認めたときは、教育委員会と協議し、その指示に従わなければならない。",
+          "links": [
+            {
+              "text": "PDF",
+              "url": "https://www.town.misaki.osaka.jp/material/files/group/19/2youkouhonnbun.pdf#page=7"
+            }
+          ]
+        },
+        {
+          "kind": "note",
+          "text": "第4・5条の適用範囲内。実測300㎡以上、住宅2戸以上、中高層、道路位置指定、高さ15m超の工作物等に合算・除外規定あり。包蔵地と周辺は町教委に届出・協議。包蔵地外は500㎡以上かつ町教委が確認調査を必要と認めた場合に協議。"
+        }
+      ]
     },
     {
       "municipality_code": "27381",

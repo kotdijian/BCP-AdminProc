@@ -664,16 +664,45 @@
       "municipality_code": "20305",
       "municipality_name": "南牧村",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-30",
       "heading_text": "20305　南牧村（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.minamimakimura.jp/main/gov/",
-        "additional_check_url": null,
-        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
+        "additional_check_url": "https://www.minamimakimura.jp/reiki_int/reiki_honbun/e723RG00000430.html",
+        "source_status": "個別精査・原文収録"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "南牧村美しいむらづくり条例 第29条（文化財の保護）",
+          "links": [
+            {
+              "text": "南牧村美しいむらづくり条例 第29条（文化財の保護）",
+              "url": "https://www.minamimakimura.jp/reiki_int/reiki_honbun/e723RG00000430.html"
+            }
+          ]
+        },
+        {
+          "kind": "source_type",
+          "text": "ウェブ資料"
+        },
+        {
+          "kind": "excerpt",
+          "text": "第29条　事業者は、村内行為の実施に当たり、埋蔵文化財について事前に調査するとともに、文化財が出土したときは、直ちに工事を中止し、南牧村教育委員会に届け出て、その指示に従わなければならない。",
+          "links": [
+            {
+              "text": "ウェブ資料",
+              "url": "https://www.minamimakimura.jp/reiki_int/reiki_honbun/e723RG00000430.html"
+            }
+          ]
+        },
+        {
+          "kind": "note",
+          "text": "第7条の村内行為が対象。土地形質変更は1,000㎡超、建築等は地区別の敷地面積条件など。第8条で国・地方公共団体や通年自己居住住宅（店舗併用を除く）等を除外。事業者による事前調査で、教育委員会への届出は出土時。"
+        }
+      ]
     },
     {
       "municipality_code": "20306",
@@ -1870,16 +1899,45 @@
       "municipality_code": "20481",
       "municipality_name": "池田町",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-30",
       "heading_text": "20481　池田町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.ikedamachi.net/0000002838.html",
-        "additional_check_url": null,
-        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
+        "additional_check_url": "https://www.ikedamachi.net/cmsfiles/contents/0000002/2455/panfuret_.pdf#page=8",
+        "source_status": "個別精査・原文収録"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "池田町の土地利用及び開発指導に関する条例 第16条（令和８年改定版パンフレット）",
+          "links": [
+            {
+              "text": "池田町の土地利用及び開発指導に関する条例 第16条（令和８年改定版パンフレット）",
+              "url": "https://www.ikedamachi.net/cmsfiles/contents/0000002/2455/panfuret_.pdf#page=8"
+            }
+          ]
+        },
+        {
+          "kind": "source_type",
+          "text": "PDF"
+        },
+        {
+          "kind": "excerpt",
+          "text": "開発事業の施工に際し、埋蔵文化財について事前に調査するとともに、文化財が出土したときは、直ちに工事を中止し池田町教育委員会に届け出て、その指示に従う。",
+          "links": [
+            {
+              "text": "PDF",
+              "url": "https://www.ikedamachi.net/cmsfiles/contents/0000002/2455/panfuret_.pdf#page=8"
+            }
+          ]
+        },
+        {
+          "kind": "note",
+          "text": "令和8年改定版の冊子7頁右上。事前調査の主体は条例第16条の事業者。開発事業には建築等や土地の区画形質変更等が含まれる。町教委への届出は出土時。"
+        }
+      ]
     },
     {
       "municipality_code": "20482",

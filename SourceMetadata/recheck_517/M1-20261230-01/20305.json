@@ -1,0 +1,119 @@
+{
+  "uid": "20305",
+  "query": [
+    "site:minamimakimura.jp 南牧村 美しいむらづくり条例 開発 文化財",
+    "site:minamimakimura.jp \"埋蔵文化財\" (照会 OR 確認 OR 開発 OR 相談 OR 遺跡地図)"
+  ],
+  "service": "web.run system2_search_query",
+  "time": "2026-12-30T02:23:30+09:00",
+  "hits": [
+    {
+      "rank": 1,
+      "search": 1,
+      "position": 1,
+      "url": "https://www.minamimakimura.jp/main/gov/sanken/kensetsu/371/",
+      "title": "美しいむらづくり条例｜信州・みなみまき村（長野県南佐久郡南牧村）ホームページ",
+      "reason": "照合用。例規本文第7・8・29条を照合。第29条には事前の行政照会先・方法の指定なし。"
+    },
+    {
+      "rank": 2,
+      "search": 1,
+      "position": 2,
+      "url": "https://www.minamimakimura.jp/reiki_int/reiki_honbun/e723RG00000430.html",
+      "title": "南牧村美しいむらづくり条例",
+      "reason": "指定資料と同じ。review参照"
+    },
+    {
+      "rank": 3,
+      "search": 1,
+      "position": 3,
+      "url": "https://www.minamimakimura.jp/content/files/sangyoukensetsu/kensetsu/sonnaikoui.pdf#page=57",
+      "title": "VI. むらづくりの推進　2. 景観　② 植物及び建築物等",
+      "reason": "表題・表示情報による選外"
+    },
+    {
+      "rank": 4,
+      "search": 1,
+      "position": 4,
+      "url": "https://www.minamimakimura.jp/content/files/sangyoukensetsu/kensetsu/sonnaikoui.pdf#page=3",
+      "title": "3　村内行為ガイドライン作成の目的",
+      "reason": "重複"
+    },
+    {
+      "rank": 5,
+      "search": 1,
+      "position": 5,
+      "url": "https://www.minamimakimura.jp/content/files/sangyoukensetsu/kensetsu/mura-kisoku.pdf#page=2",
+      "title": "南牧村美しいむらづくり条例（仮称）（案）",
+      "reason": "表題・表示情報による選外"
+    },
+    {
+      "rank": 6,
+      "search": 2,
+      "position": 1,
+      "url": "https://www.minamimakimura.jp/reiki_int/reiki_honbun/e723RG00000430.html",
+      "title": "南牧村美しいむらづくり条例",
+      "reason": "指定資料と同じ。review参照"
+    }
+  ],
+  "views": [
+    {
+      "rank": 1,
+      "time": "2026-12-30T02:24:04+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "http": null,
+      "sha256": null,
+      "redirect": null,
+      "content_type": "text/html",
+      "ocr_pages": null
+    }
+  ],
+  "searches": [
+    {
+      "query": "site:minamimakimura.jp 南牧村 美しいむらづくり条例 開発 文化財",
+      "time": "2026-12-30T02:23:32+09:00",
+      "count": 5,
+      "status": "ok"
+    },
+    {
+      "query": "site:minamimakimura.jp \"埋蔵文化財\" (照会 OR 確認 OR 開発 OR 相談 OR 遺跡地図)",
+      "time": "2026-12-30T02:23:35+09:00",
+      "count": 1,
+      "status": "ok"
+    }
+  ],
+  "prior": {
+    "url": "https://www.minamimakimura.jp/reiki_int/reiki_honbun/e723RG00000430.html",
+    "time": "2026-12-30T02:23:30+09:00",
+    "method": "curl",
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.minamimakimura.jp/reiki_int/reiki_honbun/e723RG00000430.html",
+    "sha256": "f9f3eae8d52d18415555b9b910ad845a4d0c31dfaa275ebeddfddfa4fc80dafe",
+    "content_type": "text/html",
+    "ocr_pages": [],
+    "curl_code": 0
+  },
+  "count": 6,
+  "status": "ok",
+  "direct": {
+    "url": "https://www.minamimakimura.jp/reiki_int/reiki_honbun/e723RG00000430.html",
+    "time": "2026-12-30T02:23:30+09:00",
+    "method": "curl",
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.minamimakimura.jp/reiki_int/reiki_honbun/e723RG00000430.html",
+    "sha256": "f9f3eae8d52d18415555b9b910ad845a4d0c31dfaa275ebeddfddfa4fc80dafe",
+    "content_type": "text/html",
+    "ocr_pages": [],
+    "curl_code": 0
+  },
+  "review": "例規本文第7・8・29条を照合。第29条には事前の行政照会先・方法の指定なし。",
+  "decision": {
+    "rank": -1,
+    "title": "南牧村美しいむらづくり条例 第29条（文化財の保護）",
+    "quote": "第29条　事業者は、村内行為の実施に当たり、埋蔵文化財について事前に調査するとともに、文化財が出土したときは、直ちに工事を中止し、南牧村教育委員会に届け出て、その指示に従わなければならない。",
+    "note": "第7条の村内行為が対象。土地形質変更は1,000㎡超、建築等は地区別の敷地面積条件など。第8条で国・地方公共団体や通年自己居住住宅（店舗併用を除く）等を除外。事業者による事前調査で、教育委員会への届出は出土時。"
+  }
+}

@@ -840,16 +840,45 @@
       "municipality_code": "46492",
       "municipality_name": "肝付町",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-30",
       "heading_text": "46492　肝付町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://kimotsuki-town.jp/soshiki/shogaigakushuka/index.html",
-        "additional_check_url": null,
-        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
+        "additional_check_url": "https://kimotsuki-town.jp/material/files/group/67/012.pdf#page=21",
+        "source_status": "個別精査・原文収録"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "塚崎古墳群 第6章 保存管理「第2種地区の取扱基準・方針」及び表12",
+          "links": [
+            {
+              "text": "塚崎古墳群 第6章 保存管理「第2種地区の取扱基準・方針」及び表12",
+              "url": "https://kimotsuki-town.jp/material/files/group/67/012.pdf#page=21"
+            }
+          ]
+        },
+        {
+          "kind": "source_type",
+          "text": "PDF"
+        },
+        {
+          "kind": "excerpt",
+          "text": "周知の埋蔵文化財包蔵地と同じ扱いとする（表12）。ただし、開発に当たっては町教育委員会との事前協議を要し、調査等により重要な遺構がない場合であれば認める。開発にあたっては、事前に町教育委員会及び県教育委員会と協議するとともに、事業着手前に、文化財保護法第93条に基づく届出、又は文化財保護法第94条に基づく通知が必要である。\n\n建築物の新築・増改築又は除却　事前に調査を行い、重要遺構が確認されなければ認める。ただし景観に十分留意するものとする。\n地下埋設物の設置・撤去　事前に調査を行い、重要遺構が確認されなければ認める。",
+          "links": [
+            {
+              "text": "PDF",
+              "url": "https://kimotsuki-town.jp/material/files/group/67/012.pdf#page=21"
+            }
+          ]
+        },
+        {
+          "kind": "note",
+          "text": "塚崎古墳群の第2種地区（周知の埋蔵文化財包蔵地地区）に限定。町教委との事前協議に加え、本文に町・県教委との協議及び93条届出又は94条通知。表12から建築物と地下埋設物の2行を抜粋。"
+        }
+      ]
     },
     {
       "municipality_code": "46501",
