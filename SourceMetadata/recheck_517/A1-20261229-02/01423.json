@@ -1,0 +1,32 @@
+{
+  "uid": "01423",
+  "time": "2026-12-29T23:31:11+09:00",
+  "query": "site:www.town.nanporo.hokkaido.jp 南幌町 \"埋蔵文化財\" (開発 OR 工事 OR 照会 OR 事前協議 OR 要綱)",
+  "service": "web.run system2_search_query",
+  "status": "ok",
+  "count": 3,
+  "hits": [
+    {
+      "title": "<table id=\"e1\">",
+      "rank": 1,
+      "url": "https://www.town.nanporo.hokkaido.jp/files/2023/03/%E3%83%8F%E3%83%AD%E3%83%BC%E3%83%AF%E3%83%BC%E3%82%AF%E6%B1%9F%E5%88%A53%E6%9C%8822%E6%97%A5%E7%99%BA%E8%A1%8C.pdf#page=2",
+      "reason": "検索結果群の判断：センター連絡先・交流事業"
+    },
+    {
+      "title": "町長コラム（2023年） – 南幌町",
+      "rank": 2,
+      "url": "https://www.town.nanporo.hokkaido.jp/p31569/",
+      "reason": "検索結果群の判断：センター連絡先・交流事業"
+    },
+    {
+      "title": "発行日",
+      "rank": 3,
+      "url": "https://www.town.nanporo.hokkaido.jp/files/2023/03/%E3%83%8F%E3%83%AD%E3%83%BC%E3%83%AF%E3%83%BC%E3%82%AF%E6%B1%9F%E5%88%A53%E6%9C%8822%E6%97%A5%E7%99%BA%E8%A1%8C.pdf#page=1",
+      "reason": "検索結果群の判断：センター連絡先・交流事業"
+    }
+  ],
+  "views": [],
+  "decision": {
+    "note": "検索結果の確認範囲で採録なし。センター連絡先・交流事業"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "uid": "01459",
+  "time": "2026-12-29T23:31:11+09:00",
+  "query": "site:town.biei.hokkaido.jp 美瑛町 \"埋蔵文化財\" (開発 OR 工事 OR 照会 OR 事前協議 OR 要綱)",
+  "service": "web.run system2_search_query",
+  "status": "ok",
+  "count": 2,
+  "hits": [
+    {
+      "title": "条例｜北海道美瑛町",
+      "rank": 1,
+      "url": "https://town.biei.hokkaido.jp/administration/administration/zerocarbonaction/jorei.html",
+      "reason": "検索結果群の判断：発電事業の区域条件。該否の確認方法は特定できず"
+    },
+    {
+      "title": "（２） 急傾斜地の崩壊による災害の防止に関する法律（昭和４４年法律第５７号）第３条第１",
+      "rank": 2,
+      "url": "https://www.town.biei.hokkaido.jp/files/00006100/00006131/20251224140841.pdf#page=5",
+      "reason": "検索結果群の判断：発電事業の区域条件。該否の確認方法は特定できず"
+    }
+  ],
+  "views": [
+    {
+      "rank": 1,
+      "time": "2026-12-29T23:31:41+09:00",
+      "method": "web.open 検索結果参照",
+      "status": "ok",
+      "content_type": "text/html",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    },
+    {
+      "rank": 2,
+      "time": "2026-12-29T23:31:41+09:00",
+      "method": "web.open 検索結果参照",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "decision": {
+    "note": "本文・検索結果の確認範囲で採録なし。発電事業の区域条件。該否の確認方法は特定できず"
+  }
+}

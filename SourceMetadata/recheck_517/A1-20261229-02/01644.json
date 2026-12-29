@@ -1,0 +1,38 @@
+{
+  "uid": "01644",
+  "time": "2026-12-29T23:31:11+09:00",
+  "query": "site:www.town.hokkaido-ikeda.lg.jp 池田町 \"埋蔵文化財\" (開発 OR 工事 OR 照会 OR 事前協議 OR 要綱)",
+  "service": "web.run system2_search_query",
+  "status": "ok",
+  "count": 4,
+  "hits": [
+    {
+      "title": "注　事業費欄の表示　「※」＝再掲（重複）、　「－」＝予算なし・予算表示なし",
+      "rank": 1,
+      "url": "https://www.town.hokkaido-ikeda.lg.jp/files/00000700/00000721/20260326172252.pdf#page=24",
+      "reason": "検索結果群の判断：文化財事業計画・予算"
+    },
+    {
+      "title": "北海道池田町",
+      "rank": 2,
+      "url": "https://www.town.hokkaido-ikeda.lg.jp/files/00008000/00008082/%E7%AC%AC%EF%BC%95%E6%AC%A1%E7%B7%8F%E5%90%88%E8%A8%88%E7%94%BB%E7%AC%AC%EF%BC%96%E6%AC%A1%E5%AE%9F%E6%96%BD%E8%A8%88%E7%94%BB.pdf#page=24",
+      "reason": "検索結果群の判断：文化財事業計画・予算"
+    },
+    {
+      "title": "注　事業費欄の表示　「※」＝再掲（重複）、「－」＝予算なし・予算表示なし",
+      "rank": 3,
+      "url": "https://www.town.hokkaido-ikeda.lg.jp/files/00000700/00000721/20240330115642.pdf#page=22",
+      "reason": "検索結果群の判断：文化財事業計画・予算"
+    },
+    {
+      "title": "注　事業費欄の表示　「※」＝再掲（重複）、「－」＝予算なし・予算表示なし",
+      "rank": 4,
+      "url": "https://www.town.hokkaido-ikeda.lg.jp/files/00008000/00008082/20230608134205.pdf#page=22",
+      "reason": "検索結果群の判断：文化財事業計画・予算"
+    }
+  ],
+  "views": [],
+  "decision": {
+    "note": "検索結果の確認範囲で採録なし。文化財事業計画・予算"
+  }
+}

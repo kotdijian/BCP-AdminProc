@@ -1,0 +1,44 @@
+{
+  "uid": "02321",
+  "time": "2026-12-29T23:31:15+09:00",
+  "query": "site:www.town.ajigasawa.lg.jp 鰺ヶ沢町 \"埋蔵文化財\" (開発 OR 工事 OR 照会 OR 事前協議 OR 要綱)",
+  "service": "web.run system2_search_query",
+  "status": "ok",
+  "count": 3,
+  "hits": [
+    {
+      "title": "<table id=\"e1\">",
+      "rank": 1,
+      "url": "https://www.town.ajigasawa.lg.jp/kyoiku_shogai/kyoiku_iinkai/kyouikujimuhyouka.files/jimu_tenkenhyouka_R07.pdf#page=31",
+      "reason": "検索結果群の判断：開発調整の事業評価・個別工事予定・分掌規定"
+    },
+    {
+      "title": "運転期間中に売電価格が変動する可能性もあると思われるが、洋上風力発電事業の撤退事例も見られ",
+      "rank": 2,
+      "url": "https://www.town.ajigasawa.lg.jp/sangyo_jigyo/enerugi/nousanngyosonn.files/daisannkaigijiroku.pdf#page=4",
+      "reason": "検索結果群の判断：開発調整の事業評価・個別工事予定・分掌規定"
+    },
+    {
+      "title": "鰺ヶ沢町教育委員会事務局組織規則",
+      "rank": 3,
+      "url": "https://www.town.ajigasawa.lg.jp/reiki_int/reiki_honbun/c016RG00000175.html",
+      "reason": "検索結果群の判断：開発調整の事業評価・個別工事予定・分掌規定"
+    }
+  ],
+  "views": [
+    {
+      "rank": 1,
+      "time": "2026-12-29T23:31:41+09:00",
+      "method": "web.open 検索結果参照",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "decision": {
+    "note": "本文・検索結果の確認範囲で採録なし。開発調整の事業評価・個別工事予定・分掌規定"
+  }
+}

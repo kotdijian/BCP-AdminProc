@@ -1,0 +1,38 @@
+{
+  "uid": "01432",
+  "time": "2026-12-29T23:31:11+09:00",
+  "query": "site:www.town.shintotsukawa.lg.jp 新十津川町 \"埋蔵文化財\" (開発 OR 工事 OR 照会 OR 事前協議 OR 要綱)",
+  "service": "web.run system2_search_query",
+  "status": "ok",
+  "count": 4,
+  "hits": [
+    {
+      "title": "令和２年度",
+      "rank": 1,
+      "url": "https://www.town.shintotsukawa.lg.jp/hotnews/files/00000300/00000320/20200731172357.pdf#page=16",
+      "reason": "検索結果群の判断：登載抹消通知の受理記録"
+    },
+    {
+      "title": "新十津川町教育委員会",
+      "rank": 2,
+      "url": "https://www.town.shintotsukawa.lg.jp/hotnews/files/00000300/00000320/20220712175229.pdf#page=17",
+      "reason": "検索結果群の判断：登載抹消通知の受理記録"
+    },
+    {
+      "title": "令和6年度 教育要覧 (HP掲載用)",
+      "rank": 3,
+      "url": "https://www.town.shintotsukawa.lg.jp/hotnews/files/00000300/00000320/20240801152015.pdf#page=14",
+      "reason": "検索結果群の判断：登載抹消通知の受理記録"
+    },
+    {
+      "title": "000　P00　表紙",
+      "rank": 4,
+      "url": "https://www.town.shintotsukawa.lg.jp/hotnews/files/00000300/00000320/20230831113343.pdf#page=16",
+      "reason": "検索結果群の判断：登載抹消通知の受理記録"
+    }
+  ],
+  "views": [],
+  "decision": {
+    "note": "検索結果の確認範囲で採録なし。登載抹消通知の受理記録"
+  }
+}

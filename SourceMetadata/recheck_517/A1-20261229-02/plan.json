@@ -1,0 +1,20 @@
+{
+  "batch_id": "A1-20261229-02",
+  "base": "af76f5b6c5d6fda444c110961679952299c0d6b2",
+  "search_base": "af76f5b6c5d6fda444c110961679952299c0d6b2",
+  "group": "A1",
+  "scope": "公式ドメインの案内・開発手続・例規を横断。旧PDF除外。各1式、上位5件以内、関連する新規候補の本文を各2件まで確認。検索結果だけで採録しない。",
+  "queries": {
+    "01423": "site:www.town.nanporo.hokkaido.jp 南幌町 \"埋蔵文化財\" (開発 OR 工事 OR 照会 OR 事前協議 OR 要綱)",
+    "01427": "site:www.town.yuni.lg.jp 由仁町 \"埋蔵文化財\" (開発 OR 工事 OR 照会 OR 事前協議 OR 要綱)",
+    "01432": "site:www.town.shintotsukawa.lg.jp 新十津川町 \"埋蔵文化財\" (開発 OR 工事 OR 照会 OR 事前協議 OR 要綱)",
+    "01434": "site:www.town.chippubetsu.hokkaido.jp 秩父別町 \"埋蔵文化財\" (開発 OR 工事 OR 照会 OR 事前協議 OR 要綱)",
+    "01459": "site:town.biei.hokkaido.jp 美瑛町 \"埋蔵文化財\" (開発 OR 工事 OR 照会 OR 事前協議 OR 要綱)",
+    "01481": "site:www.town.mashike.hokkaido.jp 増毛町 \"埋蔵文化財\" (開発 OR 工事 OR 照会 OR 事前協議 OR 要綱)",
+    "01486": "site:www.town.embetsu.hokkaido.jp 遠別町 \"埋蔵文化財\" (開発 OR 工事 OR 照会 OR 事前協議 OR 要綱)",
+    "01516": "site:www.town.toyotomi.hokkaido.jp 豊富町 \"埋蔵文化財\" (開発 OR 工事 OR 照会 OR 事前協議 OR 要綱)",
+    "01644": "site:www.town.hokkaido-ikeda.lg.jp 池田町 \"埋蔵文化財\" (開発 OR 工事 OR 照会 OR 事前協議 OR 要綱)",
+    "02321": "site:www.town.ajigasawa.lg.jp 鰺ヶ沢町 \"埋蔵文化財\" (開発 OR 工事 OR 照会 OR 事前協議 OR 要綱)"
+  },
+  "search_scope": "全82件を同じ入力版・検索条件で一括検索し、UID昇順で反映。"
+}

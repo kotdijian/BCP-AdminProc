@@ -1,0 +1,32 @@
+{
+  "uid": "01481",
+  "time": "2026-12-29T23:31:11+09:00",
+  "query": "site:www.town.mashike.hokkaido.jp 増毛町 \"埋蔵文化財\" (開発 OR 工事 OR 照会 OR 事前協議 OR 要綱)",
+  "service": "web.run system2_search_query",
+  "status": "ok",
+  "count": 1,
+  "hits": [
+    {
+      "title": "Maps",
+      "rank": 1,
+      "url": "https://www.town.mashike.hokkaido.jp/audiomaps/",
+      "reason": "検索結果群の判断：舎熊遺跡の紹介と発掘歴"
+    }
+  ],
+  "views": [
+    {
+      "rank": 1,
+      "time": "2026-12-29T23:31:41+09:00",
+      "method": "web.open 検索結果参照",
+      "status": "ok",
+      "content_type": "text/html",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "decision": {
+    "note": "本文・検索結果の確認範囲で採録なし。舎熊遺跡の紹介と発掘歴"
+  }
+}
