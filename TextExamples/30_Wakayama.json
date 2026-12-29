@@ -703,16 +703,45 @@
       "municipality_code": "30422",
       "municipality_name": "太地町",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-29",
       "heading_text": "30422　太地町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.town.taiji.lg.jp/bousai/files/bousaikeikaku.pdf#page=84",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "PDF本文確認・関連記載のみ"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "太地町地域防災計画（令和5年3月）",
+          "links": [
+            {
+              "text": "太地町地域防災計画（令和5年3月）",
+              "url": "https://www.town.taiji.lg.jp/bousai/files/bousaikeikaku.pdf#page=84"
+            }
+          ]
+        },
+        {
+          "kind": "source_type",
+          "text": "地域防災計画（PDF 84-85頁）"
+        },
+        {
+          "kind": "excerpt",
+          "text": "本町の文化財では、県の指定文化財に指定されている「捕鯨の祖和田頼元墓」を始めとして、史跡・遺跡等が町内に点在している。",
+          "links": [
+            {
+              "text": "PDF 84頁",
+              "url": "https://www.town.taiji.lg.jp/bousai/files/bousaikeikaku.pdf#page=84"
+            }
+          ]
+        },
+        {
+          "kind": "note",
+          "text": "全710頁の文字情報を抽出。登録先の84頁（冊子2-36）は第2編第15章「文化財災害予防計画」。史跡・遺跡の所在と防災対策を記載。 この資料では事業者への包蔵地該否の個別照会要請を確認できなかった。"
+        }
+      ]
     },
     {
       "municipality_code": "30424",

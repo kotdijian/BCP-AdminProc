@@ -9,7 +9,7 @@
 | ファイル | 単位・件数 | キー |
 | --- | --- | --- |
 | `sources.csv` | 自治体内で重複しないURL、7,475件 | `source_id` |
-| `source_roles.csv` | 出典URLの役割・記録時の属性、10,013件 | `uid`, `source_id`, `source_role`, `legacy_table`, `legacy_row` の組合せ（同一行がある場合は元の記録を保持） |
+| `source_roles.csv` | 出典URLの役割・記録時の属性、10,015件 | `uid`, `source_id`, `source_role`, `legacy_table`, `legacy_row` の組合せ（同一行がある場合は元の記録を保持） |
 | `observations.csv` | 自治体別に収集した地図・手段等、1,788件 | `uid` |
 | `reference_documents.csv` | 法令・通知・都県の関連資料の資料別記録、20件 | `reference_id` |
 | `reference_links.csv` | 上記資料のリンク、28件 | `reference_id`, `link_role` |

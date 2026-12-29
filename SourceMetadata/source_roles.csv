@@ -5700,6 +5700,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 23442,23442-S0003,article93_evidence,,未確認,2026-12-29,reclassified_municipality,1032,0,,unknown,
 23442,23442-S0004,department_evidence,,公式資料・機械抽出暫定,2026-12-29,reclassified_municipality,1032,0,,unknown,
 23442,23442-S0001,municipality_pdf_attempt,令和４年度(対象年度：令和３年度)東浦町教育委員会事務点検・評価報告書令　和　４　年　１０月,自動取得未完了・手動取得対象,2026-12-29,,,1,HTTP 403。別経路で冒頭のみ取得、指定ページ未確認。手動取得待ち。,automatic,
+23442,23442-S0001,municipality_pdf_recheck,令和４年度（対象年度：令和３年度）東浦町教育委員会事務点検・評価報告書,PDF本文確認・関連記載のみ,2026-12-29,,,1,初回は原文未抽出。自動取得未完了（HTTP 403）後、手動取得PDFを確認。全55頁をOCR処理し、該当箇所を画像と照合。登録先の41頁（冊子38頁）は文化財保護事業の細事業評価シート。42頁は天白遺跡の整備事業。 関連記載を追加。該否の個別照会要請は確認できず。,manual,2026-12-29
 23445,23445-S0001,primary,南知多町　関連資料（表題要確認）,本文抽出・暫定,2026-12-28,additional_39,690,0,,unknown,
 23445,23445-S0001,collected_in_reclassification,,本文抽出・暫定,,reclassified_municipality,1033,0,,unknown,
 23445,23445-S0001,department_evidence,,既収集記載・暫定,2026-12-29,reclassified_municipality,1033,0,,unknown,
@@ -7131,6 +7132,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 30422,30422-S0002,prefecture_reference,,,,additional_39,920,0,,unknown,
 30422,30422-S0003,article93_evidence,,未確認,2026-12-29,reclassified_municipality,1263,0,,unknown,
 30422,30422-S0001,municipality_pdf_attempt,太地町地域防災計画,自動取得未完了・手動取得対象,2026-12-29,,,1,HTTP 503（サービス利用不可）。手動取得待ち。,automatic,
+30422,30422-S0001,municipality_pdf_recheck,太地町地域防災計画（令和5年3月）,PDF本文確認・関連記載のみ,2026-12-29,,,1,初回は原文未抽出。自動取得未完了（HTTP 503）後、手動取得PDFを確認。全710頁の文字情報を抽出。登録先の84頁（冊子2-36）は第2編第15章「文化財災害予防計画」。史跡・遺跡の所在と防災対策を記載。 関連記載を追加。該否の個別照会要請は確認できず。,manual,2026-12-29
 30424,30424-S0001,primary,古座川町からのお知らせ：,照会文未確認,2026-12-28,additional_39,921,0,,unknown,
 30424,30424-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,1264,0,,unknown,
 30424,30424-S0002,prefecture_reference,,,,additional_39,921,0,,unknown,

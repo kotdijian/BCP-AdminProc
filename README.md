@@ -53,7 +53,7 @@ BCP-AdminProc/
 | データ群 | 形式・記録単位 | 内容 |
 | --- | --- | --- |
 | [TextExamples](TextExamples/README.md) | JSON・都道府県別47ファイル、1,741市区町村 | 記載例、資料名、資料種別、原文リンク、注記。類型・強度の判定を含まない |
-| [SourceMetadata](SourceMetadata/README.md) | 全国CSV・自治体単位の観測1,788件、出典7,475件、出典の役割10,013件 | 出典URL、資料名、調査状況、地図・照会手段等の抽出情報、関連法令・通知 |
+| [SourceMetadata](SourceMetadata/README.md) | 全国CSV・自治体単位の観測1,788件、出典7,475件、出典の役割10,015件 | 出典URL、資料名、調査状況、地図・照会手段等の抽出情報、関連法令・通知 |
 | [AdminMetadata](AdminMetadata/README.md) | 全国CSV・1,788自治体 | 自治体属性、第93条事務処理権限、文化財担当部局、確認状況 |
 | [Analysis](Analysis/README.md) | 全国CSV・1,788自治体の判定レコード、判定基準・集計 | 類型・細分・強度・判定根拠、県内一致度等。従来の分類・集計は履歴として分離 |
 
