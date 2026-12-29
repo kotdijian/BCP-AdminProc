@@ -1,0 +1,204 @@
+{
+  "uid": "01512",
+  "municipality": "浜頓別町",
+  "group": "M3",
+  "title": "浜頓別町役場",
+  "url": "https://www.town.hamatonbetsu.hokkaido.jp/",
+  "note": "町トップ未取得。道掲載の機構図に生涯教育係。クッチャロ湖畔の資料は遺跡紹介・調査記録。",
+  "next_step": "教育委員会事務局の生涯教育係で、開発前の相談案内や遺跡照会票を確認。",
+  "steps": [
+    {
+      "id": "a",
+      "query": "北海道 浜頓別町 教育委員会 文化財 社会教育 担当 公式サイト",
+      "count": 5,
+      "results": [
+        {
+          "rank": 1,
+          "title": "教育委員会 - 中頓別町",
+          "url": "https://www.town.nakatombetsu.hokkaido.jp/bunya/7551/"
+        },
+        {
+          "rank": 2,
+          "title": "第7期中頓別町総合計画 前期実施計画登載事業一覧（2012～2016）",
+          "url": "https://www.town.nakatombetsu.hokkaido.jp/docs/2015100600065/files/tousaijigyouitiran12jihenkou.pdf#page=25"
+        },
+        {
+          "rank": 3,
+          "title": "北海道教育委員会の仕事 - 北海道教育委員会のホームページ",
+          "url": "https://www.dokyoi.pref.hokkaido.lg.jp/address/soshikizu/soshikizu.html"
+        },
+        {
+          "rank": 4,
+          "title": "浜頓別クッチャロ湖畔竪穴群 文化遺産オンライン",
+          "url": "https://online.bunka.go.jp/heritages/detail/136621"
+        },
+        {
+          "rank": 5,
+          "title": "【01北海道】様式3★",
+          "url": "https://www.mext.go.jp/content/20200327-mxt_shuugaku-000006194_1.pdf#page=5"
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "query": "site:town.hamatonbetsu.hokkaido.jp 教育委員会 文化財 社会教育 生涯学習",
+      "count": 0,
+      "results": []
+    },
+    {
+      "id": "c",
+      "query": "site:town.hamatonbetsu.hokkaido.jp \"埋蔵文化財\" 工事 開発 協議 包蔵地",
+      "count": 0,
+      "results": []
+    },
+    {
+      "id": "d",
+      "source": "https://www.town.hamatonbetsu.hokkaido.jp/",
+      "url": "https://www.town.hamatonbetsu.hokkaido.jp/",
+      "title": null,
+      "format": null,
+      "redirect": null,
+      "result": "取得不能"
+    },
+    {
+      "id": "e",
+      "query": "\"浜頓別町\" ホームページ 役場 URL 公式 北海道 浜頓別町役場",
+      "count": 5,
+      "results": [
+        {
+          "rank": 1,
+          "title": "北海道浜頓別町｜地方公共団体からの情報｜地方創生×キャンパス",
+          "url": "https://www.chisou.go.jp/sousei/about/satellite-campus/collaboration/municipality/955.html"
+        },
+        {
+          "rank": 2,
+          "title": "（56）浜頓別町 1）受入地域センター ①地域センター窓口 浜頓別町農業委員会 ②電話番号",
+          "url": "https://www.adhokkaido.or.jp/ninaite/_sys/wp-content/uploads/2024/10/56%E6%B5%9C%E9%A0%93%E5%88%A5%E7%94%BA.pdf#page=1"
+        },
+        {
+          "rank": 3,
+          "title": "道内市町村の連絡先について",
+          "url": "https://www.pref.hokkaido.lg.jp/fs/1/0/6/5/9/0/6/2/_/04_02%E9%81%93%E5%86%85%E5%B8%82%E7%94%BA%E6%9D%91%E3%81%AE%E6%89%80%E5%9C%A8%E5%9C%B0%E3%83%BB%E9%9B%BB%E8%A9%B1%E7%95%AA%E5%8F%B7%E3%83%BB%E3%83%A1%E3%83%BC%E3%83%AB%E3%82%A2%E3%83%89%E3%83%AC%E3%82%B9%E3%81%AA%E3%81%A9.pdf#page=23"
+        },
+        {
+          "rank": 4,
+          "title": "04_03S–:Qn@(0ûûqj÷ûáüë¢Éì¹I.xlsx",
+          "url": "https://www.pref.hokkaido.lg.jp/fs/1/2/3/2/9/8/7/8/_/04_02%E9%81%93%E5%86%85%E5%B8%82%E7%94%BA%E6%9D%91%E3%81%AE%E6%89%80%E5%9C%A8%E5%9C%B0%E3%83%BB%E9%9B%BB%E8%A9%B1%E7%95%AA%E5%8F%B7%E3%83%BB%E3%83%A1%E3%83%BC%E3%83%AB%E3%82%A2%E3%83%89%E3%83%AC%E3%82%B9%E3%81%AA%E3%81%A9.pdf#page=25"
+        },
+        {
+          "rank": 5,
+          "title": "北海道市町村要覧2022.indb",
+          "url": "https://do-shinko.or.jp/wp-content/uploads/2022/10/youran2022.pdf#page=143"
+        }
+      ]
+    },
+    {
+      "id": "f",
+      "source": "http://www.town.hamatonbetsu.hokkaido.jp/",
+      "url": "https://www.town.hamatonbetsu.hokkaido.jp/",
+      "title": null,
+      "format": null,
+      "redirect": null,
+      "result": "取得不能"
+    },
+    {
+      "id": "g",
+      "query": "site:town.hamatonbetsu.hokkaido.jp 建築 開発 事前協議 重要事項説明 問い合わせ先",
+      "count": 0,
+      "results": []
+    },
+    {
+      "id": "h",
+      "source": "https://online.bunka.go.jp/heritages/detail/136621",
+      "url": "https://online.bunka.go.jp/heritages/detail/136621",
+      "title": "浜頓別クッチャロ湖畔竪穴群 文化遺産オンライン",
+      "format": "text/html",
+      "redirect": null,
+      "result": "表示"
+    },
+    {
+      "id": "i",
+      "query": "\"浜頓別町\" \"埋蔵文化財\" 開発 照会 工事 町教育委員会",
+      "count": 5,
+      "results": [
+        {
+          "rank": 1,
+          "title": "発掘調査報告書総目録 北海道編 2023年 10月 独立行政法人国立文化財機構 奈良文化財研究所 企",
+          "url": "https://sitereports.nabunken.go.jp/files/attach/55/55534/132653_1_%E7%99%BA%E6%8E%98%E8%AA%BF%E6%9F%BB%E5%A0%B1%E5%91%8A%E6%9B%B8%E7%B7%8F%E7%9B%AE%E9%8C%B2.pdf#page=78"
+        },
+        {
+          "rank": 2,
+          "title": "ブタウス遺跡 : 浜頓別町 : 一般国道238号浜猿防災工事(浜頓別工区)用地内埋蔵文化財発掘調査報告書",
+          "url": "https://ci.nii.ac.jp/ncid/BB12445457?l=ja"
+        },
+        {
+          "rank": 3,
+          "title": "ブタウス遺跡 3 第2分冊 (遺構図版編) | NDLサーチ | 国立国会図書館",
+          "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I028833136"
+        },
+        {
+          "rank": 4,
+          "title": "ブタウス遺跡 : 浜頓別町 : 一般国道238号浜猿防災工事(浜頓別工区)用地内埋蔵文化財発掘調査報告書",
+          "url": "https://ci.nii.ac.jp/ncid/BB12445457"
+        },
+        {
+          "rank": 5,
+          "title": "（3）組織図",
+          "url": "https://www.domaibun.or.jp/files/libs/296/202507101341182199.pdf#page=9"
+        }
+      ]
+    },
+    {
+      "id": "j",
+      "source": "https://www.domaibun.or.jp/files/libs/296/202507101341182199.pdf#page=9",
+      "url": "https://www.domaibun.or.jp/files/libs/296/202507101341182199.pdf#page=9",
+      "title": "（3）組織図",
+      "format": "application/pdf",
+      "redirect": null,
+      "result": "表示"
+    },
+    {
+      "id": "k",
+      "query": "site:pref.hokkaido.lg.jp \"浜頓別町\" 教育委員会 機構図 社会教育",
+      "count": 3,
+      "results": [
+        {
+          "rank": 1,
+          "title": "浜頓別町行政機構図 令和7年10月1日 現在 町 長 副 町 長 総 務 課 総 務 係 財 政 係",
+          "url": "https://www.pref.hokkaido.lg.jp/fs/1/2/4/4/3/7/9/4/_/%E3%80%9015121_%E6%B5%9C%E9%A0%93%E5%88%A5%E7%94%BA%E3%80%91%E7%B5%84%E7%B9%94%E5%9B%B3.pdf#page=1"
+        },
+        {
+          "rank": 2,
+          "title": "北海道の地域と学校の連携・協働を応援する広報誌",
+          "url": "https://www.dokyoi.pref.hokkaido.lg.jp/fs/1/2/4/6/0/7/2/8/_/%E5%BA%83%E5%A0%B1%E8%AA%8C%E3%80%8C%E5%9C%B0%E5%AD%A6%E5%8D%94%E5%83%8D%E3%80%8DNo.27%2812%E6%9C%88%E5%8F%B7%29z.pdf#page=2"
+        },
+        {
+          "rank": 3,
+          "title": "道内市町村教育委員会の所在地及び電話番号 令和7年6月16日 教育委員会名 郵便番号 所在地 電話番号 （空知管内） 夕 張 市 068-0536 夕張市南清水沢4丁目4",
+          "url": "https://www.dokyoi.pref.hokkaido.lg.jp/fs/1/1/7/7/0/7/3/4/_/070616%E5%B8%82%E7%94%BA%E6%9D%91%E6%95%99%E8%82%B2%E5%A7%94%E5%93%A1%E4%BC%9A%E4%BD%8F%E6%89%80%E3%83%BB%E9%9B%BB%E8%A9%B1%E3%80%90HP%E6%8E%B2%E8%BC%89%E7%94%A8%E3%80%91.pdf#page=3"
+        }
+      ]
+    },
+    {
+      "id": "l",
+      "source": "https://www.pref.hokkaido.lg.jp/fs/1/2/4/4/3/7/9/4/_/%E3%80%9015121_%E6%B5%9C%E9%A0%93%E5%88%A5%E7%94%BA%E3%80%91%E7%B5%84%E7%B9%94%E5%9B%B3.pdf#page=1",
+      "url": "https://www.pref.hokkaido.lg.jp/fs/1/2/4/4/3/7/9/4/_/%E3%80%9015121_%E6%B5%9C%E9%A0%93%E5%88%A5%E7%94%BA%E3%80%91%E7%B5%84%E7%B9%94%E5%9B%B3.pdf#page=1",
+      "title": "浜頓別町行政機構図 令和7年10月1日 現在 町 長 副 町 長 総 務 課 総 務 係 財 政 係",
+      "format": "application/pdf",
+      "redirect": null,
+      "result": "表示"
+    }
+  ],
+  "batch_id": "M4-20261230-01",
+  "checked_on": "2026-12-30",
+  "previous": {
+    "group": "M4",
+    "batch_id": "",
+    "assignee": "user",
+    "updated_on": "",
+    "status": "pending",
+    "outcome": "",
+    "evidence": "",
+    "next_step": ""
+  }
+}

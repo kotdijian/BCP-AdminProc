@@ -1,0 +1,193 @@
+{
+  "uid": "01392",
+  "municipality": "寿都町",
+  "group": "M3",
+  "title": "寿都町役場",
+  "url": "https://www.town.suttu.lg.jp/",
+  "note": "町トップ未取得。予約ページと道掲載の機構図・合宿資料では照会案内を確認できず。",
+  "next_step": "町トップから教育委員会の文化財・申請書一覧が開けるか確認。施設予約は対象外。",
+  "steps": [
+    {
+      "id": "a",
+      "query": "北海道 寿都町 教育委員会 文化財 社会教育 担当 公式サイト",
+      "count": 5,
+      "results": [
+        {
+          "rank": 1,
+          "title": "北海道教育委員会の仕事 - 北海道教育委員会のホームページ",
+          "url": "https://www.dokyoi.pref.hokkaido.lg.jp/address/soshikizu/soshikizu.html"
+        },
+        {
+          "rank": 2,
+          "title": "様式１ 寿都町 〔R5.2.1現在〕 寿都 | | 都町 〔R5.2.1現在〕 | | |",
+          "url": "https://www.pref.hokkaido.lg.jp/fs/8/5/2/0/8/7/1/_/suttu.pdf#page=1"
+        },
+        {
+          "rank": 3,
+          "title": "寿 都 町 機 構 図",
+          "url": "https://www.pref.hokkaido.lg.jp/fs/1/2/4/4/3/7/1/4/_/%E3%80%9013927_%E5%AF%BF%E9%83%BD%E7%94%BA%E3%80%91%E7%B5%84%E7%B9%94%E5%9B%B3.pdf#page=1"
+        },
+        {
+          "rank": 4,
+          "title": "寿都町役場／寿都町教育委員会｜iタウンページ",
+          "url": "https://itp.ne.jp/zenkoku/hokkaido/suttsucho/azakaishinchiyo/014170625181230870"
+        },
+        {
+          "rank": 5,
+          "title": "寿都町総合文化センター／北海道文化資源DB",
+          "url": "https://www.northerncross.co.jp/bunkashigen/parts/5513.html"
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "query": "site:town.suttu.lg.jp 教育委員会 文化財 社会教育 生涯学習",
+      "count": 5,
+      "results": [
+        {
+          "rank": 1,
+          "title": "寿都町ホームページ：施設予約",
+          "url": "https://reserve.town.suttu.lg.jp/facility/use_daily.php?action=add&date=20261229&fno=4"
+        },
+        {
+          "rank": 2,
+          "title": "寿都町ホームページ：施設予約",
+          "url": "https://reserve.town.suttu.lg.jp/facility/use_daily.php?action=add&date=20261218&fno=1"
+        },
+        {
+          "rank": 3,
+          "title": "寿都町ホームページ：施設予約",
+          "url": "https://reserve.town.suttu.lg.jp/facility/use_daily.php?action=add&date=20261228&fno=5"
+        },
+        {
+          "rank": 4,
+          "title": "寿都町ホームページ：施設予約",
+          "url": "https://reserve.town.suttu.lg.jp/facility/use_daily.php?action=add&date=20261230&fno=4"
+        },
+        {
+          "rank": 5,
+          "title": "寿都町ホームページ：施設予約",
+          "url": "https://reserve.town.suttu.lg.jp/facility/use_daily.php?action=add&date=20261231&fno=4"
+        }
+      ]
+    },
+    {
+      "id": "c",
+      "query": "site:town.suttu.lg.jp \"埋蔵文化財\" 工事 開発 協議 包蔵地",
+      "count": 0,
+      "results": []
+    },
+    {
+      "id": "d",
+      "source": "https://www.town.suttu.lg.jp/",
+      "url": "https://www.town.suttu.lg.jp/",
+      "title": null,
+      "format": null,
+      "redirect": null,
+      "result": "取得不能"
+    },
+    {
+      "id": "e",
+      "query": "\"寿都町\" ホームページ 役場 URL 公式 北海道 リンク集",
+      "count": 5,
+      "results": [
+        {
+          "rank": 1,
+          "title": "道内市町村の連絡先について",
+          "url": "https://www.pref.hokkaido.lg.jp/fs/1/0/6/5/9/0/6/2/_/04_02%E9%81%93%E5%86%85%E5%B8%82%E7%94%BA%E6%9D%91%E3%81%AE%E6%89%80%E5%9C%A8%E5%9C%B0%E3%83%BB%E9%9B%BB%E8%A9%B1%E7%95%AA%E5%8F%B7%E3%83%BB%E3%83%A1%E3%83%BC%E3%83%AB%E3%82%A2%E3%83%89%E3%83%AC%E3%82%B9%E3%81%AA%E3%81%A9.pdf#page=11"
+        },
+        {
+          "rank": 2,
+          "title": "お役立ちリンク | 寿都観光物産協会",
+          "url": "https://suttufan.com/link/"
+        },
+        {
+          "rank": 3,
+          "title": "リンク集 | 公益財団法人北海道中小企業総合支援センター",
+          "url": "https://www.hsc.or.jp/link/"
+        },
+        {
+          "rank": 4,
+          "title": "リンク集｜一般社団法人 北海道地域農業研究所",
+          "url": "https://www.chiikinouken.or.jp/link/01pref.php"
+        },
+        {
+          "rank": 5,
+          "title": "<table id=\"e1\">",
+          "url": "https://www.chisou.go.jp/tiiki/rinjikoufukin/pdf/202406028_betten2.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "id": "f",
+      "source": "http://www.town.suttu.lg.jp/",
+      "url": "https://www.town.suttu.lg.jp/",
+      "title": null,
+      "format": null,
+      "redirect": null,
+      "result": "取得不能"
+    },
+    {
+      "id": "g",
+      "query": "site:town.suttu.lg.jp 建築 開発 事前協議 重要事項説明 問い合わせ先",
+      "count": 5,
+      "results": [
+        {
+          "rank": 1,
+          "title": "寿都町ホームページ：施設予約",
+          "url": "https://reserve.town.suttu.lg.jp/facility/use_daily.php?action=add&date=20261215&fno=3"
+        },
+        {
+          "rank": 2,
+          "title": "寿都町ホームページ：施設予約",
+          "url": "https://reserve.town.suttu.lg.jp/facility/use_daily.php?action=add&date=19780820&fno=5"
+        },
+        {
+          "rank": 3,
+          "title": "寿都町ホームページ：施設予約",
+          "url": "https://reserve.town.suttu.lg.jp/facility/reservation.php?action=add&date=20260929&fno=4"
+        },
+        {
+          "rank": 4,
+          "title": "寿都町ホームページ：施設予約",
+          "url": "https://reserve.town.suttu.lg.jp/facility/use_daily.php?action=add&date=20261229&fno=4"
+        },
+        {
+          "rank": 5,
+          "title": "寿都町ホームページ：施設予約",
+          "url": "https://reserve.town.suttu.lg.jp/facility/reservation.php?action=add&date=20240518&fno=1"
+        }
+      ]
+    },
+    {
+      "id": "h",
+      "source": "https://www.pref.hokkaido.lg.jp/fs/8/5/2/0/8/7/1/_/suttu.pdf#page=1",
+      "url": "https://www.pref.hokkaido.lg.jp/fs/8/5/2/0/8/7/1/_/suttu.pdf#page=1",
+      "title": "様式１ 寿都町 〔R5.2.1現在〕 寿都 | | 都町 〔R5.2.1現在〕 | | |",
+      "format": "application/pdf",
+      "redirect": null,
+      "result": "表示"
+    },
+    {
+      "id": "i",
+      "source": "https://www.pref.hokkaido.lg.jp/fs/1/2/4/4/3/7/1/4/_/%E3%80%9013927_%E5%AF%BF%E9%83%BD%E7%94%BA%E3%80%91%E7%B5%84%E7%B9%94%E5%9B%B3.pdf#page=1",
+      "url": "https://www.pref.hokkaido.lg.jp/fs/1/2/4/4/3/7/1/4/_/%E3%80%9013927_%E5%AF%BF%E9%83%BD%E7%94%BA%E3%80%91%E7%B5%84%E7%B9%94%E5%9B%B3.pdf#page=1",
+      "title": "寿 都 町 機 構 図",
+      "format": "application/pdf",
+      "redirect": null,
+      "result": "表示"
+    }
+  ],
+  "batch_id": "M4-20261230-01",
+  "checked_on": "2026-12-30",
+  "previous": {
+    "group": "M4",
+    "batch_id": "",
+    "assignee": "user",
+    "updated_on": "",
+    "status": "pending",
+    "outcome": "",
+    "evidence": "",
+    "next_step": ""
+  }
+}

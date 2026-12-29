@@ -1,0 +1,172 @@
+{
+  "uid": "01456",
+  "municipality": "愛別町",
+  "group": "M4",
+  "title": "建築確認申請等について",
+  "url": "https://www.town.aibetsu.hokkaido.jp/01/14/04/492",
+  "note": "社会教育係、建築係の建築確認案内と建築工事届PDFを確認。該否確認の経路は未特定。",
+  "next_step": "土地利用・開発協議の例規や事前相談票で社会教育係への照会欄を探す。",
+  "steps": [
+    {
+      "id": "a",
+      "query": "北海道 愛別町 教育委員会 文化財 社会教育 担当 公式サイト",
+      "count": 5,
+      "results": [
+        {
+          "rank": 1,
+          "title": "教育委員会 | 愛別町",
+          "url": "https://www.town.aibetsu.hokkaido.jp/08/01/09"
+        },
+        {
+          "rank": 2,
+          "title": "教育委員会・教育委員会議について | 愛別町",
+          "url": "https://www.town.aibetsu.hokkaido.jp/01/10/03/528"
+        },
+        {
+          "rank": 3,
+          "title": "直通電話番号のご案内 | 愛別町",
+          "url": "https://www.town.aibetsu.hokkaido.jp/09/1455"
+        },
+        {
+          "rank": 4,
+          "title": "教育機関一覧 | 愛別町",
+          "url": "https://www.town.aibetsu.hokkaido.jp/01/10/04/533"
+        },
+        {
+          "rank": 5,
+          "title": "地域学校協働活動本部 | 愛別町",
+          "url": "https://www.town.aibetsu.hokkaido.jp/01/08/04/529"
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "query": "site:town.aibetsu.hokkaido.jp 教育委員会 文化財 社会教育 生涯学習",
+      "count": 5,
+      "results": [
+        {
+          "rank": 1,
+          "title": "令和６年度 第１回 愛別町総合教育会議 日 時 令和７年",
+          "url": "https://www.town.aibetsu.hokkaido.jp/sites/default/files/user-data/soumu/pdf/R6%E7%AC%AC%EF%BC%91%E5%9B%9E%E6%84%9B%E5%88%A5%E7%94%BA%E7%B7%8F%E5%90%88%E6%95%99%E8%82%B2%E4%BC%9A%E8%AD%B0%E8%AD%B0%E6%A1%88.pdf#page=6"
+        },
+        {
+          "rank": 2,
+          "title": "教育委員会・教育委員会議について | 愛別町",
+          "url": "https://www.town.aibetsu.hokkaido.jp/01/10/03/528"
+        },
+        {
+          "rank": 3,
+          "title": "直通電話番号のご案内 | 愛別町",
+          "url": "https://www.town.aibetsu.hokkaido.jp/09/1455"
+        },
+        {
+          "rank": 4,
+          "title": "令和８年度 教育行政執行方針",
+          "url": "https://www.town.aibetsu.hokkaido.jp/sites/default/files/user-data/soumu/pdf/%E8%B2%A1%E6%94%BF%E6%83%85%E5%A0%B1/%E4%BA%88%E7%AE%97/R8%E6%95%99%E8%82%B2%E8%A1%8C%E6%94%BF%E5%9F%B7%E8%A1%8C%E6%96%B9%E9%87%9D.pdf#page=1"
+        },
+        {
+          "rank": 5,
+          "title": "R7町政執行方針",
+          "url": "https://www.town.aibetsu.hokkaido.jp/sites/default/files/user-data/soumu/pdf/R7%E7%94%BA%E6%94%BF%E5%9F%B7%E8%A1%8C%E6%96%B9%E9%87%9D.pdf#page=20"
+        }
+      ]
+    },
+    {
+      "id": "c",
+      "query": "site:town.aibetsu.hokkaido.jp \"埋蔵文化財\" 工事 開発 協議 包蔵地",
+      "count": 0,
+      "results": []
+    },
+    {
+      "id": "d",
+      "source": "https://www.town.aibetsu.hokkaido.jp/08/01/09",
+      "url": "https://www.town.aibetsu.hokkaido.jp/08/01/09",
+      "title": "教育委員会 | 愛別町",
+      "format": "text/html",
+      "redirect": null,
+      "result": "表示"
+    },
+    {
+      "id": "e",
+      "source": "https://www.town.aibetsu.hokkaido.jp/08/01/09",
+      "link_id": 2,
+      "url": "https://www.town.aibetsu.hokkaido.jp/08/01/09/145",
+      "title": "社会教育係 | 愛別町",
+      "format": "text/html",
+      "redirect": null,
+      "result": "表示"
+    },
+    {
+      "id": "f",
+      "source": "https://www.town.aibetsu.hokkaido.jp/sites/default/files/user-data/soumu/pdf/%E8%B2%A1%E6%94%BF%E6%83%85%E5%A0%B1/%E4%BA%88%E7%AE%97/R8%E6%95%99%E8%82%B2%E8%A1%8C%E6%94%BF%E5%9F%B7%E8%A1%8C%E6%96%B9%E9%87%9D.pdf#page=1",
+      "url": "https://www.town.aibetsu.hokkaido.jp/sites/default/files/user-data/soumu/pdf/%E8%B2%A1%E6%94%BF%E6%83%85%E5%A0%B1/%E4%BA%88%E7%AE%97/R8%E6%95%99%E8%82%B2%E8%A1%8C%E6%94%BF%E5%9F%B7%E8%A1%8C%E6%96%B9%E9%87%9D.pdf#page=1",
+      "title": "令和８年度 教育行政執行方針",
+      "format": "application/pdf",
+      "redirect": null,
+      "result": "表示"
+    },
+    {
+      "id": "g",
+      "query": "site:town.aibetsu.hokkaido.jp 建築 開発 事前協議 重要事項説明 問い合わせ先",
+      "count": 5,
+      "results": [
+        {
+          "rank": 1,
+          "title": "建築係 | 愛別町",
+          "url": "https://www.town.aibetsu.hokkaido.jp/08/01/06/140"
+        },
+        {
+          "rank": 2,
+          "title": "町道の維持管理について | 愛別町",
+          "url": "https://www.town.aibetsu.hokkaido.jp/01/14/02/502"
+        },
+        {
+          "rank": 3,
+          "title": "くらしの窓口 | 愛別町",
+          "url": "https://www.town.aibetsu.hokkaido.jp/01"
+        },
+        {
+          "rank": 4,
+          "title": "建築確認申請等について | 愛別町",
+          "url": "https://www.town.aibetsu.hokkaido.jp/01/14/04/492"
+        },
+        {
+          "rank": 5,
+          "title": "入札関係書式ダウンロード | 愛別町",
+          "url": "https://www.town.aibetsu.hokkaido.jp/07/01/03/521"
+        }
+      ]
+    },
+    {
+      "id": "h",
+      "source": "https://www.town.aibetsu.hokkaido.jp/01/14/04/492",
+      "url": "https://www.town.aibetsu.hokkaido.jp/01/14/04/492",
+      "title": "建築確認申請等について | 愛別町",
+      "format": "text/html",
+      "redirect": null,
+      "result": "表示"
+    },
+    {
+      "id": "i",
+      "source": "https://www.town.aibetsu.hokkaido.jp/01/14/04/492",
+      "link_id": 3,
+      "url": "https://www.town.aibetsu.hokkaido.jp/sites/default/files/user-data/kensetsu/pdf/%E5%BB%BA%E7%AF%89%E7%A2%BA%E8%AA%8D%E7%94%B3%E8%AB%8B%E7%AD%89%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6/%E5%BB%BA%E7%AF%89%E5%B7%A5%E4%BA%8B%E5%B1%8A%EF%BC%88%E5%88%A5%E8%A8%98%E7%AC%AC40%E5%8F%B7%E6%A7%98%E5%BC%8F%EF%BC%BF2025.01.01%E6%96%B0%E6%A7%98%E5%BC%8F%EF%BC%BF%E5%8C%97%E6%B5%B7%E9%81%93%E6%84%9B%E5%88%A5%E7%94%BA%EF%BC%89.pdf",
+      "title": "úÉå‰J%˘,40÷Ø?2025.01.01°Ø?wS˙%: PDF.xlsx",
+      "format": "application/pdf",
+      "redirect": null,
+      "result": "表示"
+    }
+  ],
+  "batch_id": "M4-20261230-01",
+  "checked_on": "2026-12-30",
+  "previous": {
+    "group": "M4",
+    "batch_id": "M3-20261230-02",
+    "assignee": "user",
+    "updated_on": "2026-12-30",
+    "status": "pending",
+    "outcome": "",
+    "evidence": "SourceMetadata/recheck_517/M3-20261230-02/01456.json",
+    "next_step": "建設・土地利用の手続一覧や例規から、開発事前相談の添付資料に照会手順があるか確認。"
+  }
+}

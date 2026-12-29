@@ -1,0 +1,197 @@
+{
+  "uid": "01483",
+  "municipality": "苫前町",
+  "group": "M3",
+  "title": "苫前町役場",
+  "url": "https://town.tomamae.lg.jp/",
+  "note": "町トップ取得不能。道の機構図で社会教育課社会教育係を確認。町広報で照会案内は未特定。",
+  "next_step": "組織一覧から社会教育課社会教育係を開き、文化財保護・開発協議の配布資料を確認。",
+  "steps": [
+    {
+      "id": "a",
+      "query": "北海道 苫前町 教育委員会 文化財 社会教育 担当 公式サイト",
+      "count": 5,
+      "results": [
+        {
+          "rank": 1,
+          "title": "苫前町 様式1 【R7.2.1現在】 <table id=\"e1\"> <tr> <td>実",
+          "url": "https://www.pref.hokkaido.lg.jp/fs/1/2/1/6/8/4/5/5/_/115tomamae.pdf#page=1"
+        },
+        {
+          "rank": 2,
+          "title": "重要事項説明における問い合わせ先一覧",
+          "url": "https://www.pref.hokkaido.lg.jp/fs/1/2/4/9/2/3/4/8/_/9.%E7%95%99%E8%90%8C%E6%8C%AF%E8%88%88%E5%B1%80%E7%AE%A1%E5%86%85%E5%B8%82%E7%94%BA%E6%9D%91%28R7.9.1%29.pdf#page=23"
+        },
+        {
+          "rank": 3,
+          "title": "北海道教育委員会の仕事 - 北海道教育委員会のホームページ",
+          "url": "https://www.dokyoi.pref.hokkaido.lg.jp/address/soshikizu/soshikizu.html"
+        },
+        {
+          "rank": 4,
+          "title": "北海道の相談窓口｜こども家庭庁",
+          "url": "https://www.cfa.go.jp/children-inquiries/hokkaido/"
+        },
+        {
+          "rank": 5,
+          "title": "苫前町(その他執行機関)機構図",
+          "url": "https://www.pref.hokkaido.lg.jp/fs/1/2/4/4/3/7/8/0/_/%E3%80%90014834_%E8%8B%AB%E5%89%8D%E7%94%BA%E3%80%91%E6%A9%9F%E6%A7%8B%E5%9B%B3.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "query": "site:town.tomamae.lg.jp 教育委員会 文化財 社会教育 生涯学習",
+      "count": 4,
+      "results": [
+        {
+          "rank": 1,
+          "title": "Public information TOMAMAE",
+          "url": "https://www.town.tomamae.lg.jp/section/kikakushinko/oa5p850000001c78-att/oa5p850000003v5j.pdf#page=2"
+        },
+        {
+          "rank": 2,
+          "title": "Public information TOMAMAE",
+          "url": "https://www.town.tomamae.lg.jp/section/kikakushinko/oa5p850000001c78-att/oa5p850000003v5j.pdf#page=5"
+        },
+        {
+          "rank": 3,
+          "title": "Public information TOMAMAE",
+          "url": "https://www.town.tomamae.lg.jp/section/kikakushinko/oa5p850000001c78-att/oa5p850000003v5j.pdf#page=4"
+        },
+        {
+          "rank": 4,
+          "title": "Public information TOMAMAE",
+          "url": "https://www.town.tomamae.lg.jp/section/kikakushinko/oa5p850000001c78-att/oa5p850000003v5j.pdf#page=1"
+        }
+      ]
+    },
+    {
+      "id": "c",
+      "query": "site:town.tomamae.lg.jp \"埋蔵文化財\" 工事 開発 協議 包蔵地",
+      "count": 0,
+      "results": []
+    },
+    {
+      "id": "d",
+      "source": "https://www.town.tomamae.lg.jp/",
+      "url": "https://www.town.tomamae.lg.jp/",
+      "title": null,
+      "format": null,
+      "redirect": null,
+      "result": "取得不能"
+    },
+    {
+      "id": "e",
+      "query": "\"苫前町\" ホームページ 役場 URL 公式 北海道 リンク集",
+      "count": 5,
+      "results": [
+        {
+          "rank": 1,
+          "title": "リンク集｜北留萌消防組合ホームページ",
+          "url": "https://www.kitarumoi.com/link.html"
+        },
+        {
+          "rank": 2,
+          "title": "RAFAA235016",
+          "url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110020.do?action=kyujinhyoBtn&kjhyoDtiID=&kjhyoKjKbn=1&kjhyoKjNo=0114001330761&kjhyoKsNo=&screenId=GECA110020#page=1"
+        },
+        {
+          "rank": 3,
+          "title": "RAFAA235016",
+          "url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?action=kyujinhyoBtn&iNFTeikyoRiyoDtiID=&kJKbn=1&kJNo=0114001111761&kSNo=&screenId=GECA110010#page=1"
+        },
+        {
+          "rank": 4,
+          "title": "苫前町役場｜iタウンページ",
+          "url": "https://itp.ne.jp/zenkoku/hokkaido/tomamaecho/azaasahi/seikatsu/seifukikan-gyoseikikan/shikuchosonkikan/shikuchousonkikan/016294822000000899"
+        },
+        {
+          "rank": 5,
+          "title": "ハローワークインターネットサービス - 求人情報",
+          "url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?action=dispDetailBtn&kJKbn=1&kJNo=0114001330761&screenId=GECA110010"
+        }
+      ]
+    },
+    {
+      "id": "f",
+      "source": "http://town.tomamae.lg.jp/",
+      "url": "https://town.tomamae.lg.jp/",
+      "title": null,
+      "format": null,
+      "redirect": null,
+      "result": "取得不能"
+    },
+    {
+      "id": "g",
+      "query": "site:town.tomamae.lg.jp 建築 開発 事前協議 重要事項説明 問い合わせ先",
+      "count": 5,
+      "results": [
+        {
+          "rank": 1,
+          "title": "Public information TOMAMAE",
+          "url": "https://www.town.tomamae.lg.jp/section/kikakushinko/oa5p850000001c78-att/oa5p850000003v5j.pdf#page=2"
+        },
+        {
+          "rank": 2,
+          "title": "Public information TOMAMAE",
+          "url": "https://www.town.tomamae.lg.jp/section/kikakushinko/oa5p850000001c78-att/oa5p850000003v5j.pdf#page=5"
+        },
+        {
+          "rank": 3,
+          "title": "Public information TOMAMAE",
+          "url": "https://www.town.tomamae.lg.jp/section/kikakushinko/oa5p850000001c78-att/oa5p850000003v5j.pdf#page=3"
+        },
+        {
+          "rank": 4,
+          "title": "Public information TOMAMAE",
+          "url": "https://www.town.tomamae.lg.jp/section/kikakushinko/oa5p850000001c78-att/oa5p850000003v5j.pdf#page=4"
+        },
+        {
+          "rank": 5,
+          "title": "Public information TOMAMAE",
+          "url": "https://www.town.tomamae.lg.jp/section/kikakushinko/oa5p850000001c78-att/oa5p850000003v5j.pdf#page=6"
+        }
+      ]
+    },
+    {
+      "id": "h",
+      "source": "https://www.pref.hokkaido.lg.jp/fs/1/2/4/9/2/3/4/8/_/9.%E7%95%99%E8%90%8C%E6%8C%AF%E8%88%88%E5%B1%80%E7%AE%A1%E5%86%85%E5%B8%82%E7%94%BA%E6%9D%91%28R7.9.1%29.pdf#page=23",
+      "url": "https://www.pref.hokkaido.lg.jp/fs/1/2/4/9/2/3/4/8/_/9.%E7%95%99%E8%90%8C%E6%8C%AF%E8%88%88%E5%B1%80%E7%AE%A1%E5%86%85%E5%B8%82%E7%94%BA%E6%9D%91%28R7.9.1%29.pdf#page=23",
+      "title": "重要事項説明における問い合わせ先一覧",
+      "format": "application/pdf",
+      "redirect": null,
+      "result": "表示"
+    },
+    {
+      "id": "i",
+      "source": "https://www.town.tomamae.lg.jp/section/kikakushinko/oa5p850000001c78-att/oa5p850000003v5j.pdf#page=2",
+      "url": "https://www.town.tomamae.lg.jp/section/kikakushinko/oa5p850000001c78-att/oa5p850000003v5j.pdf#page=2",
+      "title": "Public information TOMAMAE",
+      "format": "application/pdf",
+      "redirect": null,
+      "result": "表示"
+    },
+    {
+      "id": "j",
+      "source": "https://www.pref.hokkaido.lg.jp/fs/1/2/4/4/3/7/8/0/_/%E3%80%90014834_%E8%8B%AB%E5%89%8D%E7%94%BA%E3%80%91%E6%A9%9F%E6%A7%8B%E5%9B%B3.pdf#page=2",
+      "url": "https://www.pref.hokkaido.lg.jp/fs/1/2/4/4/3/7/8/0/_/%E3%80%90014834_%E8%8B%AB%E5%89%8D%E7%94%BA%E3%80%91%E6%A9%9F%E6%A7%8B%E5%9B%B3.pdf#page=2",
+      "title": "苫前町(その他執行機関)機構図",
+      "format": "application/pdf",
+      "redirect": null,
+      "result": "表示"
+    }
+  ],
+  "batch_id": "M4-20261230-01",
+  "checked_on": "2026-12-30",
+  "previous": {
+    "group": "M4",
+    "batch_id": "",
+    "assignee": "user",
+    "updated_on": "",
+    "status": "pending",
+    "outcome": "",
+    "evidence": "",
+    "next_step": ""
+  }
+}

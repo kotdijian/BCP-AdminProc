@@ -1,0 +1,185 @@
+{
+  "uid": "01303",
+  "municipality": "当別町",
+  "group": "M4",
+  "title": "教育委員会申請書ダウンロード",
+  "url": "https://www.town.tobetsu.hokkaido.jp/site/kyoiku-top/538.html",
+  "note": "社会教育課から指定文化財一覧PDFと申請書一覧を確認。該否照会様式は未特定。",
+  "next_step": "事業推進課の開発協議資料から社会教育課への照会手順を探す。",
+  "steps": [
+    {
+      "id": "a",
+      "query": "北海道 当別町 教育委員会 文化財 社会教育 担当 公式サイト",
+      "count": 5,
+      "results": [
+        {
+          "rank": 1,
+          "title": "教育委員会 - 当別町公式ホームページ - 札幌至近の自然あふれるまち",
+          "url": "https://www.town.tobetsu.hokkaido.jp/soshiki/8.html"
+        },
+        {
+          "rank": 2,
+          "title": "社会教育課 - 当別町公式ホームページ - 札幌至近の自然あふれるまち",
+          "url": "https://www.town.tobetsu.hokkaido.jp/soshiki/syakai/"
+        },
+        {
+          "rank": 3,
+          "title": "社会教育課 - 当別町公式ホームページ - 札幌至近の自然あふれるまち",
+          "url": "https://www.town.tobetsu.hokkaido.jp/soshiki/syakai/index-2.html"
+        },
+        {
+          "rank": 4,
+          "title": "教育委員会事務局組織 - 当別町公式ホームページ - 札幌至近の自然あふれるまち",
+          "url": "https://www.town.tobetsu.hokkaido.jp/site/kyoiku-top/8949.html"
+        },
+        {
+          "rank": 5,
+          "title": "当別町社会教育委員会 - 当別町公式ホームページ - 札幌至近の自然あふれるまち",
+          "url": "https://www.town.tobetsu.hokkaido.jp/site/kyoiku-top/22921.html"
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "query": "site:town.tobetsu.hokkaido.jp 教育委員会 文化財 社会教育 生涯学習",
+      "count": 5,
+      "results": [
+        {
+          "rank": 1,
+          "title": "生涯スポーツ推進事業 ･･････････29",
+          "url": "https://www.town.tobetsu.hokkaido.jp/uploaded/attachment/27842.pdf#page=48"
+        },
+        {
+          "rank": 2,
+          "title": "<358C8E8D868DC58F497765622E696E6464>",
+          "url": "https://www.town.tobetsu.hokkaido.jp/uploaded/attachment/18695.pdf#page=8"
+        },
+        {
+          "rank": 3,
+          "title": "<358C8E8D868DC58F4981698D4C8D9082C882B5816A2E696E6464>",
+          "url": "https://www.town.tobetsu.hokkaido.jp/uploaded/attachment/14816.pdf#page=16"
+        },
+        {
+          "rank": 4,
+          "title": "年号・できごと <table id=\"e1\"> | 年号 | できごと | |---|---| |",
+          "url": "https://www.town.tobetsu.hokkaido.jp/uploaded/attachment/30730.pdf#page=16"
+        },
+        {
+          "rank": 5,
+          "title": "令和６年度 当別町社会教育推進計画 教育行政執行方針 社会教育基本方針",
+          "url": "https://www.town.tobetsu.hokkaido.jp/uploaded/attachment/24476.pdf#page=8"
+        }
+      ]
+    },
+    {
+      "id": "c",
+      "query": "site:town.tobetsu.hokkaido.jp \"埋蔵文化財\" 工事 開発 協議 包蔵地",
+      "count": 2,
+      "results": [
+        {
+          "rank": 1,
+          "title": "<328C8E8D868DC58F497765622E696E6464>",
+          "url": "https://www.town.tobetsu.hokkaido.jp/uploaded/attachment/19969.pdf#page=1"
+        },
+        {
+          "rank": 2,
+          "title": "<328C8E8D868DC58F497765622E696E6464>",
+          "url": "https://www.town.tobetsu.hokkaido.jp/uploaded/attachment/19963.pdf#page=9"
+        }
+      ]
+    },
+    {
+      "id": "d",
+      "source": "https://www.town.tobetsu.hokkaido.jp/soshiki/syakai/",
+      "url": "https://www.town.tobetsu.hokkaido.jp/soshiki/syakai/",
+      "title": "社会教育課 - 当別町公式ホームページ - 札幌至近の自然あふれるまち",
+      "format": "text/html",
+      "redirect": null,
+      "result": "表示"
+    },
+    {
+      "id": "e",
+      "source": "https://www.town.tobetsu.hokkaido.jp/soshiki/syakai/",
+      "link_id": 79,
+      "url": "https://www.town.tobetsu.hokkaido.jp/site/kyoiku-top/20237.html",
+      "title": "社会教育関係各種計画 - 当別町公式ホームページ - 札幌至近の自然あふれるまち",
+      "format": "text/html",
+      "redirect": null,
+      "result": "表示"
+    },
+    {
+      "id": "f",
+      "source": "https://www.town.tobetsu.hokkaido.jp/soshiki/syakai/",
+      "link_id": 98,
+      "url": "https://www.town.tobetsu.hokkaido.jp/site/kyoiku-top/5661.html",
+      "title": "当別町指定文化財 - 当別町公式ホームページ - 札幌至近の自然あふれるまち",
+      "format": "text/html",
+      "redirect": null,
+      "result": "表示"
+    },
+    {
+      "id": "g",
+      "query": "site:town.tobetsu.hokkaido.jp 建築 開発 事前協議 重要事項説明 問い合わせ先",
+      "count": 5,
+      "results": [
+        {
+          "rank": 1,
+          "title": "企画部 - 当別町公式ホームページ - 札幌至近の自然あふれるまち",
+          "url": "https://www.town.tobetsu.hokkaido.jp/soshiki/3.html"
+        },
+        {
+          "rank": 2,
+          "title": "事業推進課 - 当別町公式ホームページ - 札幌至近の自然あふれるまち",
+          "url": "https://www.town.tobetsu.hokkaido.jp/soshiki/machisaisei/"
+        },
+        {
+          "rank": 3,
+          "title": "事業推進課 - 当別町公式ホームページ - 札幌至近の自然あふれるまち",
+          "url": "https://www.town.tobetsu.hokkaido.jp/soshiki/machisaisei/index-2.html"
+        },
+        {
+          "rank": 4,
+          "title": "企画課 - 当別町公式ホームページ - 札幌至近の自然あふれるまち",
+          "url": "https://www.town.tobetsu.hokkaido.jp/soshiki/kikaku/index-2.html"
+        },
+        {
+          "rank": 5,
+          "title": "建築住宅係へのお問い合わせ - 当別町公式ホームページ - 札幌至近の自然あふれるまち",
+          "url": "https://www.town.tobetsu.hokkaido.jp/form/detail.php?check=&inq=03&lif_id=34412&sec_sec1=18"
+        }
+      ]
+    },
+    {
+      "id": "h",
+      "source": "https://www.town.tobetsu.hokkaido.jp/site/kyoiku-top/5661.html",
+      "link_id": 126,
+      "url": "https://www.town.tobetsu.hokkaido.jp/site/kyoiku-top/538.html",
+      "title": "教育委員会申請書ダウンロード - 当別町公式ホームページ - 札幌至近の自然あふれるまち",
+      "format": "text/html",
+      "redirect": null,
+      "result": "表示"
+    },
+    {
+      "id": "i",
+      "source": "https://www.town.tobetsu.hokkaido.jp/site/kyoiku-top/5661.html",
+      "link_id": 74,
+      "url": "https://www.town.tobetsu.hokkaido.jp/uploaded/attachment/21196.pdf",
+      "title": null,
+      "format": "application/pdf",
+      "redirect": null,
+      "result": "表示"
+    }
+  ],
+  "batch_id": "M4-20261230-01",
+  "checked_on": "2026-12-30",
+  "previous": {
+    "group": "M4",
+    "batch_id": "",
+    "assignee": "user",
+    "updated_on": "",
+    "status": "pending",
+    "outcome": "",
+    "evidence": "",
+    "next_step": ""
+  }
+}

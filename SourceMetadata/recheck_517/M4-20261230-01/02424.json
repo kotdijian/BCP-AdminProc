@@ -1,0 +1,219 @@
+{
+  "uid": "02424",
+  "municipality": "東通村",
+  "group": "M3",
+  "title": "東通村役場",
+  "url": "https://www.vill.higashidoori.lg.jp/",
+  "note": "村トップ未取得。県一覧の窓口は教育総務課。大規模行為届出手引きの文化財関係記述では該否照会手順を特定できず。",
+  "next_step": "教育総務課と大規模行為届出の添付書類で、包蔵地の照会方法を確認。",
+  "steps": [
+    {
+      "id": "a",
+      "query": "青森県 東通村 教育委員会 文化財 社会教育 担当 公式サイト",
+      "count": 4,
+      "results": [
+        {
+          "rank": 1,
+          "title": "青森県内市町村教育委員会文化財保護行政担当主管部署等一覧｜青森県庁ウェブサイト Aomori Prefectural Government",
+          "url": "https://www.pref.aomori.lg.jp/soshiki/kyoiku/e-bunka/sityoson_shukanka_itiran.html"
+        },
+        {
+          "rank": 2,
+          "title": "市町村別担当部署等一覧",
+          "url": "https://www.pref.aomori.lg.jp/soshiki/kyoiku/e-bunka/files/8bunkazaihogogyousei.pdf#page=62"
+        },
+        {
+          "rank": 3,
+          "title": "所属長等名簿（教育委員会） - 青森県庁ホームページ",
+          "url": "https://www.pref.aomori.lg.jp/kensei/shokuin/syozokutyou_kyouiku.html"
+        },
+        {
+          "rank": 4,
+          "title": "Ⅰ 青 森県教育施策の方針 青森県教育委員会は、郷土に誇りを持ち、多様性を尊重し、創",
+          "url": "https://www.pref.aomori.lg.jp/soshiki/kyoiku/e-bunka/files/R5bunkazaihogogyousei.pdf#page=61"
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "query": "site:vill.higashidoori.lg.jp 教育委員会 文化財 社会教育 生涯学習",
+      "count": 4,
+      "results": [
+        {
+          "rank": 1,
+          "title": "大規模行為届出の手引き",
+          "url": "https://www.vill.higashidoori.lg.jp/files/100868431.pdf#page=40"
+        },
+        {
+          "rank": 2,
+          "title": "資料２ 東通村教育大綱の策定について １．教育大綱とは 教育大綱とは、地方教",
+          "url": "https://www.vill.higashidoori.lg.jp/files/100860861.pdf#page=2"
+        },
+        {
+          "rank": 3,
+          "title": "大規模行為届出の手引き",
+          "url": "https://www.vill.higashidoori.lg.jp/files/100868431.pdf#page=47"
+        },
+        {
+          "rank": 4,
+          "title": "資料２ 東通村教育大綱の策定について １．教育大綱とは 教育大綱とは、地方教",
+          "url": "https://www.vill.higashidoori.lg.jp/files/100860861.pdf#page=1"
+        }
+      ]
+    },
+    {
+      "id": "c",
+      "query": "site:vill.higashidoori.lg.jp \"埋蔵文化財\" 工事 開発 協議 包蔵地",
+      "count": 0,
+      "results": []
+    },
+    {
+      "id": "d",
+      "source": "https://www.vill.higashidoori.lg.jp/",
+      "url": "https://www.vill.higashidoori.lg.jp/",
+      "title": null,
+      "format": null,
+      "redirect": null,
+      "result": "取得不能"
+    },
+    {
+      "id": "e",
+      "query": "\"東通村\" ホームページ 役場 URL 公式 青森県 リンク集",
+      "count": 5,
+      "results": [
+        {
+          "rank": 1,
+          "title": "2607-0169-ハンドブック-本文-5.indd",
+          "url": "https://www.pref.aomori.lg.jp/soshiki/zaimu/shichoson/files/R8handbook3.pdf#page=45"
+        },
+        {
+          "rank": 2,
+          "title": "東通村（ひがし どおり むら）",
+          "url": "https://www.pref.aomori.lg.jp/soshiki/zaimu/shichoson/files/R7_handbook_87-166_itayanagi-shingo.pdf#page=45"
+        },
+        {
+          "rank": 3,
+          "title": "東通村 市町村番号コード 024244 【キャッチフレーズ】未来へ挑戦する東通村 【ホーム",
+          "url": "https://www.pref.aomori.lg.jp/soshiki/zaimu/shichoson/files/R6_handbook_87-166_itayanagi-shingo.pdf#page=45"
+        },
+        {
+          "rank": 4,
+          "title": "青森県東通村｜地方公共団体からの情報｜地方創生×キャンパス",
+          "url": "https://www.chisou.go.jp/sousei/about/satellite-campus/collaboration/municipality/412.html"
+        },
+        {
+          "rank": 5,
+          "title": "東通村 (archived website) | NDL Web Archiving Project (WARP)",
+          "url": "https://warp.ndl.go.jp/waid/10542"
+        }
+      ]
+    },
+    {
+      "id": "f",
+      "source": "http://www.vill.higashidoori.lg.jp/",
+      "url": "https://www.vill.higashidoori.lg.jp/",
+      "title": null,
+      "format": null,
+      "redirect": null,
+      "result": "取得不能"
+    },
+    {
+      "id": "g",
+      "query": "site:vill.higashidoori.lg.jp 建築 開発 事前協議 重要事項説明 問い合わせ先",
+      "count": 5,
+      "results": [
+        {
+          "rank": 1,
+          "title": "大規模行為届出の手引き",
+          "url": "https://www.vill.higashidoori.lg.jp/files/100868431.pdf#page=16"
+        },
+        {
+          "rank": 2,
+          "title": "大規模行為届出の手引き",
+          "url": "https://www.vill.higashidoori.lg.jp/files/100868431.pdf#page=11"
+        },
+        {
+          "rank": 3,
+          "title": "大規模行為届出の手引き",
+          "url": "https://www.vill.higashidoori.lg.jp/files/100868431.pdf#page=6"
+        },
+        {
+          "rank": 4,
+          "title": "大規模行為届出の手引き",
+          "url": "https://www.vill.higashidoori.lg.jp/files/100868431.pdf#page=8"
+        },
+        {
+          "rank": 5,
+          "title": "大規模行為届出の手引き",
+          "url": "https://www.vill.higashidoori.lg.jp/files/100868431.pdf#page=14"
+        }
+      ]
+    },
+    {
+      "id": "h",
+      "source": "https://www.vill.higashidoori.lg.jp/files/100868431.pdf#page=40",
+      "url": "https://www.vill.higashidoori.lg.jp/files/100868431.pdf#page=40",
+      "title": "大規模行為届出の手引き",
+      "format": "application/pdf",
+      "redirect": null,
+      "result": "表示"
+    },
+    {
+      "id": "i",
+      "source": "https://www.pref.aomori.lg.jp/soshiki/kyoiku/e-bunka/sityoson_shukanka_itiran.html",
+      "url": "https://www.pref.aomori.lg.jp/soshiki/kyoiku/e-bunka/sityoson_shukanka_itiran.html",
+      "title": "青森県内市町村教育委員会文化財保護行政担当主管部署等一覧｜青森県庁ウェブサイト Aomori Prefectural Government",
+      "format": "text/html",
+      "redirect": null,
+      "result": "表示"
+    },
+    {
+      "id": "j",
+      "query": "site:vill.higashidoori.lg.jp 東通村 教育総務課 文化財 遺跡",
+      "count": 4,
+      "results": [
+        {
+          "rank": 1,
+          "title": "４ 円卓会議 ２ 特集 住民参加型イベント実行委員会 20 稔りふれあいロードの交差点についてお知ら",
+          "url": "https://www.vill.higashidoori.lg.jp/files/100866492.pdf#page=12"
+        },
+        {
+          "rank": 2,
+          "title": "４ 円卓会議 ２ 特集 住民参加型イベント実行委員会 20 稔りふれあいロードの交差点についてお知ら",
+          "url": "https://www.vill.higashidoori.lg.jp/files/100866492.pdf#page=10"
+        },
+        {
+          "rank": 3,
+          "title": "大規模行為届出の手引き",
+          "url": "https://www.vill.higashidoori.lg.jp/files/100868431.pdf#page=49"
+        },
+        {
+          "rank": 4,
+          "title": "資料２ 東通村教育大綱の策定について １．教育大綱とは 教育大綱とは、地方教",
+          "url": "https://www.vill.higashidoori.lg.jp/files/100860861.pdf#page=1"
+        }
+      ]
+    },
+    {
+      "id": "k",
+      "source": "https://www.vill.higashidoori.lg.jp/files/100866492.pdf#page=12",
+      "url": "https://www.vill.higashidoori.lg.jp/files/100866492.pdf#page=12",
+      "title": "４ 円卓会議 ２ 特集 住民参加型イベント実行委員会 20 稔りふれあいロードの交差点についてお知ら",
+      "format": "application/pdf",
+      "redirect": null,
+      "result": "表示"
+    }
+  ],
+  "batch_id": "M4-20261230-01",
+  "checked_on": "2026-12-30",
+  "previous": {
+    "group": "M4",
+    "batch_id": "",
+    "assignee": "user",
+    "updated_on": "",
+    "status": "pending",
+    "outcome": "",
+    "evidence": "",
+    "next_step": ""
+  }
+}

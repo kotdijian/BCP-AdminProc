@@ -1,0 +1,241 @@
+{
+  "uid": "01661",
+  "municipality": "釧路町",
+  "group": "M3",
+  "title": "釧路町役場",
+  "url": "https://www.town.kushiro.lg.jp/",
+  "note": "町トップとオープンデータ本文未取得。振興局の旧組織図では社会教育課。釧路市の資料は除外。",
+  "next_step": "釧路町の現行社会教育担当と公開地図を開き、包蔵地の事前確認方法を確認。",
+  "steps": [
+    {
+      "id": "a",
+      "query": "北海道 釧路町 教育委員会 文化財 社会教育 担当 公式サイト",
+      "count": 5,
+      "results": [
+        {
+          "rank": 1,
+          "title": "学校一覧 - 教育庁釧路教育局",
+          "url": "https://www.dokyoi.pref.hokkaido.lg.jp/hk/krk/page03/gakkouitiran.html"
+        },
+        {
+          "rank": 2,
+          "title": "【4】組織及び事務分掌",
+          "url": "https://www.city.kushiro.lg.jp/_res/projects/default_project/_page_/001/005/635/000193476.pdf#page=13"
+        },
+        {
+          "rank": 3,
+          "title": "委員会各部・局 - 北海道教育委員会のホームページ",
+          "url": "https://www.dokyoi.pref.hokkaido.lg.jp/soshiki/index.html"
+        },
+        {
+          "rank": 4,
+          "title": "受付終了のお知らせ",
+          "url": "https://www.harp.lg.jp/SksJuminWeb/EntryForm?id=wuhqorEO"
+        },
+        {
+          "rank": 5,
+          "title": "都道府県教育委員会の部（1）",
+          "url": "https://www.mext.go.jp/content/20261105-mxt_syoto01-000034638_04.pdf#page=13"
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "query": "site:town.kushiro.lg.jp 教育委員会 文化財 社会教育 生涯学習",
+      "count": 3,
+      "results": [
+        {
+          "rank": 1,
+          "title": "オープンデータ | 北海道釧路町",
+          "url": "https://www.town.kushiro.lg.jp/opendata/"
+        },
+        {
+          "rank": 2,
+          "title": "避難場所 | 災害・緊急情報 | 北海道釧路町",
+          "url": "https://www.town.kushiro.lg.jp/disaster/hinanbasho/place.html"
+        },
+        {
+          "rank": 3,
+          "title": "歴代三役 | 北海道釧路町",
+          "url": "https://www.town.kushiro.lg.jp/introduction/successive_mayor.html"
+        }
+      ]
+    },
+    {
+      "id": "c",
+      "query": "site:town.kushiro.lg.jp \"埋蔵文化財\" 工事 開発 協議 包蔵地",
+      "count": 0,
+      "results": []
+    },
+    {
+      "id": "d",
+      "source": "https://www.town.kushiro.lg.jp/",
+      "url": "https://www.town.kushiro.lg.jp/",
+      "title": null,
+      "format": null,
+      "redirect": null,
+      "result": "取得不能"
+    },
+    {
+      "id": "e",
+      "query": "\"釧路町\" ホームページ 役場 URL 公式 北海道 リンク集",
+      "count": 5,
+      "results": [
+        {
+          "rank": 1,
+          "title": "くしろ魅力なび > 自治体リンク > 釧路町 - 釧路総合振興局地域創生部地域政策課",
+          "url": "https://www.kushiro.pref.hokkaido.lg.jp/ts/tss/navi/links/kushiro-chou.html"
+        },
+        {
+          "rank": 2,
+          "title": "RAFAA235016",
+          "url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110020.do?action=kyujinhyoBtn&kjhyoDtiID=&kjhyoKjKbn=1&kjhyoKjNo=0109008093261&kjhyoKsNo=&screenId=GECA110020#page=1"
+        },
+        {
+          "rank": 3,
+          "title": "リンク集 – 株式会社北海道二十一世紀総合研究所",
+          "url": "https://htri.co.jp/link"
+        },
+        {
+          "rank": 4,
+          "title": "<table id=\"e1\">",
+          "url": "https://www.chisou.go.jp/tiiki/rinjikoufukin/pdf/20230823_betten2.pdf#page=7"
+        },
+        {
+          "rank": 5,
+          "title": "釧 路 市 と い つ も 間 違 わ れ る 釧路 町 の 採用案内ですKUSHIRO TOWN",
+          "url": "https://prod-public-connect-assets.s3.ap-northeast-1.amazonaws.com/fc4cce62-5500-4b4c-886a-3aed1c5e4131.pdf#page=10"
+        }
+      ]
+    },
+    {
+      "id": "f",
+      "source": "http://www.town.kushiro.lg.jp/",
+      "url": "https://www.town.kushiro.lg.jp/",
+      "title": null,
+      "format": null,
+      "redirect": null,
+      "result": "取得不能"
+    },
+    {
+      "id": "g",
+      "query": "site:town.kushiro.lg.jp 建築 開発 事前協議 重要事項説明 問い合わせ先",
+      "count": 3,
+      "results": [
+        {
+          "rank": 1,
+          "title": "避難場所 | 災害・緊急情報 | 北海道釧路町",
+          "url": "https://www.town.kushiro.lg.jp/disaster/hinanbasho/place.html"
+        },
+        {
+          "rank": 2,
+          "title": "オープンデータ | 北海道釧路町",
+          "url": "https://www.town.kushiro.lg.jp/opendata/"
+        },
+        {
+          "rank": 3,
+          "title": "歴代三役 | 北海道釧路町",
+          "url": "https://www.town.kushiro.lg.jp/introduction/successive_mayor.html"
+        }
+      ]
+    },
+    {
+      "id": "h",
+      "source": "https://www.town.kushiro.lg.jp/opendata/",
+      "url": "https://www.town.kushiro.lg.jp/opendata/",
+      "title": null,
+      "format": null,
+      "redirect": null,
+      "result": "取得不能"
+    },
+    {
+      "id": "i",
+      "query": "\"釧路町\" \"埋蔵文化財\" 教育委員会 事前協議 釧路郡 -釧路市",
+      "count": 4,
+      "results": [
+        {
+          "rank": 1,
+          "title": "北埋調報230 釧路町 と う よ う 東陽1遺跡 －一般国道44号釧路町釧路外環状道亘路工事に伴う",
+          "url": "https://sitereports.nabunken.go.jp/files/attach/40/40722/24090_1_%E6%9D%B1%E9%99%BD1%E9%81%BA%E8%B7%A1.pdf#page=14"
+        },
+        {
+          "rank": 2,
+          "title": "Microsoft Word - 教育行政点検評価報告書 表紙－p5 -（R1)【最終】",
+          "url": "https://www.town.shari.hokkaido.jp/material/files/group/21/R1kyouikugyouseihoukoku.pdf#page=40"
+        },
+        {
+          "rank": 3,
+          "title": "（6）研修 ［名称］平成20年度埋蔵文化財担当職員研修会「土器分類の実際 9」 ［目的］発掘調査に",
+          "url": "https://www.domaibun.or.jp/files/libs/79/201502051829392050.pdf#page=27"
+        },
+        {
+          "rank": 4,
+          "title": "北埋調報230 釧路町 と う よ う 東陽1遺跡 －一般国道44号釧路町釧路外環状道亘路工事に伴う",
+          "url": "https://sitereports.nabunken.go.jp/files/attach/40/40722/24090_1_%E6%9D%B1%E9%99%BD1%E9%81%BA%E8%B7%A1.pdf#page=7"
+        }
+      ]
+    },
+    {
+      "id": "j",
+      "source": "https://www.town.shari.hokkaido.jp/material/files/group/21/R1kyouikugyouseihoukoku.pdf#page=40",
+      "url": "https://www.town.shari.hokkaido.jp/material/files/group/21/R1kyouikugyouseihoukoku.pdf#page=40",
+      "title": "Microsoft Word - 教育行政点検評価報告書 表紙－p5 -（R1)【最終】",
+      "format": "application/pdf",
+      "redirect": null,
+      "result": "表示"
+    },
+    {
+      "id": "k",
+      "query": "site:pref.hokkaido.lg.jp \"釧路町\" 釧路町教育委員会 機構図 社会教育 釧路郡",
+      "count": 5,
+      "results": [
+        {
+          "rank": 1,
+          "title": "学校一覧 - 教育庁釧路教育局",
+          "url": "https://www.dokyoi.pref.hokkaido.lg.jp/hk/krk/page03/gakkouitiran.html"
+        },
+        {
+          "rank": 2,
+          "title": "様式１ 釧路町 〔R5.2.1現在〕 釧路 実施可能な 合 宿 | | 路町 〔R5.2.1現在〕",
+          "url": "https://www.pref.hokkaido.lg.jp/fs/8/5/2/0/8/2/4/_/kusirotyo.pdf#page=1"
+        },
+        {
+          "rank": 3,
+          "title": "釧路町（016616）",
+          "url": "https://www.kushiro.pref.hokkaido.lg.jp/fs/1/2/0/0/6/5/8/7/_/R2gyouzaiseigaiyou2-1.pdf#page=38"
+        },
+        {
+          "rank": 4,
+          "title": "3 基本理念・推進目標",
+          "url": "https://www.dokyoi.pref.hokkaido.lg.jp/fs/1/2/0/8/5/2/8/4/_/kushirotown3-01.pdf#page=4"
+        },
+        {
+          "rank": 5,
+          "title": "令和６年度教科書展示会 開催計画一覧",
+          "url": "https://www.dokyoi.pref.hokkaido.lg.jp/fs/1/0/3/0/9/6/1/2/_/R6%E6%95%99%E7%A7%91%E6%9B%B8%E5%B1%95%E7%A4%BA%E4%BC%9A%E9%96%8B%E5%82%AC%E8%A8%88%E7%94%BB%E4%B8%80%E8%A6%A70617.pdf#page=12"
+        }
+      ]
+    },
+    {
+      "id": "l",
+      "source": "https://www.kushiro.pref.hokkaido.lg.jp/fs/1/2/0/0/6/5/8/7/_/R2gyouzaiseigaiyou2-1.pdf#page=38",
+      "url": "https://www.kushiro.pref.hokkaido.lg.jp/fs/1/2/0/0/6/5/8/7/_/R2gyouzaiseigaiyou2-1.pdf#page=38",
+      "title": "釧路町（016616）",
+      "format": "application/pdf",
+      "redirect": null,
+      "result": "表示"
+    }
+  ],
+  "batch_id": "M4-20261230-01",
+  "checked_on": "2026-12-30",
+  "previous": {
+    "group": "M4",
+    "batch_id": "",
+    "assignee": "user",
+    "updated_on": "",
+    "status": "pending",
+    "outcome": "",
+    "evidence": "",
+    "next_step": ""
+  }
+}

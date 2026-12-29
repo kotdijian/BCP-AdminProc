@@ -1,0 +1,173 @@
+{
+  "uid": "01608",
+  "municipality": "様似町",
+  "group": "M3",
+  "title": "様似町役場",
+  "url": "https://www.samani.jp/",
+  "note": "町トップ取得不能。様似郷土館「さまにの文化財」は紹介資料。職員募集資料も手続案内ではない。",
+  "next_step": "教育委員会・郷土館から開発前の照会方法と様式へのリンクを確認。",
+  "steps": [
+    {
+      "id": "a",
+      "query": "北海道 様似町 教育委員会 文化財 社会教育 担当 公式サイト",
+      "count": 5,
+      "results": [
+        {
+          "rank": 1,
+          "title": "国の指定・選定文化財一覧 - 教育庁生涯学習推進局文化財・博物館課",
+          "url": "https://www.dokyoi.pref.hokkaido.lg.jp/hk/bnh/bun-hogo-bunkagaiyo.html"
+        },
+        {
+          "rank": 2,
+          "title": "# さまにの文化財 ## 様似郷土館",
+          "url": "https://www.apoi-geopark.jp/file/pdf/samaninobunkazai.pdf#page=1"
+        },
+        {
+          "rank": 3,
+          "title": "ハローワークインターネットサービス - 求人情報",
+          "url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110020.do?action=dispDetailBtn&fullPart=1&iNFTeikyoRiyoDtiID=&jgshNo=ldxT%2Bi3iej1iQREnfFFD%2Fg%3D%3D&kjKbn=1&kjNo=0116001094961&ksNo=&newArrived=&screenId=GECA110020&tatZngy="
+        },
+        {
+          "rank": 4,
+          "title": "様似郷土館 – 北海道デジタルミュージアム",
+          "url": "https://hokkaido-digital-museum.jp/facility/samani-folk-museum/"
+        },
+        {
+          "rank": 5,
+          "title": "市町村における発掘調査の概要",
+          "url": "https://sitereports.nabunken.go.jp/files/attach/58/58368/138898_1_%E5%B8%82%E7%94%BA%E6%9D%91%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E7%99%BA%E6%8E%98%E8%AA%BF%E6%9F%BB%E3%81%AE%E6%A6%82%E8%A6%81%E5%B9%B3%E6%88%9026%E5%B9%B4%E5%BA%A62014%E5%B9%B4%E5%BA%A6.pdf#page=46"
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "query": "site:samani.jp 教育委員会 文化財 社会教育 生涯学習",
+      "count": 3,
+      "results": [
+        {
+          "rank": 1,
+          "title": "【一般向け：小説・エッセイ】",
+          "url": "https://www.samani.jp/kyouiku/library/%E2%97%8F%E5%9B%B3%E6%9B%B8%E9%A4%A8%E6%96%B0%E5%88%8A%E6%A1%88%E5%86%85%E4%B8%80%E8%A6%A7%E2%97%8F%282025.7.16%EF%BD%9E7.31%29.pdf#page=1"
+        },
+        {
+          "rank": 2,
+          "title": "令和6 年度様似町職員（社会人経験者）募集・採用試験案内",
+          "url": "https://www.samani.jp/info/pdf/2023/01_guide.pdf#page=1"
+        },
+        {
+          "rank": 3,
+          "title": "₉ ₉ ⃻ ࠮ ĲĲ Ⅾ ⅓ ℵ Ⅻ ⅅ ⅍ „ ඾ ാ ‪ ” ల ⅇ ⅵ ⅁ ⅕ ℺ ⅔ ℻",
+          "url": "https://www.samani.jp/koho/201906p18p21.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "id": "c",
+      "query": "site:samani.jp \"埋蔵文化財\" 工事 開発 協議 包蔵地",
+      "count": 0,
+      "results": []
+    },
+    {
+      "id": "d",
+      "source": "https://www.samani.jp/",
+      "url": "https://www.samani.jp/",
+      "title": null,
+      "format": null,
+      "redirect": null,
+      "result": "取得不能"
+    },
+    {
+      "id": "e",
+      "query": "\"様似町\" ホームページ 役場 URL 公式 北海道 リンク集",
+      "count": 5,
+      "results": [
+        {
+          "rank": 1,
+          "title": "令和５年度 日高振興局管内行財政概要",
+          "url": "https://www.hidaka.pref.hokkaido.lg.jp/fs/1/0/5/7/6/7/6/9/_/%E4%BB%A4%E5%92%8C5%E5%B9%B4%E5%BA%A6%E8%A1%8C%E8%B2%A1%E6%94%BF%E6%A6%82%E8%A6%81.pdf#page=17"
+        },
+        {
+          "rank": 2,
+          "title": "# 様似町（さまにちょう）",
+          "url": "https://www.hidaka.pref.hokkaido.lg.jp/fs/1/2/5/0/1/5/4/8/_/R4%E6%97%A5%E9%AB%98%E6%8C%AF%E8%88%88%E5%B1%80%E7%AE%A1%E5%86%85%E8%A1%8C%E8%B2%A1%E6%94%BF%E6%A6%82%E8%A6%81.pdf#page=18"
+        },
+        {
+          "rank": 3,
+          "title": "令和４年度 日高振興局管内行財政概要 Ⅰ 概況 １ 管内図・・・・・・・・・・・・・・・・・・・・・",
+          "url": "https://www.hidaka.pref.hokkaido.lg.jp/fs/1/0/4/3/3/9/6/6/_/R4%E6%97%A5%E9%AB%98%E6%8C%AF%E8%88%88%E5%B1%80%E7%AE%A1%E5%86%85%E8%A1%8C%E8%B2%A1%E6%94%BF%E6%A6%82%E8%A6%81.pdf#page=18"
+        },
+        {
+          "rank": 4,
+          "title": "北海道様似町｜地方公共団体からの情報｜地方創生×キャンパス",
+          "url": "https://www.chisou.go.jp/sousei/about/satellite-campus/collaboration/municipality/714.html"
+        },
+        {
+          "rank": 5,
+          "title": "RAFAA235016",
+          "url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?action=kyujinhyoBtn&iNFTeikyoRiyoDtiID=&kJKbn=1&kJNo=0116001080661&kSNo=&screenId=GECA110010#page=1"
+        }
+      ]
+    },
+    {
+      "id": "f",
+      "source": "http://www.samani.jp/",
+      "url": "https://www.samani.jp/",
+      "title": null,
+      "format": null,
+      "redirect": null,
+      "result": "取得不能"
+    },
+    {
+      "id": "g",
+      "query": "site:samani.jp 建築 開発 事前協議 重要事項説明 問い合わせ先",
+      "count": 3,
+      "results": [
+        {
+          "rank": 1,
+          "title": "令和6 年度様似町職員（社会人経験者）募集・採用試験案内",
+          "url": "https://www.samani.jp/info/pdf/2023/01_guide.pdf#page=4"
+        },
+        {
+          "rank": 2,
+          "title": "₉ ₉ ⃻ ࠮ ĲĲ Ⅾ ⅓ ℵ Ⅻ ⅅ ⅍ „ ඾ ാ ‪ ” ల ⅇ ⅵ ⅁ ⅕ ℺ ⅔ ℻",
+          "url": "https://www.samani.jp/koho/201906p18p21.pdf#page=1"
+        },
+        {
+          "rank": 3,
+          "title": "₉ ₉ ⃻ ࠮ ĲĲ Ⅾ ⅓ ℵ Ⅻ ⅅ ⅍ „ ඾ ാ ‪ ” ల ⅇ ⅵ ⅁ ⅕ ℺ ⅔ ℻",
+          "url": "https://www.samani.jp/koho/201906p18p21.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "id": "h",
+      "source": "https://www.apoi-geopark.jp/file/pdf/samaninobunkazai.pdf#page=1",
+      "url": "https://www.apoi-geopark.jp/file/pdf/samaninobunkazai.pdf#page=1",
+      "title": "# さまにの文化財 ## 様似郷土館",
+      "format": "application/pdf",
+      "redirect": null,
+      "result": "表示"
+    },
+    {
+      "id": "i",
+      "source": "https://www.samani.jp/info/pdf/2023/01_guide.pdf#page=1",
+      "url": "https://www.samani.jp/info/pdf/2023/01_guide.pdf#page=1",
+      "title": "令和6 年度様似町職員（社会人経験者）募集・採用試験案内",
+      "format": "application/pdf",
+      "redirect": null,
+      "result": "表示"
+    }
+  ],
+  "batch_id": "M4-20261230-01",
+  "checked_on": "2026-12-30",
+  "previous": {
+    "group": "M4",
+    "batch_id": "",
+    "assignee": "user",
+    "updated_on": "",
+    "status": "pending",
+    "outcome": "",
+    "evidence": "",
+    "next_step": ""
+  }
+}

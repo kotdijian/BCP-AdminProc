@@ -1,0 +1,229 @@
+{
+  "uid": "02367",
+  "municipality": "田舎館村",
+  "group": "M3",
+  "title": "田舎館村役場",
+  "url": "https://www.vill.inakadate.lg.jp/",
+  "note": "村トップ未取得。青森県の担当一覧に教育課文化財係。村広報から手続先は特定できず。",
+  "next_step": "教育課文化財係の案内を開き、遺跡紹介以外に工事の事前照会様式があるか確認。",
+  "steps": [
+    {
+      "id": "a",
+      "query": "青森県 田舎館村 教育委員会 文化財 社会教育 担当 公式サイト",
+      "count": 4,
+      "results": [
+        {
+          "rank": 1,
+          "title": null,
+          "url": "https://www.alis.pref.aomori.lg.jp/supporter/detail.asp?no=1532133572216430436"
+        },
+        {
+          "rank": 2,
+          "title": "青森県内市町村教育委員会文化財保護行政担当主管部署等一覧｜青森県庁ウェブサイト Aomori Prefectural Government",
+          "url": "https://www.pref.aomori.lg.jp/soshiki/kyoiku/e-bunka/sityoson_shukanka_itiran.html"
+        },
+        {
+          "rank": 3,
+          "title": "01 青森県教育施策の方針[P1]",
+          "url": "https://www.pref.aomori.lg.jp/soshiki/kyoiku/e-bunka/files/6bunkazaihogogyousei.pdf#page=59"
+        },
+        {
+          "rank": 4,
+          "title": "青森県社会教育委員｜青森県庁ウェブサイト Aomori Prefectural Government",
+          "url": "https://www.pref.aomori.lg.jp/soshiki/kyoiku/e-shogai/2008-0715-1035-255.html"
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "query": "site:vill.inakadate.lg.jp 教育委員会 文化財 社会教育 生涯学習",
+      "count": 5,
+      "results": [
+        {
+          "rank": 1,
+          "title": "広報 田舎館小学校６年 品川莉穂さん 書 第 号 605 7 2006 今月のおもな内容",
+          "url": "https://www.vill.inakadate.lg.jp/docs/2012031600058/files/7gatu.pdf#page=8"
+        },
+        {
+          "rank": 2,
+          "title": "今月の内容 広報 P.2 令和4年度一般会計予算 P.4 村議会3月定例会 P.7 話題いろい",
+          "url": "https://www.vill.inakadate.lg.jp/docs/2022041300015/files/202204.pdf#page=6"
+        },
+        {
+          "rank": 3,
+          "title": "今月の内容 広報 P.2 令和4年度一般会計予算 P.4 村議会3月定例会 P.7 話題いろい",
+          "url": "https://www.vill.inakadate.lg.jp/docs/2022041300015/files/202204.pdf#page=16"
+        },
+        {
+          "rank": 4,
+          "title": "広報 田舎館小学校６年 品川莉穂さん 書 第 号 605 7 2006 今月のおもな内容",
+          "url": "https://www.vill.inakadate.lg.jp/docs/2012031600058/files/7gatu.pdf#page=2"
+        },
+        {
+          "rank": 5,
+          "title": "広報 田舎館小学校６年 品川莉穂さん 書 第 号 605 7 2006 今月のおもな内容",
+          "url": "https://www.vill.inakadate.lg.jp/docs/2012031600058/files/7gatu.pdf#page=6"
+        }
+      ]
+    },
+    {
+      "id": "c",
+      "query": "site:vill.inakadate.lg.jp \"埋蔵文化財\" 工事 開発 協議 包蔵地",
+      "count": 0,
+      "results": []
+    },
+    {
+      "id": "d",
+      "source": "https://www.vill.inakadate.lg.jp/",
+      "url": "https://www.vill.inakadate.lg.jp/",
+      "title": null,
+      "format": null,
+      "redirect": null,
+      "result": "取得不能"
+    },
+    {
+      "id": "e",
+      "query": "\"田舎館村\" ホームページ 役場 URL 公式 青森県 リンク集",
+      "count": 5,
+      "results": [
+        {
+          "rank": 1,
+          "title": "田舎館村役場｜iタウンページ",
+          "url": "https://itp.ne.jp/zenkoku/aomori/inakadatemura/oazainakadate/029904772000000899"
+        },
+        {
+          "rank": 2,
+          "title": "2607-0169-ハンドブック-本文-5.indd",
+          "url": "https://www.pref.aomori.lg.jp/soshiki/zaimu/shichoson/files/R8handbook2.pdf#page=78"
+        },
+        {
+          "rank": 3,
+          "title": "田舎館村 市町村番号コード 023671 【キャッチフレーズ】 つながりが 笑顔を育む わが田",
+          "url": "https://www.pref.aomori.lg.jp/soshiki/zaimu/shichoson/files/R5_handbook_6-86_aomori-inakadate.pdf#page=78"
+        },
+        {
+          "rank": 4,
+          "title": "2205-0255-ä»¤å™„4å¹´åº¦éš™æ£®çœ„å¸‡çﬂºæš‚ã…‘ã…³ã…›ã…Œã……ã‡¯å®„æ‹’ç›‹R4.8.1.pdf",
+          "url": "https://www.pref.aomori.lg.jp/soshiki/zaimu/shichoson/files/R4_handbook_6-86.pdf#page=78"
+        },
+        {
+          "rank": 5,
+          "title": "田舎館村（いなかだてむら）",
+          "url": "https://www.pref.aomori.lg.jp/soshiki/zaimu/shichoson/files/002_R3handbook.pdf#page=78"
+        }
+      ]
+    },
+    {
+      "id": "f",
+      "source": "http://www.vill.inakadate.lg.jp/",
+      "url": "https://www.vill.inakadate.lg.jp/",
+      "title": null,
+      "format": null,
+      "redirect": null,
+      "result": "取得不能"
+    },
+    {
+      "id": "g",
+      "query": "site:vill.inakadate.lg.jp 建築 開発 事前協議 重要事項説明 問い合わせ先",
+      "count": 5,
+      "results": [
+        {
+          "rank": 1,
+          "title": "今月の内容 広報 P.2 令和4年度一般会計予算 P.4 村議会3月定例会 P.7 話題いろい",
+          "url": "https://www.vill.inakadate.lg.jp/docs/2022041300015/files/202204.pdf#page=9"
+        },
+        {
+          "rank": 2,
+          "title": "広報 田舎館小学校６年 品川莉穂さん 書 第 号 605 7 2006 今月のおもな内容",
+          "url": "https://www.vill.inakadate.lg.jp/docs/2012031600058/files/7gatu.pdf#page=11"
+        },
+        {
+          "rank": 3,
+          "title": "広報 田舎館小学校６年 品川莉穂さん 書 第 号 605 7 2006 今月のおもな内容",
+          "url": "https://www.vill.inakadate.lg.jp/docs/2012031600058/files/7gatu.pdf#page=8"
+        },
+        {
+          "rank": 4,
+          "title": "今月の内容 広報 P.2 令和4年度一般会計予算 P.4 村議会3月定例会 P.7 話題いろい",
+          "url": "https://www.vill.inakadate.lg.jp/docs/2022041300015/files/202204.pdf#page=12"
+        },
+        {
+          "rank": 5,
+          "title": "広報 田舎館小学校６年 品川莉穂さん 書 第 号 605 7 2006 今月のおもな内容",
+          "url": "https://www.vill.inakadate.lg.jp/docs/2012031600058/files/7gatu.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "id": "h",
+      "source": "https://www.pref.aomori.lg.jp/soshiki/kyoiku/e-bunka/sityoson_shukanka_itiran.html",
+      "url": "https://www.pref.aomori.lg.jp/soshiki/kyoiku/e-bunka/sityoson_shukanka_itiran.html",
+      "title": "青森県内市町村教育委員会文化財保護行政担当主管部署等一覧｜青森県庁ウェブサイト Aomori Prefectural Government",
+      "format": "text/html",
+      "redirect": null,
+      "result": "表示"
+    },
+    {
+      "id": "i",
+      "source": "https://www.vill.inakadate.lg.jp/docs/2012031600058/files/7gatu.pdf#page=8",
+      "url": "https://www.vill.inakadate.lg.jp/docs/2012031600058/files/7gatu.pdf#page=8",
+      "title": "広報 田舎館小学校６年 品川莉穂さん 書 第 号 605 7 2006 今月のおもな内容",
+      "format": "application/pdf",
+      "redirect": null,
+      "result": "表示"
+    },
+    {
+      "id": "j",
+      "query": "site:vill.inakadate.lg.jp 文化財係 田舎館村 埋蔵文化財センター",
+      "count": 5,
+      "results": [
+        {
+          "rank": 1,
+          "title": "今月の内容 広報 P.2 令和4年度一般会計予算 P.4 村議会3月定例会 P.7 話題いろい",
+          "url": "https://www.vill.inakadate.lg.jp/docs/2022041300015/files/202204.pdf#page=5"
+        },
+        {
+          "rank": 2,
+          "title": "今月の内容 広報 P.2 令和4年度一般会計予算 P.4 村議会3月定例会 P.7 話題いろい",
+          "url": "https://www.vill.inakadate.lg.jp/docs/2022041300015/files/202204.pdf#page=15"
+        },
+        {
+          "rank": 3,
+          "title": "広報 田舎館小学校６年 品川莉穂さん 書 第 号 605 7 2006 今月のおもな内容",
+          "url": "https://www.vill.inakadate.lg.jp/docs/2012031600058/files/7gatu.pdf#page=14"
+        },
+        {
+          "rank": 4,
+          "title": "広報 田舎館小学校６年 品川莉穂さん 書 第 号 605 7 2006 今月のおもな内容",
+          "url": "https://www.vill.inakadate.lg.jp/docs/2012031600058/files/7gatu.pdf#page=10"
+        },
+        {
+          "rank": 5,
+          "title": "今月の内容 広報 P.2 令和4年度一般会計予算 P.4 村議会3月定例会 P.7 話題いろい",
+          "url": "https://www.vill.inakadate.lg.jp/docs/2022041300015/files/202204.pdf#page=12"
+        }
+      ]
+    },
+    {
+      "id": "k",
+      "source": "https://www.vill.inakadate.lg.jp/docs/2022041300015/files/202204.pdf#page=5",
+      "url": "https://www.vill.inakadate.lg.jp/docs/2022041300015/files/202204.pdf#page=5",
+      "title": "今月の内容 広報 P.2 令和4年度一般会計予算 P.4 村議会3月定例会 P.7 話題いろい",
+      "format": "application/pdf",
+      "redirect": null,
+      "result": "表示"
+    }
+  ],
+  "batch_id": "M4-20261230-01",
+  "checked_on": "2026-12-30",
+  "previous": {
+    "group": "M4",
+    "batch_id": "",
+    "assignee": "user",
+    "updated_on": "",
+    "status": "pending",
+    "outcome": "",
+    "evidence": "",
+    "next_step": ""
+  }
+}
