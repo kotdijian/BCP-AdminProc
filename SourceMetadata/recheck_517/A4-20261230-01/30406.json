@@ -1,0 +1,309 @@
+{
+  "uid": "30406",
+  "query": [
+    "すさみ町 公式サイト サイトマップ 教育委員会 site:town.susami.lg.jp",
+    "site:town.susami.lg.jp \"埋蔵文化財\" (照会 OR 届出 OR 開発 OR 相談)",
+    "site:town.susami.lg.jp (\"包蔵地\" OR \"埋蔵文化財\" OR \"遺跡地図\")",
+    "\"すさみ町\" \"埋蔵文化財\" 事前確認 教育委員会 申請 -site:sitereports.nabunken.go.jp"
+  ],
+  "time": "2026-12-30T02:06:29+09:00",
+  "service": "web.run system2_search_query",
+  "searches": [
+    {
+      "query": "すさみ町 公式サイト サイトマップ 教育委員会 site:town.susami.lg.jp",
+      "time": "2026-12-30T02:06:29+09:00",
+      "count": 5,
+      "status": "ok"
+    },
+    {
+      "query": "site:town.susami.lg.jp \"埋蔵文化財\" (照会 OR 届出 OR 開発 OR 相談)",
+      "time": "2026-12-30T02:06:30+09:00",
+      "count": 0,
+      "status": "zero"
+    },
+    {
+      "query": "site:town.susami.lg.jp (\"包蔵地\" OR \"埋蔵文化財\" OR \"遺跡地図\")",
+      "time": "2026-12-30T02:06:30+09:00",
+      "count": 1,
+      "status": "ok"
+    },
+    {
+      "query": "\"すさみ町\" \"埋蔵文化財\" 事前確認 教育委員会 申請 -site:sitereports.nabunken.go.jp",
+      "time": "2026-12-30T02:06:31+09:00",
+      "count": 3,
+      "status": "ok"
+    }
+  ],
+  "hits": [
+    {
+      "rank": 1,
+      "search": 1,
+      "position": 1,
+      "title": "サイトマップ｜すさみ町",
+      "url": "https://www.town.susami.lg.jp/website/sitemap.html",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "検索表示による選外または重複"
+    },
+    {
+      "rank": 2,
+      "search": 1,
+      "position": 2,
+      "title": "サイトマップ｜すさみ町",
+      "url": "https://town.susami.lg.jp/website/sitemap.html",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "検索表示による選外または重複"
+    },
+    {
+      "rank": 3,
+      "search": 1,
+      "position": 3,
+      "title": "当サイトについて｜すさみ町",
+      "url": "https://www.town.susami.lg.jp/website/index.html",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "現行トップ→教育・文化→文化→文化財→文化財景観の保護は熊野古道周辺の景観手続"
+    },
+    {
+      "rank": 4,
+      "search": 1,
+      "position": 4,
+      "title": "教育委員会｜すさみ町",
+      "url": "https://town.susami.lg.jp/kyoikubunka/01/01/index.html",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "本文取得失敗"
+    },
+    {
+      "rank": 5,
+      "search": 1,
+      "position": 5,
+      "title": "リンク集｜すさみ町",
+      "url": "https://www.town.susami.lg.jp/website/link.html",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "検索表示による選外または重複"
+    },
+    {
+      "rank": 6,
+      "search": 3,
+      "position": 1,
+      "title": "財政状況資料集",
+      "url": "https://www.town.susami.lg.jp/tyousei/08/files/304069_susami_2015.pdf#page=4",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "現行トップ→教育・文化→文化→文化財→文化財景観の保護は熊野古道周辺の景観手続"
+    },
+    {
+      "rank": 7,
+      "search": 4,
+      "position": 1,
+      "title": "2024",
+      "url": "https://wabunse.or.jp/publication/annual_report/files/annual_report_2024.pdf#page=5",
+      "old": false,
+      "domain": false,
+      "score": 6,
+      "reason": "検索表示による選外または重複"
+    },
+    {
+      "rank": 8,
+      "search": 4,
+      "position": 2,
+      "title": "# 紀南地域の中世山城を掘る",
+      "url": "https://wabunse.or.jp/report/sympo_data/files/chihou2020.pdf#page=25",
+      "old": false,
+      "domain": false,
+      "score": 6,
+      "reason": "検索表示による選外または重複"
+    },
+    {
+      "rank": 9,
+      "search": 4,
+      "position": 3,
+      "title": "知識を",
+      "url": "https://www.wabunse.or.jp/report/sympo_data/files/chihou2020.pdf#page=25",
+      "old": false,
+      "domain": false,
+      "score": 6,
+      "reason": "検索表示による選外または重複"
+    }
+  ],
+  "views": [
+    {
+      "rank": 6,
+      "time": "2026-12-30T02:06:32+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "count": 9,
+  "status": "ok",
+  "navigation": {
+    "トップ": {
+      "url": "https://town.susami.lg.jp/",
+      "parent": null,
+      "label": "トップ",
+      "time": "2026-12-30T02:07:09+09:00",
+      "method": "web.open",
+      "status": "error",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null,
+      "content_type": null,
+      "title": null
+    },
+    "r0": {
+      "url": "https://town.susami.lg.jp/kyoikubunka/01/01/index.html",
+      "parent": null,
+      "label": "再試行",
+      "time": "2026-12-30T02:07:11+09:00",
+      "method": "web.open",
+      "status": "error",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null,
+      "content_type": null,
+      "title": null
+    },
+    "入口": {
+      "time": "2026-12-30T02:07:44+09:00",
+      "parent": null,
+      "url": "https://www.town.susami.lg.jp/website/index.html",
+      "label": "入口",
+      "method": "web.open (検索経由)",
+      "status": "ok",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null,
+      "content_type": "text/html",
+      "title": "当サイトについて｜すさみ町"
+    },
+    "ホーム": {
+      "time": "2026-12-30T02:08:06+09:00",
+      "parent": "入口",
+      "url": "https://www.town.susami.lg.jp/index.html",
+      "label": "ホーム",
+      "method": "web.click",
+      "status": "ok",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null,
+      "content_type": "text/html",
+      "title": "すさみ町役場 | 和歌山県すさみ町"
+    },
+    "教育": {
+      "time": "2026-12-30T02:08:12+09:00",
+      "parent": "ホーム",
+      "url": "https://www.town.susami.lg.jp/kyoikubunka/index.html",
+      "label": "教育・文化",
+      "method": "web.click",
+      "status": "ok",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null,
+      "content_type": "text/html",
+      "title": "教育・文化｜すさみ町"
+    },
+    "文化": {
+      "time": "2026-12-30T02:08:25+09:00",
+      "parent": "教育",
+      "url": "https://www.town.susami.lg.jp/kyoikubunka/03/index.html",
+      "label": "文化",
+      "method": "web.click",
+      "status": "ok",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null,
+      "content_type": "text/html",
+      "title": "文化｜すさみ町"
+    },
+    "文化財": {
+      "time": "2026-12-30T02:08:32+09:00",
+      "parent": "文化",
+      "url": "https://www.town.susami.lg.jp/kyoikubunka/03/02/index.html",
+      "label": "文化財",
+      "method": "web.click",
+      "status": "ok",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null,
+      "content_type": "text/html",
+      "title": "文化財｜すさみ町"
+    },
+    "手続": {
+      "time": "2026-12-30T02:08:37+09:00",
+      "parent": "文化財",
+      "url": "https://www.town.susami.lg.jp/kyoikubunka/03/02/2020040700010.html",
+      "label": "文化財景観の保護に関する手続き",
+      "method": "web.click",
+      "status": "ok",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null,
+      "content_type": "text/html",
+      "title": "文化財景観の保護に関する手続き｜すさみ町"
+    }
+  },
+  "routes": [
+    {
+      "url": "https://town.susami.lg.jp/kyoikubunka/01/01/index.html",
+      "time": "2026-12-30T02:06:44+09:00",
+      "method": "curl",
+      "status": "error",
+      "http": 503,
+      "redirect": "https://town.susami.lg.jp/kyoikubunka/01/01/index.html",
+      "sha256": null,
+      "content_type": null,
+      "ocr_pages": [],
+      "curl_code": 0,
+      "index": 0,
+      "parent": null,
+      "label": "再試行",
+      "depth": null,
+      "title": null,
+      "matches": 0
+    },
+    {
+      "url": "https://town.susami.lg.jp/",
+      "time": "2026-12-30T02:06:50+09:00",
+      "method": "curl",
+      "status": "error",
+      "http": 503,
+      "redirect": "https://town.susami.lg.jp/",
+      "sha256": null,
+      "content_type": null,
+      "ocr_pages": [],
+      "curl_code": 0,
+      "index": 1,
+      "parent": null,
+      "label": "公式トップ候補",
+      "depth": 0,
+      "title": null,
+      "matches": 0
+    }
+  ],
+  "decision": {
+    "note": "現行トップ→教育・文化→文化→文化財→文化財景観の保護は熊野古道周辺の景観手続。該否確認案内の原文は未採録。",
+    "next_step": "別経路で開発前の照会案内を確認"
+  }
+}

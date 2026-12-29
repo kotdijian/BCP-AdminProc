@@ -1,0 +1,176 @@
+{
+  "batch_id": "A4-20261230-01",
+  "group": "A4",
+  "base": "77f323f42fa3797ce77e93a4b71aadfee12f2897",
+  "references": {
+    "21507": "https://www.vill.higashishirakawa.gifu.jp/sonsei/iinkai/kyouiku/",
+    "23562": "https://www.town.toei.aichi.jp/1258.htm",
+    "28365": "https://www.town.taka.lg.jp/category_guide/detail/id%3D18300",
+    "28501": "https://www.town.sayo.hyogo.jp/cms-sypher/www/service/dl_result.jsp?genre=&institution_id=&key=&life_genre=&p=10&section_id=&type=rank",
+    "30406": "https://town.susami.lg.jp/kyoikubunka/01/01/index.html",
+    "36404": "https://www.town.itano.tokushima.jp/add/add.html",
+    "39303": "https://www.tanocho.jp/life/detail.php?hdnKey=146",
+    "39428": "https://www.library.town.kuroshio.lg.jp/pb/cont/honchou/18806",
+    "01221": "https://www.hokkai.or.jp/nayoro/",
+    "02362": "https://www.town.owani.lg.jp/gyousei/education/nizikai.html"
+  },
+  "domains": {
+    "21507": "vill.higashishirakawa.gifu.jp",
+    "23562": "town.toei.aichi.jp",
+    "28365": "town.taka.lg.jp",
+    "28501": "town.sayo.hyogo.jp",
+    "30406": "town.susami.lg.jp",
+    "36404": "town.itano.tokushima.jp",
+    "39303": "tanocho.jp",
+    "39428": "town.kuroshio.lg.jp",
+    "01221": "city.nayoro.lg.jp",
+    "02362": "town.owani.lg.jp"
+  },
+  "queries": {
+    "21507": [
+      "東白川村 公式サイト サイトマップ 教育委員会 site:vill.higashishirakawa.gifu.jp",
+      "site:vill.higashishirakawa.gifu.jp \"埋蔵文化財\" (照会 OR 届出 OR 開発 OR 相談)",
+      "site:vill.higashishirakawa.gifu.jp (\"包蔵地\" OR \"埋蔵文化財\" OR \"遺跡地図\")",
+      "\"東白川村\" \"埋蔵文化財\" 事前確認 教育委員会 申請 -site:sitereports.nabunken.go.jp"
+    ],
+    "23562": [
+      "東栄町 公式サイト サイトマップ 教育委員会 site:town.toei.aichi.jp",
+      "site:town.toei.aichi.jp \"埋蔵文化財\" (照会 OR 届出 OR 開発 OR 相談)",
+      "site:town.toei.aichi.jp (\"包蔵地\" OR \"埋蔵文化財\" OR \"遺跡地図\")",
+      "\"東栄町\" \"埋蔵文化財\" 事前確認 教育委員会 申請 -site:sitereports.nabunken.go.jp"
+    ],
+    "28365": [
+      "多可町 公式サイト サイトマップ 教育委員会 site:town.taka.lg.jp",
+      "site:town.taka.lg.jp \"埋蔵文化財\" (照会 OR 届出 OR 開発 OR 相談)",
+      "site:town.taka.lg.jp (\"包蔵地\" OR \"埋蔵文化財\" OR \"遺跡地図\")",
+      "\"多可町\" \"埋蔵文化財\" 事前確認 教育委員会 申請 -site:sitereports.nabunken.go.jp"
+    ],
+    "28501": [
+      "佐用町 公式サイト サイトマップ 教育委員会 site:town.sayo.hyogo.jp",
+      "site:town.sayo.hyogo.jp \"埋蔵文化財\" (照会 OR 届出 OR 開発 OR 相談)",
+      "site:town.sayo.hyogo.jp (\"包蔵地\" OR \"埋蔵文化財\" OR \"遺跡地図\")",
+      "\"佐用町\" \"埋蔵文化財\" 事前確認 教育委員会 申請 -site:sitereports.nabunken.go.jp"
+    ],
+    "30406": [
+      "すさみ町 公式サイト サイトマップ 教育委員会 site:town.susami.lg.jp",
+      "site:town.susami.lg.jp \"埋蔵文化財\" (照会 OR 届出 OR 開発 OR 相談)",
+      "site:town.susami.lg.jp (\"包蔵地\" OR \"埋蔵文化財\" OR \"遺跡地図\")",
+      "\"すさみ町\" \"埋蔵文化財\" 事前確認 教育委員会 申請 -site:sitereports.nabunken.go.jp"
+    ],
+    "36404": [
+      "板野町 公式サイト サイトマップ 教育委員会 site:town.itano.tokushima.jp",
+      "site:town.itano.tokushima.jp \"埋蔵文化財\" (照会 OR 届出 OR 開発 OR 相談)",
+      "site:town.itano.tokushima.jp (\"包蔵地\" OR \"埋蔵文化財\" OR \"遺跡地図\")",
+      "\"板野町\" \"埋蔵文化財\" 事前確認 教育委員会 申請 -site:sitereports.nabunken.go.jp"
+    ],
+    "39303": [
+      "田野町 公式サイト サイトマップ 教育委員会 site:tanocho.jp",
+      "site:tanocho.jp \"埋蔵文化財\" (照会 OR 届出 OR 開発 OR 相談)",
+      "site:tanocho.jp (\"包蔵地\" OR \"埋蔵文化財\" OR \"遺跡地図\")",
+      "\"田野町\" \"埋蔵文化財\" 事前確認 教育委員会 申請 -site:sitereports.nabunken.go.jp"
+    ],
+    "39428": [
+      "黒潮町 公式サイト サイトマップ 教育委員会 site:town.kuroshio.lg.jp",
+      "site:town.kuroshio.lg.jp \"埋蔵文化財\" (照会 OR 届出 OR 開発 OR 相談)",
+      "site:town.kuroshio.lg.jp (\"包蔵地\" OR \"埋蔵文化財\" OR \"遺跡地図\")",
+      "\"黒潮町\" \"埋蔵文化財\" 事前確認 教育委員会 申請 -site:sitereports.nabunken.go.jp"
+    ],
+    "01221": [
+      "名寄市 公式サイト サイトマップ 教育委員会 site:city.nayoro.lg.jp",
+      "site:city.nayoro.lg.jp \"埋蔵文化財\" (照会 OR 届出 OR 開発 OR 相談)",
+      "site:city.nayoro.lg.jp (\"包蔵地\" OR \"埋蔵文化財\" OR \"遺跡地図\")",
+      "\"名寄市\" \"埋蔵文化財\" 事前確認 教育委員会 申請 -site:sitereports.nabunken.go.jp"
+    ],
+    "02362": [
+      "大鰐町 公式サイト サイトマップ 教育委員会 site:town.owani.lg.jp",
+      "site:town.owani.lg.jp \"埋蔵文化財\" (照会 OR 届出 OR 開発 OR 相談)",
+      "site:town.owani.lg.jp (\"包蔵地\" OR \"埋蔵文化財\" OR \"遺跡地図\")",
+      "\"大鰐町\" \"埋蔵文化財\" 事前確認 教育委員会 申請 -site:sitereports.nabunken.go.jp"
+    ]
+  },
+  "previous": {
+    "21507": [],
+    "23562": [],
+    "28365": [],
+    "28501": [],
+    "30406": [],
+    "36404": [],
+    "39303": [],
+    "39428": [],
+    "01221": [],
+    "02362": []
+  },
+  "retry": {
+    "21507": [
+      "https://www.vill.higashishirakawa.gifu.jp/sonsei/iinkai/kyouiku/"
+    ],
+    "23562": [
+      "https://www.town.toei.aichi.jp/1258.htm",
+      "https://www.town.toei.aichi.jp/secure/1116/tyouseiyouran2022.pdf"
+    ],
+    "28365": [
+      "https://www.town.taka.lg.jp/category_guide/detail/id%3D18300",
+      "https://www.town.taka.lg.jp/files/user/%E3%80%90%E5%A4%9A%E5%8F%AF%E7%94%BA%E3%80%91%E5%A4%9A%E5%8F%AF%E7%94%BA%E6%96%87%E5%8C%96%E8%B2%A1%E4%BF%9D%E5%AD%98%E6%B4%BB%E7%94%A8%E5%9C%B0%E5%9F%9F%E8%A8%88%E7%94%BB.pdf",
+      "https://www.town.taka.lg.jp/files/user/241216%E3%80%80%E5%A4%9A%E5%8F%AF%E7%94%BA%E6%96%87%E5%8C%96%E8%B2%A1%E4%BF%9D%E5%AD%98%E6%B4%BB%E7%94%A8%E5%9C%B0%E5%9F%9F%E8%A8%88%E7%94%BB%EF%BC%88%E7%B4%A0%E6%A1%88%EF%BC%89.pdf"
+    ],
+    "28501": [
+      "https://www.town.sayo.hyogo.jp/cms-sypher/www/service/dl_result.jsp?genre=&institution_id=&key=&life_genre=&p=10&section_id=&type=rank"
+    ],
+    "30406": [
+      "https://town.susami.lg.jp/kyoikubunka/01/01/index.html"
+    ],
+    "36404": [
+      "https://www.town.itano.tokushima.jp/add/add.html",
+      "https://www.town.itano.tokushima.jp/bunya/shinsei/"
+    ],
+    "39303": [
+      "https://www.tanocho.jp/life/detail.php?hdnKey=146"
+    ],
+    "39428": [
+      "https://www.library.town.kuroshio.lg.jp/pb/cont/honchou/18806"
+    ],
+    "01221": [
+      "https://www.hokkai.or.jp/nayoro/",
+      "https://city.hokkai.or.jp/~kubinaga/_src/88611097/Nakagawabunkazai_%23Full_edition.pdf?v=1778118558421"
+    ],
+    "02362": [
+      "https://www.town.owani.lg.jp/gyousei/education/nizikai.html"
+    ]
+  },
+  "tops": {
+    "21507": "https://www.vill.higashishirakawa.gifu.jp/",
+    "23562": "https://www.town.toei.aichi.jp/",
+    "28365": "https://www.town.taka.lg.jp/",
+    "28501": "https://www.town.sayo.hyogo.jp/",
+    "30406": "https://town.susami.lg.jp/",
+    "36404": "https://www.town.itano.tokushima.jp/",
+    "39303": "https://www.tanocho.jp/",
+    "39428": "https://www.town.kuroshio.lg.jp/",
+    "01221": "https://www.city.nayoro.lg.jp/",
+    "02362": "https://www.town.owani.lg.jp/"
+  },
+  "names": {
+    "21507": "東白川村",
+    "23562": "東栄町",
+    "28365": "多可町",
+    "28501": "佐用町",
+    "30406": "すさみ町",
+    "36404": "板野町",
+    "39303": "田野町",
+    "39428": "黒潮町",
+    "01221": "名寄市",
+    "02362": "大鰐町"
+  },
+  "scope": "前回失敗URLを重複排除し各1回。公式トップから同一ドメイン内4階層、トップ含め最大12件。web.openでも入口・再試行先と経路を補足（各経路4階層以内）。web.run 4式各5件、本文候補3件まで。取得失敗・検索断片のみ・他自治体・実績のみは採録しない。",
+  "supplement": {
+    "queries": {
+      "21507": "東白川村 公式トップページ 文化財保護 site:vill.higashishirakawa.gifu.jp",
+      "28365": "site:town.taka.lg.jp 多可町 ホーム トップページ 開発事業 各課協議",
+      "36404": "板野町 \"埋蔵文化財包蔵地内における届出について\" 文化の館 板野町ホームページ",
+      "39303": "田野町 公式ホームページ 教育委員会 文化財 田野町役場 site:tanocho.jp",
+      "01221": "名寄市 公式ホームページ トップページ site:city.nayoro.lg.jp",
+      "02362": "大鰐町 教育委員会 生涯学習 文化財 site:town.owani.lg.jp"
+    },
+    "scope": "入口未達・リンク切れ・所在再確認用の補足検索各5件以内、各2件まで入口候補の本文を確認。多可町は各課協議票も確認。"
+  }
+}

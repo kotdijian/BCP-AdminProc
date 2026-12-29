@@ -1,0 +1,585 @@
+{
+  "uid": "28365",
+  "query": [
+    "多可町 公式サイト サイトマップ 教育委員会 site:town.taka.lg.jp",
+    "site:town.taka.lg.jp \"埋蔵文化財\" (照会 OR 届出 OR 開発 OR 相談)",
+    "site:town.taka.lg.jp (\"包蔵地\" OR \"埋蔵文化財\" OR \"遺跡地図\")",
+    "\"多可町\" \"埋蔵文化財\" 事前確認 教育委員会 申請 -site:sitereports.nabunken.go.jp"
+  ],
+  "time": "2026-12-30T02:06:29+09:00",
+  "service": "web.run system2_search_query",
+  "searches": [
+    {
+      "query": "多可町 公式サイト サイトマップ 教育委員会 site:town.taka.lg.jp",
+      "time": "2026-12-30T02:06:29+09:00",
+      "count": 5,
+      "status": "ok"
+    },
+    {
+      "query": "site:town.taka.lg.jp \"埋蔵文化財\" (照会 OR 届出 OR 開発 OR 相談)",
+      "time": "2026-12-30T02:06:30+09:00",
+      "count": 5,
+      "status": "ok"
+    },
+    {
+      "query": "site:town.taka.lg.jp (\"包蔵地\" OR \"埋蔵文化財\" OR \"遺跡地図\")",
+      "time": "2026-12-30T02:06:30+09:00",
+      "count": 5,
+      "status": "ok"
+    },
+    {
+      "query": "\"多可町\" \"埋蔵文化財\" 事前確認 教育委員会 申請 -site:sitereports.nabunken.go.jp",
+      "time": "2026-12-30T02:06:31+09:00",
+      "count": 5,
+      "status": "ok"
+    }
+  ],
+  "hits": [
+    {
+      "rank": 1,
+      "search": 1,
+      "position": 1,
+      "title": "サイトマップ | 兵庫県多可町ホームページ",
+      "url": "https://www.town.taka.lg.jp/sitemap/",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "本文取得失敗"
+    },
+    {
+      "rank": 2,
+      "search": 1,
+      "position": 2,
+      "title": "各課の紹介 | 兵庫県多可町ホームページ",
+      "url": "https://www.town.taka.lg.jp/kyoiku/section/",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "検索表示による選外または重複"
+    },
+    {
+      "rank": 3,
+      "search": 1,
+      "position": 3,
+      "title": "多可町教育委員会 | 兵庫県多可町ホームページ",
+      "url": "https://www.town.taka.lg.jp/kyoiku/",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "本文取得失敗"
+    },
+    {
+      "rank": 4,
+      "search": 1,
+      "position": 4,
+      "title": "お問い合わせ | 兵庫県多可町ホームページ",
+      "url": "https://www.town.taka.lg.jp/kyoiku/contact/",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "検索表示による選外または重複"
+    },
+    {
+      "rank": 5,
+      "search": 1,
+      "position": 5,
+      "title": "教育総務課 | 兵庫県多可町ホームページ",
+      "url": "https://www.town.taka.lg.jp/category_guide/detail/id%3D18320",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "検索表示による選外または重複"
+    },
+    {
+      "rank": 6,
+      "search": 2,
+      "position": 1,
+      "title": "■　　　各課協議等チェックシート　　　■",
+      "url": "https://www.town.taka.lg.jp/files/user/pdf/kensetu/%E5%90%84%E8%AA%B2%E5%8D%94%E8%AD%B0%E7%AD%89%E3%83%81%E3%82%A7%E3%83%83%E3%82%AF%E3%82%B7%E3%83%BC%E3%83%88.pdf#page=1",
+      "old": false,
+      "domain": true,
+      "score": 9,
+      "reason": "採録元または掲載元"
+    },
+    {
+      "rank": 7,
+      "search": 2,
+      "position": 2,
+      "title": "別表第１（第４条関係）地域環境形成のための基準",
+      "url": "https://www.town.taka.lg.jp/files/user/pdf/kensetu/%E5%88%A5%E8%A1%A8%E3%83%BB%E6%A7%98%E5%BC%8F.pdf#page=1",
+      "old": false,
+      "domain": true,
+      "score": 9,
+      "reason": "検索表示による選外または重複"
+    },
+    {
+      "rank": 8,
+      "search": 2,
+      "position": 3,
+      "title": "<table id=\"e1\">",
+      "url": "https://www.town.taka.lg.jp/files/user/pdf/kensetu/keikakusoan.pdf#page=24",
+      "old": false,
+      "domain": true,
+      "score": 16,
+      "reason": "別資料を採用"
+    },
+    {
+      "rank": 9,
+      "search": 2,
+      "position": 4,
+      "title": "別表第1（第4条関係） 地域環境形成のための基準",
+      "url": "https://www.town.taka.lg.jp/files/user/pdf/kensetu/%E5%A4%9A%E5%8F%AF%E7%94%BA%E9%96%8B%E7%99%BA%E6%8C%87%E5%B0%8E%E8%A6%81%E7%B6%B1%E3%80%80%E5%88%A5%E8%A1%A8.pdf#page=1",
+      "old": false,
+      "domain": true,
+      "score": 9,
+      "reason": "検索表示による選外または重複"
+    },
+    {
+      "rank": 10,
+      "search": 2,
+      "position": 5,
+      "title": "多可町農業振興地域整備計画について | 兵庫県多可町ホームページ",
+      "url": "https://www.town.taka.lg.jp/category_guide/detail/id%3D17724",
+      "old": false,
+      "domain": true,
+      "score": 16,
+      "reason": "本文取得失敗"
+    },
+    {
+      "rank": 11,
+      "search": 3,
+      "position": 1,
+      "title": "（３）システムデータ移行一覧表",
+      "url": "https://www.town.taka.lg.jp/files/user/pdf/%E4%BB%95%E6%A7%98%E6%9B%B8.pdf#page=7",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "検索表示による選外または重複"
+    },
+    {
+      "rank": 12,
+      "search": 3,
+      "position": 2,
+      "title": "<817991BD89C292AC817A91BD89C292AC95B689BB8DE095DB91B68A889770926E88E68C7689E62E706466>",
+      "url": "https://www.town.taka.lg.jp/files/user/%E3%80%90%E5%A4%9A%E5%8F%AF%E7%94%BA%E3%80%91%E5%A4%9A%E5%8F%AF%E7%94%BA%E6%96%87%E5%8C%96%E8%B2%A1%E4%BF%9D%E5%AD%98%E6%B4%BB%E7%94%A8%E5%9C%B0%E5%9F%9F%E8%A8%88%E7%94%BB.pdf#page=48",
+      "old": false,
+      "domain": true,
+      "score": 9,
+      "reason": "検索表示による選外または重複"
+    },
+    {
+      "rank": 13,
+      "search": 3,
+      "position": 3,
+      "title": "<817991BD89C292AC817A91BD89C292AC95B689BB8DE095DB91B68A889770926E88E68C7689E62E706466>",
+      "url": "https://www.town.taka.lg.jp/files/user/%E3%80%90%E5%A4%9A%E5%8F%AF%E7%94%BA%E3%80%91%E5%A4%9A%E5%8F%AF%E7%94%BA%E6%96%87%E5%8C%96%E8%B2%A1%E4%BF%9D%E5%AD%98%E6%B4%BB%E7%94%A8%E5%9C%B0%E5%9F%9F%E8%A8%88%E7%94%BB.pdf#page=6",
+      "old": false,
+      "domain": true,
+      "score": 9,
+      "reason": "検索表示による選外または重複"
+    },
+    {
+      "rank": 14,
+      "search": 3,
+      "position": 4,
+      "title": "多可町には、周知の埋蔵文化財包蔵地が678件あり、これに街道・古道",
+      "url": "https://www.town.taka.lg.jp/files/user/241216%E3%80%80%E5%A4%9A%E5%8F%AF%E7%94%BA%E6%96%87%E5%8C%96%E8%B2%A1%E4%BF%9D%E5%AD%98%E6%B4%BB%E7%94%A8%E5%9C%B0%E5%9F%9F%E8%A8%88%E7%94%BB%EF%BC%88%E7%B4%A0%E6%A1%88%EF%BC%89.pdf#page=48",
+      "old": false,
+      "domain": true,
+      "score": 13,
+      "reason": "別資料を採用"
+    },
+    {
+      "rank": 15,
+      "search": 3,
+      "position": 5,
+      "title": "表題不明",
+      "url": "https://www.town.taka.lg.jp/files/user/pdf/somu/jinji_kyuyo/%E3%80%90%E5%AD%A6%E8%8A%B8%E5%93%A1%E3%80%91%E8%81%B7%E5%93%A1%E6%8E%A1%E7%94%A8%E5%80%99%E8%A3%9C%E8%80%85%E8%A9%A6%E9%A8%93%E5%AE%9F%E6%96%BD%E8%A6%81%E9%A0%85%20%281%29.pdf#page=1",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "検索表示による選外または重複"
+    },
+    {
+      "rank": 16,
+      "search": 4,
+      "position": 1,
+      "title": "県内教育委員会等埋蔵文化財担当一覧",
+      "url": "https://www.hyogo-koukohaku.jp/modules/xelfinder/index.php/view/40/guide_book.pdf#page=140",
+      "old": false,
+      "domain": false,
+      "score": 5,
+      "reason": "検索表示による選外または重複"
+    },
+    {
+      "rank": 17,
+      "search": 4,
+      "position": 2,
+      "title": "<table",
+      "url": "https://www.bunka.go.jp/seisaku/bunkazai/joseishien/furusato_mori/furusato_boshu/pdf/94300001_03.pdf#page=12",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "検索表示による選外または重複"
+    },
+    {
+      "rank": 18,
+      "search": 4,
+      "position": 3,
+      "title": "地方教育行政の組織及び運営に関",
+      "url": "https://www.town.taka.lg.jp/files/topics/33038_ext_04_11.pdf#page=20",
+      "old": false,
+      "domain": true,
+      "score": 9,
+      "reason": "検索表示による選外または重複"
+    },
+    {
+      "rank": 19,
+      "search": 4,
+      "position": 4,
+      "title": "教育委員会の点検・評価シート（令和6年度事業）",
+      "url": "https://www.town.taka.lg.jp/files/topics/40931_ext_09_0.pdf#page=21",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "検索表示による選外または重複"
+    },
+    {
+      "rank": 20,
+      "search": 4,
+      "position": 5,
+      "title": "# 教育委員会の点検・評価シート（令和6年度事業）",
+      "url": "https://www.town.taka.lg.jp/files/topics/40742_ext_01_0.pdf#page=20",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "検索表示による選外または重複"
+    }
+  ],
+  "views": [
+    {
+      "rank": 8,
+      "time": "2026-12-30T02:06:32+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    },
+    {
+      "rank": 10,
+      "time": "2026-12-30T02:06:32+09:00",
+      "method": "web.open",
+      "status": "error",
+      "content_type": null,
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    },
+    {
+      "rank": 14,
+      "time": "2026-12-30T02:06:32+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    },
+    {
+      "time": "2026-12-30T02:08:59+09:00",
+      "parent": null,
+      "url": "https://www.town.taka.lg.jp/files/user/pdf/kensetu/%E5%90%84%E8%AA%B2%E5%8D%94%E8%AD%B0%E7%AD%89%E3%83%81%E3%82%A7%E3%83%83%E3%82%AF%E3%82%B7%E3%83%BC%E3%83%88.pdf#page=1",
+      "label": "各課協議票",
+      "method": "web.open (検索経由)",
+      "status": "ok",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null,
+      "content_type": "application/pdf",
+      "title": "■　　　各課協議等チェックシート　　　■",
+      "rank": 6
+    }
+  ],
+  "count": 20,
+  "status": "ok",
+  "navigation": {
+    "トップ": {
+      "url": "https://www.town.taka.lg.jp/",
+      "parent": null,
+      "label": "トップ",
+      "time": "2026-12-30T02:07:08+09:00",
+      "method": "web.open",
+      "status": "error",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null,
+      "content_type": null,
+      "title": null
+    },
+    "r0": {
+      "url": "https://www.town.taka.lg.jp/category_guide/detail/id%3D18300",
+      "parent": null,
+      "label": "再試行",
+      "time": "2026-12-30T02:07:09+09:00",
+      "method": "web.open",
+      "status": "error",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null,
+      "content_type": null,
+      "title": null
+    },
+    "r1": {
+      "url": "https://www.town.taka.lg.jp/files/user/%E3%80%90%E5%A4%9A%E5%8F%AF%E7%94%BA%E3%80%91%E5%A4%9A%E5%8F%AF%E7%94%BA%E6%96%87%E5%8C%96%E8%B2%A1%E4%BF%9D%E5%AD%98%E6%B4%BB%E7%94%A8%E5%9C%B0%E5%9F%9F%E8%A8%88%E7%94%BB.pdf",
+      "parent": null,
+      "label": "再試行",
+      "time": "2026-12-30T02:07:10+09:00",
+      "method": "web.open",
+      "status": "error",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null,
+      "content_type": null,
+      "title": null
+    },
+    "r2": {
+      "url": "https://www.town.taka.lg.jp/files/user/241216%E3%80%80%E5%A4%9A%E5%8F%AF%E7%94%BA%E6%96%87%E5%8C%96%E8%B2%A1%E4%BF%9D%E5%AD%98%E6%B4%BB%E7%94%A8%E5%9C%B0%E5%9F%9F%E8%A8%88%E7%94%BB%EF%BC%88%E7%B4%A0%E6%A1%88%EF%BC%89.pdf",
+      "parent": null,
+      "label": "再試行",
+      "time": "2026-12-30T02:07:11+09:00",
+      "method": "web.open",
+      "status": "error",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null,
+      "content_type": null,
+      "title": null
+    },
+    "入口": {
+      "time": "2026-12-30T02:07:44+09:00",
+      "parent": null,
+      "url": "https://www.town.taka.lg.jp/sitemap/",
+      "label": "入口",
+      "method": "web.open (検索経由)",
+      "status": "error",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null,
+      "content_type": null,
+      "title": null
+    },
+    "案内": {
+      "time": "2026-12-30T02:08:13+09:00",
+      "parent": null,
+      "url": "https://www.town.taka.lg.jp/kyoiku/",
+      "label": "案内",
+      "method": "web.open (検索経由)",
+      "status": "error",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null,
+      "content_type": null,
+      "title": null
+    },
+    "各課協議票": {
+      "time": "2026-12-30T02:08:59+09:00",
+      "parent": null,
+      "url": "https://www.town.taka.lg.jp/files/user/pdf/kensetu/%E5%90%84%E8%AA%B2%E5%8D%94%E8%AD%B0%E7%AD%89%E3%83%81%E3%82%A7%E3%83%83%E3%82%AF%E3%82%B7%E3%83%BC%E3%83%88.pdf#page=1",
+      "label": "各課協議票",
+      "method": "web.open (検索経由)",
+      "status": "ok",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null,
+      "content_type": "application/pdf",
+      "title": "■　　　各課協議等チェックシート　　　■"
+    },
+    "補足1": {
+      "time": "2026-12-30T02:09:05+09:00",
+      "parent": null,
+      "url": "https://www.town.taka.lg.jp/organization/",
+      "label": "補足1",
+      "method": "web.open (検索経由)",
+      "status": "error",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null,
+      "content_type": null,
+      "title": null
+    },
+    "補足4": {
+      "time": "2026-12-30T02:09:06+09:00",
+      "parent": null,
+      "url": "https://www.town.taka.lg.jp/files/user/pdf/kensetu/%E5%A4%9A%E5%8F%AF%E7%94%BA%E9%96%8B%E7%99%BA%E6%8C%87%E5%B0%8E%E8%A6%81%E7%B6%B1.pdf#page=1",
+      "label": "補足4",
+      "method": "web.open (検索経由)",
+      "status": "ok",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null,
+      "content_type": "application/pdf",
+      "title": "# 多可町開発指導要綱の全部を改正する告示"
+    }
+  },
+  "routes": [
+    {
+      "url": "https://www.town.taka.lg.jp/category_guide/detail/id%3D18300",
+      "time": "2026-12-30T02:06:44+09:00",
+      "method": "curl",
+      "status": "error",
+      "http": 503,
+      "redirect": "https://www.town.taka.lg.jp/category_guide/detail/id%3D18300",
+      "sha256": null,
+      "content_type": null,
+      "ocr_pages": [],
+      "curl_code": 0,
+      "index": 0,
+      "parent": null,
+      "label": "再試行",
+      "depth": null,
+      "title": null,
+      "matches": 0
+    },
+    {
+      "url": "https://www.town.taka.lg.jp/files/user/%E3%80%90%E5%A4%9A%E5%8F%AF%E7%94%BA%E3%80%91%E5%A4%9A%E5%8F%AF%E7%94%BA%E6%96%87%E5%8C%96%E8%B2%A1%E4%BF%9D%E5%AD%98%E6%B4%BB%E7%94%A8%E5%9C%B0%E5%9F%9F%E8%A8%88%E7%94%BB.pdf",
+      "time": "2026-12-30T02:06:50+09:00",
+      "method": "curl",
+      "status": "error",
+      "http": 503,
+      "redirect": "https://www.town.taka.lg.jp/files/user/%E3%80%90%E5%A4%9A%E5%8F%AF%E7%94%BA%E3%80%91%E5%A4%9A%E5%8F%AF%E7%94%BA%E6%96%87%E5%8C%96%E8%B2%A1%E4%BF%9D%E5%AD%98%E6%B4%BB%E7%94%A8%E5%9C%B0%E5%9F%9F%E8%A8%88%E7%94%BB.pdf",
+      "sha256": null,
+      "content_type": null,
+      "ocr_pages": [],
+      "curl_code": 0,
+      "index": 1,
+      "parent": null,
+      "label": "再試行",
+      "depth": null,
+      "title": null,
+      "matches": 0
+    },
+    {
+      "url": "https://www.town.taka.lg.jp/files/user/241216%E3%80%80%E5%A4%9A%E5%8F%AF%E7%94%BA%E6%96%87%E5%8C%96%E8%B2%A1%E4%BF%9D%E5%AD%98%E6%B4%BB%E7%94%A8%E5%9C%B0%E5%9F%9F%E8%A8%88%E7%94%BB%EF%BC%88%E7%B4%A0%E6%A1%88%EF%BC%89.pdf",
+      "time": "2026-12-30T02:06:54+09:00",
+      "method": "curl",
+      "status": "error",
+      "http": 503,
+      "redirect": "https://www.town.taka.lg.jp/files/user/241216%E3%80%80%E5%A4%9A%E5%8F%AF%E7%94%BA%E6%96%87%E5%8C%96%E8%B2%A1%E4%BF%9D%E5%AD%98%E6%B4%BB%E7%94%A8%E5%9C%B0%E5%9F%9F%E8%A8%88%E7%94%BB%EF%BC%88%E7%B4%A0%E6%A1%88%EF%BC%89.pdf",
+      "sha256": null,
+      "content_type": null,
+      "ocr_pages": [],
+      "curl_code": 0,
+      "index": 2,
+      "parent": null,
+      "label": "再試行",
+      "depth": null,
+      "title": null,
+      "matches": 0
+    },
+    {
+      "url": "https://www.town.taka.lg.jp/",
+      "time": "2026-12-30T02:06:59+09:00",
+      "method": "curl",
+      "status": "error",
+      "http": 503,
+      "redirect": "https://www.town.taka.lg.jp/",
+      "sha256": null,
+      "content_type": null,
+      "ocr_pages": [],
+      "curl_code": 0,
+      "index": 3,
+      "parent": null,
+      "label": "公式トップ候補",
+      "depth": 0,
+      "title": null,
+      "matches": 0
+    }
+  ],
+  "extra": {
+    "query": "site:town.taka.lg.jp 多可町 ホーム トップページ 開発事業 各課協議",
+    "time": "2026-12-30T02:08:58+09:00",
+    "service": "web.run system2_search_query",
+    "count": 5,
+    "status": "ok",
+    "hits": [
+      {
+        "rank": 1,
+        "url": "https://www.town.taka.lg.jp/organization/",
+        "title": "組織から探す | 兵庫県多可町ホームページ",
+        "reason": "本文取得失敗"
+      },
+      {
+        "rank": 2,
+        "url": "https://www.town.taka.lg.jp/kyoiku/section/",
+        "title": "各課の紹介 | 兵庫県多可町ホームページ",
+        "reason": "検索表示による選外または重複"
+      },
+      {
+        "rank": 3,
+        "url": "https://www.town.taka.lg.jp/category_guide/contents_type%3D629",
+        "title": "町の組織 | 兵庫県多可町ホームページ",
+        "reason": "検索表示による選外または重複"
+      },
+      {
+        "rank": 4,
+        "url": "https://www.town.taka.lg.jp/files/user/pdf/kensetu/%E5%A4%9A%E5%8F%AF%E7%94%BA%E9%96%8B%E7%99%BA%E6%8C%87%E5%B0%8E%E8%A6%81%E7%B6%B1.pdf#page=1",
+        "title": "# 多可町開発指導要綱の全部を改正する告示",
+        "reason": "別資料を採用"
+      },
+      {
+        "rank": 5,
+        "url": "https://www.town.taka.lg.jp/files/topics/37071_ext_09_28.pdf#page=67",
+        "title": "多可",
+        "reason": "検索表示による選外または重複"
+      }
+    ]
+  },
+  "browser": {
+    "method": "Chrome 表示確認",
+    "date": "2026-12-30",
+    "url": "https://www.town.taka.lg.jp/",
+    "status": "ok",
+    "http": null,
+    "sha256": null,
+    "ocr_pages": null,
+    "path": [
+      [
+        "観光・産業・建設",
+        "https://www.town.taka.lg.jp/category/contents_type=529"
+      ],
+      [
+        "建設",
+        "https://www.town.taka.lg.jp/category_guide/contents_type=610"
+      ],
+      [
+        "開発行為について",
+        "https://www.town.taka.lg.jp/category_guide/detail/id=36460"
+      ],
+      [
+        "各課協議等チェックシート",
+        "https://www.town.taka.lg.jp/files/user/pdf/kensetu/%E5%90%84%E8%AA%B2%E5%8D%94%E8%AD%B0%E7%AD%89%E3%83%81%E3%82%A7%E3%83%83%E3%82%AF%E3%82%B7%E3%83%BC%E3%83%88.pdf"
+      ]
+    ]
+  },
+  "decision": {
+    "rank": 6,
+    "title": "各課協議等チェックシート（文化財の保護・教育委員会 那珂ふれあい館）",
+    "quote": "⑴ 埋蔵文化財包蔵地及びその周辺において開発事業を行う場合は、事前に町教育委員会の指示に従い、文化財の有無の調査及びこれを保護するための必要な措置を講じなければならない。",
+    "note": "トップ→観光・産業・建設→建設→開発行為について→各課協議等チェックシート。包蔵地及び周辺での事前調査。多可町開発指導要綱の対象に限定。開発区域3,000㎡以上、非住宅は延床1,000㎡以上又は敷地3,000㎡以上、共同住宅・長屋8戸以上、深夜営業店舗は事業区域1,000㎡以上のいずれか。国・地方公共団体、主に自己居住用の住宅、町長が不要と認めるものを除く。文化財保護法自体の面積要件を示すものではない。"
+  }
+}

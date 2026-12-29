@@ -6729,6 +6729,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 28365,28365-S0002,prefecture_reference,,,,additional_39,844,0,,unknown,
 28365,28365-S0003,prefecture_reference_2,,,,additional_39,844,0,,unknown,
 28365,28365-S0004,article93_evidence,,未確認,2026-12-29,reclassified_municipality,1187,0,,unknown,
+28365,28365-S0005,additional_check,各課協議等チェックシート（文化財の保護・教育委員会 那珂ふれあい館）,再検索・原文収録,2026-12-30,,,1,"A4-20261230-01 トップ→観光・産業・建設→建設→開発行為について→各課協議等チェックシート。包蔵地及び周辺での事前調査。多可町開発指導要綱の対象に限定。開発区域3,000㎡以上、非住宅は延床1,000㎡以上又は敷地3,000㎡以上、共同住宅・長屋8戸以上、深夜営業店舗は事業区域1,000㎡以上のいずれか。国・地方公共団体、主に自己居住用の住宅、町長が不要と認めるものを除く。文化財保護法自体の面積要件を示すものではない。",automatic,2026-12-30
 28381,28381-S0001,primary,定例教育委員会,照会文未確認,2026-12-28,additional_39,845,0,,unknown,
 28381,28381-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,1188,0,,unknown,
 28381,28381-S0002,prefecture_reference,,,,additional_39,845,0,,unknown,
@@ -6778,6 +6779,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 28501,28501-S0002,prefecture_reference,,,,additional_39,852,0,,unknown,
 28501,28501-S0003,prefecture_reference_2,,,,additional_39,852,0,,unknown,
 28501,28501-S0004,article93_evidence,,未確認,2026-12-29,reclassified_municipality,1195,0,,unknown,
+28501,28501-S0005,additional_check,埋蔵文化財所在の有無について,再検索・原文収録,2026-12-30,,,1,A4-20261230-01 現行トップ→サイトマップ→申請書ダウンロード→教育課 企画総務室→照会案内。持参・ファクス・メールと1号様式のリンクを確認。93条届出とは別。,automatic,2026-12-30
 28585,28585-S0002,prefecture_reference,,,,additional_39,853,0,,unknown,
 28585,28585-S0003,prefecture_reference_2,,,,additional_39,853,0,,unknown,
 28585,28585-S0004,article93_evidence,,未確認,2026-12-29,reclassified_municipality,1196,0,,unknown,

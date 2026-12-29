@@ -1,0 +1,331 @@
+{
+  "uid": "21507",
+  "query": [
+    "東白川村 公式サイト サイトマップ 教育委員会 site:vill.higashishirakawa.gifu.jp",
+    "site:vill.higashishirakawa.gifu.jp \"埋蔵文化財\" (照会 OR 届出 OR 開発 OR 相談)",
+    "site:vill.higashishirakawa.gifu.jp (\"包蔵地\" OR \"埋蔵文化財\" OR \"遺跡地図\")",
+    "\"東白川村\" \"埋蔵文化財\" 事前確認 教育委員会 申請 -site:sitereports.nabunken.go.jp"
+  ],
+  "time": "2026-12-30T02:06:29+09:00",
+  "service": "web.run system2_search_query",
+  "searches": [
+    {
+      "query": "東白川村 公式サイト サイトマップ 教育委員会 site:vill.higashishirakawa.gifu.jp",
+      "time": "2026-12-30T02:06:29+09:00",
+      "count": 5,
+      "status": "ok"
+    },
+    {
+      "query": "site:vill.higashishirakawa.gifu.jp \"埋蔵文化財\" (照会 OR 届出 OR 開発 OR 相談)",
+      "time": "2026-12-30T02:06:30+09:00",
+      "count": 0,
+      "status": "zero"
+    },
+    {
+      "query": "site:vill.higashishirakawa.gifu.jp (\"包蔵地\" OR \"埋蔵文化財\" OR \"遺跡地図\")",
+      "time": "2026-12-30T02:06:30+09:00",
+      "count": 0,
+      "status": "zero"
+    },
+    {
+      "query": "\"東白川村\" \"埋蔵文化財\" 事前確認 教育委員会 申請 -site:sitereports.nabunken.go.jp",
+      "time": "2026-12-30T02:06:31+09:00",
+      "count": 4,
+      "status": "ok"
+    }
+  ],
+  "hits": [
+    {
+      "rank": 1,
+      "search": 1,
+      "position": 1,
+      "title": "サイトマップ | 東白川村役場",
+      "url": "https://www.vill.higashishirakawa.gifu.jp/sitemap/",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "公式トップ未達。サイトマップ→文化活動→文化財保護はメンテナンス表示"
+    },
+    {
+      "rank": 2,
+      "search": 1,
+      "position": 2,
+      "title": "東白川村の紹介 | 移住・交流 | 東白川つながるナビ | 東白川村役場",
+      "url": "https://www.vill.higashishirakawa.gifu.jp/tsunagaru_navi/ijyu_koryu/ijyu_syoukai/",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "検索表示による選外または重複"
+    },
+    {
+      "rank": 3,
+      "search": 1,
+      "position": 3,
+      "title": "東白川村教育委員会 | 委員会・会議 | 村政情報 | 東白川村役場",
+      "url": "https://www.vill.higashishirakawa.gifu.jp/sonsei/iinkai/kyouiku/",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "本文取得失敗"
+    },
+    {
+      "rank": 4,
+      "search": 1,
+      "position": 4,
+      "title": "村の概要 | 概要 | 東白川について | 東白川村役場",
+      "url": "https://www.vill.higashishirakawa.gifu.jp/syoukai/gaiyo/gaiyo/",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "検索表示による選外または重複"
+    },
+    {
+      "rank": 5,
+      "search": 1,
+      "position": 5,
+      "title": "東白川つながるナビ | 東白川村役場",
+      "url": "https://www.vill.higashishirakawa.gifu.jp/tsunagaru_navi/",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "検索表示による選外または重複"
+    },
+    {
+      "rank": 6,
+      "search": 4,
+      "position": 1,
+      "title": "市町村合併支援プランの改定の概要",
+      "url": "https://www.pref.fukushima.lg.jp/uploaded/attachment/25386.pdf#page=4",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "検索表示による選外または重複"
+    },
+    {
+      "rank": 7,
+      "search": 4,
+      "position": 2,
+      "title": "昭和54年度教育委員会事務局 - 岐阜県公式ホームページ（歴史資料館）",
+      "url": "https://www.pref.gifu.lg.jp/page/2235.html",
+      "old": false,
+      "domain": false,
+      "score": 1,
+      "reason": "検索表示による選外または重複"
+    },
+    {
+      "rank": 8,
+      "search": 4,
+      "position": 3,
+      "title": "D.o...p_.............ec5",
+      "url": "https://nagoya-wu.repo.nii.ac.jp/record/2000065/files/soken02_1-68.pdf#page=64",
+      "old": false,
+      "domain": false,
+      "score": 6,
+      "reason": "検索表示による選外または重複"
+    },
+    {
+      "rank": 9,
+      "search": 4,
+      "position": 4,
+      "title": "創立者越原春子および女子教育に関する",
+      "url": "https://nagoya-wu.repo.nii.ac.jp/record/2000070/files/soken04_1-51.pdf#page=51",
+      "old": false,
+      "domain": false,
+      "score": 6,
+      "reason": "検索表示による選外または重複"
+    }
+  ],
+  "views": [],
+  "count": 9,
+  "status": "ok",
+  "navigation": {
+    "トップ": {
+      "url": "https://www.vill.higashishirakawa.gifu.jp/",
+      "parent": null,
+      "label": "トップ",
+      "time": "2026-12-30T02:07:09+09:00",
+      "method": "web.open",
+      "status": "error",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null,
+      "content_type": null,
+      "title": null
+    },
+    "r0": {
+      "url": "https://www.vill.higashishirakawa.gifu.jp/sonsei/iinkai/kyouiku/",
+      "parent": null,
+      "label": "再試行",
+      "time": "2026-12-30T02:07:09+09:00",
+      "method": "web.open",
+      "status": "error",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null,
+      "content_type": null,
+      "title": null
+    },
+    "入口": {
+      "time": "2026-12-30T02:07:44+09:00",
+      "parent": null,
+      "url": "https://www.vill.higashishirakawa.gifu.jp/sitemap/",
+      "label": "入口",
+      "method": "web.open (検索経由)",
+      "status": "ok",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null,
+      "content_type": "text/html",
+      "title": "サイトマップ | 東白川村役場"
+    },
+    "ホーム": {
+      "time": "2026-12-30T02:08:06+09:00",
+      "parent": "入口",
+      "url": "https://www.vill.higashishirakawa.gifu.jp/",
+      "label": "東白川村 公式サイト",
+      "method": "web.click",
+      "status": "error",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null,
+      "content_type": null,
+      "title": null
+    },
+    "文化": {
+      "time": "2026-12-30T02:08:12+09:00",
+      "parent": "入口",
+      "url": "https://www.vill.higashishirakawa.gifu.jp/kurashi/bunka/",
+      "label": "文化活動",
+      "method": "web.click",
+      "status": "ok",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null,
+      "content_type": "text/html",
+      "title": "文化活動 | くらしのガイド | 東白川村役場"
+    },
+    "保護": {
+      "time": "2026-12-30T02:08:25+09:00",
+      "parent": "文化",
+      "url": "https://www.vill.higashishirakawa.gifu.jp/kurashi/bunka/bunkazai/",
+      "label": "文化財保護",
+      "method": "web.click",
+      "status": "ok",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null,
+      "content_type": "text/html",
+      "title": "東白川村ホームページ メンテナンス中"
+    },
+    "補足1": {
+      "time": "2026-12-30T02:09:05+09:00",
+      "parent": null,
+      "url": "https://www.vill.higashishirakawa.gifu.jp/kurashi/bunka/bunkazai/",
+      "label": "補足1",
+      "method": "web.open (検索経由)",
+      "status": "error",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null,
+      "content_type": null,
+      "title": null
+    }
+  },
+  "routes": [
+    {
+      "url": "https://www.vill.higashishirakawa.gifu.jp/sonsei/iinkai/kyouiku/",
+      "time": "2026-12-30T02:06:44+09:00",
+      "method": "curl",
+      "status": "error",
+      "http": 503,
+      "redirect": "https://www.vill.higashishirakawa.gifu.jp/sonsei/iinkai/kyouiku/",
+      "sha256": null,
+      "content_type": null,
+      "ocr_pages": [],
+      "curl_code": 0,
+      "index": 0,
+      "parent": null,
+      "label": "再試行",
+      "depth": null,
+      "title": null,
+      "matches": 0
+    },
+    {
+      "url": "https://www.vill.higashishirakawa.gifu.jp/",
+      "time": "2026-12-30T02:06:52+09:00",
+      "method": "curl",
+      "status": "error",
+      "http": 503,
+      "redirect": "https://www.vill.higashishirakawa.gifu.jp/",
+      "sha256": null,
+      "content_type": null,
+      "ocr_pages": [],
+      "curl_code": 0,
+      "index": 1,
+      "parent": null,
+      "label": "公式トップ候補",
+      "depth": 0,
+      "title": null,
+      "matches": 0
+    }
+  ],
+  "extra": {
+    "query": "東白川村 公式トップページ 文化財保護 site:vill.higashishirakawa.gifu.jp",
+    "time": "2026-12-30T02:08:58+09:00",
+    "service": "web.run system2_search_query",
+    "count": 5,
+    "status": "ok",
+    "hits": [
+      {
+        "rank": 1,
+        "url": "https://www.vill.higashishirakawa.gifu.jp/kurashi/bunka/bunkazai/",
+        "title": "文化財保護 | 文化活動 | くらしのガイド | 東白川村役場",
+        "reason": "公式トップ未達。サイトマップ→文化活動→文化財保護はメンテナンス表示"
+      },
+      {
+        "rank": 2,
+        "url": "https://www.vill.higashishirakawa.gifu.jp/tsunagaru_navi/ijyu_koryu/ijyu_syoukai/",
+        "title": "東白川村の紹介 | 移住・交流 | 東白川つながるナビ | 東白川村役場",
+        "reason": "検索表示による選外または重複"
+      },
+      {
+        "rank": 3,
+        "url": "https://www.vill.higashishirakawa.gifu.jp/syoukai/gaiyo/gaiyo/",
+        "title": "村の概要 | 概要 | 東白川について | 東白川村役場",
+        "reason": "検索表示による選外または重複"
+      },
+      {
+        "rank": 4,
+        "url": "https://www.vill.higashishirakawa.gifu.jp/kurashi/madoguchi/passport/",
+        "title": "東白川村ホームページ メンテナンス中",
+        "reason": "検索表示による選外または重複"
+      },
+      {
+        "rank": 5,
+        "url": "https://www.vill.higashishirakawa.gifu.jp/syoukai/gaiyo/shisetsu/chousha/",
+        "title": "役場案内 | 東白川村施設情報 | 概要 | 東白川について | 東白川村役場",
+        "reason": "検索表示による選外または重複"
+      }
+    ]
+  },
+  "browser": {
+    "method": "Chrome 表示確認",
+    "date": "2026-12-30",
+    "url": "https://www.vill.higashishirakawa.gifu.jp/",
+    "status": "ERR_CONNECTION_RESET",
+    "http": null,
+    "sha256": null,
+    "ocr_pages": null
+  },
+  "decision": {
+    "note": "公式トップ未達。サイトマップ→文化活動→文化財保護はメンテナンス表示。該否確認案内の原文は未採録。",
+    "next_step": "接続可能な環境で掲載元・担当課を手動確認"
+  }
+}

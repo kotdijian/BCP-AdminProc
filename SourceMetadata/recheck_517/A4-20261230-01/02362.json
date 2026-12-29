@@ -1,0 +1,351 @@
+{
+  "uid": "02362",
+  "query": [
+    "大鰐町 公式サイト サイトマップ 教育委員会 site:town.owani.lg.jp",
+    "site:town.owani.lg.jp \"埋蔵文化財\" (照会 OR 届出 OR 開発 OR 相談)",
+    "site:town.owani.lg.jp (\"包蔵地\" OR \"埋蔵文化財\" OR \"遺跡地図\")",
+    "\"大鰐町\" \"埋蔵文化財\" 事前確認 教育委員会 申請 -site:sitereports.nabunken.go.jp"
+  ],
+  "time": "2026-12-30T02:06:29+09:00",
+  "service": "web.run system2_search_query",
+  "searches": [
+    {
+      "query": "大鰐町 公式サイト サイトマップ 教育委員会 site:town.owani.lg.jp",
+      "time": "2026-12-30T02:06:29+09:00",
+      "count": 5,
+      "status": "ok"
+    },
+    {
+      "query": "site:town.owani.lg.jp \"埋蔵文化財\" (照会 OR 届出 OR 開発 OR 相談)",
+      "time": "2026-12-30T02:06:30+09:00",
+      "count": 0,
+      "status": "zero"
+    },
+    {
+      "query": "site:town.owani.lg.jp (\"包蔵地\" OR \"埋蔵文化財\" OR \"遺跡地図\")",
+      "time": "2026-12-30T02:06:30+09:00",
+      "count": 1,
+      "status": "ok"
+    },
+    {
+      "query": "\"大鰐町\" \"埋蔵文化財\" 事前確認 教育委員会 申請 -site:sitereports.nabunken.go.jp",
+      "time": "2026-12-30T02:06:31+09:00",
+      "count": 5,
+      "status": "ok"
+    }
+  ],
+  "hits": [
+    {
+      "rank": 1,
+      "search": 1,
+      "position": 1,
+      "title": "サイトマップ | 青森県大鰐町",
+      "url": "https://www.town.owani.lg.jp/sitemap.html",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "本文取得失敗"
+    },
+    {
+      "rank": 2,
+      "search": 1,
+      "position": 2,
+      "title": "青森県大鰐町",
+      "url": "https://www.town.owani.lg.jp/",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "本文取得失敗"
+    },
+    {
+      "rank": 3,
+      "search": 1,
+      "position": 3,
+      "title": "サイトについて｜青森県大鰐町",
+      "url": "https://www.town.owani.lg.jp/aboutsite/",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "検索表示による選外または重複"
+    },
+    {
+      "rank": 4,
+      "search": 1,
+      "position": 4,
+      "title": "大鰐町役場のご案内 | サイトについて | 青森県大鰐町",
+      "url": "https://www.town.owani.lg.jp/aboutsite/access.html",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "検索表示による選外または重複"
+    },
+    {
+      "rank": 5,
+      "search": 1,
+      "position": 5,
+      "title": "大鰐町役場のご案内 | 町の紹介 | 青森県大鰐町",
+      "url": "https://www.town.owani.lg.jp/aboutowani/goannai.html",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "検索表示による選外または重複"
+    },
+    {
+      "rank": 6,
+      "search": 3,
+      "position": 1,
+      "title": "◇主要施策４　次代へ伝える、かけがえのない文化財の保存・活用",
+      "url": "https://www.town.owani.lg.jp/aboutowani/plan/files/3_kyouikusinkoukeikaku.pdf#page=19",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "公式トップ・サイトマップ未達。保存継承の施策のみ"
+    },
+    {
+      "rank": 7,
+      "search": 4,
+      "position": 1,
+      "title": "青森県埋蔵文化財調査報告書第001～100集",
+      "url": "https://www.ao-maibun.jp/book/pdf/20190828houkokusyo_001-100.pdf#page=4",
+      "old": false,
+      "domain": false,
+      "score": 5,
+      "reason": "検索表示による選外または重複"
+    },
+    {
+      "rank": 8,
+      "search": 4,
+      "position": 2,
+      "title": "2308-0281-青森県の教育令和４年度の実績 本文 頭から第2部-4校.indd",
+      "url": "https://www.pref.aomori.lg.jp/soshiki/kyoiku/e-seisaku/files/jisseki_r4.pdf#page=344",
+      "old": false,
+      "domain": false,
+      "score": 6,
+      "reason": "検索表示による選外または重複"
+    },
+    {
+      "rank": 9,
+      "search": 4,
+      "position": 3,
+      "title": "II－7－2　周知の埋蔵文化財包蔵地数",
+      "url": "https://www.pref.aomori.lg.jp/soshiki/kyoiku/e-seisaku/files/databook_material_all_2024.pdf#page=73",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "検索表示による選外または重複"
+    },
+    {
+      "rank": 10,
+      "search": 4,
+      "position": 4,
+      "title": "県土整備部建築住宅課",
+      "url": "https://www.pref.aomori.lg.jp/soshiki/kendo/kenju/files/okyukasetsukensetsumanual202211.pdf#page=72",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "検索表示による選外または重複"
+    },
+    {
+      "rank": 11,
+      "search": 4,
+      "position": 5,
+      "title": "1996青森県埋蔵文化財調査センター",
+      "url": "https://www.ao-maibun.jp/book/pdf/kiyou_01.pdf#page=77",
+      "old": false,
+      "domain": false,
+      "score": 5,
+      "reason": "検索表示による選外または重複"
+    }
+  ],
+  "views": [
+    {
+      "rank": 6,
+      "time": "2026-12-30T02:06:32+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "count": 11,
+  "status": "ok",
+  "navigation": {
+    "トップ": {
+      "url": "https://www.town.owani.lg.jp/",
+      "parent": null,
+      "label": "トップ",
+      "time": "2026-12-30T02:07:09+09:00",
+      "method": "web.open",
+      "status": "error",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null,
+      "content_type": null,
+      "title": null
+    },
+    "r0": {
+      "url": "https://www.town.owani.lg.jp/gyousei/education/nizikai.html",
+      "parent": null,
+      "label": "再試行",
+      "time": "2026-12-30T02:07:11+09:00",
+      "method": "web.open",
+      "status": "error",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null,
+      "content_type": null,
+      "title": null
+    },
+    "入口": {
+      "time": "2026-12-30T02:07:44+09:00",
+      "parent": null,
+      "url": "https://www.town.owani.lg.jp/",
+      "label": "入口",
+      "method": "web.open (検索経由)",
+      "status": "error",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null,
+      "content_type": null,
+      "title": null
+    },
+    "案内": {
+      "time": "2026-12-30T02:08:13+09:00",
+      "parent": null,
+      "url": "https://www.town.owani.lg.jp/sitemap.html",
+      "label": "案内",
+      "method": "web.open (検索経由)",
+      "status": "error",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null,
+      "content_type": null,
+      "title": null
+    },
+    "補足3": {
+      "time": "2026-12-30T02:09:05+09:00",
+      "parent": null,
+      "url": "https://www.town.owani.lg.jp/reiki/reiki_honbun/c028RG00000168.html?id=j3",
+      "label": "補足3",
+      "method": "web.open (検索経由)",
+      "status": "error",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null,
+      "content_type": null,
+      "title": null
+    },
+    "補足5": {
+      "time": "2026-12-30T02:09:08+09:00",
+      "parent": null,
+      "url": "https://www.town.owani.lg.jp/reiki/reiki_honbun/c028RG00000204.html",
+      "label": "補足5",
+      "method": "web.open (検索経由)",
+      "status": "error",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null,
+      "content_type": null,
+      "title": null
+    }
+  },
+  "routes": [
+    {
+      "url": "https://www.town.owani.lg.jp/gyousei/education/nizikai.html",
+      "time": "2026-12-30T02:06:44+09:00",
+      "method": "curl",
+      "status": "error",
+      "http": 503,
+      "redirect": "https://www.town.owani.lg.jp/gyousei/education/nizikai.html",
+      "sha256": null,
+      "content_type": null,
+      "ocr_pages": [],
+      "curl_code": 0,
+      "index": 0,
+      "parent": null,
+      "label": "再試行",
+      "depth": null,
+      "title": null,
+      "matches": 0
+    },
+    {
+      "url": "https://www.town.owani.lg.jp/",
+      "time": "2026-12-30T02:06:51+09:00",
+      "method": "curl",
+      "status": "error",
+      "http": 503,
+      "redirect": "https://www.town.owani.lg.jp/",
+      "sha256": null,
+      "content_type": null,
+      "ocr_pages": [],
+      "curl_code": 0,
+      "index": 1,
+      "parent": null,
+      "label": "公式トップ候補",
+      "depth": 0,
+      "title": null,
+      "matches": 0
+    }
+  ],
+  "extra": {
+    "query": "大鰐町 教育委員会 生涯学習 文化財 site:town.owani.lg.jp",
+    "time": "2026-12-30T02:08:58+09:00",
+    "service": "web.run system2_search_query",
+    "count": 5,
+    "status": "ok",
+    "hits": [
+      {
+        "rank": 1,
+        "url": "https://www.town.owani.lg.jp/aboutowani/plan/files/3_kyouikusinkoukeikaku.pdf#page=7",
+        "title": "# 第３章　基本方針と基本目標",
+        "reason": "検索表示による選外または重複"
+      },
+      {
+        "rank": 2,
+        "url": "https://www.town.owani.lg.jp/aboutowani/plan/files/3_kyouikusinkoukeikaku.pdf#page=2",
+        "title": "大鰐町教育委員会では、令和２年３月に「第２次大鰐町教育振興基本計画」を策定し、「一人",
+        "reason": "検索表示による選外または重複"
+      },
+      {
+        "rank": 3,
+        "url": "https://www.town.owani.lg.jp/reiki/reiki_honbun/c028RG00000168.html?id=j3",
+        "title": "大鰐町教育委員会事務局の組織に関する規則",
+        "reason": "本文取得失敗"
+      },
+      {
+        "rank": 4,
+        "url": "https://www.town.owani.lg.jp/aboutowani/plan/files/3_kyouikusinkoukeikaku.pdf#page=20",
+        "title": "3　伝統芸能・技術の継承",
+        "reason": "検索表示による選外または重複"
+      },
+      {
+        "rank": 5,
+        "url": "https://www.town.owani.lg.jp/reiki/reiki_honbun/c028RG00000204.html",
+        "title": "大鰐町文化財保護条例施行規則",
+        "reason": "本文取得失敗"
+      }
+    ]
+  },
+  "browser": {
+    "method": "Chrome 表示確認",
+    "date": "2026-12-30",
+    "url": "https://www.town.owani.lg.jp/",
+    "status": "ERR_CERT_COMMON_NAME_INVALID",
+    "http": null,
+    "sha256": null,
+    "ocr_pages": null
+  },
+  "decision": {
+    "note": "公式トップ・サイトマップ未達。保存継承の施策のみ。該否確認案内の原文は未採録。",
+    "next_step": "接続可能な環境で掲載元・担当課を手動確認"
+  }
+}

@@ -1,0 +1,335 @@
+{
+  "uid": "01221",
+  "query": [
+    "名寄市 公式サイト サイトマップ 教育委員会 site:city.nayoro.lg.jp",
+    "site:city.nayoro.lg.jp \"埋蔵文化財\" (照会 OR 届出 OR 開発 OR 相談)",
+    "site:city.nayoro.lg.jp (\"包蔵地\" OR \"埋蔵文化財\" OR \"遺跡地図\")",
+    "\"名寄市\" \"埋蔵文化財\" 事前確認 教育委員会 申請 -site:sitereports.nabunken.go.jp"
+  ],
+  "time": "2026-12-30T02:06:29+09:00",
+  "service": "web.run system2_search_query",
+  "searches": [
+    {
+      "query": "名寄市 公式サイト サイトマップ 教育委員会 site:city.nayoro.lg.jp",
+      "time": "2026-12-30T02:06:29+09:00",
+      "count": 5,
+      "status": "ok"
+    },
+    {
+      "query": "site:city.nayoro.lg.jp \"埋蔵文化財\" (照会 OR 届出 OR 開発 OR 相談)",
+      "time": "2026-12-30T02:06:30+09:00",
+      "count": 0,
+      "status": "zero"
+    },
+    {
+      "query": "site:city.nayoro.lg.jp (\"包蔵地\" OR \"埋蔵文化財\" OR \"遺跡地図\")",
+      "time": "2026-12-30T02:06:30+09:00",
+      "count": 1,
+      "status": "ok"
+    },
+    {
+      "query": "\"名寄市\" \"埋蔵文化財\" 事前確認 教育委員会 申請 -site:sitereports.nabunken.go.jp",
+      "time": "2026-12-30T02:06:31+09:00",
+      "count": 4,
+      "status": "ok"
+    }
+  ],
+  "hits": [
+    {
+      "rank": 1,
+      "search": 1,
+      "position": 1,
+      "title": "2",
+      "url": "https://www.city.nayoro.lg.jp/mobile/section/hisyokoho/public/prkeql000001ly5f-att/prkeql000001lyej.pdf#page=8",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "検索表示による選外または重複"
+    },
+    {
+      "rank": 2,
+      "search": 1,
+      "position": 2,
+      "title": "2025 年4 月発行 №63",
+      "url": "https://www.city.nayoro.lg.jp/section/library/prkeql000001whz4-att/prkeql000003uzog.pdf#page=1",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "検索表示による選外または重複"
+    },
+    {
+      "rank": 3,
+      "search": 1,
+      "position": 3,
+      "title": "2",
+      "url": "https://www.city.nayoro.lg.jp/mobile/section/hisyokoho/public/prkeql000001ly5f-att/prkeql000001lyej.pdf#page=29",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "検索表示による選外または重複"
+    },
+    {
+      "rank": 4,
+      "search": 1,
+      "position": 4,
+      "title": "　　　火",
+      "url": "https://www.city.nayoro.lg.jp/section/hisyokoho/public/vdh2d10000001ukq-att/vdh2d10000001ur1.pdf#page=1",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "検索表示による選外または重複"
+    },
+    {
+      "rank": 5,
+      "search": 1,
+      "position": 5,
+      "title": "「名寄市まちづくりアンケート調査」",
+      "url": "https://www.city.nayoro.lg.jp/mobile/section/sougouseisaku/prkeql0000042fnp-att/prkeql0000042fz9.pdf#page=14",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "検索表示による選外または重複"
+    },
+    {
+      "rank": 6,
+      "search": 3,
+      "position": 1,
+      "title": "（仮称）複合交通センター完成予想図",
+      "url": "https://www.city.nayoro.lg.jp/section/zaisei/vdh2d100000022p0-att/vdh2d100000022tn.pdf#page=46",
+      "old": false,
+      "domain": true,
+      "score": 9,
+      "reason": "旧登録先再取得不可。市公式トップ未達。広報・他地域の協議事例のみ"
+    },
+    {
+      "rank": 7,
+      "search": 4,
+      "position": 1,
+      "title": "NEN16",
+      "url": "https://www.domaibun.or.jp/files/libs/65/201502021201137548.pdf#page=49",
+      "old": false,
+      "domain": false,
+      "score": 13,
+      "reason": "旧登録先再取得不可。市公式トップ未達。広報・他地域の協議事例のみ"
+    },
+    {
+      "rank": 8,
+      "search": 4,
+      "position": 2,
+      "title": "埋蔵文化財包蔵地数一覧 - 教育庁生涯学習推進局文化財・博物館課",
+      "url": "https://www.dokyoi.pref.hokkaido.lg.jp/hk/bnh/houzouitiran.html",
+      "old": false,
+      "domain": false,
+      "score": 5,
+      "reason": "検索表示による選外または重複"
+    },
+    {
+      "rank": 9,
+      "search": 4,
+      "position": 3,
+      "title": "### 3　建築基準法",
+      "url": "https://www.shinhidaka-hokkaido.jp/hotnews/files/00006200/00006239/03_zyosyou.pdf#page=25",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "検索表示による選外または重複"
+    },
+    {
+      "rank": 10,
+      "search": 4,
+      "position": 4,
+      "title": "北海道教育委員会年報の構成",
+      "url": "https://www.dokyoi.pref.hokkaido.lg.jp/fs/2/5/4/0/0/5/1/_/H21bunkazai-nenpo.pdf#page=50",
+      "old": false,
+      "domain": false,
+      "score": 1,
+      "reason": "検索表示による選外または重複"
+    }
+  ],
+  "views": [
+    {
+      "rank": 7,
+      "time": "2026-12-30T02:06:32+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    },
+    {
+      "rank": 6,
+      "time": "2026-12-30T02:06:32+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "count": 10,
+  "status": "ok",
+  "navigation": {
+    "トップ": {
+      "url": "https://www.city.nayoro.lg.jp/",
+      "parent": null,
+      "label": "トップ",
+      "time": "2026-12-30T02:07:09+09:00",
+      "method": "web.open",
+      "status": "error",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null,
+      "content_type": null,
+      "title": null
+    },
+    "r0": {
+      "url": "https://www.hokkai.or.jp/nayoro/",
+      "parent": null,
+      "label": "再試行",
+      "time": "2026-12-30T02:07:09+09:00",
+      "method": "web.open",
+      "status": "error",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null,
+      "content_type": null,
+      "title": null
+    },
+    "r1": {
+      "url": "https://city.hokkai.or.jp/~kubinaga/_src/88611097/Nakagawabunkazai_%23Full_edition.pdf?v=1778118558421",
+      "parent": null,
+      "label": "再試行",
+      "time": "2026-12-30T02:07:15+09:00",
+      "method": "web.open",
+      "status": "error",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null,
+      "content_type": null,
+      "title": null
+    },
+    "案内": {
+      "time": "2026-12-30T02:08:13+09:00",
+      "parent": null,
+      "url": "https://www.city.nayoro.lg.jp/section/zaisei/vdh2d100000022p0-att/vdh2d100000022tn.pdf#page=46",
+      "label": "案内",
+      "method": "web.open (検索経由)",
+      "status": "ok",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null,
+      "content_type": "application/pdf",
+      "title": "（仮称）複合交通センター完成予想図 "
+    }
+  },
+  "routes": [
+    {
+      "url": "https://www.hokkai.or.jp/nayoro/",
+      "time": "2026-12-30T02:06:44+09:00",
+      "method": "curl",
+      "status": "error",
+      "http": 503,
+      "redirect": "https://www.hokkai.or.jp/nayoro/",
+      "sha256": null,
+      "content_type": null,
+      "ocr_pages": [],
+      "curl_code": 0,
+      "index": 0,
+      "parent": null,
+      "label": "再試行",
+      "depth": null,
+      "title": null,
+      "matches": 0
+    },
+    {
+      "url": "https://city.hokkai.or.jp/~kubinaga/_src/88611097/Nakagawabunkazai_%23Full_edition.pdf?v=1778118558421",
+      "time": "2026-12-30T02:06:54+09:00",
+      "method": "curl",
+      "status": "error",
+      "http": 503,
+      "redirect": "https://city.hokkai.or.jp/~kubinaga/_src/88611097/Nakagawabunkazai_%23Full_edition.pdf",
+      "sha256": null,
+      "content_type": null,
+      "ocr_pages": [],
+      "curl_code": 0,
+      "index": 1,
+      "parent": null,
+      "label": "再試行",
+      "depth": null,
+      "title": null,
+      "matches": 0
+    },
+    {
+      "url": "https://www.city.nayoro.lg.jp/",
+      "time": "2026-12-30T02:07:02+09:00",
+      "method": "curl",
+      "status": "error",
+      "http": 503,
+      "redirect": "https://www.city.nayoro.lg.jp/",
+      "sha256": null,
+      "content_type": null,
+      "ocr_pages": [],
+      "curl_code": 0,
+      "index": 2,
+      "parent": null,
+      "label": "公式トップ候補",
+      "depth": 0,
+      "title": null,
+      "matches": 0
+    }
+  ],
+  "extra": {
+    "query": "名寄市 公式ホームページ トップページ site:city.nayoro.lg.jp",
+    "time": "2026-12-30T02:08:58+09:00",
+    "service": "web.run system2_search_query",
+    "count": 4,
+    "status": "ok",
+    "hits": [
+      {
+        "rank": 1,
+        "url": "https://www.city.nayoro.lg.jp/mobile/section/hisyokoho/public/prkeql000001ly5f-att/prkeql000001lyej.pdf#page=8",
+        "title": "2",
+        "reason": "検索表示による選外または重複"
+      },
+      {
+        "rank": 2,
+        "url": "https://www.city.nayoro.lg.jp/section/library/prkeql000001whz4-att/prkeql000003uzog.pdf#page=4",
+        "title": "2025 年4 月発行 №63",
+        "reason": "検索表示による選外または重複"
+      },
+      {
+        "rank": 3,
+        "url": "https://www.city.nayoro.lg.jp/section/hisyokoho/public/vdh2d10000001ukq-att/vdh2d10000001ur1.pdf#page=1",
+        "title": "　　　火",
+        "reason": "検索表示による選外または重複"
+      },
+      {
+        "rank": 4,
+        "url": "https://www.city.nayoro.lg.jp/section/library/prkeql000001whz4-att/prkeql000003uzog.pdf#page=1",
+        "title": "2025 年4 月発行 №63",
+        "reason": "検索表示による選外または重複"
+      }
+    ]
+  },
+  "browser": {
+    "method": "Chrome 表示確認",
+    "date": "2026-12-30",
+    "url": "https://www.city.nayoro.lg.jp/",
+    "status": "ERR_SSL_UNRECOGNIZED_NAME_ALERT",
+    "http": null,
+    "sha256": null,
+    "ocr_pages": null
+  },
+  "decision": {
+    "note": "旧登録先再取得不可。市公式トップ未達。広報・他地域の協議事例のみ。該否確認案内の原文は未採録。",
+    "next_step": "接続可能な環境で掲載元・担当課を手動確認"
+  }
+}

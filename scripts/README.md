@@ -141,3 +141,11 @@ plan.json は前回 recheck_452/queries.csv と同じ式を除外し、fetches.c
 レビュー済みのUID別JSONを1自治体1行で並べ、python scripts/a3_batch.py "$batch" < reviewed.jsonl で中断再開・基準版との差分検証・台帳更新を行う。再生成は保存ログとscriptsを各入力版にコピーし、python scripts/recheck517.py apply "$batch" を実行。未取得・未検出・未採録を区別し、該否照会の分類は後日行う。
 
 A3全組の再適用検査は、入力版1a8e287の展開先を引数に python scripts/verify_a3.py /path/to/baseline をA3完了版で実行する。
+
+## A4・A5の再試行と経路確認
+
+対象の入力版で `python scripts/routes45.py A4 <入力コミットSHA>` を実行して計画を保存する。A5はA4反映後に同様に作成。末尾に run を付けると前回の取得ログの失敗先と登録先を自治体内で重複排除し、公式トップからの探索も行う。作業用 .routes は非公開。再取得は新しい作業場所で行う。
+
+4式の検索と必要な補足検索は外部の検索接続で実施。順位はA3と同じ。routes の parent は同一配列の index、depth が null なら再試行、0ならトップ。navigation は web.open と web.click による追加確認で r0 から順に再試行先、parent は経路のキー（2850113x は佐用町の検索通番13からのリンク）。browser はブラウザでの補完。取得元により接続状況は異なる。表示成功にはメンテナンス画面等も含み、HTTP応答・転送・ハッシュ等の不明値は null または省略。検索順位外でも経路確認で根拠を得た資料は個別に照合する。
+
+調査時はレビュー済みの自治体別JSONを1行ずつ `python scripts/batch45.py <batch_id>` の標準入力へ渡す。再現検査では当該 plan.json の base を展開し、完了版の scripts と当該ログディレクトリをコピーし、UID別JSONを各1行に圧縮して同じ処理を行う。データのみの再生成は `python scripts/recheck517.py apply <batch_id>`。未収録理由と手動再確認先は各ログの decision を参照。

@@ -1,0 +1,347 @@
+{
+  "uid": "39303",
+  "query": [
+    "田野町 公式サイト サイトマップ 教育委員会 site:tanocho.jp",
+    "site:tanocho.jp \"埋蔵文化財\" (照会 OR 届出 OR 開発 OR 相談)",
+    "site:tanocho.jp (\"包蔵地\" OR \"埋蔵文化財\" OR \"遺跡地図\")",
+    "\"田野町\" \"埋蔵文化財\" 事前確認 教育委員会 申請 -site:sitereports.nabunken.go.jp"
+  ],
+  "time": "2026-12-30T02:06:29+09:00",
+  "service": "web.run system2_search_query",
+  "searches": [
+    {
+      "query": "田野町 公式サイト サイトマップ 教育委員会 site:tanocho.jp",
+      "time": "2026-12-30T02:06:29+09:00",
+      "count": 5,
+      "status": "ok"
+    },
+    {
+      "query": "site:tanocho.jp \"埋蔵文化財\" (照会 OR 届出 OR 開発 OR 相談)",
+      "time": "2026-12-30T02:06:30+09:00",
+      "count": 0,
+      "status": "zero"
+    },
+    {
+      "query": "site:tanocho.jp (\"包蔵地\" OR \"埋蔵文化財\" OR \"遺跡地図\")",
+      "time": "2026-12-30T02:06:30+09:00",
+      "count": 0,
+      "status": "zero"
+    },
+    {
+      "query": "\"田野町\" \"埋蔵文化財\" 事前確認 教育委員会 申請 -site:sitereports.nabunken.go.jp",
+      "time": "2026-12-30T02:06:31+09:00",
+      "count": 4,
+      "status": "ok"
+    }
+  ],
+  "hits": [
+    {
+      "rank": 1,
+      "search": 1,
+      "position": 1,
+      "title": "分類でさがす｜田野町",
+      "url": "https://www.tanocho.jp/life/",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "本文取得失敗"
+    },
+    {
+      "rank": 2,
+      "search": 1,
+      "position": 2,
+      "title": "田野町 - 四国一小さな町",
+      "url": "https://www.tanocho.jp/",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "本文取得失敗"
+    },
+    {
+      "rank": 3,
+      "search": 1,
+      "position": 3,
+      "title": "田野町 - 四国一小さな町",
+      "url": "https://tanocho.jp/",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "検索表示による選外または重複"
+    },
+    {
+      "rank": 4,
+      "search": 1,
+      "position": 4,
+      "title": "分類でさがす｜田野町",
+      "url": "https://tanocho.jp/life/",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "検索表示による選外または重複"
+    },
+    {
+      "rank": 5,
+      "search": 1,
+      "position": 5,
+      "title": "組織でさがす｜田野町",
+      "url": "https://tanocho.jp/soshiki/",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "検索表示による選外または重複"
+    },
+    {
+      "rank": 6,
+      "search": 4,
+      "position": 1,
+      "title": "重点項目２－３　共生社会の確立",
+      "url": "https://www.city.miyazaki.miyazaki.jp/fs/7/8/5/1/3/9/_/785139.pdf#page=21",
+      "old": false,
+      "domain": false,
+      "score": 6,
+      "reason": "検索表示による選外または重複"
+    },
+    {
+      "rank": 7,
+      "search": 4,
+      "position": 2,
+      "title": "教育委員会 - 大分県ホームページ",
+      "url": "https://www.pref.oita.jp/soshiki/80-2.html",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "検索表示による選外または重複"
+    },
+    {
+      "rank": 8,
+      "search": 4,
+      "position": 3,
+      "title": "元野地区遺跡(高野原遺跡) : 県営農地保全整備事業元野地区に伴う埋蔵文化財発掘調査概要報告",
+      "url": "https://ci.nii.ac.jp/ncid/BA36614868",
+      "old": false,
+      "domain": false,
+      "score": 5,
+      "reason": "検索表示による選外または重複"
+    },
+    {
+      "rank": 9,
+      "search": 4,
+      "position": 4,
+      "title": "重点目標５－２ 生きがいを持って学び楽しめるまち",
+      "url": "https://www.city.miyazaki.miyazaki.jp/fs/9/1/8/4/7/_/06-5-2jyuten.pdf#page=16",
+      "old": false,
+      "domain": false,
+      "score": 13,
+      "reason": "wwwなしのトップ→組織でさがす→教育委員会→文化財保護事業で同一記事番号に到達。建造物・史跡の保存紹介"
+    }
+  ],
+  "views": [
+    {
+      "rank": 9,
+      "time": "2026-12-30T02:06:32+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "count": 9,
+  "status": "ok",
+  "navigation": {
+    "トップ": {
+      "url": "https://www.tanocho.jp/",
+      "parent": null,
+      "label": "トップ",
+      "time": "2026-12-30T02:07:09+09:00",
+      "method": "web.open",
+      "status": "error",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null,
+      "content_type": null,
+      "title": null
+    },
+    "r0": {
+      "url": "https://www.tanocho.jp/life/detail.php?hdnKey=146",
+      "parent": null,
+      "label": "再試行",
+      "time": "2026-12-30T02:07:12+09:00",
+      "method": "web.open",
+      "status": "error",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null,
+      "content_type": null,
+      "title": null
+    },
+    "入口": {
+      "time": "2026-12-30T02:07:44+09:00",
+      "parent": null,
+      "url": "https://www.tanocho.jp/",
+      "label": "入口",
+      "method": "web.open (検索経由)",
+      "status": "error",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null,
+      "content_type": null,
+      "title": null
+    },
+    "案内": {
+      "time": "2026-12-30T02:08:13+09:00",
+      "parent": null,
+      "url": "https://www.tanocho.jp/life/",
+      "label": "案内",
+      "method": "web.open (検索経由)",
+      "status": "error",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null,
+      "content_type": null,
+      "title": null
+    },
+    "補足1": {
+      "time": "2026-12-30T02:09:05+09:00",
+      "parent": null,
+      "url": "https://www.tanocho.jp/life/detail.php?hdnKey=146",
+      "label": "補足1",
+      "method": "web.open (検索経由)",
+      "status": "error",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null,
+      "content_type": null,
+      "title": null
+    },
+    "補足5": {
+      "time": "2026-12-30T02:09:06+09:00",
+      "parent": null,
+      "url": "https://www.tanocho.jp/",
+      "label": "補足5",
+      "method": "web.open (検索経由)",
+      "status": "error",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null,
+      "content_type": null,
+      "title": null
+    }
+  },
+  "routes": [
+    {
+      "url": "https://www.tanocho.jp/life/detail.php?hdnKey=146",
+      "time": "2026-12-30T02:06:44+09:00",
+      "method": "curl",
+      "status": "error",
+      "http": 503,
+      "redirect": "https://www.tanocho.jp/life/detail.php",
+      "sha256": null,
+      "content_type": null,
+      "ocr_pages": [],
+      "curl_code": 0,
+      "index": 0,
+      "parent": null,
+      "label": "再試行",
+      "depth": null,
+      "title": null,
+      "matches": 0
+    },
+    {
+      "url": "https://www.tanocho.jp/",
+      "time": "2026-12-30T02:06:50+09:00",
+      "method": "curl",
+      "status": "error",
+      "http": 503,
+      "redirect": "https://www.tanocho.jp/",
+      "sha256": null,
+      "content_type": null,
+      "ocr_pages": [],
+      "curl_code": 0,
+      "index": 1,
+      "parent": null,
+      "label": "公式トップ候補",
+      "depth": 0,
+      "title": null,
+      "matches": 0
+    }
+  ],
+  "extra": {
+    "query": "田野町 公式ホームページ 教育委員会 文化財 田野町役場 site:tanocho.jp",
+    "time": "2026-12-30T02:08:58+09:00",
+    "service": "web.run system2_search_query",
+    "count": 5,
+    "status": "ok",
+    "hits": [
+      {
+        "rank": 1,
+        "url": "https://www.tanocho.jp/life/detail.php?hdnKey=146",
+        "title": "文化財保護事業｜田野町",
+        "reason": "本文取得失敗"
+      },
+      {
+        "rank": 2,
+        "url": "https://tanocho.jp/soshiki/",
+        "title": "組織でさがす｜田野町",
+        "reason": "検索表示による選外または重複"
+      },
+      {
+        "rank": 3,
+        "url": "https://www.tanocho.jp/life/",
+        "title": "分類でさがす｜田野町",
+        "reason": "本文取得失敗"
+      },
+      {
+        "rank": 4,
+        "url": "https://tanocho.jp/life/detail.php?hdnKey=794",
+        "title": "「第50回田野町芸能祭」開催について｜田野町",
+        "reason": "検索表示による選外または重複"
+      },
+      {
+        "rank": 5,
+        "url": "https://www.tanocho.jp/",
+        "title": "田野町 - 四国一小さな町",
+        "reason": "本文取得失敗"
+      }
+    ]
+  },
+  "browser": {
+    "method": "Chrome 表示確認",
+    "date": "2026-12-30",
+    "url": "https://www.tanocho.jp/",
+    "status": "ok",
+    "http": null,
+    "sha256": null,
+    "ocr_pages": null,
+    "path": [
+      [
+        "田野町",
+        "https://tanocho.jp/"
+      ],
+      [
+        "組織でさがす",
+        "https://tanocho.jp/soshiki/"
+      ],
+      [
+        "教育委員会",
+        "https://tanocho.jp/life/list.php?hdnSKBN=C&hdnZoku=1060&hdnJPN=%E6%97%A5%E6%9C%AC%E8%AA%9E"
+      ],
+      [
+        "文化財保護事業",
+        "https://tanocho.jp/life/detail.php?hdnKey=146"
+      ]
+    ]
+  },
+  "decision": {
+    "note": "wwwなしのトップ→組織でさがす→教育委員会→文化財保護事業で同一記事番号に到達。建造物・史跡の保存紹介。該否確認案内の原文は未採録。",
+    "next_step": "別経路で開発前の照会案内を確認"
+  }
+}

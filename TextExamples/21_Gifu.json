@@ -1299,7 +1299,7 @@
       "source_catalog": {
         "collected_url": "https://www.vill.higashishirakawa.gifu.jp/sonsei/iinkai/kyouiku/",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（直接取得失敗・採録可能な代替本文未確保）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },

@@ -1,0 +1,373 @@
+{
+  "uid": "23562",
+  "query": [
+    "東栄町 公式サイト サイトマップ 教育委員会 site:town.toei.aichi.jp",
+    "site:town.toei.aichi.jp \"埋蔵文化財\" (照会 OR 届出 OR 開発 OR 相談)",
+    "site:town.toei.aichi.jp (\"包蔵地\" OR \"埋蔵文化財\" OR \"遺跡地図\")",
+    "\"東栄町\" \"埋蔵文化財\" 事前確認 教育委員会 申請 -site:sitereports.nabunken.go.jp"
+  ],
+  "time": "2026-12-30T02:06:29+09:00",
+  "service": "web.run system2_search_query",
+  "searches": [
+    {
+      "query": "東栄町 公式サイト サイトマップ 教育委員会 site:town.toei.aichi.jp",
+      "time": "2026-12-30T02:06:29+09:00",
+      "count": 5,
+      "status": "ok"
+    },
+    {
+      "query": "site:town.toei.aichi.jp \"埋蔵文化財\" (照会 OR 届出 OR 開発 OR 相談)",
+      "time": "2026-12-30T02:06:30+09:00",
+      "count": 1,
+      "status": "ok"
+    },
+    {
+      "query": "site:town.toei.aichi.jp (\"包蔵地\" OR \"埋蔵文化財\" OR \"遺跡地図\")",
+      "time": "2026-12-30T02:06:30+09:00",
+      "count": 5,
+      "status": "ok"
+    },
+    {
+      "query": "\"東栄町\" \"埋蔵文化財\" 事前確認 教育委員会 申請 -site:sitereports.nabunken.go.jp",
+      "time": "2026-12-30T02:06:31+09:00",
+      "count": 4,
+      "status": "ok"
+    }
+  ],
+  "hits": [
+    {
+      "rank": 1,
+      "search": 1,
+      "position": 1,
+      "title": "サイトマップ/東栄町",
+      "url": "https://www.town.toei.aichi.jp/sitemap/",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "検索表示による選外または重複"
+    },
+    {
+      "rank": 2,
+      "search": 1,
+      "position": 2,
+      "title": "ホーム/東栄町",
+      "url": "https://www.town.toei.aichi.jp/",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "教育課と町勢要覧を再取得。トップ→文化財・スポーツ等→文化・文化財は指定文化財等の紹介、要覧は件数"
+    },
+    {
+      "rank": 3,
+      "search": 1,
+      "position": 3,
+      "title": "教育・文化/東栄町",
+      "url": "https://www.town.toei.aichi.jp/1357.htm",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "検索表示による選外または重複"
+    },
+    {
+      "rank": 4,
+      "search": 1,
+      "position": 4,
+      "title": "教育総務/東栄町",
+      "url": "https://www.town.toei.aichi.jp/1352.htm",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "検索表示による選外または重複"
+    },
+    {
+      "rank": 5,
+      "search": 1,
+      "position": 5,
+      "title": "サイトの考え方/東栄町",
+      "url": "https://www.town.toei.aichi.jp/1039.htm",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "検索表示による選外または重複"
+    },
+    {
+      "rank": 6,
+      "search": 2,
+      "position": 1,
+      "title": "令和2年度主要施策の成果に関する報告書",
+      "url": "https://www.town.toei.aichi.jp/secure/1356/%E4%BB%A4%E5%92%8C%EF%BC%92%E5%B9%B4%E5%BA%A6%E6%95%99%E8%82%B2%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E4%BA%8B%E5%8B%99%E3%81%AE%E7%AE%A1%E7%90%86%E5%8F%8A%E3%81%B3%E5%9F%B7%E8%A1%8C%E3%81%AE%E7%8A%B6%E6%B3%81%E7%82%B9%E6%A4%9C%E3%83%BB%E8%A9%95%E4%BE%A1%E5%A0%B1%E5%91%8A.pdf#page=42",
+      "old": false,
+      "domain": true,
+      "score": 16,
+      "reason": "教育課と町勢要覧を再取得。トップ→文化財・スポーツ等→文化・文化財は指定文化財等の紹介、要覧は件数"
+    },
+    {
+      "rank": 7,
+      "search": 3,
+      "position": 1,
+      "title": "町勢要覧2022",
+      "url": "https://www.town.toei.aichi.jp/secure/1116/tyouseiyouran2022.pdf#page=9",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "教育課と町勢要覧を再取得。トップ→文化財・スポーツ等→文化・文化財は指定文化財等の紹介、要覧は件数"
+    },
+    {
+      "rank": 8,
+      "search": 3,
+      "position": 2,
+      "title": "表 2-3　農道および林道の状況",
+      "url": "https://www.town.toei.aichi.jp/secure/7208/honpen2.pdf#page=19",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "教育課と町勢要覧を再取得。トップ→文化財・スポーツ等→文化・文化財は指定文化財等の紹介、要覧は件数"
+    },
+    {
+      "rank": 9,
+      "search": 3,
+      "position": 3,
+      "title": "令和2年度主要施策の成果に関する報告書",
+      "url": "https://www.town.toei.aichi.jp/secure/1356/%E4%BB%A4%E5%92%8C%EF%BC%92%E5%B9%B4%E5%BA%A6%E6%95%99%E8%82%B2%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E4%BA%8B%E5%8B%99%E3%81%AE%E7%AE%A1%E7%90%86%E5%8F%8A%E3%81%B3%E5%9F%B7%E8%A1%8C%E3%81%AE%E7%8A%B6%E6%B3%81%E7%82%B9%E6%A4%9C%E3%83%BB%E8%A9%95%E4%BE%A1%E5%A0%B1%E5%91%8A.pdf#page=42",
+      "old": false,
+      "domain": true,
+      "score": 16,
+      "reason": "検索表示による選外または重複"
+    },
+    {
+      "rank": 10,
+      "search": 3,
+      "position": 4,
+      "title": "に見えるようになってまいりました。",
+      "url": "https://www.town.toei.aichi.jp/secure/1377/R4.03.10.pdf#page=20",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "検索表示による選外または重複"
+    },
+    {
+      "rank": 11,
+      "search": 3,
+      "position": 5,
+      "title": "<table id=\"e1\">",
+      "url": "https://www.town.toei.aichi.jp/secure/5648/zosyomokuroku.pdf#page=104",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "検索表示による選外または重複"
+    },
+    {
+      "rank": 12,
+      "search": 4,
+      "position": 1,
+      "title": "令和八年 東京都議会都市整備委員会速記録第二号",
+      "url": "https://www.gikai.metro.tokyo.lg.jp/record/urban-development/2026-02.html",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "検索表示による選外または重複"
+    },
+    {
+      "rank": 13,
+      "search": 4,
+      "position": 2,
+      "title": "愛知県文化財年報　１８2022 年度2024年3月愛知県",
+      "url": "https://www.pref.aichi.jp/uploaded/life/575058_2643539_misc.pdf#page=38",
+      "old": false,
+      "domain": false,
+      "score": 6,
+      "reason": "検索表示による選外または重複"
+    },
+    {
+      "rank": 14,
+      "search": 4,
+      "position": 3,
+      "title": "愛知県文化財年報 １8",
+      "url": "https://www.pref.aichi.jp/uploaded/life/516648_2377004_misc.pdf#page=38",
+      "old": false,
+      "domain": false,
+      "score": 6,
+      "reason": "検索表示による選外または重複"
+    },
+    {
+      "rank": 15,
+      "search": 4,
+      "position": 4,
+      "title": "愛知県文化財年報 15",
+      "url": "https://www.pref.aichi.jp/uploaded/life/575058_2643534_misc.pdf#page=45",
+      "old": false,
+      "domain": false,
+      "score": 1,
+      "reason": "検索表示による選外または重複"
+    }
+  ],
+  "views": [
+    {
+      "rank": 6,
+      "time": "2026-12-30T02:06:32+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    },
+    {
+      "rank": 7,
+      "time": "2026-12-30T02:06:32+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    },
+    {
+      "rank": 8,
+      "time": "2026-12-30T02:06:32+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "count": 15,
+  "status": "ok",
+  "navigation": {
+    "トップ": {
+      "url": "https://www.town.toei.aichi.jp/",
+      "parent": null,
+      "label": "トップ",
+      "time": "2026-12-30T02:07:09+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null,
+      "content_type": "text/html",
+      "title": "ホーム/東栄町"
+    },
+    "r0": {
+      "url": "https://www.town.toei.aichi.jp/1258.htm",
+      "parent": null,
+      "label": "再試行",
+      "time": "2026-12-30T02:07:09+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null,
+      "content_type": "text/html",
+      "title": "教育課/東栄町"
+    },
+    "r1": {
+      "url": "https://www.town.toei.aichi.jp/secure/1116/tyouseiyouran2022.pdf",
+      "parent": null,
+      "label": "再試行",
+      "time": "2026-12-30T02:07:10+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null,
+      "content_type": "application/pdf",
+      "title": "町勢要覧2022"
+    },
+    "文化": {
+      "time": "2026-12-30T02:08:06+09:00",
+      "parent": "トップ",
+      "url": "https://www.town.toei.aichi.jp/1353.htm",
+      "label": "文化財・スポーツ・図書室・文化・生涯学習講座",
+      "method": "web.click",
+      "status": "ok",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null,
+      "content_type": "text/html",
+      "title": "文化財・スポーツ・図書室・文化・生涯学習講座/東栄町"
+    },
+    "文化財": {
+      "time": "2026-12-30T02:08:12+09:00",
+      "parent": "文化",
+      "url": "https://www.town.toei.aichi.jp/1693.htm",
+      "label": "文化・文化財",
+      "method": "web.click",
+      "status": "ok",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null,
+      "content_type": "text/html",
+      "title": "文化・文化財/東栄町"
+    }
+  },
+  "routes": [
+    {
+      "url": "https://www.town.toei.aichi.jp/1258.htm",
+      "time": "2026-12-30T02:06:44+09:00",
+      "method": "curl",
+      "status": "error",
+      "http": 302,
+      "redirect": "https://www.town.toei.aichi.jp/1258.htm",
+      "sha256": null,
+      "content_type": null,
+      "ocr_pages": [],
+      "curl_code": 28,
+      "index": 0,
+      "parent": null,
+      "label": "再試行",
+      "depth": null,
+      "title": null,
+      "matches": 0
+    },
+    {
+      "url": "https://www.town.toei.aichi.jp/secure/1116/tyouseiyouran2022.pdf",
+      "time": "2026-12-30T02:06:57+09:00",
+      "method": "curl",
+      "status": "error",
+      "http": 302,
+      "redirect": "https://www.town.toei.aichi.jp/secure/1116/tyouseiyouran2022.pdf",
+      "sha256": null,
+      "content_type": null,
+      "ocr_pages": [],
+      "curl_code": 28,
+      "index": 1,
+      "parent": null,
+      "label": "再試行",
+      "depth": null,
+      "title": null,
+      "matches": 0
+    },
+    {
+      "url": "https://www.town.toei.aichi.jp/",
+      "time": "2026-12-30T02:07:10+09:00",
+      "method": "curl",
+      "status": "error",
+      "http": 302,
+      "redirect": "https://www.town.toei.aichi.jp/",
+      "sha256": null,
+      "content_type": null,
+      "ocr_pages": [],
+      "curl_code": 28,
+      "index": 2,
+      "parent": null,
+      "label": "公式トップ候補",
+      "depth": 0,
+      "title": null,
+      "matches": 0
+    }
+  ],
+  "decision": {
+    "note": "教育課と町勢要覧を再取得。トップ→文化財・スポーツ等→文化・文化財は指定文化財等の紹介、要覧は件数。該否確認案内の原文は未採録。",
+    "next_step": "別経路で開発前の照会案内を確認"
+  }
+}

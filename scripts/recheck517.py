@@ -77,7 +77,19 @@ def check(r):
     u = r["uid"]
     assert Q[u] == r["query"] and r["time"] and r["service"]
     assert r["status"] in ("zero", "ok", "error")
-    a3 = p["group"] == "A3"
+    routes = p["group"] in ("A4","A5")
+    a3 = routes or p["group"] == "A3"
+    if routes:
+        assert [v["url"] for v in r["routes"] if v["depth"] is None] == p["retry"][u]
+        assert [v["url"] for v in r["routes"] if v["depth"]==0] == [p["tops"][u]]
+        for i,url in enumerate(p["retry"][u]):
+            assert r["navigation"]["r"+str(i)]["url"]==url
+        q=p.get("supplement",{}).get("queries",{}).get(u)
+        if q:
+            e=r["extra"]
+            assert e["query"]==q and e["time"] and e["count"]==len(e["hits"])<=5
+            assert e["status"]==("ok" if e["count"] else "zero")
+            assert all(h["rank"]==i and h["reason"] for i,h in enumerate(e["hits"],1))
     if a3:
         assert len(r["searches"]) == len(Q[u]) == 4
         assert [x["query"] for x in r["searches"]] == Q[u]
@@ -91,7 +103,7 @@ def check(r):
     for i, h in enumerate(r["hits"], 1):
         assert i == h["rank"] and h["url"].startswith(("https://", "http://"))
         assert h["reason"] and h["title"]
-    assert len({v["rank"] for v in r["views"]}) <= (3 if a3 else 2)
+    assert len({v["rank"] for v in r["views"]}) <= (4 if routes else 3 if a3 else 2)
     for v in r["views"]:
         assert 1 <= v["rank"] <= r["count"] and v["status"] in ("ok", "error")
     d = r["decision"]
@@ -178,7 +190,7 @@ for u, r in logs.items():
             assert sid not in by_id
             by_id[sid] = dict(uid=u, source_id=sid, url=url)
             sources.append(by_id[sid])
-        state = "再検索・原文収録" if args.batch.startswith("A3-") else "再検索・原文収録（対象限定）"
+        state = "再検索・原文収録" if p["group"] in ("A3","A4","A5") else "再検索・原文収録（対象限定）"
         o["additional_check_source_id"] = sid
         cat["additional_check_url"] = url
         m["retrieved_date"] = date
@@ -200,7 +212,7 @@ for u, r in logs.items():
     t.update(status="done", batch_id=args.batch, updated_on=day,
              outcome="collected" if d.get("rank") else "no_excerpt",
              evidence=str(B / (u+".json")),
-             next_step="適用範囲を保って後日判定" if d.get("rank") else "別語・別ドメインの探索候補")
+             next_step="適用範囲を保って後日判定" if d.get("rank") else d.get("next_step","別語・別ドメインの探索候補"))
 for row in roles:
     assert by_id[row["source_id"]]["uid"] == row["uid"]
 for u in Q:

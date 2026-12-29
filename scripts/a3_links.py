@@ -72,5 +72,6 @@ def run(u):
         h['fetch']=m
         h['reason']='取得不能' if m['status']!='ok' else '関連語未検出' if not m['matches'] else '文脈確認候補'
     (dest/'log').write_text(json.dumps(dict(root=root,candidates=candidates),ensure_ascii=False))
-p=json.loads((Path('SourceMetadata/recheck_517')/sys.argv[1]/'plan.json').read_text())
-with concurrent.futures.ThreadPoolExecutor(10) as pool:list(pool.map(run,p['queries']))
+if __name__=="__main__":
+    p=json.loads((Path('SourceMetadata/recheck_517')/sys.argv[1]/'plan.json').read_text())
+    with concurrent.futures.ThreadPoolExecutor(10) as pool:list(pool.map(run,p['queries']))

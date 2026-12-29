@@ -1,0 +1,408 @@
+{
+  "uid": "28501",
+  "query": [
+    "佐用町 公式サイト サイトマップ 教育委員会 site:town.sayo.hyogo.jp",
+    "site:town.sayo.hyogo.jp \"埋蔵文化財\" (照会 OR 届出 OR 開発 OR 相談)",
+    "site:town.sayo.hyogo.jp (\"包蔵地\" OR \"埋蔵文化財\" OR \"遺跡地図\")",
+    "\"佐用町\" \"埋蔵文化財\" 事前確認 教育委員会 申請 -site:sitereports.nabunken.go.jp"
+  ],
+  "time": "2026-12-30T02:06:29+09:00",
+  "service": "web.run system2_search_query",
+  "searches": [
+    {
+      "query": "佐用町 公式サイト サイトマップ 教育委員会 site:town.sayo.hyogo.jp",
+      "time": "2026-12-30T02:06:29+09:00",
+      "count": 5,
+      "status": "ok"
+    },
+    {
+      "query": "site:town.sayo.hyogo.jp \"埋蔵文化財\" (照会 OR 届出 OR 開発 OR 相談)",
+      "time": "2026-12-30T02:06:30+09:00",
+      "count": 1,
+      "status": "ok"
+    },
+    {
+      "query": "site:town.sayo.hyogo.jp (\"包蔵地\" OR \"埋蔵文化財\" OR \"遺跡地図\")",
+      "time": "2026-12-30T02:06:30+09:00",
+      "count": 4,
+      "status": "ok"
+    },
+    {
+      "query": "\"佐用町\" \"埋蔵文化財\" 事前確認 教育委員会 申請 -site:sitereports.nabunken.go.jp",
+      "time": "2026-12-30T02:06:31+09:00",
+      "count": 5,
+      "status": "ok"
+    }
+  ],
+  "hits": [
+    {
+      "rank": 1,
+      "search": 1,
+      "position": 1,
+      "title": "このホームページについて｜佐用町 公式ホームページ｜絆できらめく ひと･まち･自然 未来へつなぐ 共生の郷 佐用",
+      "url": "https://www.town.sayo.hyogo.jp/cms-sypher/www/help/index.jsp",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "本文取得失敗"
+    },
+    {
+      "rank": 2,
+      "search": 1,
+      "position": 2,
+      "title": "各課・施設情報｜佐用町 公式ホームページ｜絆できらめく ひと･まち･自然 未来へつなぐ 共生の郷 佐用",
+      "url": "https://www.town.sayo.hyogo.jp/cms-sypher/www/section/index.jsp",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "検索表示による選外または重複"
+    },
+    {
+      "rank": 3,
+      "search": 1,
+      "position": 3,
+      "title": "教育課　企画総務室｜各課・施設情報｜佐用町 公式ホームページ｜絆できらめく ひと･まち･自然 未来へつなぐ 共生の郷 佐用",
+      "url": "https://www.town.sayo.hyogo.jp/cms-sypher/www/section/detail.jsp?id=33",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "検索表示による選外または重複"
+    },
+    {
+      "rank": 4,
+      "search": 1,
+      "position": 4,
+      "title": "連絡先一覧｜各課・施設情報｜佐用町 公式ホームページ｜絆できらめく ひと･まち･自然 未来へつなぐ 共生の郷 佐用",
+      "url": "https://www.town.sayo.hyogo.jp/cms-sypher/www/section/contact_list.jsp",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "検索表示による選外または重複"
+    },
+    {
+      "rank": 5,
+      "search": 1,
+      "position": 5,
+      "title": "町民の方へ　こんな時は [育児・教育]の一覧｜各課・施設情報｜佐用町 公式ホームページ｜絆できらめく ひと･まち･自然 未来へつなぐ 共生の郷 佐用",
+      "url": "https://www.town.sayo.hyogo.jp/cms-sypher/www/section/result.jsp?key=&life_genre=002&life_genre_top=&life_supergenre=1",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "検索表示による選外または重複"
+    },
+    {
+      "rank": 6,
+      "search": 2,
+      "position": 1,
+      "title": "申請書ダウンロードの高評価記事ランキングの一覧｜申請書ダウンロード｜佐用町 公式ホームページ",
+      "url": "https://www.town.sayo.hyogo.jp/cms-sypher/www/service/dl_result.jsp?genre=&institution_id=&key=&life_genre=&p=10&section_id=&type=rank",
+      "old": false,
+      "domain": true,
+      "score": 16,
+      "reason": "本文取得失敗"
+    },
+    {
+      "rank": 7,
+      "search": 3,
+      "position": 1,
+      "title": "佐用町行財政改革大綱（第５次　令和８～１２年度）　個別実施計画",
+      "url": "https://www.town.sayo.hyogo.jp/cms-sypher/open_imgs/info/0000027502.pdf#page=13",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "検索表示による選外または重複"
+    },
+    {
+      "rank": 8,
+      "search": 3,
+      "position": 2,
+      "title": "申請書ダウンロードの高評価記事ランキングの一覧｜申請書ダウンロード｜佐用町 公式ホームページ",
+      "url": "https://www.town.sayo.hyogo.jp/cms-sypher/www/service/dl_result.jsp?genre=&institution_id=&key=&life_genre=&p=10&section_id=&type=rank",
+      "old": false,
+      "domain": true,
+      "score": 16,
+      "reason": "本文取得失敗"
+    },
+    {
+      "rank": 9,
+      "search": 3,
+      "position": 3,
+      "title": "## 1　採用職種・採用予定人数・職務内容",
+      "url": "https://www.town.sayo.hyogo.jp/cms-sypher/open_imgs/info/0000026368.pdf#page=2",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "検索表示による選外または重複"
+    },
+    {
+      "rank": 10,
+      "search": 3,
+      "position": 4,
+      "title": "1　採用職種・採用予定人数・職務内容",
+      "url": "https://www.town.sayo.hyogo.jp/cms-sypher/open_imgs/info/0000027430.pdf#page=2",
+      "old": false,
+      "domain": true,
+      "score": 9,
+      "reason": "検索表示による選外または重複"
+    },
+    {
+      "rank": 11,
+      "search": 4,
+      "position": 1,
+      "title": "埋蔵文化発掘届出について(文化財保護法第93条)｜手続き・申請・業務｜佐用町 公式ホームページ｜絆できらめく ひと･まち･自然 未来へつなぐ 共生の郷 佐用",
+      "url": "https://www.town.sayo.lg.jp/cms-sypher/www/service/detail.jsp?id=945",
+      "old": false,
+      "domain": false,
+      "score": 17,
+      "reason": "別資料を採用"
+    },
+    {
+      "rank": 12,
+      "search": 4,
+      "position": 2,
+      "title": "県内教育委員会等埋蔵文化財担当一覧",
+      "url": "https://www.hyogo-koukohaku.jp/modules/xelfinder/index.php/view/40/guide_book.pdf#page=140",
+      "old": false,
+      "domain": false,
+      "score": 5,
+      "reason": "検索表示による選外または重複"
+    },
+    {
+      "rank": 13,
+      "search": 4,
+      "position": 3,
+      "title": "教育課　企画総務室の一覧｜手続き・申請・業務｜佐用町 公式ホームページ｜絆できらめく ひと･まち･自然 未来へつなぐ 共生の郷 佐用",
+      "url": "https://www.town.sayo.lg.jp/cms-sypher/www/service/result.jsp?section_id=33",
+      "old": false,
+      "domain": false,
+      "score": 13,
+      "reason": "採録元または掲載元"
+    },
+    {
+      "rank": 14,
+      "search": 4,
+      "position": 4,
+      "title": "ご存知ですか？文化財保護法",
+      "url": "https://www.town.sayo.lg.jp/kouhou_sayo/sayo200808.pdf#page=8",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "検索表示による選外または重複"
+    },
+    {
+      "rank": 15,
+      "search": 4,
+      "position": 5,
+      "title": "第２章　利神城跡の周辺環境",
+      "url": "https://www.town.sayo.lg.jp/kyouikuiinkai/ann.pdf#page=27",
+      "old": false,
+      "domain": false,
+      "score": 13,
+      "reason": "検索表示による選外または重複"
+    }
+  ],
+  "views": [
+    {
+      "rank": 11,
+      "time": "2026-12-30T02:06:32+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "text/html",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    },
+    {
+      "rank": 6,
+      "time": "2026-12-30T02:06:32+09:00",
+      "method": "web.open",
+      "status": "error",
+      "content_type": null,
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    },
+    {
+      "rank": 13,
+      "time": "2026-12-30T02:06:32+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "text/html",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "count": 15,
+  "status": "ok",
+  "navigation": {
+    "トップ": {
+      "url": "https://www.town.sayo.hyogo.jp/",
+      "parent": null,
+      "label": "トップ",
+      "time": "2026-12-30T02:07:09+09:00",
+      "method": "web.open",
+      "status": "error",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null,
+      "content_type": null,
+      "title": null
+    },
+    "r0": {
+      "url": "https://www.town.sayo.hyogo.jp/cms-sypher/www/service/dl_result.jsp?genre=&institution_id=&key=&life_genre=&p=10&section_id=&type=rank",
+      "parent": null,
+      "label": "再試行",
+      "time": "2026-12-30T02:07:09+09:00",
+      "method": "web.open",
+      "status": "error",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null,
+      "content_type": null,
+      "title": null
+    },
+    "入口": {
+      "time": "2026-12-30T02:07:44+09:00",
+      "parent": null,
+      "url": "https://www.town.sayo.hyogo.jp/cms-sypher/www/help/index.jsp",
+      "label": "入口",
+      "method": "web.open (検索経由)",
+      "status": "error",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null,
+      "content_type": null,
+      "title": null
+    },
+    "ホーム": {
+      "time": "2026-12-30T02:08:06+09:00",
+      "parent": "2850113x",
+      "url": "https://www.town.sayo.lg.jp/cms-sypher/www/normal_top.jsp",
+      "label": "総合トップ",
+      "method": "web.click",
+      "status": "ok",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null,
+      "content_type": "text/html",
+      "title": "佐用町 公式ホームページ｜絆できらめく ひと･まち･自然 未来へつなぐ 共生の郷 佐用"
+    },
+    "サイトマップ": {
+      "time": "2026-12-30T02:08:12+09:00",
+      "parent": "ホーム",
+      "url": "https://www.town.sayo.lg.jp/cms-sypher/www/common/sitemap.jsp",
+      "label": "サイトマップ",
+      "method": "web.click",
+      "status": "ok",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null,
+      "content_type": "text/html",
+      "title": "サイトマップ｜佐用町 公式ホームページ｜絆できらめく ひと･まち･自然 未来へつなぐ 共生の郷 佐用"
+    },
+    "様式": {
+      "time": "2026-12-30T02:08:25+09:00",
+      "parent": "サイトマップ",
+      "url": "https://www.town.sayo.lg.jp/cms-sypher/www/service/dl_index.jsp",
+      "label": "申請書ダウンロード",
+      "method": "web.click",
+      "status": "ok",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null,
+      "content_type": "text/html",
+      "title": "申請書ダウンロード｜手続き・申請・業務｜佐用町 公式ホームページ｜絆できらめく ひと･まち･自然 未来へつなぐ 共生の郷 佐用"
+    },
+    "教育課": {
+      "time": "2026-12-30T02:08:32+09:00",
+      "parent": "様式",
+      "url": "https://www.town.sayo.lg.jp/cms-sypher/www/service/result.jsp?section_id=33",
+      "label": "教育課　企画総務室",
+      "method": "web.click",
+      "status": "ok",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null,
+      "content_type": "text/html",
+      "title": "教育課　企画総務室の一覧｜手続き・申請・業務｜佐用町 公式ホームページ｜絆できらめく ひと･まち･自然 未来へつなぐ 共生の郷 佐用"
+    },
+    "照会": {
+      "time": "2026-12-30T02:08:37+09:00",
+      "parent": "教育課",
+      "url": "https://www.town.sayo.lg.jp/cms-sypher/www/service/detail.jsp?id=944",
+      "label": "埋蔵文化財所在の有無について",
+      "method": "web.click",
+      "status": "ok",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null,
+      "content_type": "text/html",
+      "title": "埋蔵文化財所在の有無について｜手続き・申請・業務｜佐用町 公式ホームページ｜絆できらめく ひと･まち･自然 未来へつなぐ 共生の郷 佐用"
+    }
+  },
+  "supplement": {
+    "rank": 13,
+    "url": "https://www.town.sayo.lg.jp/cms-sypher/www/service/detail.jsp?id=944",
+    "time": "2026-12-30T02:07:26+09:00",
+    "method": "web.click",
+    "status": "ok",
+    "content_type": "text/html"
+  },
+  "routes": [
+    {
+      "url": "https://www.town.sayo.hyogo.jp/cms-sypher/www/service/dl_result.jsp?genre=&institution_id=&key=&life_genre=&p=10&section_id=&type=rank",
+      "time": "2026-12-30T02:06:44+09:00",
+      "method": "curl",
+      "status": "error",
+      "http": 503,
+      "redirect": "https://www.town.sayo.hyogo.jp/cms-sypher/www/service/dl_result.jsp",
+      "sha256": null,
+      "content_type": null,
+      "ocr_pages": [],
+      "curl_code": 0,
+      "index": 0,
+      "parent": null,
+      "label": "再試行",
+      "depth": null,
+      "title": null,
+      "matches": 0
+    },
+    {
+      "url": "https://www.town.sayo.hyogo.jp/",
+      "time": "2026-12-30T02:06:51+09:00",
+      "method": "curl",
+      "status": "error",
+      "http": 503,
+      "redirect": "https://www.town.sayo.hyogo.jp/",
+      "sha256": null,
+      "content_type": null,
+      "ocr_pages": [],
+      "curl_code": 0,
+      "index": 1,
+      "parent": null,
+      "label": "公式トップ候補",
+      "depth": 0,
+      "title": null,
+      "matches": 0
+    }
+  ],
+  "decision": {
+    "rank": 13,
+    "linked_url": "https://www.town.sayo.lg.jp/cms-sypher/www/service/detail.jsp?id=944",
+    "title": "埋蔵文化財所在の有無について",
+    "quote": "開発事業計画地が埋蔵文化財包蔵地であるか照会をしていただくための書類です。\n提出方法 教育委員会事務局へ直接持参していただくか、ファクスもしくはメールで送信してください\n提出者 本人(代理可)\n提出部数 1部\n手数料 無料\n受付期間(受付時間) 随時(平日の9時から17時)\n関連書類\n埋蔵文化財の有無照会(1号様式) (Word形式：43KB)",
+    "note": "現行トップ→サイトマップ→申請書ダウンロード→教育課 企画総務室→照会案内。持参・ファクス・メールと1号様式のリンクを確認。93条届出とは別。"
+  }
+}

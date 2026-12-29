@@ -1,0 +1,498 @@
+{
+  "uid": "36404",
+  "query": [
+    "板野町 公式サイト サイトマップ 教育委員会 site:town.itano.tokushima.jp",
+    "site:town.itano.tokushima.jp \"埋蔵文化財\" (照会 OR 届出 OR 開発 OR 相談)",
+    "site:town.itano.tokushima.jp (\"包蔵地\" OR \"埋蔵文化財\" OR \"遺跡地図\")",
+    "\"板野町\" \"埋蔵文化財\" 事前確認 教育委員会 申請 -site:sitereports.nabunken.go.jp"
+  ],
+  "time": "2026-12-30T02:06:29+09:00",
+  "service": "web.run system2_search_query",
+  "searches": [
+    {
+      "query": "板野町 公式サイト サイトマップ 教育委員会 site:town.itano.tokushima.jp",
+      "time": "2026-12-30T02:06:29+09:00",
+      "count": 5,
+      "status": "ok"
+    },
+    {
+      "query": "site:town.itano.tokushima.jp \"埋蔵文化財\" (照会 OR 届出 OR 開発 OR 相談)",
+      "time": "2026-12-30T02:06:30+09:00",
+      "count": 5,
+      "status": "ok"
+    },
+    {
+      "query": "site:town.itano.tokushima.jp (\"包蔵地\" OR \"埋蔵文化財\" OR \"遺跡地図\")",
+      "time": "2026-12-30T02:06:30+09:00",
+      "count": 5,
+      "status": "ok"
+    },
+    {
+      "query": "\"板野町\" \"埋蔵文化財\" 事前確認 教育委員会 申請 -site:sitereports.nabunken.go.jp",
+      "time": "2026-12-30T02:06:31+09:00",
+      "count": 5,
+      "status": "ok"
+    }
+  ],
+  "hits": [
+    {
+      "rank": 1,
+      "search": 1,
+      "position": 1,
+      "title": "教育 | 板野町",
+      "url": "https://www.town.itano.tokushima.jp/bunya/kyoiku/kyouiku/",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "本文取得失敗"
+    },
+    {
+      "rank": 2,
+      "search": 1,
+      "position": 2,
+      "title": "教育委員会 | 板野町",
+      "url": "https://www.town.itano.tokushima.jp/soshiki/kyouiku/keikaku%20torikumi/",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "検索表示による選外または重複"
+    },
+    {
+      "rank": 3,
+      "search": 1,
+      "position": 3,
+      "title": "お問い合わせ | 板野町",
+      "url": "https://www.town.itano.tokushima.jp/add/add.html",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "本文取得失敗"
+    },
+    {
+      "rank": 4,
+      "search": 1,
+      "position": 4,
+      "title": "板野町",
+      "url": "https://www.town.itano.tokushima.jp/",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "本文取得失敗"
+    },
+    {
+      "rank": 5,
+      "search": 1,
+      "position": 5,
+      "title": "板野町の紹介 | 板野町",
+      "url": "https://www.town.itano.tokushima.jp/syokai/",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "検索表示による選外または重複"
+    },
+    {
+      "rank": 6,
+      "search": 2,
+      "position": 1,
+      "title": "申請書ダウンロード | 板野町",
+      "url": "https://www.town.itano.tokushima.jp/bunya/shinsei/",
+      "old": false,
+      "domain": true,
+      "score": 16,
+      "reason": "本文取得失敗"
+    },
+    {
+      "rank": 7,
+      "search": 2,
+      "position": 2,
+      "title": "新着記事-ポータル | 板野町",
+      "url": "https://www.town.itano.tokushima.jp/shinchaku-portal/index.p10.html?page=10",
+      "old": false,
+      "domain": true,
+      "score": 16,
+      "reason": "本文取得失敗"
+    },
+    {
+      "rank": 8,
+      "search": 2,
+      "position": 3,
+      "title": "総務課からのお知らせ | 板野町",
+      "url": "https://www.town.itano.tokushima.jp/soumu/index.p10.html?page=10",
+      "old": false,
+      "domain": true,
+      "score": 16,
+      "reason": "本文取得失敗"
+    },
+    {
+      "rank": 9,
+      "search": 2,
+      "position": 4,
+      "title": "文化の館 | 板野町",
+      "url": "https://www.town.itano.tokushima.jp/soshiki/bunka/",
+      "old": false,
+      "domain": true,
+      "score": 16,
+      "reason": "本文取得失敗"
+    },
+    {
+      "rank": 10,
+      "search": 2,
+      "position": 5,
+      "title": "新着情報 | 板野町",
+      "url": "https://www.town.itano.tokushima.jp/shinchaku/index.p10.html?page=10",
+      "old": false,
+      "domain": true,
+      "score": 16,
+      "reason": "検索表示による選外または重複"
+    },
+    {
+      "rank": 11,
+      "search": 3,
+      "position": 1,
+      "title": "Microsoft Word - 07 ネーミングライツ施設概要（郡頭の郷）",
+      "url": "https://www.town.itano.tokushima.jp/docs/2018081400013/files/07_gaiyo_kouzunosato_2404.pdf#page=1",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "検索表示による選外または重複"
+    },
+    {
+      "rank": 12,
+      "search": 3,
+      "position": 2,
+      "title": "# ネーミングライツ事業の施設概要",
+      "url": "https://www.town.itano.tokushima.jp/docs/2018081400013/files/07_gaiyo_kouzunosato_1101.pdf#page=1",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "検索表示による選外または重複"
+    },
+    {
+      "rank": 13,
+      "search": 3,
+      "position": 3,
+      "title": "<8D4C95F182A282BD82CC3438357031382E656361>",
+      "url": "https://www.town.itano.tokushima.jp/_files/00003261/sugao_485.pdf#page=10",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "検索表示による選外または重複"
+    },
+    {
+      "rank": 14,
+      "search": 3,
+      "position": 4,
+      "title": "申請書ダウンロード | 板野町",
+      "url": "https://www.town.itano.tokushima.jp/bunya/shinsei/",
+      "old": false,
+      "domain": true,
+      "score": 16,
+      "reason": "本文取得失敗"
+    },
+    {
+      "rank": 15,
+      "search": 3,
+      "position": 5,
+      "title": "文化の館 | 板野町",
+      "url": "https://www.town.itano.tokushima.jp/soshiki/bunka/",
+      "old": false,
+      "domain": true,
+      "score": 16,
+      "reason": "本文取得失敗"
+    },
+    {
+      "rank": 16,
+      "search": 4,
+      "position": 1,
+      "title": "概要｜レキシルとくしま",
+      "url": "https://www.pref.tokushima.lg.jp/rekishiru/introduce/",
+      "old": false,
+      "domain": false,
+      "score": 1,
+      "reason": "検索表示による選外または重複"
+    },
+    {
+      "rank": 17,
+      "search": 4,
+      "position": 2,
+      "title": "概要｜レキシルとくしま",
+      "url": "https://www.pref.tokushima.lg.jp/rekishiru/introduce",
+      "old": false,
+      "domain": false,
+      "score": 1,
+      "reason": "検索表示による選外または重複"
+    },
+    {
+      "rank": 18,
+      "search": 4,
+      "position": 3,
+      "title": "埋蔵文化財総合センター - 徳島県",
+      "url": "https://maps.pref.tokushima.lg.jp/ud/search/facility_100.html",
+      "old": false,
+      "domain": false,
+      "score": 5,
+      "reason": "検索表示による選外または重複"
+    },
+    {
+      "rank": 19,
+      "search": 4,
+      "position": 4,
+      "title": "教育委員会 | 上板町",
+      "url": "https://www.townkamiita.jp/soshiki/kyouiku/kyoikuiinkai/",
+      "old": false,
+      "domain": false,
+      "score": 13,
+      "reason": "検索表示による選外または重複"
+    },
+    {
+      "rank": 20,
+      "search": 4,
+      "position": 5,
+      "title": "徳島県立埋蔵文化財総合センター / 徳島県 -〖JAPAN 47 GO〗",
+      "url": "https://www.japan47go.travel/ja/detail/3a7debab-d06a-45d3-b4fe-3d282b1c348a",
+      "old": false,
+      "domain": false,
+      "score": 5,
+      "reason": "検索表示による選外または重複"
+    }
+  ],
+  "views": [
+    {
+      "rank": 6,
+      "time": "2026-12-30T02:06:32+09:00",
+      "method": "web.open",
+      "status": "error",
+      "content_type": null,
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    },
+    {
+      "rank": 7,
+      "time": "2026-12-30T02:06:32+09:00",
+      "method": "web.open",
+      "status": "error",
+      "content_type": null,
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    },
+    {
+      "rank": 8,
+      "time": "2026-12-30T02:06:32+09:00",
+      "method": "web.open",
+      "status": "error",
+      "content_type": null,
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "count": 20,
+  "status": "ok",
+  "navigation": {
+    "トップ": {
+      "url": "https://www.town.itano.tokushima.jp/",
+      "parent": null,
+      "label": "トップ",
+      "time": "2026-12-30T02:07:09+09:00",
+      "method": "web.open",
+      "status": "error",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null,
+      "content_type": null,
+      "title": null
+    },
+    "r0": {
+      "url": "https://www.town.itano.tokushima.jp/add/add.html",
+      "parent": null,
+      "label": "再試行",
+      "time": "2026-12-30T02:07:11+09:00",
+      "method": "web.open",
+      "status": "error",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null,
+      "content_type": null,
+      "title": null
+    },
+    "r1": {
+      "url": "https://www.town.itano.tokushima.jp/bunya/shinsei/",
+      "parent": null,
+      "label": "再試行",
+      "time": "2026-12-30T02:07:14+09:00",
+      "method": "web.open",
+      "status": "error",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null,
+      "content_type": null,
+      "title": null
+    },
+    "入口": {
+      "time": "2026-12-30T02:07:44+09:00",
+      "parent": null,
+      "url": "https://www.town.itano.tokushima.jp/bunya/kyoiku/kyouiku/",
+      "label": "入口",
+      "method": "web.open (検索経由)",
+      "status": "error",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null,
+      "content_type": null,
+      "title": null
+    },
+    "案内": {
+      "time": "2026-12-30T02:08:13+09:00",
+      "parent": null,
+      "url": "https://www.town.itano.tokushima.jp/soshiki/bunka/",
+      "label": "案内",
+      "method": "web.open (検索経由)",
+      "status": "error",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null,
+      "content_type": null,
+      "title": null
+    },
+    "補足1": {
+      "time": "2026-12-30T02:09:05+09:00",
+      "parent": null,
+      "url": "https://www.town.itano.tokushima.jp/soshiki/bunka/",
+      "label": "補足1",
+      "method": "web.open (検索経由)",
+      "status": "error",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null,
+      "content_type": null,
+      "title": null
+    },
+    "補足2": {
+      "time": "2026-12-30T02:09:06+09:00",
+      "parent": null,
+      "url": "https://www.town.itano.tokushima.jp/bunya/shinsei/",
+      "label": "補足2",
+      "method": "web.open (検索経由)",
+      "status": "error",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null,
+      "content_type": null,
+      "title": null
+    }
+  },
+  "routes": [
+    {
+      "url": "https://www.town.itano.tokushima.jp/add/add.html",
+      "time": "2026-12-30T02:06:44+09:00",
+      "method": "curl",
+      "status": "error",
+      "http": 503,
+      "redirect": "https://www.town.itano.tokushima.jp/add/add.html",
+      "sha256": null,
+      "content_type": null,
+      "ocr_pages": [],
+      "curl_code": 0,
+      "index": 0,
+      "parent": null,
+      "label": "再試行",
+      "depth": null,
+      "title": null,
+      "matches": 0
+    },
+    {
+      "url": "https://www.town.itano.tokushima.jp/bunya/shinsei/",
+      "time": "2026-12-30T02:06:51+09:00",
+      "method": "curl",
+      "status": "error",
+      "http": 503,
+      "redirect": "https://www.town.itano.tokushima.jp/bunya/shinsei/",
+      "sha256": null,
+      "content_type": null,
+      "ocr_pages": [],
+      "curl_code": 0,
+      "index": 1,
+      "parent": null,
+      "label": "再試行",
+      "depth": null,
+      "title": null,
+      "matches": 0
+    },
+    {
+      "url": "https://www.town.itano.tokushima.jp/",
+      "time": "2026-12-30T02:06:56+09:00",
+      "method": "curl",
+      "status": "error",
+      "http": 503,
+      "redirect": "https://www.town.itano.tokushima.jp/",
+      "sha256": null,
+      "content_type": null,
+      "ocr_pages": [],
+      "curl_code": 0,
+      "index": 2,
+      "parent": null,
+      "label": "公式トップ候補",
+      "depth": 0,
+      "title": null,
+      "matches": 0
+    }
+  ],
+  "extra": {
+    "query": "板野町 \"埋蔵文化財包蔵地内における届出について\" 文化の館 板野町ホームページ",
+    "time": "2026-12-30T02:08:58+09:00",
+    "service": "web.run system2_search_query",
+    "count": 4,
+    "status": "ok",
+    "hits": [
+      {
+        "rank": 1,
+        "url": "https://www.town.itano.tokushima.jp/soshiki/bunka/",
+        "title": "文化の館 | 板野町",
+        "reason": "本文取得失敗"
+      },
+      {
+        "rank": 2,
+        "url": "https://www.town.itano.tokushima.jp/bunya/shinsei/",
+        "title": "申請書ダウンロード | 板野町",
+        "reason": "本文取得失敗"
+      },
+      {
+        "rank": 3,
+        "url": "https://www.town.itano.tokushima.jp/bunya/gyoseimachizukuri/",
+        "title": "行政・まちづくり | 板野町",
+        "reason": "検索表示による選外または重複"
+      },
+      {
+        "rank": 4,
+        "url": "https://www.town.itano.tokushima.jp/shinchaku/index.p10.html?page=10",
+        "title": "新着情報 | 板野町",
+        "reason": "検索表示による選外または重複"
+      }
+    ]
+  },
+  "browser": {
+    "method": "Chrome 表示確認",
+    "date": "2026-12-30",
+    "url": "https://www.town.itano.tokushima.jp/",
+    "status": "ERR_CERT_AUTHORITY_INVALID",
+    "http": null,
+    "sha256": null,
+    "ocr_pages": null
+  },
+  "decision": {
+    "note": "公式トップ未達。申請書ダウンロード・文化の館に包蔵地内の届出案内の検索表示あり、本文未取得。該否確認案内の原文は未採録。",
+    "next_step": "接続可能な環境で掲載元・担当課を手動確認"
+  }
+}
