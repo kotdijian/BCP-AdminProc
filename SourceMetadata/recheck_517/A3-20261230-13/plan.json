@@ -1,0 +1,126 @@
+{
+  "batch_id": "A3-20261230-13",
+  "base": "827253b1cc8d7e45575ed9f17fe70c125c9975e8",
+  "group": "A3",
+  "scope": "4式各上位5件。前回取得URLを照合し未取得の公式案内・添付・様式を優先。登録先のリンクも調査し、検索候補を最大3件開き、必要時にリンクや該当頁を追跡。検索断片のみでは採録しない。",
+  "queries": {
+    "39344": [
+      "site:town.otoyo.kochi.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "site:town.otoyo.kochi.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "高知県 \"大豊町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "site:town.otoyo.kochi.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+    ],
+    "39363": [
+      "site:town.tosa.kochi.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "site:town.tosa.kochi.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "高知県 \"土佐町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "site:town.tosa.kochi.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+    ],
+    "39364": [
+      "site:vill.okawa.kochi.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "site:vill.okawa.kochi.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "高知県 \"大川村\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "site:vill.okawa.kochi.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+    ],
+    "39405": [
+      "site:town.yusuhara.lg.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "site:town.yusuhara.lg.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "高知県 \"梼原町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "site:town.yusuhara.lg.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+    ],
+    "39411": [
+      "site:town.kochi-tsuno.lg.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "site:town.kochi-tsuno.lg.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "高知県 \"津野町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "site:town.kochi-tsuno.lg.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+    ],
+    "39424": [
+      "site:town.otsuki.kochi.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "site:town.otsuki.kochi.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "高知県 \"大月町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "site:town.otsuki.kochi.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+    ],
+    "39427": [
+      "site:vill.mihara.kochi.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "site:vill.mihara.kochi.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "高知県 \"三原村\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "site:vill.mihara.kochi.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+    ],
+    "40342": [
+      "site:town.sasaguri.fukuoka.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "site:town.sasaguri.fukuoka.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "福岡県 \"篠栗町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "site:town.sasaguri.fukuoka.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+    ],
+    "42321": [
+      "site:town.higashisonogi.lg.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "site:town.higashisonogi.lg.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "長崎県 \"東彼杵町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "site:town.higashisonogi.lg.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+    ],
+    "42322": [
+      "site:kawatana.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "site:kawatana.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "長崎県 \"川棚町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "site:kawatana.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+    ]
+  },
+  "references": {
+    "39344": "https://www.town.otoyo.kochi.jp/download/?fid=2415&id=4&t=DWNLD",
+    "39363": "https://www.town.tosa.kochi.jp/life/detail.php?hdnKey=426",
+    "39364": "https://www.vill.okawa.kochi.jp/life/list.php?hdnJPN=%EF%BF%BD%EF%BF%BD%EF%BF%BD%DC%B8%EF%BF%BD&hdnSKBN=C&hdnZoku=1004",
+    "39405": "https://www.town.yusuhara.lg.jp/download/?fid=3130&id=256&t=KHN",
+    "39411": "https://town.kochi-tsuno.lg.jp/kurashi/telephone?doing_wp_cron=1797022176.6546769142150878906250",
+    "39424": "https://www.town.otsuki.kochi.jp/life/dtl.php?hdnKey=1169",
+    "39427": "https://www.vill.mihara.kochi.jp/kyouiku/info/detail.php?hdnKey=179",
+    "40342": "https://www.town.sasaguri.fukuoka.jp/soshiki/somu/2/5/1441.html",
+    "42321": "https://www.town.higashisonogi.lg.jp/soshiki/somuka/1/273.html",
+    "42322": "https://www.kawatana.jp/"
+  },
+  "previous": {
+    "39344": [
+      "https://www.town.otoyo.kochi.jp/download/?fid=10860&id=1363&t=LD",
+      "https://www.town.otoyo.kochi.jp/download/?fid=2415&id=4&t=DWNLD"
+    ],
+    "39363": [
+      "https://www.town.tosa.kochi.jp/life/detail.php?hdnKey=426"
+    ],
+    "39364": [
+      "https://www.vill.okawa.kochi.jp/life/list.php?hdnJPN=%EF%BF%BD%EF%BF%BD%EF%BF%BD%DC%B8%EF%BF%BD&hdnSKBN=C&hdnZoku=1004"
+    ],
+    "39405": [
+      "https://www.town.yusuhara.lg.jp/download/?fid=3130&id=256&t=KHN"
+    ],
+    "39411": [
+      "https://town.kochi-tsuno.lg.jp/kurashi/telephone?doing_wp_cron=1797022176.6546769142150878906250"
+    ],
+    "39424": [
+      "https://www.town.otsuki.kochi.jp/download/?fid=13636&id=1985&t=LD",
+      "https://www.town.otsuki.kochi.jp/life/dtl.php?hdnKey=1169"
+    ],
+    "39427": [
+      "https://www.vill.mihara.kochi.jp/kyouiku/info/detail.php?hdnKey=179"
+    ],
+    "40342": [
+      "https://www.town.sasaguri.fukuoka.jp/soshiki/somu/2/5/1441.html"
+    ],
+    "42321": [
+      "https://www.town.higashisonogi.lg.jp/soshiki/somuka/1/273.html"
+    ],
+    "42322": [
+      "https://www.kawatana.jp/"
+    ]
+  },
+  "domains": {
+    "39344": "town.otoyo.kochi.jp",
+    "39363": "town.tosa.kochi.jp",
+    "39364": "vill.okawa.kochi.jp",
+    "39405": "town.yusuhara.lg.jp",
+    "39411": "town.kochi-tsuno.lg.jp",
+    "39424": "town.otsuki.kochi.jp",
+    "39427": "vill.mihara.kochi.jp",
+    "40342": "town.sasaguri.fukuoka.jp",
+    "42321": "town.higashisonogi.lg.jp",
+    "42322": "kawatana.jp"
+  }
+}

@@ -1,0 +1,259 @@
+{
+  "uid": "40342",
+  "query": [
+    "site:town.sasaguri.fukuoka.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+    "site:town.sasaguri.fukuoka.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+    "福岡県 \"篠栗町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+    "site:town.sasaguri.fukuoka.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+  ],
+  "time": "2026-12-30T01:58:36+09:00",
+  "service": "web.run system2_search_query",
+  "searches": [
+    {
+      "query": "site:town.sasaguri.fukuoka.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "time": "2026-12-30T01:58:36+09:00",
+      "count": 4,
+      "status": "ok"
+    },
+    {
+      "query": "site:town.sasaguri.fukuoka.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "time": "2026-12-30T01:58:37+09:00",
+      "count": 2,
+      "status": "ok"
+    },
+    {
+      "query": "福岡県 \"篠栗町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "time": "2026-12-30T01:58:38+09:00",
+      "count": 5,
+      "status": "ok"
+    },
+    {
+      "query": "site:town.sasaguri.fukuoka.jp (\"埋蔵文化財\" OR \"包蔵地\")",
+      "time": "2026-12-30T01:58:39+09:00",
+      "count": 4,
+      "status": "ok"
+    }
+  ],
+  "hits": [
+    {
+      "rank": 1,
+      "search": 1,
+      "position": 1,
+      "title": "令和6･7･8年度篠栗町入札参加資格申請者一覧（測量・建設コンサルタント等）",
+      "url": "https://www.town.sasaguri.fukuoka.jp/material/files/group/7/R6-8_list_consulR70606.pdf#page=10",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "入札参加者の社名等"
+    },
+    {
+      "rank": 2,
+      "search": 1,
+      "position": 2,
+      "title": "令和6･7･8年度篠栗町入札参加資格申請者一覧（物品・役務の提供等）",
+      "url": "https://www.town.sasaguri.fukuoka.jp/material/files/group/7/R6-8_list_buppinR71020.pdf#page=17",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "入札参加者の社名等"
+    },
+    {
+      "rank": 3,
+      "search": 1,
+      "position": 3,
+      "title": "令和6・7・8年度築栗町入札参加資格申請者一覧（測量・建設コンサルタント等）",
+      "url": "https://www.town.sasaguri.fukuoka.jp/material/files/group/7/R6-8_list_consulR1020.pdf#page=10",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "入札参加者の社名等"
+    },
+    {
+      "rank": 4,
+      "search": 1,
+      "position": 4,
+      "title": "令和6･7･8年度篠栗町入札参加資格申請者一覧（物品・役務の提供等）",
+      "url": "https://www.town.sasaguri.fukuoka.jp/material/files/group/7/R6-8_list_buppinR70307.pdf#page=16",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 5,
+      "search": 2,
+      "position": 1,
+      "title": "組織機構と業務内容／篠栗町",
+      "url": "https://www.town.sasaguri.fukuoka.jp/chosei/yakuba_annai/2128.html",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 6,
+      "search": 2,
+      "position": 2,
+      "title": "組織機構と業務内容／篠栗町",
+      "url": "https://www.town.sasaguri.fukuoka.jp/soshiki/somu/2/5/1441.html",
+      "old": true,
+      "domain": true,
+      "score": 0,
+      "reason": "取得履歴あり"
+    },
+    {
+      "rank": 7,
+      "search": 3,
+      "position": 1,
+      "title": "ささぐり・ふるさとアーカイブ｜各種申請書",
+      "url": "https://www.sasaguri-rekimin.jp/overview/application.html",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 8,
+      "search": 3,
+      "position": 2,
+      "title": "令和7年度コージェネレーション設備導入における主な関連許認可等の担当窓口",
+      "url": "https://www.pref.fukuoka.lg.jp/uploaded/attachment/266244.pdf#page=1",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 9,
+      "search": 3,
+      "position": 3,
+      "title": "ささぐり・ふるさとアーカイブ",
+      "url": "https://www.sasaguri-rekimin.jp/",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 10,
+      "search": 3,
+      "position": 4,
+      "title": "篠栗線（福岡県）の中古一戸建て・一軒家・中古住宅 物件情報 〖goo住宅・不動産〗",
+      "url": "https://house.goo.ne.jp/buy/kyushu_uh/ensen_fukuoka/903.html",
+      "old": false,
+      "domain": false,
+      "score": 6,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 11,
+      "search": 3,
+      "position": 5,
+      "title": "篠栗町教育委員会事務局組織規則",
+      "url": "https://www1.g-reiki.net/town.sasaguri/reiki_honbun/q028RG00000156.html",
+      "old": false,
+      "domain": false,
+      "score": 6,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 12,
+      "search": 4,
+      "position": 1,
+      "title": "令和6･7･8年度篠栗町入札参加資格申請者一覧（物品・役務の提供等）",
+      "url": "https://www.town.sasaguri.fukuoka.jp/material/files/group/7/R6-8_list_buppinR71020.pdf#page=17",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "重複"
+    },
+    {
+      "rank": 13,
+      "search": 4,
+      "position": 2,
+      "title": "令和6･7･8年度篠栗町入札参加資格申請者一覧（物品・役務の提供等）",
+      "url": "https://www.town.sasaguri.fukuoka.jp/material/files/group/7/R6-8_list_buppinR70606.pdf#page=17",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 14,
+      "search": 4,
+      "position": 3,
+      "title": "令和6･7･8年度篠栗町入札参加資格申請者一覧（測量・建設コンサルタント等）",
+      "url": "https://www.town.sasaguri.fukuoka.jp/material/files/group/7/R6-8_list_consulR70827.pdf#page=10",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 15,
+      "search": 4,
+      "position": 4,
+      "title": "令和6・7・8年度築栗町入札参加資格申請者一覧（測量・建設コンサルタント等）",
+      "url": "https://www.town.sasaguri.fukuoka.jp/material/files/group/7/R6-8_list_consulR1020.pdf#page=10",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "重複"
+    }
+  ],
+  "views": [
+    {
+      "rank": 1,
+      "time": "2026-12-30T01:58:39+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    },
+    {
+      "rank": 2,
+      "time": "2026-12-30T01:58:39+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    },
+    {
+      "rank": 3,
+      "time": "2026-12-30T01:58:39+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "count": 15,
+  "status": "ok",
+  "links": {
+    "root": {
+      "url": "https://www.town.sasaguri.fukuoka.jp/soshiki/somu/2/5/1441.html",
+      "time": "2026-12-30T01:58:36+09:00",
+      "method": "curl",
+      "status": "ok",
+      "http": 200,
+      "redirect": "https://www.town.sasaguri.fukuoka.jp/soshiki/somu/2/5/1441.html",
+      "sha256": "d141358504a86f7dea8c6270318aa120857ba918874f52b75516bbb54e11b6f0",
+      "content_type": "text/html",
+      "ocr_pages": [],
+      "curl_code": 0
+    },
+    "candidates": []
+  },
+  "decision": {
+    "note": "再探索15件（延べ）。入札参加者の社名等。該否案内の原文は未採録。"
+  }
+}

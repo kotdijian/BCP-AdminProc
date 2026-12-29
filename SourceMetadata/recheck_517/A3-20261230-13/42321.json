@@ -1,0 +1,181 @@
+{
+  "uid": "42321",
+  "query": [
+    "site:town.higashisonogi.lg.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+    "site:town.higashisonogi.lg.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+    "長崎県 \"東彼杵町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+    "site:town.higashisonogi.lg.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+  ],
+  "time": "2026-12-30T01:58:36+09:00",
+  "service": "web.run system2_search_query",
+  "searches": [
+    {
+      "query": "site:town.higashisonogi.lg.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "time": "2026-12-30T01:58:36+09:00",
+      "count": 0,
+      "status": "zero"
+    },
+    {
+      "query": "site:town.higashisonogi.lg.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "time": "2026-12-30T01:58:37+09:00",
+      "count": 1,
+      "status": "ok"
+    },
+    {
+      "query": "長崎県 \"東彼杵町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "time": "2026-12-30T01:58:38+09:00",
+      "count": 4,
+      "status": "ok"
+    },
+    {
+      "query": "site:town.higashisonogi.lg.jp (\"埋蔵文化財\" OR \"包蔵地\")",
+      "time": "2026-12-30T01:58:39+09:00",
+      "count": 2,
+      "status": "ok"
+    }
+  ],
+  "hits": [
+    {
+      "rank": 1,
+      "search": 2,
+      "position": 1,
+      "title": "東彼杵町景観条例施行規則",
+      "url": "https://www.town.higashisonogi.lg.jp/section/reiki_int/reiki_honbun/q325RG00000546.html",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 2,
+      "search": 3,
+      "position": 1,
+      "title": "〖優先交渉先事業者を決定しました〗（仮称）東彼杵町工業団地　開発に係る提案募集 - 長崎県ホームページ",
+      "url": "https://www.pref.nagasaki.jp/doc/page-688586.html",
+      "old": false,
+      "domain": false,
+      "score": 6,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 3,
+      "search": 3,
+      "position": 2,
+      "title": "前方後円墳(上田宏範 著) / 古本、中古本、古書籍の通販は「日本の古本屋」",
+      "url": "https://www.kosho.or.jp/products/detail.php?product_id=521724328",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 4,
+      "search": 3,
+      "position": 3,
+      "title": "長崎県 西彼杵郡 時津町の伝統工芸の求人 | Indeed (インディード)",
+      "url": "https://jp.indeed.com/q-%E4%BC%9D%E7%B5%B1%E5%B7%A5%E8%8A%B8-l-%E9%95%B7%E5%B4%8E%E7%9C%8C-%E8%A5%BF%E5%BD%BC%E6%9D%B5%E9%83%A1-%E6%99%82%E6%B4%A5%E7%94%BA-%E6%B1%82%E4%BA%BA.html?l=%E9%95%B7%E5%B4%8E%E7%9C%8C+%E8%A5%BF%E5%BD%BC%E6%9D%B5%E9%83%A1+%E6%99%82%E6%B4%A5%E7%94%BA&q=%E4%BC%9D%E7%B5%B1%E5%B7%A5%E8%8A%B8",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 5,
+      "search": 3,
+      "position": 4,
+      "title": "出島(長崎市教育委員会) / 古本、中古本、古書籍の通販は「日本の古本屋」",
+      "url": "https://www.kosho.or.jp/products/detail.php?product_id=540059067",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 6,
+      "search": 4,
+      "position": 1,
+      "title": "現在、本町の介護認定者数は、ここ５年間横ばい状態で、介護給付費も減少傾向にある。「よんなっせ」は高齢者にも概ね好評であり、介護予防事業の一環として、相応の成果が上がっているものと思われる。",
+      "url": "https://www.town.higashisonogi.lg.jp/material/files/group/44/33677445.pdf#page=3",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "収蔵庫・施設一覧"
+    },
+    {
+      "rank": 7,
+      "search": 4,
+      "position": 2,
+      "title": "PowerPoint プレゼンテーション",
+      "url": "https://www.town.higashisonogi.lg.jp/material/files/group/16/renkei-vision.pdf#page=42",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "収蔵庫・施設一覧"
+    }
+  ],
+  "views": [
+    {
+      "rank": 6,
+      "time": "2026-12-30T01:58:39+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    },
+    {
+      "rank": 7,
+      "time": "2026-12-30T01:58:39+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "count": 7,
+  "status": "ok",
+  "links": {
+    "root": {
+      "url": "https://www.town.higashisonogi.lg.jp/soshiki/somuka/1/273.html",
+      "time": "2026-12-30T01:58:36+09:00",
+      "method": "curl",
+      "status": "ok",
+      "http": 200,
+      "redirect": "https://www.town.higashisonogi.lg.jp/soshiki/somuka/1/273.html",
+      "sha256": "f1173a21c962b0777570288cae90de9775cf220d6fe10a4011214d98f0bcc626",
+      "content_type": "text/html",
+      "ocr_pages": [],
+      "curl_code": 0
+    },
+    "candidates": [
+      {
+        "url": "https://www.town.higashisonogi.lg.jp/cgi-bin/inquiry.php/29?page_no=273",
+        "label": "教育委員会社会教育係へのお問い合わせ",
+        "priority": 1,
+        "old": false,
+        "fetch": {
+          "url": "https://www.town.higashisonogi.lg.jp/cgi-bin/inquiry.php/29?page_no=273",
+          "time": "2026-12-30T01:58:45+09:00",
+          "method": "curl",
+          "status": "ok",
+          "http": 200,
+          "redirect": "https://www.town.higashisonogi.lg.jp/cgi-bin/inquiry.php/29",
+          "sha256": "2fcb33002696f06bc8e6e0f21778194bb13c2e4879007f4c1e613a3c8d36058c",
+          "content_type": "text/html",
+          "ocr_pages": [],
+          "curl_code": 0,
+          "matches": 0
+        },
+        "reason": "関連語未検出"
+      }
+    ]
+  },
+  "decision": {
+    "note": "再探索7件（延べ）。収蔵庫・施設一覧。該否案内の原文は未採録。"
+  }
+}

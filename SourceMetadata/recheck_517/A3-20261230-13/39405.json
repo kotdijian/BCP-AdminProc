@@ -1,0 +1,148 @@
+{
+  "uid": "39405",
+  "query": [
+    "site:town.yusuhara.lg.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+    "site:town.yusuhara.lg.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+    "高知県 \"梼原町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+    "site:town.yusuhara.lg.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+  ],
+  "time": "2026-12-30T01:58:36+09:00",
+  "service": "web.run system2_search_query",
+  "searches": [
+    {
+      "query": "site:town.yusuhara.lg.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "time": "2026-12-30T01:58:36+09:00",
+      "count": 0,
+      "status": "zero"
+    },
+    {
+      "query": "site:town.yusuhara.lg.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "time": "2026-12-30T01:58:37+09:00",
+      "count": 3,
+      "status": "ok"
+    },
+    {
+      "query": "高知県 \"梼原町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "time": "2026-12-30T01:58:38+09:00",
+      "count": 5,
+      "status": "ok"
+    },
+    {
+      "query": "site:town.yusuhara.lg.jp (\"埋蔵文化財\" OR \"包蔵地\")",
+      "time": "2026-12-30T01:58:39+09:00",
+      "count": 0,
+      "status": "zero"
+    }
+  ],
+  "hits": [
+    {
+      "rank": 1,
+      "search": 2,
+      "position": 1,
+      "title": "「梼原町景観計画改定」｜雲の上の町 ゆすはら | 梼原町役場",
+      "url": "https://www.town.yusuhara.lg.jp/life/detail.php?hdnKey=585",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 2,
+      "search": 2,
+      "position": 2,
+      "title": "くらし・手続き｜雲の上の町 ゆすはら | 梼原町役場",
+      "url": "https://www.town.yusuhara.lg.jp/life/kurashi.php",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 3,
+      "search": 2,
+      "position": 3,
+      "title": "分類でさがす｜雲の上の町 ゆすはら | 梼原町役場",
+      "url": "https://www.town.yusuhara.lg.jp/life/",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 4,
+      "search": 3,
+      "position": 1,
+      "title": "観光スポット検索 | 高知県観光情報Webサイト「こうち旅ネット」",
+      "url": "https://kochi-tabi.jp/search_spot.html?ID=1810Translate&pcflg=PC",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 5,
+      "search": 3,
+      "position": 2,
+      "title": "観光スポット検索 | 高知県観光情報Webサイト「こうち旅ネット」",
+      "url": "https://kochi-tabi.jp/search_spot.html?ID=702Translate",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 6,
+      "search": 3,
+      "position": 3,
+      "title": "文化財研究所 - 国立文化財機構",
+      "url": "https://www.paperzz.com/doc/5775258/%E6%96%87%E5%8C%96%E8%B2%A1%E7%A0%94%E7%A9%B6%E6%89%80---%E5%9B%BD%E7%AB%8B%E6%96%87%E5%8C%96%E8%B2%A1%E6%A9%9F%E6%A7%8B",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 7,
+      "search": 3,
+      "position": 4,
+      "title": "観光スポット検索 | 高知県観光情報Webサイト「こうち旅ネット」",
+      "url": "https://kochi-tabi.jp/search_spot.html?ID=2250Translate",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 8,
+      "search": 3,
+      "position": 5,
+      "title": "稀少地名漢字リスト - JIS第2水準",
+      "url": "https://pyrite.s54.xrea.com/timei/JIS%E7%AC%AC2%E6%B0%B4%E6%BA%96.html",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    }
+  ],
+  "views": [],
+  "count": 8,
+  "status": "ok",
+  "links": {
+    "root": {
+      "url": "https://www.town.yusuhara.lg.jp/download/?fid=3130&id=256&t=KHN",
+      "time": "2026-12-30T01:58:36+09:00",
+      "method": "curl + pdftotext -layout",
+      "status": "ok",
+      "http": 200,
+      "redirect": "https://www.town.yusuhara.lg.jp/download/",
+      "sha256": "957ea7ddd4708ffe80e571c3be2fbc0d1bc40b8483e80b56428f54f45cea949d",
+      "content_type": "application/pdf",
+      "ocr_pages": [],
+      "curl_code": 0
+    },
+    "candidates": []
+  },
+  "decision": {
+    "note": "再探索8件（延べ）。地元案内候補なし。該否案内の原文は未採録。"
+  }
+}

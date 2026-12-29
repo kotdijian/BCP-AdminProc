@@ -1,0 +1,160 @@
+{
+  "uid": "39344",
+  "query": [
+    "site:town.otoyo.kochi.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+    "site:town.otoyo.kochi.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+    "高知県 \"大豊町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+    "site:town.otoyo.kochi.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+  ],
+  "time": "2026-12-30T01:58:36+09:00",
+  "service": "web.run system2_search_query",
+  "searches": [
+    {
+      "query": "site:town.otoyo.kochi.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "time": "2026-12-30T01:58:36+09:00",
+      "count": 1,
+      "status": "ok"
+    },
+    {
+      "query": "site:town.otoyo.kochi.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "time": "2026-12-30T01:58:37+09:00",
+      "count": 2,
+      "status": "ok"
+    },
+    {
+      "query": "高知県 \"大豊町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "time": "2026-12-30T01:58:38+09:00",
+      "count": 2,
+      "status": "ok"
+    },
+    {
+      "query": "site:town.otoyo.kochi.jp (\"埋蔵文化財\" OR \"包蔵地\")",
+      "time": "2026-12-30T01:58:39+09:00",
+      "count": 2,
+      "status": "ok"
+    }
+  ],
+  "hits": [
+    {
+      "rank": 1,
+      "search": 1,
+      "position": 1,
+      "title": "<table id=\"e1\">",
+      "url": "https://www.town.otoyo.kochi.jp/download/?fid=10860&id=1363&t=LD#page=5",
+      "old": true,
+      "domain": true,
+      "score": 0,
+      "reason": "取得履歴あり"
+    },
+    {
+      "rank": 2,
+      "search": 2,
+      "position": 1,
+      "title": "<table id=\"e1\">",
+      "url": "https://www.town.otoyo.kochi.jp/download/?fid=10860&id=1363&t=LD#page=5",
+      "old": true,
+      "domain": true,
+      "score": 12,
+      "reason": "個別事業の調査実施・測量費負担"
+    },
+    {
+      "rank": 3,
+      "search": 2,
+      "position": 2,
+      "title": "館報大豊　昭和43年6月17日　第98号　（第98号）",
+      "url": "https://www.town.otoyo.kochi.jp/download/?fid=2715&id=9&t=DWNLD#page=3",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 4,
+      "search": 3,
+      "position": 1,
+      "title": "高知県文化財団埋蔵文化財センター調査報告書第62集",
+      "url": "https://www.kochi-maibun.jp/up/201706/4YjnMZ8geVJ1EAzz27125011.pdf%26put5%3DmAIBuN/%25E5%25B1%2585%25E5%25BE%25B3%25E9%2581%25BA%25E8%25B7%25A1%25E7%25BE%25A4%25E2%2585%25A0%25E5%259B%259B%25E5%259B%25BD%25E6%25A8%25AA%25E6%2596%25AD%25E8%2587%25AA%25E5%258B%2595%25E8%25BB%258A%25E9%2581%2593%2528%25E4%25BC%258A%25E9%2587%258E%25EF%25BD%259E%25E9%25A0%2588%25E5%25B4%258E%25E9%2596%2593%2529%25E5%25BB%25BA%25E8%25A8%25AD%25E3%2581%25AB%25E4%25BC%25B4%25E3%2581%2586%25E5%259F%258B%25E8%2594%25B5%25E6%2596%2587%25E5%258C%2596%25E8%25B2%25A1%25E7%2599%25BA%25E6%258E%2598%25E8%25AA%25BF%25E6%259F%25BB%25E5%25A0%25B1%25E5%2591%258A%25E6%259B%25B8.pdf#page=17",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 5,
+      "search": 3,
+      "position": 2,
+      "title": "観光スポット検索 | 高知県観光情報Webサイト「こうち旅ネット」",
+      "url": "https://kochi-tabi.jp/search_spot.html?ID=7520%26sa%3DU%26ved%3D0ahUKEwiSv73P8ujwAhXFgf0HHeCdAAsQ61gIzysoDTCVAQ%26usg%3DAOvVaw10aR46CH0ezgYyHpmvBDID",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 6,
+      "search": 4,
+      "position": 1,
+      "title": "<table id=\"e1\">",
+      "url": "https://www.town.otoyo.kochi.jp/download/?fid=10860&id=1363&t=LD#page=5",
+      "old": true,
+      "domain": true,
+      "score": 0,
+      "reason": "重複"
+    },
+    {
+      "rank": 7,
+      "search": 4,
+      "position": 2,
+      "title": "【別紙１】リスク分担表",
+      "url": "https://www.town.otoyo.kochi.jp/download/?fid=10769&id=1349&t=LD#page=2",
+      "old": false,
+      "domain": true,
+      "score": 9,
+      "reason": "個別事業の調査実施・測量費負担"
+    }
+  ],
+  "views": [
+    {
+      "rank": 2,
+      "time": "2026-12-30T01:58:39+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    },
+    {
+      "rank": 7,
+      "time": "2026-12-30T01:58:39+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "count": 7,
+  "status": "ok",
+  "links": {
+    "root": {
+      "url": "https://www.town.otoyo.kochi.jp/download/?fid=2415&id=4&t=DWNLD",
+      "time": "2026-12-30T01:58:36+09:00",
+      "method": "curl + pdftotext -layout",
+      "status": "ok",
+      "http": 200,
+      "redirect": "https://www.town.otoyo.kochi.jp/download/",
+      "sha256": "aabc8c1588beaf2b057e55754c15e100e845027b25a30c926224fab240da5031",
+      "content_type": "application/pdf",
+      "ocr_pages": [],
+      "curl_code": 0
+    },
+    "candidates": []
+  },
+  "decision": {
+    "note": "再探索7件（延べ）。個別事業の調査実施・測量費負担。該否案内の原文は未採録。"
+  }
+}

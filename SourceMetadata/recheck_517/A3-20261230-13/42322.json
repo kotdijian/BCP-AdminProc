@@ -1,0 +1,125 @@
+{
+  "uid": "42322",
+  "query": [
+    "site:kawatana.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+    "site:kawatana.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+    "長崎県 \"川棚町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+    "site:kawatana.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+  ],
+  "time": "2026-12-30T01:58:36+09:00",
+  "service": "web.run system2_search_query",
+  "searches": [
+    {
+      "query": "site:kawatana.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "time": "2026-12-30T01:58:36+09:00",
+      "count": 0,
+      "status": "zero"
+    },
+    {
+      "query": "site:kawatana.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "time": "2026-12-30T01:58:37+09:00",
+      "count": 0,
+      "status": "zero"
+    },
+    {
+      "query": "長崎県 \"川棚町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "time": "2026-12-30T01:58:38+09:00",
+      "count": 4,
+      "status": "ok"
+    },
+    {
+      "query": "site:kawatana.jp (\"埋蔵文化財\" OR \"包蔵地\")",
+      "time": "2026-12-30T01:58:39+09:00",
+      "count": 0,
+      "status": "zero"
+    }
+  ],
+  "hits": [
+    {
+      "rank": 1,
+      "search": 3,
+      "position": 1,
+      "title": "長崎県の発掘作業員の求人 | Indeed (インディード)",
+      "url": "https://jp.indeed.com/q-%E7%99%BA%E6%8E%98%E4%BD%9C%E6%A5%AD%E5%93%A1-l-%E9%95%B7%E5%B4%8E%E7%9C%8C-%E6%B1%82%E4%BA%BA.html",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 2,
+      "search": 3,
+      "position": 2,
+      "title": "福岡高判令和元年11月29日 平成30年(行コ)第35号｜判例｜TaiLexi AI",
+      "url": "https://jp.tailexi.org/hanrei/89148",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 3,
+      "search": 3,
+      "position": 3,
+      "title": "長崎県の遺跡の求人 | Indeed (インディード)",
+      "url": "https://jp.indeed.com/q-%E9%81%BA%E8%B7%A1-l-%E9%95%B7%E5%B4%8E%E7%9C%8C-%E6%B1%82%E4%BA%BA.html",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 4,
+      "search": 3,
+      "position": 4,
+      "title": "見出し不明 %E9%95%B7%E5%B4%8E%E7%9C%8C%E3%81%A7%E3%81%AE%E3%83%8F%E3%83%AD%E3%83%BC%E3%83%AF%E3%83%BC%E3%82%AF%E6%B1%82%E4%BA%BA",
+      "url": "https://www.hellowork.careers/%E9%95%B7%E5%B4%8E%E7%9C%8C%E3%81%A7%E3%81%AE%E3%83%8F%E3%83%AD%E3%83%BC%E3%83%AF%E3%83%BC%E3%82%AF%E6%B1%82%E4%BA%BA",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    }
+  ],
+  "views": [],
+  "count": 4,
+  "status": "ok",
+  "links": {
+    "root": {
+      "url": "https://www.kawatana.jp/",
+      "time": "2026-12-30T01:58:36+09:00",
+      "method": "curl",
+      "status": "ok",
+      "http": 200,
+      "redirect": "https://www.kawatana.jp/",
+      "sha256": "4511022ab04f6864eaf00d2d0bfe8ed0e30c7222bb7ab03e3891fa4d647443e6",
+      "content_type": "text/html",
+      "ocr_pages": [],
+      "curl_code": 0
+    },
+    "candidates": [
+      {
+        "url": "https://www.kawatana.jp/cat03/c3-03/index.html",
+        "label": "文化財",
+        "priority": 1,
+        "old": false,
+        "fetch": {
+          "url": "https://www.kawatana.jp/cat03/c3-03/index.html",
+          "time": "2026-12-30T01:58:41+09:00",
+          "method": "curl",
+          "status": "ok",
+          "http": 200,
+          "redirect": "https://www.kawatana.jp/cat03/c3-03/index.html",
+          "sha256": "d76767de6d15d7c424c0fb86f43b5a37e560792ca6d04672b1728c5602391216",
+          "content_type": "text/html",
+          "ocr_pages": [],
+          "curl_code": 0,
+          "matches": 0
+        },
+        "reason": "関連語未検出"
+      }
+    ]
+  },
+  "decision": {
+    "note": "再探索4件（延べ）。地元案内候補なし。該否案内の原文は未採録。"
+  }
+}

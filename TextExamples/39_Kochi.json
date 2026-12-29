@@ -561,7 +561,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.otoyo.kochi.jp/download/?fid=2415&id=4&t=DWNLD#page=36",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },
@@ -576,7 +576,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.tosa.kochi.jp/life/detail.php?hdnKey=426",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },
@@ -591,7 +591,7 @@
       "source_catalog": {
         "collected_url": "https://www.vill.okawa.kochi.jp/life/list.php?hdnJPN=%EF%BF%BD%EF%BF%BD%EF%BF%BD%DC%B8%EF%BF%BD&hdnSKBN=C&hdnZoku=1004",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },
@@ -743,7 +743,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.yusuhara.lg.jp/download/?fid=3130&id=256&t=KHN#page=12",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },
@@ -778,7 +778,7 @@
       "source_catalog": {
         "collected_url": "https://town.kochi-tsuno.lg.jp/kurashi/telephone?doing_wp_cron=1797022176.6546769142150878906250",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },
@@ -808,7 +808,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.otsuki.kochi.jp/life/dtl.php?hdnKey=1169",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },
@@ -823,7 +823,7 @@
       "source_catalog": {
         "collected_url": "https://www.vill.mihara.kochi.jp/kyouiku/info/detail.php?hdnKey=179",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },

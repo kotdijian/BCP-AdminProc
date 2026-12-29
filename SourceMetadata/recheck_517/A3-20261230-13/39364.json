@@ -1,0 +1,145 @@
+{
+  "uid": "39364",
+  "query": [
+    "site:vill.okawa.kochi.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+    "site:vill.okawa.kochi.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+    "高知県 \"大川村\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+    "site:vill.okawa.kochi.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+  ],
+  "time": "2026-12-30T01:58:36+09:00",
+  "service": "web.run system2_search_query",
+  "searches": [
+    {
+      "query": "site:vill.okawa.kochi.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "time": "2026-12-30T01:58:36+09:00",
+      "count": 0,
+      "status": "zero"
+    },
+    {
+      "query": "site:vill.okawa.kochi.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "time": "2026-12-30T01:58:37+09:00",
+      "count": 0,
+      "status": "zero"
+    },
+    {
+      "query": "高知県 \"大川村\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "time": "2026-12-30T01:58:38+09:00",
+      "count": 4,
+      "status": "ok"
+    },
+    {
+      "query": "site:vill.okawa.kochi.jp (\"埋蔵文化財\" OR \"包蔵地\")",
+      "time": "2026-12-30T01:58:39+09:00",
+      "count": 0,
+      "status": "zero"
+    }
+  ],
+  "hits": [
+    {
+      "rank": 1,
+      "search": 3,
+      "position": 1,
+      "title": "目次・本編（PDF：6138KB）",
+      "url": "https://happylibus.com/doc/171331/%E7%9B%AE%E6%AC%A1%E3%83%BB%E6%9C%AC%E7%B7%A8%EF%BC%88pdf%EF%BC%9A6138kb%EF%BC%89",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 2,
+      "search": 3,
+      "position": 2,
+      "title": "八戸の歩き方ブログ｜青森八戸の乗り物、通信ネタ: 路線バス アーカイブ",
+      "url": "https://8nohe.info/blog/archives/cat2/index.html",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 3,
+      "search": 3,
+      "position": 3,
+      "title": "第77回国会　衆議院　文教委員会　第7号　昭和51年5月19日 | テキスト表示 | 国会会議録検索システム シンプル表示",
+      "url": "https://kokkai.ndl.go.jp/simple/detail?current=4&minId=107705077X00719760519",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 4,
+      "search": 3,
+      "position": 4,
+      "title": "ファイル名：H270201 サイズ：735.62KB",
+      "url": "https://paperzz.com/doc/5315414/%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E5%90%8D%EF%BC%9Ah270201-%E3%82%B5%E3%82%A4%E3%82%BA%EF%BC%9A735.62kb",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    }
+  ],
+  "views": [],
+  "count": 4,
+  "status": "ok",
+  "links": {
+    "root": {
+      "url": "https://www.vill.okawa.kochi.jp/life/list.php?hdnJPN=%EF%BF%BD%EF%BF%BD%EF%BF%BD%DC%B8%EF%BF%BD&hdnSKBN=C&hdnZoku=1004",
+      "time": "2026-12-30T01:58:36+09:00",
+      "method": "curl",
+      "status": "ok",
+      "http": 200,
+      "redirect": "https://www.vill.okawa.kochi.jp/life/list.php",
+      "sha256": "8a842f6daad645d88883d9efb45311d7a7734c776035a105f87103e46c7cf48a",
+      "content_type": "text/html",
+      "ocr_pages": [],
+      "curl_code": 0
+    },
+    "candidates": [
+      {
+        "url": "https://www.vill.okawa.kochi.jp/life/dtl.php?hdnKey=1189",
+        "label": "大川村の文化財",
+        "priority": 1,
+        "old": false,
+        "fetch": {
+          "url": "https://www.vill.okawa.kochi.jp/life/dtl.php?hdnKey=1189",
+          "time": "2026-12-30T01:58:40+09:00",
+          "method": "curl",
+          "status": "ok",
+          "http": 200,
+          "redirect": "https://www.vill.okawa.kochi.jp/life/dtl.php",
+          "sha256": "f7b12f8de66ee694aad308d3ece32076a66b46fd7c87fb067db1895c5e25c16d",
+          "content_type": "text/html",
+          "ocr_pages": [],
+          "curl_code": 0,
+          "matches": 0
+        },
+        "reason": "関連語未検出"
+      },
+      {
+        "url": "https://www.vill.okawa.kochi.jp/life/dtl.php?hdnKey=1232",
+        "label": "組織・社会教育団体等",
+        "priority": 1,
+        "old": false,
+        "fetch": {
+          "url": "https://www.vill.okawa.kochi.jp/life/dtl.php?hdnKey=1232",
+          "time": "2026-12-30T01:58:44+09:00",
+          "method": "curl",
+          "status": "ok",
+          "http": 200,
+          "redirect": "https://www.vill.okawa.kochi.jp/life/dtl.php",
+          "sha256": "6a0d70288dcced639d5081d2b622c685d302332995b8a1c22925ea329fe72f81",
+          "content_type": "text/html",
+          "ocr_pages": [],
+          "curl_code": 0,
+          "matches": 0
+        },
+        "reason": "関連語未検出"
+      }
+    ]
+  },
+  "decision": {
+    "note": "再探索4件（延べ）。地元案内候補なし。該否案内の原文は未採録。"
+  }
+}

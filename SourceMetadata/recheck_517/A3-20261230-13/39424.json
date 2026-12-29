@@ -1,0 +1,169 @@
+{
+  "uid": "39424",
+  "query": [
+    "site:town.otsuki.kochi.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+    "site:town.otsuki.kochi.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+    "高知県 \"大月町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+    "site:town.otsuki.kochi.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+  ],
+  "time": "2026-12-30T01:58:36+09:00",
+  "service": "web.run system2_search_query",
+  "searches": [
+    {
+      "query": "site:town.otsuki.kochi.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "time": "2026-12-30T01:58:36+09:00",
+      "count": 0,
+      "status": "zero"
+    },
+    {
+      "query": "site:town.otsuki.kochi.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "time": "2026-12-30T01:58:37+09:00",
+      "count": 5,
+      "status": "ok"
+    },
+    {
+      "query": "高知県 \"大月町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "time": "2026-12-30T01:58:38+09:00",
+      "count": 2,
+      "status": "ok"
+    },
+    {
+      "query": "site:town.otsuki.kochi.jp (\"埋蔵文化財\" OR \"包蔵地\")",
+      "time": "2026-12-30T01:58:39+09:00",
+      "count": 1,
+      "status": "ok"
+    }
+  ],
+  "hits": [
+    {
+      "rank": 1,
+      "search": 2,
+      "position": 1,
+      "title": "安満地かわら版01",
+      "url": "https://www.town.otsuki.kochi.jp/download/?fid=19066&id=2495&t=LD#page=1",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 2,
+      "search": 2,
+      "position": 2,
+      "title": "一切かわら版01",
+      "url": "https://www.town.otsuki.kochi.jp/download/?fid=19065&id=2495&t=LD#page=1",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 3,
+      "search": 2,
+      "position": 3,
+      "title": "小才角かわら版01",
+      "url": "https://www.town.otsuki.kochi.jp/download/?fid=19058&id=2495&t=LD#page=1",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 4,
+      "search": 2,
+      "position": 4,
+      "title": "柏島かわら版01",
+      "url": "https://www.town.otsuki.kochi.jp/download/?fid=19064&id=2495&t=LD#page=1",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 5,
+      "search": 2,
+      "position": 5,
+      "title": "古満目かわら版01",
+      "url": "https://www.town.otsuki.kochi.jp/download/?fid=19063&id=2495&t=LD#page=1",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 6,
+      "search": 3,
+      "position": 1,
+      "title": "ISSN 0919 －620X",
+      "url": "https://www.kochi-maibun.jp/up/201706/bQpa81RvRC5BsEX527152746.pdf%26put5%3DmAIBuN/%E9%AB%98%E7%9F%A5%E7%9C%8C%E5%9F%8B%E8%94%B5%E6%96%87%E5%8C%96%E8%B2%A1%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC%E5%B9%B4%E5%A0%B1%207%20-%E5%B9%B3%E6%88%909%E5%B9%B4%E5%BA%A6%281997%29-A4%E7%89%88.pdf#page=28",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 7,
+      "search": 3,
+      "position": 2,
+      "title": "年報7編集原稿.indd",
+      "url": "https://www.kochi-maibun.jp/up/201706/bQpa81RvRC5BsEX527152746.pdf%26put5%3DmAIBuN/%E9%AB%98%E7%9F%A5%E7%9C%8C%E5%9F%8B%E8%94%B5%E6%96%87%E5%8C%96%E8%B2%A1%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC%E5%B9%B4%E5%A0%B17-%E5%B9%B3%E6%88%909%E5%B9%B4%E5%BA%A6%281997%29-A4%E7%89%88.pdf#page=28",
+      "old": false,
+      "domain": false,
+      "score": 1,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 8,
+      "search": 4,
+      "position": 1,
+      "title": "大月町教育委",
+      "url": "https://www.town.otsuki.kochi.jp/download/?fid=13636&id=1985&t=LD#page=27",
+      "old": true,
+      "domain": true,
+      "score": 0,
+      "reason": "取得履歴あり"
+    }
+  ],
+  "views": [],
+  "count": 8,
+  "status": "ok",
+  "links": {
+    "root": {
+      "url": "https://www.town.otsuki.kochi.jp/life/dtl.php?hdnKey=1169",
+      "time": "2026-12-30T01:58:36+09:00",
+      "method": "curl",
+      "status": "ok",
+      "http": 200,
+      "redirect": "https://www.town.otsuki.kochi.jp/life/dtl.php",
+      "sha256": "99757cfa425a6132185f43e139af2850e9b95a76bdf365eaafb0af879f6f9721",
+      "content_type": "text/html",
+      "ocr_pages": [],
+      "curl_code": 0
+    },
+    "candidates": [
+      {
+        "url": "http://www.town.otsuki.kochi.jp/life/dtl.php?hdnKey=1151",
+        "label": "社会教育",
+        "priority": 1,
+        "old": false,
+        "fetch": {
+          "url": "http://www.town.otsuki.kochi.jp/life/dtl.php?hdnKey=1151",
+          "time": "2026-12-30T01:58:41+09:00",
+          "method": "curl",
+          "status": "ok",
+          "http": 200,
+          "redirect": "https://www.town.otsuki.kochi.jp/life/dtl.php",
+          "sha256": "0382beb06a63190e261512373001cde4453022dd32cf81a628e5a88fcc4a1a1b",
+          "content_type": "text/html",
+          "ocr_pages": [],
+          "curl_code": 0,
+          "matches": 0
+        },
+        "reason": "関連語未検出"
+      }
+    ]
+  },
+  "decision": {
+    "note": "再探索8件（延べ）。地元案内候補なし。該否案内の原文は未採録。"
+  }
+}
