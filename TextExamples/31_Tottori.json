@@ -430,16 +430,45 @@
       "municipality_code": "31390",
       "municipality_name": "伯耆町",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-30",
       "heading_text": "31390　伯耆町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.houki-town.jp/new1/10/20/",
-        "additional_check_url": null,
-        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
+        "additional_check_url": "https://www.houki-town.jp/user/filer_public/fc/85/fc8521f9-e550-4433-9407-1d51341eb0b5/jiao-yu-niguan-surushi-wu-dian-jian-ping-jia-gong-biao-yong.pdf#page=37",
+        "source_status": "再検索・原文収録（対象限定）"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "教育に関する事務の管理及び執行の状況の点検及び評価報告書 令和4年度事業分",
+          "links": [
+            {
+              "text": "教育に関する事務の管理及び執行の状況の点検及び評価報告書 令和4年度事業分",
+              "url": "https://www.houki-town.jp/user/filer_public/fc/85/fc8521f9-e550-4433-9407-1d51341eb0b5/jiao-yu-niguan-surushi-wu-dian-jian-ping-jia-gong-biao-yong.pdf#page=37"
+            }
+          ]
+        },
+        {
+          "kind": "source_type",
+          "text": "PDF"
+        },
+        {
+          "kind": "excerpt",
+          "text": "開発に伴って事前に試掘調査を行い、埋蔵文化財の有無や性格を確認し、事業者との調整を図る。",
+          "links": [
+            {
+              "text": "PDF",
+              "url": "https://www.houki-town.jp/user/filer_public/fc/85/fc8521f9-e550-4433-9407-1d51341eb0b5/jiao-yu-niguan-surushi-wu-dian-jian-ping-jia-gong-biao-yong.pdf#page=37"
+            }
+          ]
+        },
+        {
+          "kind": "note",
+          "text": "PDF37頁。事業79の目的欄。全件試掘とは判定しない。"
+        }
+      ]
     },
     {
       "municipality_code": "31401",
@@ -481,7 +510,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.hino.tottori.jp/2429.htm",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },
@@ -496,7 +525,7 @@
       "source_catalog": {
         "collected_url": "https://www.town-kofu.jp/reiki/reiki_honbun/m039RG00000224.html",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     }

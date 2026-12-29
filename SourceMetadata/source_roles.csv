@@ -7296,6 +7296,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 31390,31390-S0002,prefecture_reference,,,,additional_39,939,0,,unknown,
 31390,31390-S0003,prefecture_reference_2,,,,additional_39,939,0,,unknown,
 31390,31390-S0004,article93_evidence,,改正議案・現行要照合,2026-12-29,reclassified_municipality,1282,0,,unknown,
+31390,31390-S0005,additional_check,教育に関する事務の管理及び執行の状況の点検及び評価報告書 令和4年度事業分,再検索・原文収録（対象限定）,2026-12-30,,,1,A2-20261230-16 PDF37頁。事業79の目的欄。全件試掘とは判定しない。,automatic,2026-12-30
 31401,31401-S0001,primary,郷土芸能・文化財／日南町,本文抽出・暫定,2026-12-28,additional_39,940,0,,unknown,
 31401,31401-S0001,collected_in_reclassification,,本文抽出・暫定,,reclassified_municipality,1283,0,,unknown,
 31401,31401-S0002,related,,,,additional_39,940,0,,unknown,
@@ -7644,6 +7645,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 34207,34207-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,1337,0,,unknown,
 34207,34207-S0002,prefecture_reference,,,,additional_39,994,0,,unknown,
 34207,34207-S0003,article93_evidence,,未確認,2026-12-29,reclassified_municipality,1337,0,,unknown,
+34207,34207-S0004,additional_check,福山市 7 埋蔵文化財の取扱いに関する方針,再検索・原文収録（対象限定）,2026-12-30,,,1,A2-20261230-16 市全域の事前相談制度とウェブでの情報提供に関する方針。実施状況は別途検証。,automatic,2026-12-30
 34208,34208-S0001,primary,文化財に関する届出／広島県府中市,本文抽出・暫定,2026-12-28,additional_39,995,0,,unknown,
 34208,34208-S0001,collected_in_reclassification,,本文抽出・暫定,,reclassified_municipality,1338,0,,unknown,
 34208,34208-S0002,related,,,,additional_39,995,0,,unknown,

@@ -1,0 +1,103 @@
+{
+  "uid": "34207",
+  "time": "2026-12-30T01:37:07+09:00",
+  "query": "site:www.city.fukuyama.hiroshima.jp \"福山市\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "ok",
+  "count": 5,
+  "hits": [
+    {
+      "title": "だけでなく、それを取り巻く歴史や町並み、祭礼や生業といった活動が一体となって形成された（良好な市街地環境である）「歴史的風致」の奥深さや地域の魅力を伝える他、市のウェブサイトやSNS、広報媒体を積極的に活用し、文化財情報を発信することで、市民の関心を高めます。",
+      "rank": 1,
+      "url": "https://www.city.fukuyama.hiroshima.jp/uploaded/life/418552_2608042_misc.pdf#page=155",
+      "reason": "市全域の事前相談制度とウェブでの情報提供に関する方針。実施状況は別途検証。"
+    },
+    {
+      "title": "（2）埋蔵文化財届出・通知等件数　2025年（令和7年）3月31日現在",
+      "rank": 2,
+      "url": "https://www.city.fukuyama.hiroshima.jp/uploaded/attachment/323448.pdf#page=44",
+      "reason": "本文確認範囲で採録見送り。選択資料を優先"
+    },
+    {
+      "title": "（2）埋蔵文化財届出・通知等件数　2026 年（令和 8 年）3 月 31 日現在",
+      "rank": 3,
+      "url": "https://www.city.fukuyama.hiroshima.jp/uploaded/attachment/350417.pdf#page=46",
+      "reason": "候補上限外"
+    },
+    {
+      "title": "（2）埋蔵文化財届出・通知等件数　　2025 年（令和 7 年）3 月 31 日現在",
+      "rank": 4,
+      "url": "https://www.city.fukuyama.hiroshima.jp/uploaded/attachment/322282.pdf#page=4",
+      "reason": "候補上限外"
+    },
+    {
+      "title": "（2）埋蔵文化財届出・通知等件数　2024年（令和6年）3月31日現在",
+      "rank": 5,
+      "url": "https://www.city.fukuyama.hiroshima.jp/uploaded/attachment/293164.pdf#page=44",
+      "reason": "候補上限外"
+    }
+  ],
+  "views": [
+    {
+      "rank": 1,
+      "time": "2026-12-30T01:37:08+09:00",
+      "method": "web.open 検索結果参照",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    },
+    {
+      "rank": 2,
+      "time": "2026-12-30T01:37:08+09:00",
+      "method": "web.open 検索結果参照",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "decision": {
+    "rank": 1,
+    "title": "福山市 7 埋蔵文化財の取扱いに関する方針",
+    "quote": "土地に埋蔵されている文化財は、本市の成り立ちと先人の営みを物語る貴重な歴史資料であり、かけがえのない財産です。\nそのため、市全域において、開発行為に際しては事前相談の制度を設け、事業者との緊密な連携のもとで適切な保護措置を講じます。\n周知の埋蔵文化財包蔵地の情報を市のウェブサイト等で分かりやすく提供し、事業計画の早い段階からの協議を促すことで、手続きの円滑化を図り、保護と開発の両立をめざします。",
+    "note": "市全域の事前相談制度とウェブでの情報提供に関する方針。実施状況は別途検証。"
+  },
+  "prior": {
+    "url": "https://www.city.fukuyama.hiroshima.jp/uploaded/attachment/260263.pdf#page=101",
+    "time": "2026-12-30T01:37:06+09:00",
+    "method": "curl + pdftotext -layout",
+    "ocr_pages": [],
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.city.fukuyama.hiroshima.jp/uploaded/attachment/260263.pdf#page=101",
+    "sha256": "d8732c4ca8c2b53ad20834ae91db2a572231f6cd54a63ee484a952bf972c87d7",
+    "content_type": "application/pdf",
+    "curl_code": 0,
+    "pages": 154,
+    "matches": 32,
+    "match_pages": [
+      4,
+      7,
+      8,
+      9,
+      20,
+      21,
+      36,
+      50,
+      51,
+      57,
+      90,
+      94,
+      101,
+      102,
+      103,
+      104,
+      108
+    ]
+  }
+}

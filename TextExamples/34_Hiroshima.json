@@ -209,16 +209,45 @@
       "municipality_code": "34207",
       "municipality_name": "福山市",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-30",
       "heading_text": "34207　福山市（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.city.fukuyama.hiroshima.jp/soumu/reiki_int/reiki_honbun/m308RG00000383.html?id=j9",
-        "additional_check_url": null,
-        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
+        "additional_check_url": "https://www.city.fukuyama.hiroshima.jp/uploaded/life/418552_2608042_misc.pdf#page=155",
+        "source_status": "再検索・原文収録（対象限定）"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "福山市 7 埋蔵文化財の取扱いに関する方針",
+          "links": [
+            {
+              "text": "福山市 7 埋蔵文化財の取扱いに関する方針",
+              "url": "https://www.city.fukuyama.hiroshima.jp/uploaded/life/418552_2608042_misc.pdf#page=155"
+            }
+          ]
+        },
+        {
+          "kind": "source_type",
+          "text": "PDF"
+        },
+        {
+          "kind": "excerpt",
+          "text": "土地に埋蔵されている文化財は、本市の成り立ちと先人の営みを物語る貴重な歴史資料であり、かけがえのない財産です。\nそのため、市全域において、開発行為に際しては事前相談の制度を設け、事業者との緊密な連携のもとで適切な保護措置を講じます。\n周知の埋蔵文化財包蔵地の情報を市のウェブサイト等で分かりやすく提供し、事業計画の早い段階からの協議を促すことで、手続きの円滑化を図り、保護と開発の両立をめざします。",
+          "links": [
+            {
+              "text": "PDF",
+              "url": "https://www.city.fukuyama.hiroshima.jp/uploaded/life/418552_2608042_misc.pdf#page=155"
+            }
+          ]
+        },
+        {
+          "kind": "note",
+          "text": "市全域の事前相談制度とウェブでの情報提供に関する方針。実施状況は別途検証。"
+        }
+      ]
     },
     {
       "municipality_code": "34208",
@@ -586,7 +615,7 @@
       "source_catalog": {
         "collected_url": "https://www.akiota.jp/soshiki/9.html",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },

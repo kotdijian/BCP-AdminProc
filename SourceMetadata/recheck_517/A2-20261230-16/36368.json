@@ -1,0 +1,37 @@
+{
+  "uid": "36368",
+  "time": "2026-12-30T01:37:07+09:00",
+  "query": "site:www.town.tokushima-naka.lg.jp \"那賀町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "ok",
+  "count": 1,
+  "hits": [
+    {
+      "title": "広報なか　No.178",
+      "rank": 1,
+      "url": "https://www.town.tokushima-naka.lg.jp/material/files/group/3/71273378.pdf#page=19",
+      "reason": "既存資料と同一URL"
+    }
+  ],
+  "views": [],
+  "prior": {
+    "url": "https://www.town.tokushima-naka.lg.jp/material/files/group/3/71273378.pdf#page=19",
+    "time": "2026-12-30T01:37:06+09:00",
+    "method": "curl + pdftotext -layout",
+    "ocr_pages": [],
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.town.tokushima-naka.lg.jp/material/files/group/3/71273378.pdf#page=19",
+    "sha256": "1911abbe8a878cdcbd909e84923244c024afc15986ba05a3bfe7e29577cb0bd3",
+    "content_type": "application/pdf",
+    "curl_code": 0,
+    "pages": 19,
+    "matches": 4,
+    "match_pages": [
+      19
+    ]
+  },
+  "decision": {
+    "note": "元資料の該当箇所・前後を抽出。代替検索1件。普及事業"
+  }
+}

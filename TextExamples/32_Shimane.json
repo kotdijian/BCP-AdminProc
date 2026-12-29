@@ -363,7 +363,7 @@
       "source_catalog": {
         "collected_url": "https://www.iinan.jp/soshiki/2.html",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },
@@ -393,7 +393,7 @@
       "source_catalog": {
         "collected_url": "https://gov.town.shimane-misato.lg.jp/kurasi/kyoiku/1019/1020",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },
@@ -437,7 +437,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.tsuwano.lg.jp/kosodate_kyoiku/gakkokyoiku/kankyozukuri/4561.html",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },

@@ -1,0 +1,62 @@
+{
+  "uid": "33205",
+  "time": "2026-12-30T01:37:07+09:00",
+  "query": "site:www.city.kasaoka.okayama.jp \"笠岡市\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "ok",
+  "count": 5,
+  "hits": [
+    {
+      "title": "2121歴史を守り芸術･文化を育てるまち_H27施策評価シート「修正済」",
+      "rank": 1,
+      "url": "https://www.city.kasaoka.okayama.jp/uploaded/attachment/3365.pdf#page=2",
+      "reason": "検索表示から案内候補を特定できず"
+    },
+    {
+      "title": "①笠岡市施策評価報告書（令和5年9月）小林先生コメントの修正",
+      "rank": 2,
+      "url": "https://www.city.kasaoka.okayama.jp/uploaded/attachment/44416.pdf#page=135",
+      "reason": "検索表示から案内候補を特定できず"
+    },
+    {
+      "title": "①笠岡市施策評価報告書（令和4年9月）",
+      "rank": 3,
+      "url": "https://www.city.kasaoka.okayama.jp/uploaded/attachment/42987.pdf#page=132",
+      "reason": "検索表示から案内候補を特定できず"
+    },
+    {
+      "title": "2121歴史を守り芸術・文化を育てるまち_H29修正済",
+      "rank": 4,
+      "url": "https://www.city.kasaoka.okayama.jp/uploaded/attachment/11429.pdf#page=78",
+      "reason": "検索表示から案内候補を特定できず"
+    },
+    {
+      "title": "笠岡市施策評価委員会",
+      "rank": 5,
+      "url": "https://www.city.kasaoka.okayama.jp/uploaded/attachment/21532.pdf#page=116",
+      "reason": "検索表示から案内候補を特定できず"
+    }
+  ],
+  "views": [],
+  "prior": {
+    "url": "https://www.city.kasaoka.okayama.jp/uploaded/attachment/51650.pdf#page=3",
+    "time": "2026-12-30T01:37:06+09:00",
+    "method": "curl + pdftotext -layout",
+    "ocr_pages": [],
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.city.kasaoka.okayama.jp/uploaded/attachment/51650.pdf#page=3",
+    "sha256": "4020c4c8acff7ad59faea10ec7c5e8def42f10d926f9c54bfc6705ed3892eb33",
+    "content_type": "application/pdf",
+    "curl_code": 0,
+    "pages": 28,
+    "matches": 3,
+    "match_pages": [
+      15,
+      27
+    ]
+  },
+  "decision": {
+    "note": "元資料の該当箇所・前後を抽出。代替検索5件。古墳分布の調査報告"
+  }
+}

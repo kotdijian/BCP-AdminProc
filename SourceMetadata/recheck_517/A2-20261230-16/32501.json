@@ -1,0 +1,72 @@
+{
+  "uid": "32501",
+  "time": "2026-12-30T01:37:07+09:00",
+  "query": "site:www.town.tsuwano.lg.jp \"津和野町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "ok",
+  "count": 3,
+  "hits": [
+    {
+      "title": "津和野文化財.pwd",
+      "rank": 1,
+      "url": "https://www.town.tsuwano.lg.jp/www/contents/1000000082000/files/kyou_0001_15-77.pdf#page=59",
+      "reason": "本文確認範囲で採録見送り。調査事業・基礎資料"
+    },
+    {
+      "title": "津和野文化財.pwd",
+      "rank": 2,
+      "url": "https://www.town.tsuwano.lg.jp/www/contents/1000000082000/files/kyou_0001_s-all.pdf#page=66",
+      "reason": "本文確認範囲で採録見送り。調査事業・基礎資料"
+    },
+    {
+      "title": "予算概要書・表紙",
+      "rank": 3,
+      "url": "https://www.town.tsuwano.lg.jp/www/contents/1000000108000/files/p15-28.pdf#page=1",
+      "reason": "候補上限外"
+    }
+  ],
+  "views": [
+    {
+      "rank": 1,
+      "time": "2026-12-30T01:37:08+09:00",
+      "method": "web.open 検索結果参照",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    },
+    {
+      "rank": 2,
+      "time": "2026-12-30T01:37:08+09:00",
+      "method": "web.open 検索結果参照",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "prior": {
+    "url": "https://www.town.tsuwano.lg.jp/material/files/group/7/201403_96217858.pdf#page=62",
+    "time": "2026-12-30T01:37:06+09:00",
+    "method": "curl + pdftotext -layout",
+    "ocr_pages": [],
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.town.tsuwano.lg.jp/material/files/group/7/201403_96217858.pdf#page=62",
+    "sha256": "07eb92f420bd628c3555ab57e9bb7db8e0f0f25bfed0ed3ab0b92706aa359234",
+    "content_type": "application/pdf",
+    "curl_code": 0,
+    "pages": 352,
+    "matches": 2,
+    "match_pages": [
+      62
+    ]
+  },
+  "decision": {
+    "note": "元資料の該当箇所・前後を抽出。代替検索3件。調査事業・基礎資料"
+  }
+}

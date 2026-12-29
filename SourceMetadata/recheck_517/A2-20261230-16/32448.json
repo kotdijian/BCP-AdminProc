@@ -1,0 +1,57 @@
+{
+  "uid": "32448",
+  "time": "2026-12-30T01:37:07+09:00",
+  "query": "site:gov.town.shimane-misato.lg.jp \"美郷町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "ok",
+  "count": 1,
+  "hits": [
+    {
+      "title": "着手について企画財政課に事前連絡されていましたが、企画財政課の担当は支障がないと思い、了解の返事をしています。工事完成後に道下さんから文化財担当に連絡が入り、すぐに県へ連絡しましたが、県文化財課にも話が通っておらず、これはどうしたことかということになりました。",
+      "rank": 1,
+      "url": "https://gov.town.shimane-misato.lg.jp/files/original/201704270848052533882.pdf#page=6",
+      "reason": "本文確認範囲で採録見送り。文献目録・個別対応"
+    }
+  ],
+  "views": [
+    {
+      "rank": 1,
+      "time": "2026-12-30T01:37:08+09:00",
+      "method": "web.open 検索結果参照",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "prior": {
+    "url": "https://gov.town.shimane-misato.lg.jp/files/original/20240717170731077c043fa91.pdf#page=54",
+    "time": "2026-12-30T01:37:06+09:00",
+    "method": "curl + pdftotext -layout",
+    "ocr_pages": [],
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://gov.town.shimane-misato.lg.jp/files/original/20240717170731077c043fa91.pdf#page=54",
+    "sha256": "ae91fb5827f585bf0208923dfebc56d78b7dc1ff71537d1e4e84ee02d6420c14",
+    "content_type": "application/pdf",
+    "curl_code": 0,
+    "pages": 151,
+    "matches": 26,
+    "match_pages": [
+      8,
+      9,
+      10,
+      53,
+      54,
+      55,
+      60,
+      65,
+      122
+    ]
+  },
+  "decision": {
+    "note": "元資料の該当箇所・前後を抽出。代替検索1件。文献目録・個別対応"
+  }
+}

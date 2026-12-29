@@ -1,0 +1,33 @@
+{
+  "uid": "31390",
+  "time": "2026-12-30T01:37:07+09:00",
+  "query": "site:www.houki-town.jp \"伯耆町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "zero",
+  "count": 0,
+  "hits": [],
+  "views": [],
+  "decision": {
+    "rank": -1,
+    "title": "教育に関する事務の管理及び執行の状況の点検及び評価報告書 令和4年度事業分",
+    "quote": "開発に伴って事前に試掘調査を行い、埋蔵文化財の有無や性格を確認し、事業者との調整を図る。",
+    "note": "PDF37頁。事業79の目的欄。全件試掘とは判定しない。"
+  },
+  "prior": {
+    "url": "https://www.houki-town.jp/user/filer_public/fc/85/fc8521f9-e550-4433-9407-1d51341eb0b5/jiao-yu-niguan-surushi-wu-dian-jian-ping-jia-gong-biao-yong.pdf#page=37",
+    "time": "2026-12-30T01:37:06+09:00",
+    "method": "curl + pdftotext -layout",
+    "ocr_pages": [],
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.houki-town.jp/user/filer_public/fc/85/fc8521f9-e550-4433-9407-1d51341eb0b5/jiao-yu-niguan-surushi-wu-dian-jian-ping-jia-gong-biao-yong.pdf#page=37",
+    "sha256": "b4c0955c30e76dc20c35999b8c02fb432a982b5f7e131d9564fbf6d0a3950d3f",
+    "content_type": "application/pdf",
+    "curl_code": 0,
+    "pages": 54,
+    "matches": 5,
+    "match_pages": [
+      37
+    ]
+  }
+}

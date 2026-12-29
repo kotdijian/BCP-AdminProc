@@ -1,0 +1,30 @@
+{
+  "uid": "34368",
+  "time": "2026-12-30T01:37:07+09:00",
+  "query": "site:www.akiota.jp \"安芸太田町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "zero",
+  "count": 0,
+  "hits": [],
+  "views": [],
+  "prior": {
+    "url": "https://www.akiota.jp/uploaded/life/15757_32954_misc.pdf#page=5",
+    "time": "2026-12-30T01:37:06+09:00",
+    "method": "curl + pdftotext -layout",
+    "ocr_pages": [],
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.akiota.jp/uploaded/life/15757_32954_misc.pdf#page=5",
+    "sha256": "4fa1592c56d045eec4282448e1668800c71c05c7f874a45604b8fe26d297be66",
+    "content_type": "application/pdf",
+    "curl_code": 0,
+    "pages": 10,
+    "matches": 1,
+    "match_pages": [
+      5
+    ]
+  },
+  "decision": {
+    "note": "元資料の該当箇所・前後を抽出。代替検索0件。試掘結果"
+  }
+}

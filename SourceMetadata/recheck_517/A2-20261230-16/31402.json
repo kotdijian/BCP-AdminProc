@@ -1,0 +1,43 @@
+{
+  "uid": "31402",
+  "time": "2026-12-30T01:37:07+09:00",
+  "query": "site:www.town.hino.tottori.jp \"日野町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "ok",
+  "count": 2,
+  "hits": [
+    {
+      "title": "第８章　文化財保存・活用の推進体制",
+      "rank": 1,
+      "url": "https://www.town.hino.tottori.jp/secure/41487/%E6%97%A5%E9%87%8E%E7%94%BA%E6%96%87%E5%8C%96%E8%B2%A1%E4%BF%9D%E5%AD%98%E6%B4%BB%E7%94%A8%E5%9C%B0%E5%9F%9F%E8%A8%88%E7%94%BB%20%E6%9C%AC%E6%96%87%EF%BC%88%E8%BB%BD%E9%87%8F%E7%89%88%EF%BC%89.pdf#page=112",
+      "reason": "検索表示から案内候補を特定できず"
+    },
+    {
+      "title": "# 第８章　文化財保存・活用の推進体制",
+      "rank": 2,
+      "url": "https://www.town.hino.tottori.jp/secure/41487/%E7%AC%AC%EF%BC%98%E7%AB%A0%E3%80%80%E6%96%87%E5%8C%96%E8%B2%A1%E4%BF%9D%E5%AD%98%E3%83%BB%E6%B4%BB%E7%94%A8%E3%81%AE%E6%8E%A8%E9%80%B2%E4%BD%93%E5%88%B6.pdf#page=1",
+      "reason": "検索表示から案内候補を特定できず"
+    }
+  ],
+  "views": [],
+  "prior": {
+    "url": "https://www.town.hino.tottori.jp/secure/39812/%EF%BC%93%E3%81%BE%E3%81%A1%E3%81%AE%E3%81%97%E3%81%94%E3%81%A8.pdf#page=2",
+    "time": "2026-12-30T01:37:06+09:00",
+    "method": "curl + pdftotext -layout",
+    "ocr_pages": [],
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.town.hino.tottori.jp/secure/39812/%EF%BC%93%E3%81%BE%E3%81%A1%E3%81%AE%E3%81%97%E3%81%94%E3%81%A8.pdf#page=2",
+    "sha256": "750119d840c249f86d6bd17cbde6690880966dbb4f771a75267be037062dfaac",
+    "content_type": "application/pdf",
+    "curl_code": 0,
+    "pages": 2,
+    "matches": 1,
+    "match_pages": [
+      2
+    ]
+  },
+  "decision": {
+    "note": "元資料の該当箇所・前後を抽出。代替検索2件。国道の個別試掘"
+  }
+}

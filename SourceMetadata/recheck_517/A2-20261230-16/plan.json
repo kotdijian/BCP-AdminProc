@@ -1,0 +1,30 @@
+{
+  "batch_id": "A2-20261230-16",
+  "base": "461a3cdfaa12aa9e4c8b14d19840c244165af910",
+  "group": "A2",
+  "scope": "前回候補URLを再取得し埋蔵文化財・包蔵地の前後や表を確認。公式ドメインで代替資料を各1式上位5件、関連性上位2資料まで本文確認。同一資料は再取得の補完に使用。検索断片のみの採録不可。取得不能・未確定は留保。",
+  "references": {
+    "31390": "https://www.houki-town.jp/user/filer_public/fc/85/fc8521f9-e550-4433-9407-1d51341eb0b5/jiao-yu-niguan-surushi-wu-dian-jian-ping-jia-gong-biao-yong.pdf#page=37",
+    "31402": "https://www.town.hino.tottori.jp/secure/39812/%EF%BC%93%E3%81%BE%E3%81%A1%E3%81%AE%E3%81%97%E3%81%94%E3%81%A8.pdf#page=2",
+    "31403": "https://www.town-kofu.jp/user/filer_public/b3/c2/b3c2d87b-9244-44ab-a802-1059e1e42196/4jiang-fu-ting-di-yu-jiao-liu-ju-dian-shi-she-zheng-bei-shi-ye-_yao-qiu-shui-zhun-shu-ver2.pdf#page=15",
+    "32386": "https://www.iinan.jp/uploaded/attachment/5793.pdf#page=27",
+    "32448": "https://gov.town.shimane-misato.lg.jp/files/original/20240717170731077c043fa91.pdf#page=54",
+    "32501": "https://www.town.tsuwano.lg.jp/material/files/group/7/201403_96217858.pdf#page=62",
+    "33205": "https://www.city.kasaoka.okayama.jp/uploaded/attachment/51650.pdf#page=3",
+    "34207": "https://www.city.fukuyama.hiroshima.jp/uploaded/attachment/260263.pdf#page=101",
+    "34368": "https://www.akiota.jp/uploaded/life/15757_32954_misc.pdf#page=5",
+    "36368": "https://www.town.tokushima-naka.lg.jp/material/files/group/3/71273378.pdf#page=19"
+  },
+  "queries": {
+    "31390": "site:www.houki-town.jp \"伯耆町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "31402": "site:www.town.hino.tottori.jp \"日野町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "31403": "site:www.town-kofu.jp \"江府町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "32386": "site:www.iinan.jp \"飯南町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "32448": "site:gov.town.shimane-misato.lg.jp \"美郷町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "32501": "site:www.town.tsuwano.lg.jp \"津和野町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "33205": "site:www.city.kasaoka.okayama.jp \"笠岡市\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "34207": "site:www.city.fukuyama.hiroshima.jp \"福山市\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "34368": "site:www.akiota.jp \"安芸太田町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "36368": "site:www.town.tokushima-naka.lg.jp \"那賀町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)"
+  }
+}

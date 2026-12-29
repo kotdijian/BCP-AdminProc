@@ -1,0 +1,55 @@
+{
+  "uid": "31403",
+  "time": "2026-12-30T01:37:07+09:00",
+  "query": "site:www.town-kofu.jp \"江府町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "ok",
+  "count": 2,
+  "hits": [
+    {
+      "title": "R5.2.16 修正版",
+      "rank": 1,
+      "url": "https://www.town-kofu.jp/user/filer_public/b3/c2/b3c2d87b-9244-44ab-a802-1059e1e42196/4jiang-fu-ting-di-yu-jiao-liu-ju-dian-shi-she-zheng-bei-shi-ye-_yao-qiu-shui-zhun-shu-ver2.pdf#page=15",
+      "reason": "既存資料と同一URL"
+    },
+    {
+      "title": "R4.6.21 修正版",
+      "rank": 2,
+      "url": "https://www.town-kofu.jp/user/filer_public/45/2f/452f910b-7753-40bb-a329-ea3432f795af/2jiang-fu-ting-yi-zhu-cu-jin-zhu-zhai-deng-zheng-bei-shi-ye-_yao-qiu-shui-zhun-shu-ver3.pdf#page=14",
+      "reason": "本文確認範囲で採録見送り。個別地の該当性"
+    }
+  ],
+  "views": [
+    {
+      "rank": 2,
+      "time": "2026-12-30T01:37:08+09:00",
+      "method": "web.open 検索結果参照",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "prior": {
+    "url": "https://www.town-kofu.jp/user/filer_public/b3/c2/b3c2d87b-9244-44ab-a802-1059e1e42196/4jiang-fu-ting-di-yu-jiao-liu-ju-dian-shi-she-zheng-bei-shi-ye-_yao-qiu-shui-zhun-shu-ver2.pdf#page=15",
+    "time": "2026-12-30T01:37:06+09:00",
+    "method": "curl + pdftotext -layout",
+    "ocr_pages": [],
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.town-kofu.jp/user/filer_public/b3/c2/b3c2d87b-9244-44ab-a802-1059e1e42196/4jiang-fu-ting-di-yu-jiao-liu-ju-dian-shi-she-zheng-bei-shi-ye-_yao-qiu-shui-zhun-shu-ver2.pdf#page=15",
+    "sha256": "0fc96772ec5352f333e80c12734aac71fb498dbfc09958d10272c33b5e778083",
+    "content_type": "application/pdf",
+    "curl_code": 0,
+    "pages": 46,
+    "matches": 2,
+    "match_pages": [
+      15
+    ]
+  },
+  "decision": {
+    "note": "元資料の該当箇所・前後を抽出。代替検索2件。個別地の該当性"
+  }
+}
