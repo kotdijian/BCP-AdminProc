@@ -114,8 +114,6 @@ BCP-AdminProc/
 | `source_catalog` | object | 出典カタログ：`collected_url`（既収集出典URL）、`additional_check_url`（追加確認URL）、`source_status`（確認区分）。URLは未収録時にnull |
 | `paragraphs` | array | 記載例・資料情報・注記の段落配列。未収録の場合は空配列 |
 
-取得日の既存データは `SourceMetadata/observations.csv` の `checked_on` を5桁UIDで照合して記録した（市区町村は `municipality_code`、都道府県は `prefecture_code` に `000` を付す）。取得日として用いた確認日は自治体単位の調査記録であり、個々の資料・段落の取得や原文確認を保証するものではない。確認日を持つ市区町村は1,741件（2026-12-28：1,732件、2026-12-29：9件）。2026-12-29に47都道府県の公式資料を再確認し、全件の `prefecture_retrieved_date` と都道府県UIDの `checked_on` を同日に更新した。直接確認できない資料は検索索引本文の確認日とし、確認状態・適用範囲を出典明細と注記に明示する。行政権限・部局等の別調査日や `export_date` では補完しない。今後は日付のみを記録し、時刻は保持しない。
-
 段落要素は `kind`（種別）、`text`（本文）、存在する場合は `links`（`text` と `url` のオブジェクト配列）を持つ。`kind` は `excerpt`（記載例・抜粋）、`source_title`（資料名・出典）、`source_type`（資料種別）、`subheading`（小見出し）、`note`（注記）等。都道府県要約には `prefecture_summary` を用いる。これらは資料の構造区分であり、分析上の分類を示さない。
 
 原文を分析するときは都道府県の `prefecture_materials[]` または市区町村の `municipalities[].paragraphs[]` のうち `kind == "excerpt"` を抽出する。要約や注記と混同せず、個々の出典との対応が明示されていない場合は段落ごとのURLを推定しない。未確認・空欄は記載の不存在を意味しない。都道府県の再確認では公式の事業者向け案内と、行政基準・限定事業の資料・地図の利用条件等を区別し、一般的な個別照会要請が未確認の場合は注記する。再確認を理由に既存の分析判定は変更していない。
