@@ -1,0 +1,30 @@
+{
+  "uid": "01214",
+  "time": "2026-12-30T01:24:27+09:00",
+  "query": "site:www.city.wakkanai.hokkaido.jp \"稚内市\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "zero",
+  "count": 0,
+  "hits": [],
+  "views": [],
+  "prior": {
+    "url": "https://www.city.wakkanai.hokkaido.jp/files/00015200/00015264/wind.pdf#page=25",
+    "time": "2026-12-30T01:24:17+09:00",
+    "method": "curl + pdftotext -layout",
+    "ocr_pages": [],
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.city.wakkanai.hokkaido.jp/files/00015200/00015264/wind.pdf#page=25",
+    "sha256": "68891ed4bb049066bfe5eae48c9b3ca5aede58c349c316cb5f4286b87a11b710",
+    "content_type": "application/pdf",
+    "curl_code": 0,
+    "pages": 27,
+    "matches": 1,
+    "match_pages": [
+      25
+    ]
+  },
+  "decision": {
+    "note": "元資料の該当箇所・前後を抽出。代替検索0件。風力発電の法令手続名のみ"
+  }
+}

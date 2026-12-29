@@ -1,0 +1,38 @@
+{
+  "uid": "01346",
+  "time": "2026-12-30T01:24:27+09:00",
+  "query": "site:www.town.yakumo.lg.jp \"八雲町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "ok",
+  "count": 1,
+  "hits": [
+    {
+      "title": "報告第3号　平成28年度埋蔵文化財保護業務について",
+      "rank": 1,
+      "url": "https://www.town.yakumo.lg.jp/uploaded/attachment/5739.pdf#page=9",
+      "reason": "既存資料と同一URL"
+    }
+  ],
+  "views": [],
+  "prior": {
+    "url": "https://www.town.yakumo.lg.jp/uploaded/attachment/5739.pdf#page=6",
+    "time": "2026-12-30T01:24:23+09:00",
+    "method": "curl + pdftotext -layout",
+    "ocr_pages": [],
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.town.yakumo.lg.jp/uploaded/attachment/5739.pdf#page=6",
+    "sha256": "62e5b36551a19505f06fd1d226243d876851c335d921aeb04a29d8fa81b19439",
+    "content_type": "application/pdf",
+    "curl_code": 0,
+    "pages": 10,
+    "matches": 3,
+    "match_pages": [
+      6,
+      9
+    ]
+  },
+  "decision": {
+    "note": "元資料の該当箇所・前後を抽出。代替検索1件。巡視実績"
+  }
+}

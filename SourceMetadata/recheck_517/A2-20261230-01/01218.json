@@ -1,0 +1,30 @@
+{
+  "uid": "01218",
+  "time": "2026-12-30T01:24:27+09:00",
+  "query": "site:www.city.akabira.hokkaido.jp \"赤平市\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "zero",
+  "count": 0,
+  "hits": [],
+  "views": [],
+  "prior": {
+    "url": "https://www.city.akabira.hokkaido.jp/fs/7/9/1/3/7/_/___________3___.pdf#page=25",
+    "time": "2026-12-30T01:24:17+09:00",
+    "method": "curl + pdftotext -layout",
+    "ocr_pages": [],
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.city.akabira.hokkaido.jp/fs/7/9/1/3/7/_/___________3___.pdf#page=25",
+    "sha256": "60d734327e40af832fd4a3bf0f49b91c6784dc9ec6ac866dc214decd6d2e4fc4",
+    "content_type": "application/pdf",
+    "curl_code": 0,
+    "pages": 32,
+    "matches": 1,
+    "match_pages": [
+      25
+    ]
+  },
+  "decision": {
+    "note": "元資料の該当箇所・前後を抽出。代替検索0件。保護事業の実績"
+  }
+}

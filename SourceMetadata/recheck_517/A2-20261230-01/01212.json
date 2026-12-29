@@ -1,0 +1,33 @@
+{
+  "uid": "01212",
+  "time": "2026-12-30T01:24:27+09:00",
+  "query": "site:www.e-rumoi.jp \"留萌市\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "zero",
+  "count": 0,
+  "hits": [],
+  "views": [],
+  "decision": {
+    "rank": -1,
+    "title": "留萌市立地適正化計画・都市計画マスタープラン資料（案）図1-22",
+    "quote": "市内には主に遺跡などの埋蔵文化財包蔵地が、下図のとおり公表されています。用途地域内にも複数箇所あり、土地利用にあたっては必要に応じて適切な対応が求められます。",
+    "note": "PDF21頁。計画案の分布図案内。個別照会の要請とは区別。"
+  },
+  "prior": {
+    "url": "https://www.e-rumoi.jp/content/000080038.pdf#page=21",
+    "time": "2026-12-30T01:24:17+09:00",
+    "method": "curl + pdftotext -layout",
+    "ocr_pages": [],
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.e-rumoi.jp/content/000080038.pdf#page=21",
+    "sha256": "0d43fb75a10d9216533713e5b46853c69d0fca1acfba96f5fdb30e996188849a",
+    "content_type": "application/pdf",
+    "curl_code": 0,
+    "pages": 65,
+    "matches": 4,
+    "match_pages": [
+      21
+    ]
+  }
+}

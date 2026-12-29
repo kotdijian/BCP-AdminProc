@@ -409,16 +409,45 @@
       "municipality_code": "01212",
       "municipality_name": "留萌市",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-30",
       "heading_text": "01212　留萌市（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.e-rumoi.jp/gakkoukyouiku/gak_00001.html",
-        "additional_check_url": null,
-        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
+        "additional_check_url": "https://www.e-rumoi.jp/content/000080038.pdf#page=21",
+        "source_status": "再検索・原文収録（対象限定）"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "留萌市立地適正化計画・都市計画マスタープラン資料（案）図1-22",
+          "links": [
+            {
+              "text": "留萌市立地適正化計画・都市計画マスタープラン資料（案）図1-22",
+              "url": "https://www.e-rumoi.jp/content/000080038.pdf#page=21"
+            }
+          ]
+        },
+        {
+          "kind": "source_type",
+          "text": "PDF"
+        },
+        {
+          "kind": "excerpt",
+          "text": "市内には主に遺跡などの埋蔵文化財包蔵地が、下図のとおり公表されています。用途地域内にも複数箇所あり、土地利用にあたっては必要に応じて適切な対応が求められます。",
+          "links": [
+            {
+              "text": "PDF",
+              "url": "https://www.e-rumoi.jp/content/000080038.pdf#page=21"
+            }
+          ]
+        },
+        {
+          "kind": "note",
+          "text": "PDF21頁。計画案の分布図案内。個別照会の要請とは区別。"
+        }
+      ]
     },
     {
       "municipality_code": "01213",
@@ -460,7 +489,7 @@
       "source_catalog": {
         "collected_url": "https://www.city.wakkanai.hokkaido.jp/group/group_46.html",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },
@@ -593,7 +622,7 @@
       "source_catalog": {
         "collected_url": "https://www.city.akabira.hokkaido.jp/docs/2013012300073.html",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },
@@ -608,7 +637,7 @@
       "source_catalog": {
         "collected_url": null,
         "additional_check_url": null,
-        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },
@@ -667,7 +696,7 @@
       "source_catalog": {
         "collected_url": "https://www.city.mikasa.hokkaido.jp/education/detail_sp/00001534.html",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },
@@ -810,7 +839,7 @@
       "source_catalog": {
         "collected_url": "https://www.city.fukagawa.lg.jp/cms/section/gakuspo/index.html",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },
@@ -1132,7 +1161,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.kikonai.hokkaido.jp/kurashi/kyoiku/websiteopen.html",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },
@@ -1176,7 +1205,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.shikabe.lg.jp/choseijoho/shikabechonogaiyo/1190.html",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },
@@ -1255,7 +1284,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.yakumo.lg.jp/soshiki/2.html",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },
@@ -1290,7 +1319,7 @@
       "source_catalog": {
         "collected_url": "https://www.hokkaido-esashi.jp/modules/lifeinfo/content0654.html",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },

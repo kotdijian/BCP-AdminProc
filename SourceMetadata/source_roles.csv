@@ -83,6 +83,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 01212,01212-S0002,prefecture_reference,,,,additional_39,13,0,,unknown,
 01212,01212-S0003,prefecture_reference_2,,,,additional_39,13,0,,unknown,
 01212,01212-S0004,article93_evidence,,未確認,2026-12-29,reclassified_municipality,13,0,,unknown,
+01212,01212-S0005,additional_check,留萌市立地適正化計画・都市計画マスタープラン資料（案）図1-22,再検索・原文収録（対象限定）,2026-12-30,,,1,A2-20261230-01 PDF21頁。計画案の分布図案内。個別照会の要請とは区別。,automatic,2026-12-30
 01213,01213-S0001,primary,苫小牧市企業立地に係る主な手続き,本文抽出・暫定,2026-12-28,additional_39,14,0,,unknown,
 01213,01213-S0001,collected_in_reclassification,,本文抽出・暫定,,reclassified_municipality,14,0,,unknown,
 01213,01213-S0002,related,,,,additional_39,14,0,,unknown,

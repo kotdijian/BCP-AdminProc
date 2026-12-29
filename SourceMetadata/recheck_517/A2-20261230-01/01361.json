@@ -1,0 +1,49 @@
+{
+  "uid": "01361",
+  "time": "2026-12-30T01:24:27+09:00",
+  "query": "site:www.hokkaido-esashi.jp \"江差町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "ok",
+  "count": 1,
+  "hits": [
+    {
+      "title": "の宮原は歴史学の方を専攻です。１名で文化財保護や博物館活動、そして文化振興を担ってきておって、特に埋蔵文化財の分野に手を付けることがほとんどできませんでした。で、新採用の学芸員には専門的な知識に基づいて、埋蔵文化財の分野において活躍してほしいと考えております。",
+      "rank": 1,
+      "url": "https://www.hokkaido-esashi.jp/gikai/h24-honkaigi/honkaigiR3/kaigiroku/210310teirei/210311.pdf#page=60",
+      "reason": "本文確認範囲で採録見送り。現状確認・周知に関する事務調査"
+    }
+  ],
+  "views": [
+    {
+      "rank": 1,
+      "time": "2026-12-30T01:25:12+09:00",
+      "method": "web.open 検索結果参照",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "prior": {
+    "url": "https://www.hokkaido-esashi.jp/gikai/dayori/PDF/R4/202302.pdf#page=16",
+    "time": "2026-12-30T01:24:23+09:00",
+    "method": "curl + pdftotext -layout",
+    "ocr_pages": [],
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.hokkaido-esashi.jp/gikai/dayori/PDF/R4/202302.pdf#page=16",
+    "sha256": "f8ef87591712acdcce5d20ce172b1e45b470e62179451a84f3a51579fc4b6c99",
+    "content_type": "application/pdf",
+    "curl_code": 0,
+    "pages": 20,
+    "matches": 4,
+    "match_pages": [
+      16
+    ]
+  },
+  "decision": {
+    "note": "元資料の該当箇所・前後を抽出。代替検索1件。現状確認・周知に関する事務調査"
+  }
+}

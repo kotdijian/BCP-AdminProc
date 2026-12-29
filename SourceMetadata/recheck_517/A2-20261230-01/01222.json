@@ -1,0 +1,43 @@
+{
+  "uid": "01222",
+  "time": "2026-12-30T01:24:27+09:00",
+  "query": "site:www.city.mikasa.hokkaido.jp \"三笠市\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "ok",
+  "count": 2,
+  "hits": [
+    {
+      "title": "〖市民生活課〗三笠市地域と調和した太陽光発電施設の適正な設置及び管理等条例の制定 | 三笠市",
+      "rank": 1,
+      "url": "https://www.city.mikasa.hokkaido.jp/hotnews/detail/00016950.html",
+      "reason": "既存資料と同一URL"
+    },
+    {
+      "title": "三笠市地域と調和した太陽光発電施設の適正な設置及び管理等条例",
+      "rank": 2,
+      "url": "https://www.city.mikasa.hokkaido.jp/contents/reiki_int/reiki_honbun/a023RG00000757.html",
+      "reason": "検索表示から案内候補を特定できず"
+    }
+  ],
+  "views": [],
+  "prior": {
+    "url": "https://www.city.mikasa.hokkaido.jp/hotnews/detail/00016950.html",
+    "time": "2026-12-30T01:24:17+09:00",
+    "method": "curl + HTMLParser",
+    "ocr_pages": [],
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.city.mikasa.hokkaido.jp/hotnews/detail/00016950.html",
+    "sha256": "b2e3a5ba253a9110ae482cb22a8d0aca1cfe64a55e908218896fe69ea5a0b6f1",
+    "content_type": "text/html",
+    "curl_code": 0,
+    "pages": 1,
+    "matches": 1,
+    "match_pages": [
+      1
+    ]
+  },
+  "decision": {
+    "note": "元資料の該当箇所・前後を抽出。代替検索2件。太陽光発電禁止区域の列挙。該否の確認方法は未特定"
+  }
+}

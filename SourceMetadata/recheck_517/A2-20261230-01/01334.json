@@ -1,0 +1,37 @@
+{
+  "uid": "01334",
+  "time": "2026-12-30T01:24:27+09:00",
+  "query": "site:www.town.kikonai.hokkaido.jp \"木古内町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "ok",
+  "count": 1,
+  "hits": [
+    {
+      "title": "サイトマップ｜北海道木古内町",
+      "rank": 1,
+      "url": "https://www.town.kikonai.hokkaido.jp/sitemap.html",
+      "reason": "検索表示から案内候補を特定できず"
+    }
+  ],
+  "views": [],
+  "prior": {
+    "url": "https://www.town.kikonai.hokkaido.jp/kanko/rekishi/maizobunkazai/",
+    "time": "2026-12-30T01:24:17+09:00",
+    "method": "curl + HTMLParser",
+    "ocr_pages": [],
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.town.kikonai.hokkaido.jp/kanko/rekishi/maizobunkazai/",
+    "sha256": "541ad724b3e9fd09c5612e7307d60200c4ae8678897d37d15d2edd728e29d232",
+    "content_type": "text/html",
+    "curl_code": 0,
+    "pages": 1,
+    "matches": 4,
+    "match_pages": [
+      1
+    ]
+  },
+  "decision": {
+    "note": "元資料の該当箇所・前後を抽出。代替検索1件。観光・遺跡紹介"
+  }
+}

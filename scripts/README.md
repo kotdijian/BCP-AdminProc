@@ -103,3 +103,11 @@ do
   cmp "$path" "$out/$path"
 done
 ```
+
+## A2 再抽出
+
+各回の入力は plan.json の base。references は台帳の候補、queries は実行する代替検索。リポジトリ直下で python scripts/a2_extract.py "$batch" を実行し、python scripts/a2_review.py "$batch" で抽出窓を確認する。curl、pdftotext と Python 3.11 標準ライブラリを使用。初回は最大50秒・再試行1回、以降は22秒。再取得時は別作業コピーで実施する。.a2/ は公開しない。テキスト化成功は該当箇所の存在を保証しない。バイト列のハッシュは今回取得分。OCRは未実施。
+
+外部接続側で web.run system2_search_query 各1式、5件・3500トークン上限。既存URL以外で包蔵地・照会・事前相談・開発手続等の関連性が高い上位2件までを web.open で部分確認。掲載見出しは断片を含む。prior は既存候補、views は検索結果に対する取得記録。decision.rank の -1 は既存候補、正数は代替検索順位。判断は周辺文・適用範囲を点検して確定。原文では改行・空白を調整し、表の対象部分を取り出す。未採録は本工程の判断に限る。
+
+UIDごとにレビューしたJSONを1行ずつ並べ、python scripts/a2_batch.py "$batch" < reviewed.jsonl で検査と反映。保存記録からの再現は入力版に最新scriptsと該当ログをコピーし、python scripts/recheck517.py apply "$batch" を実行。python scripts/verify517.py "$base_dir" "$batch" で元データと照合する。検索再実行とは区別する。

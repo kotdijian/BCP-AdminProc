@@ -1,0 +1,61 @@
+{
+  "uid": "01228",
+  "time": "2026-12-30T01:24:27+09:00",
+  "query": "site:www.city.fukagawa.lg.jp \"深川市\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "ok",
+  "count": 5,
+  "hits": [
+    {
+      "title": "[ 平成15年第1回深川市議会定例会（第4号）]",
+      "rank": 1,
+      "url": "https://www.city.fukagawa.lg.jp/gijiroku/h15/honkaigi/teirei/no1/4gou.html",
+      "reason": "既存資料と同一URL"
+    },
+    {
+      "title": "[ 平成22年第1回深川市議会定例会（第2号）]",
+      "rank": 2,
+      "url": "https://www.city.fukagawa.lg.jp/gijiroku/h22/02t1/02t121go.html",
+      "reason": "検索表示から案内候補を特定できず"
+    },
+    {
+      "title": "[ 平成15年第3回深川市議会定例会（第1号）]",
+      "rank": 3,
+      "url": "https://www.city.fukagawa.lg.jp/gijiroku/h15/honkaigi/teirei/no3/1gou.html",
+      "reason": "検索表示から案内候補を特定できず"
+    },
+    {
+      "title": "[ 平成14年第3回深川市議会定例会（第1号）]",
+      "rank": 4,
+      "url": "https://www.city.fukagawa.lg.jp/gijiroku/h14/honkaigi/teirei/no3/1gou.html",
+      "reason": "検索表示から案内候補を特定できず"
+    },
+    {
+      "title": "[ 平成14年予算審査特別委員会（第4号）]",
+      "rank": 5,
+      "url": "https://www.city.fukagawa.lg.jp/gijiroku/h14/yosan/4gou.html",
+      "reason": "検索表示から案内候補を特定できず"
+    }
+  ],
+  "views": [],
+  "prior": {
+    "url": "https://www.city.fukagawa.lg.jp/gijiroku/h15/honkaigi/teirei/no1/4gou.html",
+    "time": "2026-12-30T01:24:17+09:00",
+    "method": "curl + HTMLParser",
+    "ocr_pages": [],
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.city.fukagawa.lg.jp/gijiroku/h15/honkaigi/teirei/no1/4gou.html",
+    "sha256": "e3d92947b4567f347e0abe365fad2845e34794313c82577bd82ca29f892ec951",
+    "content_type": "text/html",
+    "curl_code": 0,
+    "pages": 1,
+    "matches": 5,
+    "match_pages": [
+      1
+    ]
+  },
+  "decision": {
+    "note": "元資料の該当箇所・前後を抽出。代替検索5件。発掘作業・事故に関する議会答弁"
+  }
+}

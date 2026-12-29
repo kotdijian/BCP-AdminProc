@@ -89,6 +89,10 @@ def check(r):
     assert d["note"]
     if d.get("rank"):
         assert d["quote"].strip() and d["title"]
+        if d["rank"] == -1:
+            assert p["references"][u] == r["prior"]["url"] and r["prior"]["status"] == "ok"
+            return
+        assert 1 <= d["rank"] <= r["count"]
         assert any(v["rank"] == d["rank"] and v["status"] == "ok" for v in r["views"])
 
 
@@ -144,8 +148,8 @@ for u, r in logs.items():
     state = "再検索・未収録"
     if d.get("rank"):
         rank = d["rank"]
-        url = r["hits"][rank-1]["url"]
-        date = next(v["time"][:10] for v in r["views"] if v["rank"] == rank and v["status"] == "ok")
+        url = r["prior"]["url"] if rank == -1 else r["hits"][rank-1]["url"]
+        date = r["prior"]["time"][:10] if rank == -1 else next(v["time"][:10] for v in r["views"] if v["rank"] == rank and v["status"] == "ok")
         assert not cat["additional_check_url"] and not o["additional_check_source_id"]
         pool = [s for s in sources if s["uid"] == u]
         sid = next((s["source_id"] for s in pool if s["url"] == url), None)

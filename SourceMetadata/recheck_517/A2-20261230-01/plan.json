@@ -1,0 +1,30 @@
+{
+  "batch_id": "A2-20261230-01",
+  "base": "7eb426ec408047bae1f475ef0ce8af1c1f6bf429",
+  "group": "A2",
+  "scope": "前回候補URLを再取得し埋蔵文化財・包蔵地の前後や表を確認。公式ドメインで代替資料を各1式上位5件、関連性上位2資料まで本文確認。同一資料は再取得の補完に使用。検索断片のみの採録不可。取得不能・未確定は留保。",
+  "references": {
+    "01212": "https://www.e-rumoi.jp/content/000080038.pdf#page=21",
+    "01214": "https://www.city.wakkanai.hokkaido.jp/files/00015200/00015264/wind.pdf#page=25",
+    "01218": "https://www.city.akabira.hokkaido.jp/fs/7/9/1/3/7/_/___________3___.pdf#page=25",
+    "01219": "https://www.mombetsu.jp/reiki/reiki_honbun/a020RG00000511.html",
+    "01222": "https://www.city.mikasa.hokkaido.jp/hotnews/detail/00016950.html",
+    "01228": "https://www.city.fukagawa.lg.jp/gijiroku/h15/honkaigi/teirei/no1/4gou.html",
+    "01334": "https://www.town.kikonai.hokkaido.jp/kanko/rekishi/maizobunkazai/",
+    "01343": "https://www.town.shikabe.lg.jp/material/files/group/4/honpen.pdf#page=21",
+    "01346": "https://www.town.yakumo.lg.jp/uploaded/attachment/5739.pdf#page=6",
+    "01361": "https://www.hokkaido-esashi.jp/gikai/dayori/PDF/R4/202302.pdf#page=16"
+  },
+  "queries": {
+    "01212": "site:www.e-rumoi.jp \"留萌市\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "01214": "site:www.city.wakkanai.hokkaido.jp \"稚内市\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "01218": "site:www.city.akabira.hokkaido.jp \"赤平市\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "01219": "site:www.mombetsu.jp \"紋別市\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "01222": "site:www.city.mikasa.hokkaido.jp \"三笠市\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "01228": "site:www.city.fukagawa.lg.jp \"深川市\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "01334": "site:www.town.kikonai.hokkaido.jp \"木古内町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "01343": "site:www.town.shikabe.lg.jp \"鹿部町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "01346": "site:www.town.yakumo.lg.jp \"八雲町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "01361": "site:www.hokkaido-esashi.jp \"江差町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)"
+  }
+}
