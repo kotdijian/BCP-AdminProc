@@ -1,0 +1,37 @@
+{
+  "uid": "01636",
+  "time": "2026-12-30T01:28:35+09:00",
+  "query": "site:www.town.shimizu.hokkaido.jp \"清水町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "ok",
+  "count": 1,
+  "hits": [
+    {
+      "title": "北海道清水町議会　|　北海道 十勝清水町",
+      "rank": 1,
+      "url": "https://www.town.shimizu.hokkaido.jp/gikai/past/kaigiroku/details/2314.html",
+      "reason": "既存資料と同一URL"
+    }
+  ],
+  "views": [],
+  "prior": {
+    "url": "https://www.town.shimizu.hokkaido.jp/gikai/past/kaigiroku/details/2314.html",
+    "time": "2026-12-30T01:28:35+09:00",
+    "method": "curl + HTMLParser",
+    "ocr_pages": [],
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.town.shimizu.hokkaido.jp/gikai/past/kaigiroku/details/2314.html",
+    "sha256": "27cf2a0175742d816af707b4e4bd0294d6e89497fedecb40d77e2f5893b75414",
+    "content_type": "text/html",
+    "curl_code": 0,
+    "pages": 1,
+    "matches": 7,
+    "match_pages": [
+      1
+    ]
+  },
+  "decision": {
+    "note": "元資料の該当箇所・前後を抽出。代替検索1件。個別地の調査経過"
+  }
+}

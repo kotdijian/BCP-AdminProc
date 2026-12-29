@@ -1,0 +1,31 @@
+{
+  "uid": "01571",
+  "time": "2026-12-30T01:28:35+09:00",
+  "query": "site:www.town.toyoura.hokkaido.jp \"豊浦町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "zero",
+  "count": 0,
+  "hits": [],
+  "views": [],
+  "prior": {
+    "url": "https://www.town.toyoura.hokkaido.jp/hotnews/files/00006400/00006478/20250826171701.pdf#page=5",
+    "time": "2026-12-30T01:28:35+09:00",
+    "method": "curl + pdftotext -layout",
+    "ocr_pages": [],
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.town.toyoura.hokkaido.jp/hotnews/files/00006400/00006478/20250826171701.pdf#page=5",
+    "sha256": "344f6b2833541d8a478ce3f7e1463365bbba1c584bbb4d2fe6c874decb9fbbdb",
+    "content_type": "application/pdf",
+    "curl_code": 0,
+    "pages": 117,
+    "matches": 2,
+    "match_pages": [
+      5,
+      83
+    ]
+  },
+  "decision": {
+    "note": "元資料の該当箇所・前後を抽出。代替検索0件。所在地一覧のみ"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "uid": "01586",
+  "time": "2026-12-30T01:28:35+09:00",
+  "query": "site:www.town.mukawa.lg.jp \"むかわ町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "zero",
+  "count": 0,
+  "hits": [],
+  "views": [],
+  "prior": {
+    "url": "https://www.town.mukawa.lg.jp/secure/9569/17.2.8sangyou.jtd.pdf#page=37",
+    "time": "2026-12-30T01:28:35+09:00",
+    "method": "curl + pdftotext -layout",
+    "ocr_pages": [],
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.town.mukawa.lg.jp/secure/9569/17.2.8sangyou.jtd.pdf#page=37",
+    "sha256": "86e6fc994d143bba18b0254f86f709c43cb6918470a78c675e029b49a304510a",
+    "content_type": "application/pdf",
+    "curl_code": 0,
+    "pages": 49,
+    "matches": 1,
+    "match_pages": [
+      37
+    ]
+  },
+  "decision": {
+    "note": "元資料の該当箇所・前後を抽出。代替検索0件。件数紹介"
+  }
+}

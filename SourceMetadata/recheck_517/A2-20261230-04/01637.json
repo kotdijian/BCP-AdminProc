@@ -1,0 +1,69 @@
+{
+  "uid": "01637",
+  "time": "2026-12-30T01:28:35+09:00",
+  "query": "site:www.memuro.net \"芽室町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "ok",
+  "count": 2,
+  "hits": [
+    {
+      "title": "平成30年度　事務事業マネジメントシート（簡易シート）",
+      "rank": 1,
+      "url": "https://www.memuro.net/administration/soshiki/seisaku/hyouka/gyousei-hyouka/files/h29-shakyou001.pdf#page=58",
+      "reason": "本文確認範囲で採録見送り。選択資料を優先"
+    },
+    {
+      "title": "# 事務事業マネジメントシート（簡易シート）",
+      "rank": 2,
+      "url": "https://www.memuro.net/administration/soshiki/seisaku/hyouka/gyousei-hyouka/files/h28-shakyou001.pdf#page=58",
+      "reason": "本文確認範囲で採録見送り。選択資料を優先"
+    }
+  ],
+  "views": [
+    {
+      "rank": 1,
+      "time": "2026-12-30T01:28:37+09:00",
+      "method": "web.open 検索結果参照",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    },
+    {
+      "rank": 2,
+      "time": "2026-12-30T01:28:37+09:00",
+      "method": "web.open 検索結果参照",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "decision": {
+    "rank": -1,
+    "title": "2022年度 事務事業マネジメントシート",
+    "quote": "文化財保護法に基づき、土木工事等を実施する際の埋蔵文化財保護のための事前協議に対する調査・回答を行う。必要に応じて、工事の立会いも行う。\n〔2022年度及び2023年度以降の方向性・課題の解決方法〕\n事前協議や事前相談に対する調査・回答は、北海道教育委員会が発行する「土木工事等に伴う埋蔵文化財保護の流れ」に沿って対応する。",
+    "note": "PDF25頁。当時の町の事務処理方針。"
+  },
+  "prior": {
+    "url": "https://www.memuro.net/administration/soshiki/seisaku/hyouka/gyousei-hyouka/files/R4shakaikyouiku.pdf#page=25",
+    "time": "2026-12-30T01:28:35+09:00",
+    "method": "curl + pdftotext -layout",
+    "ocr_pages": [],
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.memuro.net/administration/soshiki/seisaku/hyouka/gyousei-hyouka/files/R4shakaikyouiku.pdf#page=25",
+    "sha256": "842bf24a4270b423643465f2714016947a4f21f6d5cc6f0d760b165b2af70250",
+    "content_type": "application/pdf",
+    "curl_code": 0,
+    "pages": 27,
+    "matches": 2,
+    "match_pages": [
+      25
+    ]
+  }
+}

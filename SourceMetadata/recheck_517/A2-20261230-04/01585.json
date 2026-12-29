@@ -1,0 +1,64 @@
+{
+  "uid": "01585",
+  "time": "2026-12-30T01:28:35+09:00",
+  "query": "site:www.town.abira.lg.jp \"安平町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "ok",
+  "count": 2,
+  "hits": [
+    {
+      "title": "安平町：安平町環境基本条例の規定により本条例の適正かつ円滑な運用が図られるよう必要な措",
+      "rank": 1,
+      "url": "https://www.town.abira.lg.jp/webopen/content/1348/2.pdf#page=2",
+      "reason": "本文確認範囲で採録見送り。発電関係の区域列挙"
+    },
+    {
+      "title": "○安平町太陽光発電施設の設置に関する条例（案）",
+      "rank": 2,
+      "url": "https://www.town.abira.lg.jp/webopen/content/1348/1.pdf#page=2",
+      "reason": "本文確認範囲で採録見送り。発電関係の区域列挙"
+    }
+  ],
+  "views": [
+    {
+      "rank": 1,
+      "time": "2026-12-30T01:28:37+09:00",
+      "method": "web.open 検索結果参照",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    },
+    {
+      "rank": 2,
+      "time": "2026-12-30T01:28:37+09:00",
+      "method": "web.open 検索結果参照",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "prior": {
+    "url": "https://www.town.abira.lg.jp/webopen/info/16154/4-4rinmu.pdf#page=6",
+    "time": "2026-12-30T01:28:35+09:00",
+    "method": "curl + pdftotext -layout",
+    "ocr_pages": [],
+    "status": "error",
+    "http": 200,
+    "redirect": "https://www.town.abira.lg.jp/webopen/info/16154/4-4rinmu.pdf#page=6",
+    "sha256": "83d87704b4e11643473e6bfba94a1676620703045e07daf0b476b92df4a3fb18",
+    "content_type": "application/pdf",
+    "curl_code": 0,
+    "pages": 1,
+    "matches": 0,
+    "match_pages": []
+  },
+  "decision": {
+    "note": "元資料再抽出不能。代替検索2件。発電関係の区域列挙"
+  }
+}

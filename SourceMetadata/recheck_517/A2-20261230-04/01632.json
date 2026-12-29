@@ -1,0 +1,33 @@
+{
+  "uid": "01632",
+  "time": "2026-12-30T01:28:35+09:00",
+  "query": "site:www.shihoro.jp \"士幌町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "zero",
+  "count": 0,
+  "hits": [],
+  "views": [],
+  "decision": {
+    "rank": -1,
+    "title": "基本計画 第3節 文化のかおるまちづくり",
+    "quote": "埋蔵文化財包蔵地の土木工事などによる破壊を防ぐため、開発事業者との事前協議を推進します。",
+    "note": "PDF13頁。計画の推進方針。"
+  },
+  "prior": {
+    "url": "https://www.shihoro.jp/common/img/content/content_20220315_185154.pdf#page=13",
+    "time": "2026-12-30T01:28:35+09:00",
+    "method": "curl + pdftotext -layout",
+    "ocr_pages": [],
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.shihoro.jp/common/img/content/content_20220315_185154.pdf#page=13",
+    "sha256": "f350e1cc8538bb96211f241e2f6639c9c6c906b5c482434a16ffa68d2a90b3ad",
+    "content_type": "application/pdf",
+    "curl_code": 0,
+    "pages": 15,
+    "matches": 2,
+    "match_pages": [
+      13
+    ]
+  }
+}

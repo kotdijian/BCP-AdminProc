@@ -1,0 +1,37 @@
+{
+  "uid": "01639",
+  "time": "2026-12-30T01:28:35+09:00",
+  "query": "site:www.sarabetsu.jp \"更別村\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "ok",
+  "count": 1,
+  "hits": [
+    {
+      "title": "第10 次更別村社会教育中期計画",
+      "rank": 1,
+      "url": "https://www.sarabetsu.jp/file/contents/1259/10929/chukikeikaku_10.pdf#page=26",
+      "reason": "既存資料と同一URL"
+    }
+  ],
+  "views": [],
+  "prior": {
+    "url": "https://www.sarabetsu.jp/file/contents/1259/10929/chukikeikaku_10.pdf#page=26",
+    "time": "2026-12-30T01:28:35+09:00",
+    "method": "curl + pdftotext -layout",
+    "ocr_pages": [],
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.sarabetsu.jp/file/contents/1259/10929/chukikeikaku_10.pdf#page=26",
+    "sha256": "efe84a905b4b6837d7622b0a013fdcc8711f487a721a0ecd0d02b29561319b58",
+    "content_type": "application/pdf",
+    "curl_code": 0,
+    "pages": 53,
+    "matches": 1,
+    "match_pages": [
+      26
+    ]
+  },
+  "decision": {
+    "note": "元資料の該当箇所・前後を抽出。代替検索1件。遺跡数紹介"
+  }
+}

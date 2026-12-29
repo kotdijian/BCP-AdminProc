@@ -1,0 +1,37 @@
+{
+  "uid": "01601",
+  "time": "2026-12-30T01:28:35+09:00",
+  "query": "site:www.town.hidaka.hokkaido.jp \"日高町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "ok",
+  "count": 1,
+  "hits": [
+    {
+      "title": "再生可能エネルギー発電設備の適正な設置に関する条例について｜環境・エネルギー｜北海道日高町",
+      "rank": 1,
+      "url": "https://www.town.hidaka.hokkaido.jp/life/?content=811",
+      "reason": "既存資料と同一URL"
+    }
+  ],
+  "views": [],
+  "prior": {
+    "url": "https://www.town.hidaka.hokkaido.jp/life/?content=811",
+    "time": "2026-12-30T01:28:35+09:00",
+    "method": "curl + HTMLParser",
+    "ocr_pages": [],
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.town.hidaka.hokkaido.jp/life/",
+    "sha256": "dfd204b7d1899683c70eb0de1df7d0e034f6cd3f51397ba22904b8063fcfea46",
+    "content_type": "text/html",
+    "curl_code": 0,
+    "pages": 1,
+    "matches": 1,
+    "match_pages": [
+      1
+    ]
+  },
+  "decision": {
+    "note": "元資料の該当箇所・前後を抽出。代替検索1件。区域列挙"
+  }
+}

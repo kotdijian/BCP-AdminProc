@@ -1,0 +1,30 @@
+{
+  "batch_id": "A2-20261230-04",
+  "base": "d00359f54613fd3a719ce3a1c41c485ece1e48a0",
+  "group": "A2",
+  "scope": "前回候補URLを再取得し埋蔵文化財・包蔵地の前後や表を確認。公式ドメインで代替資料を各1式上位5件、関連性上位2資料まで本文確認。同一資料は再取得の補完に使用。検索断片のみの採録不可。取得不能・未確定は留保。",
+  "references": {
+    "01563": "https://www.town.oumu.hokkaido.jp/material/files/group/3/kasohenkou.pdf#page=54",
+    "01571": "https://www.town.toyoura.hokkaido.jp/hotnews/files/00006400/00006478/20250826171701.pdf#page=5",
+    "01585": "https://www.town.abira.lg.jp/webopen/info/16154/4-4rinmu.pdf#page=6",
+    "01586": "https://www.town.mukawa.lg.jp/secure/9569/17.2.8sangyou.jtd.pdf#page=37",
+    "01601": "https://www.town.hidaka.hokkaido.jp/life/?content=811",
+    "01631": "https://www.town.otofuke.hokkaido.jp/files/koho/pdf/579_17940075.pdf#page=7",
+    "01632": "https://www.shihoro.jp/common/img/content/content_20220315_185154.pdf#page=13",
+    "01636": "https://www.town.shimizu.hokkaido.jp/gikai/past/kaigiroku/details/2314.html",
+    "01637": "https://www.memuro.net/administration/soshiki/seisaku/hyouka/gyousei-hyouka/files/R4shakaikyouiku.pdf#page=25",
+    "01639": "https://www.sarabetsu.jp/file/contents/1259/10929/chukikeikaku_10.pdf#page=26"
+  },
+  "queries": {
+    "01563": "site:www.town.oumu.hokkaido.jp \"雄武町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "01571": "site:www.town.toyoura.hokkaido.jp \"豊浦町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "01585": "site:www.town.abira.lg.jp \"安平町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "01586": "site:www.town.mukawa.lg.jp \"むかわ町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "01601": "site:www.town.hidaka.hokkaido.jp \"日高町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "01631": "site:www.town.otofuke.hokkaido.jp \"音更町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "01632": "site:www.shihoro.jp \"士幌町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "01636": "site:www.town.shimizu.hokkaido.jp \"清水町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "01637": "site:www.memuro.net \"芽室町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "01639": "site:www.sarabetsu.jp \"更別村\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)"
+  }
+}

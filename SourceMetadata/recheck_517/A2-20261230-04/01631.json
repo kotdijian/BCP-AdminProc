@@ -1,0 +1,30 @@
+{
+  "uid": "01631",
+  "time": "2026-12-30T01:28:35+09:00",
+  "query": "site:www.town.otofuke.hokkaido.jp \"音更町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "zero",
+  "count": 0,
+  "hits": [],
+  "views": [],
+  "prior": {
+    "url": "https://www.town.otofuke.hokkaido.jp/files/koho/pdf/579_17940075.pdf#page=7",
+    "time": "2026-12-30T01:28:35+09:00",
+    "method": "curl + pdftotext -layout",
+    "ocr_pages": [],
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.town.otofuke.hokkaido.jp/files/koho/pdf/579_17940075.pdf#page=7",
+    "sha256": "e8594bccf0640edb9608b175d0c45839f3c4564e63e118e489c069a8add72d16",
+    "content_type": "application/pdf",
+    "curl_code": 0,
+    "pages": 12,
+    "matches": 1,
+    "match_pages": [
+      7
+    ]
+  },
+  "decision": {
+    "note": "元資料の該当箇所・前後を抽出。代替検索0件。遺跡数紹介"
+  }
+}

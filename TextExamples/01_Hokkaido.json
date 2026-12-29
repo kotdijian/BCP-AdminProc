@@ -3183,7 +3183,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.oumu.hokkaido.jp/kosodate_kyoiku/kyoikuiinkai/2911.html",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },
@@ -3227,7 +3227,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.toyoura.hokkaido.jp/hotnews/group_sp/",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },
@@ -3330,7 +3330,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.abira.lg.jp/gyosei/soshiki",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },
@@ -3345,7 +3345,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.mukawa.lg.jp/dd.aspx?menuid=1041",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },
@@ -3360,7 +3360,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.hidaka.hokkaido.jp/culture/?content=214",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },
@@ -3507,7 +3507,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.otofuke.hokkaido.jp/machi/soshiki/busho/syougaigakusyu/syougaigakusyukanosigoto.html",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },
@@ -3515,16 +3515,45 @@
       "municipality_code": "01632",
       "municipality_name": "士幌町",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-30",
       "heading_text": "01632　士幌町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.shihoro.jp/town/detail.php?content=329",
-        "additional_check_url": null,
-        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
+        "additional_check_url": "https://www.shihoro.jp/common/img/content/content_20220315_185154.pdf#page=13",
+        "source_status": "再検索・原文収録（対象限定）"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "基本計画 第3節 文化のかおるまちづくり",
+          "links": [
+            {
+              "text": "基本計画 第3節 文化のかおるまちづくり",
+              "url": "https://www.shihoro.jp/common/img/content/content_20220315_185154.pdf#page=13"
+            }
+          ]
+        },
+        {
+          "kind": "source_type",
+          "text": "PDF"
+        },
+        {
+          "kind": "excerpt",
+          "text": "埋蔵文化財包蔵地の土木工事などによる破壊を防ぐため、開発事業者との事前協議を推進します。",
+          "links": [
+            {
+              "text": "PDF",
+              "url": "https://www.shihoro.jp/common/img/content/content_20220315_185154.pdf#page=13"
+            }
+          ]
+        },
+        {
+          "kind": "note",
+          "text": "PDF13頁。計画の推進方針。"
+        }
+      ]
     },
     {
       "municipality_code": "01633",
@@ -3582,7 +3611,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.shimizu.hokkaido.jp/gikai/past/kaigiroku/details/2314.html",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },
@@ -3590,16 +3619,45 @@
       "municipality_code": "01637",
       "municipality_name": "芽室町",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-30",
       "heading_text": "01637　芽室町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.memuro.net/administration/gaiyou/annai/renrakusaki.html",
-        "additional_check_url": null,
-        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
+        "additional_check_url": "https://www.memuro.net/administration/soshiki/seisaku/hyouka/gyousei-hyouka/files/R4shakaikyouiku.pdf#page=25",
+        "source_status": "再検索・原文収録（対象限定）"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "2022年度 事務事業マネジメントシート",
+          "links": [
+            {
+              "text": "2022年度 事務事業マネジメントシート",
+              "url": "https://www.memuro.net/administration/soshiki/seisaku/hyouka/gyousei-hyouka/files/R4shakaikyouiku.pdf#page=25"
+            }
+          ]
+        },
+        {
+          "kind": "source_type",
+          "text": "PDF"
+        },
+        {
+          "kind": "excerpt",
+          "text": "文化財保護法に基づき、土木工事等を実施する際の埋蔵文化財保護のための事前協議に対する調査・回答を行う。必要に応じて、工事の立会いも行う。\n〔2022年度及び2023年度以降の方向性・課題の解決方法〕\n事前協議や事前相談に対する調査・回答は、北海道教育委員会が発行する「土木工事等に伴う埋蔵文化財保護の流れ」に沿って対応する。",
+          "links": [
+            {
+              "text": "PDF",
+              "url": "https://www.memuro.net/administration/soshiki/seisaku/hyouka/gyousei-hyouka/files/R4shakaikyouiku.pdf#page=25"
+            }
+          ]
+        },
+        {
+          "kind": "note",
+          "text": "PDF25頁。当時の町の事務処理方針。"
+        }
+      ]
     },
     {
       "municipality_code": "01638",
@@ -3627,7 +3685,7 @@
       "source_catalog": {
         "collected_url": "https://www.sarabetsu.jp/gyosei/gyomu/kyoikuiinkai/",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },
