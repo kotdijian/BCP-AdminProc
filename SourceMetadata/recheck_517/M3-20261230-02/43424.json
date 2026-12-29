@@ -1,0 +1,240 @@
+{
+  "uid": "43424",
+  "municipality": "小国町",
+  "group": "M3",
+  "title": "小国町まちづくり条例 開発・建設行為等",
+  "url": "https://www.town.kumamoto-oguni.lg.jp/gyoseijyoho/gyosei_machizukurijyorei/20219",
+  "note": "提示PDFは教育委員会会議録。令和8年度機構図で社会教育係、条例ページで開発の事前協議書を確認。Word未取得。",
+  "next_step": "事前協議書と事業計画書3種のWordで遺跡・文化財の確認項目と添付図面を確認。",
+  "steps": [
+    {
+      "id": "p",
+      "method": "open",
+      "source": "https://www.town.kumamoto-oguni.lg.jp/resource.php?e=b0c6d211451078dd6a94482ab967ebf9118583f31baaa2d73df3e25de9a0a202725cd546bc70882c0215a42f653ea28a",
+      "url": "https://www.town.kumamoto-oguni.lg.jp/resource.php?e=b0c6d211451078dd6a94482ab967ebf9118583f31baaa2d73df3e25de9a0a202725cd546bc70882c0215a42f653ea28a",
+      "redirect": null,
+      "title": "平成１３年第６回小国町教育委員会会議録",
+      "format": "application/pdf",
+      "result": "取得"
+    },
+    {
+      "id": "s",
+      "query": "site:town.kumamoto-oguni.lg.jp \"埋蔵文化財\" 包蔵地 照会 工事 届出",
+      "limit": 6,
+      "result_count": 2,
+      "results": [
+        {
+          "rank": 1,
+          "title": "# 小国町国土強靱化計画",
+          "url": "https://www.town.kumamoto-oguni.lg.jp/resource.php?e=1cb48c7394d1cc565d46346439b15e0b55cf5b62025623f5645b281577b974560d69cc3d9f59fcc3288ecdb84651e79e#page=42"
+        },
+        {
+          "rank": 2,
+          "title": "小国町国土強靱化計画\n\n○ 断片的な情報や虚偽の情報の拡散により、風評被害の拡大が懸念されることから",
+          "url": "https://www.town.kumamoto-oguni.lg.jp/resource.php?e=1cb48c7394d1cc565d46346439b15e0b55cf5b62025623f5645b281577b974560d69cc3d9f59fcc3288ecdb84651e79e#page=69"
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "query": "site:town.kumamoto-oguni.lg.jp 教育委員会 文化財 社会教育係",
+      "limit": 6,
+      "result_count": 6,
+      "results": [
+        {
+          "rank": 1,
+          "title": "R7機構図",
+          "url": "https://www.town.kumamoto-oguni.lg.jp/resource.php?e=2adf3083c7f17728382f69439ad2aca9bfe71a5e6a8af4ed9e5626913e67c358b6df494f4179fd6306d4fa34b97e8829#page=1"
+        },
+        {
+          "rank": 2,
+          "title": "R8機構図",
+          "url": "https://www.town.kumamoto-oguni.lg.jp/resource.php?e=e29c9ff5f6cbc93fbbe0a6482c4e98b526ef9644b0c89c2931e331db51fbc7fad3ad221aa1f7818a6f2f4078b0890e87#page=1"
+        },
+        {
+          "rank": 3,
+          "title": "# 小国町事務機構図\n\n（令和5年4月1日現在）\n\n役場機構及び職員配置は下記のとおりです。何でもお",
+          "url": "https://www.town.kumamoto-oguni.lg.jp/resource.php?e=e358240cc5e90b4527cdc625395b8ade6fa34bb179928c0eec29d0edc196396d5a6ffe59a2d8bb986f1e8230370f5c94#page=1"
+        },
+        {
+          "rank": 4,
+          "title": "# 小国町事務機構図\n\n（令和6年4月1日現在）\n\n役場機構及び職員配置は下記のとおりです。何でもお",
+          "url": "https://www.town.kumamoto-oguni.lg.jp/resource.php?e=7c554f1fcce33a7a2c022d0ae8645401282c0e495283c49689b407679ed34709fbb97b16ee25e8c8f6f2bcf598941577#page=1"
+        },
+        {
+          "rank": 5,
+          "title": "教育委員会の主な業務内容 / 小国町",
+          "url": "https://www.town.kumamoto-oguni.lg.jp/gyoseijyoho/gyosei_kakukanojyoho/gyosei_kyoikuiinkai/gyosei_kyoikuiinkai_gyomu/20418"
+        },
+        {
+          "rank": 6,
+          "title": "理等こういった部分、あるいは職員の任命とか人事、それから就学、転学、退学等、いろいろな学校教育等に関わります部門の業務を教育委員会事務局のほうで行っておりますけ",
+          "url": "https://www.town.kumamoto-oguni.lg.jp/resource.php?e=d42134d90c756d5d3bc80f1025ca5100503d16c6467893ce512a009a59db0da1a6ac6c03b2dae8461ab3d88c93a63840#page=226"
+        }
+      ]
+    },
+    {
+      "id": "c",
+      "query": "site:town.kumamoto-oguni.lg.jp 社会教育 文化財 町民 -filetype:pdf",
+      "limit": 6,
+      "result_count": 6,
+      "results": [
+        {
+          "rank": 1,
+          "title": "（款）9 教育費　　（項）5 社会教育費",
+          "url": "https://www.town.kumamoto-oguni.lg.jp/resource.php?e=3558e45127091e04ca0e704ec520e5f4f8d30e9198b6d94b158c173c4cc92a7f72272a113cf2c497f0bc8d5ac81e762a#page=99"
+        },
+        {
+          "rank": 2,
+          "title": "円、増額し、教育費の総額が５億４，７５２万６千円となるものです。裏面をご覧ください。下の段の歳出から説明します。２ページと３ページの、項の１教育総務費以下、３小",
+          "url": "https://www.town.kumamoto-oguni.lg.jp/resource.php?e=2d8633a473da0fc7bc904aeeb6a82cfae788178221f242c91f1b143e0549e8f4c710c7d16e0108acdf5f9d9605021e2d#page=5"
+        },
+        {
+          "rank": 3,
+          "title": "（款）9 教育費　　（項）5 社会教育費",
+          "url": "https://www.town.kumamoto-oguni.lg.jp/resource.php?e=406247f5c1fc357430137916a2194421948207e6f3b63b52cacf7653b0168cc1907d7254f43786f862d670eaa167bda9#page=105"
+        },
+        {
+          "rank": 4,
+          "title": "－ 98 － （款）9 教育費 （項）5 社会教育費 <table id=\"e1\"> <tr>",
+          "url": "https://www.town.kumamoto-oguni.lg.jp/resource.php?e=9d44781669b32c5237fbef72c201b75bdf4c7b2282c69d38fff433a76bf4fb88ee37c669980367c1e30d8776e3140ace#page=100"
+        },
+        {
+          "rank": 5,
+          "title": "35 （款）9 教育費 （項）5 社会教育費 （単位：千円） <table id=\"e1\"",
+          "url": "https://www.town.kumamoto-oguni.lg.jp/resource.php?e=51b2d0b8e38d81c1b5e31b4153dcbef8408ea1373b8a452b435819858b6c650c79057d13e3cdb22a5830ff70164b2236#page=36"
+        },
+        {
+          "rank": 6,
+          "title": "－ 102 － （款）9 教育費 （項）5 社会教育費 <table id=\"e1\"> <tr",
+          "url": "https://www.town.kumamoto-oguni.lg.jp/resource.php?e=075ecf034b640198d830ee58b0d0a6113e1150b3e799883ddfb4ba6fc9cbeaf4d3e7968f8ef58e51842e73194c676e96#page=104"
+        }
+      ]
+    },
+    {
+      "id": "d",
+      "query": "site:town.kumamoto-oguni.lg.jp 開発協議 申請書 文化財 遺跡",
+      "limit": 6,
+      "result_count": 6,
+      "results": [
+        {
+          "rank": 1,
+          "title": "のほうの住宅２戸が全壊したという結果の重大性からも、知事の林地開発の許可そのものの妥当性も問われるべきではないかと思っております。",
+          "url": "https://www.town.kumamoto-oguni.lg.jp/resource.php?e=7acd2d654f6919b70c61f3c5f9d70a9e6506b6729e576399643402481db4492f53fdff100eb1b7b2589cbad4816bde02#page=149"
+        },
+        {
+          "rank": 2,
+          "title": "R8機構図",
+          "url": "https://www.town.kumamoto-oguni.lg.jp/resource.php?e=e29c9ff5f6cbc93fbbe0a6482c4e98b526ef9644b0c89c2931e331db51fbc7fad3ad221aa1f7818a6f2f4078b0890e87#page=1"
+        },
+        {
+          "rank": 3,
+          "title": "みんなで考えみんなで創る小国町まちづくり条例 / 小国町",
+          "url": "https://www.town.kumamoto-oguni.lg.jp/gyoseijyoho/gyosei_machizukurijyorei"
+        },
+        {
+          "rank": 4,
+          "title": "みんなで考えみんなで創る小国町まちづくり条例 / 小国町",
+          "url": "https://www.town.kumamoto-oguni.lg.jp/gyoseijyoho/gyosei_machizukurijyorei/20219"
+        },
+        {
+          "rank": 5,
+          "title": "平成31 年 第１回",
+          "url": "https://www.town.kumamoto-oguni.lg.jp/resource.php?e=5e0fd97652fb038785207846c80f1286da1576dd0aaa9e5c93b2201befdb2ff6bafc94991e9a2133b6739299b4fa99ae#page=16"
+        },
+        {
+          "rank": 6,
+          "title": "申請書プリントサービス / 小国町",
+          "url": "https://www.town.kumamoto-oguni.lg.jp/gyoseijyoho/gyosei_kakukanojyoho/gyosei_sangyoka/gyosei_sangyoka_kurashi/20852"
+        }
+      ]
+    },
+    {
+      "id": "e",
+      "method": "open",
+      "source": "https://www.town.kumamoto-oguni.lg.jp/resource.php?e=e29c9ff5f6cbc93fbbe0a6482c4e98b526ef9644b0c89c2931e331db51fbc7fad3ad221aa1f7818a6f2f4078b0890e87",
+      "url": "https://www.town.kumamoto-oguni.lg.jp/resource.php?e=e29c9ff5f6cbc93fbbe0a6482c4e98b526ef9644b0c89c2931e331db51fbc7fad3ad221aa1f7818a6f2f4078b0890e87",
+      "redirect": null,
+      "title": "R8機構図",
+      "format": "application/pdf",
+      "result": "取得"
+    },
+    {
+      "id": "f",
+      "method": "open",
+      "source": "https://www.town.kumamoto-oguni.lg.jp/gyoseijyoho/gyosei_machizukurijyorei",
+      "url": "https://www.town.kumamoto-oguni.lg.jp/gyoseijyoho/gyosei_machizukurijyorei",
+      "redirect": null,
+      "title": "みんなで考えみんなで創る小国町まちづくり条例 / 小国町",
+      "format": "text/html",
+      "result": "取得"
+    },
+    {
+      "id": "g",
+      "method": "click",
+      "source": "https://www.town.kumamoto-oguni.lg.jp/gyoseijyoho/gyosei_machizukurijyorei",
+      "link_id": 36,
+      "url": "https://www.town.kumamoto-oguni.lg.jp/gyoseijyoho/gyosei_machizukurijyorei/20219",
+      "redirect": null,
+      "title": "みんなで考えみんなで創る小国町まちづくり条例 / 小国町",
+      "format": "text/html",
+      "result": "取得"
+    },
+    {
+      "id": "h",
+      "method": "click",
+      "source": "https://www.town.kumamoto-oguni.lg.jp/gyoseijyoho/gyosei_machizukurijyorei/20219",
+      "link_id": 1,
+      "url": "https://www.town.kumamoto-oguni.lg.jp/resource.php?e=eb35d0590298ff5df34b93efdc4e16017c5601765dfa76fdf52439d2bb3dfac189493da135871d4221b824091f688a1e",
+      "redirect": null,
+      "title": null,
+      "format": null,
+      "result": "取得不能"
+    },
+    {
+      "id": "j",
+      "method": "click",
+      "source": "https://www.town.kumamoto-oguni.lg.jp/gyoseijyoho/gyosei_machizukurijyorei/20219",
+      "link_id": 2,
+      "url": "https://www.town.kumamoto-oguni.lg.jp/resource.php?e=c408d7f746e98ad3f7807105bebfc28dee410df4b39d0b9b457912b1320414c1df9152453881bb6a5c004191ebe0327f",
+      "redirect": null,
+      "title": null,
+      "format": null,
+      "result": "取得不能"
+    },
+    {
+      "id": "l",
+      "method": "click",
+      "source": "https://www.town.kumamoto-oguni.lg.jp/gyoseijyoho/gyosei_machizukurijyorei/20219",
+      "link_id": 3,
+      "url": "https://www.town.kumamoto-oguni.lg.jp/resource.php?e=df6127c69993cfd2d6f92ab37b5ab607918ced0f364ba0b829b0b0ee98a713eda77c80baceeced90fe03630c6f1b34ca",
+      "redirect": null,
+      "title": null,
+      "format": null,
+      "result": "取得不能"
+    },
+    {
+      "id": "m",
+      "method": "click",
+      "source": "https://www.town.kumamoto-oguni.lg.jp/gyoseijyoho/gyosei_machizukurijyorei/20219",
+      "link_id": 4,
+      "url": "https://www.town.kumamoto-oguni.lg.jp/resource.php?e=fe1848231a191ecc3fe7820cf7ca56781556a568ae55c9c0d13b7613b04b5f4a7c4729c87734f0b83c1b40305961ca61",
+      "redirect": null,
+      "title": null,
+      "format": null,
+      "result": "取得不能"
+    }
+  ],
+  "batch_id": "M3-20261230-02",
+  "previous": {
+    "group": "M3",
+    "assignee": "user",
+    "status": "pending",
+    "batch_id": "",
+    "evidence": "",
+    "updated_on": "",
+    "outcome": "",
+    "next_step": ""
+  },
+  "checked_on": "2026-12-30"
+}

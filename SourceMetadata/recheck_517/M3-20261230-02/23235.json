@@ -1,0 +1,213 @@
+{
+  "uid": "23235",
+  "municipality": "弥富市",
+  "group": "M3",
+  "title": "宅地開発行為等に関する指導要綱について",
+  "url": "https://www.city.yatomi.lg.jp/shisei/1000749/1006127/1000762.html",
+  "note": "令和8年6月の建築規制表で埋蔵文化財は一部区域、窓口は歴史民俗資料館。要綱・様式のWordは未取得。",
+  "next_step": "「事前協議書等様式」と指導要綱のWordで包蔵地の該否欄・照会方法を確認。",
+  "steps": [
+    {
+      "id": "p",
+      "method": "open",
+      "source": "https://www.city.yatomi.lg.jp/shisei/1000594/1000621/1000623.html",
+      "url": "https://www.city.yatomi.lg.jp/shisei/1000594/1000621/1000623.html",
+      "redirect": null,
+      "title": "生涯学習課｜弥富市公式ホームページ",
+      "format": "text/html",
+      "result": "取得"
+    },
+    {
+      "id": "s",
+      "query": "site:city.yatomi.lg.jp \"埋蔵文化財\" 包蔵地 照会 工事 届出",
+      "limit": 6,
+      "result_count": 4,
+      "results": [
+        {
+          "rank": 1,
+          "title": "市指定避難所｜弥富市公式ホームページ",
+          "url": "https://www.city.yatomi.lg.jp/kurashi/1000511/1000512/1002690/1000517.html"
+        },
+        {
+          "rank": 2,
+          "title": "弥富市の用途地域・建築規制等について　　　　　　       　令和６年６月現在",
+          "url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/003/786/youtoR6.pdf#page=1"
+        },
+        {
+          "rank": 3,
+          "title": "弥富市国民保護計画 \n本 編 \n \n \n令和６年２月 \n \n弥\n富\n市",
+          "url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/001/582/R5kokuminnhogo_keikaku.pdf#page=83"
+        },
+        {
+          "rank": 4,
+          "title": "弥富市国民保護計画 \n本 編 \n \n \n令和８年２月 \n \n弥\n富\n市",
+          "url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/001/582/R7hogokeikaku.pdf#page=82"
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "method": "click",
+      "source": "https://www.city.yatomi.lg.jp/shisei/1000594/1000621/1000623.html",
+      "link_id": 17,
+      "url": "https://www.city.yatomi.lg.jp/kurashi/1000296/1000297/index.html",
+      "redirect": null,
+      "title": "生涯学習｜弥富市公式ホームページ",
+      "format": "text/html",
+      "result": "取得"
+    },
+    {
+      "id": "c",
+      "method": "open",
+      "source": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/003/786/youtoR6.pdf#page=1",
+      "url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/003/786/youtoR6.pdf",
+      "redirect": null,
+      "title": null,
+      "format": null,
+      "result": "取得不能"
+    },
+    {
+      "id": "d",
+      "query": "site:city.yatomi.lg.jp 用途地域 建築規制 歴史民俗資料館",
+      "limit": 6,
+      "result_count": 6,
+      "results": [
+        {
+          "rank": 1,
+          "title": "歴史民俗資料館｜弥富市公式ホームページ",
+          "url": "https://www.city.yatomi.lg.jp/shisetsu/1000983/1000988/1000992.html"
+        },
+        {
+          "rank": 2,
+          "title": "弥富市の用途地域・建築規制等について　　　　　　       　令和６年６月現在",
+          "url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/003/786/youtoR6.pdf#page=1"
+        },
+        {
+          "rank": 3,
+          "title": "社会教育施設の利用｜弥富市公式ホームページ",
+          "url": "https://www.city.yatomi.lg.jp/kurashi/1000296/1000297/1000299.html"
+        },
+        {
+          "rank": 4,
+          "title": "# ■施設類型別の再配置方針",
+          "url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/003/620/gaiyou01.pdf#page=3"
+        },
+        {
+          "rank": 5,
+          "title": "市内観光の案内について｜弥富市公式ホームページ",
+          "url": "https://www.city.yatomi.lg.jp/shisei/kanko/1000889.html"
+        },
+        {
+          "rank": 6,
+          "title": "# 特集 歴史民俗資料館30年のあゆみ",
+          "url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/004/465/g/32.pdf#page=3"
+        }
+      ]
+    },
+    {
+      "id": "e",
+      "query": "site:city.yatomi.lg.jp \"用途地域\" 建築規制等について よくある質問 都市計画 1003786",
+      "limit": 6,
+      "result_count": 6,
+      "results": [
+        {
+          "rank": 1,
+          "title": "建築に関するおもな内容｜弥富市公式ホームページ",
+          "url": "https://www.city.yatomi.lg.jp/shisei/1000749/1006127/1003786.html"
+        },
+        {
+          "rank": 2,
+          "title": "# 用途地域とは\n\n良好な都市環境を形成することを目的に、**建築物の用途、形態、大きさなどのルール",
+          "url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/003/637/yatomihutou.pdf#page=4"
+        },
+        {
+          "rank": 3,
+          "title": "<4D6963726F736F667420576F7264202D208C7689E68F9187448E518D6C8E9197BF3139303330368",
+          "url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/003/242/H31-5.pdf#page=14"
+        },
+        {
+          "rank": 4,
+          "title": "参考資料 <table id=\"e1\"> <thead> <tr><th>用語</th><th>解",
+          "url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/003/242/toshimasuikkatu.pdf#page=114"
+        },
+        {
+          "rank": 5,
+          "title": "# 名古屋都市計画総括図",
+          "url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/000/751/soukatuzuR7.2.pdf#page=1"
+        },
+        {
+          "rank": 6,
+          "title": "# 理由書 ## 【弥富ふ頭地区】 ### 1 変更の概要 主な変更は以下のとおりです。 <t",
+          "url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/004/023/6.gian3.pdf#page=8"
+        }
+      ]
+    },
+    {
+      "id": "f",
+      "method": "open",
+      "source": "https://www.city.yatomi.lg.jp/shisei/1000749/1006127/1003786.html",
+      "url": "https://www.city.yatomi.lg.jp/shisei/1000749/1006127/1003786.html",
+      "redirect": null,
+      "title": "建築に関するおもな内容｜弥富市公式ホームページ",
+      "format": "text/html",
+      "result": "取得"
+    },
+    {
+      "id": "g",
+      "method": "click",
+      "source": "https://www.city.yatomi.lg.jp/shisei/1000749/1006127/1003786.html",
+      "link_id": 15,
+      "url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/003/786/youtokiseiR8.6.pdf",
+      "redirect": null,
+      "title": "弥富市の用途地域・建築規制等について （PDF 142.2KB）",
+      "format": "application/pdf",
+      "result": "取得",
+      "visual_page": 1
+    },
+    {
+      "id": "h",
+      "method": "click",
+      "source": "https://www.city.yatomi.lg.jp/shisei/1000749/1006127/1003786.html",
+      "link_id": 18,
+      "url": "https://www.city.yatomi.lg.jp/shisei/1000749/1006127/1000762.html",
+      "redirect": null,
+      "title": "宅地開発行為等に関する指導要綱について｜弥富市公式ホームページ",
+      "format": "text/html",
+      "result": "取得"
+    },
+    {
+      "id": "j",
+      "method": "click",
+      "source": "https://www.city.yatomi.lg.jp/shisei/1000749/1006127/1000762.html",
+      "link_id": 16,
+      "url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/000/762/yousikiR3.doc",
+      "redirect": null,
+      "title": null,
+      "format": null,
+      "result": "取得不能"
+    },
+    {
+      "id": "k",
+      "method": "click",
+      "source": "https://www.city.yatomi.lg.jp/shisei/1000749/1006127/1000762.html",
+      "link_id": 15,
+      "url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/000/762/sidouyoukoR3.doc",
+      "redirect": null,
+      "title": null,
+      "format": null,
+      "result": "取得不能"
+    }
+  ],
+  "batch_id": "M3-20261230-02",
+  "previous": {
+    "group": "M3",
+    "assignee": "user",
+    "status": "pending",
+    "batch_id": "",
+    "evidence": "",
+    "updated_on": "",
+    "outcome": "",
+    "next_step": ""
+  },
+  "checked_on": "2026-12-30"
+}

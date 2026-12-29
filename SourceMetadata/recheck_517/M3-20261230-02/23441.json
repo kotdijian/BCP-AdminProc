@@ -1,0 +1,227 @@
+{
+  "uid": "23441",
+  "municipality": "阿久比町",
+  "group": "M3",
+  "title": "阿久比町宅地開発等に関する指導要綱",
+  "url": "https://www.town.agui.lg.jp/0000007561.html",
+  "note": "建築法規制表3頁は埋蔵文化財の問い合わせ先を社会教育課社会教育係と明記。宅地開発要綱8条は歴史的文化遺産周辺の事前協議。Word未取得。",
+  "next_step": "「各種様式等」と関連する土地開発要綱のWordで包蔵地該否・教育委員会協議欄の対象範囲を確認。",
+  "steps": [
+    {
+      "id": "p",
+      "method": "open",
+      "source": "https://www.town.agui.lg.jp/0000005153.html",
+      "url": "https://www.town.agui.lg.jp/0000005153.html",
+      "redirect": null,
+      "title": "教育委員会 | 阿久比町",
+      "format": "text/html",
+      "result": "取得"
+    },
+    {
+      "id": "s",
+      "query": "site:town.agui.lg.jp \"埋蔵文化財\" 包蔵地 照会 工事 届出",
+      "limit": 6,
+      "result_count": 6,
+      "results": [
+        {
+          "rank": 1,
+          "title": "（３）伝統文化の継承（社会教育課）",
+          "url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8277/dai6jisougoukeikakuchuukannhyouka.pdf#page=61"
+        },
+        {
+          "rank": 2,
+          "title": "第４章\n第１節\n教育\n（１）幼保小中一貫教育のさらなる推進（学校教育課）\n第５次阿久比町総合計画　施",
+          "url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000005/5522/dai4shou.pdf#page=24"
+        },
+        {
+          "rank": 3,
+          "title": "阿久比町宅地開発等に関する指導要綱",
+          "url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000000/345/takuchi-yoko.pdf#page=2"
+        },
+        {
+          "rank": 4,
+          "title": "9. 民家等の保全対象に近接する箇所においては、工事施工ヤードにおける散水や、必要に応じて工事用道路における工事用車両のタイヤ洗浄を行う。",
+          "url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8125/01_youyaku.pdf#page=11"
+        },
+        {
+          "rank": 5,
+          "title": "Microsoft PowerPoint - éŸ¿ä¹–æ¯ﬂçﬂºè¨\u0000è¨‹å¤›æł´ã‡¬ã‡¤ã…›ã…©ã‡¤ã…³(åœ\u0000æœ¨å·¥äº‰).",
+          "url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000000/400/gaidoraindoboku.pdf#page=43"
+        },
+        {
+          "rank": 6,
+          "title": "（近隣住民等への周知）",
+          "url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000007/7564/tochi_kaihatsuyoukou.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "method": "click",
+      "source": "https://www.town.agui.lg.jp/0000005153.html",
+      "link_id": 22,
+      "url": "https://www.town.agui.lg.jp/soshiki_view.php?so_cd1=4&so_cd2=2&so_cd3=1&so_cd4=0&so_cd5=0",
+      "redirect": "https://www.town.agui.lg.jp/soshiki/4-2-1-0-0_1.html",
+      "title": "社会教育係 | 子育て情報 | 阿久比町",
+      "format": "text/html",
+      "result": "取得"
+    },
+    {
+      "id": "c",
+      "method": "open",
+      "source": "https://www.town.agui.lg.jp/cmsfiles/contents/0000000/345/takuchi-yoko.pdf#page=2",
+      "url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000000/345/takuchi-yoko.pdf#page=2",
+      "redirect": null,
+      "title": null,
+      "format": "application/pdf",
+      "result": "取得"
+    },
+    {
+      "id": "d",
+      "query": "site:town.agui.lg.jp 宅地開発 指導要綱 事前協議 申請書",
+      "limit": 6,
+      "result_count": 6,
+      "results": [
+        {
+          "rank": 1,
+          "title": "# 阿久比町宅地開発等に関する指導要綱",
+          "url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000007/7561/takuchi_kaihatsuyoukou.pdf#page=1"
+        },
+        {
+          "rank": 2,
+          "title": "（表面）\n\n様式第１号（第３条関係）\n\n# 事業計画（変更）協議書\n\n年　　月　　日\n\n阿久比町長",
+          "url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000007/7561/takuchi_kaihatsuyoukou.pdf#page=8"
+        },
+        {
+          "rank": 3,
+          "title": "阿久比町宅地開発等に関する指導要綱",
+          "url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000000/345/takuchi-yoko.pdf#page=6"
+        },
+        {
+          "rank": 4,
+          "title": "阿久比町土地開発行為に関する指導要綱 | 阿久比町",
+          "url": "https://www.town.agui.lg.jp/0000007564.html"
+        },
+        {
+          "rank": 5,
+          "title": "都市計画法の許可制度 | 阿久比町",
+          "url": "https://www.town.agui.lg.jp/0000000804.html"
+        },
+        {
+          "rank": 6,
+          "title": "（表面）\n\n様式第１号（第３条関係）\n\n# 土地開発行為（変更）協議書",
+          "url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000007/7564/tochi_kaihatsuyoukou.pdf#page=5"
+        }
+      ]
+    },
+    {
+      "id": "e",
+      "method": "open",
+      "source": "https://www.town.agui.lg.jp/cmsfiles/contents/0000007/7561/takuchi_kaihatsuyoukou.pdf",
+      "url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000007/7561/takuchi_kaihatsuyoukou.pdf",
+      "redirect": null,
+      "title": null,
+      "format": "application/pdf",
+      "result": "取得"
+    },
+    {
+      "id": "f",
+      "method": "open",
+      "source": "https://www.town.agui.lg.jp/0000007564.html",
+      "url": "https://www.town.agui.lg.jp/0000007564.html",
+      "redirect": null,
+      "title": "阿久比町土地開発行為に関する指導要綱 | 阿久比町",
+      "format": "text/html",
+      "result": "取得"
+    },
+    {
+      "id": "g",
+      "method": "click",
+      "source": "https://www.town.agui.lg.jp/0000007564.html",
+      "link_id": 26,
+      "url": "https://www.town.agui.lg.jp/0000006751.html",
+      "redirect": null,
+      "title": "建築に関する法規制等の指定状況 | 阿久比町",
+      "format": "text/html",
+      "result": "取得"
+    },
+    {
+      "id": "h",
+      "method": "click",
+      "source": "https://www.town.agui.lg.jp/0000006751.html",
+      "link_id": 20,
+      "url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000006/6751/kenchikuhoukisei.pdf",
+      "redirect": null,
+      "title": "建築に関する法規制等の指定状況表(PDF形式、344.82KB)",
+      "format": "application/pdf",
+      "result": "取得"
+    },
+    {
+      "id": "j",
+      "method": "click",
+      "source": "https://www.town.agui.lg.jp/0000007564.html",
+      "link_id": 21,
+      "url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000007/7564/tochi_yousiki.docx",
+      "redirect": null,
+      "title": null,
+      "format": null,
+      "result": "取得不能"
+    },
+    {
+      "id": "k",
+      "method": "click",
+      "source": "https://www.town.agui.lg.jp/0000007564.html",
+      "link_id": 22,
+      "url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000007/7564/tochi_tennpusyorui.pdf",
+      "redirect": null,
+      "title": "Microsoft Word - \u0010˜0\u0011ûØø^",
+      "format": "application/pdf",
+      "result": "取得"
+    },
+    {
+      "id": "l",
+      "method": "click",
+      "source": "https://www.town.agui.lg.jp/0000007564.html",
+      "link_id": 24,
+      "url": "https://www.town.agui.lg.jp/0000007561.html",
+      "redirect": null,
+      "title": "阿久比町宅地開発等に関する指導要綱 | 阿久比町",
+      "format": "text/html",
+      "result": "取得"
+    },
+    {
+      "id": "m",
+      "method": "click",
+      "source": "https://www.town.agui.lg.jp/0000007561.html",
+      "link_id": 21,
+      "url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000007/7561/takuchi_yousiki.docx",
+      "redirect": null,
+      "title": null,
+      "format": null,
+      "result": "取得不能"
+    },
+    {
+      "id": "n",
+      "method": "click",
+      "source": "https://www.town.agui.lg.jp/0000007561.html",
+      "link_id": 20,
+      "url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000007/7561/takuchi_kaihatsuyoukou.pdf",
+      "redirect": null,
+      "title": "阿久比町宅地開発等に関する指導要綱(PDF形式、322.40KB)",
+      "format": "application/pdf",
+      "result": "取得"
+    }
+  ],
+  "batch_id": "M3-20261230-02",
+  "previous": {
+    "group": "M3",
+    "assignee": "user",
+    "status": "pending",
+    "batch_id": "",
+    "evidence": "",
+    "updated_on": "",
+    "outcome": "",
+    "next_step": ""
+  },
+  "checked_on": "2026-12-30"
+}

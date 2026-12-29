@@ -1,0 +1,213 @@
+{
+  "uid": "39301",
+  "municipality": "東洋町",
+  "group": "M4",
+  "title": "教育・文化 → 社会教育・体育",
+  "url": "https://www.town.toyo.kochi.jp/contents/info0070.php",
+  "note": "各課案内・くらしのガイドから社会教育・体育へ到達。公民館事業等の案内で、開発前照会の経路は未特定。",
+  "next_step": "例規集や建設担当の事業者向け様式から、指定文化財以外の埋蔵文化財照会先を探す。",
+  "steps": [
+    {
+      "id": "p",
+      "method": "open",
+      "source": "https://www.town.toyo.kochi.jp/contents/t0005.php",
+      "url": "https://www.town.toyo.kochi.jp/contents/t0005.php",
+      "redirect": null,
+      "title": "教育委員会｜東洋町ホームページ",
+      "format": "text/html",
+      "result": "取得"
+    },
+    {
+      "id": "s",
+      "query": "site:town.toyo.kochi.jp \"埋蔵文化財\" 包蔵地 照会 工事 届出",
+      "limit": 6,
+      "result_count": 4,
+      "results": [
+        {
+          "rank": 1,
+          "title": "<4D6963726F736F667420576F7264202D20918D8D878C7689E68169955C8E8682A982E796DA8E9F8",
+          "url": "https://www.town.toyo.kochi.jp/pbfile/m000131/sougoukeikaku.pdf#page=100"
+        },
+        {
+          "rank": 2,
+          "title": "<4D6963726F736F667420576F7264202D20938C976D92AC959C8BBB8AEE967B95FB906A2888C4298",
+          "url": "https://www.town.toyo.kochi.jp/pbfile/m000751/pbf20250502171858_b96rMj2MIN1t.pdf#page=99"
+        },
+        {
+          "rank": 3,
+          "title": "<4D6963726F736F667420576F7264202D20938C976D92AC959C8BBB8AEE967B95FB906A2888C4298",
+          "url": "https://www.town.toyo.kochi.jp/pbfile/m000751/pbf20250502171858_b96rMj2MIN1t.pdf#page=97"
+        },
+        {
+          "rank": 4,
+          "title": "<table id=\"e1\">",
+          "url": "https://town.toyo.kochi.jp/pbfile/m000481/pbf20210331180813.pdf#page=41"
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "method": "click",
+      "source": "https://www.town.toyo.kochi.jp/contents/t0005.php",
+      "link_id": 3,
+      "url": "https://www.town.toyo.kochi.jp/contents/category.php",
+      "redirect": null,
+      "title": "各課案内｜東洋町ホームページ",
+      "format": "text/html",
+      "result": "取得"
+    },
+    {
+      "id": "c",
+      "method": "click",
+      "source": "https://www.town.toyo.kochi.jp/contents/t0005.php",
+      "link_id": 7,
+      "url": "https://www.town.toyo.kochi.jp/contents/life.php",
+      "redirect": null,
+      "title": "くらしのガイド｜東洋町ホームページ",
+      "format": "text/html",
+      "result": "取得"
+    },
+    {
+      "id": "d",
+      "query": "site:town.toyo.kochi.jp 開発行為 申請書 様式 文化財",
+      "limit": 6,
+      "result_count": 5,
+      "results": [
+        {
+          "rank": 1,
+          "title": "東洋町文化財保護条例",
+          "url": "https://www.town.toyo.kochi.jp/joho/reiki_int/reiki_honbun/g900RG00000127.html"
+        },
+        {
+          "rank": 2,
+          "title": "東洋町起業支援事業費補助金について｜東洋町ホームページ",
+          "url": "https://www.town.toyo.kochi.jp/contents/info0684.php"
+        },
+        {
+          "rank": 3,
+          "title": "<4D6963726F736F667420576F7264202D20938C976D92AC959C8BBB8AEE967B95FB906A2888C4298",
+          "url": "https://www.town.toyo.kochi.jp/pbfile/m000751/pbf20250502171858_b96rMj2MIN1t.pdf#page=99"
+        },
+        {
+          "rank": 4,
+          "title": "（別記様式第１号） \n計画作成年度 計 画 主 体 | 令和５年度 高知県東洋町 --- | ---",
+          "url": "https://www.town.toyo.kochi.jp/pbfile/m000646/pbf20240709091759.pdf#page=1"
+        },
+        {
+          "rank": 5,
+          "title": "令和３年第１回東洋町議会定例会会議録",
+          "url": "https://town.toyo.kochi.jp/gikai-toyo/pbfile/m000178/pbf20210607172835.pdf#page=98"
+        }
+      ]
+    },
+    {
+      "id": "e",
+      "method": "open",
+      "source": "https://www.town.toyo.kochi.jp/joho/reiki_int/reiki_honbun/g900RG00000127.html",
+      "url": "https://www.town.toyo.kochi.jp/joho/reiki_int/reiki_honbun/g900RG00000127.html",
+      "redirect": null,
+      "title": null,
+      "format": null,
+      "result": "取得不能"
+    },
+    {
+      "id": "f",
+      "method": "click",
+      "source": "https://www.town.toyo.kochi.jp/contents/life.php",
+      "link_id": 39,
+      "url": "https://www.town.toyo.kochi.jp/contents/a02b05.php",
+      "redirect": null,
+      "title": null,
+      "format": null,
+      "result": "取得不能"
+    },
+    {
+      "id": "g",
+      "query": "site:town.toyo.kochi.jp/contents/a02b05.php 教育委員会 文化",
+      "limit": 6,
+      "result_count": 6,
+      "results": [
+        {
+          "rank": 1,
+          "title": "教育・文化｜東洋町ホームページ",
+          "url": "https://www.town.toyo.kochi.jp/contents/a02b05.php"
+        },
+        {
+          "rank": 2,
+          "title": "教育委員会｜東洋町ホームページ",
+          "url": "https://www.town.toyo.kochi.jp/contents/t0005.php"
+        },
+        {
+          "rank": 3,
+          "title": "東洋町教育委員会事務局組織規則",
+          "url": "https://www.town.toyo.kochi.jp/joho/reiki_int/reiki_honbun/g900RG00000247.html"
+        },
+        {
+          "rank": 4,
+          "title": "各課案内｜東洋町ホームページ",
+          "url": "https://www.town.toyo.kochi.jp/contents/category.php"
+        },
+        {
+          "rank": 5,
+          "title": "東洋町教育委員会に対する事務委任規則",
+          "url": "https://www.town.toyo.kochi.jp/joho/reiki_int/reiki_honbun/g900RG00000709.html"
+        },
+        {
+          "rank": 6,
+          "title": "# 第２節　社会教育施設・文化財対策",
+          "url": "https://www.town.toyo.kochi.jp/pbfile/m000010/pbf20250418084216_sxKTdmNl3tsH.pdf#page=126"
+        }
+      ]
+    },
+    {
+      "id": "h",
+      "method": "open",
+      "source": "https://www.town.toyo.kochi.jp/contents/a02b05.php",
+      "url": "https://www.town.toyo.kochi.jp/contents/a02b05.php",
+      "redirect": null,
+      "title": "教育・文化｜東洋町ホームページ",
+      "format": "text/html",
+      "result": "取得"
+    },
+    {
+      "id": "j",
+      "method": "open",
+      "source": "https://www.town.toyo.kochi.jp/joho/reiki_int/reiki_honbun/g900RG00000127.html",
+      "url": "https://www.town.toyo.kochi.jp/joho/reiki_int/reiki_honbun/g900RG00000127.html",
+      "redirect": null,
+      "title": null,
+      "format": null,
+      "result": "取得不能"
+    },
+    {
+      "id": "k",
+      "query": "site:town.toyo.kochi.jp \"包蔵地\" 工事 照会",
+      "limit": 6,
+      "result_count": 0,
+      "results": []
+    },
+    {
+      "id": "l",
+      "method": "click",
+      "source": "https://www.town.toyo.kochi.jp/contents/a02b05.php",
+      "link_id": 22,
+      "url": "https://www.town.toyo.kochi.jp/contents/info0070.php",
+      "redirect": null,
+      "title": "社会教育・体育｜東洋町ホームページ",
+      "format": "text/html",
+      "result": "取得"
+    }
+  ],
+  "batch_id": "M3-20261230-02",
+  "previous": {
+    "group": "M3",
+    "assignee": "user",
+    "status": "pending",
+    "batch_id": "",
+    "evidence": "",
+    "updated_on": "",
+    "outcome": "",
+    "next_step": ""
+  },
+  "checked_on": "2026-12-30"
+}

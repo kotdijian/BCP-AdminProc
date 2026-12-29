@@ -1,0 +1,150 @@
+{
+  "uid": "41441",
+  "municipality": "太良町",
+  "group": "R1",
+  "title": "太良町 教育委員会",
+  "url": "https://www.town.tara.lg.jp/ed_web.html",
+  "note": "町トップ・教育委員会・太陽光発電条例ページ・町内指定文化財位置図がメンテナンスに転送。原因・終了日不明。",
+  "next_step": "年明け以降、復旧を確認し、教育委員会・資料館・太陽光発電条例の対象区域と添付資料を再検索。",
+  "steps": [
+    {
+      "id": "p",
+      "method": "open",
+      "source": "https://www.town.tara.lg.jp/ed_web.html",
+      "url": "https://www.town.tara.lg.jp/ed_web.html",
+      "redirect": "https://www.town.tara.lg.jp/maintenance/index.html",
+      "title": "太良町ホームページのメンテナンス",
+      "format": "text/html",
+      "result": "メンテナンス表示"
+    },
+    {
+      "id": "s",
+      "query": "site:town.tara.lg.jp \"埋蔵文化財\" 包蔵地 照会 工事 届出",
+      "limit": 6,
+      "result_count": 6,
+      "results": [
+        {
+          "rank": 1,
+          "title": "決算審査特別委員会 \n（一般・特別会計）",
+          "url": "https://www.town.tara.lg.jp/var/rev0/0013/9967/h18_toku_kaigiroku_03.pdf#page=13"
+        },
+        {
+          "rank": 2,
+          "title": "太良町の自然環境等と太陽光発電事業との調和に関する条例の制定について ｜太良町ホームページ",
+          "url": "https://www.town.tara.lg.jp/kurashi/_1648/_1657/_7973.html"
+        },
+        {
+          "rank": 3,
+          "title": "ア　本施工に先立ち行われる試験的な施工の結果、試験的な施工を行った者に施工させなければならない本工事",
+          "url": "https://www.town.tara.lg.jp/var/rev0/0019/2109/1262492121.pdf#page=4"
+        },
+        {
+          "rank": 4,
+          "title": "Microsoft Word - 141441_*o:206t\u00134\u0014.docx",
+          "url": "https://www.town.tara.lg.jp/var/rev0/0012/8555/125311173526.pdf#page=63"
+        },
+        {
+          "rank": 5,
+          "title": "決算審査特別委員会 \n（一般・特別会計）",
+          "url": "https://www.town.tara.lg.jp/var/rev0/0013/9958/h21_toku_kaigiroku_03.pdf#page=57"
+        },
+        {
+          "rank": 6,
+          "title": "平成21年第１回太良町議会（定例会第１回）会議録（第６日）",
+          "url": "https://town.tara.lg.jp/var/rev0/0000/9986/h2103_kaigiroku_06.pdf#page=44"
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "method": "open",
+      "source": "https://www.town.tara.lg.jp/",
+      "url": "https://www.town.tara.lg.jp/",
+      "redirect": "https://www.town.tara.lg.jp/maintenance/index.html",
+      "title": "太良町ホームページのメンテナンス",
+      "format": "text/html",
+      "result": "メンテナンス表示"
+    },
+    {
+      "id": "c",
+      "method": "open",
+      "source": "https://www.town.tara.lg.jp/kurashi/_1648/_1657/_7973.html",
+      "url": "https://www.town.tara.lg.jp/kurashi/_1648/_1657/_7973.html",
+      "redirect": "https://www.town.tara.lg.jp/maintenance/index.html",
+      "title": "太良町ホームページのメンテナンス",
+      "format": "text/html",
+      "result": "メンテナンス表示"
+    },
+    {
+      "id": "d",
+      "query": "site:town.tara.lg.jp 歴史民俗資料館 文化財 社会教育",
+      "limit": 6,
+      "result_count": 6,
+      "results": [
+        {
+          "rank": 1,
+          "title": "太良町歴史民俗資料館 ｜太良町ホームページ",
+          "url": "https://www.town.tara.lg.jp/koukyou/_1318.html?calendarFrom=19790301"
+        },
+        {
+          "rank": 2,
+          "title": "太良町歴史民俗資料館 ｜太良町ホームページ",
+          "url": "https://www.town.tara.lg.jp/koukyou/_1318.html?blockId=290818&calendarFrom=0&calendarMode=article&mode=0"
+        },
+        {
+          "rank": 3,
+          "title": "太良町歴史民俗資料館 ｜太良町ホームページ",
+          "url": "https://www.town.tara.lg.jp/koukyou/_1318.html?calendarFrom=20060501"
+        },
+        {
+          "rank": 4,
+          "title": "太良町歴史民俗資料館",
+          "url": "https://www.town.tara.lg.jp/var/rev0/0018/2571/12588112420.pdf#page=4"
+        },
+        {
+          "rank": 5,
+          "title": "太良町町勢要覧【表紙】.indd",
+          "url": "https://www.town.tara.lg.jp/var/rev0/0003/5751/2020122154110.pdf#page=16"
+        },
+        {
+          "rank": 6,
+          "title": "太良町教育委員会事務局組織規則",
+          "url": "https://www.town.tara.lg.jp/site/reiki/reiki_honbun/q248RG00000612.html"
+        }
+      ]
+    },
+    {
+      "id": "e",
+      "method": "open",
+      "source": "https://www.town.tara.lg.jp/koukyou/_1318.html?calendarFrom=19790301",
+      "url": "https://www.town.tara.lg.jp/koukyou/_1318.html?calendarFrom=19790301",
+      "redirect": null,
+      "title": "太良町歴史民俗資料館 ｜太良町ホームページ",
+      "format": "text/html",
+      "result": "取得"
+    },
+    {
+      "id": "f",
+      "method": "click",
+      "source": "https://www.town.tara.lg.jp/koukyou/_1318.html?calendarFrom=19790301",
+      "link_id": 117,
+      "url": "https://www.town.tara.lg.jp/var/rev0/0022/0428/12588112345.pdf",
+      "redirect": "https://www.town.tara.lg.jp/maintenance/index.html",
+      "title": "太良町ホームページのメンテナンス",
+      "format": "text/html",
+      "result": "メンテナンス表示"
+    }
+  ],
+  "batch_id": "M3-20261230-02",
+  "previous": {
+    "group": "M3",
+    "assignee": "user",
+    "status": "pending",
+    "batch_id": "",
+    "evidence": "",
+    "updated_on": "",
+    "outcome": "",
+    "next_step": ""
+  },
+  "checked_on": "2026-12-30"
+}

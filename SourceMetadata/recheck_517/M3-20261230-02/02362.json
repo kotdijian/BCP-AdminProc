@@ -1,0 +1,261 @@
+{
+  "uid": "02362",
+  "municipality": "大鰐町",
+  "group": "M3",
+  "title": "大鰐町開発許可制度",
+  "url": "https://www.town.owani.lg.jp/kurashi/sumai/toshikeikaku/kaihatsukyoka/about.html",
+  "note": "検索結果で開発指導要綱を確認。町トップ・教育関係ページ・開発許可本文は取得不能。",
+  "next_step": "「大鰐町開発指導要綱」と申請様式で文化財担当への事前照会欄を確認。証明書警告時は中止。",
+  "steps": [
+    {
+      "id": "p",
+      "method": "open",
+      "source": "https://www.town.owani.lg.jp/sitemap.html",
+      "url": "https://www.town.owani.lg.jp/sitemap.html",
+      "redirect": null,
+      "title": null,
+      "format": null,
+      "result": "取得不能"
+    },
+    {
+      "id": "s",
+      "query": "site:town.owani.lg.jp \"埋蔵文化財\" 包蔵地 照会 工事 届出",
+      "limit": 6,
+      "result_count": 1,
+      "results": [
+        {
+          "rank": 1,
+          "title": "◇主要施策４　次代へ伝える、かけがえのない文化財の保存・活用",
+          "url": "https://www.town.owani.lg.jp/aboutowani/plan/files/3_kyouikusinkoukeikaku.pdf#page=19"
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "query": "site:town.owani.lg.jp 生涯学習 文化財 教育委員会",
+      "limit": 6,
+      "result_count": 6,
+      "results": [
+        {
+          "rank": 1,
+          "title": "# 第３章　基本方針と基本目標",
+          "url": "https://www.town.owani.lg.jp/aboutowani/plan/files/3_kyouikusinkoukeikaku.pdf#page=7"
+        },
+        {
+          "rank": 2,
+          "title": "大鰐町教育委員会事務局の組織に関する規則",
+          "url": "https://www.town.owani.lg.jp/reiki/reiki_honbun/c028RG00000168.html?id=j3"
+        },
+        {
+          "rank": 3,
+          "title": "# はじめに\n\n大鰐町教育委員会では、令和２年３月に「第２次大鰐町教育振興基本計画」を策定し、「一人",
+          "url": "https://www.town.owani.lg.jp/aboutowani/plan/files/3_kyouikusinkoukeikaku.pdf#page=2"
+        },
+        {
+          "rank": 4,
+          "title": "◇主要施策２　学びを生かし、つながりをつくり出す社会教育",
+          "url": "https://www.town.owani.lg.jp/aboutowani/plan/files/3_kyouikusinkoukeikaku.pdf#page=14"
+        },
+        {
+          "rank": 5,
+          "title": "【体系図】 <visual_element id=\"e1\"> ## ＜基本方針＞ 豊かな心と学び",
+          "url": "https://www.town.owani.lg.jp/aboutowani/plan/files/3_kyouikusinkoukeikaku.pdf#page=8"
+        },
+        {
+          "rank": 6,
+          "title": "大鰐町文化財審議委員の会議運営規則",
+          "url": "https://www.town.owani.lg.jp/reiki/reiki_honbun/c028RG00000205.html"
+        }
+      ]
+    },
+    {
+      "id": "c",
+      "query": "site:town.owani.lg.jp 教育委員会 生涯学習 -filetype:pdf",
+      "limit": 6,
+      "result_count": 6,
+      "results": [
+        {
+          "rank": 1,
+          "title": "# 第３章　基本方針と基本目標",
+          "url": "https://www.town.owani.lg.jp/aboutowani/plan/files/3_kyouikusinkoukeikaku.pdf#page=7"
+        },
+        {
+          "rank": 2,
+          "title": "# はじめに\n\n大鰐町教育委員会では、令和２年３月に「第２次大鰐町教育振興基本計画」を策定し、「一人",
+          "url": "https://www.town.owani.lg.jp/aboutowani/plan/files/3_kyouikusinkoukeikaku.pdf#page=2"
+        },
+        {
+          "rank": 3,
+          "title": "◇主要施策２　学びを生かし、つながりをつくり出す社会教育",
+          "url": "https://www.town.owani.lg.jp/aboutowani/plan/files/3_kyouikusinkoukeikaku.pdf#page=14"
+        },
+        {
+          "rank": 4,
+          "title": "個人情報ファイル簿の公表 | 行政情報 | 青森県大鰐町",
+          "url": "https://www.town.owani.lg.jp/gyousei/johokoukai/kojin-kouhyou.html"
+        },
+        {
+          "rank": 5,
+          "title": "【体系図】 <visual_element id=\"e1\"> ## ＜基本方針＞ 豊かな心と学び",
+          "url": "https://www.town.owani.lg.jp/aboutowani/plan/files/3_kyouikusinkoukeikaku.pdf#page=8"
+        },
+        {
+          "rank": 6,
+          "title": "# はじめに\n\n## （１）目的\n\n日本における女性の就業率は、着実に上昇傾向にあるものの、年齢階級",
+          "url": "https://www.town.owani.lg.jp/aboutowani/plan/files/keikaku.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "id": "d",
+      "query": "site:town.owani.lg.jp 開発行為 事前協議 遺跡 文化財",
+      "limit": 6,
+      "result_count": 6,
+      "results": [
+        {
+          "rank": 1,
+          "title": "大鰐町開発許可制度 | くらしの情報 | 青森県大鰐町",
+          "url": "https://www.town.owani.lg.jp/kurashi/sumai/toshikeikaku/kaihatsukyoka/about.html"
+        },
+        {
+          "rank": 2,
+          "title": "（２） 親権の行使方法（父母双方が親権者である場合）",
+          "url": "https://www.town.owani.lg.jp/kurashi/kosodate/jidoteate/files/houmusyouminnjikyoku.pdf#page=4"
+        },
+        {
+          "rank": 3,
+          "title": "# 償却資産に関するQ＆A",
+          "url": "https://www.town.owani.lg.jp/kurashi/zeikinnenkin/zeikin/koteisisanzei/files/2027syokyakushisan_shinkoku.pdf#page=2"
+        },
+        {
+          "rank": 4,
+          "title": "◇主要施策４　次代へ伝える、かけがえのない文化財の保存・活用",
+          "url": "https://www.town.owani.lg.jp/aboutowani/plan/files/3_kyouikusinkoukeikaku.pdf#page=19"
+        },
+        {
+          "rank": 5,
+          "title": "あなたの町の企業を全力応援!!",
+          "url": "https://www.town.owani.lg.jp/gyousei/koho/2026/202604.pdf#page=17"
+        },
+        {
+          "rank": 6,
+          "title": "# 2　親権に関するルールの見直し",
+          "url": "https://www.town.owani.lg.jp/kurashi/kosodate/jidoteate/files/houmusyouminnjikyoku.pdf#page=3"
+        }
+      ]
+    },
+    {
+      "id": "e",
+      "method": "open",
+      "source": "https://www.town.owani.lg.jp/kurashi/sumai/toshikeikaku/kaihatsukyoka/about.html",
+      "url": "https://www.town.owani.lg.jp/kurashi/sumai/toshikeikaku/kaihatsukyoka/about.html",
+      "redirect": null,
+      "title": null,
+      "format": null,
+      "result": "取得不能"
+    },
+    {
+      "id": "f",
+      "query": "site:town.owani.lg.jp \"大鰐町開発指導要綱\" 文化財 pdf",
+      "limit": 6,
+      "result_count": 1,
+      "results": [
+        {
+          "rank": 1,
+          "title": "大鰐町開発許可制度 | くらしの情報 | 青森県大鰐町",
+          "url": "https://www.town.owani.lg.jp/kurashi/sumai/toshikeikaku/kaihatsukyoka/about.html"
+        }
+      ]
+    },
+    {
+      "id": "g",
+      "method": "open",
+      "source": "https://www.town.owani.lg.jp/",
+      "url": "https://www.town.owani.lg.jp/",
+      "redirect": null,
+      "title": null,
+      "format": null,
+      "result": "取得不能"
+    },
+    {
+      "id": "h",
+      "method": "open",
+      "source": "https://www.town.owani.lg.jp/gyousei/education/nizikai.html",
+      "url": "https://www.town.owani.lg.jp/gyousei/education/nizikai.html",
+      "redirect": null,
+      "title": null,
+      "format": null,
+      "result": "取得不能"
+    },
+    {
+      "id": "j",
+      "method": "open",
+      "source": "https://www.town.owani.lg.jp/kurashi/sumai/toshikeikaku/kaihatsukyoka/about.html",
+      "url": "https://www.town.owani.lg.jp/kurashi/sumai/toshikeikaku/kaihatsukyoka/about.html",
+      "redirect": null,
+      "title": null,
+      "format": null,
+      "result": "取得不能"
+    },
+    {
+      "id": "l",
+      "query": "site:town.owani.lg.jp \"文化財\" 生涯学習 係 電話番号 組織 町役場",
+      "limit": 6,
+      "result_count": 6,
+      "results": [
+        {
+          "rank": 1,
+          "title": "大鰐町教育委員会事務局の組織に関する規則",
+          "url": "https://www.town.owani.lg.jp/reiki/reiki_honbun/c028RG00000168.html?id=j3"
+        },
+        {
+          "rank": 2,
+          "title": "◇主要施策４　次代へ伝える、かけがえのない文化財の保存・活用",
+          "url": "https://www.town.owani.lg.jp/aboutowani/plan/files/3_kyouikusinkoukeikaku.pdf#page=19"
+        },
+        {
+          "rank": 3,
+          "title": "【体系図】 <visual_element id=\"e1\"> ## ＜基本方針＞ 豊かな心と学び",
+          "url": "https://www.town.owani.lg.jp/aboutowani/plan/files/3_kyouikusinkoukeikaku.pdf#page=8"
+        },
+        {
+          "rank": 4,
+          "title": "# 第３章　基本方針と基本目標",
+          "url": "https://www.town.owani.lg.jp/aboutowani/plan/files/3_kyouikusinkoukeikaku.pdf#page=7"
+        },
+        {
+          "rank": 5,
+          "title": "大鰐町文書取扱規程",
+          "url": "https://www.town.owani.lg.jp/reiki/reiki_honbun/c028RG00000033.html"
+        },
+        {
+          "rank": 6,
+          "title": "Reiki-Base インターネット版　体系目次検索",
+          "url": "https://www.town.owani.lg.jp/reiki/reiki_taikei/r_taikei_07.html"
+        }
+      ]
+    },
+    {
+      "id": "m",
+      "method": "open",
+      "source": "https://www.town.owani.lg.jp/reiki/reiki_honbun/c028RG00000168.html?id=j3",
+      "url": "https://www.town.owani.lg.jp/reiki/reiki_honbun/c028RG00000168.html?id=j3",
+      "redirect": null,
+      "title": null,
+      "format": null,
+      "result": "取得不能"
+    }
+  ],
+  "batch_id": "M3-20261230-02",
+  "previous": {
+    "group": "M3",
+    "assignee": "user",
+    "status": "pending",
+    "batch_id": "M3-20261230-01",
+    "evidence": "SourceMetadata/recheck_517/M3-20261230-01/02362.json",
+    "updated_on": "2026-12-30",
+    "outcome": "",
+    "next_step": "サイトマップから教育委員会・生涯学習担当へ進み、文化財の照会案内と様式を確認。"
+  },
+  "checked_on": "2026-12-30"
+}

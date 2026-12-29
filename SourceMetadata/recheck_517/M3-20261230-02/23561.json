@@ -1,0 +1,169 @@
+{
+  "uid": "23561",
+  "municipality": "設楽町",
+  "group": "M3",
+  "title": "設楽町土地開発行為に関する指導要綱",
+  "url": "https://www.town.shitara.lg.jp/soshiki/5/1172.html",
+  "note": "文化財一覧・要綱PDFを確認。様式第1号と計画概要記入様式の内容が未取得。",
+  "next_step": "土地開発行為届出書（Word）と計画概要記入様式（Excel）で埋蔵文化財・法令照会欄を確認。",
+  "steps": [
+    {
+      "id": "p",
+      "method": "open",
+      "source": "https://www.town.shitara.lg.jp/soshiki/13/",
+      "url": "https://www.town.shitara.lg.jp/soshiki/13/",
+      "redirect": null,
+      "title": "教育委員会 - 設楽町公式ホームページ",
+      "format": "text/html",
+      "result": "取得"
+    },
+    {
+      "id": "s",
+      "query": "site:town.shitara.lg.jp \"埋蔵文化財\" 包蔵地 照会 工事 届出",
+      "limit": 6,
+      "result_count": 6,
+      "results": [
+        {
+          "rank": 1,
+          "title": "令和５年第３回設楽町議会定例会（第２日）会議録",
+          "url": "https://www.town.shitara.lg.jp/uploaded/attachment/3291.pdf#page=8"
+        },
+        {
+          "rank": 2,
+          "title": "広報したらNo.181 HP用",
+          "url": "https://www.town.shitara.lg.jp/uploaded/attachment/1191.pdf#page=2"
+        },
+        {
+          "rank": 3,
+          "title": "平成２０年第２回設楽町議会定例会　議事次第書　(第１日)",
+          "url": "https://www.town.shitara.lg.jp/uploaded/attachment/1627.pdf#page=29"
+        },
+        {
+          "rank": 4,
+          "title": "平成２０年第２回設楽町議会定例会　議事次第書　(第１日)",
+          "url": "https://www.town.shitara.lg.jp/uploaded/attachment/1627.pdf#page=27"
+        },
+        {
+          "rank": 5,
+          "title": "一般質問\n\n## 健康づくり、スポーツ振興を\n\n**質問** 『したらで健康マイレージ』への取組の現",
+          "url": "https://www.town.shitara.lg.jp/uploaded/attachment/3281.pdf#page=9"
+        },
+        {
+          "rank": 6,
+          "title": "平成２０年第２回設楽町議会定例会　議事次第書　(第１日)",
+          "url": "https://www.town.shitara.lg.jp/uploaded/attachment/1627.pdf#page=30"
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "method": "click",
+      "source": "https://www.town.shitara.lg.jp/soshiki/13/",
+      "link_id": 60,
+      "url": "https://www.town.shitara.lg.jp/life/3/34/",
+      "redirect": null,
+      "title": "歴史・文化財 - 設楽町公式ホームページ",
+      "format": "text/html",
+      "result": "取得"
+    },
+    {
+      "id": "c",
+      "method": "click",
+      "source": "https://www.town.shitara.lg.jp/life/3/34/",
+      "link_id": 76,
+      "url": "https://www.town.shitara.lg.jp/soshiki/13/1253.html",
+      "redirect": null,
+      "title": "設楽町の文化財 - 設楽町公式ホームページ",
+      "format": "text/html",
+      "result": "取得"
+    },
+    {
+      "id": "d",
+      "query": "site:town.shitara.lg.jp 開発行為 文化財 事前協議 申請",
+      "limit": 6,
+      "result_count": 5,
+      "results": [
+        {
+          "rank": 1,
+          "title": "設楽町土地開発行為に関する指導要綱 - 設楽町公式ホームページ",
+          "url": "https://www.town.shitara.lg.jp/soshiki/5/1172.html"
+        },
+        {
+          "rank": 2,
+          "title": "広報したらNo.169 HP用",
+          "url": "https://www.town.shitara.lg.jp/uploaded/attachment/1203.pdf#page=9"
+        },
+        {
+          "rank": 3,
+          "title": "設楽町土地開発行為に関する指導要綱",
+          "url": "https://www.town.shitara.lg.jp/online/reiki/reiki_honbun/r253RG00000404.html"
+        },
+        {
+          "rank": 4,
+          "title": "令和３年第３回設楽町議会定例会　会議録　(第２日)",
+          "url": "https://www.town.shitara.lg.jp/uploaded/attachment/1580.pdf#page=8"
+        },
+        {
+          "rank": 5,
+          "title": "設楽町事務決裁規程",
+          "url": "https://www.town.shitara.lg.jp/online/reiki/reiki_honbun/r253RG00000045.html"
+        }
+      ]
+    },
+    {
+      "id": "e",
+      "method": "open",
+      "source": "https://www.town.shitara.lg.jp/soshiki/5/1172.html",
+      "url": "https://www.town.shitara.lg.jp/soshiki/5/1172.html",
+      "redirect": null,
+      "title": "設楽町土地開発行為に関する指導要綱 - 設楽町公式ホームページ",
+      "format": "text/html",
+      "result": "取得"
+    },
+    {
+      "id": "f",
+      "method": "click",
+      "source": "https://www.town.shitara.lg.jp/soshiki/5/1172.html",
+      "link_id": 72,
+      "url": "https://www.town.shitara.lg.jp/uploaded/attachment/1286.pdf",
+      "redirect": null,
+      "title": "設楽町土地開発行為に関する指導要綱(平成17年10月1日告示第38号) [210KB pdfファイル]",
+      "format": "application/pdf",
+      "result": "取得"
+    },
+    {
+      "id": "g",
+      "method": "click",
+      "source": "https://www.town.shitara.lg.jp/soshiki/5/1172.html",
+      "link_id": 77,
+      "url": "https://www.town.shitara.lg.jp/uploaded/attachment/1291.xls",
+      "redirect": null,
+      "title": null,
+      "format": null,
+      "result": "取得不能"
+    },
+    {
+      "id": "h",
+      "method": "click",
+      "source": "https://www.town.shitara.lg.jp/soshiki/5/1172.html",
+      "link_id": 73,
+      "url": "https://www.town.shitara.lg.jp/uploaded/attachment/1287.doc",
+      "redirect": null,
+      "title": null,
+      "format": null,
+      "result": "取得不能"
+    }
+  ],
+  "batch_id": "M3-20261230-02",
+  "previous": {
+    "group": "M3",
+    "assignee": "user",
+    "status": "pending",
+    "batch_id": "",
+    "evidence": "",
+    "updated_on": "",
+    "outcome": "",
+    "next_step": ""
+  },
+  "checked_on": "2026-12-30"
+}

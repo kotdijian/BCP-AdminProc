@@ -1,0 +1,246 @@
+{
+  "uid": "36404",
+  "municipality": "板野町",
+  "group": "M3",
+  "title": "板野町 申請書ダウンロード（現行）",
+  "url": "https://www.town.itano.lg.jp/shinseisyo_dl/",
+  "note": "旧文化の館の検索結果に2021年9月3日の届出案内あり。現行の申請書一覧では施設使用許可を確認。届出本文未取得。",
+  "next_step": "現行サイトで「埋蔵文化財包蔵地内における届出について」を検索し、届出前の該否確認手順・様式の移転先を確認。",
+  "steps": [
+    {
+      "id": "p",
+      "method": "open",
+      "source": "https://www.town.itano.tokushima.jp/soshiki/bunka/",
+      "url": "https://www.town.itano.tokushima.jp/soshiki/bunka/",
+      "redirect": null,
+      "title": null,
+      "format": null,
+      "result": "取得不能"
+    },
+    {
+      "id": "s",
+      "query": "site:town.itano.lg.jp \"埋蔵文化財\" 包蔵地 照会 工事 届出",
+      "limit": 6,
+      "result_count": 0,
+      "results": []
+    },
+    {
+      "id": "b",
+      "query": "板野町 文化の館 埋蔵文化財包蔵地 届出 発掘",
+      "limit": 6,
+      "result_count": 6,
+      "results": [
+        {
+          "rank": 1,
+          "title": "埋蔵文化財 | 文化庁",
+          "url": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/maizo.html"
+        },
+        {
+          "rank": 2,
+          "title": "さいたま市／埋蔵文化財に関する手続き",
+          "url": "https://www.city.saitama.lg.jp/004/005/006/005/p001993.html"
+        },
+        {
+          "rank": 3,
+          "title": "埋蔵文化財の諸手続き | 交野市",
+          "url": "https://www.city.katano.osaka.jp/docs/2011060600015/"
+        },
+        {
+          "rank": 4,
+          "title": "埋蔵文化財Ｑ＆A - 新潟県ホームページ",
+          "url": "https://www.pref.niigata.lg.jp/sec/bunka/maizoubunnkazai-qa.html"
+        },
+        {
+          "rank": 5,
+          "title": "広報190401（HP）.indd",
+          "url": "https://www.city.izunokuni.shizuoka.jp/hisyo/shisei/kouhou/kouhou/documents/190401.pdf#page=10"
+        },
+        {
+          "rank": 6,
+          "title": "埋蔵文化財包蔵地の把握と周知に関する基準について",
+          "url": "https://www.pref.nagano.lg.jp/bunkashinko/maibun/documents/haakusyu.pdf#page=5"
+        }
+      ]
+    },
+    {
+      "id": "c",
+      "method": "open",
+      "source": "https://www.town.itano.lg.jp/soshiki/bunka/",
+      "url": "https://www.town.itano.lg.jp/soshiki/bunka/",
+      "redirect": null,
+      "title": null,
+      "format": null,
+      "result": "取得不能"
+    },
+    {
+      "id": "d",
+      "query": "site:town.itano.lg.jp 文化の館 届出について 文化財",
+      "limit": 6,
+      "result_count": 6,
+      "results": [
+        {
+          "rank": 1,
+          "title": "申請書ダウンロード - 板野町",
+          "url": "https://www.town.itano.lg.jp/shinseisyo_dl/"
+        },
+        {
+          "rank": 2,
+          "title": "板野町の紹介 - 板野町",
+          "url": "https://www.town.itano.lg.jp/syokai/"
+        },
+        {
+          "rank": 3,
+          "title": "あせび温泉 ～やすらぎの郷～ - 板野町",
+          "url": "https://www.town.itano.lg.jp/asebi_onsen/"
+        },
+        {
+          "rank": 4,
+          "title": "図書館・施設検索 - 板野町",
+          "url": "https://www.town.itano.lg.jp/bunya/kyoikubunka/shisetsu/"
+        },
+        {
+          "rank": 5,
+          "title": "観光・名所 - 板野町",
+          "url": "https://www.town.itano.lg.jp/bunya/kanko/meisho/"
+        },
+        {
+          "rank": 6,
+          "title": "届出・証明 - 板野町",
+          "url": "https://www.town.itano.lg.jp/bunya/kurashi/todoke/"
+        }
+      ]
+    },
+    {
+      "id": "e",
+      "method": "open",
+      "source": "https://www.town.itano.lg.jp/shinseisyo_dl/",
+      "url": "https://www.town.itano.lg.jp/shinseisyo_dl/",
+      "redirect": null,
+      "title": "申請書ダウンロード - 板野町",
+      "format": "text/html",
+      "result": "取得"
+    },
+    {
+      "id": "f",
+      "query": "site:town.itano.tokushima.jp \"埋蔵文化財包蔵地内における届出について\"",
+      "limit": 6,
+      "result_count": 6,
+      "results": [
+        {
+          "rank": 1,
+          "title": "申請書ダウンロード | 板野町",
+          "url": "https://www.town.itano.tokushima.jp/bunya/shinsei/"
+        },
+        {
+          "rank": 2,
+          "title": "文化の館 | 板野町",
+          "url": "https://www.town.itano.tokushima.jp/soshiki/bunka/"
+        },
+        {
+          "rank": 3,
+          "title": "新着記事-ポータル | 板野町",
+          "url": "https://www.town.itano.tokushima.jp/shinchaku-portal/index.p10.html?page=10"
+        },
+        {
+          "rank": 4,
+          "title": "総務課からのお知らせ | 板野町",
+          "url": "https://www.town.itano.tokushima.jp/soumu/index.p10.html?page=10"
+        },
+        {
+          "rank": 5,
+          "title": "行政・まちづくり | 板野町",
+          "url": "https://www.town.itano.tokushima.jp/bunya/gyoseimachizukuri/"
+        },
+        {
+          "rank": 6,
+          "title": "新着情報 | 板野町",
+          "url": "https://www.town.itano.tokushima.jp/shinchaku/index.p10.html?page=10"
+        }
+      ]
+    },
+    {
+      "id": "g",
+      "method": "open",
+      "source": "https://www.town.itano.tokushima.jp/bunya/shinsei/",
+      "url": "https://www.town.itano.tokushima.jp/bunya/shinsei/",
+      "redirect": null,
+      "title": null,
+      "format": null,
+      "result": "取得不能"
+    },
+    {
+      "id": "h",
+      "query": "site:town.itano.lg.jp \"埋蔵文化財\" 届出 遺跡 文化の館 工事",
+      "limit": 6,
+      "result_count": 0,
+      "results": []
+    },
+    {
+      "id": "j",
+      "method": "open",
+      "source": "https://www.town.itano.tokushima.jp/soshiki/bunka/",
+      "url": "https://www.town.itano.tokushima.jp/soshiki/bunka/",
+      "redirect": null,
+      "title": null,
+      "format": null,
+      "result": "取得不能"
+    },
+    {
+      "id": "l",
+      "query": "site:town.itano.lg.jp \"文化の館\" 歴史 文化財 施設 連絡先",
+      "limit": 6,
+      "result_count": 4,
+      "results": [
+        {
+          "rank": 1,
+          "title": "申請書ダウンロード - 板野町",
+          "url": "https://www.town.itano.lg.jp/shinseisyo_dl/"
+        },
+        {
+          "rank": 2,
+          "title": "板野町の紹介 - 板野町",
+          "url": "https://www.town.itano.lg.jp/syokai/"
+        },
+        {
+          "rank": 3,
+          "title": "観光・名所 - 板野町",
+          "url": "https://www.town.itano.lg.jp/bunya/kanko/meisho/"
+        },
+        {
+          "rank": 4,
+          "title": "図書館・施設検索 - 板野町",
+          "url": "https://www.town.itano.lg.jp/bunya/kyoikubunka/shisetsu/"
+        }
+      ]
+    },
+    {
+      "id": "m",
+      "method": "open",
+      "source": "https://www.town.itano.lg.jp/bunya/kyoikubunka/shisetsu/",
+      "url": "https://www.town.itano.lg.jp/bunya/kyoikubunka/shisetsu/",
+      "redirect": null,
+      "title": "図書館・施設検索 - 板野町",
+      "format": "text/html",
+      "result": "取得"
+    },
+    {
+      "id": "n",
+      "query": "site:town.itano.lg.jp \"文化財\" \"届出\" 板野町 文化の館 包蔵地内",
+      "limit": 6,
+      "result_count": 0,
+      "results": []
+    }
+  ],
+  "batch_id": "M3-20261230-02",
+  "previous": {
+    "group": "M3",
+    "assignee": "user",
+    "status": "pending",
+    "batch_id": "M3-20261230-01",
+    "evidence": "SourceMetadata/recheck_517/M3-20261230-01/36404.json",
+    "updated_on": "2026-12-30",
+    "outcome": "",
+    "next_step": "優先。「埋蔵文化財包蔵地内における届出について」を開き、届出前の該否確認方法と様式を確認。"
+  },
+  "checked_on": "2026-12-30"
+}
