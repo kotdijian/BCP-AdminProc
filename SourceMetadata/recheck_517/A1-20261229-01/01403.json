@@ -1,0 +1,26 @@
+{
+  "uid": "01403",
+  "query": "site:www.vill.tomari.hokkaido.jp 泊村 \"埋蔵文化財\" (開発 OR 工事 OR 照会 OR 事前協議 OR 要綱)",
+  "time": "2026-12-29T22:57:16+09:00",
+  "service": "web.run system2_search_query",
+  "status": "ok",
+  "count": 2,
+  "hits": [
+    {
+      "rank": 1,
+      "title": "○スポーツの普及・振興について",
+      "url": "https://www.vill.tomari.hokkaido.jp/fs/9/2/6/_/05.pdf#page=15",
+      "reason": "収蔵場所移転"
+    },
+    {
+      "rank": 2,
+      "title": "スポーツへの関心も高まり、だれもが気軽に楽しめるスポーツの振興が求められております。",
+      "url": "https://www.vill.tomari.hokkaido.jp/fs/8/2/4/_/04.pdf#page=15",
+      "reason": "出土品保管"
+    }
+  ],
+  "views": [],
+  "decision": {
+    "note": "収蔵場所移転、出土品保管。試行範囲で採録なし。"
+  }
+}

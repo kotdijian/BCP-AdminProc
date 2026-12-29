@@ -1,0 +1,18 @@
+{
+  "batch_id": "A1-20261229-01",
+  "base": "1a3b67a046ed7d17ff7e7dc8a5e0b5cb54d2600c",
+  "group": "A1",
+  "scope": "公式ドメインの案内・開発手続・例規を横断。旧PDF除外。各1式、上位5件以内、関連する新規候補の本文を各2件まで確認。検索結果だけで採録しない。",
+  "queries": {
+    "01207": "site:www.city.obihiro.hokkaido.jp 帯広市 \"埋蔵文化財\" (開発 OR 工事 OR 照会 OR 事前協議 OR 要綱)",
+    "01236": "site:www.city.hokuto.hokkaido.jp 北斗市 \"埋蔵文化財\" (開発 OR 工事 OR 照会 OR 事前協議 OR 要綱)",
+    "01304": "site:www.vill.shinshinotsu.hokkaido.jp 新篠津村 \"埋蔵文化財\" (開発 OR 工事 OR 照会 OR 事前協議 OR 要綱)",
+    "01332": "site:www.town.fukushima.hokkaido.jp 福島町 \"埋蔵文化財\" (開発 OR 工事 OR 照会 OR 事前協議 OR 要綱)",
+    "01347": "site:www.town.oshamambe.lg.jp 長万部町 \"埋蔵文化財\" (開発 OR 工事 OR 照会 OR 事前協議 OR 要綱)",
+    "01391": "site:www.vill.shimamaki.lg.jp 島牧村 \"埋蔵文化財\" (開発 OR 工事 OR 照会 OR 事前協議 OR 要綱)",
+    "01398": "site:www.town.kimobetsu.hokkaido.jp 喜茂別町 \"埋蔵文化財\" (開発 OR 工事 OR 照会 OR 事前協議 OR 要綱)",
+    "01402": "site:www.town.iwanai.hokkaido.jp 岩内町 \"埋蔵文化財\" (開発 OR 工事 OR 照会 OR 事前協議 OR 要綱)",
+    "01403": "site:www.vill.tomari.hokkaido.jp 泊村 \"埋蔵文化財\" (開発 OR 工事 OR 照会 OR 事前協議 OR 要綱)",
+    "01405": "site:www.town.shakotan.lg.jp 積丹町 \"埋蔵文化財\" (開発 OR 工事 OR 照会 OR 事前協議 OR 要綱)"
+  }
+}

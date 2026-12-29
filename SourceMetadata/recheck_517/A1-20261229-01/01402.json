@@ -1,0 +1,70 @@
+{
+  "uid": "01402",
+  "query": "site:www.town.iwanai.hokkaido.jp 岩内町 \"埋蔵文化財\" (開発 OR 工事 OR 照会 OR 事前協議 OR 要綱)",
+  "time": "2026-12-29T22:57:16+09:00",
+  "service": "web.run system2_search_query",
+  "status": "ok",
+  "count": 5,
+  "hits": [
+    {
+      "rank": 1,
+      "title": "2章　岩内町の現況と課題",
+      "url": "https://www.town.iwanai.hokkaido.jp/wp-content/uploads/2024/12/6e4c38526c105bea6dd51deb0c9dfb19.pdf#page=31",
+      "reason": "同内容の旧掲載分。二重採録を避ける"
+    },
+    {
+      "rank": 2,
+      "title": "2章　岩内町の現況と課題",
+      "url": "https://www.town.iwanai.hokkaido.jp/wp-content/uploads/2025/04/1ff402a23e74ffa7b78e9b5a2fceabc3.pdf#page=31",
+      "reason": "図2-38の公表案内。図の出典は北海道GIS。町への照会要請・自己判断の可否は明記されていない。"
+    },
+    {
+      "rank": 3,
+      "title": "<8AE293E08B6389EF3133382E696E6464>",
+      "url": "https://www.town.iwanai.hokkaido.jp/wp-content/uploads/2017/10/gikai138.pdf#page=6",
+      "reason": "東山遺跡の調査実績"
+    },
+    {
+      "rank": 4,
+      "title": "はじめに ～基本方針（案）について～",
+      "url": "https://www.town.iwanai.hokkaido.jp/wp-content/uploads/2024/06/58cd41c1b170cf739e721eb367fc75f0.pdf#page=13",
+      "reason": "土地利用方針"
+    },
+    {
+      "rank": 5,
+      "title": "都市的土地利用の範囲は、原則と",
+      "url": "https://www.town.iwanai.hokkaido.jp/wp-content/uploads/2024/12/6e4c38526c105bea6dd51deb0c9dfb19.pdf#page=73",
+      "reason": "市街化抑制方針"
+    }
+  ],
+  "views": [
+    {
+      "rank": 1,
+      "time": "2026-12-29T22:57:29+09:00",
+      "method": "web.open 検索結果参照",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    },
+    {
+      "rank": 2,
+      "time": "2026-12-29T22:57:29+09:00",
+      "method": "web.open 検索結果参照",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "decision": {
+    "rank": 2,
+    "title": "第2章 岩内町の現況と課題（10）埋蔵文化財包蔵地の状況（本文27頁）",
+    "quote": "埋蔵文化財は、町の歴史を知る上で欠くことができないものであり、こうした財産を開発や宅地化から保護していくため、町内において確認されている埋蔵文化財包蔵地が、下図のとおり公表されています。",
+    "note": "図2-38の公表案内。図の出典は北海道GIS。町への照会要請・自己判断の可否は明記されていない。"
+  }
+}

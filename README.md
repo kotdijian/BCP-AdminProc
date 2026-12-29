@@ -32,6 +32,7 @@ BCP-AdminProc/
 │   ├── sources.csv
 │   ├── source_roles.csv
 │   ├── observations.csv
+│   ├── recheck_517/        # 固定台帳のバッチ計画・UID別の検索、取得、採否記録
 │   ├── recheck_452/        # 未収録自治体の再調査記録
 │   ├── search_queries.csv
 │   ├── search_results.csv
@@ -320,3 +321,7 @@ WebGISによる自己検索とWebフォームによる個別照会を区別す�
 - 都道府県・市区町村の文化財保護条例、事務処理特例条例、施行規則、行政組織規則、公式手続案内等。
 
 本READMEは情報収集と分類・判定の手順を示すものであり、個別の案内の法的効力や適法性を判定するものではない。
+
+### 未収録自治体の追跡
+
+[TASKS.csv](TASKS.csv) は追跡開始時のUIDを保持する。[STATUS.md](STATUS.md) に現在の件数と再開地点、[AGENTS.md](AGENTS.md) に状態・結果の凡例を記載する。SourceMetadata/recheck_517/ のバッチ別 plan.json は検索計画、UID別JSONは実施結果。検索・取得・採録は個別に記録する。対象が限定された資料は注記を併読し、未採録から記載の不存在を推定しない。[処理と再生成](scripts/README.md) を参照。

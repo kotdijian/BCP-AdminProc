@@ -54,6 +54,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 01207,01207-S0003,prefecture_reference_2,,,,additional_39,8,0,,unknown,
 01207,01207-S0004,article93_evidence,,未確認,2026-12-29,reclassified_municipality,8,0,,unknown,
 01207,01207-S0001,municipality_pdf_recheck,令和７年度　第４回帯広市社会教育委員会議　議事要旨,PDF自動抽出・該当抜粋なし,2026-12-29,,,1,初回は原文未抽出。PDF全3頁からテキストを抽出。抽出テキストから収録対象の記載を特定できず。,automatic,2026-12-29
+01207,01207-S0005,additional_check,令和7年度施行 設計図書（中島・2号線外現況）特記仕様書 19．土木工事等に伴う埋蔵文化財保護,再検索・原文収録（対象限定）,2026-12-29,,,1,A1-20261229-01 設計業務の特記仕様書第19項。受託者の資料提出条件に限定。市内の全開発への要請とは扱わない。,automatic,2026-12-29
 01208,01208-S0001,primary,埋蔵文化財包蔵地に関する照会 | 北見市,本文抽出・暫定,2026-12-28,additional_39,9,0,,unknown,
 01208,01208-S0001,collected_in_reclassification,,本文抽出・暫定,,reclassified_municipality,9,0,,unknown,
 01208,01208-S0002,related,,,,additional_39,9,0,,unknown,
@@ -390,6 +391,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 01402,01402-S0003,prefecture_reference_2,,,,additional_39,66,0,,unknown,
 01402,01402-S0004,article93_evidence,,未確認,2026-12-29,reclassified_municipality,66,0,,unknown,
 01402,01402-S0001,municipality_pdf_recheck,岩内町　関連資料・探索先（資料名要確認）,PDF自動抽出・該当抜粋なし,2026-12-29,,,1,初回は原文未抽出。PDF全94頁からテキストを抽出。抽出テキストから収録対象の記載を特定できず。,automatic,2026-12-29
+01402,01402-S0005,additional_check,第2章 岩内町の現況と課題（10）埋蔵文化財包蔵地の状況（本文27頁）,再検索・原文収録（対象限定）,2026-12-29,,,1,A1-20261229-01 図2-38の公表案内。図の出典は北海道GIS。町への照会要請・自己判断の可否は明記されていない。,automatic,2026-12-29
 01403,01403-S0001,primary,とまり保育所　じゃがいも掘り〈令和３年９月14日〉,照会文未確認,2026-12-28,additional_39,67,0,,unknown,
 01403,01403-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,67,0,,unknown,
 01403,01403-S0002,prefecture_reference,,,,additional_39,67,0,,unknown,

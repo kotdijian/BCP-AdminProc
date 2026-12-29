@@ -1,0 +1,44 @@
+{
+  "uid": "01347",
+  "query": "site:www.town.oshamambe.lg.jp 長万部町 \"埋蔵文化財\" (開発 OR 工事 OR 照会 OR 事前協議 OR 要綱)",
+  "time": "2026-12-29T22:57:16+09:00",
+  "service": "web.run system2_search_query",
+  "status": "ok",
+  "count": 5,
+  "hits": [
+    {
+      "rank": 1,
+      "title": "Monochrome phot",
+      "url": "https://www.town.oshamambe.lg.jp/uploaded/attachment/7821.pdf#page=11",
+      "reason": "道教委との連携方針"
+    },
+    {
+      "rank": 2,
+      "title": "閉会",
+      "url": "https://www.town.oshamambe.lg.jp/uploaded/attachment/7291.pdf#page=14",
+      "reason": "同左の連携方針"
+    },
+    {
+      "rank": 3,
+      "title": "昨年度、スポーツ庁及び文化庁から「学校部",
+      "url": "https://www.town.oshamambe.lg.jp/uploaded/attachment/7030.pdf#page=15",
+      "reason": "新幹線工事への対応"
+    },
+    {
+      "rank": 4,
+      "title": "学校における働き方改革の取組",
+      "url": "https://www.town.oshamambe.lg.jp/uploaded/attachment/5174.pdf#page=15",
+      "reason": "新幹線工事への対応"
+    },
+    {
+      "rank": 5,
+      "title": "発表の機会を提供するため、長万部町文化協会と連携した取組を進めてまいります。",
+      "url": "https://www.town.oshamambe.lg.jp/uploaded/attachment/6065.pdf#page=16",
+      "reason": "新幹線工事への対応"
+    }
+  ],
+  "views": [],
+  "decision": {
+    "note": "道教委との連携方針、同左の連携方針、新幹線工事への対応。試行範囲で採録なし。"
+  }
+}

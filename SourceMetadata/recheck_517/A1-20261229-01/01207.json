@@ -1,0 +1,70 @@
+{
+  "uid": "01207",
+  "query": "site:www.city.obihiro.hokkaido.jp 帯広市 \"埋蔵文化財\" (開発 OR 工事 OR 照会 OR 事前協議 OR 要綱)",
+  "time": "2026-12-29T22:57:05+09:00",
+  "service": "web.run system2_search_query",
+  "status": "ok",
+  "count": 5,
+  "hits": [
+    {
+      "rank": 1,
+      "title": "中島・2号線外現況",
+      "url": "https://www.city.obihiro.hokkaido.jp/_res/projects/default_project/_page_/001/005/713/r7/0401_1_2.pdf#page=11",
+      "reason": "設計業務の特記仕様書第19項。受託者の資料提出条件に限定。市内の全開発への要請とは扱わない。"
+    },
+    {
+      "rank": 2,
+      "title": "（２） 基本目標  生涯にわたり学び 活躍できる人づくり",
+      "url": "https://www.city.obihiro.hokkaido.jp/_res/projects/default_project/_page_/001/003/402/r7_06hyoukakekka15.pdf#page=10",
+      "reason": "事業評価・調整実績"
+    },
+    {
+      "rank": 3,
+      "title": "01（地域コミュニティ施設）",
+      "url": "https://www.city.obihiro.hokkaido.jp/_res/projects/default_project/_page_/001/003/536/r7sisetuzen1.pdf#page=120",
+      "reason": "施設紹介"
+    },
+    {
+      "rank": 4,
+      "title": "の点検・評価に関",
+      "url": "https://www.city.obihiro.hokkaido.jp/_res/projects/default_project/_page_/001/003/402/r4tenkenhyouka-zenpen.pdf#page=47",
+      "reason": "点検評価・実績"
+    },
+    {
+      "rank": 5,
+      "title": "（市街化区域内又は市街化区域に近接する土地",
+      "url": "https://www.city.obihiro.hokkaido.jp/_res/projects/default_project/_page_/001/013/934/r6_teian_ichiran.pdf#page=2",
+      "reason": "個別物件の条件"
+    }
+  ],
+  "views": [
+    {
+      "rank": 1,
+      "time": "2026-12-29T22:57:11+09:00",
+      "method": "web.open URL",
+      "status": "error",
+      "content_type": null,
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    },
+    {
+      "rank": 1,
+      "time": "2026-12-29T22:57:29+09:00",
+      "method": "web.open 検索結果参照",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "decision": {
+    "rank": 1,
+    "title": "令和7年度施行 設計図書（中島・2号線外現況）特記仕様書 19．土木工事等に伴う埋蔵文化財保護",
+    "quote": "設計内容が次のいずれかに該当する場合、埋蔵文化財保護のための事前協議資料を作成し提出すること。\n（1）　事業計画区域の全部または一部が、埋蔵文化財包蔵地の周知資料に記載の所在地番、位置図または略図のいずれかに合致する。\n（2）　計画区域の全部または一部が、埋蔵文化財包蔵地の周知資料に記載の所在地番、位置図または略図のいずれかに接する。\n（3）　計画区域の総面積が1ヘクタール以上の場合。\n（4）　世界文化遺産（暫定一覧表に記載された資産を含む。）の緩衝地帯に該当する場合。\n（5）　市町村において、埋蔵文化財が発見される可能性が高いと判断し、図面に明示・公開している区域。",
+    "note": "設計業務の特記仕様書第19項。受託者の資料提出条件に限定。市内の全開発への要請とは扱わない。"
+  }
+}

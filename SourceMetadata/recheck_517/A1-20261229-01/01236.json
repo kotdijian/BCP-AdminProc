@@ -1,0 +1,55 @@
+{
+  "uid": "01236",
+  "query": "site:www.city.hokuto.hokkaido.jp 北斗市 \"埋蔵文化財\" (開発 OR 工事 OR 照会 OR 事前協議 OR 要綱)",
+  "time": "2026-12-29T22:57:16+09:00",
+  "service": "web.run system2_search_query",
+  "status": "ok",
+  "count": 3,
+  "hits": [
+    {
+      "rank": 1,
+      "title": "議案第　　号",
+      "url": "https://www.city.hokuto.hokkaido.jp/fs/2/0/1/0/9/8/_/saienekisoku.pdf#page=2",
+      "reason": "発電設備の区域規定。該否確認方法は確認できず"
+    },
+    {
+      "rank": 2,
+      "title": "随意契約ガイドライン",
+      "url": "https://www.city.hokuto.hokkaido.jp/fs/2/1/0/5/7/4/_/R5.11zuiikeiyakugaidorainn.pdf#page=6",
+      "reason": "随意契約の適用条件"
+    },
+    {
+      "rank": 3,
+      "title": "別表１　「立地を避けるべきエリア」、「立地に慎重な検討を要するエリア」",
+      "url": "https://www.city.hokuto.hokkaido.jp/fs/2/0/1/2/7/5/_/guideline2.pdf#page=1",
+      "reason": "立地回避区域と保存理由。照会方法は確認できず"
+    }
+  ],
+  "views": [
+    {
+      "rank": 3,
+      "time": "2026-12-29T22:57:29+09:00",
+      "method": "web.open 検索結果参照",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    },
+    {
+      "rank": 1,
+      "time": "2026-12-29T22:57:29+09:00",
+      "method": "web.open 検索結果参照",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "decision": {
+    "note": "発電設備の区域規定。該否確認方法は確認できず、随意契約の適用条件、立地回避区域と保存理由。照会方法は確認できず。試行範囲で採録なし。"
+  }
+}

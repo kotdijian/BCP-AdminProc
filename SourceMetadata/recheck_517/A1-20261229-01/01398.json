@@ -1,0 +1,32 @@
+{
+  "uid": "01398",
+  "query": "site:www.town.kimobetsu.hokkaido.jp 喜茂別町 \"埋蔵文化財\" (開発 OR 工事 OR 照会 OR 事前協議 OR 要綱)",
+  "time": "2026-12-29T22:57:16+09:00",
+  "service": "web.run system2_search_query",
+  "status": "ok",
+  "count": 1,
+  "hits": [
+    {
+      "rank": 1,
+      "title": "喜茂別町地域開発対策連絡協議会設置規程",
+      "url": "https://www.town.kimobetsu.hokkaido.jp/reiki/reiki_honbun/a073RG00000063.html",
+      "reason": "協議会の所掌事項のみ。開発者の確認手順に該当しない。"
+    }
+  ],
+  "views": [
+    {
+      "rank": 1,
+      "time": "2026-12-29T22:57:29+09:00",
+      "method": "web.open 検索結果参照",
+      "status": "ok",
+      "content_type": "text/html",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "decision": {
+    "note": "協議会の所掌事項のみ。開発者の確認手順に該当しない。。試行範囲で採録なし。"
+  }
+}

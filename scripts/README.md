@@ -60,3 +60,46 @@ python scripts/audit452.py index
 - .cache452 以下の資料本体、スクリーンショット、未選別テキスト等は公開対象外。取得ログのハッシュは取得したバイト列の比較用。
 
 検索コマンドは、同サービスのテキストブロックを改行で結合した JSON の text フィールドでも受け渡せる。collect452_search.py の parse_search_text が順位・表題・URL・出現語を抽出する。今回のサービス呼出しと検索結果の一次整形は接続環境側で行い、同じ整形処理を Python に移した。サービス固有の認証・接続設定は同梱していない。
+
+## 517自治体の追跡（Python 3.11、標準ライブラリ）
+
+新規A1では作業開始時のmainで以下を実行する。IDは未使用のものに変更。plan は対象と検索案を固定するだけで検索しない。実行前に公式ドメインを点検する。他区分は区分別の検索・取得方針を別途設計する。
+
+```sh
+batch=A1-20261229-02
+python scripts/recheck517.py plan "$batch" --group A1 --limit 10 --base "$(git rev-parse HEAD)"
+python scripts/recheck517.py queue "$batch"
+```
+
+queue の各式を外部の web.run system2_search_query（初回 n_results=5、n_tokens=3500）で実行し、関連資料を open で確認する。接続環境側で結果を整形し、文脈と採否を人またはAIが確認する。初回は検索結果の参照から本文を開いた。帯広市はURL指定で失敗後に検索結果経由で成功。図版のスクリーンショット取得は失敗したため、図内情報を採録せず、テキストのみを使用した。
+
+[記録例](../SourceMetadata/recheck_517/A1-20261229-01/01207.json) と同じ構造で1自治体1行のJSONLを作る。time はJST、count は返却件数（ページ違いを含む）、title は検索表示見出しの一部で正式名とは限らない。views の rank は hits の順位。content_type はサービス表示、HTTP応答・転送先・原本ハッシュ・OCR範囲など取得不能値は null。status は ok、zero、error。失敗は確定前に再試行し、確認できない場合は保留し次のバッチで扱う。decision.rank は採録時のみ。quote は改行整形済みの本文、note は判断と適用範囲。未採録なら note のみ。原本キャッシュを公開しない。
+
+```sh
+python scripts/recheck517.py record "$batch" < reviewed.jsonl
+python scripts/recheck517.py queue "$batch"
+python scripts/recheck517.py apply "$batch"
+```
+
+record はUIDごとに保存し、同一入力は無視、競合は停止。queue は未記録だけ返す。apply は全件確認後に実行。追加確認欄が既にある場合は停止する。作業用コピーで実行し、中断時は基準版に保存ログをコピーして再生成する。STATUS.md は検査後に手動で更新する。
+
+### 初回の再生成と照合
+
+初回反映直後の版で以下を実行する。後続バッチがある場合は対象バッチ反映時の版を使う。検索を再実行せず保存ログから再生成する。
+
+```sh
+set -e
+batch=A1-20261229-01
+base=$(mktemp -d)
+out=$(mktemp -d)
+git archive 1a3b67a046ed7d17ff7e7dc8a5e0b5cb54d2600c | tar -x -C "$base"
+cp -R "$base/." "$out/"
+cp -R SourceMetadata/recheck_517 "$out/SourceMetadata/"
+script="$PWD/scripts/recheck517.py"
+(cd "$out" && python "$script" apply "$batch")
+python scripts/verify517.py "$base" "$batch"
+for path in TASKS.csv TextExamples/01_Hokkaido.json SourceMetadata/{sources,source_roles,observations}.csv
+do
+  cmp "$path" "$out/$path"
+done
+```

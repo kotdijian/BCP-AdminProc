@@ -1,0 +1,44 @@
+{
+  "uid": "01332",
+  "query": "site:www.town.fukushima.hokkaido.jp 福島町 \"埋蔵文化財\" (開発 OR 工事 OR 照会 OR 事前協議 OR 要綱)",
+  "time": "2026-12-29T22:57:16+09:00",
+  "service": "web.run system2_search_query",
+  "status": "ok",
+  "count": 5,
+  "hits": [
+    {
+      "rank": 1,
+      "title": "令和５年６月２１",
+      "url": "https://www.town.fukushima.hokkaido.jp/gikai/wp-content/uploads/2023/06/0844d66c6b317f0c24d8fe1e8f86ab0d.pdf#page=15",
+      "reason": "移設"
+    },
+    {
+      "rank": 2,
+      "title": "住民懇談会の　　　　　　結果報告",
+      "url": "https://www.town.fukushima.hokkaido.jp/gikai/wp-content/uploads/2015/11/be8deb50d100048d558806e9d78662961.pdf#page=42",
+      "reason": "保管棚設置"
+    },
+    {
+      "rank": 3,
+      "title": "福島町教育委員会会議次第",
+      "url": "https://www.town.fukushima.hokkaido.jp/wp-content/uploads/2015/11/6c7716a6e9a718570966a92a991c2cb1.pdf#page=7",
+      "reason": "保管と普及"
+    },
+    {
+      "rank": 4,
+      "title": "令和５年６月２１",
+      "url": "https://www.town.fukushima.hokkaido.jp/gikai/wp-content/uploads/2023/06/0844d66c6b317f0c24d8fe1e8f86ab0d.pdf#page=48",
+      "reason": "移設先"
+    },
+    {
+      "rank": 5,
+      "title": "R05.06会議_議案説明資料",
+      "url": "https://www.town.fukushima.hokkaido.jp/gikai/wp-content/uploads/2023/06/4a1bb8f89ed5bb4abcf52457b2829b661.pdf#page=26",
+      "reason": "保管施設改修"
+    }
+  ],
+  "views": [],
+  "decision": {
+    "note": "移設、保管棚設置、保管と普及、移設先、保管施設改修。試行範囲で採録なし。"
+  }
+}
