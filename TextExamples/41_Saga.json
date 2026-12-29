@@ -296,14 +296,14 @@
       "municipality_code": "41209",
       "municipality_name": "嬉野市",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": null,
       "heading_text": "41209　嬉野市（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
-        "collected_url": "https://www.city.ureshino.lg.jp/var/rev0/0047/5962/2016112917343.pdf#page=1",
+        "collected_url": null,
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・案内未特定"
       },
       "paragraphs": []
     },

@@ -1103,14 +1103,14 @@
       "municipality_code": "28585",
       "municipality_name": "香美町",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": null,
       "heading_text": "28585　香美町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
-        "collected_url": "https://www.town.mikata-kami.lg.jp/www/contents/1608352323713/files/kami_heritage_plan_101.pdf#page=92",
+        "collected_url": null,
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・案内未特定"
       },
       "paragraphs": []
     },

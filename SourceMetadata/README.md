@@ -8,9 +8,12 @@
 
 | ファイル | 単位・件数 | キー |
 | --- | --- | --- |
-| `sources.csv` | 自治体内で重複しないURL、7,475件 | `source_id` |
-| `source_roles.csv` | 出典URLの役割・記録時の属性、10,015件 | `uid`, `source_id`, `source_role`, `legacy_table`, `legacy_row` の組合せ（同一行がある場合は元の記録を保持） |
+| `sources.csv` | 出典ID 7,482件（URL登録7,466件、廃止16件） | `source_id` |
+| `source_roles.csv` | 出典URLの役割・記録時の属性、9,988件 | `uid`, `source_id`, `source_role`, `legacy_table`, `legacy_row` の組合せ（同一行がある場合は元の記録を保持） |
 | `observations.csv` | 自治体別に収集した地図・手段等、1,788件 | `uid` |
+| `search_queries.csv` | 実行した検索式（0件を含む） | `query_id` |
+| `search_results.csv` | 検索結果の返却順 | `query_id`, `rank` |
+| `search_review.csv` | 再検索の根拠・手動での探索経路 | `uid`, `query_id`, `rank` |
 | `reference_documents.csv` | 法令・通知・都県の関連資料の資料別記録、20件 | `reference_id` |
 | `reference_links.csv` | 上記資料のリンク、28件 | `reference_id`, `link_role` |
 
@@ -31,7 +34,7 @@
 | フィールド | 内容 |
 | --- | --- |
 | uid, source_id | 自治体UID、出典カタログへの外部キー |
-| source_role | primary（主資料・探索先）、map_or_map_entry（地図・地図入口）、related / related_2 / related_3（関連資料）、prefecture_reference / prefecture_reference_2（都道府県資料）、prefecture_map（都道府県図）、map_supplement（地図補足）、collected_in_reclassification（再分類に使用した既収集URL）、additional_check（追加確認URL）、article93_evidence（93条権限根拠）、department_evidence（担当部局所属根拠）、prefecture_recheck（都道府県の再確認主資料）、prefecture_recheck_support（同補足資料）、municipality_pdf_recheck（市区町村PDFの再確認）、municipality_pdf_attempt（自動取得未完了） |
+| source_role | retired（廃止ID）、primary（主資料・探索先）、map_or_map_entry（地図・地図入口）、related / related_2 / related_3（関連資料）、prefecture_reference / prefecture_reference_2（都道府県資料）、prefecture_map（都道府県図）、map_supplement（地図補足）、collected_in_reclassification（再分類に使用した既収集URL）、additional_check（追加確認URL）、article93_evidence（93条権限根拠）、department_evidence（担当部局所属根拠）、prefecture_recheck（都道府県の再確認主資料）、prefecture_recheck_support（同補足資料）、municipality_pdf_recheck（市区町村PDFの再確認）、municipality_pdf_attempt（自動取得未完了） |
 | source_title | 資料名（元の役割に対応する情報のみ） |
 | verification_status | その役割の資料確認区分（未記録なら空欄） |
 | checked_on | 当該記録の確認日。別段階の日付を補完しない |
@@ -71,7 +74,7 @@ reference_documentsはreference_id、uid（全国資料は空欄）、issuer_or_
 
 ## PDF再確認欄の凡例
 
-観測表の `uid, primary_source_id` と役割表の `uid, source_id` を照合する。初回の主資料は `primary`、市区町村のPDF再確認は `municipality_pdf_recheck` を選ぶ。
+観測表の `uid, primary_source_id` と役割表の `uid, source_id` を照合する。現在の主資料は `primary`、市区町村のPDF再確認は `municipality_pdf_recheck` を選ぶ。
 
 | observations.csv の列 | 内容 |
 | --- | --- |
@@ -88,6 +91,15 @@ reference_documentsはreference_id、uid（全国資料は空欄）、issuer_or_
 - 「PDF自動抽出・該当抜粋なし」は収録対象を抽出テキスト中で特定できなかった状態。全ページの目視確認を意味しない。抜粋位置のない場合は `pdf_pages` を空欄とする。表題を確認できない場合は観測表の `pdf_title` を空欄とし、役割表では登録時の見出しを保持する。
 - `municipality_pdf_attempt` は自動取得を試みた記録。取得方法は試行した方法、`checked_on` は試行日、`acquisition_date` は空欄。手動取得対象を抽出する際は、同一の出典IDで以後に取得済みの明細がないか確認する。
 - 初回の分類は入力コミットの `Analysis/classification.csv` とUIDで照合する。確認状態から分類を推定しない。
+
+## 検索記録の読み方
+
+1. 自治体名・公式ドメインと包蔵地、開発、照会等を組み合わせ、庁内の担当課、建築規制、教育委員会、外部の資料館等へ検索を広げる。検索ごとに search_queries に実行時刻（JST）、サービス、入力文字列、返却上限、トークン上限、返却数を記録する。検索結果は索引の更新で変わる。
+2. search_results の rank は各検索で返された順（1始まり）。表題は検索表示の先頭最大120字を整形したもので、正式名とは限らない。use は採録経路との関係を示す。経路外の結果は本文確認を保証しない。除外済みの旧候補が再出した場合は順位のみ残し表題・URLを空欄にする。重複を含む。直接GETを行った行では HTTP 応答と試行時刻を記す。空欄は当該経路の直接取得記録なし。
+3. search_review の query_id と rank で起点を引く。search_hit_url は検索結果、entry_url は判明した掲載元、source_url は採録本文。未特定時は起点を探索例として残し、出典欄は空欄にする。direct_http と tested_at_jst は採録本文、未特定なら探索例への直接GET（リダイレクト追跡後）。sha256 は200応答のバイト列の照合用。検索サービスで読めた本文と直接取得の結果が異なることがある。
+4. 404等では掲載元から表題・節名・PDF通し頁を照合し、元の query を再実行する。manual_query_suggestion は手動用の追加案で、manual_route に探索手順を記す。発行元と適用条件を照合してから採録する。資料未特定は照会不要を意味しない。
+
+finding は資料に書かれた内容の要約。分類は更新しない。再検索分の checked_on は再確認日、担当・方法・地図欄は再確認で補足した観測値を含む。PDF欄には確認した内容の種別も記録する。初回の区分や抜粋欄と現在の主資料を区別する。元の判定が参照する廃止IDは再利用せず、sources のURLを空欄とし、役割は retired のみとする。現在の主資料が未特定なら primary_source_id も空欄とする。
 
 ## 結合例
 

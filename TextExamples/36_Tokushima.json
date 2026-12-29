@@ -489,16 +489,65 @@
       "municipality_code": "36403",
       "municipality_name": "藍住町",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-29",
       "heading_text": "36403　藍住町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
-        "collected_url": "https://www.town.aizumi.lg.jp/docs/2024072200012/file_contents/tiikikeikaku.pdf#page=85",
+        "collected_url": "https://aizumi-shouzui.sakura.ne.jp/iseki/buried.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "該否確認・本文確認"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "藍住町の埋蔵文化財について",
+          "links": [
+            {
+              "text": "藍住町の埋蔵文化財について",
+              "url": "https://aizumi-shouzui.sakura.ne.jp/iseki/buried.html"
+            }
+          ]
+        },
+        {
+          "kind": "source_type",
+          "text": "HTML"
+        },
+        {
+          "kind": "excerpt",
+          "text": "●包蔵地外においても遺跡が存在する場合があります。",
+          "links": [
+            {
+              "text": "藍住町における埋蔵文化財の取り扱いの流れ／埋蔵文化財発掘届出書の提出",
+              "url": "https://aizumi-shouzui.sakura.ne.jp/iseki/buried.html"
+            }
+          ]
+        },
+        {
+          "kind": "excerpt",
+          "text": "事前の試掘確認調査等が必要となることがありますので、お問い合わせ下さい。",
+          "links": [
+            {
+              "text": "藍住町における埋蔵文化財の取り扱いの流れ／埋蔵文化財発掘届出書の提出",
+              "url": "https://aizumi-shouzui.sakura.ne.jp/iseki/buried.html"
+            }
+          ]
+        },
+        {
+          "kind": "excerpt",
+          "text": "埋蔵文化財包蔵地の所在については藍住町教育委員会にご照会下さい。",
+          "links": [
+            {
+              "text": "藍住町における埋蔵文化財の取り扱いの流れ／埋蔵文化財発掘届出書の提出",
+              "url": "https://aizumi-shouzui.sakura.ne.jp/iseki/buried.html"
+            }
+          ]
+        },
+        {
+          "kind": "note",
+          "text": "町教育委員会社会教育課・勝瑞事務所名義の別ドメイン。直接取得版を採録。検索索引版と文言差があり、旧条番号も併記されているため現行性は要確認。"
+        }
+      ]
     },
     {
       "municipality_code": "36404",

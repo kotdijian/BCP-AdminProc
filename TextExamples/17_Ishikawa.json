@@ -369,14 +369,14 @@
       "municipality_code": "17324",
       "municipality_name": "川北町",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": null,
       "heading_text": "17324　川北町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
-        "collected_url": "https://www.town.kawakita.ishikawa.jp/archives/001/202503/R5%E5%B9%B4%E5%BA%A6%20%E6%B4%BB%E5%8B%95%E3%81%A8%E8%A9%95%E4%BE%A1%20HP%E7%94%A8.pdf#page=24",
+        "collected_url": null,
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・案内未特定"
       },
       "paragraphs": []
     },

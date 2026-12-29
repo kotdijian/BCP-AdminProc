@@ -32,6 +32,8 @@
 | `source_catalog.source_status` | 資料の確認状態。「PDF本文確認・照会文あり」は該否照会の記載を確認。「PDF本文確認・関連記載のみ」は関連情報のみを確認 |
 | `paragraphs` | `kind` が `excerpt` の要素がなければ原文未抽出。抜粋には関連記載も含む |
 
+再検索で主資料を差し替えた場合、`collected_url` と `source_status` は現在の主資料と確認状況を表す。`heading_status` は初回表示を保持する。案内未特定の場合は取得日・URLを `null`、段落を空配列とし、試行日は [検索記録](../SourceMetadata/search_review.csv) に残す。
+
 個々の資料の取得方法・取得日は [source_roles.csv](../SourceMetadata/source_roles.csv) の `acquisition_method` と `acquisition_date` を参照する。JSONの自治体単位の日付から個別の取得日は推定しない。PDFの抜粋では行の折返しをつなぎ、表のセル境界を縦線で示す場合がある。抜粋リンクのページ番号はPDF通しページを指す。
 
 「PDF自動抽出・該当抜粋なし」は抽出テキストで対象箇所を特定できなかった状態。画像や図表を含む資料全体の不記載を示さない。自動取得未完了の場合、JSONは従前の状態を保持し、取得の試行を出典役割表に記録する。

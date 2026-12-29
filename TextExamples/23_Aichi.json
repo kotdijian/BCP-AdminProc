@@ -1324,48 +1324,48 @@
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
-        "collected_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/53/R4dai10kaisiryou1.pdf#page=41",
+        "collected_url": "https://www.town.aichi-higashiura.lg.jp/soshiki/kankokoryu/kyodokanko/unohana/13924.html",
         "additional_check_url": null,
-        "source_status": "PDF本文確認・関連記載のみ"
+        "source_status": "該否確認・本文確認"
       },
       "paragraphs": [
         {
           "kind": "source_title",
-          "text": "令和４年度（対象年度：令和３年度）東浦町教育委員会事務点検・評価報告書",
+          "text": "埋蔵文化財包蔵地の確認について",
           "links": [
             {
-              "text": "令和４年度（対象年度：令和３年度）東浦町教育委員会事務点検・評価報告書",
-              "url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/53/R4dai10kaisiryou1.pdf#page=41"
+              "text": "埋蔵文化財包蔵地の確認について",
+              "url": "https://www.town.aichi-higashiura.lg.jp/soshiki/kankokoryu/kyodokanko/unohana/13924.html"
             }
           ]
         },
         {
           "kind": "source_type",
-          "text": "事務点検・評価報告書（PDF 40-42頁）"
+          "text": "HTML"
         },
         {
           "kind": "excerpt",
-          "text": "東浦町の歴史や文化財等を知ってもらいます。",
+          "text": "東浦町内で開発工事等を行う方は、埋蔵文化財の有無を郷土資料館でご確認ください。",
           "links": [
             {
-              "text": "PDF 41頁",
-              "url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/53/R4dai10kaisiryou1.pdf#page=41"
+              "text": "埋蔵文化財包蔵地の確認は、郷土資料館へ／お問い合わせ方法",
+              "url": "https://www.town.aichi-higashiura.lg.jp/soshiki/kankokoryu/kyodokanko/unohana/13924.html"
             }
           ]
         },
         {
           "kind": "excerpt",
-          "text": "天白遺跡の発掘調査により大規模な遺跡があったことが明らかになったため、天白遺跡ひろばを整備し、古くから人々の暮らしが営まれた歴史あるまちであることを紹介します。",
+          "text": "（注）電話での問い合わせは受け付けておりません。",
           "links": [
             {
-              "text": "PDF 42頁",
-              "url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/53/R4dai10kaisiryou1.pdf#page=42"
+              "text": "埋蔵文化財包蔵地の確認は、郷土資料館へ／お問い合わせ方法",
+              "url": "https://www.town.aichi-higashiura.lg.jp/soshiki/kankokoryu/kyodokanko/unohana/13924.html"
             }
           ]
         },
         {
           "kind": "note",
-          "text": "全55頁をOCR処理し、該当箇所を画像と照合。登録先の41頁（冊子38頁）は文化財保護事業の細事業評価シート。42頁は天白遺跡の整備事業。 この資料では事業者への包蔵地該否の個別照会要請を確認できなかった。"
+          "text": "資料館の一覧から同名リンクを開いた。来館・メール・FAXで受付。電話不可。直接取得403、検索経由で本文確認。"
         }
       ]
     },
@@ -1402,14 +1402,14 @@
       "municipality_code": "23446",
       "municipality_name": "美浜町",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": null,
       "heading_text": "23446　美浜町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
-        "collected_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/33/R7mihamanosyakaikyoiku.pdf#page=12",
+        "collected_url": null,
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・案内未特定"
       },
       "paragraphs": []
     },

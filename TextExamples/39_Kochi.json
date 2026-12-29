@@ -108,16 +108,55 @@
       "municipality_code": "39203",
       "municipality_name": "安芸市",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-29",
       "heading_text": "39203　安芸市（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
-        "collected_url": "https://www.city.aki.kochi.jp/data/fd_077dl6qag2c6r8/downfile9913059628.pdf#page=18",
+        "collected_url": "https://www.city.aki.kochi.jp/life/dtl.php?hdnKey=6121",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "包蔵地の問い合わせ・本文確認"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "安芸市の建築規制情報について",
+          "links": [
+            {
+              "text": "安芸市の建築規制情報について",
+              "url": "https://www.city.aki.kochi.jp/life/dtl.php?hdnKey=6121"
+            }
+          ]
+        },
+        {
+          "kind": "source_type",
+          "text": "HTML"
+        },
+        {
+          "kind": "excerpt",
+          "text": "●埋蔵文化財包蔵地について",
+          "links": [
+            {
+              "text": "埋蔵文化財包蔵地について",
+              "url": "https://www.city.aki.kochi.jp/life/dtl.php?hdnKey=6121"
+            }
+          ]
+        },
+        {
+          "kind": "excerpt",
+          "text": "生涯学習課：歴史民俗資料館にお問い合わせください。（0887-34-3706）",
+          "links": [
+            {
+              "text": "埋蔵文化財包蔵地について",
+              "url": "https://www.city.aki.kochi.jp/life/dtl.php?hdnKey=6121"
+            }
+          ]
+        },
+        {
+          "kind": "note",
+          "text": "建築規制の案内で問い合わせ先を明示。対象工事の範囲は明記なし。"
+        }
+      ]
     },
     {
       "municipality_code": "39204",

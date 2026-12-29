@@ -409,16 +409,55 @@
       "municipality_code": "15217",
       "municipality_name": "妙高市",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-29",
       "heading_text": "15217　妙高市（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
-        "collected_url": "https://www.city.myoko.niigata.jp/fs/2/5/6/7/3/3/_/%E4%BB%A4%E5%92%8C%EF%BC%96%E5%B9%B4%E5%BA%A6%E7%AC%AC%EF%BC%91%E5%9B%9E%E7%A4%BE%E4%BC%9A%E6%95%99%E8%82%B2%E5%A7%94%E5%93%A1%E4%BC%9A%E4%BC%9A%E8%AD%B0_%E8%B3%87%E6%96%99%EF%BC%88%E5%85%AC%E9%96%8B%E3%81%AF%E3%80%81%E4%BB%A4%E5%92%8C8%E5%B9%B43%E6%9C%8831%E6%97%A5%E3%81%BE%E3%81%A7%EF%BC%89.pdf#page=5",
+        "collected_url": "https://www.city.myoko.niigata.jp/docs/75611.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "地図・一般照会手順・本文確認"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "（不動産業者様、開発事業者様向け記事） 都市計画法等の規制や開発行為等に関する照会について",
+          "links": [
+            {
+              "text": "（不動産業者様、開発事業者様向け記事） 都市計画法等の規制や開発行為等に関する照会について",
+              "url": "https://www.city.myoko.niigata.jp/docs/75611.html"
+            }
+          ]
+        },
+        {
+          "kind": "source_type",
+          "text": "HTML"
+        },
+        {
+          "kind": "excerpt",
+          "text": "埋蔵文化財包蔵地位置図",
+          "links": [
+            {
+              "text": "2．市への照会の手順",
+              "url": "https://www.city.myoko.niigata.jp/docs/75611.html"
+            }
+          ]
+        },
+        {
+          "kind": "excerpt",
+          "text": "◆市ホームページ等で確認をしたうえで、さらに照会の必要がある場合は、原則メールで照会してください。",
+          "links": [
+            {
+              "text": "2．市への照会の手順",
+              "url": "https://www.city.myoko.niigata.jp/docs/75611.html"
+            }
+          ]
+        },
+        {
+          "kind": "note",
+          "text": "位置図を確認できる。メール照会は土地利用規制全般の手順。"
+        }
+      ]
     },
     {
       "municipality_code": "15218",

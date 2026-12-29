@@ -296,16 +296,45 @@
       "municipality_code": "25210",
       "municipality_name": "野洲市",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-29",
       "heading_text": "25210　野洲市（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
-        "collected_url": "https://www.city.yasu.lg.jp/ikkrwebBrowse/material/files/group/70/gijiroku918.pdf#page=1",
+        "collected_url": "https://www.city.yasu.lg.jp/material/files/group/64/todokedesetumei_.pdf#page=1",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "条件付き相談・本文確認"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "埋蔵文化財発掘の届出について（野洲市）",
+          "links": [
+            {
+              "text": "埋蔵文化財発掘の届出について（野洲市）",
+              "url": "https://www.city.yasu.lg.jp/material/files/group/64/todokedesetumei_.pdf#page=1"
+            }
+          ]
+        },
+        {
+          "kind": "source_type",
+          "text": "PDF 1頁"
+        },
+        {
+          "kind": "excerpt",
+          "text": "※包蔵地範囲外においても、1000 ㎡を超える大規模開発の場合は文化財保護課までご相談ください。",
+          "links": [
+            {
+              "text": "PDF 1頁",
+              "url": "https://www.city.yasu.lg.jp/material/files/group/64/todokedesetumei_.pdf#page=1"
+            }
+          ]
+        },
+        {
+          "kind": "note",
+          "text": "包蔵地外で1,000㎡を超える大規模開発が対象。掲載ページに遺跡地図あり。"
+        }
+      ]
     },
     {
       "municipality_code": "25211",

@@ -1,0 +1,122 @@
+uid,query_id,executed_at_jst,provider,query,max_results,token_budget,returned_count
+01210,01210-20261229-Q01,2026-12-29T20:43:34+09:00,ChatGPT web search (system2_search_query),site:www.city.iwamizawa.hokkaido.jp 岩見沢市 埋蔵文化財 包蔵地 照会 土木工事,6,3600,6
+01210,01210-20261229-Q02,2026-12-29T20:43:41+09:00,ChatGPT web search (system2_search_query),"site:www.city.iwamizawa.hokkaido.jp ""埋蔵文化財""",6,3600,6
+01210,01210-20261229-Q03,2026-12-29T20:43:43+09:00,ChatGPT web search (system2_search_query),"北海道 ""岩見沢市"" ""埋蔵文化財"" 照会 遺跡地図 開発 手続き",6,3600,6
+01210,01210-20261229-Q04,2026-12-29T20:44:10+09:00,ChatGPT web search (system2_search_query),"site:city.iwamizawa.hokkaido.jp ""包蔵地"" ",6,3600,3
+01210,01210-20261229-Q05,2026-12-29T20:44:12+09:00,ChatGPT web search (system2_search_query),"""岩見沢市"" ""埋蔵文化財"" 照会 窓口 北海道 手続き -site:sitereports.nabunken.go.jp -filetype:pdf",6,3600,6
+01210,01210-20261229-Q06,2026-12-29T20:44:51+09:00,ChatGPT web search (system2_search_query),site:www.city.iwamizawa.hokkaido.jp 岩見沢市 用途地域 建築制限 問い合わせ先 文化・スポーツ振興課,6,3600,6
+01210,01210-20261229-Q07,2026-12-29T20:47:39+09:00,ChatGPT web search (system2_search_query),"site:www.city.iwamizawa.hokkaido.jp ""用途地域ごとの制限"" 建築",6,3600,3
+01303,01303-20261229-Q01,2026-12-29T20:43:39+09:00,ChatGPT web search (system2_search_query),site:www.town.tobetsu.hokkaido.jp 当別町 埋蔵文化財 包蔵地 照会 土木工事,6,3600,6
+01303,01303-20261229-Q02,2026-12-29T20:43:41+09:00,ChatGPT web search (system2_search_query),"site:www.town.tobetsu.hokkaido.jp ""埋蔵文化財""",6,3600,2
+01303,01303-20261229-Q03,2026-12-29T20:43:43+09:00,ChatGPT web search (system2_search_query),"北海道 ""当別町"" ""埋蔵文化財"" 照会 遺跡地図 開発 手続き",6,3600,6
+01303,01303-20261229-Q04,2026-12-29T20:44:10+09:00,ChatGPT web search (system2_search_query),"site:town.tobetsu.hokkaido.jp ""包蔵地"" ",6,3600,0
+01303,01303-20261229-Q05,2026-12-29T20:44:12+09:00,ChatGPT web search (system2_search_query),"""当別町"" ""埋蔵文化財"" 照会 窓口 北海道 手続き -site:sitereports.nabunken.go.jp -filetype:pdf",6,3600,6
+01303,01303-20261229-Q06,2026-12-29T20:44:51+09:00,ChatGPT web search (system2_search_query),site:www.town.tobetsu.hokkaido.jp 当別町 教育委員会 遺跡 事前協議 工事,6,3600,6
+01303,01303-20261229-Q07,2026-12-29T20:47:39+09:00,ChatGPT web search (system2_search_query),"""当別町"" ""北海道"" ""埋蔵文化財"" 事前協議 該当 確認 教育委員会 建設",6,3600,6
+01303,01303-20261229-Q08,2026-12-29T20:48:32+09:00,ChatGPT web search (system2_search_query),"site:town.tobetsu.hokkaido.jp ""埋蔵文化財"" ""工事"" OR ""開発"" OR ""届出"" OR ""照会"" ",6,3600,0
+06367,06367-20261229-Q01,2026-12-29T20:43:39+09:00,ChatGPT web search (system2_search_query),site:www.vill.tozawa.yamagata.jp 戸沢村 埋蔵文化財 包蔵地 照会 土木工事,6,3600,6
+06367,06367-20261229-Q02,2026-12-29T20:43:41+09:00,ChatGPT web search (system2_search_query),"site:www.vill.tozawa.yamagata.jp ""埋蔵文化財""",6,3600,1
+06367,06367-20261229-Q03,2026-12-29T20:43:43+09:00,ChatGPT web search (system2_search_query),"山形県 ""戸沢村"" ""埋蔵文化財"" 照会 遺跡地図 開発 手続き",6,3600,6
+06367,06367-20261229-Q04,2026-12-29T20:44:10+09:00,ChatGPT web search (system2_search_query),"site:vill.tozawa.yamagata.jp ""包蔵地"" ",6,3600,0
+06367,06367-20261229-Q05,2026-12-29T20:44:12+09:00,ChatGPT web search (system2_search_query),"""戸沢村"" ""埋蔵文化財"" 照会 窓口 山形県 手続き -site:sitereports.nabunken.go.jp -filetype:pdf",6,3600,6
+06367,06367-20261229-Q06,2026-12-29T20:44:51+09:00,ChatGPT web search (system2_search_query),site:www.vill.tozawa.yamagata.jp 戸沢村 教育委員会 遺跡 発掘 開発 届出,6,3600,6
+06367,06367-20261229-Q07,2026-12-29T20:47:39+09:00,ChatGPT web search (system2_search_query),"""戸沢村"" ""山形県"" ""埋蔵文化財"" 事前協議 該当 確認 教育委員会 建設",6,3600,6
+06367,06367-20261229-Q08,2026-12-29T20:48:32+09:00,ChatGPT web search (system2_search_query),"site:vill.tozawa.yamagata.jp ""埋蔵文化財"" ""工事"" OR ""開発"" OR ""届出"" OR ""照会"" ",6,3600,1
+15217,15217-20261229-Q01,2026-12-29T20:43:39+09:00,ChatGPT web search (system2_search_query),site:www.city.myoko.niigata.jp 妙高市 埋蔵文化財 包蔵地 照会 土木工事,6,3600,6
+15217,15217-20261229-Q02,2026-12-29T20:43:41+09:00,ChatGPT web search (system2_search_query),"site:www.city.myoko.niigata.jp ""埋蔵文化財""",6,3600,6
+15217,15217-20261229-Q03,2026-12-29T20:43:43+09:00,ChatGPT web search (system2_search_query),"新潟県 ""妙高市"" ""埋蔵文化財"" 照会 遺跡地図 開発 手続き",6,3600,6
+15217,15217-20261229-Q04,2026-12-29T20:44:10+09:00,ChatGPT web search (system2_search_query),"site:city.myoko.niigata.jp ""包蔵地"" ",6,3600,4
+15217,15217-20261229-Q05,2026-12-29T20:44:12+09:00,ChatGPT web search (system2_search_query),"""妙高市"" ""埋蔵文化財"" 照会 窓口 新潟県 手続き -site:sitereports.nabunken.go.jp -filetype:pdf",6,3600,2
+15217,15217-20261229-Q06,2026-12-29T20:44:51+09:00,ChatGPT web search (system2_search_query),site:www.city.myoko.niigata.jp 妙高市 埋蔵文化財包蔵地位置図 教育 問い合わせ,6,3600,6
+15217,15217-20261229-Q07,2026-12-29T20:47:39+09:00,ChatGPT web search (system2_search_query),"site:www.city.myoko.niigata.jp ""埋蔵文化財包蔵地位置図""",6,3600,1
+17324,17324-20261229-Q01,2026-12-29T20:43:40+09:00,ChatGPT web search (system2_search_query),site:www.town.kawakita.ishikawa.jp 川北町 埋蔵文化財 包蔵地 照会 土木工事,6,3600,6
+17324,17324-20261229-Q02,2026-12-29T20:43:42+09:00,ChatGPT web search (system2_search_query),"site:www.town.kawakita.ishikawa.jp ""埋蔵文化財""",6,3600,5
+17324,17324-20261229-Q03,2026-12-29T20:43:43+09:00,ChatGPT web search (system2_search_query),"石川県 ""川北町"" ""埋蔵文化財"" 照会 遺跡地図 開発 手続き",6,3600,6
+17324,17324-20261229-Q04,2026-12-29T20:44:11+09:00,ChatGPT web search (system2_search_query),"site:town.kawakita.ishikawa.jp ""包蔵地"" ",6,3600,0
+17324,17324-20261229-Q05,2026-12-29T20:44:12+09:00,ChatGPT web search (system2_search_query),"""川北町"" ""埋蔵文化財"" 照会 窓口 石川県 手続き -site:sitereports.nabunken.go.jp -filetype:pdf",6,3600,6
+17324,17324-20261229-Q06,2026-12-29T20:44:51+09:00,ChatGPT web search (system2_search_query),site:www.town.kawakita.ishikawa.jp 川北町 教育委員会 遺跡 文化財保護 開発,6,3600,6
+17324,17324-20261229-Q07,2026-12-29T20:47:39+09:00,ChatGPT web search (system2_search_query),"""川北町"" ""石川県"" ""埋蔵文化財"" 事前協議 該当 確認 教育委員会 建設",6,3600,6
+17324,17324-20261229-Q08,2026-12-29T20:48:32+09:00,ChatGPT web search (system2_search_query),"site:town.kawakita.ishikawa.jp ""埋蔵文化財"" ""工事"" OR ""開発"" OR ""届出"" OR ""照会"" ",6,3600,1
+20486,20486-20261229-Q01,2026-12-29T20:43:40+09:00,ChatGPT web search (system2_search_query),site:www.vill.otari.nagano.jp 小谷村 埋蔵文化財 包蔵地 照会 土木工事,6,3600,6
+20486,20486-20261229-Q02,2026-12-29T20:43:42+09:00,ChatGPT web search (system2_search_query),"site:www.vill.otari.nagano.jp ""埋蔵文化財""",6,3600,6
+20486,20486-20261229-Q03,2026-12-29T20:43:43+09:00,ChatGPT web search (system2_search_query),"長野県 ""小谷村"" ""埋蔵文化財"" 照会 遺跡地図 開発 手続き",6,3600,6
+20486,20486-20261229-Q04,2026-12-29T20:44:11+09:00,ChatGPT web search (system2_search_query),"site:vill.otari.nagano.jp ""包蔵地"" ",6,3600,2
+20486,20486-20261229-Q05,2026-12-29T20:44:12+09:00,ChatGPT web search (system2_search_query),"""小谷村"" ""埋蔵文化財"" 照会 窓口 長野県 手続き -site:sitereports.nabunken.go.jp -filetype:pdf",6,3600,6
+20486,20486-20261229-Q06,2026-12-29T20:44:51+09:00,ChatGPT web search (system2_search_query),site:www.vill.otari.nagano.jp 小谷村 森林整備計画 公表,6,3600,6
+20486,20486-20261229-Q07,2026-12-29T20:47:39+09:00,ChatGPT web search (system2_search_query),"site:www.vill.otari.nagano.jp ""小谷村森林整備計画"" 森林",6,3600,6
+23442,23442-20261229-Q01,2026-12-29T20:43:40+09:00,ChatGPT web search (system2_search_query),site:www.town.aichi-higashiura.lg.jp 東浦町 埋蔵文化財 包蔵地 照会 土木工事,6,3600,6
+23442,23442-20261229-Q02,2026-12-29T20:43:42+09:00,ChatGPT web search (system2_search_query),"site:www.town.aichi-higashiura.lg.jp ""埋蔵文化財""",6,3600,6
+23442,23442-20261229-Q03,2026-12-29T20:43:43+09:00,ChatGPT web search (system2_search_query),"愛知県 ""東浦町"" ""埋蔵文化財"" 照会 遺跡地図 開発 手続き",6,3600,5
+23442,23442-20261229-Q04,2026-12-29T20:44:11+09:00,ChatGPT web search (system2_search_query),"site:town.aichi-higashiura.lg.jp ""包蔵地"" ",6,3600,6
+23442,23442-20261229-Q05,2026-12-29T20:44:12+09:00,ChatGPT web search (system2_search_query),"""東浦町"" ""埋蔵文化財"" 照会 窓口 愛知県 手続き -site:sitereports.nabunken.go.jp -filetype:pdf",6,3600,1
+23442,23442-20261229-Q06,2026-12-29T20:44:51+09:00,ChatGPT web search (system2_search_query),"site:www.town.aichi-higashiura.lg.jp ""埋蔵文化財包蔵地の確認について"" 東浦町",6,3600,4
+23442,23442-20261229-Q07,2026-12-29T20:47:39+09:00,ChatGPT web search (system2_search_query),"site:www.town.aichi-higashiura.lg.jp ""埋蔵文化財包蔵地の確認について""",6,3600,4
+23446,23446-20261229-Q01,2026-12-29T20:43:40+09:00,ChatGPT web search (system2_search_query),site:www.town.aichi-mihama.lg.jp 美浜町 埋蔵文化財 包蔵地 照会 土木工事,6,3600,6
+23446,23446-20261229-Q02,2026-12-29T20:43:42+09:00,ChatGPT web search (system2_search_query),"site:www.town.aichi-mihama.lg.jp ""埋蔵文化財""",6,3600,6
+23446,23446-20261229-Q03,2026-12-29T20:43:43+09:00,ChatGPT web search (system2_search_query),"愛知県 ""美浜町"" ""埋蔵文化財"" 照会 遺跡地図 開発 手続き",6,3600,1
+23446,23446-20261229-Q04,2026-12-29T20:44:11+09:00,ChatGPT web search (system2_search_query),"site:town.aichi-mihama.lg.jp ""包蔵地"" ",6,3600,5
+23446,23446-20261229-Q05,2026-12-29T20:44:12+09:00,ChatGPT web search (system2_search_query),"""美浜町"" ""埋蔵文化財"" 照会 窓口 愛知県 手続き -site:sitereports.nabunken.go.jp -filetype:pdf",6,3600,1
+23446,23446-20261229-Q06,2026-12-29T20:44:51+09:00,ChatGPT web search (system2_search_query),site:www.town.aichi-mihama.lg.jp 美浜町 遺跡 開発行為 文化財 届出 発掘,6,3600,6
+23446,23446-20261229-Q07,2026-12-29T20:47:39+09:00,ChatGPT web search (system2_search_query),"""美浜町"" ""愛知県"" ""埋蔵文化財"" 事前協議 該当 確認 教育委員会 建設",6,3600,3
+23446,23446-20261229-Q08,2026-12-29T20:48:32+09:00,ChatGPT web search (system2_search_query),"site:town.aichi-mihama.lg.jp ""埋蔵文化財"" ""工事"" OR ""開発"" OR ""届出"" OR ""照会"" ",6,3600,6
+25210,25210-20261229-Q01,2026-12-29T20:43:41+09:00,ChatGPT web search (system2_search_query),site:www.city.yasu.lg.jp 野洲市 埋蔵文化財 包蔵地 照会 土木工事,6,3600,6
+25210,25210-20261229-Q02,2026-12-29T20:43:42+09:00,ChatGPT web search (system2_search_query),"site:www.city.yasu.lg.jp ""埋蔵文化財""",6,3600,6
+25210,25210-20261229-Q03,2026-12-29T20:43:44+09:00,ChatGPT web search (system2_search_query),"滋賀県 ""野洲市"" ""埋蔵文化財"" 照会 遺跡地図 開発 手続き",6,3600,6
+25210,25210-20261229-Q04,2026-12-29T20:44:11+09:00,ChatGPT web search (system2_search_query),"site:city.yasu.lg.jp ""包蔵地"" ",6,3600,6
+25210,25210-20261229-Q05,2026-12-29T20:44:15+09:00,ChatGPT web search (system2_search_query),"""野洲市"" ""埋蔵文化財"" 照会 窓口 滋賀県 手続き -site:sitereports.nabunken.go.jp -filetype:pdf",6,3600,6
+25210,25210-20261229-Q06,2026-12-29T20:44:52+09:00,ChatGPT web search (system2_search_query),site:www.city.yasu.lg.jp 野洲市 事業者 埋蔵文化財発掘関係 遺跡地図,6,3600,6
+25210,25210-20261229-Q07,2026-12-29T20:47:39+09:00,ChatGPT web search (system2_search_query),"site:www.city.yasu.lg.jp ""包蔵地範囲外""",6,3600,0
+28585,28585-20261229-Q01,2026-12-29T20:43:41+09:00,ChatGPT web search (system2_search_query),site:www.town.mikata-kami.lg.jp 香美町 埋蔵文化財 包蔵地 照会 土木工事,6,3600,5
+28585,28585-20261229-Q02,2026-12-29T20:43:42+09:00,ChatGPT web search (system2_search_query),"site:www.town.mikata-kami.lg.jp ""埋蔵文化財""",6,3600,6
+28585,28585-20261229-Q03,2026-12-29T20:43:44+09:00,ChatGPT web search (system2_search_query),"兵庫県 ""香美町"" ""埋蔵文化財"" 照会 遺跡地図 開発 手続き",6,3600,6
+28585,28585-20261229-Q04,2026-12-29T20:44:11+09:00,ChatGPT web search (system2_search_query),"site:town.mikata-kami.lg.jp ""包蔵地"" ",6,3600,2
+28585,28585-20261229-Q05,2026-12-29T20:44:15+09:00,ChatGPT web search (system2_search_query),"""香美町"" ""埋蔵文化財"" 照会 窓口 兵庫県 手続き -site:sitereports.nabunken.go.jp -filetype:pdf",6,3600,6
+28585,28585-20261229-Q06,2026-12-29T20:44:52+09:00,ChatGPT web search (system2_search_query),site:www.town.mikata-kami.lg.jp 香美町 遺跡 土木工事 事前協議 開発行為 文化財,6,3600,6
+28585,28585-20261229-Q07,2026-12-29T20:47:39+09:00,ChatGPT web search (system2_search_query),"""香美町"" ""兵庫県"" ""埋蔵文化財"" 事前協議 該当 確認 教育委員会 建設",6,3600,6
+28585,28585-20261229-Q08,2026-12-29T20:48:32+09:00,ChatGPT web search (system2_search_query),"site:town.mikata-kami.lg.jp ""埋蔵文化財"" ""工事"" OR ""開発"" OR ""届出"" OR ""照会"" ",6,3600,3
+30422,30422-20261229-Q01,2026-12-29T20:43:41+09:00,ChatGPT web search (system2_search_query),site:www.town.taiji.lg.jp 太地町 埋蔵文化財 包蔵地 照会 土木工事,6,3600,5
+30422,30422-20261229-Q02,2026-12-29T20:43:42+09:00,ChatGPT web search (system2_search_query),"site:www.town.taiji.lg.jp ""埋蔵文化財""",6,3600,0
+30422,30422-20261229-Q03,2026-12-29T20:43:44+09:00,ChatGPT web search (system2_search_query),"和歌山県 ""太地町"" ""埋蔵文化財"" 照会 遺跡地図 開発 手続き",6,3600,4
+30422,30422-20261229-Q04,2026-12-29T20:44:11+09:00,ChatGPT web search (system2_search_query),"site:town.taiji.lg.jp ""包蔵地"" ",6,3600,0
+30422,30422-20261229-Q05,2026-12-29T20:44:15+09:00,ChatGPT web search (system2_search_query),"""太地町"" ""埋蔵文化財"" 照会 窓口 和歌山県 手続き -site:sitereports.nabunken.go.jp -filetype:pdf",6,3600,5
+30422,30422-20261229-Q06,2026-12-29T20:44:52+09:00,ChatGPT web search (system2_search_query),site:www.town.taiji.lg.jp 太地町 文化財保護 工事 遺跡 教育委員会,6,3600,6
+30422,30422-20261229-Q07,2026-12-29T20:47:39+09:00,ChatGPT web search (system2_search_query),"""太地町"" ""和歌山県"" ""埋蔵文化財"" 事前協議 該当 確認 教育委員会 建設",6,3600,5
+30422,30422-20261229-Q08,2026-12-29T20:48:32+09:00,ChatGPT web search (system2_search_query),"site:town.taiji.lg.jp ""埋蔵文化財"" ""工事"" OR ""開発"" OR ""届出"" OR ""照会"" ",6,3600,0
+36403,36403-20261229-Q01,2026-12-29T20:43:41+09:00,ChatGPT web search (system2_search_query),site:www.town.aizumi.lg.jp 藍住町 埋蔵文化財 包蔵地 照会 土木工事,6,3600,6
+36403,36403-20261229-Q02,2026-12-29T20:43:42+09:00,ChatGPT web search (system2_search_query),"site:www.town.aizumi.lg.jp ""埋蔵文化財""",6,3600,6
+36403,36403-20261229-Q03,2026-12-29T20:43:44+09:00,ChatGPT web search (system2_search_query),"徳島県 ""藍住町"" ""埋蔵文化財"" 照会 遺跡地図 開発 手続き",6,3600,6
+36403,36403-20261229-Q04,2026-12-29T20:44:11+09:00,ChatGPT web search (system2_search_query),"site:town.aizumi.lg.jp ""包蔵地"" ",6,3600,4
+36403,36403-20261229-Q05,2026-12-29T20:44:15+09:00,ChatGPT web search (system2_search_query),"""藍住町"" ""埋蔵文化財"" 照会 窓口 徳島県 手続き -site:sitereports.nabunken.go.jp -filetype:pdf",6,3600,6
+36403,36403-20261229-Q06,2026-12-29T20:44:52+09:00,ChatGPT web search (system2_search_query),site:www.town.aizumi.lg.jp 藍住町 確認申請 誓約書 埋蔵文化財 建築,6,3600,6
+36403,36403-20261229-Q07,2026-12-29T20:47:39+09:00,ChatGPT web search (system2_search_query),"site:www.town.aizumi.lg.jp ""勝瑞城館跡"" sakura.ne.jp",6,3600,6
+39203,39203-20261229-Q01,2026-12-29T20:43:41+09:00,ChatGPT web search (system2_search_query),site:www.city.aki.kochi.jp 安芸市 埋蔵文化財 包蔵地 照会 土木工事,6,3600,6
+39203,39203-20261229-Q02,2026-12-29T20:43:43+09:00,ChatGPT web search (system2_search_query),"site:www.city.aki.kochi.jp ""埋蔵文化財""",6,3600,6
+39203,39203-20261229-Q03,2026-12-29T20:43:44+09:00,ChatGPT web search (system2_search_query),"高知県 ""安芸市"" ""埋蔵文化財"" 照会 遺跡地図 開発 手続き",6,3600,1
+39203,39203-20261229-Q04,2026-12-29T20:44:12+09:00,ChatGPT web search (system2_search_query),"site:city.aki.kochi.jp ""包蔵地"" ",6,3600,6
+39203,39203-20261229-Q05,2026-12-29T20:44:15+09:00,ChatGPT web search (system2_search_query),"""安芸市"" ""埋蔵文化財"" 照会 窓口 高知県 手続き -site:sitereports.nabunken.go.jp -filetype:pdf",6,3600,1
+39203,39203-20261229-Q06,2026-12-29T20:44:52+09:00,ChatGPT web search (system2_search_query),site:www.city.aki.kochi.jp 安芸市 歴史民俗資料館 埋蔵文化財 照会,6,3600,6
+39203,39203-20261229-Q07,2026-12-29T20:47:39+09:00,ChatGPT web search (system2_search_query),"site:www.city.aki.kochi.jp ""埋蔵文化財包蔵地""",6,3600,6
+41209,41209-20261229-Q01,2026-12-29T20:43:41+09:00,ChatGPT web search (system2_search_query),site:www.city.ureshino.lg.jp 嬉野市 埋蔵文化財 包蔵地 照会 土木工事,6,3600,6
+41209,41209-20261229-Q02,2026-12-29T20:43:43+09:00,ChatGPT web search (system2_search_query),"site:www.city.ureshino.lg.jp ""埋蔵文化財""",6,3600,6
+41209,41209-20261229-Q03,2026-12-29T20:43:44+09:00,ChatGPT web search (system2_search_query),"佐賀県 ""嬉野市"" ""埋蔵文化財"" 照会 遺跡地図 開発 手続き",6,3600,2
+41209,41209-20261229-Q04,2026-12-29T20:44:12+09:00,ChatGPT web search (system2_search_query),"site:city.ureshino.lg.jp ""包蔵地"" ",6,3600,5
+41209,41209-20261229-Q05,2026-12-29T20:44:15+09:00,ChatGPT web search (system2_search_query),"""嬉野市"" ""埋蔵文化財"" 照会 窓口 佐賀県 手続き -site:sitereports.nabunken.go.jp -filetype:pdf",6,3600,2
+41209,41209-20261229-Q06,2026-12-29T20:44:52+09:00,ChatGPT web search (system2_search_query),site:www.city.ureshino.lg.jp 嬉野市 遺跡 地図 土木工事 文化財 相談 開発 調査,6,3600,6
+41209,41209-20261229-Q07,2026-12-29T20:47:39+09:00,ChatGPT web search (system2_search_query),"""嬉野市"" ""佐賀県"" ""埋蔵文化財"" 事前協議 該当 確認 教育委員会 建設",6,3600,2
+41209,41209-20261229-Q08,2026-12-29T20:48:32+09:00,ChatGPT web search (system2_search_query),"site:city.ureshino.lg.jp ""埋蔵文化財"" ""工事"" OR ""開発"" OR ""届出"" OR ""照会"" ",6,3600,6
+47354,47354-20261229-Q01,2026-12-29T20:43:41+09:00,ChatGPT web search (system2_search_query),site:www.vill.zamami.okinawa.jp 座間味村 埋蔵文化財 包蔵地 照会 土木工事,6,3600,6
+47354,47354-20261229-Q02,2026-12-29T20:43:43+09:00,ChatGPT web search (system2_search_query),"site:www.vill.zamami.okinawa.jp ""埋蔵文化財""",6,3600,1
+47354,47354-20261229-Q03,2026-12-29T20:43:44+09:00,ChatGPT web search (system2_search_query),"沖縄県 ""座間味村"" ""埋蔵文化財"" 照会 遺跡地図 開発 手続き",6,3600,6
+47354,47354-20261229-Q04,2026-12-29T20:44:12+09:00,ChatGPT web search (system2_search_query),"site:vill.zamami.okinawa.jp ""包蔵地"" ",6,3600,1
+47354,47354-20261229-Q05,2026-12-29T20:44:15+09:00,ChatGPT web search (system2_search_query),"""座間味村"" ""埋蔵文化財"" 照会 窓口 沖縄県 手続き -site:sitereports.nabunken.go.jp -filetype:pdf",6,3600,6
+47354,47354-20261229-Q06,2026-12-29T20:44:52+09:00,ChatGPT web search (system2_search_query),site:www.vill.zamami.okinawa.jp 座間味村 遺跡 文化財保護 開発 届出,6,3600,6
+47354,47354-20261229-Q07,2026-12-29T20:47:39+09:00,ChatGPT web search (system2_search_query),"""座間味村"" ""沖縄県"" ""埋蔵文化財"" 事前協議 該当 確認 教育委員会 建設",6,3600,4
+47354,47354-20261229-Q08,2026-12-29T20:48:32+09:00,ChatGPT web search (system2_search_query),"site:vill.zamami.okinawa.jp ""埋蔵文化財"" ""工事"" OR ""開発"" OR ""届出"" OR ""照会"" ",6,3600,0
+47361,47361-20261229-Q01,2026-12-29T20:43:41+09:00,ChatGPT web search (system2_search_query),site:www.town.kumejima.okinawa.jp 久米島町 埋蔵文化財 包蔵地 照会 土木工事,6,3600,6
+47361,47361-20261229-Q02,2026-12-29T20:43:43+09:00,ChatGPT web search (system2_search_query),"site:www.town.kumejima.okinawa.jp ""埋蔵文化財""",6,3600,6
+47361,47361-20261229-Q03,2026-12-29T20:43:44+09:00,ChatGPT web search (system2_search_query),"沖縄県 ""久米島町"" ""埋蔵文化財"" 照会 遺跡地図 開発 手続き",6,3600,6
+47361,47361-20261229-Q04,2026-12-29T20:44:12+09:00,ChatGPT web search (system2_search_query),"site:town.kumejima.okinawa.jp ""包蔵地"" ",6,3600,2
+47361,47361-20261229-Q05,2026-12-29T20:44:15+09:00,ChatGPT web search (system2_search_query),"""久米島町"" ""埋蔵文化財"" 照会 窓口 沖縄県 手続き -site:sitereports.nabunken.go.jp -filetype:pdf",6,3600,5
+47361,47361-20261229-Q06,2026-12-29T20:44:52+09:00,ChatGPT web search (system2_search_query),site:www.town.kumejima.okinawa.jp 久米島町 文化財 遺跡 工事 開発 届出 博物館,6,3600,6
+47361,47361-20261229-Q07,2026-12-29T20:47:39+09:00,ChatGPT web search (system2_search_query),"""久米島町"" ""沖縄県"" ""埋蔵文化財"" 事前協議 該当 確認 教育委員会 建設",6,3600,3
+47361,47361-20261229-Q08,2026-12-29T20:48:32+09:00,ChatGPT web search (system2_search_query),"site:town.kumejima.okinawa.jp ""埋蔵文化財"" ""工事"" OR ""開発"" OR ""届出"" OR ""照会"" ",6,3600,3

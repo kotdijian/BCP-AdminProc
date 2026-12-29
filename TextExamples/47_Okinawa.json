@@ -903,14 +903,14 @@
       "municipality_code": "47354",
       "municipality_name": "座間味村",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": null,
       "heading_text": "47354　座間味村（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
-        "collected_url": "https://www.vill.zamami.okinawa.jp/info/31bc1ff463acb66b30d3f94be191be2bd360e1a2.pdf#page=12",
+        "collected_url": null,
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・案内未特定"
       },
       "paragraphs": []
     },
@@ -1013,14 +1013,14 @@
       "municipality_code": "47361",
       "municipality_name": "久米島町",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": null,
       "heading_text": "47361　久米島町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
-        "collected_url": "https://www.town.kumejima.okinawa.jp/docs/2024102100046/file_contents/25-1.pdf#page=4",
+        "collected_url": null,
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・案内未特定"
       },
       "paragraphs": []
     },
