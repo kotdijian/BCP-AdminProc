@@ -318,7 +318,7 @@
       "source_catalog": {
         "collected_url": "https://www.city.yubari.lg.jp/soshiki/4.html",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },
@@ -809,7 +809,7 @@
       "source_catalog": {
         "collected_url": "https://www.city.sunagawa.hokkaido.jp/seikatsu_kurashi/bunka/bunkazaihogoseido.html",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },
@@ -824,7 +824,7 @@
       "source_catalog": {
         "collected_url": "https://www.city.utashinai.hokkaido.jp/hotnews/group/",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },
@@ -1559,7 +1559,7 @@
       "source_catalog": {
         "collected_url": "https://kuromatsunaiedu.jimdofree.com/",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },
@@ -1647,7 +1647,7 @@
       "source_catalog": {
         "collected_url": "https://www.vill.rusutsu.lg.jp/hotnews/group/38.html",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },
@@ -1840,7 +1840,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.furubira.lg.jp/info/detail.php?id=529",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },
@@ -1928,7 +1928,7 @@
       "source_catalog": {
         "collected_url": "https://www.akaigawa.com/profile/index3.html",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },
@@ -1978,7 +1978,7 @@
       "source_catalog": {
         "collected_url": "https://town.kamisunagawa.hokkaido.jp/kosodate_kyoiku/gakko/2654.html",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },
@@ -2028,7 +2028,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.kuriyama.hokkaido.jp/site/news/22940.html",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },
@@ -2093,7 +2093,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.moseushi.hokkaido.jp/soshiki/2024-0123-1415-58.html",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },

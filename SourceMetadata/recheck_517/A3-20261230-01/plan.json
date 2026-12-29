@@ -1,0 +1,125 @@
+{
+  "batch_id": "A3-20261230-01",
+  "base": "1a8e28739c647c3deb9f55cae0ccaae2e851e94f",
+  "group": "A3",
+  "scope": "4式各上位5件。前回取得URLを照合し未取得の公式案内・添付・様式を優先。登録先のリンクも調査し、検索候補を最大3件開き、必要時にリンクや該当頁を追跡。検索断片のみでは採録しない。",
+  "queries": {
+    "01209": [
+      "site:city.yubari.lg.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "site:city.yubari.lg.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "北海道 \"夕張市\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "site:city.yubari.lg.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+    ],
+    "01226": [
+      "site:city.sunagawa.hokkaido.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "site:city.sunagawa.hokkaido.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "北海道 \"砂川市\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "site:city.sunagawa.hokkaido.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+    ],
+    "01227": [
+      "site:city.utashinai.hokkaido.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "site:city.utashinai.hokkaido.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "北海道 \"歌志内市\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "site:city.utashinai.hokkaido.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+    ],
+    "01393": [
+      "site:kuromatsunai.com \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "site:kuromatsunai.com (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "北海道 \"黒松内町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "site:kuromatsunai.com (\"埋蔵文化財\" OR \"包蔵地\")"
+    ],
+    "01397": [
+      "site:vill.rusutsu.lg.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "site:vill.rusutsu.lg.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "北海道 \"留寿都村\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "site:vill.rusutsu.lg.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+    ],
+    "01406": [
+      "site:town.furubira.lg.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "site:town.furubira.lg.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "北海道 \"古平町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "site:town.furubira.lg.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+    ],
+    "01409": [
+      "site:akaigawa.com \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "site:akaigawa.com (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "北海道 \"赤井川村\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "site:akaigawa.com (\"埋蔵文化財\" OR \"包蔵地\")"
+    ],
+    "01425": [
+      "site:town.kamisunagawa.hokkaido.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "site:town.kamisunagawa.hokkaido.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "北海道 \"上砂川町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "site:town.kamisunagawa.hokkaido.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+    ],
+    "01429": [
+      "site:town.kuriyama.hokkaido.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "site:town.kuriyama.hokkaido.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "北海道 \"栗山町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "site:town.kuriyama.hokkaido.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+    ],
+    "01433": [
+      "site:town.moseushi.hokkaido.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "site:town.moseushi.hokkaido.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "北海道 \"妹背牛町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "site:town.moseushi.hokkaido.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+    ]
+  },
+  "references": {
+    "01209": "https://www.city.yubari.lg.jp/soshiki/4.html",
+    "01226": "https://www.city.sunagawa.hokkaido.jp/seikatsu_kurashi/bunka/bunkazaihogoseido.html",
+    "01227": "https://www.city.utashinai.hokkaido.jp/hotnews/group/",
+    "01393": "https://kuromatsunaiedu.jimdofree.com/",
+    "01397": "https://www.vill.rusutsu.lg.jp/hotnews/group/38.html",
+    "01406": "https://www.town.furubira.lg.jp/info/detail.php?id=529",
+    "01409": "https://www.akaigawa.com/profile/index3.html",
+    "01425": "https://town.kamisunagawa.hokkaido.jp/kosodate_kyoiku/gakko/2654.html",
+    "01429": "https://www.town.kuriyama.hokkaido.jp/site/news/22940.html",
+    "01433": "https://www.town.moseushi.hokkaido.jp/soshiki/2024-0123-1415-58.html"
+  },
+  "previous": {
+    "01209": [
+      "https://www.city.yubari.lg.jp/soshiki/4.html"
+    ],
+    "01226": [
+      "https://www.city.sunagawa.hokkaido.jp/seikatsu_kurashi/bunka/bunkazaihogoseido.html"
+    ],
+    "01227": [
+      "https://www.city.utashinai.hokkaido.jp/hotnews/group/"
+    ],
+    "01393": [
+      "https://kuromatsunaiedu.jimdofree.com/"
+    ],
+    "01397": [
+      "https://www.vill.rusutsu.lg.jp/hotnews/group/38.html"
+    ],
+    "01406": [
+      "https://www.town.furubira.lg.jp/info/detail.php?id=529"
+    ],
+    "01409": [
+      "https://www.akaigawa.com/profile/index3.html"
+    ],
+    "01425": [
+      "https://town.kamisunagawa.hokkaido.jp/kosodate_kyoiku/gakko/2654.html"
+    ],
+    "01429": [
+      "https://www.town.kuriyama.hokkaido.jp/site/news/22940.html",
+      "https://www.town.kuriyama.hokkaido.jp/uploaded/attachment/18163.pdf"
+    ],
+    "01433": [
+      "https://www.town.moseushi.hokkaido.jp/soshiki/2024-0123-1415-58.html"
+    ]
+  },
+  "domains": {
+    "01209": "city.yubari.lg.jp",
+    "01226": "city.sunagawa.hokkaido.jp",
+    "01227": "city.utashinai.hokkaido.jp",
+    "01393": "kuromatsunai.com",
+    "01397": "vill.rusutsu.lg.jp",
+    "01406": "town.furubira.lg.jp",
+    "01409": "akaigawa.com",
+    "01425": "town.kamisunagawa.hokkaido.jp",
+    "01429": "town.kuriyama.hokkaido.jp",
+    "01433": "town.moseushi.hokkaido.jp"
+  }
+}

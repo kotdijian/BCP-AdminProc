@@ -123,3 +123,19 @@ python scripts/verify_a2.py "$base"
 ```
 
 再取得のタイムアウト時は土庄町・国頭村で110秒、斜里町で120秒まで延長。安平町といちき串木野市ではテキスト抽出不能のため該当頁を画像で確認。相良村の直接取得403は検索サービスからの閲覧で補完。竹富町のように掲載ページが案内へのリンクの場合、検索順位のURLを保ったまま supplement.url と decision.linked_url に本文のURLを保存。追加取得を検索順位に混ぜない。引用の表記と現在の行政運用は別途照合する。
+
+## A3 案内・添付・様式の再探索
+
+Python 3.11、curl、pdftotext を使用。mainの入力版で以下を実行。未使用のバッチIDを指定する。
+
+```sh
+batch=A3-20261230-01
+python scripts/a3_plan.py "$batch" "$(git rev-parse HEAD)"
+python scripts/a3_links.py "$batch"
+```
+
+plan.json は前回 recheck_452/queries.csv と同じ式を除外し、fetches.csv のハッシュが記録されたURLを previous に整理する。URLのページ指定を除いて照合する。登録ページでは同一サイト等のリンク文字列とファイル名で優先度を付け、未取得候補を最大2件確認。.a3/ の本文キャッシュは公開しない。PDFはテキスト層のみでOCRなし。links.root は登録ページ、links.candidates は関連リンク、fetch は直接取得の記録。
+
+検索は外部接続側から web.run system2_search_query を1式ずつ（5件・2500トークン上限）実行。案内・様式、開発手続、自治体名による横断、サイト内の広い条件の順。search は式番号、position は当該式の順位、rank は4式の結果をつなげた通番。title は表示見出しの断片を含む。前回の取得先は優先度を下げ、地名・ドメインと関連語の文脈から上位3資料まで web.open で部分確認する。リンクと本文の突合は個別に行う。検索結果の総数は重複・他自治体を含む。取得環境から確認できない値は null。decision.rank が -1 なら登録先からたどった prior を使用、正数なら hits の通番。掲載元からさらにリンクをたどった場合は linked_url に採録本文のURLを記録する。
+
+レビュー済みのUID別JSONを1自治体1行で並べ、python scripts/a3_batch.py "$batch" < reviewed.jsonl で中断再開・基準版との差分検証・台帳更新を行う。再生成は保存ログとscriptsを各入力版にコピーし、python scripts/recheck517.py apply "$batch" を実行。未取得・未検出・未採録を区別し、該否照会の分類は後日行う。

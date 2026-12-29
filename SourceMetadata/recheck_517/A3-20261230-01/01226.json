@@ -1,0 +1,185 @@
+{
+  "uid": "01226",
+  "query": [
+    "site:city.sunagawa.hokkaido.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+    "site:city.sunagawa.hokkaido.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+    "北海道 \"砂川市\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+    "site:city.sunagawa.hokkaido.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+  ],
+  "time": "2026-12-30T01:47:35+09:00",
+  "service": "web.run system2_search_query",
+  "searches": [
+    {
+      "query": "site:city.sunagawa.hokkaido.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "time": "2026-12-30T01:47:35+09:00",
+      "count": 0,
+      "status": "zero"
+    },
+    {
+      "query": "site:city.sunagawa.hokkaido.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "time": "2026-12-30T01:47:36+09:00",
+      "count": 3,
+      "status": "ok"
+    },
+    {
+      "query": "北海道 \"砂川市\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "time": "2026-12-30T01:47:37+09:00",
+      "count": 4,
+      "status": "ok"
+    },
+    {
+      "query": "site:city.sunagawa.hokkaido.jp (\"埋蔵文化財\" OR \"包蔵地\")",
+      "time": "2026-12-30T01:48:02+09:00",
+      "count": 0,
+      "status": "zero"
+    }
+  ],
+  "hits": [
+    {
+      "rank": 1,
+      "search": 2,
+      "position": 1,
+      "title": "別添03　01　【国語】砂川市立砂川学園　学習系統表（R7.1修正）",
+      "url": "https://www.city.sunagawa.hokkaido.jp/kosodate_kyouiku/kyouikugyousei/files/R7.3.5betten03-02.pdf#page=3",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 2,
+      "search": 2,
+      "position": 2,
+      "title": "更新情報｜砂川市ホームページ",
+      "url": "https://city.sunagawa.hokkaido.jp/update/index.html",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 3,
+      "search": 2,
+      "position": 3,
+      "title": "更新情報｜砂川市ホームページ",
+      "url": "https://www.city.sunagawa.hokkaido.jp/update/",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 4,
+      "search": 3,
+      "position": 1,
+      "title": "教育庁組織アドレス",
+      "url": "https://www.soshiki-address.metro.tokyo.lg.jp/031_kyoiku/kyoiku-address.htm",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 5,
+      "search": 3,
+      "position": 2,
+      "title": "主要施策等の成果説明書",
+      "url": "https://paperzz.com/doc/5699000/%E4%B8%BB%E8%A6%81%E6%96%BD%E7%AD%96%E7%AD%89%E3%81%AE%E6%88%90%E6%9E%9C%E8%AA%AC%E6%98%8E%E6%9B%B8",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 6,
+      "search": 3,
+      "position": 3,
+      "title": "フリー ログインの転職・求人情報｜リクナビNEXTで転職",
+      "url": "https://next.rikunabi.com/job_search/kw/%E3%83%95%E3%83%AA%E3%83%BC%20%E3%83%AD%E3%82%B0%E3%82%A4%E3%83%B3/",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 7,
+      "search": 3,
+      "position": 4,
+      "title": "廃線探索写真集-3（歩鉄の達人）",
+      "url": "https://www.hotetu.net/haisen/haisenindex4.html",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    }
+  ],
+  "views": [],
+  "count": 7,
+  "status": "ok",
+  "links": {
+    "root": {
+      "url": "https://www.city.sunagawa.hokkaido.jp/seikatsu_kurashi/bunka/bunkazaihogoseido.html",
+      "time": "2026-12-30T01:48:33+09:00",
+      "method": "curl",
+      "status": "ok",
+      "http": 200,
+      "redirect": "https://www.city.sunagawa.hokkaido.jp/seikatsu_kurashi/bunka/bunkazaihogoseido.html",
+      "sha256": "37bf4a436c058907149d0a29157948f17ab5836bf2adee9fec63db8d1cdc2caf",
+      "content_type": "text/html",
+      "ocr_pages": [],
+      "curl_code": 0
+    },
+    "candidates": [
+      {
+        "url": "https://www.city.sunagawa.hokkaido.jp/seikatsu_kurashi/bunka/files/bunkazaihogo2024.pdf",
+        "label": "文化財保護パンフレットPDFファイル",
+        "priority": 2,
+        "old": false,
+        "fetch": {
+          "url": "https://www.city.sunagawa.hokkaido.jp/seikatsu_kurashi/bunka/files/bunkazaihogo2024.pdf",
+          "time": "2026-12-30T01:48:40+09:00",
+          "method": "curl + pdftotext -layout",
+          "status": "ok",
+          "http": 200,
+          "redirect": "https://www.city.sunagawa.hokkaido.jp/seikatsu_kurashi/bunka/files/bunkazaihogo2024.pdf",
+          "sha256": "2a6071c9c6a1b7721a331f3ace7e33f5c78730a409c25a670d3ac0a1be104e0e",
+          "content_type": "application/pdf",
+          "ocr_pages": [],
+          "curl_code": 0,
+          "matches": 0
+        },
+        "reason": "関連語未検出"
+      },
+      {
+        "url": "https://www.city.sunagawa.hokkaido.jp/seikatsu_kurashi/bunka/2015-1229-1011-64.html",
+        "label": "砂川市指定文化財『街頭もちつき』についてこのリンクは別ウィンドウで開きます",
+        "priority": 1,
+        "old": false,
+        "fetch": {
+          "url": "https://www.city.sunagawa.hokkaido.jp/seikatsu_kurashi/bunka/2015-1229-1011-64.html",
+          "time": "2026-12-30T01:48:44+09:00",
+          "method": "curl",
+          "status": "ok",
+          "http": 200,
+          "redirect": "https://www.city.sunagawa.hokkaido.jp/seikatsu_kurashi/bunka/2015-1229-1011-64.html",
+          "sha256": "daaf3e5a1fa5c516324407bc58d80cbe9fb1798cd0065ba0f9fe2d4c86add9e5",
+          "content_type": "text/html",
+          "ocr_pages": [],
+          "curl_code": 0,
+          "matches": 0
+        },
+        "reason": "関連語未検出"
+      },
+      {
+        "url": "https://www.city.sunagawa.hokkaido.jp/contact/contact2.html?教育委員会社会教育課社会教育係",
+        "label": "お問い合わせフォーム",
+        "priority": 1,
+        "old": false,
+        "reason": "候補上限外"
+      }
+    ]
+  },
+  "decision": {
+    "note": "再探索7件（延べ）。文化財保護パンフレット等で関連語未検出。該否案内の原文は未採録。"
+  }
+}

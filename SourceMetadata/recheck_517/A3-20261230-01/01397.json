@@ -1,0 +1,193 @@
+{
+  "uid": "01397",
+  "query": [
+    "site:vill.rusutsu.lg.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+    "site:vill.rusutsu.lg.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+    "北海道 \"留寿都村\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+    "site:vill.rusutsu.lg.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+  ],
+  "time": "2026-12-30T01:47:35+09:00",
+  "service": "web.run system2_search_query",
+  "searches": [
+    {
+      "query": "site:vill.rusutsu.lg.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "time": "2026-12-30T01:47:35+09:00",
+      "count": 0,
+      "status": "zero"
+    },
+    {
+      "query": "site:vill.rusutsu.lg.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "time": "2026-12-30T01:47:36+09:00",
+      "count": 1,
+      "status": "ok"
+    },
+    {
+      "query": "北海道 \"留寿都村\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "time": "2026-12-30T01:47:37+09:00",
+      "count": 4,
+      "status": "ok"
+    },
+    {
+      "query": "site:vill.rusutsu.lg.jp (\"埋蔵文化財\" OR \"包蔵地\")",
+      "time": "2026-12-30T01:48:02+09:00",
+      "count": 1,
+      "status": "ok"
+    }
+  ],
+  "hits": [
+    {
+      "rank": 1,
+      "search": 2,
+      "position": 1,
+      "title": "令和4年7月から9月まで | 北海道留寿都村",
+      "url": "https://www.vill.rusutsu.lg.jp/hotnews/detail/00003273.html",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 2,
+      "search": 3,
+      "position": 1,
+      "title": "ニセコ町で検査済証がない場合の旅館業許可｜宿カギ",
+      "url": "https://yadokagi.jp/regions/hokkaido/niseko",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 3,
+      "search": 3,
+      "position": 2,
+      "title": "北海道の離島の転職・求人情報 | Indeed (インディード)",
+      "url": "https://jp.indeed.com/q-%E9%9B%A2%E5%B3%B6-l-%E5%8C%97%E6%B5%B7%E9%81%93-%E6%B1%82%E4%BA%BA.html",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 4,
+      "search": 3,
+      "position": 3,
+      "title": "開発実績 | 札幌の開発行為・土木設計・測量のことなら株式会社 拓殖設計",
+      "url": "https://www.takushoku.co.jp/works.html?m=s",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 5,
+      "search": 3,
+      "position": 4,
+      "title": "未経験者歓迎の人をサポートするのがの転職・求人情報｜リクナビNEXTで転職",
+      "url": "https://next.rikunabi.com/job_search/prf-001/kw/%E4%BA%BA%E3%82%92%E3%82%B5%E3%83%9D%E3%83%BC%E3%83%88%E3%81%99%E3%82%8B%E3%81%AE%E3%81%8C/",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 6,
+      "search": 4,
+      "position": 1,
+      "title": "6月18日、ようてい農協大根集出荷選別施設敷地内で羊蹄山ろく消防組合留寿都消防団など",
+      "url": "https://www.vill.rusutsu.lg.jp/kouhou/pdf/2376_95713247.pdf#page=13",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "勾玉づくり等"
+    }
+  ],
+  "views": [
+    {
+      "rank": 6,
+      "time": "2026-12-30T01:48:02+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "count": 6,
+  "status": "ok",
+  "links": {
+    "root": {
+      "url": "https://www.vill.rusutsu.lg.jp/hotnews/group/38.html",
+      "time": "2026-12-30T01:48:34+09:00",
+      "method": "curl",
+      "status": "ok",
+      "http": 200,
+      "redirect": "https://www.vill.rusutsu.lg.jp/hotnews/group/38.html",
+      "sha256": "b594c0e200c7f3778c74c3101d324145a9ed9679b74cc4b32a003e6a47171fe9",
+      "content_type": "text/html",
+      "ocr_pages": [],
+      "curl_code": 0
+    },
+    "candidates": [
+      {
+        "url": "https://www.vill.rusutsu.lg.jp/hotnews/category/148.html",
+        "label": "生涯学習・スポーツ",
+        "priority": 1,
+        "old": false,
+        "fetch": {
+          "url": "https://www.vill.rusutsu.lg.jp/hotnews/category/148.html",
+          "time": "2026-12-30T01:48:40+09:00",
+          "method": "curl",
+          "status": "ok",
+          "http": 200,
+          "redirect": "https://www.vill.rusutsu.lg.jp/hotnews/category/148.html",
+          "sha256": "6f565466c04164feafebf123fd067e209539af41fb45ae33f18840558fadd904",
+          "content_type": "text/html",
+          "ocr_pages": [],
+          "curl_code": 0,
+          "matches": 0
+        },
+        "reason": "関連語未検出"
+      },
+      {
+        "url": "https://www.vill.rusutsu.lg.jp/hotnews/detail/00002742.html",
+        "label": "第6期留寿都村社会教育中期計画",
+        "priority": 1,
+        "old": false,
+        "fetch": {
+          "url": "https://www.vill.rusutsu.lg.jp/hotnews/detail/00002742.html",
+          "time": "2026-12-30T01:48:45+09:00",
+          "method": "curl",
+          "status": "ok",
+          "http": 200,
+          "redirect": "https://www.vill.rusutsu.lg.jp/hotnews/detail/00002742.html",
+          "sha256": "17d69131a00f0e042edc89a2c8b29a31282520696117057a737166d493d78550",
+          "content_type": "text/html",
+          "ocr_pages": [],
+          "curl_code": 0,
+          "matches": 0
+        },
+        "reason": "関連語未検出"
+      },
+      {
+        "url": "https://www.vill.rusutsu.lg.jp/hotnews/detail/00001241.html",
+        "label": "生涯学習情報誌（このゆびとまれ）",
+        "priority": 1,
+        "old": false,
+        "reason": "候補上限外"
+      },
+      {
+        "url": "https://www.vill.rusutsu.lg.jp/hotnews/detail/00000225.html",
+        "label": "社会教育関係事業について",
+        "priority": 1,
+        "old": false,
+        "reason": "候補上限外"
+      }
+    ]
+  },
+  "decision": {
+    "note": "再探索6件（延べ）。勾玉づくり等。該否案内の原文は未採録。"
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "uid": "01227",
+  "query": [
+    "site:city.utashinai.hokkaido.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+    "site:city.utashinai.hokkaido.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+    "北海道 \"歌志内市\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+    "site:city.utashinai.hokkaido.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+  ],
+  "time": "2026-12-30T01:47:35+09:00",
+  "service": "web.run system2_search_query",
+  "searches": [
+    {
+      "query": "site:city.utashinai.hokkaido.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "time": "2026-12-30T01:47:35+09:00",
+      "count": 0,
+      "status": "zero"
+    },
+    {
+      "query": "site:city.utashinai.hokkaido.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "time": "2026-12-30T01:47:36+09:00",
+      "count": 0,
+      "status": "zero"
+    },
+    {
+      "query": "北海道 \"歌志内市\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "time": "2026-12-30T01:47:37+09:00",
+      "count": 4,
+      "status": "ok"
+    },
+    {
+      "query": "site:city.utashinai.hokkaido.jp (\"埋蔵文化財\" OR \"包蔵地\")",
+      "time": "2026-12-30T01:48:02+09:00",
+      "count": 1,
+      "status": "ok"
+    }
+  ],
+  "hits": [
+    {
+      "rank": 1,
+      "search": 3,
+      "position": 1,
+      "title": "北海道建設部土木工事共通仕様書",
+      "url": "https://happylibus.com/doc/229514/%E5%8C%97%E6%B5%B7%E9%81%93%E5%BB%BA%E8%A8%AD%E9%83%A8%E5%9C%9F%E6%9C%A8%E5%B7%A5%E4%BA%8B%E5%85%B1%E9%80%9A%E4%BB%95%E6%A7%98%E6%9B%B8",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 2,
+      "search": 3,
+      "position": 2,
+      "title": "北海道、専門・その他、土日祝休みの求人・転職情報サイト〖はたらいく〗＜自分らしく働く＞",
+      "url": "https://www.hatalike.jp/prefectures/hokkaido/job_search/oc-other/prf-3005/",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 3,
+      "search": 3,
+      "position": 3,
+      "title": "北海道の文学館の求人 | Indeed (インディード)",
+      "url": "https://jp.indeed.com/q-%E6%96%87%E5%AD%A6%E9%A4%A8-l-%E5%8C%97%E6%B5%B7%E9%81%93-%E6%B1%82%E4%BA%BA.html?l=%E5%8C%97%E6%B5%B7%E9%81%93&q=%E6%96%87%E5%AD%A6%E9%A4%A8",
+      "old": false,
+      "domain": false,
+      "score": 1,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 4,
+      "search": 3,
+      "position": 4,
+      "title": "開発実績 | 札幌の開発行為・土木設計・測量のことなら株式会社 拓殖設計",
+      "url": "https://www.takushoku.co.jp/works.html?m=s",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 5,
+      "search": 4,
+      "position": 1,
+      "title": "Microsoft Word - 04_施設整備概要書表紙（資料１）",
+      "url": "https://www.city.utashinai.hokkaido.jp/hotnews/files/00004100/00004133/20240517104231.pdf#page=3",
+      "old": false,
+      "domain": true,
+      "score": 9,
+      "reason": "個別事業の発見時対応"
+    }
+  ],
+  "views": [
+    {
+      "rank": 5,
+      "time": "2026-12-30T01:48:02+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "count": 5,
+  "status": "ok",
+  "links": {
+    "root": {
+      "url": "https://www.city.utashinai.hokkaido.jp/hotnews/group/",
+      "time": "2026-12-30T01:48:33+09:00",
+      "method": "curl",
+      "status": "ok",
+      "http": 200,
+      "redirect": "https://www.city.utashinai.hokkaido.jp/hotnews/group/",
+      "sha256": "9ead86b9dcee4467bfb3704e821f0aff04a9f19ffbb7e21ae35dfb5564c3d69e",
+      "content_type": "text/html",
+      "ocr_pages": [],
+      "curl_code": 0
+    },
+    "candidates": [
+      {
+        "url": "https://www.city.utashinai.hokkaido.jp/hotnews/group/48.html",
+        "label": "社会教育グループ",
+        "priority": 1,
+        "old": false,
+        "fetch": {
+          "url": "https://www.city.utashinai.hokkaido.jp/hotnews/group/48.html",
+          "time": "2026-12-30T01:48:39+09:00",
+          "method": "curl",
+          "status": "ok",
+          "http": 200,
+          "redirect": "https://www.city.utashinai.hokkaido.jp/hotnews/group/48.html",
+          "sha256": "5b1d0289fb397622586036669697ee5de887f6adb40eb8ac0eaf1cd41389ed23",
+          "content_type": "text/html",
+          "ocr_pages": [],
+          "curl_code": 0,
+          "matches": 0
+        },
+        "reason": "関連語未検出"
+      }
+    ]
+  },
+  "decision": {
+    "note": "再探索5件（延べ）。個別事業の発見時対応。該否案内の原文は未採録。"
+  }
+}

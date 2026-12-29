@@ -1,0 +1,193 @@
+{
+  "uid": "01429",
+  "query": [
+    "site:town.kuriyama.hokkaido.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+    "site:town.kuriyama.hokkaido.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+    "北海道 \"栗山町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+    "site:town.kuriyama.hokkaido.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+  ],
+  "time": "2026-12-30T01:47:35+09:00",
+  "service": "web.run system2_search_query",
+  "searches": [
+    {
+      "query": "site:town.kuriyama.hokkaido.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "time": "2026-12-30T01:47:35+09:00",
+      "count": 0,
+      "status": "zero"
+    },
+    {
+      "query": "site:town.kuriyama.hokkaido.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "time": "2026-12-30T01:47:36+09:00",
+      "count": 1,
+      "status": "ok"
+    },
+    {
+      "query": "北海道 \"栗山町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "time": "2026-12-30T01:47:37+09:00",
+      "count": 3,
+      "status": "ok"
+    },
+    {
+      "query": "site:town.kuriyama.hokkaido.jp (\"埋蔵文化財\" OR \"包蔵地\")",
+      "time": "2026-12-30T01:48:02+09:00",
+      "count": 5,
+      "status": "ok"
+    }
+  ],
+  "hits": [
+    {
+      "rank": 1,
+      "search": 2,
+      "position": 1,
+      "title": "サイトマップ - 栗山町公式ホームページ",
+      "url": "https://www.town.kuriyama.hokkaido.jp/sitemap.html",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 2,
+      "search": 3,
+      "position": 1,
+      "title": "各課業務概要・問合先：小金井市公式WEBへようこそ",
+      "url": "https://9324e32388bc7267deda3b0da2476d17.cdnext.stream.ne.jp/shisei/kakuka/index.html",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 3,
+      "search": 3,
+      "position": 2,
+      "title": "学校運営の転職・求人・中途採用情報｜転職エージェントはリクルートエージェント",
+      "url": "https://www.r-agent.com/job_search/kw/%E5%AD%A6%E6%A0%A1%E9%81%8B%E5%96%B6/",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 4,
+      "search": 3,
+      "position": 3,
+      "title": "過去のインフォメーション - Helloくしろ",
+      "url": "https://hello.946jp.com/info_log.html",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 5,
+      "search": 4,
+      "position": 1,
+      "title": "4．煙突から排出されるダイオキシン類の濃度分析結果",
+      "url": "https://www.town.kuriyama.hokkaido.jp/uploaded/attachment/18163.pdf#page=2",
+      "old": true,
+      "domain": true,
+      "score": 0,
+      "reason": "取得履歴あり"
+    },
+    {
+      "rank": 6,
+      "search": 4,
+      "position": 2,
+      "title": "<table id=\"e1\">",
+      "url": "https://www.town.kuriyama.hokkaido.jp/uploaded/attachment/16291.pdf#page=21",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "調査研究の分掌・研修"
+    },
+    {
+      "rank": 7,
+      "search": 4,
+      "position": 3,
+      "title": "## 事業概要",
+      "url": "https://www.town.kuriyama.hokkaido.jp/uploaded/attachment/14538.pdf#page=85",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "調査研究の分掌・研修"
+    },
+    {
+      "rank": 8,
+      "search": 4,
+      "position": 4,
+      "title": "主要な施策の成果表",
+      "url": "https://www.town.kuriyama.hokkaido.jp/uploaded/attachment/17296.pdf#page=85",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "調査研究の分掌・研修"
+    },
+    {
+      "rank": 9,
+      "search": 4,
+      "position": 5,
+      "title": "栗山町教育委員会",
+      "url": "https://www.town.kuriyama.hokkaido.jp/uploaded/attachment/15365.pdf#page=30",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "表示情報による選定外"
+    }
+  ],
+  "views": [
+    {
+      "rank": 6,
+      "time": "2026-12-30T01:48:02+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    },
+    {
+      "rank": 7,
+      "time": "2026-12-30T01:48:02+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    },
+    {
+      "rank": 8,
+      "time": "2026-12-30T01:48:02+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "count": 9,
+  "status": "ok",
+  "links": {
+    "root": {
+      "url": "https://www.town.kuriyama.hokkaido.jp/site/news/22940.html",
+      "time": "2026-12-30T01:48:34+09:00",
+      "method": "curl",
+      "status": "ok",
+      "http": 200,
+      "redirect": "https://www.town.kuriyama.hokkaido.jp/site/news/22940.html",
+      "sha256": "6cbe38b5aaee1fcb23112c1fb030d8d5d4a2a643effdc60cc1155a2b8c1e9669",
+      "content_type": "text/html",
+      "ocr_pages": [],
+      "curl_code": 0
+    },
+    "candidates": []
+  },
+  "decision": {
+    "note": "再探索9件（延べ）。調査研究の分掌・研修。該否案内の原文は未採録。"
+  }
+}

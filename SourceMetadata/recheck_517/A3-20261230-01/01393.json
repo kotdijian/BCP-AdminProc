@@ -1,0 +1,156 @@
+{
+  "uid": "01393",
+  "query": [
+    "site:kuromatsunai.com \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+    "site:kuromatsunai.com (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+    "北海道 \"黒松内町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+    "site:kuromatsunai.com (\"埋蔵文化財\" OR \"包蔵地\")"
+  ],
+  "time": "2026-12-30T01:47:35+09:00",
+  "service": "web.run system2_search_query",
+  "searches": [
+    {
+      "query": "site:kuromatsunai.com \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "time": "2026-12-30T01:47:35+09:00",
+      "count": 0,
+      "status": "zero"
+    },
+    {
+      "query": "site:kuromatsunai.com (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "time": "2026-12-30T01:47:36+09:00",
+      "count": 0,
+      "status": "zero"
+    },
+    {
+      "query": "北海道 \"黒松内町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "time": "2026-12-30T01:47:37+09:00",
+      "count": 5,
+      "status": "ok"
+    },
+    {
+      "query": "site:kuromatsunai.com (\"埋蔵文化財\" OR \"包蔵地\")",
+      "time": "2026-12-30T01:48:02+09:00",
+      "count": 0,
+      "status": "zero"
+    }
+  ],
+  "hits": [
+    {
+      "rank": 1,
+      "search": 3,
+      "position": 1,
+      "title": "ニセコ町で検査済証がない場合の旅館業許可｜宿カギ",
+      "url": "https://yadokagi.jp/regions/hokkaido/niseko",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 2,
+      "search": 3,
+      "position": 2,
+      "title": "開発実績 | 札幌の開発行為・土木設計・測量のことなら株式会社 拓殖設計",
+      "url": "https://www.takushoku.co.jp/works.html?m=s",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 3,
+      "search": 3,
+      "position": 3,
+      "title": "平成23年度における主要な施策の成果報告書",
+      "url": "https://www.paperzz.com/doc/6244728/%E5%B9%B3%E6%88%9023%E5%B9%B4%E5%BA%A6%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E4%B8%BB%E8%A6%81%E3%81%AA%E6%96%BD%E7%AD%96%E3%81%AE%E6%88%90%E6%9E%9C%E5%A0%B1%E5%91%8A%E6%9B%B8",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 4,
+      "search": 3,
+      "position": 4,
+      "title": "幻の鉄道・軌道線形の復元～地形図に記載されなかった鉄路",
+      "url": "https://nigochu.xsrv.jp/chap4.html",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 5,
+      "search": 3,
+      "position": 5,
+      "title": "緩行転車 : 2015年08月",
+      "url": "https://aj31076.doorblog.jp/archives/2015-08.html",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    }
+  ],
+  "views": [],
+  "count": 5,
+  "status": "ok",
+  "links": {
+    "root": {
+      "url": "https://kuromatsunaiedu.jimdofree.com/",
+      "time": "2026-12-30T01:48:34+09:00",
+      "method": "curl",
+      "status": "ok",
+      "http": 200,
+      "redirect": "https://kuromatsunaiedu.jimdofree.com/",
+      "sha256": "253ed902f11aa2a132812274424852fd430ced5e36583e574776caccef118a76",
+      "content_type": "text/html",
+      "ocr_pages": [],
+      "curl_code": 0
+    },
+    "candidates": [
+      {
+        "url": "https://kuromatsunaiedu.jimdofree.com/文化-スポーツ団体/文化団体連絡協議会-文化財保護委員会/",
+        "label": "文化団体連絡協議会・文化財保護委員会",
+        "priority": 2,
+        "old": false,
+        "fetch": {
+          "url": "https://kuromatsunaiedu.jimdofree.com/文化-スポーツ団体/文化団体連絡協議会-文化財保護委員会/",
+          "time": "2026-12-30T01:48:39+09:00",
+          "method": "curl",
+          "status": "ok",
+          "http": 200,
+          "redirect": "https://kuromatsunaiedu.jimdofree.com/文化-スポーツ団体/文化団体連絡協議会-文化財保護委員会/",
+          "sha256": "f567b4c0c20ce6855f26f954f1715a7763be5e340d9c17e3fcb125be11ec6711",
+          "content_type": "text/html",
+          "ocr_pages": [],
+          "curl_code": 0,
+          "matches": 0
+        },
+        "reason": "関連語未検出"
+      },
+      {
+        "url": "https://kuromatsunaiedu.jimdofree.com/文化-スポーツ団体/生涯学習センター本部-地域づくり振興協議会/",
+        "label": "生涯学習センター本部・地域づくり振興協議会",
+        "priority": 1,
+        "old": false,
+        "fetch": {
+          "url": "https://kuromatsunaiedu.jimdofree.com/文化-スポーツ団体/生涯学習センター本部-地域づくり振興協議会/",
+          "time": "2026-12-30T01:48:43+09:00",
+          "method": "curl",
+          "status": "ok",
+          "http": 200,
+          "redirect": "https://kuromatsunaiedu.jimdofree.com/文化-スポーツ団体/生涯学習センター本部-地域づくり振興協議会/",
+          "sha256": "920535e2e2f65c22c240ef84cfe42cf87f61fd5d43e2779e77b003f2f88cd999",
+          "content_type": "text/html",
+          "ocr_pages": [],
+          "curl_code": 0,
+          "matches": 0
+        },
+        "reason": "関連語未検出"
+      }
+    ]
+  },
+  "decision": {
+    "note": "再探索5件（延べ）。文化財関連団体・計画。該否案内の原文は未採録。"
+  }
+}

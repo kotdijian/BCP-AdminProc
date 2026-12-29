@@ -1,0 +1,159 @@
+{
+  "uid": "01406",
+  "query": [
+    "site:town.furubira.lg.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+    "site:town.furubira.lg.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+    "北海道 \"古平町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+    "site:town.furubira.lg.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+  ],
+  "time": "2026-12-30T01:47:35+09:00",
+  "service": "web.run system2_search_query",
+  "searches": [
+    {
+      "query": "site:town.furubira.lg.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "time": "2026-12-30T01:47:35+09:00",
+      "count": 0,
+      "status": "zero"
+    },
+    {
+      "query": "site:town.furubira.lg.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "time": "2026-12-30T01:47:36+09:00",
+      "count": 1,
+      "status": "ok"
+    },
+    {
+      "query": "北海道 \"古平町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "time": "2026-12-30T01:47:37+09:00",
+      "count": 4,
+      "status": "ok"
+    },
+    {
+      "query": "site:town.furubira.lg.jp (\"埋蔵文化財\" OR \"包蔵地\")",
+      "time": "2026-12-30T01:48:02+09:00",
+      "count": 1,
+      "status": "ok"
+    }
+  ],
+  "hits": [
+    {
+      "rank": 1,
+      "search": 2,
+      "position": 1,
+      "title": "（地震・津波防災計画編）",
+      "url": "https://www.town.furubira.lg.jp/common/img/content/cassette_1_pdf02_20230707_131413.pdf#page=20",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 2,
+      "search": 3,
+      "position": 1,
+      "title": "ニセコ町で検査済証がない場合の旅館業許可｜宿カギ",
+      "url": "https://yadokagi.jp/regions/hokkaido/niseko",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 3,
+      "search": 3,
+      "position": 2,
+      "title": "北海道建設部土木工事共通仕様書",
+      "url": "https://happylibus.com/doc/229514/%E5%8C%97%E6%B5%B7%E9%81%93%E5%BB%BA%E8%A8%AD%E9%83%A8%E5%9C%9F%E6%9C%A8%E5%B7%A5%E4%BA%8B%E5%85%B1%E9%80%9A%E4%BB%95%E6%A7%98%E6%9B%B8",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 4,
+      "search": 3,
+      "position": 3,
+      "title": "建築/土木/プラント専門職 土木施工管理技士の転職・求人・中途採用情報｜転職エージェントはリクルートエージェント",
+      "url": "https://www.r-agent.com/job_search/oc-building/kw/%E5%9C%9F%E6%9C%A8%E6%96%BD%E5%B7%A5%E7%AE%A1%E7%90%86%E6%8A%80%E5%A3%AB/",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 5,
+      "search": 3,
+      "position": 4,
+      "title": "平町 〜 の在庫検索結果 / 日本の古本屋",
+      "url": "https://www.kosho.or.jp/search/%E5%B9%B3%E7%94%BA?pageno=6",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 6,
+      "search": 4,
+      "position": 1,
+      "title": "001_010.indd",
+      "url": "https://www.town.furubira.lg.jp/common/img/content/setakamui/setakamui-228.pdf#page=2",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "保護と普及の議会答弁"
+    }
+  ],
+  "views": [
+    {
+      "rank": 6,
+      "time": "2026-12-30T01:48:02+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "count": 6,
+  "status": "ok",
+  "links": {
+    "root": {
+      "url": "https://www.town.furubira.lg.jp/info/detail.php?id=529",
+      "time": "2026-12-30T01:48:34+09:00",
+      "method": "curl",
+      "status": "ok",
+      "http": 200,
+      "redirect": "https://www.town.furubira.lg.jp/info/detail.php",
+      "sha256": "56d639ac62de770360122c0b13ff11f4f96ba4fdd5f0258339945a8e1d830acd",
+      "content_type": "text/html",
+      "ocr_pages": [],
+      "curl_code": 0
+    },
+    "candidates": [
+      {
+        "url": "https://www.town.furubira.lg.jp/rearing/",
+        "label": "生涯学習・スポーツ",
+        "priority": 1,
+        "old": false,
+        "fetch": {
+          "url": "https://www.town.furubira.lg.jp/rearing/",
+          "time": "2026-12-30T01:48:40+09:00",
+          "method": "curl",
+          "status": "ok",
+          "http": 200,
+          "redirect": "https://www.town.furubira.lg.jp/rearing/",
+          "sha256": "be1f310db5b9faac37ab6f32053821bcef7c6796f225faf932f0580264229e12",
+          "content_type": "text/html",
+          "ocr_pages": [],
+          "curl_code": 0,
+          "matches": 0
+        },
+        "reason": "関連語未検出"
+      }
+    ]
+  },
+  "decision": {
+    "note": "再探索6件（延べ）。保護と普及の議会答弁。該否案内の原文は未採録。"
+  }
+}

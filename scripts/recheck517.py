@@ -77,12 +77,21 @@ def check(r):
     u = r["uid"]
     assert Q[u] == r["query"] and r["time"] and r["service"]
     assert r["status"] in ("zero", "ok", "error")
-    assert r["count"] == len(r["hits"]) <= 5
+    a3 = p["group"] == "A3"
+    if a3:
+        assert len(r["searches"]) == len(Q[u]) == 4
+        assert [x["query"] for x in r["searches"]] == Q[u]
+        for i,x in enumerate(r["searches"],1):
+            assert x["status"] == ("ok" if x["count"] else "zero")
+            assert x["count"] <= 5 and x["time"]
+            assert [h["position"] for h in r["hits"] if h["search"]==i]==list(range(1,x["count"]+1))
+        assert r["count"] == sum(x["count"] for x in r["searches"])
+    assert r["count"] == len(r["hits"]) <= (20 if a3 else 5)
     assert (r["status"] == "ok") == bool(r["count"])
     for i, h in enumerate(r["hits"], 1):
         assert i == h["rank"] and h["url"].startswith(("https://", "http://"))
         assert h["reason"] and h["title"]
-    assert len({v["rank"] for v in r["views"]}) <= 2
+    assert len({v["rank"] for v in r["views"]}) <= (3 if a3 else 2)
     for v in r["views"]:
         assert 1 <= v["rank"] <= r["count"] and v["status"] in ("ok", "error")
     d = r["decision"]
@@ -90,7 +99,11 @@ def check(r):
     if d.get("rank"):
         assert d["quote"].strip() and d["title"]
         if d["rank"] == -1:
-            assert p["references"][u] == r["prior"]["url"] and r["prior"]["status"] == "ok"
+            if a3:
+                assert any(x.get("fetch")==r["prior"] for x in r["links"]["candidates"])
+            else:
+                assert p["references"][u] == r["prior"]["url"]
+            assert r["prior"]["status"]=="ok"
             return
         if d.get("linked_url"):
             assert r["supplement"]["url"] == d["linked_url"]
@@ -165,7 +178,7 @@ for u, r in logs.items():
             assert sid not in by_id
             by_id[sid] = dict(uid=u, source_id=sid, url=url)
             sources.append(by_id[sid])
-        state = "再検索・原文収録（対象限定）"
+        state = "再検索・原文収録" if args.batch.startswith("A3-") else "再検索・原文収録（対象限定）"
         o["additional_check_source_id"] = sid
         cat["additional_check_url"] = url
         m["retrieved_date"] = date
