@@ -5807,6 +5807,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 24209,24209-S0003,prefecture_reference_2,,,,additional_39,704,0,,unknown,
 24209,24209-S0004,article93_evidence,,未確認,2026-12-29,reclassified_municipality,1047,0,,unknown,
 24209,24209-S0001,municipality_pdf_recheck,令和７年度　第７回教育委員会会議録,PDF自動抽出・該当抜粋なし,2026-12-29,,,1,初回は原文未抽出。PDF全4頁からテキストを抽出。抽出テキストから収録対象の記載を特定できず。,automatic,2026-12-29
+24209,24209-S0005,additional_check,三重県太陽光発電施設の適正導入に係るガイドライン 手続き一覧 No.9,再検索・原文収録（対象限定）,2026-12-29,,,1,A1-20261229-06 市サイト掲載の県資料。太陽光発電施設に関する表。尾鷲市独自の一般案内ではない。,automatic,2026-12-29
 24210,24210-S0001,primary,埋蔵文化財包蔵地に関する手続きについて | 亀山市,本文抽出・暫定,2026-12-28,additional_39,705,0,,unknown,
 24210,24210-S0001,collected_in_reclassification,,本文抽出・暫定,,reclassified_municipality,1048,0,,unknown,
 24210,24210-S0002,related,,,,additional_39,705,0,,unknown,
@@ -6572,6 +6573,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 28212,28212-S0004,article93_evidence,,未確認,2026-12-29,reclassified_municipality,1168,0,,unknown,
 28212,28212-S0005,department_evidence,,公式資料・機械抽出暫定,2026-12-29,reclassified_municipality,1168,0,,unknown,
 28212,28212-S0001,municipality_pdf_recheck,赤穂市　関連資料・探索先（資料名要確認）,PDF自動抽出・該当抜粋なし,2026-12-29,,,1,初回は原文未抽出。PDF全7頁からテキストを抽出。抽出テキストから収録対象の記載を特定できず。,automatic,2026-12-29
+28212,28212-S0006,additional_check,特別指定区域 4 注意事項 ②,再検索・原文収録（対象限定）,2026-12-29,,,1,A1-20261229-06 特別指定区域の説明資料。建築工事等の事前協議と工事中の発見を区別。,automatic,2026-12-29
 28213,28213-S0001,primary,埋蔵文化財包蔵地／西脇市,本文抽出・暫定,2026-12-28,additional_39,826,0,,unknown,
 28213,28213-S0001,collected_in_reclassification,,本文抽出・暫定,,reclassified_municipality,1169,0,,unknown,
 28213,28213-S0002,related,,,,additional_39,826,0,,unknown,

@@ -1,0 +1,70 @@
+{
+  "uid": "28212",
+  "time": "2026-12-29T23:31:09+09:00",
+  "query": "site:www.city.ako.lg.jp 赤穂市 \"埋蔵文化財\" (開発 OR 工事 OR 照会 OR 事前協議 OR 要綱)",
+  "service": "web.run system2_search_query",
+  "status": "ok",
+  "count": 5,
+  "hits": [
+    {
+      "title": "①　特別指定区域内であっても他法令まで緩和するものではありませんので、農業振興",
+      "rank": 1,
+      "url": "https://www.city.ako.lg.jp/kensetsu/keikaku/documents/tiensyapanf.pdf#page=5",
+      "reason": "特別指定区域の説明資料。建築工事等の事前協議と工事中の発見を区別。"
+    },
+    {
+      "title": "# 赤穂市総合戦略　効果検証シート",
+      "rank": 2,
+      "url": "https://www.city.ako.lg.jp/koushitsu/kikaku/documents/05shiryou3.pdf#page=32",
+      "reason": "検索結果群の判断：事業実績・個別案件より事前協議の記載を優先"
+    },
+    {
+      "title": "2025赤穂市総合戦略推進事業",
+      "rank": 3,
+      "url": "https://www.city.ako.lg.jp/koushitsu/kikaku/documents/sougousenryakusuisinjigyour4.pdf#page=10",
+      "reason": "検索結果群の判断：事業実績・個別案件より事前協議の記載を優先"
+    },
+    {
+      "title": "施策６　企業立地等による雇用の確保",
+      "rank": 4,
+      "url": "https://www.city.ako.lg.jp/koushitsu/kikaku/documents/20210917siryou2.pdf#page=9",
+      "reason": "検索結果群の判断：事業実績・個別案件より事前協議の記載を優先"
+    },
+    {
+      "title": "<table id=\"e1\">",
+      "rank": 5,
+      "url": "https://www.city.ako.lg.jp/shimin/kankyou/documents/4shiryo3.pdf#page=7",
+      "reason": "検索結果群の判断：事業実績・個別案件より事前協議の記載を優先"
+    }
+  ],
+  "views": [
+    {
+      "rank": 1,
+      "time": "2026-12-29T23:33:21+09:00",
+      "method": "web.open 検索結果参照",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    },
+    {
+      "rank": 5,
+      "time": "2026-12-29T23:33:21+09:00",
+      "method": "web.open 検索結果参照",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "decision": {
+    "rank": 1,
+    "title": "特別指定区域 4 注意事項 ②",
+    "quote": "②　市内には、埋蔵文化財包蔵地が存在します。埋蔵文化財包蔵地範囲につきましては、建築工事等の着手に際して事前に市教育委員会との協議が必要となります。また、工事中に未周知の埋蔵文化財包蔵地が確認された際には、その状況を変更することなく、速やかに市教育委員会に連絡の上、その後の対応についての協議が必要となります。",
+    "note": "特別指定区域の説明資料。建築工事等の事前協議と工事中の発見を区別。"
+  }
+}

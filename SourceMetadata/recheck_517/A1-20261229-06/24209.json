@@ -1,0 +1,64 @@
+{
+  "uid": "24209",
+  "time": "2026-12-29T23:31:09+09:00",
+  "query": "site:www.city.owase.lg.jp 尾鷲市 \"埋蔵文化財\" (開発 OR 工事 OR 照会 OR 事前協議 OR 要綱)",
+  "service": "web.run system2_search_query",
+  "status": "ok",
+  "count": 4,
+  "hits": [
+    {
+      "title": "三重県太陽光発電施設の適正導入に係るガイドライン",
+      "rank": 1,
+      "url": "https://www.city.owase.lg.jp/cmsfiles/contents/0000021/21698/01gaidorainken.pdf#page=22",
+      "reason": "市サイト掲載の県資料。太陽光発電施設に関する表。尾鷲市独自の一般案内ではない。"
+    },
+    {
+      "title": "○南委員長  おはようございます",
+      "rank": 2,
+      "url": "https://www.city.owase.lg.jp/cmsfiles/contents/0000019/19434/R3.3.19gyousei.pdf#page=23",
+      "reason": "検索結果群の判断：議会の個別事例より市掲載の県資料を優先"
+    },
+    {
+      "title": "次に、コミュニティセンター整備についてであります。",
+      "rank": 3,
+      "url": "https://www.city.owase.lg.jp/cmsfiles/contents/0000019/19450/H26.2_2kaigiroku.pdf#page=8",
+      "reason": "検索結果群の判断：議会の個別事例より市掲載の県資料を優先"
+    },
+    {
+      "title": "<4D6963726F736F667420576F7264202D2088EA94CA89EF8C7693968F89975C8E5A2E646F63>",
+      "rank": 4,
+      "url": "https://www.city.owase.lg.jp/cmsfiles/contents/0000004/4355/H26tousyo.pdf#page=97",
+      "reason": "検索結果群の判断：議会の個別事例より市掲載の県資料を優先"
+    }
+  ],
+  "views": [
+    {
+      "rank": 1,
+      "time": "2026-12-29T23:33:21+09:00",
+      "method": "web.open 検索結果参照",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    },
+    {
+      "rank": 2,
+      "time": "2026-12-29T23:33:21+09:00",
+      "method": "web.open 検索結果参照",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "decision": {
+    "rank": 1,
+    "title": "三重県太陽光発電施設の適正導入に係るガイドライン 手続き一覧 No.9",
+    "quote": "・史跡・名勝・天然記念物の国・県指定地において現状変更等を行う場合は、許可が必要です。・周知の埋蔵文化財包蔵地内の土木工事は、規模に関わらず届出・通知が必要です。（民間事業者は届出、国・地方公共団体等は通知）協議の結果、埋蔵文化財の破壊が免れないと判断された場合は、記録保存のための発掘調査が必要となり、発掘調査が終了すれば施工可となります。・工事中に遺跡を発見した場合は、届出・通知が必要です。\n相談窓口　各市町の教育委員会",
+    "note": "市サイト掲載の県資料。太陽光発電施設に関する表。尾鷲市独自の一般案内ではない。"
+  }
+}

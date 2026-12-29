@@ -389,13 +389,37 @@
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.city.ako.lg.jp/edu/soumu/event/documents/r81gijiroku.pdf#page=1",
-        "additional_check_url": null,
-        "source_status": "PDF自動抽出・該当抜粋なし"
+        "additional_check_url": "https://www.city.ako.lg.jp/kensetsu/keikaku/documents/tiensyapanf.pdf#page=5",
+        "source_status": "再検索・原文収録（対象限定）"
       },
       "paragraphs": [
         {
+          "kind": "source_title",
+          "text": "特別指定区域 4 注意事項 ②",
+          "links": [
+            {
+              "text": "特別指定区域 4 注意事項 ②",
+              "url": "https://www.city.ako.lg.jp/kensetsu/keikaku/documents/tiensyapanf.pdf#page=5"
+            }
+          ]
+        },
+        {
+          "kind": "source_type",
+          "text": "PDF"
+        },
+        {
+          "kind": "excerpt",
+          "text": "②　市内には、埋蔵文化財包蔵地が存在します。埋蔵文化財包蔵地範囲につきましては、建築工事等の着手に際して事前に市教育委員会との協議が必要となります。また、工事中に未周知の埋蔵文化財包蔵地が確認された際には、その状況を変更することなく、速やかに市教育委員会に連絡の上、その後の対応についての協議が必要となります。",
+          "links": [
+            {
+              "text": "PDF",
+              "url": "https://www.city.ako.lg.jp/kensetsu/keikaku/documents/tiensyapanf.pdf#page=5"
+            }
+          ]
+        },
+        {
           "kind": "note",
-          "text": "PDFの抽出テキストから該否照会に関する記載を特定できなかった。図表・画像を含めた記載の有無は未確定。"
+          "text": "特別指定区域の説明資料。建築工事等の事前協議と工事中の発見を区別。"
         }
       ]
     },
@@ -845,7 +869,7 @@
       "source_catalog": {
         "collected_url": "https://www.city.kato.lg.jp/material/files/group/70/R7bunkazaishingikai_kaigiroku.pdf#page=1",
         "additional_check_url": null,
-        "source_status": "PDF自動抽出・該当抜粋なし"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": [
         {

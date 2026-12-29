@@ -273,13 +273,37 @@
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.city.owase.lg.jp/cmsfiles/contents/0000022/22929/R707teireikai.pdf#page=1",
-        "additional_check_url": null,
-        "source_status": "PDF自動抽出・該当抜粋なし"
+        "additional_check_url": "https://www.city.owase.lg.jp/cmsfiles/contents/0000021/21698/01gaidorainken.pdf#page=22",
+        "source_status": "再検索・原文収録（対象限定）"
       },
       "paragraphs": [
         {
+          "kind": "source_title",
+          "text": "三重県太陽光発電施設の適正導入に係るガイドライン 手続き一覧 No.9",
+          "links": [
+            {
+              "text": "三重県太陽光発電施設の適正導入に係るガイドライン 手続き一覧 No.9",
+              "url": "https://www.city.owase.lg.jp/cmsfiles/contents/0000021/21698/01gaidorainken.pdf#page=22"
+            }
+          ]
+        },
+        {
+          "kind": "source_type",
+          "text": "PDF"
+        },
+        {
+          "kind": "excerpt",
+          "text": "・史跡・名勝・天然記念物の国・県指定地において現状変更等を行う場合は、許可が必要です。・周知の埋蔵文化財包蔵地内の土木工事は、規模に関わらず届出・通知が必要です。（民間事業者は届出、国・地方公共団体等は通知）協議の結果、埋蔵文化財の破壊が免れないと判断された場合は、記録保存のための発掘調査が必要となり、発掘調査が終了すれば施工可となります。・工事中に遺跡を発見した場合は、届出・通知が必要です。\n相談窓口　各市町の教育委員会",
+          "links": [
+            {
+              "text": "PDF",
+              "url": "https://www.city.owase.lg.jp/cmsfiles/contents/0000021/21698/01gaidorainken.pdf#page=22"
+            }
+          ]
+        },
+        {
           "kind": "note",
-          "text": "PDFの抽出テキストから該否照会に関する記載を特定できなかった。図表・画像を含めた記載の有無は未確定。"
+          "text": "市サイト掲載の県資料。太陽光発電施設に関する表。尾鷲市独自の一般案内ではない。"
         }
       ]
     },

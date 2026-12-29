@@ -1,0 +1,38 @@
+{
+  "uid": "22302",
+  "time": "2026-12-29T23:31:09+09:00",
+  "query": "site:www.town.kawazu.shizuoka.jp 河津町 \"埋蔵文化財\" (開発 OR 工事 OR 照会 OR 事前協議 OR 要綱)",
+  "service": "web.run system2_search_query",
+  "status": "ok",
+  "count": 2,
+  "hits": [
+    {
+      "title": "<tr><th>項目</th><th>内容</th></",
+      "rank": 1,
+      "url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2022/11/bukkencyousyo_cyouyuuchibaikyakukashitsuke_proposal.pdf#page=1",
+      "reason": "検索結果群の判断：売却物件固有の未調査部分に関する条件"
+    },
+    {
+      "title": "旧河津町立東小学校施設指定管理業務仕様書（以下、「本仕様書」という。）は、河津町（以下、",
+      "rank": 2,
+      "url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2025/06/siyousho.pdf#page=3",
+      "reason": "検索結果群の判断：売却物件固有の未調査部分に関する条件"
+    }
+  ],
+  "views": [
+    {
+      "rank": 1,
+      "time": "2026-12-29T23:33:21+09:00",
+      "method": "web.open 検索結果参照",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "decision": {
+    "note": "本文・検索結果の確認範囲で採録なし。売却物件固有の未調査部分に関する条件"
+  }
+}

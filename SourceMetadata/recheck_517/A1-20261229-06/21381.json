@@ -1,0 +1,50 @@
+{
+  "uid": "21381",
+  "time": "2026-12-29T23:31:09+09:00",
+  "query": "site:www.town.godo.gifu.jp 神戸町 \"埋蔵文化財\" (開発 OR 工事 OR 照会 OR 事前協議 OR 要綱)",
+  "service": "web.run system2_search_query",
+  "status": "ok",
+  "count": 4,
+  "hits": [
+    {
+      "title": "# 4　工事を中止すべき場合",
+      "rank": 1,
+      "url": "https://www.town.godo.gifu.jp/business/pdf/22_02.pdf#page=6",
+      "reason": "検索結果群の判断：工事停止・施工条件の明示"
+    },
+    {
+      "title": "2　建設工事共通仕様書",
+      "rank": 2,
+      "url": "https://www.town.godo.gifu.jp/business/pdf/22_02.pdf#page=37",
+      "reason": "検索結果群の判断：工事停止・施工条件の明示"
+    },
+    {
+      "title": "# 4　設計変更の具体例",
+      "rank": 3,
+      "url": "https://www.town.godo.gifu.jp/business/pdf/22_01.pdf#page=15",
+      "reason": "検索結果群の判断：工事停止・施工条件の明示"
+    },
+    {
+      "title": "# 6　条件明示について",
+      "rank": 4,
+      "url": "https://www.town.godo.gifu.jp/business/pdf/22_01.pdf#page=21",
+      "reason": "検索結果群の判断：工事停止・施工条件の明示"
+    }
+  ],
+  "views": [
+    {
+      "rank": 4,
+      "time": "2026-12-29T23:34:06+09:00",
+      "method": "web.open 検索結果参照",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "decision": {
+    "note": "本文・検索結果の確認範囲で採録なし。工事停止・施工条件の明示"
+  }
+}

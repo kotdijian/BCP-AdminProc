@@ -1,0 +1,20 @@
+{
+  "uid": "27321",
+  "time": "2026-12-29T23:31:09+09:00",
+  "query": "site:www.town.toyono.osaka.jp 豊能町 \"埋蔵文化財\" (開発 OR 工事 OR 照会 OR 事前協議 OR 要綱)",
+  "service": "web.run system2_search_query",
+  "status": "ok",
+  "count": 1,
+  "hits": [
+    {
+      "title": "文化財（図書の販売） | 豊能町公式ホームページ",
+      "rank": 1,
+      "url": "https://www.town.toyono.osaka.jp/kankou-bunka-sports/bunka-geijutsu/kouminkan/page000526.html",
+      "reason": "検索結果群の判断：発掘報告書"
+    }
+  ],
+  "views": [],
+  "decision": {
+    "note": "検索結果の確認範囲で採録なし。発掘報告書"
+  }
+}

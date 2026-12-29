@@ -1,0 +1,67 @@
+{
+  "uid": "22305",
+  "time": "2026-12-29T23:31:09+09:00",
+  "query": "site:www.town.matsuzaki.shizuoka.jp 松崎町 \"埋蔵文化財\" (開発 OR 工事 OR 照会 OR 事前協議 OR 要綱)",
+  "service": "web.run system2_search_query",
+  "status": "ok",
+  "count": 5,
+  "hits": [
+    {
+      "title": "0909T22 松崎町Ｈ16年９月定■２号－本文",
+      "rank": 1,
+      "url": "https://www.town.matsuzaki.shizuoka.jp/docs/2016012600266/file_contents/26-4tsuchiya.pdf#page=3",
+      "reason": "検索結果群の判断：町道の個別協議・工事中の発見時対応"
+    },
+    {
+      "title": "Microsoft Word - 深　澤　　　守",
+      "rank": 2,
+      "url": "https://www.town.matsuzaki.shizuoka.jp/docs/2019072400029/file_contents/13fukasawa.pdf#page=6",
+      "reason": "検索結果群の判断：町道の個別協議・工事中の発見時対応"
+    },
+    {
+      "title": "（51）施行区域内に農地が含まれる場合には、その農地部分については、原則として土地の造成（その処分を含む）のみを目的とするものではないこと。",
+      "rank": 3,
+      "url": "https://www.town.matsuzaki.shizuoka.jp/docs/2018091000012/file_contents/301031gizyututekikizyun.pdf#page=5",
+      "reason": "検索結果群の判断：町道の個別協議・工事中の発見時対応"
+    },
+    {
+      "title": "0909T22 松崎町Ｈ16年９月定■２号－本文",
+      "rank": 4,
+      "url": "https://www.town.matsuzaki.shizuoka.jp/docs/2016012600266/file_contents/26-4tsuchiya.pdf#page=6",
+      "reason": "検索結果群の判断：町道の個別協議・工事中の発見時対応"
+    },
+    {
+      "title": "0909T22 松崎町Ｈ16年９月定■２号－本文",
+      "rank": 5,
+      "url": "https://www.town.matsuzaki.shizuoka.jp/docs/2016012600266/file_contents/26-4tsuchiya.pdf#page=2",
+      "reason": "検索結果群の判断：町道の個別協議・工事中の発見時対応"
+    }
+  ],
+  "views": [
+    {
+      "rank": 1,
+      "time": "2026-12-29T23:33:21+09:00",
+      "method": "web.open 検索結果参照",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    },
+    {
+      "rank": 3,
+      "time": "2026-12-29T23:33:21+09:00",
+      "method": "web.open 検索結果参照",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "decision": {
+    "note": "本文・検索結果の確認範囲で採録なし。町道の個別協議・工事中の発見時対応"
+  }
+}

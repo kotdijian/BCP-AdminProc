@@ -1,0 +1,20 @@
+{
+  "batch_id": "A1-20261229-06",
+  "base": "9539c1bbb5579129088d822045e9744607e6c2d0",
+  "search_base": "af76f5b6c5d6fda444c110961679952299c0d6b2",
+  "group": "A1",
+  "scope": "公式ドメインの案内・開発手続・例規を横断。旧PDF除外。各1式、上位5件以内、関連する新規候補の本文を各2件まで確認。検索結果だけで採録しない。",
+  "queries": {
+    "21303": "site:www.town.kasamatsu.gifu.jp 笠松町 \"埋蔵文化財\" (開発 OR 工事 OR 照会 OR 事前協議 OR 要綱)",
+    "21381": "site:www.town.godo.gifu.jp 神戸町 \"埋蔵文化財\" (開発 OR 工事 OR 照会 OR 事前協議 OR 要綱)",
+    "22302": "site:www.town.kawazu.shizuoka.jp 河津町 \"埋蔵文化財\" (開発 OR 工事 OR 照会 OR 事前協議 OR 要綱)",
+    "22305": "site:www.town.matsuzaki.shizuoka.jp 松崎町 \"埋蔵文化財\" (開発 OR 工事 OR 照会 OR 事前協議 OR 要綱)",
+    "23424": "site:www.town.oharu.aichi.jp 大治町 \"埋蔵文化財\" (開発 OR 工事 OR 照会 OR 事前協議 OR 要綱)",
+    "23563": "site:www.vill.toyone.aichi.jp 豊根村 \"埋蔵文化財\" (開発 OR 工事 OR 照会 OR 事前協議 OR 要綱)",
+    "24209": "site:www.city.owase.lg.jp 尾鷲市 \"埋蔵文化財\" (開発 OR 工事 OR 照会 OR 事前協議 OR 要綱)",
+    "27321": "site:www.town.toyono.osaka.jp 豊能町 \"埋蔵文化財\" (開発 OR 工事 OR 照会 OR 事前協議 OR 要綱)",
+    "28212": "site:www.city.ako.lg.jp 赤穂市 \"埋蔵文化財\" (開発 OR 工事 OR 照会 OR 事前協議 OR 要綱)",
+    "28228": "site:www.city.kato.lg.jp 加東市 \"埋蔵文化財\" (開発 OR 工事 OR 照会 OR 事前協議 OR 要綱)"
+  },
+  "search_scope": "全82件を同じ入力版・検索条件で一括検索し、UID昇順で反映。"
+}

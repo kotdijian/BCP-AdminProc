@@ -1,0 +1,56 @@
+{
+  "uid": "28228",
+  "time": "2026-12-29T23:31:09+09:00",
+  "query": "site:www.city.kato.lg.jp 加東市 \"埋蔵文化財\" (開発 OR 工事 OR 照会 OR 事前協議 OR 要綱)",
+  "service": "web.run system2_search_query",
+  "status": "ok",
+  "count": 5,
+  "hits": [
+    {
+      "title": "航",
+      "rank": 1,
+      "url": "https://www.city.kato.lg.jp/material/files/group/86/takino10_shiryo2.pdf#page=1",
+      "reason": "検索結果群の判断：計画案の開発照会事務・個別実績。申請者の確認方法は未特定"
+    },
+    {
+      "title": "目 次今月の表紙社学園　開校P.3-5　　社学園　開校この春から同じ学校P.6-7　令和7年度　加東市予算＜かとう情報のコーナー＞P.8　コーヒー好き必見！",
+      "rank": 2,
+      "url": "https://www.city.kato.lg.jp/material/files/group/2/koho-r7-04-all-01.pdf#page=4",
+      "reason": "検索結果群の判断：計画案の開発照会事務・個別実績。申請者の確認方法は未特定"
+    },
+    {
+      "title": "# 4．施設整備の基本条件",
+      "rank": 3,
+      "url": "https://www.city.kato.lg.jp/material/files/group/77/020512kosomo2.pdf#page=13",
+      "reason": "検索結果群の判断：計画案の開発照会事務・個別実績。申請者の確認方法は未特定"
+    },
+    {
+      "title": "第3 期加東市教育振興基本計画（案）",
+      "rank": 4,
+      "url": "https://www.city.kato.lg.jp/material/files/group/67/3_ki_keikaku_pabu.pdf#page=65",
+      "reason": "検索結果群の判断：計画案の開発照会事務・個別実績。申請者の確認方法は未特定"
+    },
+    {
+      "title": "オ　社会資本整備総合交付金事業せせらぎ東条ほか設備改築詳細設計業務委託",
+      "rank": 5,
+      "url": "https://www.city.kato.lg.jp/material/files/group/19/gesui_simohanki_2024.pdf#page=4",
+      "reason": "検索結果群の判断：計画案の開発照会事務・個別実績。申請者の確認方法は未特定"
+    }
+  ],
+  "views": [
+    {
+      "rank": 4,
+      "time": "2026-12-29T23:33:21+09:00",
+      "method": "web.open 検索結果参照",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "decision": {
+    "note": "本文・検索結果の確認範囲で採録なし。計画案の開発照会事務・個別実績。申請者の確認方法は未特定"
+  }
+}

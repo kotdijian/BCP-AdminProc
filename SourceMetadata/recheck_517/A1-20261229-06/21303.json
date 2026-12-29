@@ -1,0 +1,67 @@
+{
+  "uid": "21303",
+  "time": "2026-12-29T23:31:04+09:00",
+  "query": "site:www.town.kasamatsu.gifu.jp 笠松町 \"埋蔵文化財\" (開発 OR 工事 OR 照会 OR 事前協議 OR 要綱)",
+  "service": "web.run system2_search_query",
+  "status": "ok",
+  "count": 5,
+  "hits": [
+    {
+      "title": "令和４年第１回笠松町議会定例会会議録（第２号）",
+      "rank": 1,
+      "url": "https://www.town.kasamatsu.gifu.jp/docs/2022050900015/file_contents/R04-1teireikai-2gou-R040316.pdf#page=20",
+      "reason": "検索結果群の判断：分布調査事業・個別試掘実績"
+    },
+    {
+      "title": "基本方向：2　未来へ繋ぐ心豊かな人づくりのまち",
+      "rank": 2,
+      "url": "https://www.town.kasamatsu.gifu.jp/docs/2023030600024/file_contents/file_20263161112920_1.pdf#page=11",
+      "reason": "検索結果群の判断：分布調査事業・個別試掘実績"
+    },
+    {
+      "title": "令和３年第１回笠松町議会定例会会議録（第１号）",
+      "rank": 3,
+      "url": "https://www.town.kasamatsu.gifu.jp/docs/2021060400010/file_contents/R03-1teireikai-1gou-R030303.pdf#page=33",
+      "reason": "検索結果群の判断：分布調査事業・個別試掘実績"
+    },
+    {
+      "title": "1",
+      "rank": 4,
+      "url": "https://www.town.kasamatsu.gifu.jp/docs/2023030600024/file_contents/R5jissikeikaku.pdf#page=11",
+      "reason": "検索結果群の判断：分布調査事業・個別試掘実績"
+    },
+    {
+      "title": "笠　　　　松　　　　町",
+      "rank": 5,
+      "url": "https://www.town.kasamatsu.gifu.jp/docs/2017032100019/file_contents/3000.pdf#page=28",
+      "reason": "検索結果群の判断：分布調査事業・個別試掘実績"
+    }
+  ],
+  "views": [
+    {
+      "rank": 2,
+      "time": "2026-12-29T23:32:10+09:00",
+      "method": "web.open 検索結果参照",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    },
+    {
+      "rank": 3,
+      "time": "2026-12-29T23:32:10+09:00",
+      "method": "web.open 検索結果参照",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "decision": {
+    "note": "本文・検索結果の確認範囲で採録なし。分布調査事業・個別試掘実績"
+  }
+}
