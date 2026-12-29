@@ -973,7 +973,7 @@
       "source_catalog": {
         "collected_url": "https://www.vill.nosegawa.nara.jp/top/soshiki/soumu/village_government/office_info/168.html",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },
@@ -1008,7 +1008,7 @@
       "source_catalog": {
         "collected_url": "https://www.vill.shimokitayama.nara.jp/yakuba/yakuba2-6.html",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },
@@ -1023,7 +1023,7 @@
       "source_catalog": {
         "collected_url": "https://www.vill.kamikitayama.nara.jp/kosodate_kyouiku/kyouikuiinnkai/index.html",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },
@@ -1067,7 +1067,7 @@
       "source_catalog": {
         "collected_url": "https://vill.higashiyoshino.nara.jp/contact/",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     }

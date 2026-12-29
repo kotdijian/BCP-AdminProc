@@ -1,0 +1,225 @@
+{
+  "uid": "32441",
+  "query": [
+    "site:town.shimane-kawamoto.lg.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+    "site:town.shimane-kawamoto.lg.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+    "島根県 \"川本町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+    "site:town.shimane-kawamoto.lg.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+  ],
+  "time": "2026-12-30T01:56:36+09:00",
+  "service": "web.run system2_search_query",
+  "searches": [
+    {
+      "query": "site:town.shimane-kawamoto.lg.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "time": "2026-12-30T01:56:36+09:00",
+      "count": 0,
+      "status": "zero"
+    },
+    {
+      "query": "site:town.shimane-kawamoto.lg.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "time": "2026-12-30T01:56:37+09:00",
+      "count": 3,
+      "status": "ok"
+    },
+    {
+      "query": "島根県 \"川本町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "time": "2026-12-30T01:56:38+09:00",
+      "count": 3,
+      "status": "ok"
+    },
+    {
+      "query": "site:town.shimane-kawamoto.lg.jp (\"埋蔵文化財\" OR \"包蔵地\")",
+      "time": "2026-12-30T01:56:38+09:00",
+      "count": 4,
+      "status": "ok"
+    }
+  ],
+  "hits": [
+    {
+      "rank": 1,
+      "search": 2,
+      "position": 1,
+      "title": "第１章　産業振興　～特色を活かした活力あ",
+      "url": "https://www.town.shimane-kawamoto.lg.jp/files/original/202102031250337244ab9a27b.pdf#page=37",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 2,
+      "search": 2,
+      "position": 2,
+      "title": "# 表２-４　仮置場候補地の選定に当たってのチェック項目",
+      "url": "https://www.town.shimane-kawamoto.lg.jp/files/original/20250904135454867d96420de.pdf#page=48",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 3,
+      "search": 2,
+      "position": 3,
+      "title": "# 川本町役場の電話番号と主な業務内容",
+      "url": "https://www.town.shimane-kawamoto.lg.jp/files/original/20180222140513778bab03985.pdf#page=172",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 4,
+      "search": 3,
+      "position": 1,
+      "title": "議事録1532（HP用）",
+      "url": "https://www.pref.shimane.lg.jp/education/kyoiku/iinkai/joho/iinkai_gidai/H27kaigiroku/H27_kaigiroku.data/giziroku1532.pdf#page=9",
+      "old": false,
+      "domain": false,
+      "score": 1,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 5,
+      "search": 3,
+      "position": 2,
+      "title": "島根大学教員情報検索システム",
+      "url": "https://www.staffsearch.shimane-u.ac.jp/kenkyu/search/65364eba32a3e6e5c5e195b9019dd502/detail?page=society",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 6,
+      "search": 3,
+      "position": 3,
+      "title": "島根大学教員情報検索システム-研究者情報(長谷川　博史)",
+      "url": "https://www.staffsearch.shimane-u.ac.jp/kenkyu/search/65364eba32a3e6e5c5e195b9019dd502/showprint",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 7,
+      "search": 4,
+      "position": 1,
+      "title": "５番木村議員でございます。通告書",
+      "url": "https://www.town.shimane-kawamoto.lg.jp/files/original/2021020816534295798c9c910.pdf#page=7",
+      "old": false,
+      "domain": true,
+      "score": 9,
+      "reason": "分布調査実施・試掘予定"
+    },
+    {
+      "rank": 8,
+      "search": 4,
+      "position": 2,
+      "title": "第１章　産業振興　～特色を活かした活力あ",
+      "url": "https://www.town.shimane-kawamoto.lg.jp/files/original/202102031250337244ab9a27b.pdf#page=37",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "重複"
+    },
+    {
+      "rank": 9,
+      "search": 4,
+      "position": 3,
+      "title": "（教育課　72-0594）",
+      "url": "https://www.town.shimane-kawamoto.lg.jp/files/original/20150320114932365.pdf#page=26",
+      "old": false,
+      "domain": true,
+      "score": 9,
+      "reason": "分布調査実施・試掘予定"
+    },
+    {
+      "rank": 10,
+      "search": 4,
+      "position": 4,
+      "title": "コロナ対策で、マスク着用を始め、３密等協力し、本町内での感染者が発生してないのは自",
+      "url": "https://www.town.shimane-kawamoto.lg.jp/files/original/2021062815580112522ce68bb.pdf#page=3",
+      "old": false,
+      "domain": true,
+      "score": 9,
+      "reason": "分布調査実施・試掘予定"
+    }
+  ],
+  "views": [
+    {
+      "rank": 7,
+      "time": "2026-12-30T01:56:39+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    },
+    {
+      "rank": 9,
+      "time": "2026-12-30T01:56:39+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    },
+    {
+      "rank": 10,
+      "time": "2026-12-30T01:56:39+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "count": 10,
+  "status": "ok",
+  "links": {
+    "root": {
+      "url": "https://www.town.shimane-kawamoto.lg.jp/gyosei/town_administration/board_education/kawamototyoukyouikuiinnmeibo",
+      "time": "2026-12-30T01:56:35+09:00",
+      "method": "curl",
+      "status": "ok",
+      "http": 200,
+      "redirect": "https://www.town.shimane-kawamoto.lg.jp/gyosei/town_administration/board_education/kawamototyoukyouikuiinnmeibo",
+      "sha256": "e5a18ff1d0c622477a595e7ac209d0e0cbdd15451f6a841f60f6aa6008c72c03",
+      "content_type": "text/html",
+      "ocr_pages": [],
+      "curl_code": 0
+    },
+    "candidates": [
+      {
+        "url": "https://www.town.shimane-kawamoto.lg.jp/gyosei/gyosei_education/social_education/",
+        "label": "社会教育",
+        "priority": 1,
+        "old": false,
+        "fetch": {
+          "url": "https://www.town.shimane-kawamoto.lg.jp/gyosei/gyosei_education/social_education/",
+          "time": "2026-12-30T01:56:43+09:00",
+          "method": "curl",
+          "status": "ok",
+          "http": 200,
+          "redirect": "https://www.town.shimane-kawamoto.lg.jp/gyosei/gyosei_education/social_education/",
+          "sha256": "30d1a4b4cb7f36ba960d1a1946863684987d7fc42e419f8e3f2c6214e5c4d22b",
+          "content_type": "text/html",
+          "ocr_pages": [],
+          "curl_code": 0,
+          "matches": 0
+        },
+        "reason": "関連語未検出"
+      }
+    ]
+  },
+  "decision": {
+    "note": "再探索10件（延べ）。分布調査実施・試掘予定。該否案内の原文は未採録。"
+  }
+}

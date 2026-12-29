@@ -1,0 +1,207 @@
+{
+  "uid": "30428",
+  "query": [
+    "site:town.kushimoto.wakayama.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+    "site:town.kushimoto.wakayama.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+    "和歌山県 \"串本町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+    "site:town.kushimoto.wakayama.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+  ],
+  "time": "2026-12-30T01:56:36+09:00",
+  "service": "web.run system2_search_query",
+  "searches": [
+    {
+      "query": "site:town.kushimoto.wakayama.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "time": "2026-12-30T01:56:36+09:00",
+      "count": 1,
+      "status": "ok"
+    },
+    {
+      "query": "site:town.kushimoto.wakayama.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "time": "2026-12-30T01:56:37+09:00",
+      "count": 2,
+      "status": "ok"
+    },
+    {
+      "query": "和歌山県 \"串本町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "time": "2026-12-30T01:56:38+09:00",
+      "count": 3,
+      "status": "ok"
+    },
+    {
+      "query": "site:town.kushimoto.wakayama.jp (\"埋蔵文化財\" OR \"包蔵地\")",
+      "time": "2026-12-30T01:56:38+09:00",
+      "count": 4,
+      "status": "ok"
+    }
+  ],
+  "hits": [
+    {
+      "rank": 1,
+      "search": 1,
+      "position": 1,
+      "title": "串本町公共工事の入札及び契約の適正化の促進に関する法律の規定による公表に関する事務処理要領",
+      "url": "https://www.town.kushimoto.wakayama.jp/reiki_int/reiki_honbun/r218RG00000151.html",
+      "old": false,
+      "domain": true,
+      "score": 9,
+      "reason": "他の候補を採用"
+    },
+    {
+      "rank": 2,
+      "search": 2,
+      "position": 1,
+      "title": "<tr><td>概況</td><td>4</td></tr",
+      "url": "https://www.town.kushimoto.wakayama.jp/gyosei/kushimoto-town/files/yoran_shiryo_2022.pdf#page=2",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 3,
+      "search": 2,
+      "position": 2,
+      "title": "Reiki-Base インターネット版　体系目次検索",
+      "url": "https://www.town.kushimoto.wakayama.jp/reiki_int/reiki_taikei/r_taikei_10.html",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 4,
+      "search": 3,
+      "position": 1,
+      "title": "131780 1 和歌山県埋蔵文化財調査年報 | PDF",
+      "url": "https://www.scribd.com/document/1001164238/131780-1-%E5%92%8C%E6%AD%8C%E5%B1%B1%E7%9C%8C%E5%9F%8B%E8%94%B5%E6%96%87%E5%8C%96%E8%B2%A1%E8%AA%BF%E6%9F%BB%E5%B9%B4%E5%A0%B1",
+      "old": false,
+      "domain": false,
+      "score": 5,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 5,
+      "search": 3,
+      "position": 2,
+      "title": "日本における埋蔵文化財保護行政と水中文化遺産 | 文化遺産の世界",
+      "url": "https://www.isan-no-sekai.jp/report/6646",
+      "old": false,
+      "domain": false,
+      "score": 5,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 6,
+      "search": 3,
+      "position": 3,
+      "title": "はてなアンテナ - sokkirokuのアンテナ",
+      "url": "https://a.hatena.ne.jp/sokkiroku/?gid=+%E2%82%AC%E2%84%A2419352+%E2%82%AC%E2%84%A2",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 7,
+      "search": 4,
+      "position": 1,
+      "title": "令和3年1月下旬に正法寺（中湊）裏山に発見された城跡",
+      "url": "https://www.town.kushimoto.wakayama.jp/kyouiku/syakaikyouiku/files/2021-9-No99.pdf#page=5",
+      "old": true,
+      "domain": true,
+      "score": 5,
+      "reason": "2021年9月号の案内。PDF第5頁の画像と照合。現行運用は未判定。"
+    },
+    {
+      "rank": 8,
+      "search": 4,
+      "position": 2,
+      "title": "串本IC 周辺地域活性化施設整備に関する",
+      "url": "https://www.town.kushimoto.wakayama.jp/sangyo/kensetsu/files/bosyuyokou_20221209.pdf#page=9",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 9,
+      "search": 4,
+      "position": 3,
+      "title": "を。何名に対して何名ぐらい足らないのか、最後の質問をいたしたいと思います。",
+      "url": "https://www.town.kushimoto.wakayama.jp/gikai/files/iinkai_H28.pdf#page=89",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 10,
+      "search": 4,
+      "position": 4,
+      "title": "紀南広域ごみ最終処分場　建設候補地が田辺・串本の5カ所に",
+      "url": "https://www.town.kushimoto.wakayama.jp/gyosei/kouhou/2006/files/koho_2006_6.pdf#page=6",
+      "old": false,
+      "domain": true,
+      "score": 9,
+      "reason": "他の候補を採用"
+    }
+  ],
+  "views": [
+    {
+      "rank": 1,
+      "time": "2026-12-30T01:56:39+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "text/html",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    },
+    {
+      "rank": 10,
+      "time": "2026-12-30T01:56:39+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    },
+    {
+      "rank": 7,
+      "time": "2026-12-30T01:56:39+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "count": 10,
+  "status": "ok",
+  "links": {
+    "root": {
+      "url": "https://www.town.kushimoto.wakayama.jp/gyosei/yakuba/kyouiku.html",
+      "time": "2026-12-30T01:56:35+09:00",
+      "method": "curl",
+      "status": "ok",
+      "http": 200,
+      "redirect": "https://www.town.kushimoto.wakayama.jp/gyosei/yakuba/kyouiku.html",
+      "sha256": "e0054c9aaf57e166542a9d5c1675dcf2c8299c773332d80fb1a8f6822b5719c4",
+      "content_type": "text/html",
+      "ocr_pages": [],
+      "curl_code": 0
+    },
+    "candidates": []
+  },
+  "decision": {
+    "rank": 7,
+    "title": "公民館報くしもと 第99号 p.4 稲荷山城跡 周知の埋蔵文化財包蔵地に認定",
+    "quote": "埋蔵文化財包蔵地とは、石器・土器などの遺物が出土したり、貝塚・古墳・住居跡などの遺跡が土中に埋もれている土地のことで、そのことが地域社会で認識されている土地を「周知の埋蔵文化財包蔵地」と呼びます。この土地内で土木工事等を行う場合、文化財保護法の規定に基づき、事前に届け出等が必要となりますので、町教育委員会までお問合せください。なお、周知の埋蔵文化財包蔵地所在地図については町教育委員会で確認できるほか、和歌山県地理情報システムにてＷＥＢ上で公開されています。",
+    "note": "2021年9月号の案内。PDF第5頁の画像と照合。現行運用は未判定。"
+  }
+}

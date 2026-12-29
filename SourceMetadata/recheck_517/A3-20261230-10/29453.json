@@ -1,0 +1,104 @@
+{
+  "uid": "29453",
+  "query": [
+    "site:vill.higashiyoshino.nara.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+    "site:vill.higashiyoshino.nara.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+    "奈良県 \"東吉野村\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+    "site:vill.higashiyoshino.nara.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+  ],
+  "time": "2026-12-30T01:56:36+09:00",
+  "service": "web.run system2_search_query",
+  "searches": [
+    {
+      "query": "site:vill.higashiyoshino.nara.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "time": "2026-12-30T01:56:36+09:00",
+      "count": 0,
+      "status": "zero"
+    },
+    {
+      "query": "site:vill.higashiyoshino.nara.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "time": "2026-12-30T01:56:37+09:00",
+      "count": 0,
+      "status": "zero"
+    },
+    {
+      "query": "奈良県 \"東吉野村\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "time": "2026-12-30T01:56:38+09:00",
+      "count": 4,
+      "status": "ok"
+    },
+    {
+      "query": "site:vill.higashiyoshino.nara.jp (\"埋蔵文化財\" OR \"包蔵地\")",
+      "time": "2026-12-30T01:56:38+09:00",
+      "count": 0,
+      "status": "zero"
+    }
+  ],
+  "hits": [
+    {
+      "rank": 1,
+      "search": 3,
+      "position": 1,
+      "title": "〖宇陀市〗で仲介手数料無料で家を買う方法｜新築戸建て・中古マンション・中古戸建て｜0円仲介の家タダ",
+      "url": "https://www.ietada.com/blog/entry-866524/",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 2,
+      "search": 3,
+      "position": 2,
+      "title": "歴史・文化のお知らせ｜刈谷市ホームページ",
+      "url": "https://www.city.kariya.lg.jp/kankobunka/rekishibunka/info_rekishi/index.html",
+      "old": false,
+      "domain": false,
+      "score": 6,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 3,
+      "search": 3,
+      "position": 3,
+      "title": "奈良縣 〜 の在庫検索結果 / 日本の古本屋",
+      "url": "https://www.kosho.or.jp/search/%E5%A5%88%E8%89%AF%E7%B8%A3?pageno=50",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 4,
+      "search": 3,
+      "position": 4,
+      "title": "近鉄グループホールディングス株式会社｜文化事業｜近畿文化会｜臨地講座",
+      "url": "https://blog2.kintetsu.co.jp/bunka/rinchikouza-rinchi.html?p=4",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    }
+  ],
+  "views": [],
+  "count": 4,
+  "status": "ok",
+  "links": {
+    "root": {
+      "url": "https://vill.higashiyoshino.nara.jp/contact/",
+      "time": "2026-12-30T01:56:35+09:00",
+      "method": "curl",
+      "status": "ok",
+      "http": 200,
+      "redirect": "https://vill.higashiyoshino.nara.jp/contact/",
+      "sha256": "95a7ce32257ce0cd8d65b144391b5b741196d7ebccf1c6ef455ac83c21fb0429",
+      "content_type": "text/html",
+      "ocr_pages": [],
+      "curl_code": 0
+    },
+    "candidates": []
+  },
+  "decision": {
+    "note": "再探索4件（延べ）。地元案内候補なし。該否案内の原文は未採録。"
+  }
+}

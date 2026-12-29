@@ -1,0 +1,104 @@
+{
+  "uid": "30427",
+  "query": [
+    "site:vill.kitayama.wakayama.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+    "site:vill.kitayama.wakayama.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+    "和歌山県 \"北山村\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+    "site:vill.kitayama.wakayama.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+  ],
+  "time": "2026-12-30T01:56:36+09:00",
+  "service": "web.run system2_search_query",
+  "searches": [
+    {
+      "query": "site:vill.kitayama.wakayama.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "time": "2026-12-30T01:56:36+09:00",
+      "count": 0,
+      "status": "zero"
+    },
+    {
+      "query": "site:vill.kitayama.wakayama.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "time": "2026-12-30T01:56:37+09:00",
+      "count": 0,
+      "status": "zero"
+    },
+    {
+      "query": "和歌山県 \"北山村\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "time": "2026-12-30T01:56:38+09:00",
+      "count": 4,
+      "status": "ok"
+    },
+    {
+      "query": "site:vill.kitayama.wakayama.jp (\"埋蔵文化財\" OR \"包蔵地\")",
+      "time": "2026-12-30T01:56:38+09:00",
+      "count": 0,
+      "status": "zero"
+    }
+  ],
+  "hits": [
+    {
+      "rank": 1,
+      "search": 3,
+      "position": 1,
+      "title": "131780 1 和歌山県埋蔵文化財調査年報 | PDF",
+      "url": "https://www.scribd.com/document/1001164238/131780-1-%E5%92%8C%E6%AD%8C%E5%B1%B1%E7%9C%8C%E5%9F%8B%E8%94%B5%E6%96%87%E5%8C%96%E8%B2%A1%E8%AA%BF%E6%9F%BB%E5%B9%B4%E5%A0%B1",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 2,
+      "search": 3,
+      "position": 2,
+      "title": "見出し不明 jinfor.html",
+      "url": "https://www.chugoku-shoten.com/mokuji/jmokuji/jinfor/jinfor.html",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 3,
+      "search": 3,
+      "position": 3,
+      "title": "目次・本編（PDF：6138KB）",
+      "url": "https://happylibus.com/doc/171331/%E7%9B%AE%E6%AC%A1%E3%83%BB%E6%9C%AC%E7%B7%A8%EF%BC%88pdf%EF%BC%9A6138kb%EF%BC%89",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 4,
+      "search": 3,
+      "position": 4,
+      "title": "地方史情報 - 岩田書院",
+      "url": "https://paperzz.com/doc/5505966/%E5%9C%B0%E6%96%B9%E5%8F%B2%E6%83%85%E5%A0%B1---%E5%B2%A9%E7%94%B0%E6%9B%B8%E9%99%A2",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    }
+  ],
+  "views": [],
+  "count": 4,
+  "status": "ok",
+  "links": {
+    "root": {
+      "url": "https://www.vill.kitayama.wakayama.jp/about/sosikizu.html",
+      "time": "2026-12-30T01:56:35+09:00",
+      "method": "curl",
+      "status": "ok",
+      "http": 200,
+      "redirect": "https://www.vill.kitayama.wakayama.jp/about/sosikizu.html",
+      "sha256": "654c31e5b37d1eb6055da058129973272fdf179d99d9f9f338b8df3e516f5c45",
+      "content_type": "text/html",
+      "ocr_pages": [],
+      "curl_code": 0
+    },
+    "candidates": []
+  },
+  "decision": {
+    "note": "再探索4件（延べ）。地元案内候補なし。該否案内の原文は未採録。"
+  }
+}

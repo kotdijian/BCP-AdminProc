@@ -1,0 +1,104 @@
+{
+  "uid": "29450",
+  "query": [
+    "site:vill.shimokitayama.nara.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+    "site:vill.shimokitayama.nara.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+    "奈良県 \"下北山村\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+    "site:vill.shimokitayama.nara.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+  ],
+  "time": "2026-12-30T01:56:36+09:00",
+  "service": "web.run system2_search_query",
+  "searches": [
+    {
+      "query": "site:vill.shimokitayama.nara.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "time": "2026-12-30T01:56:36+09:00",
+      "count": 0,
+      "status": "zero"
+    },
+    {
+      "query": "site:vill.shimokitayama.nara.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "time": "2026-12-30T01:56:37+09:00",
+      "count": 1,
+      "status": "ok"
+    },
+    {
+      "query": "奈良県 \"下北山村\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "time": "2026-12-30T01:56:38+09:00",
+      "count": 3,
+      "status": "ok"
+    },
+    {
+      "query": "site:vill.shimokitayama.nara.jp (\"埋蔵文化財\" OR \"包蔵地\")",
+      "time": "2026-12-30T01:56:38+09:00",
+      "count": 0,
+      "status": "zero"
+    }
+  ],
+  "hits": [
+    {
+      "rank": 1,
+      "search": 2,
+      "position": 1,
+      "title": "# 史跡大峯奥駈道保存活用計画策定業務（第１年次）仕様書",
+      "url": "https://www.vill.shimokitayama.nara.jp/oshirase/file/8514f9c32bb741ac4e71216fdea5d047688cbd7d.pdf#page=1",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 2,
+      "search": 3,
+      "position": 1,
+      "title": "注）改定概要は、現計画の構成に対して、特に、「主な拡充」「追加」を行う内容を",
+      "url": "https://www.pref.nara.jp/secure/308418/05_siryou3.pdf#page=2",
+      "old": false,
+      "domain": false,
+      "score": 1,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 3,
+      "search": 3,
+      "position": 2,
+      "title": "奈良、清掃、友達と応募OKのアルバイト・求人情報サイト〖フロム・エー ナビ〗パートの仕事も満載",
+      "url": "https://www.froma.com/prefectures/nara/job_search/oc-worktoclean/omc-a20004/prf-1013/",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 4,
+      "search": 3,
+      "position": 3,
+      "title": "入札情報サーチ（無料）｜中小企業庁APIで全国自治体の案件を無料検索",
+      "url": "https://digital-supporter.net/newbid/app/?pref=29",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    }
+  ],
+  "views": [],
+  "count": 4,
+  "status": "ok",
+  "links": {
+    "root": {
+      "url": "https://www.vill.shimokitayama.nara.jp/yakuba/yakuba2-6.html",
+      "time": "2026-12-30T01:56:35+09:00",
+      "method": "curl",
+      "status": "ok",
+      "http": 200,
+      "redirect": "https://www.vill.shimokitayama.nara.jp/yakuba/yakuba2-6.html",
+      "sha256": "39a827077c516e67226805878d72e08888272326df28e7218639bc1d84161f16",
+      "content_type": "text/html",
+      "ocr_pages": [],
+      "curl_code": 0
+    },
+    "candidates": []
+  },
+  "decision": {
+    "note": "再探索4件（延べ）。地元案内候補なし。該否案内の原文は未採録。"
+  }
+}

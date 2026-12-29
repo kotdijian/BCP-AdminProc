@@ -637,7 +637,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.yura.lg.jp/tyousei/07/2014011600164.html",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },
@@ -892,7 +892,7 @@
       "source_catalog": {
         "collected_url": "https://www.vill.kitayama.wakayama.jp/about/sosikizu.html",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },
@@ -900,16 +900,45 @@
       "municipality_code": "30428",
       "municipality_name": "串本町",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-30",
       "heading_text": "30428　串本町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.town.kushimoto.wakayama.jp/gyosei/yakuba/kyouiku.html",
-        "additional_check_url": null,
-        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
+        "additional_check_url": "https://www.town.kushimoto.wakayama.jp/kyouiku/syakaikyouiku/files/2021-9-No99.pdf#page=5",
+        "source_status": "再検索・原文収録"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "公民館報くしもと 第99号 p.4 稲荷山城跡 周知の埋蔵文化財包蔵地に認定",
+          "links": [
+            {
+              "text": "公民館報くしもと 第99号 p.4 稲荷山城跡 周知の埋蔵文化財包蔵地に認定",
+              "url": "https://www.town.kushimoto.wakayama.jp/kyouiku/syakaikyouiku/files/2021-9-No99.pdf#page=5"
+            }
+          ]
+        },
+        {
+          "kind": "source_type",
+          "text": "PDF"
+        },
+        {
+          "kind": "excerpt",
+          "text": "埋蔵文化財包蔵地とは、石器・土器などの遺物が出土したり、貝塚・古墳・住居跡などの遺跡が土中に埋もれている土地のことで、そのことが地域社会で認識されている土地を「周知の埋蔵文化財包蔵地」と呼びます。この土地内で土木工事等を行う場合、文化財保護法の規定に基づき、事前に届け出等が必要となりますので、町教育委員会までお問合せください。なお、周知の埋蔵文化財包蔵地所在地図については町教育委員会で確認できるほか、和歌山県地理情報システムにてＷＥＢ上で公開されています。",
+          "links": [
+            {
+              "text": "PDF",
+              "url": "https://www.town.kushimoto.wakayama.jp/kyouiku/syakaikyouiku/files/2021-9-No99.pdf#page=5"
+            }
+          ]
+        },
+        {
+          "kind": "note",
+          "text": "2021年9月号の案内。PDF第5頁の画像と照合。現行運用は未判定。"
+        }
+      ]
     }
   ],
   "municipality_count": 30

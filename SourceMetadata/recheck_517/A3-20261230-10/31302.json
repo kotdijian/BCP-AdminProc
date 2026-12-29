@@ -1,0 +1,284 @@
+{
+  "uid": "31302",
+  "query": [
+    "site:iwami.gr.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+    "site:iwami.gr.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+    "鳥取県 \"岩美町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+    "site:iwami.gr.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+  ],
+  "time": "2026-12-30T01:56:36+09:00",
+  "service": "web.run system2_search_query",
+  "searches": [
+    {
+      "query": "site:iwami.gr.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "time": "2026-12-30T01:56:36+09:00",
+      "count": 1,
+      "status": "ok"
+    },
+    {
+      "query": "site:iwami.gr.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "time": "2026-12-30T01:56:37+09:00",
+      "count": 1,
+      "status": "ok"
+    },
+    {
+      "query": "鳥取県 \"岩美町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "time": "2026-12-30T01:56:38+09:00",
+      "count": 4,
+      "status": "ok"
+    },
+    {
+      "query": "site:iwami.gr.jp (\"埋蔵文化財\" OR \"包蔵地\")",
+      "time": "2026-12-30T01:56:38+09:00",
+      "count": 5,
+      "status": "ok"
+    }
+  ],
+  "hits": [
+    {
+      "rank": 1,
+      "search": 1,
+      "position": 1,
+      "title": "# 中央公民館建て替え　現在地周辺で設計・地質調査の予算を決定",
+      "url": "https://www.iwami.gr.jp/secure/7249/No129.pdf#page=2",
+      "old": false,
+      "domain": true,
+      "score": 9,
+      "reason": "調査費・展示"
+    },
+    {
+      "rank": 2,
+      "search": 2,
+      "position": 1,
+      "title": "○災害廃棄物対策の推進　　○文化財の喪失防止",
+      "url": "https://www.iwami.gr.jp/secure/9974/kokudokyoujinka%20dainiki.pdf#page=54",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 3,
+      "search": 3,
+      "position": 1,
+      "title": "産業成⻑事業に係る主な法令⼿続き⼀覧",
+      "url": "https://db.pref.tottori.jp/yosan/r5hojyokinkoukai.nsf/b463d3f59debad234925755c00386b7b/cd0fd9e8e24a0ac9492589e20009fa5d/%24FILE/%EF%BC%88%E5%AE%8C%E6%88%90%E7%89%88%EF%BC%89%E7%94%A3%E6%A5%AD%E6%88%90%E9%95%B7%E4%BA%8B%E6%A5%AD%E3%81%AB%E4%BF%82%E3%82%8B%E4%B8%BB%E3%81%AA%E6%B3%95%E4%BB%A4%E6%89%8B%E7%B6%9A%E3%81%8D%E4%B8%80%E8%A6%A7.pdf#page=3",
+      "old": false,
+      "domain": false,
+      "score": 6,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 4,
+      "search": 3,
+      "position": 2,
+      "title": "申請手引き_収運・積保あり_付属書Ａ_00_表紙_（R3.3）",
+      "url": "https://www.pref.tottori.lg.jp/secure/1113097/204_Shinsei_Tebiki_Shuun_Tsumiho_Ari_A%28Sankou%29_R3.4.pdf#page=20",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 5,
+      "search": 3,
+      "position": 3,
+      "title": "<table id=\"e1\">",
+      "url": "https://nihon-kankou.or.jp/home/userfiles/files/prefecture.pdf#page=3",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 6,
+      "search": 3,
+      "position": 4,
+      "title": "鳥取市 - 役調.com",
+      "url": "https://yakucho.com/area/tottori/area_tottori/%E9%B3%A5%E5%8F%96%E5%B8%82/",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 7,
+      "search": 4,
+      "position": 1,
+      "title": "委員　そういうホテルでもあるような中央公民館もいいなと思いました。",
+      "url": "https://www.iwami.gr.jp/secure/7321/%E7%AC%AC4%E5%9B%9E%E4%BC%9A%E8%AD%B0%E9%8C%B2%EF%BC%88H27.7.29%EF%BC%89.pdf#page=11",
+      "old": false,
+      "domain": true,
+      "score": 9,
+      "reason": "調査費・展示"
+    },
+    {
+      "rank": 8,
+      "search": 4,
+      "position": 2,
+      "title": "見出し不明 kouhou202011.pdf#page=14",
+      "url": "https://www.iwami.gr.jp/secure/6062/kouhou202011.pdf#page=14",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "調査費・展示"
+    },
+    {
+      "rank": 9,
+      "search": 4,
+      "position": 3,
+      "title": "# 町民の作品展「町展 ～集まれ、いわみのアート～」",
+      "url": "https://www.iwami.gr.jp/secure/6062/kouhou202012.pdf#page=20",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 10,
+      "search": 4,
+      "position": 4,
+      "title": "～みんながつながり  力をあわせ  みんなの思いを実現するまち  岩美町～",
+      "url": "https://www.iwami.gr.jp/secure/6062/kouhou202101.pdf#page=22",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 11,
+      "search": 4,
+      "position": 5,
+      "title": "# 中央公民館建て替え　現在地周辺で設計・地質調査の予算を決定",
+      "url": "https://www.iwami.gr.jp/secure/7249/No129.pdf#page=2",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "重複"
+    }
+  ],
+  "views": [
+    {
+      "rank": 1,
+      "time": "2026-12-30T01:56:39+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    },
+    {
+      "rank": 7,
+      "time": "2026-12-30T01:56:39+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    },
+    {
+      "rank": 8,
+      "time": "2026-12-30T01:56:39+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "count": 11,
+  "status": "ok",
+  "links": {
+    "root": {
+      "url": "https://www.iwami.gr.jp/item/9954.htm",
+      "time": "2026-12-30T01:56:35+09:00",
+      "method": "curl",
+      "status": "ok",
+      "http": 200,
+      "redirect": "https://www.iwami.gr.jp/item/9954.htm",
+      "sha256": "48b370b9cb447ec49e81c9229617eaeafdd6461844e1d686ee3ffe35c23bf2d4",
+      "content_type": "text/html",
+      "ocr_pages": [],
+      "curl_code": 0
+    },
+    "candidates": [
+      {
+        "url": "https://www.iwami.gr.jp/3015.htm",
+        "label": "文化財保護委員会",
+        "priority": 2,
+        "old": false,
+        "fetch": {
+          "url": "https://www.iwami.gr.jp/3015.htm",
+          "time": "2026-12-30T01:56:41+09:00",
+          "method": "curl",
+          "status": "ok",
+          "http": 200,
+          "redirect": "https://www.iwami.gr.jp/3015.htm",
+          "sha256": "086aae51695bd20cb09873a20953fa9e534014254d24fbd7c9657ad670287759",
+          "content_type": "text/html",
+          "ocr_pages": [],
+          "curl_code": 0,
+          "matches": 0
+        },
+        "reason": "関連語未検出"
+      },
+      {
+        "url": "https://www.iwami.gr.jp/secure/9954/名簿.pdf",
+        "label": "文化財保護委員名簿",
+        "priority": 2,
+        "old": false,
+        "fetch": {
+          "url": "https://www.iwami.gr.jp/secure/9954/名簿.pdf",
+          "time": "2026-12-30T01:56:46+09:00",
+          "method": "curl + pdftotext -layout",
+          "status": "ok",
+          "http": 200,
+          "redirect": "https://www.iwami.gr.jp/secure/9954/名簿.pdf",
+          "sha256": "cfbe95d161bc25f622eecbd637dc1839aaebcf895cc462cc46fea2003a3829d4",
+          "content_type": "application/pdf",
+          "ocr_pages": [],
+          "curl_code": 0,
+          "matches": 0
+        },
+        "reason": "関連語未検出"
+      },
+      {
+        "url": "https://www.iwami.gr.jp/secure/9954/R2gijiroku.pdf",
+        "label": "令和２年度文化財保護委員会(R3.3.29)",
+        "priority": 2,
+        "old": false,
+        "reason": "候補上限外"
+      },
+      {
+        "url": "https://www.iwami.gr.jp/secure/9954/giji.pdf",
+        "label": "令和元年度文化財保護委員会(R2.2.26)",
+        "priority": 2,
+        "old": false,
+        "reason": "候補上限外"
+      },
+      {
+        "url": "https://www.iwami.gr.jp/3000.htm",
+        "label": "社会教育委員会",
+        "priority": 1,
+        "old": false,
+        "reason": "候補上限外"
+      },
+      {
+        "url": "https://www.iwami.gr.jp/1147.htm",
+        "label": "文化財・史跡案内",
+        "priority": 1,
+        "old": false,
+        "reason": "候補上限外"
+      }
+    ]
+  },
+  "decision": {
+    "note": "再探索11件（延べ）。調査費・展示。該否案内の原文は未採録。"
+  }
+}
