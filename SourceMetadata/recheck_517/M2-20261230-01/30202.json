@@ -1,0 +1,162 @@
+{
+  "uid": "30202",
+  "query": [
+    "site:city.kainan.lg.jp 海南市 工事申請 包蔵地 確認 水道",
+    "site:city.kainan.lg.jp \"埋蔵文化財\" (照会 OR 確認 OR 開発 OR 相談 OR 遺跡地図)"
+  ],
+  "service": "web.run system2_search_query",
+  "time": "2026-12-30T02:26:40+09:00",
+  "hits": [
+    {
+      "rank": 1,
+      "search": 1,
+      "position": 1,
+      "url": "https://www.city.kainan.lg.jp/kakubusho/suidobu/komuka/8904.html",
+      "title": "工務課担当事務／海南市",
+      "reason": "表題・表示情報による選外"
+    },
+    {
+      "rank": 2,
+      "search": 1,
+      "position": 2,
+      "url": "https://www.city.kainan.lg.jp/kakubusho/machizukuribu/kensetsuka/kensetsukatorikumi/1530942753274.html",
+      "title": "建設課 各班担当事務／海南市",
+      "reason": "表題・表示情報による選外"
+    },
+    {
+      "rank": 3,
+      "search": 1,
+      "position": 3,
+      "url": "https://www.city.kainan.lg.jp/kakubusho/suidobu/gyomuka/gyomukatorikumi/shinseisho.html",
+      "title": "申請書ダウンロード一覧（水道関係）／海南市",
+      "reason": "照合用。開発計画に関する調査、添付書類一覧、規則第2条第13号、他法令等の手続状況調書（PDF第80頁）と摘要欄の注記を照合。"
+    },
+    {
+      "rank": 4,
+      "search": 1,
+      "position": 4,
+      "url": "https://www.city.kainan.lg.jp/kakubusho/suidobu/gyomuka/index.html",
+      "title": "業務課／海南市",
+      "reason": "表題・表示情報による選外"
+    },
+    {
+      "rank": 5,
+      "search": 1,
+      "position": 5,
+      "url": "https://www.city.kainan.lg.jp/kurashi/suido/2886.html",
+      "title": "海南市指定給水装置工事事業者一覧表／海南市",
+      "reason": "表題・表示情報による選外"
+    },
+    {
+      "rank": 6,
+      "search": 2,
+      "position": 1,
+      "url": "https://www.city.kainan.lg.jp/material/files/group/37/R6teken.pdf#page=23",
+      "title": "海南",
+      "reason": "照合用。開発計画に関する調査、添付書類一覧、規則第2条第13号、他法令等の手続状況調書（PDF第80頁）と摘要欄の注記を照合。"
+    },
+    {
+      "rank": 7,
+      "search": 2,
+      "position": 2,
+      "url": "https://www.city.kainan.lg.jp/material/files/group/37/R7tenken.pdf#page=25",
+      "title": "令和 7 年度教育委員会の点検・評価報告書",
+      "reason": "表題・表示情報による選外"
+    },
+    {
+      "rank": 8,
+      "search": 2,
+      "position": 3,
+      "url": "https://www.city.kainan.lg.jp/material/files/group/23/20250526-1.pdf#page=18",
+      "title": "工事申請の手引き",
+      "reason": "指定資料と同じ。review参照"
+    },
+    {
+      "rank": 9,
+      "search": 2,
+      "position": 4,
+      "url": "https://www.city.kainan.lg.jp/material/files/group/5/r8yosangaiyo_jigyo.pdf#page=83",
+      "title": "海　　南　　市",
+      "reason": "表題・表示情報による選外"
+    },
+    {
+      "rank": 10,
+      "search": 2,
+      "position": 5,
+      "url": "https://www.city.kainan.lg.jp/material/files/group/5/r7yosangaiyo_zigyo.pdf#page=78",
+      "title": "## 市民交流センター運営事業",
+      "reason": "表題・表示情報による選外"
+    }
+  ],
+  "views": [
+    {
+      "rank": 6,
+      "time": "2026-12-30T02:27:07+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "http": null,
+      "sha256": null,
+      "redirect": null,
+      "content_type": "application/pdf",
+      "ocr_pages": null
+    },
+    {
+      "rank": 3,
+      "time": "2026-12-30T02:27:07+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "http": null,
+      "sha256": null,
+      "redirect": null,
+      "content_type": "text/html",
+      "ocr_pages": null
+    }
+  ],
+  "searches": [
+    {
+      "query": "site:city.kainan.lg.jp 海南市 工事申請 包蔵地 確認 水道",
+      "time": "2026-12-30T02:26:41+09:00",
+      "count": 5,
+      "status": "ok"
+    },
+    {
+      "query": "site:city.kainan.lg.jp \"埋蔵文化財\" (照会 OR 確認 OR 開発 OR 相談 OR 遺跡地図)",
+      "time": "2026-12-30T02:26:42+09:00",
+      "count": 5,
+      "status": "ok"
+    }
+  ],
+  "prior": {
+    "url": "https://www.city.kainan.lg.jp/material/files/group/23/20250526-1.pdf#page=80",
+    "time": "2026-12-30T02:26:40+09:00",
+    "method": "curl + pdftotext -layout",
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.city.kainan.lg.jp/material/files/group/23/20250526-1.pdf#page=80",
+    "sha256": "7e147f2ba588473b977a8cdfe17045c70fb3b1577e97901d5397478bc887f329",
+    "content_type": "application/pdf",
+    "ocr_pages": [],
+    "curl_code": 0
+  },
+  "count": 10,
+  "status": "ok",
+  "direct": {
+    "url": "https://www.city.kainan.lg.jp/material/files/group/23/20250526-1.pdf#page=80",
+    "time": "2026-12-30T02:26:40+09:00",
+    "method": "curl + pdftotext -layout",
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.city.kainan.lg.jp/material/files/group/23/20250526-1.pdf#page=80",
+    "sha256": "7e147f2ba588473b977a8cdfe17045c70fb3b1577e97901d5397478bc887f329",
+    "content_type": "application/pdf",
+    "ocr_pages": [],
+    "curl_code": 0
+  },
+  "review": "開発計画に関する調査、添付書類一覧、規則第2条第13号、他法令等の手続状況調書（PDF第80頁）と摘要欄の注記を照合。",
+  "decision": {
+    "rank": -1,
+    "title": "海南市 都市計画法による開発行為に関する工事申請の手引き 第１編（令和7年5月26日改訂）",
+    "quote": "開発行為を行おうとする場合は、開発計画の策定に先立ち、開発区域又はその周辺の状況について次に掲げる事項に関して調査をする必要があります。\n\n② 法令による規制の調査\n\nウ 文化財に関する調査\n・史跡・名勝・天然記念物の指定地が含まれているか\n・埋蔵文化財包蔵地が含まれているか\n\nまず、上記②の区域等に該当するかどうかを調査し、該当する場合は許可等が必要かを引続き調査してください。その結果を、他法令の手続状況調書（様式第９号）の「規制等の内容」及び「摘要」欄に記載のうえ、開発許可申請図書に添付してください。\n\n埋蔵文化財包蔵地　内　外\n\n※摘要欄には，他法令による規制がある場合に，その手続きの状況を記入し，その状況を示す書類を添付して下さい。",
+    "note": "開発許可申請者が計画策定前に区域と周辺の該当・許可の要否を調査し、様式第9号に記載して添付。文化財協議書等を求める場合あり。記入実務者や特定の照会先・地図は当該箇所で指定なし。"
+  }
+}

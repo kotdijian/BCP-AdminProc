@@ -1,0 +1,176 @@
+{
+  "uid": "22301",
+  "query": [
+    "site:town.higashiizu.lg.jp 東伊豆町 包蔵地 一覧 遺跡地図",
+    "site:town.higashiizu.lg.jp \"埋蔵文化財\" (照会 OR 確認 OR 開発 OR 相談 OR 遺跡地図)"
+  ],
+  "service": "web.run system2_search_query",
+  "time": "2026-12-30T02:26:40+09:00",
+  "hits": [
+    {
+      "rank": 1,
+      "search": 1,
+      "position": 1,
+      "url": "https://www.town.higashiizu.lg.jp/soshiki/kyouikuiinkai_jimusyoku/1/14/19/447.html",
+      "title": "東伊豆町埋蔵文化財包蔵地／東伊豆町｜満点の海・山・空は東伊豆",
+      "reason": "指定資料と同じ。review参照"
+    },
+    {
+      "rank": 2,
+      "search": 1,
+      "position": 2,
+      "url": "https://www.town.higashiizu.lg.jp/material/files/group/1/wagafurusato.pdf#page=78",
+      "title": "（静岡県指定文化財 令和３年４月２日指定）",
+      "reason": "表題・表示情報による選外"
+    },
+    {
+      "rank": 3,
+      "search": 1,
+      "position": 3,
+      "url": "https://www.town.higashiizu.lg.jp/material/files/group/6/kyo_higashiizutyousi_30mini_6.pdf#page=11",
+      "title": "2．東伊豆町埋蔵文化財包蔵地",
+      "reason": "照合用。町公式ページの表頭・末尾・リンク及び町誌の遺跡一覧を確認。所在地・時代・出土品の列挙と一般連絡先だけでは採録しない。"
+    },
+    {
+      "rank": 4,
+      "search": 1,
+      "position": 4,
+      "url": "https://www.town.higashiizu.lg.jp/material/files/group/1/kyo_zikohyoukaR0610.pdf#page=22",
+      "title": "（令和５年度分）",
+      "reason": "表題・表示情報による選外"
+    },
+    {
+      "rank": 5,
+      "search": 1,
+      "position": 5,
+      "url": "https://www.town.higashiizu.lg.jp/soshiki/zeimuka/1/2/11/358.html",
+      "title": "公図の閲覧は／東伊豆町｜満点の海・山・空は東伊豆",
+      "reason": "表題・表示情報による選外"
+    },
+    {
+      "rank": 6,
+      "search": 2,
+      "position": 1,
+      "url": "https://www.town.higashiizu.lg.jp/material/files/group/1/koho2025_12_all.pdf#page=13",
+      "title": "持続可",
+      "reason": "表題・表示情報による選外"
+    },
+    {
+      "rank": 7,
+      "search": 2,
+      "position": 2,
+      "url": "https://www.town.higashiizu.lg.jp/material/files/group/1/koho2024_12all.pdf#page=10",
+      "title": "東伊豆町の未来を考える 都会って本当に幸せになれる!?（その２）",
+      "reason": "表題・表示情報による選外"
+    },
+    {
+      "rank": 8,
+      "search": 2,
+      "position": 3,
+      "url": "https://www.town.higashiizu.lg.jp/soshiki/kikaku_cyoseika/2/11/gyouzikare/gyoujikare7/2361.html",
+      "title": "令和8年1月の東伊豆町行事予定／東伊豆町｜満点の海・山・空は東伊豆",
+      "reason": "表題・表示情報による選外"
+    }
+  ],
+  "views": [
+    {
+      "rank": 3,
+      "time": "2026-12-30T02:27:07+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "http": null,
+      "sha256": null,
+      "redirect": null,
+      "content_type": "application/pdf",
+      "ocr_pages": null
+    }
+  ],
+  "searches": [
+    {
+      "query": "site:town.higashiizu.lg.jp 東伊豆町 包蔵地 一覧 遺跡地図",
+      "time": "2026-12-30T02:26:41+09:00",
+      "count": 5,
+      "status": "ok"
+    },
+    {
+      "query": "site:town.higashiizu.lg.jp \"埋蔵文化財\" (照会 OR 確認 OR 開発 OR 相談 OR 遺跡地図)",
+      "time": "2026-12-30T02:26:42+09:00",
+      "count": 3,
+      "status": "ok"
+    }
+  ],
+  "prior": {
+    "url": "https://www.town.higashiizu.lg.jp/soshiki/kyouikuiinkai_jimusyoku/1/14/19/447.html",
+    "time": "2026-12-30T02:26:40+09:00",
+    "method": "web.open",
+    "status": "ok",
+    "http": null,
+    "sha256": null,
+    "redirect": null,
+    "content_type": "text/html",
+    "ocr_pages": null
+  },
+  "count": 8,
+  "status": "ok",
+  "direct": {
+    "url": "https://www.town.higashiizu.lg.jp/soshiki/kyouikuiinkai_jimusyoku/1/14/19/447.html",
+    "time": "2026-12-30T02:26:40+09:00",
+    "method": "curl",
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.town.higashiizu.lg.jp/soshiki/kyouikuiinkai_jimusyoku/1/14/19/447.html",
+    "sha256": "7a700e38e59bcae26330e5b8a2561b2e574f04485a1622bdae1a74177e9fe505",
+    "content_type": "text/html",
+    "ocr_pages": [],
+    "curl_code": 0
+  },
+  "extra": {
+    "time": "2026-12-30T02:28:11+09:00",
+    "query": "\"東伊豆町\" 遺跡地図 照会 埋蔵文化財 教育委員会 site:town.higashiizu.lg.jp",
+    "count": 5,
+    "status": "ok",
+    "hits": [
+      {
+        "url": "https://www.town.higashiizu.lg.jp/soshiki/kyouikuiinkai_jimusyoku/1/14/19/447.html",
+        "title": "東伊豆町埋蔵文化財包蔵地／東伊豆町｜満点の海・山・空は東伊豆",
+        "rank": 1,
+        "reason": "重複又は表示情報による選外"
+      },
+      {
+        "url": "https://www.town.higashiizu.lg.jp/material/files/group/1/kyo_zikohyoukaR0610.pdf#page=22",
+        "title": "（令和５年度分）",
+        "rank": 2,
+        "reason": "重複又は表示情報による選外"
+      },
+      {
+        "url": "https://www.town.higashiizu.lg.jp/soshiki/kyouikuiinkai_jimusyoku/1/14/history-culture/index.html",
+        "title": "わがふるさと東伊豆町／東伊豆町｜満点の海・山・空は東伊豆",
+        "rank": 3,
+        "reason": "重複又は表示情報による選外"
+      },
+      {
+        "url": "https://www.town.higashiizu.lg.jp/soshiki/kyouikuiinkai_jimusyoku/index.html",
+        "title": "教育委員会事務局／東伊豆町｜満点の海・山・空は東伊豆",
+        "rank": 4,
+        "view": {
+          "time": "2026-12-30T02:28:22+09:00",
+          "method": "web.open",
+          "status": "ok",
+          "content_type": "text/html"
+        },
+        "reason": "関連資料として照合。review参照"
+      },
+      {
+        "url": "https://www.town.higashiizu.lg.jp/material/files/group/1/wagafurusato.pdf#page=78",
+        "title": "（静岡県指定文化財 令和３年４月２日指定）",
+        "rank": 5,
+        "reason": "重複又は表示情報による選外"
+      }
+    ]
+  },
+  "review": "町公式ページの表頭・末尾・リンク及び町誌の遺跡一覧を確認。所在地・時代・出土品の列挙と一般連絡先だけでは採録しない。",
+  "decision": {
+    "note": "包蔵地一覧の下に社会教育係の連絡先あり。該否確認を促す注記や範囲図へのリンクを確認できず、未採録。",
+    "next_step": "地図又は範囲確認の案内を再確認"
+  }
+}

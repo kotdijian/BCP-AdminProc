@@ -1,0 +1,136 @@
+{
+  "batch_id": "M2-20261230-01",
+  "group": "M2",
+  "base": "73a8c35d698c6d96870f52e1c002bd368fd8fffa",
+  "names": {
+    "16321": "舟橋村",
+    "20407": "阿智村",
+    "22301": "東伊豆町",
+    "29424": "上牧町",
+    "30202": "海南市",
+    "33606": "鏡野町",
+    "33666": "美咲町",
+    "01604": "新冠町",
+    "07303": "国見町",
+    "07546": "双葉町"
+  },
+  "queries": {
+    "16321": [
+      "site:vill.funahashi.toyama.jp 舟橋村 埋蔵文化財 遺跡 地図 教育委員会",
+      "site:vill.funahashi.toyama.jp \"埋蔵文化財\" (照会 OR 確認 OR 開発 OR 相談 OR 遺跡地図)"
+    ],
+    "20407": [
+      "site:vill.achi.lg.jp 阿智村 関係法令等確認状況報告書 提出",
+      "site:vill.achi.lg.jp \"埋蔵文化財\" (照会 OR 確認 OR 開発 OR 相談 OR 遺跡地図)"
+    ],
+    "22301": [
+      "site:town.higashiizu.lg.jp 東伊豆町 包蔵地 一覧 遺跡地図",
+      "site:town.higashiizu.lg.jp \"埋蔵文化財\" (照会 OR 確認 OR 開発 OR 相談 OR 遺跡地図)"
+    ],
+    "29424": [
+      "site:town.kanmaki.nara.jp 上牧町 遺跡有無確認踏査願 開発",
+      "site:town.kanmaki.nara.jp \"埋蔵文化財\" (照会 OR 確認 OR 開発 OR 相談 OR 遺跡地図)"
+    ],
+    "30202": [
+      "site:city.kainan.lg.jp 海南市 工事申請 包蔵地 確認 水道",
+      "site:city.kainan.lg.jp \"埋蔵文化財\" (照会 OR 確認 OR 開発 OR 相談 OR 遺跡地図)"
+    ],
+    "33606": [
+      "site:town.kagamino.lg.jp 鏡野町 埋蔵文化財 届出 確認",
+      "site:town.kagamino.lg.jp \"埋蔵文化財\" (照会 OR 確認 OR 開発 OR 相談 OR 遺跡地図)"
+    ],
+    "33666": [
+      "site:town.okayama-misaki.lg.jp 美咲町 埋蔵文化財 届出 確認",
+      "site:town.okayama-misaki.lg.jp \"埋蔵文化財\" (照会 OR 確認 OR 開発 OR 相談 OR 遺跡地図)"
+    ],
+    "01604": [
+      "site:niikappu.jp 新冠町 埋蔵文化財 近接 事前協議 教育委員会",
+      "site:niikappu.jp \"埋蔵文化財\" (照会 OR 確認 OR 開発 OR 相談 OR 遺跡地図)"
+    ],
+    "07303": [
+      "site:town.kunimi.fukushima.jp 国見町 重点区域 埋蔵文化財 事前協議",
+      "site:town.kunimi.fukushima.jp \"埋蔵文化財\" (照会 OR 確認 OR 開発 OR 相談 OR 遺跡地図)"
+    ],
+    "07546": [
+      "site:town.fukushima-futaba.lg.jp 双葉町 清戸迫 B地区 事前協議",
+      "site:town.fukushima-futaba.lg.jp \"埋蔵文化財\" (照会 OR 確認 OR 開発 OR 相談 OR 遺跡地図)"
+    ]
+  },
+  "references": {
+    "16321": "https://www.vill.funahashi.toyama.jp/kaigiroku/24-9cont/24-9PDF/2gou24_9.pdf#page=7",
+    "20407": "https://www.vill.achi.lg.jp/uploaded/attachment/1730.pdf#page=2",
+    "22301": "https://www.town.higashiizu.lg.jp/soshiki/kyouikuiinkai_jimusyoku/1/14/19/447.html",
+    "29424": "https://www.town.kanmaki.nara.jp/material/files/group/16/maizobunka-22.pdf#page=6",
+    "30202": "https://www.city.kainan.lg.jp/material/files/group/23/20250526-1.pdf#page=80",
+    "33606": "https://www.town.kagamino.lg.jp/soshiki/20/1673.html",
+    "33666": "https://www.town.okayama-misaki.lg.jp/kakuka/shogaigakushu/gyomu/10/1/386.html",
+    "01604": "https://www.niikappu.jp/kurashi/kyoiku/kyoiku/inkai/documents/heisei29kyouikuiinnkaitennkennhyoukahoukokusyo.pdf#page=17",
+    "07303": "https://www.town.kunimi.fukushima.jp/uploaded/attachment/13250.pdf#page=16",
+    "07546": "https://www.town.fukushima-futaba.lg.jp/secure/17553/editfile.pdf#page=87"
+  },
+  "focus": {
+    "16321": [
+      "PDF 7頁",
+      "議会答弁の地図提示・照会対応。一般向けの案内の所在と現在の手順を確認。",
+      "16321_f8b33aed05d1d367"
+    ],
+    "20407": [
+      "PDF 2頁",
+      "関係法令等確認状況報告書の（7）。非該当確認日と担当部署欄、提出要件を確認。",
+      "20407_dcfa2bd12db5b7be"
+    ],
+    "22301": [
+      "HTML",
+      "包蔵地一覧の注記と地図への導線を確認。遺跡名の列挙だけでは採録しない。",
+      "22301_88787130c04fdebe"
+    ],
+    "29424": [
+      "PDF 6頁",
+      "報告書の個別事例。遺跡有無確認踏査願の一般的な提出要件を示す町資料を探す。",
+      "29424_3efd85d9411f3984"
+    ],
+    "30202": [
+      "PDF 80頁",
+      "工事申請の手引き。包蔵地の内外欄について記入者と確認方法の説明を確認。",
+      "30202_8335354d9f521b51"
+    ],
+    "33606": [
+      "HTML",
+      "発掘届案内。該当後の届出と、事前に該否を確認する手段の記載を区別。",
+      "33606_2087b343e55598ad"
+    ],
+    "33666": [
+      "HTML",
+      "発掘届の様式案内。該否を確認する別の案内やリンクがないか確認。",
+      "33666_9262e466f594b2b8"
+    ],
+    "01604": [
+      "PDF 17頁",
+      "OCR箇所。近接時の事前協議について年度実績と一般案内を区別し、現行資料を探す。",
+      "01604_95b43738fad3a621"
+    ],
+    "07303": [
+      "PDF 16頁",
+      "重点区域の取扱計画。事前協議の相手、適用範囲、事業者向け文言を確認。",
+      "07303_cba39b7ea0e0ad6c"
+    ],
+    "07546": [
+      "PDF 87頁",
+      "清戸迫のB地区。史跡の地区限定条件と通常の包蔵地の扱いを区別。",
+      "07546_b22a5c3e30b25942"
+    ]
+  },
+  "scope": "指定資料の前後・適用条件と公式掲載元を照合。公式ドメイン2式、各5件まで。追加本文は自治体あたり検索候補最大5件と掲載資料の直接リンクを確認。個別実績・分掌・該当後の届出だけは除外。限定条件、主体、方法、時点を区別し現行性が不明な場合は注記。",
+  "additional": {
+    "scope": "様式の提出条件、現行窓口と地図の裏付けを補足。各1式5件以内。追加を含む検索候補の本文は各5件まで。",
+    "queries": {
+      "16321": "site:funahashi.toyama.jp \"包蔵地\" 開発 事前 問合せ",
+      "20407": "阿智村 太陽光発電設備の設置等に関する条例施行規則 関係法令 事業者 第7条",
+      "22301": "\"東伊豆町\" 遺跡地図 照会 埋蔵文化財 教育委員会 site:town.higashiizu.lg.jp",
+      "29424": "site:town.kanmaki.nara.jp \"開発\" 指導要綱 文化財 包蔵地 1万",
+      "33606": "site:town.kagamino.lg.jp \"包蔵地\" 遺跡地図 事前 開発",
+      "33666": "site:town.okayama-misaki.lg.jp \"包蔵地\" 遺跡地図 事前 開発",
+      "01604": "site:niikappu.jp \"遺跡\" 工事 相談 文化財 保護 開発 届出"
+    }
+  }
+}

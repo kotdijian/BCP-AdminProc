@@ -1,0 +1,191 @@
+{
+  "uid": "16321",
+  "query": [
+    "site:vill.funahashi.toyama.jp 舟橋村 埋蔵文化財 遺跡 地図 教育委員会",
+    "site:vill.funahashi.toyama.jp \"埋蔵文化財\" (照会 OR 確認 OR 開発 OR 相談 OR 遺跡地図)"
+  ],
+  "service": "web.run system2_search_query",
+  "time": "2026-12-30T02:26:40+09:00",
+  "hits": [
+    {
+      "rank": 1,
+      "search": 1,
+      "position": 1,
+      "url": "https://www.vill.funahashi.toyama.jp/living_guide_new/08_4.html",
+      "title": "芸術・文化｜暮らし・手続き｜舟橋村",
+      "reason": "照合用。会議録第2号冊子17頁。県の包蔵地図を参考に管内図を補正。照会に応じた提示と、包蔵地内開発時の県センターへの連絡・試掘を区別。村の芸術・文化ページや他の議会資料も照合。"
+    },
+    {
+      "rank": 2,
+      "search": 1,
+      "position": 2,
+      "url": "https://www.vill.funahashi.toyama.jp/wp/wp-content/uploads/2026/03/c35c0235c8acce54fa0417dd465ba1b0.pdf#page=9",
+      "title": "第５次舟橋村総合計画後期基本計画",
+      "reason": "表題・表示情報による選外"
+    },
+    {
+      "rank": 3,
+      "search": 1,
+      "position": 3,
+      "url": "https://www.vill.funahashi.toyama.jp/kaigiroku/24-9cont/24-9PDF/2gou24_9.pdf#page=7",
+      "title": "平成２４年９月２５日（火曜日）",
+      "reason": "指定資料と同じ。review参照"
+    },
+    {
+      "rank": 4,
+      "search": 1,
+      "position": 4,
+      "url": "https://www.vill.funahashi.toyama.jp/inquiry_new/",
+      "title": "お問い合わせ｜舟橋村",
+      "reason": "表題・表示情報による選外"
+    },
+    {
+      "rank": 5,
+      "search": 1,
+      "position": 5,
+      "url": "https://www.vill.funahashi.toyama.jp/kaigiroku/27-12cont/27-12PDF/yosikawa27_12.pdf#page=1",
+      "title": "○議長（明和善一郎君）",
+      "reason": "表題・表示情報による選外"
+    },
+    {
+      "rank": 6,
+      "search": 2,
+      "position": 1,
+      "url": "https://www.vill.funahashi.toyama.jp/kaigiroku/24-9cont/24-9PDF/2gou24_9.pdf#page=6",
+      "title": "平成２４年９月２５日（火曜日）",
+      "reason": "指定資料と同じ。review参照"
+    },
+    {
+      "rank": 7,
+      "search": 2,
+      "position": 2,
+      "url": "https://www.vill.funahashi.toyama.jp/kaigiroku/24-12cont/24-12PDF/2gou24_12.pdf#page=24",
+      "title": "平成２４年１２月６日（木曜日）",
+      "reason": "照合用。会議録第2号冊子17頁。県の包蔵地図を参考に管内図を補正。照会に応じた提示と、包蔵地内開発時の県センターへの連絡・試掘を区別。村の芸術・文化ページや他の議会資料も照合。"
+    },
+    {
+      "rank": 8,
+      "search": 2,
+      "position": 3,
+      "url": "https://www.vill.funahashi.toyama.jp/kaigiroku/28-3cont/28-3PDF/2gou28_3.pdf#page=10",
+      "title": "程",
+      "reason": "表題・表示情報による選外"
+    },
+    {
+      "rank": 9,
+      "search": 2,
+      "position": 4,
+      "url": "https://www.vill.funahashi.toyama.jp/kaigiroku/24-9cont/24-9PDF/2gou24_9.pdf#page=4",
+      "title": "平成２４年９月２５日（火曜日）",
+      "reason": "指定資料と同じ。review参照"
+    },
+    {
+      "rank": 10,
+      "search": 2,
+      "position": 5,
+      "url": "https://www.vill.funahashi.toyama.jp/kaigiroku/19-9cont/19-9PDF/2gou.pdf#page=4",
+      "title": "平成１９年９月２１日（金曜日）",
+      "reason": "表題・表示情報による選外"
+    }
+  ],
+  "views": [
+    {
+      "rank": 1,
+      "time": "2026-12-30T02:27:04+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "http": null,
+      "sha256": null,
+      "redirect": null,
+      "content_type": "text/html",
+      "ocr_pages": null
+    },
+    {
+      "rank": 7,
+      "time": "2026-12-30T02:27:04+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "http": null,
+      "sha256": null,
+      "redirect": null,
+      "content_type": "application/pdf",
+      "ocr_pages": null
+    }
+  ],
+  "searches": [
+    {
+      "query": "site:vill.funahashi.toyama.jp 舟橋村 埋蔵文化財 遺跡 地図 教育委員会",
+      "time": "2026-12-30T02:26:41+09:00",
+      "count": 5,
+      "status": "ok"
+    },
+    {
+      "query": "site:vill.funahashi.toyama.jp \"埋蔵文化財\" (照会 OR 確認 OR 開発 OR 相談 OR 遺跡地図)",
+      "time": "2026-12-30T02:26:42+09:00",
+      "count": 5,
+      "status": "ok"
+    }
+  ],
+  "prior": {
+    "url": "https://www.vill.funahashi.toyama.jp/kaigiroku/24-9cont/24-9PDF/2gou24_9.pdf#page=7",
+    "time": "2026-12-30T02:26:40+09:00",
+    "method": "web.open",
+    "status": "ok",
+    "http": null,
+    "sha256": null,
+    "redirect": null,
+    "content_type": "application/pdf",
+    "ocr_pages": null
+  },
+  "count": 10,
+  "status": "ok",
+  "direct": {
+    "url": "https://www.vill.funahashi.toyama.jp/kaigiroku/24-9cont/24-9PDF/2gou24_9.pdf#page=7",
+    "time": "2026-12-30T02:26:40+09:00",
+    "method": "curl + pdftotext -layout",
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.vill.funahashi.toyama.jp/kaigiroku/24-9cont/24-9PDF/2gou24_9.pdf#page=7",
+    "sha256": "af8f1f8a90fc149d5d8758c1e3050d18608c93def7ab24e72fd687fbcdd02448",
+    "content_type": "application/pdf",
+    "ocr_pages": [],
+    "curl_code": 0
+  },
+  "extra": {
+    "time": "2026-12-30T02:28:11+09:00",
+    "query": "site:funahashi.toyama.jp \"包蔵地\" 開発 事前 問合せ",
+    "count": 3,
+    "status": "ok",
+    "hits": [
+      {
+        "url": "https://www.vill.funahashi.toyama.jp/kaigiroku/22-6cont/22-6PDF/kawasaki22_6.pdf#page=2",
+        "title": "川﨑議員（22.6）",
+        "rank": 1,
+        "view": {
+          "time": "2026-12-30T02:28:22+09:00",
+          "method": "web.open",
+          "status": "ok",
+          "content_type": "application/pdf"
+        },
+        "reason": "関連資料として照合。review参照"
+      },
+      {
+        "url": "https://www.vill.funahashi.toyama.jp/kaigiroku/24-9cont/24-9PDF/2gou24_9.pdf#page=7",
+        "title": "平成２４年９月２５日（火曜日）",
+        "rank": 2,
+        "reason": "重複又は表示情報による選外"
+      },
+      {
+        "url": "https://www.vill.funahashi.toyama.jp/kaigiroku/19-9cont/19-9PDF/2gou.pdf#page=4",
+        "title": "平成１９年９月２１日（金曜日）",
+        "rank": 3,
+        "reason": "重複又は表示情報による選外"
+      }
+    ]
+  },
+  "review": "会議録第2号冊子17頁。県の包蔵地図を参考に管内図を補正。照会に応じた提示と、包蔵地内開発時の県センターへの連絡・試掘を区別。村の芸術・文化ページや他の議会資料も照合。",
+  "decision": {
+    "note": "平成24年9月25日村議会の村長答弁で、開発業者の照会に教育委員会が地図を提示した当時の運用を確認。現行の一般向け手順を確認できず、未採録。",
+    "next_step": "現在の地図提示方法と一般向け窓口を確認"
+  }
+}

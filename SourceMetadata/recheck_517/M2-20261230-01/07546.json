@@ -1,0 +1,151 @@
+{
+  "uid": "07546",
+  "query": [
+    "site:town.fukushima-futaba.lg.jp 双葉町 清戸迫 B地区 事前協議",
+    "site:town.fukushima-futaba.lg.jp \"埋蔵文化財\" (照会 OR 確認 OR 開発 OR 相談 OR 遺跡地図)"
+  ],
+  "service": "web.run system2_search_query",
+  "time": "2026-12-30T02:26:40+09:00",
+  "hits": [
+    {
+      "rank": 1,
+      "search": 1,
+      "position": 1,
+      "url": "https://www.town.fukushima-futaba.lg.jp/secure/17553/editfile.pdf#page=106",
+      "title": "福島県双葉町教育委員会",
+      "reason": "指定資料と同じ。review参照"
+    },
+    {
+      "rank": 2,
+      "search": 1,
+      "position": 2,
+      "url": "https://www.town.fukushima-futaba.lg.jp/secure/17553/editfile.pdf#page=94",
+      "title": "福島県双葉町教育委員会",
+      "reason": "指定資料と同じ。review参照"
+    },
+    {
+      "rank": 3,
+      "search": 1,
+      "position": 3,
+      "url": "https://www.town.fukushima-futaba.lg.jp/secure/17553/editfile.pdf#page=113",
+      "title": "福島県双葉町教育委員会",
+      "reason": "指定資料と同じ。review参照"
+    },
+    {
+      "rank": 4,
+      "search": 1,
+      "position": 4,
+      "url": "https://www.town.fukushima-futaba.lg.jp/secure/17553/editfile.pdf#page=83",
+      "title": "福島県双葉町教育委員会",
+      "reason": "指定資料と同じ。review参照"
+    },
+    {
+      "rank": 5,
+      "search": 1,
+      "position": 5,
+      "url": "https://www.town.fukushima-futaba.lg.jp/secure/17553/editfile.pdf#page=112",
+      "title": "福島県双葉町教育委員会",
+      "reason": "指定資料と同じ。review参照"
+    },
+    {
+      "rank": 6,
+      "search": 2,
+      "position": 1,
+      "url": "https://www.town.fukushima-futaba.lg.jp/secure/8100/471-3.pdf#page=4",
+      "title": "# 福島県（双葉町）帰還・移住等環境整備事業計画　帰還・移住等環境整備事業等個票",
+      "reason": "照合用。計画の地区区分とPDF第87頁を照合。史跡指定範囲のＡ地区、指定地外の包蔵地のＢ地区、Ｃ地区を区別。町内全域への適用根拠とはしない。"
+    },
+    {
+      "rank": 7,
+      "search": 2,
+      "position": 2,
+      "url": "https://www.town.fukushima-futaba.lg.jp/secure/17013/008.pdf#page=12",
+      "title": "PowerPoint プレゼンテーション",
+      "reason": "表題・表示情報による選外"
+    },
+    {
+      "rank": 8,
+      "search": 2,
+      "position": 3,
+      "url": "https://www.town.fukushima-futaba.lg.jp/secure/14769/0509.pdf#page=7",
+      "title": "（「なし」",
+      "reason": "表題・表示情報による選外"
+    },
+    {
+      "rank": 9,
+      "search": 2,
+      "position": 4,
+      "url": "https://www.town.fukushima-futaba.lg.jp/secure/14769/0601.pdf#page=10",
+      "title": "令和６年１月双葉町農業委員会　定例総会会議録1.　日　時　令和６年１月２２日（月）１３時２５分開会",
+      "reason": "表題・表示情報による選外"
+    },
+    {
+      "rank": 10,
+      "search": 2,
+      "position": 5,
+      "url": "https://www.town.fukushima-futaba.lg.jp/secure/8100/47.pdf#page=5",
+      "title": "# 埋蔵文化財発掘調査事業（双葉駅西側地区）位置図",
+      "reason": "表題・表示情報による選外"
+    }
+  ],
+  "views": [
+    {
+      "rank": 6,
+      "time": "2026-12-30T02:27:04+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "http": null,
+      "sha256": null,
+      "redirect": null,
+      "content_type": "application/pdf",
+      "ocr_pages": null
+    }
+  ],
+  "searches": [
+    {
+      "query": "site:town.fukushima-futaba.lg.jp 双葉町 清戸迫 B地区 事前協議",
+      "time": "2026-12-30T02:26:41+09:00",
+      "count": 5,
+      "status": "ok"
+    },
+    {
+      "query": "site:town.fukushima-futaba.lg.jp \"埋蔵文化財\" (照会 OR 確認 OR 開発 OR 相談 OR 遺跡地図)",
+      "time": "2026-12-30T02:26:42+09:00",
+      "count": 5,
+      "status": "ok"
+    }
+  ],
+  "prior": {
+    "url": "https://www.town.fukushima-futaba.lg.jp/secure/17553/editfile.pdf#page=87",
+    "time": "2026-12-30T02:26:40+09:00",
+    "method": "curl + pdftotext -layout",
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.town.fukushima-futaba.lg.jp/secure/17553/editfile.pdf#page=87",
+    "sha256": "877675dc12c2ff4492329c3b9c016a9f64b05f4caaaaa2c800e98579e9dd19c0",
+    "content_type": "application/pdf",
+    "ocr_pages": [],
+    "curl_code": 0
+  },
+  "count": 10,
+  "status": "ok",
+  "direct": {
+    "url": "https://www.town.fukushima-futaba.lg.jp/secure/17553/editfile.pdf#page=87",
+    "time": "2026-12-30T02:26:40+09:00",
+    "method": "curl + pdftotext -layout",
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.town.fukushima-futaba.lg.jp/secure/17553/editfile.pdf#page=87",
+    "sha256": "877675dc12c2ff4492329c3b9c016a9f64b05f4caaaaa2c800e98579e9dd19c0",
+    "content_type": "application/pdf",
+    "ocr_pages": [],
+    "curl_code": 0
+  },
+  "review": "計画の地区区分とPDF第87頁を照合。史跡指定範囲のＡ地区、指定地外の包蔵地のＢ地区、Ｃ地区を区別。町内全域への適用根拠とはしない。",
+  "decision": {
+    "rank": -1,
+    "title": "史跡清戸迫横穴保存活用計画（令和8年3月）イ．Ｂ地区",
+    "quote": "周知の埋蔵文化財包蔵地である清戸迫横穴墓群と清戸迫古墳群のため、土木工事等については文化財保護法第93・94条に基づき、双葉町教育委員会と事前協議を行う。しかし、将来的に追加指定を目指す範囲であることから、現状変更の取扱いについて地権者の同意を得られた場合はＡ地区と同様の運用とする。",
+    "note": "史跡指定地外のＢ地区（清戸迫横穴墓群・清戸迫古墳群）に限定。土木工事等は双葉町教育委員会と事前協議。地権者の同意が得られた場合はＡ地区と同様の運用。"
+  }
+}

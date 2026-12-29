@@ -1,0 +1,162 @@
+{
+  "uid": "07303",
+  "query": [
+    "site:town.kunimi.fukushima.jp 国見町 重点区域 埋蔵文化財 事前協議",
+    "site:town.kunimi.fukushima.jp \"埋蔵文化財\" (照会 OR 確認 OR 開発 OR 相談 OR 遺跡地図)"
+  ],
+  "service": "web.run system2_search_query",
+  "time": "2026-12-30T02:26:40+09:00",
+  "hits": [
+    {
+      "rank": 1,
+      "search": 1,
+      "position": 1,
+      "url": "https://www.town.kunimi.fukushima.jp/uploaded/attachment/13250.pdf#page=16",
+      "title": "（７）埋蔵文化財の取扱いに関する具体的な計画",
+      "reason": "指定資料と同じ。review参照"
+    },
+    {
+      "rank": 2,
+      "search": 1,
+      "position": 2,
+      "url": "https://www.town.kunimi.fukushima.jp/uploaded/attachment/13254.pdf#page=2",
+      "title": "PowerPoint プレゼンテーション",
+      "reason": "表題・表示情報による選外"
+    },
+    {
+      "rank": 3,
+      "search": 1,
+      "position": 3,
+      "url": "https://www.town.kunimi.fukushima.jp/uploaded/attachment/13250.pdf#page=7",
+      "title": "（7）埋蔵文化財の取扱いに関する方針",
+      "reason": "指定資料と同じ。review参照"
+    },
+    {
+      "rank": 4,
+      "search": 1,
+      "position": 4,
+      "url": "https://www.town.kunimi.fukushima.jp/uploaded/attachment/10507.pdf#page=13",
+      "title": "（７）埋蔵文化財の取扱いに関する具体的な計画",
+      "reason": "表題・表示情報による選外"
+    },
+    {
+      "rank": 5,
+      "search": 1,
+      "position": 5,
+      "url": "https://www.town.kunimi.fukushima.jp/uploaded/attachment/2398.pdf#page=1",
+      "title": "第４章　重点区域の位置及び範囲",
+      "reason": "表題・表示情報による選外"
+    },
+    {
+      "rank": 6,
+      "search": 2,
+      "position": 1,
+      "url": "https://www.town.kunimi.fukushima.jp/uploaded/attachment/10502.pdf#page=190",
+      "title": "国見町歴史的風致維持向上計画",
+      "reason": "照合用。第5章の町全体に関する方針（137か所）にも協議の記載。採録部分は重点区域（69か所）。区域外の重要遺構発見時の届出と区別。「関係者事業者」は原文どおり。"
+    },
+    {
+      "rank": 7,
+      "search": 2,
+      "position": 2,
+      "url": "https://www.town.kunimi.fukushima.jp/uploaded/attachment/7498.pdf#page=19",
+      "title": "進捗評価シート（様式1-4）",
+      "reason": "表題・表示情報による選外"
+    },
+    {
+      "rank": 8,
+      "search": 2,
+      "position": 3,
+      "url": "https://www.town.kunimi.fukushima.jp/uploaded/attachment/14128.pdf#page=37",
+      "title": "# 令和6年度「町内遺跡発掘調査事業」の成果",
+      "reason": "照合用。第5章の町全体に関する方針（137か所）にも協議の記載。採録部分は重点区域（69か所）。区域外の重要遺構発見時の届出と区別。「関係者事業者」は原文どおり。"
+    },
+    {
+      "rank": 9,
+      "search": 2,
+      "position": 4,
+      "url": "https://www.town.kunimi.fukushima.jp/uploaded/attachment/2214.pdf#page=1",
+      "title": "◆日",
+      "reason": "表題・表示情報による選外"
+    },
+    {
+      "rank": 10,
+      "search": 2,
+      "position": 5,
+      "url": "https://www.town.kunimi.fukushima.jp/uploaded/attachment/12219.pdf#page=16",
+      "title": "令和５年度進行管理・評価シート",
+      "reason": "表題・表示情報による選外"
+    }
+  ],
+  "views": [
+    {
+      "rank": 8,
+      "time": "2026-12-30T02:27:04+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "http": null,
+      "sha256": null,
+      "redirect": null,
+      "content_type": "application/pdf",
+      "ocr_pages": null
+    },
+    {
+      "rank": 6,
+      "time": "2026-12-30T02:27:04+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "http": null,
+      "sha256": null,
+      "redirect": null,
+      "content_type": "application/pdf",
+      "ocr_pages": null
+    }
+  ],
+  "searches": [
+    {
+      "query": "site:town.kunimi.fukushima.jp 国見町 重点区域 埋蔵文化財 事前協議",
+      "time": "2026-12-30T02:26:41+09:00",
+      "count": 5,
+      "status": "ok"
+    },
+    {
+      "query": "site:town.kunimi.fukushima.jp \"埋蔵文化財\" (照会 OR 確認 OR 開発 OR 相談 OR 遺跡地図)",
+      "time": "2026-12-30T02:26:42+09:00",
+      "count": 5,
+      "status": "ok"
+    }
+  ],
+  "prior": {
+    "url": "https://www.town.kunimi.fukushima.jp/uploaded/attachment/13250.pdf#page=16",
+    "time": "2026-12-30T02:26:40+09:00",
+    "method": "curl + pdftotext -layout",
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.town.kunimi.fukushima.jp/uploaded/attachment/13250.pdf#page=16",
+    "sha256": "24b4f46d06b074e096e2edc0e2792ced219800cd6e8d22e91f01309f183bb10b",
+    "content_type": "application/pdf",
+    "ocr_pages": [],
+    "curl_code": 0
+  },
+  "count": 10,
+  "status": "ok",
+  "direct": {
+    "url": "https://www.town.kunimi.fukushima.jp/uploaded/attachment/13250.pdf#page=16",
+    "time": "2026-12-30T02:26:40+09:00",
+    "method": "curl + pdftotext -layout",
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.town.kunimi.fukushima.jp/uploaded/attachment/13250.pdf#page=16",
+    "sha256": "24b4f46d06b074e096e2edc0e2792ced219800cd6e8d22e91f01309f183bb10b",
+    "content_type": "application/pdf",
+    "ocr_pages": [],
+    "curl_code": 0
+  },
+  "review": "第5章の町全体に関する方針（137か所）にも協議の記載。採録部分は重点区域（69か所）。区域外の重要遺構発見時の届出と区別。「関係者事業者」は原文どおり。",
+  "decision": {
+    "rank": -1,
+    "title": "国見町歴史的風致維持向上計画 第5章 埋蔵文化財の取扱いに関する具体的な計画",
+    "quote": "重点区域内における「周知の埋蔵文化財包蔵地」は、69か所存在しており、文化財保護法に基づいた保護措置が求められる。周知の埋蔵文化財包蔵地において土木工事等を行う際の届出や、それ以外の場所における歴史を理解する上で重要な遺構が発見された場合の届出等について、その制度周知を行うとともに、適切な保存が図られるよう、開発に係る関係者事業者と事前協議を行う。届出・通知に対する福島県教育委員会の勧告・指示に基づき、事業者とともに国見町教育委員会での適切な対応を行う。",
+    "note": "重点区域の保存計画で町が開発関係者・事業者と事前協議する方針。県教委の勧告・指示に基づき町教委と事業者が対応。事業者に全件照会を求める文言や照会手段は未確認。"
+  }
+}

@@ -1,0 +1,261 @@
+{
+  "uid": "01604",
+  "query": [
+    "site:niikappu.jp 新冠町 埋蔵文化財 近接 事前協議 教育委員会",
+    "site:niikappu.jp \"埋蔵文化財\" (照会 OR 確認 OR 開発 OR 相談 OR 遺跡地図)"
+  ],
+  "service": "web.run system2_search_query",
+  "time": "2026-12-30T02:26:40+09:00",
+  "hits": [
+    {
+      "rank": 1,
+      "search": 1,
+      "position": 1,
+      "url": "https://www.niikappu.jp/kurashi/kyoiku/kyoiku/inkai/documents/heisei29kyouikuiinnkaitennkennhyoukahoukokusyo.pdf#page=17",
+      "title": "平成28年度（平成27年度対象）教育委員会点検・評価報告書平成28年9月新冠町教育委員会",
+      "reason": "指定資料と同じ。review参照"
+    },
+    {
+      "rank": 2,
+      "search": 1,
+      "position": 2,
+      "url": "https://niikappu.jp/gyose/kakuka/kyouiku.html",
+      "title": "教育委員会管理課｜新冠町",
+      "reason": "表題・表示情報による選外"
+    },
+    {
+      "rank": 3,
+      "search": 1,
+      "position": 3,
+      "url": "https://www.niikappu.jp/kurashi/kyoiku/kyoiku/inkai/2018-0704-1047-41.html",
+      "title": "教育委員会・各種会議の開催について｜新冠町",
+      "reason": "表題・表示情報による選外"
+    },
+    {
+      "rank": 4,
+      "search": 1,
+      "position": 4,
+      "url": "https://niikappu.jp/kurashi/kyoiku/kyoiku/inkai/hyoka.html",
+      "title": "点検・評価｜新冠町",
+      "reason": "照合用。表紙とPDF第17頁（冊子16頁）を画像で照合。日高自動車道工事の近接時協議と、その他工事予定区域に所在する場合の事前協議・関係調査を区別。新しい報告書の冊子32頁及び発掘解説も参照。"
+    },
+    {
+      "rank": 5,
+      "search": 1,
+      "position": 5,
+      "url": "https://www.niikappu.jp/gyose/kakuka/shakai.html",
+      "title": "教育委員会社会教育課｜新冠町",
+      "reason": "照合用。表紙とPDF第17頁（冊子16頁）を画像で照合。日高自動車道工事の近接時協議と、その他工事予定区域に所在する場合の事前協議・関係調査を区別。新しい報告書の冊子32頁及び発掘解説も参照。"
+    },
+    {
+      "rank": 6,
+      "search": 2,
+      "position": 1,
+      "url": "https://niikappu.jp/kurashi/kyoiku/kyoiku/inkai/documents/h27kyouikuhyouka.pdf#page=19",
+      "title": "<826732378BB388E788CF88F589EF955D89BF816990568DC58F4994C58145955C8E86816A31>",
+      "reason": "表題・表示情報による選外"
+    },
+    {
+      "rank": 7,
+      "search": 2,
+      "position": 2,
+      "url": "https://www.niikappu.jp/kurashi/kyoiku/kyoiku/inkai/documents/heisei29kyouikuiinnkaitennkennhyoukahoukokusyo.pdf#page=17",
+      "title": "平成28年度（平成27年度対象）教育委員会点検・評価報告書平成28年9月新冠町教育委員会",
+      "reason": "指定資料と同じ。review参照"
+    },
+    {
+      "rank": 8,
+      "search": 2,
+      "position": 3,
+      "url": "https://www.niikappu.jp/kurashi/kyoiku/kyoiku/inkai/documents/H25kyouikuiinkaihyouka.pdf#page=15",
+      "title": "新冠町の教育に関する事務の管理及び",
+      "reason": "照合用。表紙とPDF第17頁（冊子16頁）を画像で照合。日高自動車道工事の近接時協議と、その他工事予定区域に所在する場合の事前協議・関係調査を区別。新しい報告書の冊子32頁及び発掘解説も参照。"
+    },
+    {
+      "rank": 9,
+      "search": 2,
+      "position": 4,
+      "url": "https://www.niikappu.jp/shokai/gaiyo/documents/dai5-ctiyseu-syashin-small.pdf#page=11",
+      "title": "音楽・芸術文化活動の推進",
+      "reason": "表題・表示情報による選外"
+    },
+    {
+      "rank": 10,
+      "search": 2,
+      "position": 5,
+      "url": "https://www.niikappu.jp/shokai/gaiyo/documents/youran-syashin2017.pdf#page=11",
+      "title": "音楽・芸術文化活動の推進",
+      "reason": "表題・表示情報による選外"
+    }
+  ],
+  "views": [
+    {
+      "rank": 5,
+      "time": "2026-12-30T02:27:04+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "http": null,
+      "sha256": null,
+      "redirect": null,
+      "content_type": "text/html",
+      "ocr_pages": null
+    },
+    {
+      "rank": 8,
+      "time": "2026-12-30T02:27:04+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "http": null,
+      "sha256": null,
+      "redirect": null,
+      "content_type": "application/pdf",
+      "ocr_pages": null
+    },
+    {
+      "rank": 4,
+      "time": "2026-12-30T02:27:04+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "http": null,
+      "sha256": null,
+      "redirect": null,
+      "content_type": "text/html",
+      "ocr_pages": null
+    }
+  ],
+  "searches": [
+    {
+      "query": "site:niikappu.jp 新冠町 埋蔵文化財 近接 事前協議 教育委員会",
+      "time": "2026-12-30T02:26:41+09:00",
+      "count": 5,
+      "status": "ok"
+    },
+    {
+      "query": "site:niikappu.jp \"埋蔵文化財\" (照会 OR 確認 OR 開発 OR 相談 OR 遺跡地図)",
+      "time": "2026-12-30T02:26:42+09:00",
+      "count": 5,
+      "status": "ok"
+    }
+  ],
+  "prior": {
+    "url": "https://www.niikappu.jp/kurashi/kyoiku/kyoiku/inkai/documents/heisei29kyouikuiinnkaitennkennhyoukahoukokusyo.pdf#page=17",
+    "time": "2026-12-30T02:26:40+09:00",
+    "method": "web.open",
+    "status": "ok",
+    "http": null,
+    "sha256": null,
+    "redirect": null,
+    "content_type": "application/pdf",
+    "ocr_pages": null
+  },
+  "count": 10,
+  "status": "ok",
+  "direct": {
+    "url": "https://www.niikappu.jp/kurashi/kyoiku/kyoiku/inkai/documents/heisei29kyouikuiinnkaitennkennhyoukahoukokusyo.pdf#page=17",
+    "time": "2026-12-30T02:26:40+09:00",
+    "method": "curl + pdftotext -layout + pdftoppm",
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.niikappu.jp/kurashi/kyoiku/kyoiku/inkai/documents/heisei29kyouikuiinnkaitennkennhyoukahoukokusyo.pdf#page=17",
+    "sha256": "80358171c105c72e800b12287d5c5a48dde38950d7bcf1ee3d2c0a0b3874617d",
+    "content_type": "application/pdf",
+    "ocr_pages": [],
+    "curl_code": 0,
+    "note": "テキスト層は抽出不能。画像で確認。"
+  },
+  "linked": [
+    {
+      "parent": "016044",
+      "label": "新冠町の教育に関する事務の管理および執行の状況の点検および評価報告書～令和8年度分(4170KB)",
+      "url": "https://niikappu.jp/kurashi/kyoiku/kyoiku/inkai/documents/hyoukaR8.pdf",
+      "time": "2026-12-30T02:27:41+09:00",
+      "status": "error",
+      "method": "web.click",
+      "content_type": "application/pdf"
+    }
+  ],
+  "extra": {
+    "time": "2026-12-30T02:28:11+09:00",
+    "query": "site:niikappu.jp \"遺跡\" 工事 相談 文化財 保護 開発 届出",
+    "count": 5,
+    "status": "ok",
+    "hits": [
+      {
+        "url": "https://www.niikappu.jp/gyose/koho/kohoshi/documents/k703all.pdf#page=3",
+        "title": "# P3　発掘調査はなぜ、どのようにして行うの？",
+        "rank": 1,
+        "view": {
+          "time": "2026-12-30T02:28:22+09:00",
+          "method": "web.open",
+          "status": "ok",
+          "content_type": "application/pdf"
+        },
+        "reason": "関連資料として照合。review参照"
+      },
+      {
+        "url": "https://www.niikappu.jp/gyose/koho/kohoshi/documents/k703-3.pdf#page=1",
+        "title": "◆発掘調査はなぜ、どのようにして行うの？◆",
+        "rank": 2,
+        "view": {
+          "time": "2026-12-30T02:28:22+09:00",
+          "method": "web.open",
+          "status": "ok",
+          "content_type": "application/pdf"
+        },
+        "reason": "関連資料として照合。review参照"
+      },
+      {
+        "url": "https://niikappu.jp/kurashi/kyoiku/kyoiku/inkai/documents/h27kyouikuhyouka.pdf#page=38",
+        "title": "<826732378BB388E788CF88F589EF955D89BF816990568DC58F4994C58145955C8E86816A31>",
+        "rank": 3,
+        "reason": "重複又は表示情報による選外"
+      },
+      {
+        "url": "https://www.niikappu.jp/kurashi/kyoiku/kyoiku/inkai/documents/H25kyouikuiinkaihyouka.pdf#page=15",
+        "title": "新冠町の教育に関する事務の管理及び",
+        "rank": 4,
+        "reason": "重複又は表示情報による選外"
+      },
+      {
+        "url": "https://www.niikappu.jp/kurashi/kyoiku/bunka-sports/kyoud/documents/hakkutu.pdf#page=1",
+        "title": "校正_作業員募集チラシ",
+        "rank": 5,
+        "reason": "重複又は表示情報による選外"
+      }
+    ]
+  },
+  "attachment": {
+    "url": "https://niikappu.jp/kurashi/kyoiku/kyoiku/inkai/documents/hyoukaR8.pdf",
+    "time": "2026-12-30T02:27:56+09:00",
+    "method": "curl + pdftoppm",
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://niikappu.jp/kurashi/kyoiku/kyoiku/inkai/documents/hyoukaR8.pdf",
+    "sha256": "b7b854d9fb818a4790c833ea3cdd2a5e3d07e2850294bf67401a99c2409f22e3",
+    "content_type": "application/pdf",
+    "ocr_pages": [],
+    "curl_code": 0,
+    "image_pages": [
+      2,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37
+    ],
+    "note": "目次と社会教育課の見出しを確認。郷土資料館事業は第33頁で本文確認。"
+  },
+  "review": "表紙とPDF第17頁（冊子16頁）を画像で照合。日高自動車道工事の近接時協議と、その他工事予定区域に所在する場合の事前協議・関係調査を区別。新しい報告書の冊子32頁及び発掘解説も参照。",
+  "decision": {
+    "note": "平成28年度（平成27年度対象）点検・評価報告書の近接協議は道路事業等の実績欄。令和8年度分の郷土資料館事業と町広報でも現行の一般照会方法は確認できず、未採録。",
+    "next_step": "現行の開発事業者向け照会先と近接条件を確認"
+  },
+  "image_pages": [
+    1,
+    17
+  ]
+}

@@ -1,0 +1,209 @@
+{
+  "uid": "29424",
+  "query": [
+    "site:town.kanmaki.nara.jp 上牧町 遺跡有無確認踏査願 開発",
+    "site:town.kanmaki.nara.jp \"埋蔵文化財\" (照会 OR 確認 OR 開発 OR 相談 OR 遺跡地図)"
+  ],
+  "service": "web.run system2_search_query",
+  "time": "2026-12-30T02:26:40+09:00",
+  "hits": [
+    {
+      "rank": 1,
+      "search": 1,
+      "position": 1,
+      "url": "https://www.town.kanmaki.nara.jp/material/files/group/16/maizobunka-22.pdf#page=6",
+      "title": "上牧町発掘調査報告書第３集",
+      "reason": "指定資料と同じ。review参照"
+    },
+    {
+      "rank": 2,
+      "search": 1,
+      "position": 2,
+      "url": "https://www.town.kanmaki.nara.jp/material/files/group/16/maizobunka-22.pdf#page=12",
+      "title": "上牧町発掘調査報告書第３集",
+      "reason": "指定資料と同じ。review参照"
+    },
+    {
+      "rank": 3,
+      "search": 1,
+      "position": 3,
+      "url": "https://www.town.kanmaki.nara.jp/material/files/group/16/maizobunka-22.pdf#page=14",
+      "title": "上牧町発掘調査報告書第３集",
+      "reason": "指定資料と同じ。review参照"
+    },
+    {
+      "rank": 4,
+      "search": 1,
+      "position": 4,
+      "url": "https://www.town.kanmaki.nara.jp/material/files/group/16/kkkht-h.pdf#page=12",
+      "title": "第Ⅰ章　調査の経緯と経過",
+      "reason": "照合用。報告書第6頁の県教育長宛・町教委への提出とその後の新規登録を確認。町の住宅地等開発事業及び小規模住宅地等開発事業の指導要綱も確認。個別例の面積条件は一般化しない。"
+    },
+    {
+      "rank": 5,
+      "search": 1,
+      "position": 5,
+      "url": "https://www.town.kanmaki.nara.jp/choseijoho/yakusho_madoguchiannai/index.html",
+      "title": "町役場のご案内／上牧町ホームページ",
+      "reason": "表題・表示情報による選外"
+    },
+    {
+      "rank": 6,
+      "search": 2,
+      "position": 1,
+      "url": "https://www.town.kanmaki.nara.jp/material/files/group/16/maizobunka-22.pdf#page=12",
+      "title": "上牧町発掘調査報告書第３集",
+      "reason": "指定資料と同じ。review参照"
+    },
+    {
+      "rank": 7,
+      "search": 2,
+      "position": 2,
+      "url": "https://www.town.kanmaki.nara.jp/material/files/group/16/maizobunka-22.pdf#page=6",
+      "title": "上牧町発掘調査報告書第３集",
+      "reason": "指定資料と同じ。review参照"
+    },
+    {
+      "rank": 8,
+      "search": 2,
+      "position": 3,
+      "url": "https://www.town.kanmaki.nara.jp/soshiki/shakai_kyoiku/gyomu/rekishi_bunkazai/1174.html",
+      "title": "文化財／上牧町ホームページ",
+      "reason": "照合用。報告書第6頁の県教育長宛・町教委への提出とその後の新規登録を確認。町の住宅地等開発事業及び小規模住宅地等開発事業の指導要綱も確認。個別例の面積条件は一般化しない。"
+    },
+    {
+      "rank": 9,
+      "search": 2,
+      "position": 4,
+      "url": "https://www.town.kanmaki.nara.jp/material/files/group/16/kataokajouato-4kaime.pdf#page=9",
+      "title": "第４回　上牧町片岡城跡活用検討委員会【議事録】日　時：令和６年１０月３０日（水）　午後２時から４時",
+      "reason": "表題・表示情報による選外"
+    }
+  ],
+  "views": [
+    {
+      "rank": 8,
+      "time": "2026-12-30T02:27:07+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "http": null,
+      "sha256": null,
+      "redirect": null,
+      "content_type": "text/html",
+      "ocr_pages": null
+    },
+    {
+      "rank": 4,
+      "time": "2026-12-30T02:27:07+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "http": null,
+      "sha256": null,
+      "redirect": null,
+      "content_type": "application/pdf",
+      "ocr_pages": null
+    }
+  ],
+  "searches": [
+    {
+      "query": "site:town.kanmaki.nara.jp 上牧町 遺跡有無確認踏査願 開発",
+      "time": "2026-12-30T02:26:41+09:00",
+      "count": 5,
+      "status": "ok"
+    },
+    {
+      "query": "site:town.kanmaki.nara.jp \"埋蔵文化財\" (照会 OR 確認 OR 開発 OR 相談 OR 遺跡地図)",
+      "time": "2026-12-30T02:26:42+09:00",
+      "count": 4,
+      "status": "ok"
+    }
+  ],
+  "prior": {
+    "url": "https://www.town.kanmaki.nara.jp/material/files/group/16/maizobunka-22.pdf#page=6",
+    "time": "2026-12-30T02:26:40+09:00",
+    "method": "web.open",
+    "status": "error",
+    "http": null,
+    "sha256": null,
+    "redirect": null,
+    "content_type": null,
+    "ocr_pages": null
+  },
+  "count": 9,
+  "status": "ok",
+  "direct": {
+    "url": "https://www.town.kanmaki.nara.jp/material/files/group/16/maizobunka-22.pdf#page=6",
+    "time": "2026-12-30T02:26:40+09:00",
+    "method": "curl + pdftotext -layout",
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.town.kanmaki.nara.jp/material/files/group/16/maizobunka-22.pdf#page=6",
+    "sha256": "164989e5fc45e73c9e91e3a8cfb13db061f44fa101d2175439e70c040896a18a",
+    "content_type": "application/pdf",
+    "ocr_pages": [],
+    "curl_code": 0
+  },
+  "extra": {
+    "time": "2026-12-30T02:28:11+09:00",
+    "query": "site:town.kanmaki.nara.jp \"開発\" 指導要綱 文化財 包蔵地 1万",
+    "count": 3,
+    "status": "ok",
+    "hits": [
+      {
+        "url": "https://www.town.kanmaki.nara.jp/material/files/group/16/maizobunka-22.pdf#page=6",
+        "title": "上牧町発掘調査報告書第３集",
+        "rank": 1,
+        "reason": "重複又は表示情報による選外"
+      },
+      {
+        "url": "https://www.town.kanmaki.nara.jp/material/files/group/7/kaihatu.pdf#page=1",
+        "title": "上牧町住宅地等開発事業に関する指導要綱（検索見出し文字化け、掲載ページで照合）",
+        "rank": 2,
+        "view": {
+          "time": "2026-12-30T02:28:22+09:00",
+          "method": "web.open",
+          "status": "ok",
+          "content_type": "application/pdf"
+        },
+        "reason": "関連資料として照合。review参照"
+      },
+      {
+        "url": "https://www.town.kanmaki.nara.jp/soshiki/machizukuri/gyomu/toshikeikaku/4272.html",
+        "title": "上牧町住宅地等開発事業に関する指導要綱／上牧町ホームページ",
+        "rank": 3,
+        "view": {
+          "time": "2026-12-30T02:28:22+09:00",
+          "method": "web.open",
+          "status": "ok",
+          "content_type": "text/html"
+        },
+        "reason": "関連資料として照合。review参照"
+      }
+    ]
+  },
+  "linked": [
+    {
+      "parent": "29424x3",
+      "label": "上牧町住宅地等開発事業に関する指導要綱(昭和55年4月1日要綱第1号) (PDFファイル: 206.0KB)",
+      "url": "https://www.town.kanmaki.nara.jp/material/files/group/7/kaihatu.pdf",
+      "time": "2026-12-30T02:28:39+09:00",
+      "status": "ok",
+      "method": "web.click",
+      "content_type": "application/pdf"
+    },
+    {
+      "parent": "29424x3",
+      "label": "上牧町小規模住宅地等開発事業に関する指導要綱(昭和55年4月1日要綱第2号) (PDFファイル: 123.9KB)",
+      "url": "https://www.town.kanmaki.nara.jp/material/files/group/7/syoukibo.pdf",
+      "time": "2026-12-30T02:28:40+09:00",
+      "status": "ok",
+      "method": "web.click",
+      "content_type": "application/pdf"
+    }
+  ],
+  "review": "報告書第6頁の県教育長宛・町教委への提出とその後の新規登録を確認。町の住宅地等開発事業及び小規模住宅地等開発事業の指導要綱も確認。個別例の面積条件は一般化しない。",
+  "decision": {
+    "note": "平成22年度報告書では包蔵地外107,563㎡の事業で1万㎡超を理由とする踏査願提出例を確認。町の一般的な提出要件は確認できず、未採録。",
+    "next_step": "現行の踏査願の提出条件・様式を確認"
+  }
+}

@@ -84,6 +84,13 @@ def check(r):
         assert r["direct"]["url"]==p["references"][u]==r["prior"]["url"]
         assert r["review"] and r["direct"]["time"] and r["prior"]["time"]
         assert len(set(v["rank"] for v in r["views"]))==len(r["views"])
+        extra=p.get("additional",{}).get("queries",{}).get(u)
+        if extra:
+            e=r["extra"]
+            assert extra==e["query"] and e["time"] and e["count"]==len(e["hits"])<=5
+            assert e["status"]==("ok" if e["count"] else "zero")
+            assert all(h["rank"]==i and h["title"] and h["reason"] for i,h in enumerate(e["hits"],1))
+            assert len(r["views"])+sum("view" in h for h in e["hits"])<=5
     if routes:
         assert [v["url"] for v in r["routes"] if v["depth"] is None] == p["retry"][u]
         assert [v["url"] for v in r["routes"] if v["depth"]==0] == [p["tops"][u]]

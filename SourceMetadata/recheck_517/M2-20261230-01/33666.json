@@ -1,0 +1,184 @@
+{
+  "uid": "33666",
+  "query": [
+    "site:town.okayama-misaki.lg.jp 美咲町 埋蔵文化財 届出 確認",
+    "site:town.okayama-misaki.lg.jp \"埋蔵文化財\" (照会 OR 確認 OR 開発 OR 相談 OR 遺跡地図)"
+  ],
+  "service": "web.run system2_search_query",
+  "time": "2026-12-30T02:26:40+09:00",
+  "hits": [
+    {
+      "rank": 1,
+      "search": 1,
+      "position": 1,
+      "url": "https://www.town.okayama-misaki.lg.jp/kakuka/shogaigakushu/gyomu/10/1/386.html",
+      "title": "埋蔵文化財発掘届(様式)／美咲町ホームページ",
+      "reason": "指定資料と同じ。review参照"
+    },
+    {
+      "rank": 2,
+      "search": 1,
+      "position": 2,
+      "url": "https://www.town.okayama-misaki.lg.jp/kakuka/somu/gyomu/7/1/index.html",
+      "title": "役所・窓口案内／美咲町ホームページ",
+      "reason": "表題・表示情報による選外"
+    },
+    {
+      "rank": 3,
+      "search": 1,
+      "position": 3,
+      "url": "https://www.town.okayama-misaki.lg.jp/gyoseijoho/gaiyo/3/3402.html",
+      "title": "各課のご案内／美咲町ホームページ",
+      "reason": "表題・表示情報による選外"
+    },
+    {
+      "rank": 4,
+      "search": 1,
+      "position": 4,
+      "url": "https://www.town.okayama-misaki.lg.jp/kanko-bunka-sports/rekishi-bunkazai/index.html",
+      "title": "歴史・文化財／美咲町ホームページ",
+      "reason": "照合用。届出・通知様式のRTF文字列を部分抽出し、添付地図・遺跡名や指示事項の記入欄を確認。関係法令一覧も工事の届出のみ。"
+    },
+    {
+      "rank": 5,
+      "search": 1,
+      "position": 5,
+      "url": "https://www.town.okayama-misaki.lg.jp/kanko-bunka-sports/rekishi-bunkazai/1/index.html",
+      "title": "文化財／美咲町ホームページ",
+      "reason": "照合用。届出・通知様式のRTF文字列を部分抽出し、添付地図・遺跡名や指示事項の記入欄を確認。関係法令一覧も工事の届出のみ。"
+    },
+    {
+      "rank": 6,
+      "search": 2,
+      "position": 1,
+      "url": "https://www.town.okayama-misaki.lg.jp/section/reiki_int/reiki_taikei/r_taikei_07.html",
+      "title": "Reiki-Base インターネット版　体系目次検索",
+      "reason": "照合用。届出・通知様式のRTF文字列を部分抽出し、添付地図・遺跡名や指示事項の記入欄を確認。関係法令一覧も工事の届出のみ。"
+    },
+    {
+      "rank": 7,
+      "search": 2,
+      "position": 2,
+      "url": "https://www.town.okayama-misaki.lg.jp/material/files/group/14/9341.pdf#page=1",
+      "title": "| 法令の",
+      "reason": "表題・表示情報による選外"
+    }
+  ],
+  "views": [
+    {
+      "rank": 4,
+      "time": "2026-12-30T02:27:07+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "http": null,
+      "sha256": null,
+      "redirect": null,
+      "content_type": "text/html",
+      "ocr_pages": null
+    },
+    {
+      "rank": 5,
+      "time": "2026-12-30T02:27:07+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "http": null,
+      "sha256": null,
+      "redirect": null,
+      "content_type": "text/html",
+      "ocr_pages": null
+    },
+    {
+      "rank": 6,
+      "time": "2026-12-30T02:27:07+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "http": null,
+      "sha256": null,
+      "redirect": null,
+      "content_type": "text/html",
+      "ocr_pages": null
+    }
+  ],
+  "searches": [
+    {
+      "query": "site:town.okayama-misaki.lg.jp 美咲町 埋蔵文化財 届出 確認",
+      "time": "2026-12-30T02:26:41+09:00",
+      "count": 5,
+      "status": "ok"
+    },
+    {
+      "query": "site:town.okayama-misaki.lg.jp \"埋蔵文化財\" (照会 OR 確認 OR 開発 OR 相談 OR 遺跡地図)",
+      "time": "2026-12-30T02:26:42+09:00",
+      "count": 2,
+      "status": "ok"
+    }
+  ],
+  "prior": {
+    "url": "https://www.town.okayama-misaki.lg.jp/kakuka/shogaigakushu/gyomu/10/1/386.html",
+    "time": "2026-12-30T02:26:40+09:00",
+    "method": "web.open",
+    "status": "ok",
+    "http": null,
+    "sha256": null,
+    "redirect": null,
+    "content_type": "text/html",
+    "ocr_pages": null
+  },
+  "count": 7,
+  "status": "ok",
+  "direct": {
+    "url": "https://www.town.okayama-misaki.lg.jp/kakuka/shogaigakushu/gyomu/10/1/386.html",
+    "time": "2026-12-30T02:26:46+09:00",
+    "method": "curl",
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.town.okayama-misaki.lg.jp/kakuka/shogaigakushu/gyomu/10/1/386.html",
+    "sha256": "86a15cce49c1de2c4d29fcbdfcb4393e5e55795d9ad550aaa5a40467f4e484bc",
+    "content_type": "text/html",
+    "ocr_pages": [],
+    "curl_code": 0
+  },
+  "extra": {
+    "time": "2026-12-30T02:28:11+09:00",
+    "query": "site:town.okayama-misaki.lg.jp \"包蔵地\" 遺跡地図 事前 開発",
+    "count": 2,
+    "status": "ok",
+    "hits": [
+      {
+        "url": "https://www.town.okayama-misaki.lg.jp/kakuka/shogaigakushu/gyomu/10/1/386.html",
+        "title": "埋蔵文化財発掘届(様式)／美咲町ホームページ",
+        "rank": 1,
+        "reason": "重複又は表示情報による選外"
+      },
+      {
+        "url": "https://www.town.okayama-misaki.lg.jp/material/files/group/14/9341.pdf#page=1",
+        "title": "| 法令の",
+        "rank": 2,
+        "view": {
+          "time": "2026-12-30T02:28:22+09:00",
+          "method": "web.open",
+          "status": "ok",
+          "content_type": "application/pdf"
+        },
+        "reason": "関連資料として照合。review参照"
+      }
+    ]
+  },
+  "attachment": {
+    "url": "https://www.town.okayama-misaki.lg.jp/material/files/group/19/18439_81824_misc.doc",
+    "time": "2026-12-30T02:27:56+09:00",
+    "method": "curl + RTF CP932文字列部分抽出",
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.town.okayama-misaki.lg.jp/material/files/group/19/18439_81824_misc.doc",
+    "sha256": "a4676f2100e442a3eca9073f4d02d845423e34c73515ef723b7e925f62ddc43b",
+    "content_type": "application/rtf",
+    "ocr_pages": [],
+    "curl_code": 0
+  },
+  "review": "届出・通知様式のRTF文字列を部分抽出し、添付地図・遺跡名や指示事項の記入欄を確認。関係法令一覧も工事の届出のみ。",
+  "decision": {
+    "note": "93条届の提出案内・様式と歴史・文化財の一覧を確認。該否を事前に調べる案内を特定できず、未採録。",
+    "next_step": "届出前の該否確認手段を再確認"
+  }
+}

@@ -2112,6 +2112,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 07303,07303-S0002,prefecture_reference,,,,additional_39,363,0,,unknown,
 07303,07303-S0003,prefecture_reference_2,,,,additional_39,363,0,,unknown,
 07303,07303-S0004,article93_evidence,,県公式手続確認・個別例外要照合,2026-12-29,reclassified_municipality,363,0,,unknown,
+07303,07303-S0005,additional_check,国見町歴史的風致維持向上計画 第5章 埋蔵文化財の取扱いに関する具体的な計画,個別精査・原文収録,2026-12-30,,,1,M2-20261230-01 重点区域の保存計画で町が開発関係者・事業者と事前協議する方針。県教委の勧告・指示に基づき町教委と事業者が対応。事業者に全件照会を求める文言や照会手段は未確認。,automatic,2026-12-30
 07308,07308-S0001,primary,生涯学習課 - 川俣町公式ホームページ,照会文未確認,2026-12-28,additional_39,364,0,,unknown,
 07308,07308-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,364,0,,unknown,
 07308,07308-S0002,prefecture_reference,,,,additional_39,364,0,,unknown,
@@ -2343,6 +2344,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 07546,07546-S0003,prefecture_reference_2,,,,additional_39,403,0,,unknown,
 07546,07546-S0004,article93_evidence,,県公式手続確認・個別例外要照合,2026-12-29,reclassified_municipality,403,0,,unknown,
 07546,07546-S0005,department_evidence,,公式資料・機械抽出暫定,2026-12-29,reclassified_municipality,403,0,,unknown,
+07546,07546-S0006,additional_check,史跡清戸迫横穴保存活用計画（令和8年3月）イ．Ｂ地区,個別精査・原文収録,2026-12-30,,,1,M2-20261230-01 史跡指定地外のＢ地区（清戸迫横穴墓群・清戸迫古墳群）に限定。土木工事等は双葉町教育委員会と事前協議。地権者の同意が得られた場合はＡ地区と同様の運用。,automatic,2026-12-30
 07547,07547-S0001,primary,本庁舎 - 浪江町ホームページ,照会文未確認,2026-12-28,additional_39,404,0,,unknown,
 07547,07547-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,404,0,,unknown,
 07547,07547-S0002,prefecture_reference,,,,additional_39,404,0,,unknown,
@@ -4909,6 +4911,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 20407,20407-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,874,0,,unknown,
 20407,20407-S0002,prefecture_reference,,,,additional_39,531,0,,unknown,
 20407,20407-S0003,article93_evidence,,未確認,2026-12-29,reclassified_municipality,874,0,,unknown,
+20407,20407-S0004,additional_check,阿智村 関係法令等確認状況（手続結果）報告書（様式第１号）,個別精査・原文収録,2026-12-30,,,1,M2-20261230-01 太陽光発電設備の条例第4条対象（300㎡以上又は10kW以上、一体事業の合算あり、建築物の屋根・屋上を除く）。施行規則第7条で事業者が事前協議前までに村長へ報告。機関名・確認日は共通欄。非該当専用欄ではない。,automatic,2026-12-30
 20409,20409-S0001,primary,平谷村教育委員会 home - 平谷村教育委員会,照会文未確認,2026-12-28,additional_39,532,0,,unknown,
 20409,20409-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,875,0,,unknown,
 20409,20409-S0002,prefecture_reference,,,,additional_39,532,0,,unknown,
@@ -7060,6 +7063,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 30202,30202-S0002,prefecture_reference,,,,additional_39,895,0,,unknown,
 30202,30202-S0003,article93_evidence,,未確認,2026-12-29,reclassified_municipality,1238,0,,unknown,
 30202,30202-S0004,department_evidence,,担当課一覧確認,2026-12-29,reclassified_municipality,1238,0,,unknown,
+30202,30202-S0005,additional_check,海南市 都市計画法による開発行為に関する工事申請の手引き 第１編（令和7年5月26日改訂）,個別精査・原文収録,2026-12-30,,,1,M2-20261230-01 開発許可申請者が計画策定前に区域と周辺の該当・許可の要否を調査し、様式第9号に記載して添付。文化財協議書等を求める場合あり。記入実務者や特定の照会先・地図は当該箇所で指定なし。,automatic,2026-12-30
 30203,30203-S0001,map_or_map_entry,,,,additional_39,896,0,,unknown,
 30203,30203-S0001,primary,周知の埋蔵文化財包蔵地（遺跡）における土木工事等の取扱いについて／橋本市,本文抽出・暫定,2026-12-28,additional_39,896,0,,unknown,
 30203,30203-S0001,collected_in_reclassification,,本文抽出・暫定,,reclassified_municipality,1239,0,,unknown,

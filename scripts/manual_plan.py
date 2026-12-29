@@ -20,7 +20,10 @@ for r in rows:
     p['focus'][u]=[r['location'],r['next_action'],r['prior_key']]
 assert len(p['queries'])=={'M1':8,'M2':10}[g]
 f=D/'plan.json'
-if f.exists():assert json.loads(f.read_text())==p
+if f.exists():
+    old=json.loads(f.read_text())
+    old.pop("additional",None)
+    assert old==p
 else:f.write_text(json.dumps(p,ensure_ascii=False,indent=2)+'\n')
 def fetch(u):
     dest=Path('.manual')/b/u

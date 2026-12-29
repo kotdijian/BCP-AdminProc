@@ -1,0 +1,210 @@
+{
+  "uid": "33606",
+  "query": [
+    "site:town.kagamino.lg.jp 鏡野町 埋蔵文化財 届出 確認",
+    "site:town.kagamino.lg.jp \"埋蔵文化財\" (照会 OR 確認 OR 開発 OR 相談 OR 遺跡地図)"
+  ],
+  "service": "web.run system2_search_query",
+  "time": "2026-12-30T02:26:40+09:00",
+  "hits": [
+    {
+      "rank": 1,
+      "search": 1,
+      "position": 1,
+      "url": "https://www.town.kagamino.lg.jp/soshiki/20/2277.html",
+      "title": "文化（文化財） - 鏡野町公式ホームページ",
+      "reason": "照合用。文化（文化財）一覧と生涯学習課を照合。工事地及び付近の地図は届出添付用。リンク先のHTTP 200はWord取得として扱わない。"
+    },
+    {
+      "rank": 2,
+      "search": 1,
+      "position": 2,
+      "url": "https://www.town.kagamino.lg.jp/soshiki/20/index-2.html",
+      "title": "生涯学習課 - 鏡野町公式ホームページ",
+      "reason": "照合用。文化（文化財）一覧と生涯学習課を照合。工事地及び付近の地図は届出添付用。リンク先のHTTP 200はWord取得として扱わない。"
+    },
+    {
+      "rank": 3,
+      "search": 1,
+      "position": 3,
+      "url": "https://www.town.kagamino.lg.jp/uploaded/attachment/13962.pdf#page=26",
+      "title": "このたびは大切な方のご逝去に心よりお",
+      "reason": "表題・表示情報による選外"
+    },
+    {
+      "rank": 4,
+      "search": 1,
+      "position": 4,
+      "url": "https://www.town.kagamino.lg.jp/soshiki/3/1447.html",
+      "title": "お問い合わせ - 鏡野町公式ホームページ",
+      "reason": "表題・表示情報による選外"
+    },
+    {
+      "rank": 5,
+      "search": 1,
+      "position": 5,
+      "url": "https://www.town.kagamino.lg.jp/soshiki/23/5117.html",
+      "title": "鏡野町電子申請・届出システム - 鏡野町公式ホームページ",
+      "reason": "表題・表示情報による選外"
+    },
+    {
+      "rank": 6,
+      "search": 2,
+      "position": 1,
+      "url": "https://www.town.kagamino.lg.jp/uploaded/attachment/15459.pdf#page=100",
+      "title": "所属名称 ⽣涯学習課 | 施策名 ⼈権尊重と⼈権意識の⾼揚 | 事業番号 8562 | 事業名 ⼈権教育市町村サポート事業費 | 評価区分 総合 | ページ番号 1",
+      "reason": "表題・表示情報による選外"
+    },
+    {
+      "rank": 7,
+      "search": 2,
+      "position": 2,
+      "url": "https://www.town.kagamino.lg.jp/uploaded/attachment/13079.pdf#page=1",
+      "title": "689BB8DE082C69360939D8D738E9682CC8C708FB35F358E7B8DF4955D89BF8356815B8367817990B68A558A778F4B89DB817A2E786477>",
+      "reason": "表題・表示情報による選外"
+    },
+    {
+      "rank": 8,
+      "search": 2,
+      "position": 3,
+      "url": "https://www.town.kagamino.lg.jp/uploaded/attachment/10860.pdf#page=18",
+      "title": "<8250825490B68A558A778F4B89DB819C2E786477>",
+      "reason": "表題・表示情報による選外"
+    },
+    {
+      "rank": 9,
+      "search": 2,
+      "position": 4,
+      "url": "https://www.town.kagamino.lg.jp/uploaded/attachment/16147.pdf#page=84",
+      "title": "鏡野町第３次総合計画",
+      "reason": "表題・表示情報による選外"
+    },
+    {
+      "rank": 10,
+      "search": 2,
+      "position": 5,
+      "url": "https://www.town.kagamino.lg.jp/uploaded/attachment/16032.pdf#page=39",
+      "title": "<8179918D8D8790ED97AA88C4817A8BBE96EC92AC918D8D878C7689E63236303230342E786477>",
+      "reason": "表題・表示情報による選外"
+    }
+  ],
+  "views": [
+    {
+      "rank": 1,
+      "time": "2026-12-30T02:27:07+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "http": null,
+      "sha256": null,
+      "redirect": null,
+      "content_type": "text/html",
+      "ocr_pages": null
+    },
+    {
+      "rank": 2,
+      "time": "2026-12-30T02:27:07+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "http": null,
+      "sha256": null,
+      "redirect": null,
+      "content_type": "text/html",
+      "ocr_pages": null
+    }
+  ],
+  "searches": [
+    {
+      "query": "site:town.kagamino.lg.jp 鏡野町 埋蔵文化財 届出 確認",
+      "time": "2026-12-30T02:26:41+09:00",
+      "count": 5,
+      "status": "ok"
+    },
+    {
+      "query": "site:town.kagamino.lg.jp \"埋蔵文化財\" (照会 OR 確認 OR 開発 OR 相談 OR 遺跡地図)",
+      "time": "2026-12-30T02:26:42+09:00",
+      "count": 5,
+      "status": "ok"
+    }
+  ],
+  "prior": {
+    "url": "https://www.town.kagamino.lg.jp/soshiki/20/1673.html",
+    "time": "2026-12-30T02:26:40+09:00",
+    "method": "web.open",
+    "status": "ok",
+    "http": null,
+    "sha256": null,
+    "redirect": null,
+    "content_type": "text/html",
+    "ocr_pages": null
+  },
+  "count": 10,
+  "status": "ok",
+  "direct": {
+    "url": "https://www.town.kagamino.lg.jp/soshiki/20/1673.html",
+    "time": "2026-12-30T02:26:46+09:00",
+    "method": "curl",
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.town.kagamino.lg.jp/soshiki/20/1673.html",
+    "sha256": "6ca34c781b61d08f56494ca3ff8bd23db6455a0719d40a576fb92bba20fd5dc3",
+    "content_type": "text/html",
+    "ocr_pages": [],
+    "curl_code": 0
+  },
+  "extra": {
+    "time": "2026-12-30T02:28:11+09:00",
+    "query": "site:town.kagamino.lg.jp \"包蔵地\" 遺跡地図 事前 開発",
+    "count": 4,
+    "status": "ok",
+    "hits": [
+      {
+        "url": "https://www.town.kagamino.lg.jp/uploaded/attachment/16181.pdf#page=84",
+        "title": "鏡野町第３次総合計画",
+        "rank": 1,
+        "reason": "重複又は表示情報による選外"
+      },
+      {
+        "url": "https://www.town.kagamino.lg.jp/uploaded/attachment/15459.pdf#page=100",
+        "title": "所属名称 ⽣涯学習課 | 施策名 ⼈権尊重と⼈権意識の⾼揚 | 事業番号 8562 | 事業名 ⼈権教育市町村サポート事業費 | 評価区分 総合 | ページ番号 1",
+        "rank": 2,
+        "reason": "重複又は表示情報による選外"
+      },
+      {
+        "url": "https://www.town.kagamino.lg.jp/soshiki/1/1113.html",
+        "title": "墓地の改葬許可申請・経営許可・廃止許可申請について - 鏡野町公式ホームページ",
+        "rank": 3,
+        "reason": "重複又は表示情報による選外"
+      },
+      {
+        "url": "https://www.town.kagamino.lg.jp/uploaded/attachment/13079.pdf#page=1",
+        "title": "60939D8D738E9682CC8C708FB35F358E7B8DF4955D89BF8356815B8367817990B68A558A778F4B89DB817A2E786477>",
+        "rank": 4,
+        "view": {
+          "time": "2026-12-30T02:28:22+09:00",
+          "method": "web.open",
+          "status": "ok",
+          "content_type": "application/pdf"
+        },
+        "reason": "関連資料として照合。review参照"
+      }
+    ]
+  },
+  "attachment": {
+    "url": "https://www.town.kagamino.lg.jp/uploaded/attachment/6344.doc",
+    "time": "2026-12-30T02:27:56+09:00",
+    "method": "curl",
+    "status": "error",
+    "http": 200,
+    "redirect": "https://www.town.kagamino.lg.jp/uploaded/attachment/6344.doc",
+    "sha256": "4b260ac774bf8f727919b429997ab5b4248cb5af16e4acff09a7c5bfcf250e61",
+    "content_type": "text/html",
+    "ocr_pages": [],
+    "curl_code": 0,
+    "note": "HTTP 200だが実体はRequest RejectedのHTML"
+  },
+  "review": "文化（文化財）一覧と生涯学習課を照合。工事地及び付近の地図は届出添付用。リンク先のHTTP 200はWord取得として扱わない。",
+  "decision": {
+    "note": "包蔵地内の発掘届、添付地図、提出先・部数・期限を確認。該否確認の案内は確認できず、未採録。Wordリンクは拒否画面。",
+    "next_step": "町の該否照会窓口及び添付原本を再確認"
+  }
+}

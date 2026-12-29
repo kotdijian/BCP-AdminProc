@@ -1,0 +1,232 @@
+{
+  "uid": "20407",
+  "query": [
+    "site:vill.achi.lg.jp 阿智村 関係法令等確認状況報告書 提出",
+    "site:vill.achi.lg.jp \"埋蔵文化財\" (照会 OR 確認 OR 開発 OR 相談 OR 遺跡地図)"
+  ],
+  "service": "web.run system2_search_query",
+  "time": "2026-12-30T02:26:40+09:00",
+  "hits": [
+    {
+      "rank": 1,
+      "search": 1,
+      "position": 1,
+      "url": "https://www.vill.achi.lg.jp/uploaded/attachment/1730.pdf#page=1",
+      "title": "様式第１号（第７条関係）",
+      "reason": "指定資料と同じ。review参照"
+    },
+    {
+      "rank": 2,
+      "search": 1,
+      "position": 2,
+      "url": "https://www.vill.achi.lg.jp/soshiki/",
+      "title": "組織でさがす - 長野県阿智村公式ウェブサイト",
+      "reason": "表題・表示情報による選外"
+    },
+    {
+      "rank": 3,
+      "search": 1,
+      "position": 3,
+      "url": "https://www.vill.achi.lg.jp/soshiki/2/2009-11-post-81.html",
+      "title": "阿智村役場のご案内 - 長野県阿智村公式ウェブサイト（総務課）",
+      "reason": "表題・表示情報による選外"
+    },
+    {
+      "rank": 4,
+      "search": 1,
+      "position": 4,
+      "url": "https://www.vill.achi.lg.jp/soshiki/2.html",
+      "title": "本庁舎 - 長野県阿智村公式ウェブサイト",
+      "reason": "表題・表示情報による選外"
+    },
+    {
+      "rank": 5,
+      "search": 1,
+      "position": 5,
+      "url": "https://www.vill.achi.lg.jp/form/detail.php?check=&lif_id=18180&sec_sec1=2",
+      "title": "総務課へのお問い合わせ - 長野県阿智村公式ウェブサイト",
+      "reason": "表題・表示情報による選外"
+    },
+    {
+      "rank": 6,
+      "search": 2,
+      "position": 1,
+      "url": "https://www.vill.achi.lg.jp/uploaded/life/14831_39832_misc.pdf#page=2",
+      "title": "伍和地区遺跡地図の配布について",
+      "reason": "照合用。掲載元の様式リンクとPDF第2頁画像を照合。許可証等の写し、村長が必要と認めるものを添付。小規模設備の届出は別。伍和・清内路の地区別遺跡地図配布記事は検索6・8位。 補足検索1位は条例第4条、2位は村の制度案内、3位は施行規則第7条。"
+    },
+    {
+      "rank": 7,
+      "search": 2,
+      "position": 2,
+      "url": "https://www.vill.achi.lg.jp/uploaded/life/14531_38949_misc.pdf#page=53",
+      "title": "000事業計画書　表紙",
+      "reason": "表題・表示情報による選外"
+    },
+    {
+      "rank": 8,
+      "search": 2,
+      "position": 3,
+      "url": "https://www.vill.achi.lg.jp/uploaded/life/12450_32311_misc.pdf#page=1",
+      "title": "# 広報あち　おしらせ版　5月",
+      "reason": "照合用。掲載元の様式リンクとPDF第2頁画像を照合。許可証等の写し、村長が必要と認めるものを添付。小規模設備の届出は別。伍和・清内路の地区別遺跡地図配布記事は検索6・8位。 補足検索1位は条例第4条、2位は村の制度案内、3位は施行規則第7条。"
+    },
+    {
+      "rank": 9,
+      "search": 2,
+      "position": 4,
+      "url": "https://www.vill.achi.lg.jp/uploaded/life/2470_3764_misc.pdf#page=3",
+      "title": "150629-03217-28 5.eca",
+      "reason": "表題・表示情報による選外"
+    },
+    {
+      "rank": 10,
+      "search": 2,
+      "position": 5,
+      "url": "https://www.vill.achi.lg.jp/uploaded/life/4259_9024_misc.pdf#page=6",
+      "title": "160803-03706-41.eca",
+      "reason": "表題・表示情報による選外"
+    }
+  ],
+  "views": [
+    {
+      "rank": 6,
+      "time": "2026-12-30T02:27:04+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "http": null,
+      "sha256": null,
+      "redirect": null,
+      "content_type": "application/pdf",
+      "ocr_pages": null
+    },
+    {
+      "rank": 8,
+      "time": "2026-12-30T02:27:04+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "http": null,
+      "sha256": null,
+      "redirect": null,
+      "content_type": "application/pdf",
+      "ocr_pages": null
+    }
+  ],
+  "searches": [
+    {
+      "query": "site:vill.achi.lg.jp 阿智村 関係法令等確認状況報告書 提出",
+      "time": "2026-12-30T02:26:41+09:00",
+      "count": 5,
+      "status": "ok"
+    },
+    {
+      "query": "site:vill.achi.lg.jp \"埋蔵文化財\" (照会 OR 確認 OR 開発 OR 相談 OR 遺跡地図)",
+      "time": "2026-12-30T02:26:42+09:00",
+      "count": 5,
+      "status": "ok"
+    }
+  ],
+  "prior": {
+    "url": "https://www.vill.achi.lg.jp/uploaded/attachment/1730.pdf#page=2",
+    "time": "2026-12-30T02:26:40+09:00",
+    "method": "curl + pdftotext -layout",
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.vill.achi.lg.jp/uploaded/attachment/1730.pdf#page=2",
+    "sha256": "c94e899b6a34a16dc6ad25a03442b56408f043c22eb0cd26e5c642651a1796a4",
+    "content_type": "application/pdf",
+    "ocr_pages": [],
+    "curl_code": 0
+  },
+  "count": 10,
+  "status": "ok",
+  "direct": {
+    "url": "https://www.vill.achi.lg.jp/uploaded/attachment/1730.pdf#page=2",
+    "time": "2026-12-30T02:26:40+09:00",
+    "method": "curl + pdftotext -layout",
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.vill.achi.lg.jp/uploaded/attachment/1730.pdf#page=2",
+    "sha256": "c94e899b6a34a16dc6ad25a03442b56408f043c22eb0cd26e5c642651a1796a4",
+    "content_type": "application/pdf",
+    "ocr_pages": [],
+    "curl_code": 0
+  },
+  "extra": {
+    "time": "2026-12-30T02:28:11+09:00",
+    "query": "阿智村 太陽光発電設備の設置等に関する条例施行規則 関係法令 事業者 第7条",
+    "count": 5,
+    "status": "ok",
+    "hits": [
+      {
+        "url": "https://www.vill.achi.lg.jp/uploaded/life/14363_38392_misc.pdf#page=2",
+        "title": "第6条　住民は、自らが居住する地域の環境保全及び災害防止のため、村が実施する太陽",
+        "rank": 1,
+        "view": {
+          "time": "2026-12-30T02:28:22+09:00",
+          "method": "web.open",
+          "status": "ok",
+          "content_type": "application/pdf"
+        },
+        "reason": "関連資料として照合。review参照"
+      },
+      {
+        "url": "https://www.vill.achi.lg.jp/soshiki/32/20230401taiyoukou.html",
+        "title": "阿智村太陽光発電設備の設置等に関する条例 - 長野県阿智村公式ウェブサイト（環境課）",
+        "rank": 2,
+        "view": {
+          "time": "2026-12-30T02:28:22+09:00",
+          "method": "web.open",
+          "status": "ok",
+          "content_type": "text/html"
+        },
+        "reason": "関連資料として照合。review参照"
+      },
+      {
+        "url": "https://www.vill.achi.lg.jp/uploaded/life/14363_38314_misc.pdf#page=2",
+        "title": "（関係法令等に関する手続）",
+        "rank": 3,
+        "view": {
+          "time": "2026-12-30T02:28:22+09:00",
+          "method": "web.open",
+          "status": "ok",
+          "content_type": "application/pdf"
+        },
+        "reason": "関連資料として照合。review参照"
+      },
+      {
+        "url": "https://www.pref.nagano.lg.jp/zerocarbon/sai-ene/documents/sanko1.pdf#page=2",
+        "title": "１】 エネ単独条例） 市町村名 | 条例等名称 | 規制手法 | 合意形成 |  | 安全確保措置 (許可・届出基準等） | 環境・景観保全措置 | 維持管理等 | 調査・権限等 | 罰則等",
+        "rank": 4,
+        "reason": "重複又は表示情報による選外"
+      },
+      {
+        "url": "https://www.vill.achi.lg.jp/uploaded/attachment/1730.pdf#page=1",
+        "title": "様式第１号（第７条関係）",
+        "rank": 5,
+        "reason": "重複又は表示情報による選外"
+      }
+    ]
+  },
+  "linked": [
+    {
+      "parent": "20407x2",
+      "label": "[PDFファイル／134KB]",
+      "url": "https://www.vill.achi.lg.jp/uploaded/attachment/1730.pdf",
+      "time": "2026-12-30T02:28:39+09:00",
+      "status": "ok",
+      "method": "web.click",
+      "content_type": "application/pdf"
+    }
+  ],
+  "review": "掲載元の様式リンクとPDF第2頁画像を照合。許可証等の写し、村長が必要と認めるものを添付。小規模設備の届出は別。伍和・清内路の地区別遺跡地図配布記事は検索6・8位。 補足検索1位は条例第4条、2位は村の制度案内、3位は施行規則第7条。",
+  "decision": {
+    "rank": -1,
+    "title": "阿智村 関係法令等確認状況（手続結果）報告書（様式第１号）",
+    "quote": "阿智村太陽光発電設備の設置等に関する条例施行規則第７条の規定により、関係法令等の確認状況（手続結果）を報告します。\n\n(7)埋蔵文化財包蔵地土木工事等届出手続\n【文化財保護法】\n□ 届出必要　□ 届出済（届出日　年　月　日）　□ 届出不要・非該当\n機関（部署）名　確認日　年　月　日",
+    "note": "太陽光発電設備の条例第4条対象（300㎡以上又は10kW以上、一体事業の合算あり、建築物の屋根・屋上を除く）。施行規則第7条で事業者が事前協議前までに村長へ報告。機関名・確認日は共通欄。非該当専用欄ではない。"
+  },
+  "image_pages": [
+    2
+  ]
+}

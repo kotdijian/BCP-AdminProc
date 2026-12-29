@@ -93,16 +93,45 @@
       "municipality_code": "30202",
       "municipality_name": "海南市",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-30",
       "heading_text": "30202　海南市（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.city.kainan.lg.jp/kakubusho/kyoikuiinkai/shogaigakusyuka/index.html",
-        "additional_check_url": null,
-        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
+        "additional_check_url": "https://www.city.kainan.lg.jp/material/files/group/23/20250526-1.pdf#page=80",
+        "source_status": "個別精査・原文収録"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "海南市 都市計画法による開発行為に関する工事申請の手引き 第１編（令和7年5月26日改訂）",
+          "links": [
+            {
+              "text": "海南市 都市計画法による開発行為に関する工事申請の手引き 第１編（令和7年5月26日改訂）",
+              "url": "https://www.city.kainan.lg.jp/material/files/group/23/20250526-1.pdf#page=80"
+            }
+          ]
+        },
+        {
+          "kind": "source_type",
+          "text": "PDF"
+        },
+        {
+          "kind": "excerpt",
+          "text": "開発行為を行おうとする場合は、開発計画の策定に先立ち、開発区域又はその周辺の状況について次に掲げる事項に関して調査をする必要があります。\n\n② 法令による規制の調査\n\nウ 文化財に関する調査\n・史跡・名勝・天然記念物の指定地が含まれているか\n・埋蔵文化財包蔵地が含まれているか\n\nまず、上記②の区域等に該当するかどうかを調査し、該当する場合は許可等が必要かを引続き調査してください。その結果を、他法令の手続状況調書（様式第９号）の「規制等の内容」及び「摘要」欄に記載のうえ、開発許可申請図書に添付してください。\n\n埋蔵文化財包蔵地　内　外\n\n※摘要欄には，他法令による規制がある場合に，その手続きの状況を記入し，その状況を示す書類を添付して下さい。",
+          "links": [
+            {
+              "text": "PDF",
+              "url": "https://www.city.kainan.lg.jp/material/files/group/23/20250526-1.pdf#page=80"
+            }
+          ]
+        },
+        {
+          "kind": "note",
+          "text": "開発許可申請者が計画策定前に区域と周辺の該当・許可の要否を調査し、様式第9号に記載して添付。文化財協議書等を求める場合あり。記入実務者や特定の照会先・地図は当該箇所で指定なし。"
+        }
+      ]
     },
     {
       "municipality_code": "30203",

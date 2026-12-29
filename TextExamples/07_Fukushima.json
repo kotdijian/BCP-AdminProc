@@ -510,16 +510,45 @@
       "municipality_code": "07303",
       "municipality_name": "国見町",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-30",
       "heading_text": "07303　国見町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.town.kunimi.fukushima.jp/soshiki/1.html",
-        "additional_check_url": null,
-        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
+        "additional_check_url": "https://www.town.kunimi.fukushima.jp/uploaded/attachment/13250.pdf#page=16",
+        "source_status": "個別精査・原文収録"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "国見町歴史的風致維持向上計画 第5章 埋蔵文化財の取扱いに関する具体的な計画",
+          "links": [
+            {
+              "text": "国見町歴史的風致維持向上計画 第5章 埋蔵文化財の取扱いに関する具体的な計画",
+              "url": "https://www.town.kunimi.fukushima.jp/uploaded/attachment/13250.pdf#page=16"
+            }
+          ]
+        },
+        {
+          "kind": "source_type",
+          "text": "PDF"
+        },
+        {
+          "kind": "excerpt",
+          "text": "重点区域内における「周知の埋蔵文化財包蔵地」は、69か所存在しており、文化財保護法に基づいた保護措置が求められる。周知の埋蔵文化財包蔵地において土木工事等を行う際の届出や、それ以外の場所における歴史を理解する上で重要な遺構が発見された場合の届出等について、その制度周知を行うとともに、適切な保存が図られるよう、開発に係る関係者事業者と事前協議を行う。届出・通知に対する福島県教育委員会の勧告・指示に基づき、事業者とともに国見町教育委員会での適切な対応を行う。",
+          "links": [
+            {
+              "text": "PDF",
+              "url": "https://www.town.kunimi.fukushima.jp/uploaded/attachment/13250.pdf#page=16"
+            }
+          ]
+        },
+        {
+          "kind": "note",
+          "text": "重点区域の保存計画で町が開発関係者・事業者と事前協議する方針。県教委の勧告・指示に基づき町教委と事業者が対応。事業者に全件照会を求める文言や照会手段は未確認。"
+        }
+      ]
     },
     {
       "municipality_code": "07308",
@@ -1510,16 +1539,45 @@
       "municipality_code": "07546",
       "municipality_name": "双葉町",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-30",
       "heading_text": "07546　双葉町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.town.fukushima-futaba.lg.jp/item/4002.htm",
-        "additional_check_url": null,
-        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
+        "additional_check_url": "https://www.town.fukushima-futaba.lg.jp/secure/17553/editfile.pdf#page=87",
+        "source_status": "個別精査・原文収録"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "史跡清戸迫横穴保存活用計画（令和8年3月）イ．Ｂ地区",
+          "links": [
+            {
+              "text": "史跡清戸迫横穴保存活用計画（令和8年3月）イ．Ｂ地区",
+              "url": "https://www.town.fukushima-futaba.lg.jp/secure/17553/editfile.pdf#page=87"
+            }
+          ]
+        },
+        {
+          "kind": "source_type",
+          "text": "PDF"
+        },
+        {
+          "kind": "excerpt",
+          "text": "周知の埋蔵文化財包蔵地である清戸迫横穴墓群と清戸迫古墳群のため、土木工事等については文化財保護法第93・94条に基づき、双葉町教育委員会と事前協議を行う。しかし、将来的に追加指定を目指す範囲であることから、現状変更の取扱いについて地権者の同意を得られた場合はＡ地区と同様の運用とする。",
+          "links": [
+            {
+              "text": "PDF",
+              "url": "https://www.town.fukushima-futaba.lg.jp/secure/17553/editfile.pdf#page=87"
+            }
+          ]
+        },
+        {
+          "kind": "note",
+          "text": "史跡指定地外のＢ地区（清戸迫横穴墓群・清戸迫古墳群）に限定。土木工事等は双葉町教育委員会と事前協議。地権者の同意が得られた場合はＡ地区と同様の運用。"
+        }
+      ]
     },
     {
       "municipality_code": "07547",
