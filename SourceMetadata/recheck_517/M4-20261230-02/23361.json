@@ -1,0 +1,199 @@
+{
+  "uid": "23361",
+  "municipality": "大口町",
+  "group": "M4",
+  "title": "宅地開発等に関する指導要綱に基づく事前協議",
+  "url": "https://www.town.oguchi.lg.jp/2425.htm",
+  "note": "歴史民俗資料館のほか開発細則・参考資料・様式PDFを確認。教育委員会宛ては工事車両経路届。",
+  "next_step": "事前協議の担当課別確認票や打合せ記録の記入例で、遺跡照会先を探す。",
+  "steps": [
+    {
+      "id": "a",
+      "query": "愛知県 大口町 教育委員会 文化財 社会教育 担当 公式サイト",
+      "count": 5,
+      "results": [
+        {
+          "rank": 1,
+          "title": "教育委員会/大口町",
+          "url": "https://www.town.oguchi.lg.jp/2168.htm"
+        },
+        {
+          "rank": 2,
+          "title": "各課連絡先/大口町",
+          "url": "https://www.town.oguchi.lg.jp/1106.htm"
+        },
+        {
+          "rank": 3,
+          "title": "教育委員会開催案内と議事録/大口町",
+          "url": "https://www.town.oguchi.lg.jp/5169.htm"
+        },
+        {
+          "rank": 4,
+          "title": "大口町の教育を考える会/大口町",
+          "url": "https://www.town.oguchi.lg.jp/5171.htm"
+        },
+        {
+          "rank": 5,
+          "title": "学校教育課/大口町",
+          "url": "https://www.town.oguchi.lg.jp/2190.htm"
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "query": "site:town.oguchi.lg.jp 教育委員会 文化財 社会教育 遺跡",
+      "count": 5,
+      "results": [
+        {
+          "rank": 1,
+          "title": "教育委員会沿革の概要/大口町",
+          "url": "https://www.town.oguchi.lg.jp/2490.htm"
+        },
+        {
+          "rank": 2,
+          "title": "## 2．図書館の概要",
+          "url": "https://www.town.oguchi.lg.jp/secure/6452/R7_nenpou.pdf#page=4"
+        },
+        {
+          "rank": 3,
+          "title": "<8E9197BF5F944E955C2E786477>",
+          "url": "https://www.town.oguchi.lg.jp/secure/12186/nenpyo.pdf#page=16"
+        },
+        {
+          "rank": 4,
+          "title": "白山古墳群・仁所野遺跡/大口町",
+          "url": "https://www.town.oguchi.lg.jp/2678.htm"
+        },
+        {
+          "rank": 5,
+          "title": "IV 組織 ## 1 教育委員会事務局組織概要",
+          "url": "https://www.town.oguchi.lg.jp/secure/6452/R2nenpou.pdf#page=15"
+        }
+      ]
+    },
+    {
+      "id": "c",
+      "query": "site:town.oguchi.lg.jp \"埋蔵文化財\" 開発 届出 照会 包蔵地",
+      "count": 5,
+      "results": [
+        {
+          "rank": 1,
+          "title": "<31323038313681798DC59056817A4832348A4F9594955D89BF95F18D908F915F955C8E8696DA8E9F5F2E",
+          "url": "https://www.town.oguchi.lg.jp/secure/4721/h23gaibu201209.pdf#page=43"
+        },
+        {
+          "rank": 2,
+          "title": "【歴史民俗資料館】 1 文化財保護事業 ○ 事業目的 町内に残っている貴重な文化財の保護・",
+          "url": "https://www.town.oguchi.lg.jp/secure/7401/h27gaibuhyouka.pdf#page=40"
+        },
+        {
+          "rank": 3,
+          "title": "【歴史民俗資料館】 1 文化財保護事業 ○ 事業目的 町内に残っている貴重な文化財の保護・",
+          "url": "https://www.town.oguchi.lg.jp/secure/4721/h26gaibuhyoukahoukokusyo.pdf#page=38"
+        },
+        {
+          "rank": 4,
+          "title": "<955D89BF935F8C9F95F18D908F9181698B6389EF92F18F6F816A2E786477>",
+          "url": "https://www.town.oguchi.lg.jp/secure/4721/h21gaibu201009.pdf#page=39"
+        },
+        {
+          "rank": 5,
+          "title": "h28gaibuhyouka.xdw",
+          "url": "https://www.town.oguchi.lg.jp/secure/7401/h28gaibuhyouka.pdf#page=42"
+        }
+      ]
+    },
+    {
+      "id": "d",
+      "source": "https://www.town.oguchi.lg.jp/2194.htm",
+      "url": "https://www.town.oguchi.lg.jp/2194.htm",
+      "title": "歴史民俗資料館/大口町",
+      "format": "text/html",
+      "redirect": null,
+      "result": "表示"
+    },
+    {
+      "id": "e",
+      "query": "site:town.oguchi.lg.jp 開発 事前協議 申請書 添付図書 土地利用",
+      "count": 5,
+      "results": [
+        {
+          "rank": 1,
+          "title": "大口町宅地開発等に関する指導要綱",
+          "url": "https://www.town.oguchi.lg.jp/secure/7627/250.pdf#page=9"
+        },
+        {
+          "rank": 2,
+          "title": "大口町宅地開発等に関する指導要綱",
+          "url": "https://www.town.oguchi.lg.jp/secure/7627/250.pdf#page=2"
+        },
+        {
+          "rank": 3,
+          "title": "宅地開発等に関する指導要綱に基づく事前協議/大口町",
+          "url": "https://www.town.oguchi.lg.jp/2425.htm"
+        },
+        {
+          "rank": 4,
+          "title": "# 「大口町宅地開発等に関する指導要綱」に係る事前協議の流れ",
+          "url": "https://www.town.oguchi.lg.jp/secure/3757/03sankousiryou.pdf#page=2"
+        },
+        {
+          "rank": 5,
+          "title": "大口町宅地開発等に関する指導要綱",
+          "url": "https://www.town.oguchi.lg.jp/secure/7627/250.pdf#page=8"
+        }
+      ]
+    },
+    {
+      "id": "f",
+      "source": "https://www.town.oguchi.lg.jp/2425.htm",
+      "url": "https://www.town.oguchi.lg.jp/2425.htm",
+      "title": "宅地開発等に関する指導要綱に基づく事前協議/大口町",
+      "format": "text/html",
+      "redirect": null,
+      "result": "表示"
+    },
+    {
+      "id": "g",
+      "source": "https://www.town.oguchi.lg.jp/2425.htm",
+      "link_id": 16,
+      "url": "https://www.town.oguchi.lg.jp/secure/3757/04_yousikitou1.pdf",
+      "title": "様式（PDF84KB）",
+      "format": "application/pdf",
+      "redirect": null,
+      "result": "表示"
+    },
+    {
+      "id": "h",
+      "source": "https://www.town.oguchi.lg.jp/2425.htm",
+      "link_id": 14,
+      "url": "https://www.town.oguchi.lg.jp/secure/3757/02sidouyoukousaisoku.pdf",
+      "title": "指導要綱（細則）（PDF91KB）",
+      "format": "application/pdf",
+      "redirect": null,
+      "result": "表示"
+    },
+    {
+      "id": "i",
+      "source": "https://www.town.oguchi.lg.jp/2425.htm",
+      "link_id": 15,
+      "url": "https://www.town.oguchi.lg.jp/secure/3757/03sankousiryou.pdf",
+      "title": "参考資料（PDF189KB）",
+      "format": "application/pdf",
+      "redirect": null,
+      "result": "表示"
+    }
+  ],
+  "batch_id": "M4-20261230-02",
+  "checked_on": "2026-12-30",
+  "previous": {
+    "group": "M4",
+    "batch_id": "M3-20261230-02",
+    "assignee": "user",
+    "updated_on": "2026-12-30",
+    "status": "pending",
+    "outcome": "",
+    "evidence": "SourceMetadata/recheck_517/M3-20261230-02/23361.json",
+    "next_step": "まちづくり担当の開発協議手引きから、歴史民俗資料館への事前確認を求める箇所を探す。"
+  }
+}

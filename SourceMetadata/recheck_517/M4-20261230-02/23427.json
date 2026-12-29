@@ -1,0 +1,202 @@
+{
+  "uid": "23427",
+  "municipality": "飛島村",
+  "group": "M4",
+  "title": "飛島村 建設課",
+  "url": "https://www.vill.tobishima.aichi.jp/sonsei/syoukai/1002144/1002149/1002150.html",
+  "note": "村の文化財マップは見学用（PDF1頁を目視）。建設地調査書と農地転用の添付書類確認表では該否照会方法を特定できず。",
+  "next_step": "開発部・建設課の事前相談手引きや農地転用協議の別紙から生涯教育課への確認経路を探す。",
+  "steps": [
+    {
+      "id": "a",
+      "query": "愛知県 飛島村 教育委員会 文化財 社会教育 担当 公式サイト",
+      "count": 5,
+      "results": [
+        {
+          "rank": 1,
+          "title": "生涯教育課｜飛島村公式ホームページ",
+          "url": "https://www.vill.tobishima.aichi.jp/sonsei/syoukai/1002144/1002164/1002166.html"
+        },
+        {
+          "rank": 2,
+          "title": "教育課｜飛島村公式ホームページ",
+          "url": "https://www.vill.tobishima.aichi.jp/sonsei/syoukai/1002144/1002164/1002165.html"
+        },
+        {
+          "rank": 3,
+          "title": "各課電話番号｜飛島村公式ホームページ",
+          "url": "https://www.vill.tobishima.aichi.jp/sonsei/syoukai/1002143.html"
+        },
+        {
+          "rank": 4,
+          "title": "総合社会教育センター｜飛島村公式ホームページ",
+          "url": "https://www.vill.tobishima.aichi.jp/bunkasports/bunka/1002022.html"
+        },
+        {
+          "rank": 5,
+          "title": "総合教育会議｜飛島村公式ホームページ",
+          "url": "https://www.vill.tobishima.aichi.jp/sonsei/torikumi/1002611/index.html"
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "query": "site:vill.tobishima.aichi.jp 教育委員会 文化財 社会教育 遺跡",
+      "count": 5,
+      "results": [
+        {
+          "rank": 1,
+          "title": "生涯教育課｜飛島村公式ホームページ",
+          "url": "https://www.vill.tobishima.aichi.jp/sonsei/syoukai/1002144/1002164/1002166.html"
+        },
+        {
+          "rank": 2,
+          "title": "村の文化財｜飛島村公式ホームページ",
+          "url": "https://www.vill.tobishima.aichi.jp/bunkasports/bunka/1002024.html"
+        },
+        {
+          "rank": 3,
+          "title": "各課電話番号｜飛島村公式ホームページ",
+          "url": "https://www.vill.tobishima.aichi.jp/sonsei/syoukai/1002143.html"
+        },
+        {
+          "rank": 4,
+          "title": "小中一貫教育と義務教育学校｜飛島村公式ホームページ",
+          "url": "https://www.vill.tobishima.aichi.jp/kosodate/gakkou/1001867/1001868.html"
+        },
+        {
+          "rank": 5,
+          "title": "令和6年度 後期（10月～3月）",
+          "url": "https://vill.tobishima.aichi.jp/kurashi/syougaigakusyu/pdf/2024_zenki_kyouiku_center_tushin.pdf#page=6"
+        }
+      ]
+    },
+    {
+      "id": "c",
+      "query": "site:vill.tobishima.aichi.jp \"埋蔵文化財\" 開発 届出 照会 包蔵地",
+      "count": 4,
+      "results": [
+        {
+          "rank": 1,
+          "title": "(3) 源泉に関する条件",
+          "url": "https://www.vill.tobishima.aichi.jp/_res/projects/default_project/_page_/001/003/336/boshuyoukou/youkyusuijyun.pdf#page=24"
+        },
+        {
+          "rank": 2,
+          "title": "（第三者に及ぼした損害）",
+          "url": "https://www.vill.tobishima.aichi.jp/_res/projects/default_project/_page_/001/003/336/boshuyoukou/kihonkeiyaku.pdf#page=10"
+        },
+        {
+          "rank": 3,
+          "title": "（2）既存施設 11 （3）源泉に関する条件 12 （4）地質・土壌状況 12 （5）イ",
+          "url": "https://www.vill.tobishima.aichi.jp/_res/projects/default_project/_page_/001/003/336/boshuyoukou/youkyusuijyun.pdf#page=3"
+        },
+        {
+          "rank": 4,
+          "title": "（２）募集要項等その他発注者が事前に公表した資料から合理的に予見することができない埋蔵文化財に起因するものは、発注者及び事業者が、当該影響の内容及び程度を確認した上で協議",
+          "url": "https://www.vill.tobishima.aichi.jp/_res/projects/default_project/_page_/001/003/336/boshuyoukou/kihonkeiyaku.pdf#page=11"
+        }
+      ]
+    },
+    {
+      "id": "d",
+      "source": "https://www.vill.tobishima.aichi.jp/kurashi/seikatsu/1001687/1001688/1001689.html",
+      "url": "https://www.vill.tobishima.aichi.jp/kurashi/seikatsu/1001687/1001688/1001689.html",
+      "title": "建築確認申請｜飛島村公式ホームページ",
+      "format": "text/html",
+      "redirect": null,
+      "result": "表示"
+    },
+    {
+      "id": "e",
+      "query": "site:vill.tobishima.aichi.jp 開発 事前協議 申請書 添付図書 土地利用",
+      "count": 5,
+      "results": [
+        {
+          "rank": 1,
+          "title": "記 載 例 道路占用 許可申請書 新 規 更 新 年 月 日 変 更 (番号) 協 議",
+          "url": "https://www.vill.tobishima.aichi.jp/kurashi/douro/pdf/douro_senyou_kisairei.pdf#page=1"
+        },
+        {
+          "rank": 2,
+          "title": "添付書類確認表（５条関係）",
+          "url": "https://www.vill.tobishima.aichi.jp/sonsei/soshiki/pdf/5jyou_tenpu_syorui.pdf#page=1"
+        },
+        {
+          "rank": 3,
+          "title": "建設課｜飛島村公式ホームページ",
+          "url": "https://www.vill.tobishima.aichi.jp/sonsei/syoukai/1002144/1002149/1002150.html"
+        },
+        {
+          "rank": 4,
+          "title": "建築確認申請｜飛島村公式ホームページ",
+          "url": "https://www.vill.tobishima.aichi.jp/kurashi/seikatsu/1001687/1001688/1001689.html"
+        },
+        {
+          "rank": 5,
+          "title": "飛島村建築設計業務委託契約約款",
+          "url": "https://www.vill.tobishima.aichi.jp/jigyo/pdf/r5_kentiku_itaku.pdf#page=5"
+        }
+      ]
+    },
+    {
+      "id": "f",
+      "source": "https://www.vill.tobishima.aichi.jp/sonsei/syoukai/1002144/1002149/1002150.html",
+      "url": "https://www.vill.tobishima.aichi.jp/sonsei/syoukai/1002144/1002149/1002150.html",
+      "title": "建設課｜飛島村公式ホームページ",
+      "format": "text/html",
+      "redirect": null,
+      "result": "表示"
+    },
+    {
+      "id": "g",
+      "source": "https://www.vill.tobishima.aichi.jp/sonsei/soshiki/pdf/5jyou_tenpu_syorui.pdf#page=1",
+      "url": "https://www.vill.tobishima.aichi.jp/sonsei/soshiki/pdf/5jyou_tenpu_syorui.pdf#page=1",
+      "title": "添付書類確認表（５条関係）",
+      "format": "application/pdf",
+      "redirect": null,
+      "result": "表示"
+    },
+    {
+      "id": "h",
+      "source": "https://www.vill.tobishima.aichi.jp/bunkasports/bunka/1002024.html",
+      "url": "https://www.vill.tobishima.aichi.jp/bunkasports/bunka/1002024.html",
+      "title": "村の文化財｜飛島村公式ホームページ",
+      "format": "text/html",
+      "redirect": null,
+      "result": "表示"
+    },
+    {
+      "id": "i",
+      "source": "https://www.vill.tobishima.aichi.jp/bunkasports/bunka/1002024.html",
+      "link_id": 42,
+      "url": "https://www.vill.tobishima.aichi.jp/_res/projects/default_project/_page_/001/002/024/bunkazai_map.pdf",
+      "title": "文化財マップ （PDF 384.2 KB）",
+      "format": "application/pdf",
+      "redirect": null,
+      "result": "表示"
+    },
+    {
+      "id": "j",
+      "source": "https://www.vill.tobishima.aichi.jp/kurashi/seikatsu/1001687/1001688/1001689.html",
+      "link_id": 29,
+      "url": "https://www.vill.tobishima.aichi.jp/_res/projects/default_project/_page_/001/001/689/kensetuchi-tyousasyo.pdf",
+      "title": "建設地調査書 （PDF 6.7 KB）",
+      "format": "application/pdf",
+      "redirect": null,
+      "result": "表示"
+    }
+  ],
+  "batch_id": "M4-20261230-02",
+  "checked_on": "2026-12-30",
+  "previous": {
+    "group": "M4",
+    "batch_id": "M3-20261230-02",
+    "assignee": "user",
+    "updated_on": "2026-12-30",
+    "status": "pending",
+    "outcome": "",
+    "evidence": "SourceMetadata/recheck_517/M3-20261230-02/23427.json",
+    "next_step": "開発部の事前相談資料から、生涯教育課への照会や遺跡範囲の確認方法を探す。"
+  }
+}

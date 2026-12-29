@@ -1,0 +1,208 @@
+{
+  "uid": "23446",
+  "municipality": "美浜町",
+  "group": "M4",
+  "title": "美浜町 宅地開発要綱",
+  "url": "https://www.town.aichi-mihama.lg.jp/soshiki/kensetsu/toshikeikaku/1/1/760.html",
+  "note": "生涯学習課・係、宅地開発指導要綱PDFを確認。「美浜の社会教育」は工事立会等の事業報告。",
+  "next_step": "宅地開発の協議先一覧・提出様式で、生涯学習係への埋蔵文化財照会欄を探す。",
+  "steps": [
+    {
+      "id": "a",
+      "query": "愛知県 美浜町 教育委員会 文化財 社会教育 担当 公式サイト",
+      "count": 5,
+      "results": [
+        {
+          "rank": 1,
+          "title": "生涯学習課の業務概要／愛知県美浜町",
+          "url": "https://www.town.aichi-mihama.lg.jp/soshiki/shogaigakushu/undokoen/1/42.html"
+        },
+        {
+          "rank": 2,
+          "title": "教育委員会／愛知県美浜町",
+          "url": "https://www.town.aichi-mihama.lg.jp/soshiki/gakkokyoiku/gakkokyoiku/1/1/index.html"
+        },
+        {
+          "rank": 3,
+          "title": "教育委員会 教育委員名簿／愛知県美浜町",
+          "url": "https://www.town.aichi-mihama.lg.jp/soshiki/gakkokyoiku/gakkokyoiku/1/1/122.html"
+        },
+        {
+          "rank": 4,
+          "title": "美浜町の指定文化財・登録文化財／愛知県美浜町",
+          "url": "https://www.town.aichi-mihama.lg.jp/kanko-bunka-sports/rekishi-bunkazai/1771.html"
+        },
+        {
+          "rank": 5,
+          "title": "美浜町文化財保護条例",
+          "url": "https://www.town.aichi-mihama.lg.jp/section/reiki_int/reiki_honbun/i562RG00000218.html"
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "query": "site:town.aichi-mihama.lg.jp 教育委員会 文化財 社会教育 遺跡",
+      "count": 5,
+      "results": [
+        {
+          "rank": 1,
+          "title": "○教育長（山田道夫君）",
+          "url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/H2606teigijiroku.pdf#page=80"
+        },
+        {
+          "rank": 2,
+          "title": "美浜の社会教育 令和5 年度事業報告 令和6 年度事業計画 河和南部文化交",
+          "url": "https://www.town.aichi-mihama.lg.jp/material/files/group/33/R6mihamanoshakaikyoiku.pdf#page=44"
+        },
+        {
+          "rank": 3,
+          "title": "平成2 5 年 第１回美浜町議会定例会会議録 平成25年３月５日 開会",
+          "url": "https://www.town.aichi-mihama.lg.jp/docs/2013100801383/file_contents/2013100801383_www_town_mihama_aichi_jp_docs121100_files_25T01kgr.pdf#page=35"
+        },
+        {
+          "rank": 4,
+          "title": "美浜の社会教育",
+          "url": "https://www.town.aichi-mihama.lg.jp/material/files/group/33/R7mihamanosyakaikyoiku.pdf#page=47"
+        },
+        {
+          "rank": 5,
+          "title": "美浜の社会教育",
+          "url": "https://www.town.aichi-mihama.lg.jp/material/files/group/33/R7mihamanosyakaikyoiku.pdf#page=3"
+        }
+      ]
+    },
+    {
+      "id": "c",
+      "query": "site:town.aichi-mihama.lg.jp \"埋蔵文化財\" 開発 届出 照会 包蔵地",
+      "count": 5,
+      "results": [
+        {
+          "rank": 1,
+          "title": "美浜町総合公園内の遊歩道がオープンしました!／愛知県美浜町",
+          "url": "https://www.town.aichi-mihama.lg.jp/kanko-bunka-sports/shizen-koen/koen/2364.html"
+        },
+        {
+          "rank": 2,
+          "title": "美浜の社会教育 令和5 年度事業報告 令和6 年度事業計画 河和南部文化交",
+          "url": "https://www.town.aichi-mihama.lg.jp/material/files/group/33/R6mihamanoshakaikyoiku.pdf#page=13"
+        },
+        {
+          "rank": 3,
+          "title": "<table id=\"e1\">",
+          "url": "https://www.town.aichi-mihama.lg.jp/material/files/group/16/R4taiyoukou.pdf#page=8"
+        },
+        {
+          "rank": 4,
+          "title": "美浜町総合公園 遊歩道基本計画",
+          "url": "https://www.town.aichi-mihama.lg.jp/docs/2013100800720/file_contents/2013100800720_www_town_mihama_aichi_jp_docs436000_files_00.pdf#page=54"
+        },
+        {
+          "rank": 5,
+          "title": "（3）文化財保護事業等",
+          "url": "https://www.town.aichi-mihama.lg.jp/material/files/group/31/tenkenhyouka_h30.pdf#page=26"
+        }
+      ]
+    },
+    {
+      "id": "d",
+      "source": "https://www.town.aichi-mihama.lg.jp/soshiki/shogaigakushu/undokoen/1/42.html",
+      "url": "https://www.town.aichi-mihama.lg.jp/soshiki/shogaigakushu/undokoen/1/42.html",
+      "title": "生涯学習課の業務概要／愛知県美浜町",
+      "format": "text/html",
+      "redirect": null,
+      "result": "表示"
+    },
+    {
+      "id": "e",
+      "query": "site:town.aichi-mihama.lg.jp 開発 事前協議 申請書 添付図書 土地利用",
+      "count": 5,
+      "results": [
+        {
+          "rank": 1,
+          "title": "宅地開発要綱／愛知県美浜町",
+          "url": "https://www.town.aichi-mihama.lg.jp/soshiki/kensetsu/toshikeikaku/1/1/760.html"
+        },
+        {
+          "rank": 2,
+          "title": "美浜町土地の埋立て等による土壌の汚染",
+          "url": "https://www.town.aichi-mihama.lg.jp/material/files/group/17/1tebikizentai.pdf#page=62"
+        },
+        {
+          "rank": 3,
+          "title": "美浜町土地の埋立て等による土壌の汚染",
+          "url": "https://www.town.aichi-mihama.lg.jp/material/files/group/17/1tebikizentai.pdf#page=77"
+        },
+        {
+          "rank": 4,
+          "title": "愛知県屋外広告物条例施行規則",
+          "url": "https://www.town.aichi-mihama.lg.jp/material/files/group/25/sekoukisoku.pdf#page=1"
+        },
+        {
+          "rank": 5,
+          "title": "Microsoft Word - 03 施設配置検討_250223.docx",
+          "url": "https://www.town.aichi-mihama.lg.jp/material/files/group/31/kihonkeikaku2.pdf#page=42"
+        }
+      ]
+    },
+    {
+      "id": "f",
+      "source": "https://www.town.aichi-mihama.lg.jp/soshiki/kensetsu/toshikeikaku/1/1/760.html",
+      "url": "https://www.town.aichi-mihama.lg.jp/soshiki/kensetsu/toshikeikaku/1/1/760.html",
+      "title": "宅地開発要綱／愛知県美浜町",
+      "format": "text/html",
+      "redirect": null,
+      "result": "表示"
+    },
+    {
+      "id": "g",
+      "source": "https://www.town.aichi-mihama.lg.jp/soshiki/kensetsu/toshikeikaku/1/1/760.html",
+      "link_id": 18,
+      "url": "https://www.town.aichi-mihama.lg.jp/material/files/group/39/H25takuchikaihatu-sidouyoukou.pdf",
+      "title": "宅地開発指導要綱",
+      "format": "application/pdf",
+      "redirect": null,
+      "result": "表示"
+    },
+    {
+      "id": "h",
+      "source": "https://www.town.aichi-mihama.lg.jp/soshiki/shogaigakushu/undokoen/1/42.html",
+      "link_id": 14,
+      "url": "https://www.town.aichi-mihama.lg.jp/soshiki/shogaigakushu/index.html",
+      "title": "生涯学習課／愛知県美浜町",
+      "format": "text/html",
+      "redirect": null,
+      "result": "表示"
+    },
+    {
+      "id": "i",
+      "source": "https://www.town.aichi-mihama.lg.jp/soshiki/shogaigakushu/index.html",
+      "link_id": 13,
+      "url": "https://www.town.aichi-mihama.lg.jp/soshiki/shogaigakushu/shogaigakushu/index.html",
+      "title": "生涯学習課 生涯学習係／愛知県美浜町",
+      "format": "text/html",
+      "redirect": null,
+      "result": "表示"
+    },
+    {
+      "id": "j",
+      "source": "https://www.town.aichi-mihama.lg.jp/material/files/group/33/R6mihamanoshakaikyoiku.pdf#page=13",
+      "url": "https://www.town.aichi-mihama.lg.jp/material/files/group/33/R6mihamanoshakaikyoiku.pdf#page=13",
+      "title": "美浜の社会教育 令和5 年度事業報告 令和6 年度事業計画 河和南部文化交",
+      "format": "application/pdf",
+      "redirect": null,
+      "result": "表示"
+    }
+  ],
+  "batch_id": "M4-20261230-02",
+  "checked_on": "2026-12-30",
+  "previous": {
+    "group": "M4",
+    "batch_id": "",
+    "assignee": "user",
+    "updated_on": "",
+    "status": "pending",
+    "outcome": "",
+    "evidence": "",
+    "next_step": ""
+  }
+}

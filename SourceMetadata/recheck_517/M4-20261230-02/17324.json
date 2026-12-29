@@ -1,0 +1,193 @@
+{
+  "uid": "17324",
+  "municipality": "川北町",
+  "group": "M4",
+  "title": "川北町 サイトマップ",
+  "url": "https://www.town.kawakita.ishikawa.jp/sitemap.html",
+  "note": "史跡紹介、税務・住民の申請一覧、農地転用事前協議申出書を確認。発掘調査業者の名簿は対象外。",
+  "next_step": "農地転用や開発許可の添付書類一覧で、教育委員会の確認欄を探す。",
+  "steps": [
+    {
+      "id": "a",
+      "query": "石川県 川北町 教育委員会 文化財 社会教育 担当 公式サイト",
+      "count": 5,
+      "results": [
+        {
+          "rank": 1,
+          "title": "教育委員会 | 石川県",
+          "url": "https://www.pref.ishikawa.lg.jp/kyoiku/index.html"
+        },
+        {
+          "rank": 2,
+          "title": "＜各市町担当課＞ <table id=\"e1\"> | 市町 | 担当課 | 住所 | 電話番号",
+          "url": "https://www.pref.ishikawa.lg.jp/muse/documents/r8shimachi.pdf#page=1"
+        },
+        {
+          "rank": 3,
+          "title": "教育委員会のしごと | 石川県",
+          "url": "https://www.pref.ishikawa.lg.jp/kyoiku/sigoto.html"
+        },
+        {
+          "rank": 4,
+          "title": "教育委員会 連絡先 | 石川県",
+          "url": "https://www.pref.ishikawa.lg.jp/kensei/soshiki/soshiki/renrakusaki/kyouiku.html"
+        },
+        {
+          "rank": 5,
+          "title": "# １２．問い合わせ先一覧",
+          "url": "https://www.town.kawakita.ishikawa.jp/archives/001/202507/%E5%AD%90%E8%82%B2%E3%81%A6%E3%82%AC%E3%82%A4%E3%83%89%E3%83%96%E3%83%83%E3%82%AF%E5%86%85%E5%AE%B92025.pdf#page=26"
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "query": "site:town.kawakita.ishikawa.jp 教育委員会 文化財 社会教育 遺跡",
+      "count": 4,
+      "results": [
+        {
+          "rank": 1,
+          "title": "町にのこる史跡 [川北町の紹介] | 川北町町勢要覧",
+          "url": "https://www.town.kawakita.ishikawa.jp/youran/about/map/historic_site.html"
+        },
+        {
+          "rank": 2,
+          "title": "平成２０年度 教育委員会点検・評価シート ①",
+          "url": "https://www.town.kawakita.ishikawa.jp/archives/001/201908/%E5%B9%B3%E6%88%90%EF%BC%93%EF%BC%90%E5%B9%B4%E5%BA%A6%20%E6%95%99%E8%82%B2%E4%BA%8B%E5%8B%99%E3%81%AE%E7%82%B9%E6%A4%9C%E3%83%BB%E8%A9%95%E4%BE%A1.pdf#page=17"
+        },
+        {
+          "rank": 3,
+          "title": "データ渡し用241766-川北町教育振興基本計画-本文.indd",
+          "url": "https://www.town.kawakita.ishikawa.jp/archives/001/201701/0630-%E5%B7%9D%E5%8C%97%E7%94%BA%E6%95%99%E8%82%B2%E6%8C%AF%E8%88%88%E5%9F%BA%E6%9C%AC%E8%A8%88%E7%94%BB.pdf#page=16"
+        },
+        {
+          "rank": 4,
+          "title": "用務先の部署へ直接電話できるようになりました | 新着情報 | 川北町役場",
+          "url": "https://www.town.kawakita.ishikawa.jp/news/entry-921.html"
+        }
+      ]
+    },
+    {
+      "id": "c",
+      "query": "site:town.kawakita.ishikawa.jp \"埋蔵文化財\" 開発 届出 照会 包蔵地",
+      "count": 4,
+      "results": [
+        {
+          "rank": 1,
+          "title": "<table id=\"e1\">",
+          "url": "https://www.town.kawakita.ishikawa.jp/archives/001/202412/R5.6_%E5%90%8D%E7%B0%BF%E3%80%90%E7%89%A9%E5%93%81%E7%AD%89%E3%80%91.pdf#page=55"
+        },
+        {
+          "rank": 2,
+          "title": "受付 番号 | 受付 年月日 | 変更 年月日 | 行 | 商号又は名称 | 代表者職名",
+          "url": "https://www.town.kawakita.ishikawa.jp/archives/001/202504/%284%29.pdf#page=2"
+        },
+        {
+          "rank": 3,
+          "title": "受付 番号 | 受付 年月日 | 変更 年月日 | 行 | 商号又は名称 | 代表者職名",
+          "url": "https://www.town.kawakita.ishikawa.jp/archives/001/202510/R7_8_meibokonsaru.pdf#page=8"
+        },
+        {
+          "rank": 4,
+          "title": "平成28年7月 広報かわきた 14",
+          "url": "https://www.town.kawakita.ishikawa.jp/archives/001/201607/201607.pdf#page=14"
+        }
+      ]
+    },
+    {
+      "id": "d",
+      "source": "https://www.town.kawakita.ishikawa.jp/youran/about/map/historic_site.html",
+      "url": "https://www.town.kawakita.ishikawa.jp/youran/about/map/historic_site.html",
+      "title": "町にのこる史跡 [川北町の紹介] | 川北町町勢要覧",
+      "format": "text/html",
+      "redirect": null,
+      "result": "表示"
+    },
+    {
+      "id": "e",
+      "query": "site:town.kawakita.ishikawa.jp 開発 事前協議 申請書 添付図書 土地利用",
+      "count": 4,
+      "results": [
+        {
+          "rank": 1,
+          "title": "# 農地転用申請の事前協議申出書",
+          "url": "https://www.town.kawakita.ishikawa.jp/archives/001/202610/05.%E8%BE%B2%E5%9C%B0%E8%BB%A2%E7%94%A8%E7%94%B3%E8%AB%8B%E3%81%AE%E4%BA%8B%E5%89%8D%E5%8D%94%E8%AD%B0%E7%94%B3%E5%87%BA%E6%9B%B8.pdf#page=1"
+        },
+        {
+          "rank": 2,
+          "title": "道路占用・工事施工承認・通行制限について | 土木課 ℡076-277-1108 | 川北町役場",
+          "url": "https://www.town.kawakita.ishikawa.jp/gyosei1/doboku/entry-804.html"
+        },
+        {
+          "rank": 3,
+          "title": "物 件 調 書 ① 能美郡川北町字朝日レ47番 所在地 物件番号 1 ② 能美市粟生町井98番",
+          "url": "https://www.town.kawakita.ishikawa.jp/archives/001/202307/%E7%89%A9%E4%BB%B6%E8%AA%BF%E6%9B%B8%20%281%29.pdf#page=1"
+        },
+        {
+          "rank": 4,
+          "title": "その他 病児保育・病後児保育とも利用するには施設の事前の登録が必要で、利用当日は医師の意見書、利用申",
+          "url": "https://www.town.kawakita.ishikawa.jp/archives/001/201912/%E5%AD%90%E8%82%B2%E3%81%A6%E3%82%AC%E3%82%A4%E3%83%89%E3%83%96%E3%83%83%E3%82%AF%E5%86%85%E5%AE%B92019.pdf#page=18"
+        }
+      ]
+    },
+    {
+      "id": "f",
+      "source": "https://www.town.kawakita.ishikawa.jp/archives/001/202610/05.%E8%BE%B2%E5%9C%B0%E8%BB%A2%E7%94%A8%E7%94%B3%E8%AB%8B%E3%81%AE%E4%BA%8B%E5%89%8D%E5%8D%94%E8%AD%B0%E7%94%B3%E5%87%BA%E6%9B%B8.pdf#page=1",
+      "url": "https://www.town.kawakita.ishikawa.jp/archives/001/202610/05.%E8%BE%B2%E5%9C%B0%E8%BB%A2%E7%94%A8%E7%94%B3%E8%AB%8B%E3%81%AE%E4%BA%8B%E5%89%8D%E5%8D%94%E8%AD%B0%E7%94%B3%E5%87%BA%E6%9B%B8.pdf#page=1",
+      "title": "# 農地転用申請の事前協議申出書",
+      "format": "application/pdf",
+      "redirect": null,
+      "result": "表示"
+    },
+    {
+      "id": "g",
+      "source": "https://www.town.kawakita.ishikawa.jp/news/entry-921.html",
+      "url": "https://www.town.kawakita.ishikawa.jp/news/entry-921.html",
+      "title": "用務先の部署へ直接電話できるようになりました | 新着情報 | 川北町役場",
+      "format": "text/html",
+      "redirect": null,
+      "result": "表示"
+    },
+    {
+      "id": "h",
+      "source": "https://www.town.kawakita.ishikawa.jp/news/entry-921.html",
+      "link_id": 37,
+      "url": "https://www.town.kawakita.ishikawa.jp/sitemap.html",
+      "title": "サイトマップ | 川北町役場",
+      "format": "text/html",
+      "redirect": null,
+      "result": "表示"
+    },
+    {
+      "id": "i",
+      "source": "https://www.town.kawakita.ishikawa.jp/sitemap.html",
+      "link_id": 84,
+      "url": "https://www.town.kawakita.ishikawa.jp/gyosei1/zeimu/entry-70.html",
+      "title": "各種申請書ダウンロード | 税務課 ℡076-277-1120 | 川北町役場",
+      "format": "text/html",
+      "redirect": null,
+      "result": "表示"
+    },
+    {
+      "id": "j",
+      "source": "https://www.town.kawakita.ishikawa.jp/sitemap.html",
+      "link_id": 107,
+      "url": "https://www.town.kawakita.ishikawa.jp/gyosei1/jumin/entry-214.html",
+      "title": "各種申請書ダウンロード | 住民課 ℡076-277-1126 | 川北町役場",
+      "format": "text/html",
+      "redirect": null,
+      "result": "表示"
+    }
+  ],
+  "batch_id": "M4-20261230-02",
+  "checked_on": "2026-12-30",
+  "previous": {
+    "group": "M4",
+    "batch_id": "",
+    "assignee": "user",
+    "updated_on": "",
+    "status": "pending",
+    "outcome": "",
+    "evidence": "",
+    "next_step": ""
+  }
+}

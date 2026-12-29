@@ -1,0 +1,177 @@
+{
+  "uid": "06367",
+  "municipality": "戸沢村",
+  "group": "M4",
+  "title": "戸沢村 申請書ダウンロード",
+  "url": "https://www.vill.tozawa.yamagata.jp/gyoseijoho/download/",
+  "note": "教育委員会の処務規程で社会教育・体育係の所掌を確認。申請一覧、教育委員会だより及び消防庁舎資料に一般向け案内は未特定。",
+  "next_step": "開発担当の事前協議要領と例規様式で社会教育・体育係への照会欄を探す。",
+  "steps": [
+    {
+      "id": "a",
+      "query": "山形県 戸沢村 教育委員会 文化財 社会教育 担当 公式サイト",
+      "count": 5,
+      "results": [
+        {
+          "rank": 1,
+          "title": "都道府県教育委員会の部（1）",
+          "url": "https://www.mext.go.jp/content/20261105-mxt_syoto01-000034638_04.pdf#page=36"
+        },
+        {
+          "rank": 2,
+          "title": "戸沢村教育委員会事務局処務規程",
+          "url": "https://www.vill.tozawa.yamagata.jp/reiki_int/reiki_honbun/c428RG00000188.html"
+        },
+        {
+          "rank": 3,
+          "title": "戸沢村教育委員会｜「最上川舟下りの里」戸沢村",
+          "url": "https://www.vill.tozawa.yamagata.jp/gyoseijoho/kyoikuiinkai/"
+        },
+        {
+          "rank": 4,
+          "title": "# 戸沢村 HPアドレス：https://www.vill.tozawa.yamagata.jp/",
+          "url": "https://www.pref.yamagata.jp/documents/52104/r7sityousongaiyou.pdf#page=32"
+        },
+        {
+          "rank": 5,
+          "title": "第５次戸沢村総合計画",
+          "url": "https://www.vill.tozawa.yamagata.jp/files/libs/4896/202605221012399802.pdf#page=78"
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "query": "site:vill.tozawa.yamagata.jp 教育委員会 文化財 社会教育 遺跡",
+      "count": 5,
+      "results": [
+        {
+          "rank": 1,
+          "title": "戸沢村地域防災計画 震災対策編",
+          "url": "https://www.vill.tozawa.yamagata.jp/wp/wp-content/uploads/2017/01/d114137a87b0cebb9bc80c9761c2a955.pdf#page=118"
+        },
+        {
+          "rank": 2,
+          "title": "戸沢村地域防災計画 震災対策編 （修正素案）",
+          "url": "https://www.vill.tozawa.yamagata.jp/files/libs/4472/20260218095901790.pdf#page=89"
+        },
+        {
+          "rank": 3,
+          "title": "2024.7.1 No.632",
+          "url": "https://www.vill.tozawa.yamagata.jp/files/libs/3077/202511061052285910.pdf#page=7"
+        },
+        {
+          "rank": 4,
+          "title": "戸沢村教育委員会だより ５号（令和3 年６月）",
+          "url": "https://www.vill.tozawa.yamagata.jp/wp/wp-content/uploads/2021/06/b47be669849f5c8edf9f6389b005d2df.pdf#page=2"
+        },
+        {
+          "rank": 5,
+          "title": "戸沢村教育委員会だより",
+          "url": "https://www.vill.tozawa.yamagata.jp/wp/wp-content/uploads/2021/09/94a18e79797f350dbaa6e13ef10285f8.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "id": "c",
+      "query": "site:vill.tozawa.yamagata.jp \"埋蔵文化財\" 開発 届出 照会 包蔵地",
+      "count": 1,
+      "results": [
+        {
+          "rank": 1,
+          "title": "最上広域消防本部 新消防庁舎整備 基 本 計 画 （案）",
+          "url": "https://www.vill.tozawa.yamagata.jp/wp/wp-content/uploads/2022/01/93e0b6e8af87397306dc8692bd969f39.pdf#page=14"
+        }
+      ]
+    },
+    {
+      "id": "d",
+      "source": "https://www.vill.tozawa.yamagata.jp/gyoseijoho/kyoikuiinkai/",
+      "url": "https://www.vill.tozawa.yamagata.jp/gyoseijoho/kyoikuiinkai/",
+      "title": "戸沢村教育委員会｜「最上川舟下りの里」戸沢村",
+      "format": "text/html",
+      "redirect": null,
+      "result": "表示"
+    },
+    {
+      "id": "e",
+      "query": "site:vill.tozawa.yamagata.jp 開発 事前協議 申請書 添付図書 土地利用",
+      "count": 5,
+      "results": [
+        {
+          "rank": 1,
+          "title": "戸沢村公有財産売却に係る一般競争入札実施要領",
+          "url": "https://www.vill.tozawa.yamagata.jp/wp/wp-content/uploads/2024/02/dfb51eb6ef23af3c0a70de786b3d163e.pdf#page=2"
+        },
+        {
+          "rank": 2,
+          "title": "建設工事請負契約約款",
+          "url": "https://www.vill.tozawa.yamagata.jp/files/libs/4700/202604071353019430.pdf#page=8"
+        },
+        {
+          "rank": 3,
+          "title": "第１ 建設工事請負契約約款",
+          "url": "https://www.vill.tozawa.yamagata.jp/wp/wp-content/uploads/2025/04/f548a5bb328193cfc67892b31f41436c-3.pdf#page=6"
+        },
+        {
+          "rank": 4,
+          "title": "（地図製品等の利用等）",
+          "url": "https://www.vill.tozawa.yamagata.jp/files/libs/4961/202606191106048423.pdf#page=138"
+        },
+        {
+          "rank": 5,
+          "title": "戸沢村道路占用規則",
+          "url": "https://www.vill.tozawa.yamagata.jp/reiki_int/reiki_honbun/c428RG00000335.html"
+        }
+      ]
+    },
+    {
+      "id": "f",
+      "source": "https://www.vill.tozawa.yamagata.jp/gyoseijoho/kyoikuiinkai/",
+      "link_id": 30,
+      "url": "https://www.vill.tozawa.yamagata.jp/gyoseijoho/download/",
+      "title": "申請書ダウンロード｜「最上川舟下りの里」戸沢村",
+      "format": "text/html",
+      "redirect": null,
+      "result": "表示"
+    },
+    {
+      "id": "g",
+      "source": "https://www.vill.tozawa.yamagata.jp/reiki_int/reiki_honbun/c428RG00000188.html",
+      "url": "https://www.vill.tozawa.yamagata.jp/reiki_int/reiki_honbun/c428RG00000188.html",
+      "title": "戸沢村教育委員会事務局処務規程",
+      "format": "text/html",
+      "redirect": null,
+      "result": "表示"
+    },
+    {
+      "id": "h",
+      "source": "https://www.vill.tozawa.yamagata.jp/wp/wp-content/uploads/2022/01/93e0b6e8af87397306dc8692bd969f39.pdf#page=14",
+      "url": "https://www.vill.tozawa.yamagata.jp/wp/wp-content/uploads/2022/01/93e0b6e8af87397306dc8692bd969f39.pdf#page=14",
+      "title": "最上広域消防本部 新消防庁舎整備 基 本 計 画 （案）",
+      "format": "application/pdf",
+      "redirect": null,
+      "result": "表示"
+    },
+    {
+      "id": "i",
+      "source": "https://www.vill.tozawa.yamagata.jp/wp/wp-content/uploads/2021/06/b47be669849f5c8edf9f6389b005d2df.pdf#page=2",
+      "url": "https://www.vill.tozawa.yamagata.jp/wp/wp-content/uploads/2021/06/b47be669849f5c8edf9f6389b005d2df.pdf#page=2",
+      "title": "戸沢村教育委員会だより ５号（令和3 年６月）",
+      "format": "application/pdf",
+      "redirect": null,
+      "result": "表示"
+    }
+  ],
+  "batch_id": "M4-20261230-02",
+  "checked_on": "2026-12-30",
+  "previous": {
+    "group": "M4",
+    "batch_id": "",
+    "assignee": "user",
+    "updated_on": "",
+    "status": "pending",
+    "outcome": "",
+    "evidence": "",
+    "next_step": ""
+  }
+}

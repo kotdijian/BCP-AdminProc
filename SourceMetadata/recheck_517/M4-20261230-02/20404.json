@@ -1,0 +1,205 @@
+{
+  "uid": "20404",
+  "municipality": "阿南町",
+  "group": "M3",
+  "title": "阿南町役場",
+  "url": "https://www.town.anan.nagano.jp/",
+  "note": "町トップ未取得。一時アクセス不能の検索記録は5〜8か月前。現在の停止は未確認。町広報では案内未特定。",
+  "next_step": "教育委員会社会教育係と建設担当の申請一覧を開く。停止画面なら日付・URLを記録。",
+  "steps": [
+    {
+      "id": "a",
+      "query": "長野県 阿南町 教育委員会 文化財 社会教育 担当 公式サイト",
+      "count": 5,
+      "results": [
+        {
+          "rank": 1,
+          "title": "20長野県（問い合わせ先）",
+          "url": "https://www.mext.go.jp/content/20250115-mxt_shuugaku-000018840_020.pdf#page=1"
+        },
+        {
+          "rank": 2,
+          "title": "都道府県 | 市町村名 | 部署名 | 電話番号 | e-mail | ウェブサイト | ⑤その他（SNSなど）",
+          "url": "https://www.mext.go.jp/content/20231221-mxt_shuugaku-000018840_020.pdf#page=1"
+        },
+        {
+          "rank": 3,
+          "title": "<table id=\"e1\">",
+          "url": "https://www.pref.nagano.lg.jp/kyoiku/bunsho/seijinsiki/documents/jissiyoteiitirann.pdf#page=3"
+        },
+        {
+          "rank": 4,
+          "title": "阿南町／教育委員会｜iタウンページ",
+          "url": "https://itp.ne.jp/zenkoku/nagano/anancho/higashijiyo/seikatsu/seifukikan-gyoseikikan/shikuchosonkikan/kyouikudantai/205646428000000899"
+        },
+        {
+          "rank": 5,
+          "title": "ニュースポーツ・パラスポーツ 県内市町村相談窓口・貸出対象一覧（東信・南信地区）",
+          "url": "https://www.pref.nagano.lg.jp/taiikusports/gyomu/kashidashi/documents/kakumadoguchi.pdf#page=1"
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "query": "site:town.anan.nagano.jp 教育委員会 文化財 社会教育 遺跡",
+      "count": 5,
+      "results": [
+        {
+          "rank": 1,
+          "title": "報 | | --- | --- | --- 大下条小学校 田植え（5/25）…５年生が、深見の村",
+          "url": "https://www.town.anan.nagano.jp/wp-content/uploads/2023/02/R3.6%E6%9C%88%E5%8F%B7%EF%BC%88%E7%94%BB%E5%83%8F%EF%BC%89.pdf#page=16"
+        },
+        {
+          "rank": 2,
+          "title": "報 | | --- | --- | --- 大下条小学校 田植え（5/25）…５年生が、深見の村",
+          "url": "https://www.town.anan.nagano.jp/wp-content/uploads/2023/02/R3.6%E6%9C%88%E5%8F%B7%EF%BC%88%E7%94%BB%E5%83%8F%EF%BC%89.pdf#page=4"
+        },
+        {
+          "rank": 3,
+          "title": "Ｒ７・７・１０ Ｒ８・１・８ 資料",
+          "url": "https://www.town.anan.nagano.jp/storage/2026/01/%E9%85%8D%E4%BB%98%E8%B3%87%E6%96%99-R7-%E7%B5%B1%E5%90%88%E3%82%B9%E3%82%B1%E3%82%B8%E3%83%A5%E3%83%BC%E3%83%AB-%E9%80%B2%E6%8D%97-.pdf#page=1"
+        },
+        {
+          "rank": 4,
+          "title": "報 | | --- | --- | --- 大下条小学校 田植え（5/25）…５年生が、深見の村",
+          "url": "https://www.town.anan.nagano.jp/wp-content/uploads/2023/02/R3.6%E6%9C%88%E5%8F%B7%EF%BC%88%E7%94%BB%E5%83%8F%EF%BC%89.pdf#page=1"
+        },
+        {
+          "rank": 5,
+          "title": "報 | | --- | --- | --- 大下条小学校 田植え（5/25）…５年生が、深見の村",
+          "url": "https://www.town.anan.nagano.jp/wp-content/uploads/2023/02/R3.6%E6%9C%88%E5%8F%B7%EF%BC%88%E7%94%BB%E5%83%8F%EF%BC%89.pdf#page=13"
+        }
+      ]
+    },
+    {
+      "id": "c",
+      "query": "site:town.anan.nagano.jp \"埋蔵文化財\" 開発 届出 照会 包蔵地",
+      "count": 0,
+      "results": []
+    },
+    {
+      "id": "d",
+      "source": "https://www.town.anan.nagano.jp/",
+      "url": "https://www.town.anan.nagano.jp/",
+      "title": null,
+      "format": null,
+      "redirect": null,
+      "result": "取得不能"
+    },
+    {
+      "id": "e",
+      "query": "site:town.anan.nagano.jp 開発 事前協議 申請書 添付図書 土地利用",
+      "count": 5,
+      "results": [
+        {
+          "rank": 1,
+          "title": "報 | | --- | --- | --- 大下条小学校 田植え（5/25）…５年生が、深見の村",
+          "url": "https://www.town.anan.nagano.jp/wp-content/uploads/2023/02/R3.6%E6%9C%88%E5%8F%B7%EF%BC%88%E7%94%BB%E5%83%8F%EF%BC%89.pdf#page=7"
+        },
+        {
+          "rank": 2,
+          "title": "阿南町のホームページには一時的にアクセスできません",
+          "url": "https://www.town.anan.nagano.jp/storage/2026/04/%E3%83%90%E3%82%B9%E8%B7%AF%E7%B7%9A%E5%9B%B3R8.4%EF%BD%9E.pdf"
+        },
+        {
+          "rank": 3,
+          "title": "報 | | --- | --- | --- 大下条小学校 田植え（5/25）…５年生が、深見の村",
+          "url": "https://www.town.anan.nagano.jp/wp-content/uploads/2023/02/R3.6%E6%9C%88%E5%8F%B7%EF%BC%88%E7%94%BB%E5%83%8F%EF%BC%89.pdf#page=5"
+        },
+        {
+          "rank": 4,
+          "title": "Ｒ７・７・１０ Ｒ８・１・８ 資料",
+          "url": "https://www.town.anan.nagano.jp/storage/2026/01/%E9%85%8D%E4%BB%98%E8%B3%87%E6%96%99-R7-%E7%B5%B1%E5%90%88%E3%82%B9%E3%82%B1%E3%82%B8%E3%83%A5%E3%83%BC%E3%83%AB-%E9%80%B2%E6%8D%97-.pdf#page=1"
+        },
+        {
+          "rank": 5,
+          "title": "報 | | --- | --- | --- 大下条小学校 田植え（5/25）…５年生が、深見の村",
+          "url": "https://www.town.anan.nagano.jp/wp-content/uploads/2023/02/R3.6%E6%9C%88%E5%8F%B7%EF%BC%88%E7%94%BB%E5%83%8F%EF%BC%89.pdf#page=8"
+        }
+      ]
+    },
+    {
+      "id": "f",
+      "source": "https://www.town.anan.nagano.jp/storage/2026/04/%E3%83%90%E3%82%B9%E8%B7%AF%E7%B7%9A%E5%9B%B3R8.4%EF%BD%9E.pdf",
+      "url": "https://www.town.anan.nagano.jp/storage/2026/04/%E3%83%90%E3%82%B9%E8%B7%AF%E7%B7%9A%E5%9B%B3R8.4%EF%BD%9E.pdf",
+      "title": null,
+      "format": null,
+      "redirect": null,
+      "result": "取得不能"
+    },
+    {
+      "id": "g",
+      "query": "site:town.anan.nagano.jp \"一時的にアクセス\" 教育委員会 12月",
+      "count": 5,
+      "results": [
+        {
+          "rank": 1,
+          "title": "阿南町のホームページには一時的にアクセスできません",
+          "url": "https://www.town.anan.nagano.jp/anan_town/r3december-live/"
+        },
+        {
+          "rank": 2,
+          "title": "阿南町のホームページには一時的にアクセスできません",
+          "url": "https://www.town.anan.nagano.jp/storage/2025/11/%E9%98%BF%E5%8D%97%E7%94%BA%E5%9C%B0%E5%9F%9F%E9%98%B2%E7%81%BD%E8%A8%88%E7%94%BB%E3%81%AE%E4%B8%BB%E3%81%AA%E4%BF%AE%E6%AD%A3%E7%82%B9%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%EF%BC%88R7.9%EF%BC%89.pdf"
+        },
+        {
+          "rank": 3,
+          "title": "阿南町のホームページには一時的にアクセスできません",
+          "url": "https://www.town.anan.nagano.jp/storage/2025/12/%E3%81%8B%E3%81%98%E3%81%8B%E3%81%AE%E6%B9%AF%E5%96%B6%E6%A5%AD%E3%82%AB%E3%83%AC%E3%83%B3%E3%83%80%E3%83%BC2025%E5%B9%B412%E6%9C%88%EF%BC%88%E3%82%A6%E3%83%A9%EF%BC%89A3_page-0001-cleaned-1024x724.jpg"
+        },
+        {
+          "rank": 4,
+          "title": "阿南町のホームページには一時的にアクセスできません",
+          "url": "https://www.town.anan.nagano.jp/storage/2026/03/%E4%BB%A4%E5%92%8C6%E5%B9%B4%E5%BA%A6%E9%98%BF%E5%8D%97%E7%94%BA%E6%A3%AE%E6%9E%97%E7%B5%8C%E5%96%B6%E7%AE%A1%E7%90%86%E5%88%B6%E5%BA%A6%E5%8F%8A%E3%81%B3%E6%A3%AE%E6%9E%97%E7%92%B0%E5%A2%83%E8%AD%B2%E4%B8%8E%E7%A8%8E%E6%B4%BB%E7%94%A8%E4%BA%8B%E6%A5%AD%E5%AE%9F%E6%96%BD%E7%8A%B6%E6%B3%81.pdf"
+        },
+        {
+          "rank": 5,
+          "title": "阿南町のホームページには一時的にアクセスできません",
+          "url": "https://www.town.anan.nagano.jp/storage/2026/04/%E5%8D%97%E9%83%A8%E5%85%AC%E5%85%B1%E3%83%90%E3%82%B9-%E6%99%82%E5%88%BB%E8%A1%A8.pdf"
+        }
+      ]
+    },
+    {
+      "id": "h",
+      "source": "https://www.town.anan.nagano.jp/wp-content/uploads/2023/02/R3.6%E6%9C%88%E5%8F%B7%EF%BC%88%E7%94%BB%E5%83%8F%EF%BC%89.pdf#page=16",
+      "url": "https://www.town.anan.nagano.jp/wp-content/uploads/2023/02/R3.6%E6%9C%88%E5%8F%B7%EF%BC%88%E7%94%BB%E5%83%8F%EF%BC%89.pdf#page=16",
+      "title": "報 | | --- | --- | --- 大下条小学校 田植え（5/25）…５年生が、深見の村",
+      "format": "application/pdf",
+      "redirect": null,
+      "result": "表示"
+    },
+    {
+      "id": "i",
+      "source": "https://www.82bunka.or.jp/bunkazai/contact.php",
+      "url": "https://www.82bunka.or.jp/bunkazai/contact.php",
+      "title": "八十二文化財団ホームページ一時停止に関するお知らせ",
+      "format": "text/html",
+      "redirect": null,
+      "result": "表示"
+    },
+    {
+      "id": "j",
+      "query": "site:town.anan.nagano.jp \"教育委員会\" 社会教育係 文化財 令和8年",
+      "count": 1,
+      "results": [
+        {
+          "rank": 1,
+          "title": "Ｒ７・７・１０ Ｒ８・１・８ 資料",
+          "url": "https://www.town.anan.nagano.jp/storage/2026/01/%E9%85%8D%E4%BB%98%E8%B3%87%E6%96%99-R7-%E7%B5%B1%E5%90%88%E3%82%B9%E3%82%B1%E3%82%B8%E3%83%A5%E3%83%BC%E3%83%AB-%E9%80%B2%E6%8D%97-.pdf#page=1"
+        }
+      ]
+    }
+  ],
+  "batch_id": "M4-20261230-02",
+  "checked_on": "2026-12-30",
+  "previous": {
+    "group": "M4",
+    "batch_id": "",
+    "assignee": "user",
+    "updated_on": "",
+    "status": "pending",
+    "outcome": "",
+    "evidence": "",
+    "next_step": ""
+  }
+}

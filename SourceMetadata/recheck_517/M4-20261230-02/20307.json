@@ -1,0 +1,192 @@
+{
+  "uid": "20307",
+  "municipality": "北相木村",
+  "group": "M3",
+  "title": "北相木村役場",
+  "url": "https://www.vill.kitaaiki.nagano.jp/",
+  "note": "村トップ未取得。村の館報と栃原岩陰遺跡・考古博物館の紹介から開発者向け資料は未特定。",
+  "next_step": "村教育委員会と考古博物館の公式ページを開き、開発相談の別ページ・様式を確認。",
+  "steps": [
+    {
+      "id": "a",
+      "query": "長野県 北相木村 教育委員会 文化財 社会教育 担当 公式サイト",
+      "count": 5,
+      "results": [
+        {
+          "rank": 1,
+          "title": "信州北相木村！ 信州北相木村！ ～親子留学～ ～親子山村留学～ 北相木村教育委員会 2024年版",
+          "url": "https://www.pref.nagano.lg.jp/ken-manabi/kensei/soshiki/soshiki/kencho/shinko/documents/kitaaikioyako.pdf#page=10"
+        },
+        {
+          "rank": 2,
+          "title": "信州北相木村！ 信州北相木村！ ～親子留学～ ～親子山村留学～ 北相木村教育委員会 2024年版",
+          "url": "https://www.pref.nagano.lg.jp/ken-manabi/kensei/soshiki/soshiki/kencho/shinko/documents/241006kitaaiki.pdf#page=9"
+        },
+        {
+          "rank": 3,
+          "title": "令和６年度 市町村多文化共生担当課",
+          "url": "https://www.pref.nagano.lg.jp/seibun/sangyo/kokusai/tabunka/tabunka/documents/r6tabunka_tantoka.pdf#page=1"
+        },
+        {
+          "rank": 4,
+          "title": "20長野県（問い合わせ先）",
+          "url": "https://www.mext.go.jp/content/20250115-mxt_shuugaku-000018840_020.pdf#page=1"
+        },
+        {
+          "rank": 5,
+          "title": "北相木小学校",
+          "url": "https://sansonryugaku.nagano.jp/wp-content/uploads/2024/06/kitaaikioyako.pdf#page=10"
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "query": "site:vill.kitaaiki.nagano.jp 教育委員会 文化財 社会教育 遺跡",
+      "count": 5,
+      "results": [
+        {
+          "rank": 1,
+          "title": "250 NO. 館 報 令和元年（2019年）6 月14日 第250号 ●発行所／長野県南佐久郡",
+          "url": "https://www.vill.kitaaiki.nagano.jp/fs/1/8/5/0/4/_/__250_____.pdf#page=3"
+        },
+        {
+          "rank": 2,
+          "title": "250 NO. 館 報 令和元年（2019年）6 月14日 第250号 ●発行所／長野県南佐久郡",
+          "url": "https://www.vill.kitaaiki.nagano.jp/fs/1/8/5/0/4/_/__250_____.pdf#page=4"
+        },
+        {
+          "rank": 3,
+          "title": "250 NO. 館 報 令和元年（2019年）6 月14日 第250号 ●発行所／長野県南佐久郡",
+          "url": "https://www.vill.kitaaiki.nagano.jp/fs/1/8/5/0/4/_/__250_____.pdf#page=5"
+        },
+        {
+          "rank": 4,
+          "title": "250 NO. 館 報 令和元年（2019年）6 月14日 第250号 ●発行所／長野県南佐久郡",
+          "url": "https://www.vill.kitaaiki.nagano.jp/fs/1/8/5/0/4/_/__250_____.pdf#page=2"
+        },
+        {
+          "rank": 5,
+          "title": "250 NO. 館 報 令和元年（2019年）6 月14日 第250号 ●発行所／長野県南佐久郡",
+          "url": "https://www.vill.kitaaiki.nagano.jp/fs/1/8/5/0/4/_/__250_____.pdf#page=6"
+        }
+      ]
+    },
+    {
+      "id": "c",
+      "query": "site:vill.kitaaiki.nagano.jp \"埋蔵文化財\" 開発 届出 照会 包蔵地",
+      "count": 0,
+      "results": []
+    },
+    {
+      "id": "d",
+      "source": "https://www.vill.kitaaiki.nagano.jp/",
+      "url": "https://www.vill.kitaaiki.nagano.jp/",
+      "title": null,
+      "format": null,
+      "redirect": null,
+      "result": "取得不能"
+    },
+    {
+      "id": "e",
+      "query": "site:vill.kitaaiki.nagano.jp 開発 事前協議 申請書 添付図書 土地利用",
+      "count": 3,
+      "results": [
+        {
+          "rank": 1,
+          "title": "250 NO. 館 報 令和元年（2019年）6 月14日 第250号 ●発行所／長野県南佐久郡",
+          "url": "https://www.vill.kitaaiki.nagano.jp/fs/1/8/5/0/4/_/__250_____.pdf#page=3"
+        },
+        {
+          "rank": 2,
+          "title": "250 NO. 館 報 令和元年（2019年）6 月14日 第250号 ●発行所／長野県南佐久郡",
+          "url": "https://www.vill.kitaaiki.nagano.jp/fs/1/8/5/0/4/_/__250_____.pdf#page=2"
+        },
+        {
+          "rank": 3,
+          "title": "250 NO. 館 報 令和元年（2019年）6 月14日 第250号 ●発行所／長野県南佐久郡",
+          "url": "https://www.vill.kitaaiki.nagano.jp/fs/1/8/5/0/4/_/__250_____.pdf#page=9"
+        }
+      ]
+    },
+    {
+      "id": "f",
+      "source": "https://www.vill.kitaaiki.nagano.jp/fs/1/8/5/0/4/_/__250_____.pdf#page=3",
+      "url": "https://www.vill.kitaaiki.nagano.jp/fs/1/8/5/0/4/_/__250_____.pdf#page=3",
+      "title": "250 NO. 館 報 令和元年（2019年）6 月14日 第250号 ●発行所／長野県南佐久郡",
+      "format": "application/pdf",
+      "redirect": null,
+      "result": "表示"
+    },
+    {
+      "id": "g",
+      "query": "北相木村 考古博物館 \"教育委員会\" 文化財 連絡先",
+      "count": 5,
+      "results": [
+        {
+          "rank": 1,
+          "title": "栃原岩陰遺跡北相木村考古博物館 / 長野県 -〖JAPAN 47 GO〗",
+          "url": "https://www.japan47go.travel/ja/detail/ab989a86-57dd-477d-8b01-37c59eb6913b"
+        },
+        {
+          "rank": 2,
+          "title": "北相木村 考古博物館研究紀要 第１号 2020 北相木村考古博物館",
+          "url": "https://sitereports.nabunken.go.jp/files/attach/38/38766/86300_1_%E5%8C%97%E7%9B%B8%E6%9C%A8%E6%9D%91%E8%80%83%E5%8F%A4%E5%8D%9A%E7%89%A9%E9%A4%A8%E7%A0%94%E7%A9%B6%E7%B4%80%E8%A6%81.pdf#page=34"
+        },
+        {
+          "rank": 3,
+          "title": "佐久地域定住自立圏 社会教育施設情報 | 佐久市ホームページ",
+          "url": "https://www.city.saku.nagano.jp/shisetsu/teijujiritsuken/teijusyakaikyouiku.html"
+        },
+        {
+          "rank": 4,
+          "title": "東京都遺跡地図情報インターネット提供サービス",
+          "url": "https://tokyo-iseki.metro.tokyo.lg.jp/toiawase.html"
+        },
+        {
+          "rank": 5,
+          "title": "00 表紙",
+          "url": "https://www.pref.tochigi.lg.jp/c10/bunkazaihogo/documents/20260513132343.pdf#page=46"
+        }
+      ]
+    },
+    {
+      "id": "h",
+      "source": "http://www.vill.kitaaiki.nagano.jp/",
+      "url": "https://www.vill.kitaaiki.nagano.jp/",
+      "title": null,
+      "format": null,
+      "redirect": null,
+      "result": "取得不能"
+    },
+    {
+      "id": "i",
+      "source": "https://www.82bunka.or.jp/bunkazai/contact.php",
+      "url": "https://www.82bunka.or.jp/bunkazai/contact.php",
+      "title": "八十二文化財団ホームページ一時停止に関するお知らせ",
+      "format": "text/html",
+      "redirect": null,
+      "result": "表示"
+    },
+    {
+      "id": "j",
+      "source": "https://www.japan47go.travel/ja/detail/ab989a86-57dd-477d-8b01-37c59eb6913b",
+      "url": "https://www.japan47go.travel/ja/detail/ab989a86-57dd-477d-8b01-37c59eb6913b",
+      "title": "栃原岩陰遺跡北相木村考古博物館 / 長野県 -〖JAPAN 47 GO〗",
+      "format": "text/html",
+      "redirect": null,
+      "result": "表示"
+    }
+  ],
+  "batch_id": "M4-20261230-02",
+  "checked_on": "2026-12-30",
+  "previous": {
+    "group": "M4",
+    "batch_id": "",
+    "assignee": "user",
+    "updated_on": "",
+    "status": "pending",
+    "outcome": "",
+    "evidence": "",
+    "next_step": ""
+  }
+}

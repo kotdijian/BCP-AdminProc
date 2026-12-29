@@ -1,0 +1,159 @@
+{
+  "uid": "20602",
+  "municipality": "栄村",
+  "group": "M3",
+  "title": "栄村役場",
+  "url": "https://www.vill.sakae.nagano.jp/",
+  "note": "村トップ未取得。広報と文化財窓口一覧を確認。生涯学習係が候補。外部財団の停止表示は村の停止と区別。",
+  "next_step": "教育委員会事務局生涯学習係のページが開けるか確認し、工事照会の手引きや様式を確認。",
+  "steps": [
+    {
+      "id": "a",
+      "query": "長野県 栄村 教育委員会 文化財 社会教育 担当 公式サイト",
+      "count": 5,
+      "results": [
+        {
+          "rank": 1,
+          "title": "文化財のお問い合わせ先 - 信州の文化財 - 公益財団法人 八十二文化財団",
+          "url": "https://www.82bunka.or.jp/bunkazai/contact.php"
+        },
+        {
+          "rank": 2,
+          "title": "長野県栄村｜地方公共団体からの情報｜地方創生×キャンパス",
+          "url": "https://www.chisou.go.jp/sousei/about/satellite-campus/collaboration/municipality/140.html"
+        },
+        {
+          "rank": 3,
+          "title": "教育委員会の組織（附属機関）／長野県教育委員会",
+          "url": "https://www.pref.nagano.lg.jp/kyoiku/kyoiku/soshiki_huzoku.html"
+        },
+        {
+          "rank": 4,
+          "title": "（別紙５） 都道府県 北海道 | 教育委員会名 北海道教育庁生涯学習推進局 文化財・博物館課 | 担",
+          "url": "https://www.bunka.go.jp/seisaku/bijutsukan_hakubutsukan/kenshu/museum_educator_06/pdf/besshi5.pdf#page=1"
+        },
+        {
+          "rank": 5,
+          "title": "北信地区社会教育委員連絡協議会活動情報誌地域・人・かかわりを求めて",
+          "url": "https://www.city.nakano.nagano.jp/docs/2018052900023/file_contents/R6_02siryo_04.pdf#page=63"
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "query": "site:vill.sakae.nagano.jp 教育委員会 文化財 社会教育 遺跡",
+      "count": 3,
+      "results": [
+        {
+          "rank": 1,
+          "title": "令和６年 第490号 ９月号 広 報 広 報 発行／栄村役場 発行／栄村役場 ～五穀豊穣・無病息災を",
+          "url": "https://www.vill.sakae.nagano.jp/fs/4/2/3/6/4/_/_____490_.pdf#page=14"
+        },
+        {
+          "rank": 2,
+          "title": "平成31年 第423号 2月号 広 報 発行／栄村役場 ～ジオパーク再認定～ 主な内容 ■納税申告相",
+          "url": "https://www.vill.sakae.nagano.jp/fs/3/5/9/9/1/_/kouhou_sakae201902_423.pdf#page=20"
+        },
+        {
+          "rank": 3,
+          "title": "教育長のつぶやき №３ ２０２４，4／４ 「当たり前」を大切にしつつも「当たり前」を打破しよう！ 前",
+          "url": "https://www.vill.sakae.nagano.jp/fs/4/2/9/4/1/_/3.pdf#page=1"
+        }
+      ]
+    },
+    {
+      "id": "c",
+      "query": "site:vill.sakae.nagano.jp \"埋蔵文化財\" 開発 届出 照会 包蔵地",
+      "count": 0,
+      "results": []
+    },
+    {
+      "id": "d",
+      "source": "https://www.vill.sakae.nagano.jp/",
+      "url": "https://www.vill.sakae.nagano.jp/",
+      "title": null,
+      "format": null,
+      "redirect": null,
+      "result": "取得不能"
+    },
+    {
+      "id": "e",
+      "query": "site:vill.sakae.nagano.jp 開発 事前協議 申請書 添付図書 土地利用",
+      "count": 3,
+      "results": [
+        {
+          "rank": 1,
+          "title": "令和５年 第480号 11月号 広 報 広 報 発行／栄村役場 発行／栄村役場 主な内容 ～北信保育",
+          "url": "https://www.vill.sakae.nagano.jp/fs/4/2/3/3/7/_/R5_____480_.pdf#page=8"
+        },
+        {
+          "rank": 2,
+          "title": "栄村こころの相談窓口 - 長野県 栄村",
+          "url": "https://www.vill.sakae.nagano.jp/docs/242.html"
+        },
+        {
+          "rank": 3,
+          "title": "令和４年 第458号 １月号 広 報 広 報 発行／栄村役場 発行／栄村役場 主な内容 謹賀新年",
+          "url": "https://www.vill.sakae.nagano.jp/fs/3/8/7/0/3/_/R3__1_.pdf#page=8"
+        }
+      ]
+    },
+    {
+      "id": "f",
+      "source": "https://www.vill.sakae.nagano.jp/docs/242.html",
+      "url": "https://www.vill.sakae.nagano.jp/docs/242.html",
+      "title": null,
+      "format": null,
+      "redirect": null,
+      "result": "取得不能"
+    },
+    {
+      "id": "g",
+      "source": "https://www.82bunka.or.jp/bunkazai/contact.php",
+      "url": "https://www.82bunka.or.jp/bunkazai/contact.php",
+      "title": "文化財のお問い合わせ先 - 信州の文化財 - 公益財団法人 八十二文化財団",
+      "format": "text/html",
+      "redirect": null,
+      "result": "表示"
+    },
+    {
+      "id": "h",
+      "source": "https://www.vill.sakae.nagano.jp/fs/4/2/3/6/4/_/_____490_.pdf#page=14",
+      "url": "https://www.vill.sakae.nagano.jp/fs/4/2/3/6/4/_/_____490_.pdf#page=14",
+      "title": "令和６年 第490号 ９月号 広 報 広 報 発行／栄村役場 発行／栄村役場 ～五穀豊穣・無病息災を",
+      "format": "application/pdf",
+      "redirect": null,
+      "result": "表示"
+    },
+    {
+      "id": "i",
+      "source": "http://www.vill.sakae.nagano.jp/",
+      "url": "https://www.vill.sakae.nagano.jp/",
+      "title": null,
+      "format": null,
+      "redirect": null,
+      "result": "取得不能"
+    },
+    {
+      "id": "j",
+      "source": "https://www.vill.sakae.nagano.jp/fs/3/5/9/9/1/_/kouhou_sakae201902_423.pdf#page=20",
+      "url": "https://www.vill.sakae.nagano.jp/fs/3/5/9/9/1/_/kouhou_sakae201902_423.pdf#page=20",
+      "title": "平成31年 第423号 2月号 広 報 発行／栄村役場 ～ジオパーク再認定～ 主な内容 ■納税申告相",
+      "format": "application/pdf",
+      "redirect": null,
+      "result": "表示"
+    }
+  ],
+  "batch_id": "M4-20261230-02",
+  "checked_on": "2026-12-30",
+  "previous": {
+    "group": "M4",
+    "batch_id": "",
+    "assignee": "user",
+    "updated_on": "",
+    "status": "pending",
+    "outcome": "",
+    "evidence": "",
+    "next_step": ""
+  }
+}

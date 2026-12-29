@@ -1,0 +1,204 @@
+{
+  "uid": "23425",
+  "municipality": "蟹江町",
+  "group": "M4",
+  "title": "蟹江町文化財保存活用地域計画",
+  "url": "https://www.town.kanie.aichi.jp/soshiki/18/bunkazaihozonnkatuyouchiikikeikaku.html",
+  "note": "生涯学習課から計画資料編・概要版と本文の検索該当箇所を確認。文化財の制度説明から事業者の照会経路は未特定。",
+  "next_step": "開発担当の相談窓口・建築関係の規制一覧から、文化財保護係への照会票を探す。",
+  "steps": [
+    {
+      "id": "a",
+      "query": "愛知県 蟹江町 教育委員会 文化財 社会教育 担当 公式サイト",
+      "count": 5,
+      "results": [
+        {
+          "rank": 1,
+          "title": "教育委員会 - 愛知県蟹江町公式ホームページ",
+          "url": "https://www.town.kanie.aichi.jp/soshiki/7.html"
+        },
+        {
+          "rank": 2,
+          "title": "令和8年度海部歴史研究会講演会の開催について - 愛知県蟹江町公式ホームページ",
+          "url": "https://www.town.kanie.aichi.jp/soshiki/18/r8amarekisikennkyuukai.html"
+        },
+        {
+          "rank": 3,
+          "title": "生涯学習課 - 愛知県蟹江町公式ホームページ",
+          "url": "https://www.town.kanie.aichi.jp/soshiki/18/index-2.html"
+        },
+        {
+          "rank": 4,
+          "title": "蟹江町文化財保護等事業費補助金について - 愛知県蟹江町公式ホームページ",
+          "url": "https://www.town.kanie.aichi.jp/soshiki/18/bunkazaihojyokin.html"
+        },
+        {
+          "rank": 5,
+          "title": "刊行物について - 愛知県蟹江町公式ホームページ",
+          "url": "https://www.town.kanie.aichi.jp/site/kankoubutu/"
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "query": "site:town.kanie.aichi.jp 教育委員会 文化財 社会教育 遺跡",
+      "count": 5,
+      "results": [
+        {
+          "rank": 1,
+          "title": "令和8年度海部歴史研究会講演会の開催について - 愛知県蟹江町公式ホームページ",
+          "url": "https://www.town.kanie.aichi.jp/soshiki/18/r8amarekisikennkyuukai.html"
+        },
+        {
+          "rank": 2,
+          "title": "蟹江新町日吉神楽について",
+          "url": "https://www.town.kanie.aichi.jp/uploaded/attachment/17847.pdf#page=3"
+        },
+        {
+          "rank": 3,
+          "title": "効果的で均衡のとれた自治体運営を実現する必要があるからです。このため、財政支出を伴う事業については、教育委員会が常に首長の合意を得つつ実施することが必要となっています。",
+          "url": "https://www.town.kanie.aichi.jp/uploaded/attachment/8926.pdf#page=13"
+        },
+        {
+          "rank": 4,
+          "title": "第4章 文化財の保存・活用に関する現状",
+          "url": "https://www.town.kanie.aichi.jp/uploaded/attachment/16982.pdf#page=65"
+        },
+        {
+          "rank": 5,
+          "title": "教育委員会 - 愛知県蟹江町公式ホームページ",
+          "url": "https://www.town.kanie.aichi.jp/soshiki/7.html"
+        }
+      ]
+    },
+    {
+      "id": "c",
+      "query": "site:town.kanie.aichi.jp \"埋蔵文化財\" 開発 届出 照会 包蔵地",
+      "count": 4,
+      "results": [
+        {
+          "rank": 1,
+          "title": "埋蔵文化財包蔵地に当たらないかを確認させていただいて、開発の担当課のほうと調整を図り、文化財を保護した上での開発に取り組んでおります。",
+          "url": "https://www.town.kanie.aichi.jp/uploaded/attachment/8926.pdf#page=14"
+        },
+        {
+          "rank": 2,
+          "title": "4. 計画の進捗管理と自己評価の方法",
+          "url": "https://www.town.kanie.aichi.jp/uploaded/attachment/16982.pdf#page=14"
+        },
+        {
+          "rank": 3,
+          "title": "Ⅰ 計画の作成の体制・経緯",
+          "url": "https://www.town.kanie.aichi.jp/uploaded/attachment/16690.pdf#page=3"
+        },
+        {
+          "rank": 4,
+          "title": "蟹江の文化財 資料館資料研究部 はじめに 近年各地の史跡・歴史・文化・名勝をめぐる歴史散策を教",
+          "url": "https://www.town.kanie.aichi.jp/uploaded/attachment/17865.pdf#page=5"
+        }
+      ]
+    },
+    {
+      "id": "d",
+      "source": "https://www.town.kanie.aichi.jp/soshiki/18/",
+      "url": "https://www.town.kanie.aichi.jp/soshiki/18/",
+      "title": "生涯学習課 - 愛知県蟹江町公式ホームページ",
+      "format": "text/html",
+      "redirect": null,
+      "result": "表示"
+    },
+    {
+      "id": "e",
+      "query": "site:town.kanie.aichi.jp 開発 事前協議 申請書 添付図書 土地利用",
+      "count": 5,
+      "results": [
+        {
+          "rank": 1,
+          "title": "蟹江町宅地開発等に関する指導要綱",
+          "url": "https://www.town.kanie.aichi.jp/uploaded/attachment/12602.pdf#page=1"
+        },
+        {
+          "rank": 2,
+          "title": "蟹江町宅地開発等に関する指導要綱",
+          "url": "https://www.town.kanie.aichi.jp/uploaded/attachment/23807.pdf#page=1"
+        },
+        {
+          "rank": 3,
+          "title": "給水装置工事施行基準・解説書",
+          "url": "https://www.town.kanie.aichi.jp/uploaded/attachment/18494.pdf#page=17"
+        },
+        {
+          "rank": 4,
+          "title": "直圧協議及び回答書",
+          "url": "https://www.town.kanie.aichi.jp/uploaded/attachment/13463.pdf#page=8"
+        },
+        {
+          "rank": 5,
+          "title": "直圧協議及び回答書",
+          "url": "https://www.town.kanie.aichi.jp/uploaded/attachment/18345.pdf#page=8"
+        }
+      ]
+    },
+    {
+      "id": "f",
+      "source": "https://www.town.kanie.aichi.jp/soshiki/18/",
+      "link_id": 92,
+      "url": "https://www.town.kanie.aichi.jp/soshiki/18/bunkazaihozonnkatuyouchiikikeikaku.html",
+      "title": "「蟹江町文化財保存活用地域計画」について - 愛知県蟹江町公式ホームページ",
+      "format": "text/html",
+      "redirect": null,
+      "result": "表示"
+    },
+    {
+      "id": "g",
+      "source": "https://www.town.kanie.aichi.jp/soshiki/18/bunkazaihozonnkatuyouchiikikeikaku.html",
+      "link_id": 20,
+      "url": "https://www.town.kanie.aichi.jp/uploaded/attachment/16982.pdf",
+      "title": null,
+      "format": null,
+      "redirect": null,
+      "result": "取得不能"
+    },
+    {
+      "id": "h",
+      "source": "https://www.town.kanie.aichi.jp/soshiki/18/bunkazaihozonnkatuyouchiikikeikaku.html",
+      "link_id": 21,
+      "url": "https://www.town.kanie.aichi.jp/uploaded/attachment/16690.pdf",
+      "title": null,
+      "format": "application/pdf",
+      "redirect": null,
+      "result": "表示"
+    },
+    {
+      "id": "i",
+      "source": "https://www.town.kanie.aichi.jp/uploaded/attachment/16982.pdf#page=14",
+      "url": "https://www.town.kanie.aichi.jp/uploaded/attachment/16982.pdf#page=14",
+      "title": "4. 計画の進捗管理と自己評価の方法",
+      "format": "application/pdf",
+      "redirect": null,
+      "result": "表示"
+    },
+    {
+      "id": "j",
+      "source": "https://www.town.kanie.aichi.jp/soshiki/18/bunkazaihozonnkatuyouchiikikeikaku.html",
+      "link_id": 22,
+      "url": "https://www.town.kanie.aichi.jp/uploaded/attachment/16983.pdf",
+      "title": null,
+      "format": "application/pdf",
+      "redirect": null,
+      "result": "表示"
+    }
+  ],
+  "batch_id": "M4-20261230-02",
+  "checked_on": "2026-12-30",
+  "previous": {
+    "group": "M4",
+    "batch_id": "M3-20261230-02",
+    "assignee": "user",
+    "updated_on": "2026-12-30",
+    "status": "pending",
+    "outcome": "",
+    "evidence": "SourceMetadata/recheck_517/M3-20261230-02/23425.json",
+    "next_step": "開発担当課の事前協議チェックリストと文化財保護係の配布資料に、事業者向けの照会手順があるか確認。"
+  }
+}

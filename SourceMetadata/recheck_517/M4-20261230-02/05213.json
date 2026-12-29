@@ -1,0 +1,192 @@
+{
+  "uid": "05213",
+  "municipality": "北秋田市",
+  "group": "M3",
+  "title": "北秋田市役所",
+  "url": "https://www.city.kitaakita.akita.jp/",
+  "note": "市トップ未取得。県の窓口は生涯学習課文化財係。伊勢堂岱遺跡の景観計画や森吉山荘の該否判定は個別区域・物件の記載。",
+  "next_step": "生涯学習課文化財係の現行ページから、市内一般の開発照会窓口・様式を確認。",
+  "steps": [
+    {
+      "id": "a",
+      "query": "秋田県 北秋田市 教育委員会 文化財 社会教育 担当 公式サイト",
+      "count": 3,
+      "results": [
+        {
+          "rank": 1,
+          "title": "北教育事務所の業務内容 | 美の国あきたネット",
+          "url": "https://www.pref.akita.lg.jp/pages/archive/5277"
+        },
+        {
+          "rank": 2,
+          "title": "令和７年度市町村文化財保護行政担当課連絡先一覧",
+          "url": "https://www.pref.akita.lg.jp/uploads/public/archive_0000049219_00/R7%E5%B8%82%E7%94%BA%E6%9D%91%E6%96%87%E5%8C%96%E8%B2%A1%E4%BF%9D%E8%AD%B7%E8%A1%8C%E6%94%BF%E6%8B%85%E5%BD%93%E8%AA%B2%E9%80%A3%E7%B5%A1%E5%85%88%E4%B8%80%E8%A6%A7.pdf#page=1"
+        },
+        {
+          "rank": 3,
+          "title": "組織別案内 | 美の国あきたネット",
+          "url": "https://www.pref.akita.lg.jp/pages/16331"
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "query": "site:city.kitaakita.akita.jp 教育委員会 文化財 社会教育 遺跡",
+      "count": 5,
+      "results": [
+        {
+          "rank": 1,
+          "title": "伊勢堂岱遺跡 発見、調査、保存までのあゆみ | 北秋田市ホームページ 森と歴史が息づき、幸せを紡ぐまち 北秋田",
+          "url": "https://origin.city.kitaakita.akita.jp/isedotai/past"
+        },
+        {
+          "rank": 2,
+          "title": "見学／アクセス | 北秋田市ホームページ 森と歴史が息づき、幸せを紡ぐまち 北秋田",
+          "url": "https://origin.city.kitaakita.akita.jp/isedotai/visit/"
+        },
+        {
+          "rank": 3,
+          "title": "国指定史跡伊勢堂岱遺跡整備基本計画2 0 0 7 · 3北秋田市教育委員会",
+          "url": "https://www.city.kitaakita.akita.jp/uploads/public/archive_0000008002_00/%E5%9B%BD%E6%8C%87%E5%AE%9A%E5%8F%B2%E8%B7%A1%E4%BC%8A%E5%8B%A2%E5%A0%82%E5%B2%B1%E9%81%BA%E8%B7%A1%E6%95%B4%E5%82%99%E5%9F%BA%E6%9C%AC%E8%A8%88%E7%94%BB.pdf#page=3"
+        },
+        {
+          "rank": 4,
+          "title": "史跡伊勢堂岱遺跡第Ⅱ期整備基本計画2023. 11北秋田市教育委員会",
+          "url": "https://www.city.kitaakita.akita.jp/uploads/public/archive_0000008002_00/%E5%8F%B2%E8%B7%A1%E4%BC%8A%E5%8B%A2%E5%A0%82%E5%B2%B1%E9%81%BA%E8%B7%A1%E7%AC%AC%E2%85%A1%E6%9C%9F%E6%95%B4%E5%82%99%E5%9F%BA%E6%9C%AC%E8%A8%88%E7%94%BB.pdf#page=15"
+        },
+        {
+          "rank": 5,
+          "title": "史跡伊勢堂岱遺跡第Ⅱ期整備基本計画2023. 11北秋田市教育委員会",
+          "url": "https://www.city.kitaakita.akita.jp/uploads/public/archive_0000008002_00/%E5%8F%B2%E8%B7%A1%E4%BC%8A%E5%8B%A2%E5%A0%82%E5%B2%B1%E9%81%BA%E8%B7%A1%E7%AC%AC%E2%85%A1%E6%9C%9F%E6%95%B4%E5%82%99%E5%9F%BA%E6%9C%AC%E8%A8%88%E7%94%BB.pdf#page=21"
+        }
+      ]
+    },
+    {
+      "id": "c",
+      "query": "site:city.kitaakita.akita.jp \"埋蔵文化財\" 開発 届出 照会 包蔵地",
+      "count": 5,
+      "results": [
+        {
+          "rank": 1,
+          "title": "北秋田市公共施設適正化方針",
+          "url": "https://www.city.kitaakita.akita.jp/uploads/public/news_0000008256_00/%E5%8C%97%E7%A7%8B%E7%94%B0%E5%B8%82%E5%85%AC%E5%85%B1%E6%96%BD%E8%A8%AD%E9%81%A9%E6%AD%A3%E5%8C%96%E6%96%B9%E9%87%9D%EF%BC%88%E4%BB%A4%E5%92%8C%EF%BC%94%E5%B9%B4%EF%BC%93%E6%9C%88%E6%94%B9%E8%A8%82%EF%BC%89.pdf#page=15"
+        },
+        {
+          "rank": 2,
+          "title": "伊勢堂岱遺跡景観計画",
+          "url": "https://www.city.kitaakita.akita.jp/uploads/public/archive_0000006357_00/001_keikankeikaku.pdf#page=15"
+        },
+        {
+          "rank": 3,
+          "title": "北秋田市森吉山荘の譲渡に係る",
+          "url": "https://www.city.kitaakita.akita.jp/uploads/public/news_0000016614_00/01%E3%80%80%EF%BC%B2%EF%BC%95%E6%A3%AE%E5%90%89%E5%B1%B1%E8%8D%98%E5%8B%9F%E9%9B%86%E8%A6%81%E9%A0%85%5B1%5D.pdf#page=4"
+        },
+        {
+          "rank": 4,
+          "title": "序 史跡伊勢堂岱遺跡は縄文時代の大規模な祭祀の場で、４つの環状列 石が発見されている国内でも他に例",
+          "url": "https://www.city.kitaakita.akita.jp/uploads/public/archive_0000008002_00/%E5%8F%B2%E8%B7%A1%E4%BC%8A%E5%8B%A2%E5%A0%82%E5%B2%B1%E9%81%BA%E8%B7%A1%E4%BF%9D%E5%AD%98%E7%AE%A1%E7%90%86%E8%A8%88%E7%94%BB.pdf#page=73"
+        },
+        {
+          "rank": 5,
+          "title": "水の郷風にも負けず、雪にも負けず・・・",
+          "url": "https://www.city.kitaakita.akita.jp/uploads/public/genre_0000010005_00/011_480.pdf#page=4"
+        }
+      ]
+    },
+    {
+      "id": "d",
+      "source": "https://www.city.kitaakita.akita.jp/",
+      "url": "https://www.city.kitaakita.akita.jp/",
+      "title": null,
+      "format": null,
+      "redirect": null,
+      "result": "取得不能"
+    },
+    {
+      "id": "e",
+      "query": "site:city.kitaakita.akita.jp 開発 事前協議 申請書 添付図書 土地利用",
+      "count": 5,
+      "results": [
+        {
+          "rank": 1,
+          "title": "添付書類の記入例 記入例の解説 ※この記入例は一般住宅のために農",
+          "url": "https://www.city.kitaakita.akita.jp/uploads/public/archive_0000006235_00/tenpusyoruikinyuurei.pdf#page=3"
+        },
+        {
+          "rank": 2,
+          "title": "編集・発行 秋田県阿仁町役場総務課10月11日から20日にかけて「秋の全国防犯運動」が実施され、期間中は阿仁町でも、車両防犯診断、防犯広報パレード、等の行事が行なわれまし",
+          "url": "https://www.city.kitaakita.akita.jp/uploads/public/genre_0000010112_00/010_339.pdf#page=16"
+        },
+        {
+          "rank": 3,
+          "title": "添付書類の記入例 記入例の解説 ※この記入例は一般住宅のために農",
+          "url": "https://www.city.kitaakita.akita.jp/uploads/public/archive_0000006235_00/tenpusyoruikinyuurei.pdf#page=2"
+        },
+        {
+          "rank": 4,
+          "title": "新：５条申請書 記入例 web用",
+          "url": "https://origin.city.kitaakita.akita.jp/uploads/public/archive_0000006235_00/5joukinyuurei.pdf#page=1"
+        },
+        {
+          "rank": 5,
+          "title": "こ と ぶ き 荘 業 務 仕 様 書 令和４年８月 北 秋 田 市",
+          "url": "https://www.city.kitaakita.akita.jp/uploads/public/archive_0000014686_00/%E3%80%90%E3%81%93%E3%81%A9%E3%81%B6%E3%81%8D%E8%8D%98%E3%80%91%E4%BB%95%E6%A7%98%E6%9B%B8.pdf#page=4"
+        }
+      ]
+    },
+    {
+      "id": "f",
+      "source": "https://origin.city.kitaakita.akita.jp/isedotai/visit/",
+      "url": "https://origin.city.kitaakita.akita.jp/isedotai/visit/",
+      "title": "見学／アクセス | 北秋田市ホームページ 森と歴史が息づき、幸せを紡ぐまち 北秋田",
+      "format": "text/html",
+      "redirect": null,
+      "result": "表示"
+    },
+    {
+      "id": "g",
+      "source": "https://www.city.kitaakita.akita.jp/uploads/public/archive_0000006357_00/001_keikankeikaku.pdf#page=15",
+      "url": "https://www.city.kitaakita.akita.jp/uploads/public/archive_0000006357_00/001_keikankeikaku.pdf#page=15",
+      "title": "伊勢堂岱遺跡景観計画",
+      "format": "application/pdf",
+      "redirect": null,
+      "result": "表示"
+    },
+    {
+      "id": "h",
+      "source": "https://www.pref.akita.lg.jp/uploads/public/archive_0000049219_00/R7%E5%B8%82%E7%94%BA%E6%9D%91%E6%96%87%E5%8C%96%E8%B2%A1%E4%BF%9D%E8%AD%B7%E8%A1%8C%E6%94%BF%E6%8B%85%E5%BD%93%E8%AA%B2%E9%80%A3%E7%B5%A1%E5%85%88%E4%B8%80%E8%A6%A7.pdf#page=1",
+      "url": "https://www.pref.akita.lg.jp/uploads/public/archive_0000049219_00/R7%E5%B8%82%E7%94%BA%E6%9D%91%E6%96%87%E5%8C%96%E8%B2%A1%E4%BF%9D%E8%AD%B7%E8%A1%8C%E6%94%BF%E6%8B%85%E5%BD%93%E8%AA%B2%E9%80%A3%E7%B5%A1%E5%85%88%E4%B8%80%E8%A6%A7.pdf#page=1",
+      "title": "令和７年度市町村文化財保護行政担当課連絡先一覧",
+      "format": "application/pdf",
+      "redirect": null,
+      "result": "表示"
+    },
+    {
+      "id": "i",
+      "source": "https://www.city.kitaakita.akita.jp/uploads/public/news_0000016614_00/01%E3%80%80%EF%BC%B2%EF%BC%95%E6%A3%AE%E5%90%89%E5%B1%B1%E8%8D%98%E5%8B%9F%E9%9B%86%E8%A6%81%E9%A0%85%5B1%5D.pdf#page=4",
+      "url": "https://www.city.kitaakita.akita.jp/uploads/public/news_0000016614_00/01%E3%80%80%EF%BC%B2%EF%BC%95%E6%A3%AE%E5%90%89%E5%B1%B1%E8%8D%98%E5%8B%9F%E9%9B%86%E8%A6%81%E9%A0%85%5B1%5D.pdf#page=4",
+      "title": "北秋田市森吉山荘の譲渡に係る",
+      "format": "application/pdf",
+      "redirect": null,
+      "result": "表示"
+    },
+    {
+      "id": "j",
+      "query": "site:city.kitaakita.lg.jp 文化財係 埋蔵文化財 工事",
+      "count": 0,
+      "results": []
+    }
+  ],
+  "batch_id": "M4-20261230-02",
+  "checked_on": "2026-12-30",
+  "previous": {
+    "group": "M4",
+    "batch_id": "",
+    "assignee": "user",
+    "updated_on": "",
+    "status": "pending",
+    "outcome": "",
+    "evidence": "",
+    "next_step": ""
+  }
+}
