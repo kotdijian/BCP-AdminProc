@@ -1,0 +1,28 @@
+{
+  "uid": "01221",
+  "municipality": "名寄市",
+  "previous": {
+    "group": "A4",
+    "assignee": "agent",
+    "status": "done",
+    "outcome": "no_excerpt",
+    "batch_id": "A4-20261230-01",
+    "updated_on": "2026-12-30",
+    "evidence": "SourceMetadata/recheck_517/A4-20261230-01/01221.json",
+    "next_step": "接続可能な環境で掲載元・担当課を手動確認"
+  },
+  "current": {
+    "group": "M3",
+    "assignee": "user",
+    "status": "pending",
+    "outcome": "",
+    "batch_id": "M3-20261230-01",
+    "updated_on": "2026-12-30",
+    "evidence": "SourceMetadata/recheck_517/M3-20261230-01/01221.json",
+    "next_step": "教育委員会・博物館の文化財担当をたどり、開発前の照会案内と現行URLを確認。"
+  },
+  "reason": "旧登録先は取得不可。市公式トップでSSL接続エラー。",
+  "reference": "https://www.city.nayoro.lg.jp/",
+  "title_hint": "名寄市公式トップ",
+  "input_commit": "a6c0ff732d944f516e47f54667899ffabe9d1783"
+}

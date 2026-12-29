@@ -1,0 +1,28 @@
+{
+  "uid": "02362",
+  "municipality": "大鰐町",
+  "previous": {
+    "group": "A4",
+    "assignee": "agent",
+    "status": "done",
+    "outcome": "no_excerpt",
+    "batch_id": "A4-20261230-01",
+    "updated_on": "2026-12-30",
+    "evidence": "SourceMetadata/recheck_517/A4-20261230-01/02362.json",
+    "next_step": "接続可能な環境で掲載元・担当課を手動確認"
+  },
+  "current": {
+    "group": "M3",
+    "assignee": "user",
+    "status": "pending",
+    "outcome": "",
+    "batch_id": "M3-20261230-01",
+    "updated_on": "2026-12-30",
+    "evidence": "SourceMetadata/recheck_517/M3-20261230-01/02362.json",
+    "next_step": "サイトマップから教育委員会・生涯学習担当へ進み、文化財の照会案内と様式を確認。"
+  },
+  "reason": "トップで証明書名不一致。警告が出た場合は進まず状況を記録。",
+  "reference": "https://www.town.owani.lg.jp/sitemap.html",
+  "title_hint": "大鰐町 サイトマップ",
+  "input_commit": "a6c0ff732d944f516e47f54667899ffabe9d1783"
+}

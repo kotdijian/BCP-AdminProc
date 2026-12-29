@@ -1,0 +1,28 @@
+{
+  "uid": "36404",
+  "municipality": "板野町",
+  "previous": {
+    "group": "A4",
+    "assignee": "agent",
+    "status": "done",
+    "outcome": "no_excerpt",
+    "batch_id": "A4-20261230-01",
+    "updated_on": "2026-12-30",
+    "evidence": "SourceMetadata/recheck_517/A4-20261230-01/36404.json",
+    "next_step": "接続可能な環境で掲載元・担当課を手動確認"
+  },
+  "current": {
+    "group": "M3",
+    "assignee": "user",
+    "status": "pending",
+    "outcome": "",
+    "batch_id": "M3-20261230-01",
+    "updated_on": "2026-12-30",
+    "evidence": "SourceMetadata/recheck_517/M3-20261230-01/36404.json",
+    "next_step": "優先。「埋蔵文化財包蔵地内における届出について」を開き、届出前の該否確認方法と様式を確認。"
+  },
+  "reason": "検索結果に案内あり。証明書警告が出た場合は進まず状況を記録。",
+  "reference": "https://www.town.itano.tokushima.jp/soshiki/bunka/",
+  "title_hint": "板野町 文化の館",
+  "input_commit": "a6c0ff732d944f516e47f54667899ffabe9d1783"
+}
