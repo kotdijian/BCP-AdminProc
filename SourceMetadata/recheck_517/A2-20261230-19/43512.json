@@ -1,0 +1,43 @@
+{
+  "uid": "43512",
+  "time": "2026-12-30T01:39:57+09:00",
+  "query": "site:www.vill.yamae.lg.jp \"山江村\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "ok",
+  "count": 2,
+  "hits": [
+    {
+      "title": "山江村文化財保護条例",
+      "rank": 1,
+      "url": "https://www.vill.yamae.lg.jp/section/reiki_int/reiki_honbun/q481RG00000182.html",
+      "reason": "既存資料と同一URL"
+    },
+    {
+      "title": "山江村地域振興拠点施設「栗の駅」事業",
+      "rank": 2,
+      "url": "https://www.vill.yamae.lg.jp/kiji0031548/3_1548_3372_up_iczqj6h4.pdf#page=7",
+      "reason": "検索表示から案内候補を特定できず"
+    }
+  ],
+  "views": [],
+  "prior": {
+    "url": "https://www.vill.yamae.lg.jp/section/reiki_int/reiki_honbun/q481RG00000182.html",
+    "time": "2026-12-30T01:39:57+09:00",
+    "method": "curl + HTMLParser",
+    "ocr_pages": [],
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.vill.yamae.lg.jp/section/reiki_int/reiki_honbun/q481RG00000182.html",
+    "sha256": "d8a5803028423bd13da5fff72783ec0bd157c0364def53b1d682b7bdb8ff4b53",
+    "content_type": "text/html",
+    "curl_code": 0,
+    "pages": 1,
+    "matches": 11,
+    "match_pages": [
+      1
+    ]
+  },
+  "decision": {
+    "note": "元資料の該当箇所・前後を抽出。代替検索2件。資料整備・周知の一般規定"
+  }
+}

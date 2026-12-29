@@ -1,0 +1,43 @@
+{
+  "uid": "43510",
+  "time": "2026-12-30T01:39:57+09:00",
+  "query": "site:www.vill.sagara.lg.jp \"相良村\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "ok",
+  "count": 1,
+  "hits": [
+    {
+      "title": "相良村文化財保護条例",
+      "rank": 1,
+      "url": "https://www.vill.sagara.lg.jp/reiki/reiki_honbun/q479RG00000212.html",
+      "reason": "既存資料と同一URL"
+    }
+  ],
+  "views": [],
+  "supplement": {
+    "method": "web.open + find 埋蔵文化財",
+    "url": "https://www.vill.sagara.lg.jp/reiki/reiki_honbun/q479RG00000212.html",
+    "time": "2026-12-30T01:40:18+09:00",
+    "status": "ok",
+    "content_type": "text/html",
+    "lines": "318–329"
+  },
+  "prior": {
+    "url": "https://www.vill.sagara.lg.jp/reiki/reiki_honbun/q479RG00000212.html",
+    "time": "2026-12-30T01:39:57+09:00",
+    "method": "curl",
+    "ocr_pages": [],
+    "status": "error",
+    "http": 403,
+    "redirect": "https://www.vill.sagara.lg.jp/reiki/reiki_honbun/q479RG00000212.html",
+    "sha256": null,
+    "content_type": null,
+    "curl_code": 0,
+    "pages": 0,
+    "matches": 0,
+    "match_pages": []
+  },
+  "decision": {
+    "note": "元資料再抽出不能。代替検索1件。別経路で条例45〜46条を確認。資料整備・周知の一般規定"
+  }
+}

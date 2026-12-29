@@ -1,0 +1,37 @@
+{
+  "uid": "45383",
+  "time": "2026-12-30T01:39:57+09:00",
+  "query": "site:www.town.aya.miyazaki.jp \"綾町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "ok",
+  "count": 1,
+  "hits": [
+    {
+      "title": "綾町景観計画改訂業務",
+      "rank": 1,
+      "url": "https://www.town.aya.miyazaki.jp/uploaded/attachment/1013.pdf#page=68",
+      "reason": "既存資料と同一URL"
+    }
+  ],
+  "views": [],
+  "prior": {
+    "url": "https://www.town.aya.miyazaki.jp/uploaded/attachment/1013.pdf#page=68",
+    "time": "2026-12-30T01:39:57+09:00",
+    "method": "curl + pdftotext -layout",
+    "ocr_pages": [],
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.town.aya.miyazaki.jp/uploaded/attachment/1013.pdf#page=68",
+    "sha256": "e3cad4c76d29b7342f8a02c76aec1001d80758482549eb7564d8236d035dce18",
+    "content_type": "application/pdf",
+    "curl_code": 0,
+    "pages": 94,
+    "matches": 1,
+    "match_pages": [
+      68
+    ]
+  },
+  "decision": {
+    "note": "元資料の該当箇所・前後を抽出。代替検索1件。指定区域列挙"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "uid": "43513",
+  "time": "2026-12-30T01:39:57+09:00",
+  "query": "site:www.kumamura.com \"球磨村\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "zero",
+  "count": 0,
+  "hits": [],
+  "views": [],
+  "prior": {
+    "url": "https://www.kumamura.com/kiji0031159/3_1159_2_3754b45eba055cc6346f0aaf3f949353.pdf#page=13",
+    "time": "2026-12-30T01:39:57+09:00",
+    "method": "curl + pdftotext -layout",
+    "ocr_pages": [],
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.kumamura.com/kiji0031159/3_1159_2_3754b45eba055cc6346f0aaf3f949353.pdf#page=13",
+    "sha256": "85ba0b5f326e22293b8ba5fe6e1d814b1de1446a507810f934afa400585492cc",
+    "content_type": "application/pdf",
+    "curl_code": 0,
+    "pages": 16,
+    "matches": 6,
+    "match_pages": [
+      13
+    ]
+  },
+  "decision": {
+    "note": "元資料の該当箇所・前後を抽出。代替検索0件。議事録中の個別調査"
+  }
+}

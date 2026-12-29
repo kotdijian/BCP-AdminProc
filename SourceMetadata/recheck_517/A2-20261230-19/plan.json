@@ -1,0 +1,30 @@
+{
+  "batch_id": "A2-20261230-19",
+  "base": "111fe221188eb209f6cc88603bcf7a163975c2d1",
+  "group": "A2",
+  "scope": "前回候補URLを再取得し埋蔵文化財・包蔵地の前後や表を確認。公式ドメインで代替資料を各1式上位5件、関連性上位2資料まで本文確認。同一資料は再取得の補完に使用。検索断片のみの採録不可。取得不能・未確定は留保。",
+  "references": {
+    "43510": "https://www.vill.sagara.lg.jp/reiki/reiki_honbun/q479RG00000212.html",
+    "43511": "https://www.vill.itsuki.lg.jp/kiji003413/index.html",
+    "43512": "https://www.vill.yamae.lg.jp/section/reiki_int/reiki_honbun/q481RG00000182.html",
+    "43513": "https://www.kumamura.com/kiji0031159/3_1159_2_3754b45eba055cc6346f0aaf3f949353.pdf#page=13",
+    "43531": "https://reihoku-kumamoto.jp/kiji003676/3_676_1900_up_88elkyw6.pdf#page=53",
+    "44214": "https://www.city.kunisaki.oita.jp/uploaded/attachment/12340.pdf#page=46",
+    "44322": "https://www.himeshima.jp/about/shakai-kyouikuka/",
+    "44341": "https://www.town.hiji.lg.jp/material/files/group/4/Application_1618458861_file.pdf#page=1",
+    "45203": "https://www.city.nobeoka.miyazaki.jp/soshiki/9-2.html",
+    "45383": "https://www.town.aya.miyazaki.jp/uploaded/attachment/1013.pdf#page=68"
+  },
+  "queries": {
+    "43510": "site:www.vill.sagara.lg.jp \"相良村\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "43511": "site:www.vill.itsuki.lg.jp \"五木村\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "43512": "site:www.vill.yamae.lg.jp \"山江村\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "43513": "site:www.kumamura.com \"球磨村\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "43531": "site:reihoku-kumamoto.jp \"苓北町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "44214": "site:www.city.kunisaki.oita.jp \"国東市\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "44322": "site:www.himeshima.jp \"姫島村\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "44341": "site:www.town.hiji.lg.jp \"日出町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "45203": "site:www.city.nobeoka.miyazaki.jp \"延岡市\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "45383": "site:www.town.aya.miyazaki.jp \"綾町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)"
+  }
+}

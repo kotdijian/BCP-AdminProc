@@ -1,0 +1,37 @@
+{
+  "uid": "43531",
+  "time": "2026-12-30T01:39:57+09:00",
+  "query": "site:reihoku-kumamoto.jp \"苓北町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "ok",
+  "count": 1,
+  "hits": [
+    {
+      "title": "防止するために正確な場所の開示の方は控えるということでご理解いただければというふうに思います。",
+      "rank": 1,
+      "url": "https://reihoku-kumamoto.jp/kiji003676/3_676_1900_up_88elkyw6.pdf#page=53",
+      "reason": "既存資料と同一URL"
+    }
+  ],
+  "views": [],
+  "prior": {
+    "url": "https://reihoku-kumamoto.jp/kiji003676/3_676_1900_up_88elkyw6.pdf#page=53",
+    "time": "2026-12-30T01:39:57+09:00",
+    "method": "curl + pdftotext -layout",
+    "ocr_pages": [],
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://reihoku-kumamoto.jp/kiji003676/3_676_1900_up_88elkyw6.pdf#page=53",
+    "sha256": "fa104cb361b990573005512a6cf9a633493c80057d52ab16b52e04e099f0ae1d",
+    "content_type": "application/pdf",
+    "curl_code": 0,
+    "pages": 250,
+    "matches": 1,
+    "match_pages": [
+      53
+    ]
+  },
+  "decision": {
+    "note": "元資料の該当箇所・前後を抽出。代替検索1件。定義"
+  }
+}

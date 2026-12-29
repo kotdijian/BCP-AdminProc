@@ -452,16 +452,45 @@
       "municipality_code": "44214",
       "municipality_name": "国東市",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-30",
       "heading_text": "44214　国東市（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.city.kunisaki.oita.jp/soshiki/3.html",
-        "additional_check_url": null,
-        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
+        "additional_check_url": "https://www.city.kunisaki.oita.jp/uploaded/attachment/12340.pdf#page=46",
+        "source_status": "再検索・原文収録（対象限定）"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "国東市景観計画",
+          "links": [
+            {
+              "text": "国東市景観計画",
+              "url": "https://www.city.kunisaki.oita.jp/uploaded/attachment/12340.pdf#page=46"
+            }
+          ]
+        },
+        {
+          "kind": "source_type",
+          "text": "PDF"
+        },
+        {
+          "kind": "excerpt",
+          "text": "文化財保護法　周知の埋蔵文化財包蔵地　許可　・土木工事等を目的とした発掘行為",
+          "links": [
+            {
+              "text": "PDF",
+              "url": "https://www.city.kunisaki.oita.jp/uploaded/attachment/12340.pdf#page=46"
+            }
+          ]
+        },
+        {
+          "kind": "note",
+          "text": "PDF46頁。表の「許可」は原文どおり。制度上の正確性は未検証。"
+        }
+      ]
     },
     {
       "municipality_code": "44322",
@@ -474,7 +503,7 @@
       "source_catalog": {
         "collected_url": "https://www.himeshima.jp/about/shakai-kyouikuka/",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },
@@ -482,16 +511,45 @@
       "municipality_code": "44341",
       "municipality_name": "日出町",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-30",
       "heading_text": "44341　日出町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.town.hiji.lg.jp/kosodate_kyoiku/kyoiku/kyoikuiinkai/3392.html",
-        "additional_check_url": null,
-        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
+        "additional_check_url": "https://www.town.hiji.lg.jp/material/files/group/4/tantouka_ichiran.pdf#page=1",
+        "source_status": "再検索・原文収録（対象限定）"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "関係法令手続状況報告書に記載された関係法令等にかかる手続等の日出町における担当課",
+          "links": [
+            {
+              "text": "関係法令手続状況報告書に記載された関係法令等にかかる手続等の日出町における担当課",
+              "url": "https://www.town.hiji.lg.jp/material/files/group/4/tantouka_ichiran.pdf#page=1"
+            }
+          ]
+        },
+        {
+          "kind": "source_type",
+          "text": "PDF"
+        },
+        {
+          "kind": "excerpt",
+          "text": "文化財保護法に基づく埋蔵文化財包蔵地土木工事等届出、史跡・名勝・天然記念物指定地の現状変更許可　該当有無確認・手続担当課（日出町）　日出町教育委員会 社会教育課",
+          "links": [
+            {
+              "text": "PDF",
+              "url": "https://www.town.hiji.lg.jp/material/files/group/4/tantouka_ichiran.pdf#page=1"
+            }
+          ]
+        },
+        {
+          "kind": "note",
+          "text": "発電設備の関係法令手続の担当課一覧、第13項。"
+        }
+      ]
     },
     {
       "municipality_code": "44461",

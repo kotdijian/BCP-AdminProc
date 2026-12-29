@@ -1,0 +1,30 @@
+{
+  "uid": "43511",
+  "time": "2026-12-30T01:39:57+09:00",
+  "query": "site:www.vill.itsuki.lg.jp \"五木村\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "zero",
+  "count": 0,
+  "hits": [],
+  "views": [],
+  "prior": {
+    "url": "https://www.vill.itsuki.lg.jp/kiji003413/index.html",
+    "time": "2026-12-30T01:39:57+09:00",
+    "method": "curl + HTMLParser",
+    "ocr_pages": [],
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.vill.itsuki.lg.jp/kiji003413/index.html",
+    "sha256": "583adac3b409815a1ae671777367764a1a463cfd8cce0734aa9b66e050d1b0e8",
+    "content_type": "text/html",
+    "curl_code": 0,
+    "pages": 1,
+    "matches": 1,
+    "match_pages": [
+      1
+    ]
+  },
+  "decision": {
+    "note": "元資料の該当箇所・前後を抽出。代替検索0件。遺跡紹介"
+  }
+}

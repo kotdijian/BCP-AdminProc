@@ -1,0 +1,30 @@
+{
+  "uid": "44322",
+  "time": "2026-12-30T01:39:57+09:00",
+  "query": "site:www.himeshima.jp \"姫島村\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "zero",
+  "count": 0,
+  "hits": [],
+  "views": [],
+  "prior": {
+    "url": "https://www.himeshima.jp/about/shakai-kyouikuka/",
+    "time": "2026-12-30T01:39:57+09:00",
+    "method": "curl + HTMLParser",
+    "ocr_pages": [],
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.himeshima.jp/about/shakai-kyouikuka/",
+    "sha256": "f9cc8d30143ad327ae7f8faf398f72bfed9f2c6b0eaf3e4d67b56b366f5e3c81",
+    "content_type": "text/html",
+    "curl_code": 0,
+    "pages": 1,
+    "matches": 1,
+    "match_pages": [
+      1
+    ]
+  },
+  "decision": {
+    "note": "元資料の該当箇所・前後を抽出。代替検索0件。分掌"
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "uid": "45203",
+  "time": "2026-12-30T01:39:57+09:00",
+  "query": "site:www.city.nobeoka.miyazaki.jp \"延岡市\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "ok",
+  "count": 5,
+  "hits": [
+    {
+      "title": "文化財・市史編さん課 - 延岡市公式ホームページ",
+      "rank": 1,
+      "url": "https://www.city.nobeoka.miyazaki.jp/soshiki/62/",
+      "reason": "検索表示から案内候補を特定できず"
+    },
+    {
+      "title": "<table id=\"e1\">",
+      "rank": 2,
+      "url": "https://www.city.nobeoka.miyazaki.jp/uploaded/attachment/26916.pdf#page=32",
+      "reason": "計画資料中の確認先と協議時期。"
+    },
+    {
+      "title": "文化財・市史編さん課 - 延岡市公式ホームページ",
+      "rank": 3,
+      "url": "https://www.city.nobeoka.miyazaki.jp/soshiki/62/index.html",
+      "reason": "検索表示から案内候補を特定できず"
+    },
+    {
+      "title": "<table id=\"e1\">",
+      "rank": 4,
+      "url": "https://www.city.nobeoka.miyazaki.jp/uploaded/attachment/26916.pdf#page=38",
+      "reason": "本文確認範囲で採録見送り。選択資料を優先"
+    },
+    {
+      "title": "文化財・市史編さん課 - 延岡市公式ホームページ",
+      "rank": 5,
+      "url": "https://www.city.nobeoka.miyazaki.jp/soshiki/62/index-2.html",
+      "reason": "検索表示から案内候補を特定できず"
+    }
+  ],
+  "views": [
+    {
+      "rank": 2,
+      "time": "2026-12-30T01:39:59+09:00",
+      "method": "web.open 検索結果参照",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    },
+    {
+      "rank": 4,
+      "time": "2026-12-30T01:39:59+09:00",
+      "method": "web.open 検索結果参照",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "decision": {
+    "rank": 2,
+    "title": "延岡市 地球温暖化対策実行計画関係資料 周知の埋蔵文化財包蔵地の欄",
+    "quote": "・周知の埋蔵文化財包蔵地\n・延岡市文化財・市史編さん課に確認\n・周知の埋蔵文化財包蔵地における届出又は通知の対象行為への該当の有無等について、事業の計画段階において関係課と協議を行うこと。\n・事業予定地が埋蔵文化財包蔵地である場合には、影響を及ぼすことがないようにすることが望ましいが、やむを得ず影響が及ぶ場合には、発掘調査等の措置を行うこと。",
+    "note": "計画資料中の確認先と協議時期。"
+  },
+  "prior": {
+    "url": "https://www.city.nobeoka.miyazaki.jp/soshiki/9-2.html",
+    "time": "2026-12-30T01:39:57+09:00",
+    "method": "curl + HTMLParser",
+    "ocr_pages": [],
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.city.nobeoka.miyazaki.jp/soshiki/9-2.html",
+    "sha256": "1f449c4a6126aca71033829cdd11e35480f82b6a08872309e7c5dfe7a9dcf303",
+    "content_type": "text/html",
+    "curl_code": 0,
+    "pages": 1,
+    "matches": 1,
+    "match_pages": [
+      1
+    ]
+  }
+}

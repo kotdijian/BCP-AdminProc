@@ -1,0 +1,75 @@
+{
+  "uid": "44341",
+  "time": "2026-12-30T01:39:57+09:00",
+  "query": "site:www.town.hiji.lg.jp \"日出町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "ok",
+  "count": 3,
+  "hits": [
+    {
+      "title": "申請書ダウンロード／日出町",
+      "rank": 1,
+      "url": "https://www.town.hiji.lg.jp/download.html",
+      "reason": "検索表示から案内候補を特定できず"
+    },
+    {
+      "title": "１．関係法令手続状況報告書に記載された関係法令等にかかる手続等の日出町における担当課",
+      "rank": 2,
+      "url": "https://www.town.hiji.lg.jp/material/files/group/4/tantouka_ichiran.pdf#page=1",
+      "reason": "発電設備の関係法令手続の担当課一覧、第13項。"
+    },
+    {
+      "title": "担当課：文化・スポーツ振興課",
+      "rank": 3,
+      "url": "https://www.town.hiji.lg.jp/material/files/group/20/R01_kyouitenkenhyoukahoukokusyo.pdf#page=40",
+      "reason": "本文確認範囲で採録見送り。選択資料を優先"
+    }
+  ],
+  "views": [
+    {
+      "rank": 2,
+      "time": "2026-12-30T01:39:59+09:00",
+      "method": "web.open 検索結果参照",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    },
+    {
+      "rank": 3,
+      "time": "2026-12-30T01:39:59+09:00",
+      "method": "web.open 検索結果参照",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "decision": {
+    "rank": 2,
+    "title": "関係法令手続状況報告書に記載された関係法令等にかかる手続等の日出町における担当課",
+    "quote": "文化財保護法に基づく埋蔵文化財包蔵地土木工事等届出、史跡・名勝・天然記念物指定地の現状変更許可　該当有無確認・手続担当課（日出町）　日出町教育委員会 社会教育課",
+    "note": "発電設備の関係法令手続の担当課一覧、第13項。"
+  },
+  "prior": {
+    "url": "https://www.town.hiji.lg.jp/material/files/group/4/Application_1618458861_file.pdf#page=1",
+    "time": "2026-12-30T01:39:57+09:00",
+    "method": "curl + pdftotext -layout",
+    "ocr_pages": [],
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.town.hiji.lg.jp/material/files/group/4/Application_1618458861_file.pdf#page=1",
+    "sha256": "74b6fc66e1e64d312aa72aeff8d4aca043a1ced70895f2a77e92fc261e62e16e",
+    "content_type": "application/pdf",
+    "curl_code": 0,
+    "pages": 1,
+    "matches": 2,
+    "match_pages": [
+      1
+    ]
+  }
+}
