@@ -644,7 +644,7 @@
       "source_catalog": {
         "collected_url": "https://www.city.tainai.niigata.jp/sangyo/syuugakuryokou.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },
@@ -681,16 +681,41 @@
       "municipality_code": "15342",
       "municipality_name": "弥彦村",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-29",
       "heading_text": "15342　弥彦村（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.vill.yahiko.niigata.jp/organization/detail.html?id=15",
-        "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "additional_check_url": "https://www.vill.yahiko.niigata.jp/culture/?content=583",
+        "source_status": "再検索・原文収録（遺跡一覧の閲覧）"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "埋蔵文化財遺跡｜文化財｜弥彦村",
+          "links": [
+            {
+              "text": "埋蔵文化財遺跡｜文化財｜弥彦村",
+              "url": "https://www.vill.yahiko.niigata.jp/culture/?content=583"
+            }
+          ]
+        },
+        {
+          "kind": "source_type",
+          "text": "HTML"
+        },
+        {
+          "kind": "excerpt",
+          "text": "埋蔵文化財遺跡の一覧はこちらをご覧ください。",
+          "links": [
+            {
+              "text": "遺跡一覧の閲覧",
+              "url": "https://www.vill.yahiko.niigata.jp/culture/?content=583"
+            }
+          ]
+        }
+      ]
     },
     {
       "municipality_code": "15361",
@@ -703,7 +728,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.tagami.niigata.jp/docs/8628.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },
@@ -718,7 +743,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.aga.niigata.jp/agamachi_soshiki/shakai_kyoiku/index.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },
@@ -850,7 +875,7 @@
       "source_catalog": {
         "collected_url": "https://www.vill.kariwa.niigata.jp/www/section/detail.jsp?id=249",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },
@@ -865,7 +890,7 @@
       "source_catalog": {
         "collected_url": "https://www.vill.sekikawa.niigata.jp/life/d90fc4300a4a/index.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
       },
       "paragraphs": []
     },

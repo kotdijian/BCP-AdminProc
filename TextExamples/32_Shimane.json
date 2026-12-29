@@ -180,16 +180,61 @@
       "municipality_code": "32205",
       "municipality_name": "大田市",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-29",
       "heading_text": "32205　大田市（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.city.oda.lg.jp/ohda_city/city_organization/20/61/15708/",
-        "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "additional_check_url": "https://www.city.oda.lg.jp/ohda_city/city_organization/20/61/15708/20235",
+        "source_status": "再検索・原文収録（遺跡の有無の確認について）"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "開発事業に伴う埋蔵文化財の取り扱い | 島根県大田市公式サイト",
+          "links": [
+            {
+              "text": "開発事業に伴う埋蔵文化財の取り扱い | 島根県大田市公式サイト",
+              "url": "https://www.city.oda.lg.jp/ohda_city/city_organization/20/61/15708/20235"
+            }
+          ]
+        },
+        {
+          "kind": "source_type",
+          "text": "HTML"
+        },
+        {
+          "kind": "excerpt",
+          "text": "遺跡の所在地については、遺跡地図『増補改訂　島根県遺跡地図２（石見編）』に掲載していますので、市役所石見銀山課で閲覧することができます。また、下記のWebサイトでも、おおまかな位置を確認することができます。",
+          "links": [
+            {
+              "text": "遺跡の有無の確認について",
+              "url": "https://www.city.oda.lg.jp/ohda_city/city_organization/20/61/15708/20235"
+            }
+          ]
+        },
+        {
+          "kind": "excerpt",
+          "text": "書面等でお問合せいただくことも可能です。",
+          "links": [
+            {
+              "text": "遺跡の有無の確認について",
+              "url": "https://www.city.oda.lg.jp/ohda_city/city_organization/20/61/15708/20235"
+            }
+          ]
+        },
+        {
+          "kind": "excerpt",
+          "text": "※新発見の遺跡など、図示されていない地点にも遺跡が存在することがあります。開発事業の前に予備調査（分布調査・試掘調査）が必要になるため、事前に石見銀山課に協議されることをお願いしています。",
+          "links": [
+            {
+              "text": "遺跡の有無の確認について",
+              "url": "https://www.city.oda.lg.jp/ohda_city/city_organization/20/61/15708/20235"
+            }
+          ]
+        }
+      ]
     },
     {
       "municipality_code": "32206",
@@ -318,7 +363,7 @@
       "source_catalog": {
         "collected_url": "https://www.iinan.jp/soshiki/2.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },
@@ -333,7 +378,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.shimane-kawamoto.lg.jp/gyosei/town_administration/board_education/kawamototyoukyouikuiinnmeibo",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
       },
       "paragraphs": []
     },
@@ -348,7 +393,7 @@
       "source_catalog": {
         "collected_url": "https://gov.town.shimane-misato.lg.jp/kurasi/kyoiku/1019/1020",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },
@@ -392,7 +437,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.tsuwano.lg.jp/kosodate_kyoiku/gakkokyoiku/kankyozukuri/4561.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },
@@ -407,7 +452,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.yoshika.lg.jp/about/gyousei/kyouikuiinkai.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
       },
       "paragraphs": []
     },
@@ -422,7 +467,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.ama.shimane.jp/torikumi-shisetsu/torikumi/kyoui",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
       },
       "paragraphs": []
     },
@@ -437,7 +482,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.nishinoshima.shimane.jp/houdou/1422",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
       },
       "paragraphs": []
     },
@@ -452,7 +497,7 @@
       "source_catalog": {
         "collected_url": "https://www.vill.chibu.lg.jp/gyosei/organization/soshiki/org-kyoiku/",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
       },
       "paragraphs": []
     },

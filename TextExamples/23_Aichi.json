@@ -179,16 +179,45 @@
       "municipality_code": "23203",
       "municipality_name": "一宮市",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-29",
       "heading_text": "23203　一宮市（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.city.ichinomiya.aichi.jp/katsuryokusouzou/hakubutsukan/1044204/1076962.html",
-        "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "additional_check_url": "https://www.city.ichinomiya.aichi.jp/faq/1005667/1005991/1007326.html",
+        "source_status": "再検索・原文収録（包蔵地該否のFAQ）"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "工事をしたいのですが、埋蔵文化財の包蔵地かどうか教えてください。｜一宮市",
+          "links": [
+            {
+              "text": "工事をしたいのですが、埋蔵文化財の包蔵地かどうか教えてください。｜一宮市",
+              "url": "https://www.city.ichinomiya.aichi.jp/faq/1005667/1005991/1007326.html"
+            }
+          ]
+        },
+        {
+          "kind": "source_type",
+          "text": "HTML"
+        },
+        {
+          "kind": "excerpt",
+          "text": "確認したい土地の場所を図示した住宅地図等と、所在地番および回答先（連絡先）を記載して、一宮市博物館までファクスでお送りください。",
+          "links": [
+            {
+              "text": "包蔵地該否のFAQ",
+              "url": "https://www.city.ichinomiya.aichi.jp/faq/1005667/1005991/1007326.html"
+            }
+          ]
+        },
+        {
+          "kind": "note",
+          "text": "直接GETは再試行時403。検索サービス経由で市公式FAQの回答本文を確認。"
+        }
+      ]
     },
     {
       "municipality_code": "23204",
@@ -310,16 +339,45 @@
       "municipality_code": "23208",
       "municipality_name": "津島市",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-29",
       "heading_text": "23208　津島市（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.city.tsushima.lg.jp/kosodate/kyouikuiinkai/kyouikuiin.html",
-        "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "additional_check_url": "https://www.tsushima-bunka.jp/todokede/",
+        "source_status": "再検索・原文収録（遺跡分布図と照会）"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "埋蔵文化財届出について",
+          "links": [
+            {
+              "text": "埋蔵文化財届出について",
+              "url": "https://www.tsushima-bunka.jp/todokede/"
+            }
+          ]
+        },
+        {
+          "kind": "source_type",
+          "text": "HTML"
+        },
+        {
+          "kind": "excerpt",
+          "text": "土木工事を行う場合、その予定地内に埋蔵文化財が所在するかどうかあらかじめ遺跡分布図で確認するか、市教育委員会社会教育課に問い合わせてください。お問い合わせの方法はこちらしかし、埋蔵文化財は地中などに埋もれているため、その広がりや残存状況を把握しにくいことから地図上のみでその有無を判断することが困難な場合があります。また、地図上に示されていない未確認の埋蔵文化財が所在する可能性もあります。このような場合、市教育委員会教育長宛に「埋蔵文化財の所在の有無とその取扱いについて」の照会を行ってください。(任意)",
+          "links": [
+            {
+              "text": "遺跡分布図と照会",
+              "url": "https://www.tsushima-bunka.jp/todokede/"
+            }
+          ]
+        },
+        {
+          "kind": "note",
+          "text": "津島市公式サイトから案内される文化財サイト。"
+        }
+      ]
     },
     {
       "municipality_code": "23209",
@@ -1057,7 +1115,7 @@
       "source_catalog": {
         "collected_url": "https://www.city.yatomi.lg.jp/shisei/1000594/1000621/1000623.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（直接取得失敗・採録可能な代替本文未確保）"
       },
       "paragraphs": []
     },
@@ -1217,7 +1275,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.oguchi.lg.jp/1106.htm",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（直接取得失敗・採録可能な代替本文未確保）"
       },
       "paragraphs": []
     },
@@ -1281,7 +1339,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.kanie.aichi.jp/soshiki/7.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（直接取得失敗・採録可能な代替本文未確保）"
       },
       "paragraphs": []
     },
@@ -1296,7 +1354,7 @@
       "source_catalog": {
         "collected_url": "https://www.vill.tobishima.aichi.jp/sonsei/syoukai/1002144/1002164/1002166.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（直接取得失敗・採録可能な代替本文未確保）"
       },
       "paragraphs": []
     },
@@ -1311,7 +1369,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.agui.lg.jp/0000005153.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（直接取得失敗・採録可能な代替本文未確保）"
       },
       "paragraphs": []
     },
@@ -1482,7 +1540,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.shitara.lg.jp/soshiki/13/",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（直接取得失敗・採録可能な代替本文未確保）"
       },
       "paragraphs": []
     },
@@ -1497,7 +1555,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.toei.aichi.jp/1258.htm",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（直接取得失敗・採録可能な代替本文未確保）"
       },
       "paragraphs": []
     },

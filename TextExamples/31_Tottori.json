@@ -187,7 +187,7 @@
       "source_catalog": {
         "collected_url": "https://www.iwami.gr.jp/item/9954.htm",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
       },
       "paragraphs": []
     },
@@ -202,7 +202,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.wakasa.tottori.jp/soshikikarasagasu/kyoikuiinkai/1/599.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },
@@ -275,7 +275,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.misasa.tottori.jp/315/319/446/1292/729/5837.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },
@@ -290,7 +290,7 @@
       "source_catalog": {
         "collected_url": "https://www.yurihama.jp/soshiki/20/",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },
@@ -334,7 +334,7 @@
       "source_catalog": {
         "collected_url": "https://www.e-hokuei.net/soshiki/3.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },
@@ -349,7 +349,7 @@
       "source_catalog": {
         "collected_url": "https://www.hiezu.jp/%E5%90%84%E8%AA%B2%E4%B8%80%E8%A6%A7/%E6%95%99%E8%82%B2%E5%A7%94%E5%93%A1%E4%BC%9A%E4%BA%8B%E5%8B%99%E5%B1%80/",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
       },
       "paragraphs": []
     },
@@ -364,7 +364,7 @@
       "source_catalog": {
         "collected_url": "https://www.daisen.jp/10/25/7/",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },
@@ -408,7 +408,7 @@
       "source_catalog": {
         "collected_url": "https://www.houki-town.jp/new1/10/20/",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },
@@ -452,7 +452,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.hino.tottori.jp/2429.htm",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },
@@ -467,7 +467,7 @@
       "source_catalog": {
         "collected_url": "https://www.town-kofu.jp/reiki/reiki_honbun/m039RG00000224.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     }

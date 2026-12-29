@@ -491,7 +491,7 @@
       "source_catalog": {
         "collected_url": "https://uenomura.jp/etc/madoguchi.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認・関連資料"
+        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
       },
       "paragraphs": [
         {
@@ -517,7 +517,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.kanna.gunma.jp/soshiki/kyoikuiinkai/4/bunkazai/998.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認・関連資料"
+        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
       },
       "paragraphs": [
         {
@@ -573,7 +573,7 @@
       "source_catalog": {
         "collected_url": "https://nanmoku.ne.jp/sonsei/gaiyou/board_of_education_secretariat/",
         "additional_check_url": null,
-        "source_status": "照会文未確認・関連資料"
+        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
       },
       "paragraphs": [
         {
@@ -599,7 +599,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.kanra.lg.jp/kyouiku/bunkazai/index.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認・関連資料"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": [
         {
@@ -625,7 +625,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.nakanojo.gunma.jp/soshiki/15/",
         "additional_check_url": null,
-        "source_status": "照会文未確認・関連資料"
+        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
       },
       "paragraphs": [
         {
@@ -711,7 +711,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.kusatsu.gunma.jp/reiki/reiki_honbun/e247RG00000483.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認・関連資料"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": [
         {
@@ -811,7 +811,7 @@
       "source_catalog": {
         "collected_url": "https://www.vill.katashina.gunma.jp/gaiyou/kakuka/",
         "additional_check_url": null,
-        "source_status": "照会文未確認・関連資料"
+        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
       },
       "paragraphs": [
         {
@@ -837,7 +837,7 @@
       "source_catalog": {
         "collected_url": "https://www.vill.kawaba.gunma.jp/kurashi/sonsei/gaiyou/renrakusaki.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認・関連資料"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": [
         {

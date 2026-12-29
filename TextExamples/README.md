@@ -78,3 +78,7 @@ for path in sorted(Path("TextExamples").glob("[0-9][0-9]_*.json")):
 ## 出典と権利
 
 自治体等の原文記載例は個々の出典に帰属する。このリポジトリのライセンスを第三者の原文抜粋に自動的に適用するものではない。利用時は出典を保持し、必要に応じて個々の利用条件を確認する。
+
+### 未収録自治体への原文追加
+
+既存の主資料があるときは追加確認URL、ないときは主資料URLに採録先を設定する。各 excerpt の links から採録資料を参照する。heading_status は初期の表示、source_catalog.source_status は今回の収録状況。未収録の場合は既存の取得日・段落を保持し、確認日は観測表に記録する。取得経路と未収録理由は [再調査記録](../SourceMetadata/recheck_452/summary.csv) を参照。

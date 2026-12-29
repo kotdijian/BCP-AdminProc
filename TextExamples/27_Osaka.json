@@ -1045,16 +1045,41 @@
       "municipality_code": "27232",
       "municipality_name": "阪南市",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-29",
       "heading_text": "27232　阪南市（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.city.hannan.lg.jp/kakuka/syogai/index.html",
-        "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "additional_check_url": "https://www.city.hannan.lg.jp/kakuka/syogai/syogai_s/5961.html",
+        "source_status": "再検索・原文収録（広域事務の窓口）"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "埋蔵文化財関係の窓口変更について／阪南市",
+          "links": [
+            {
+              "text": "埋蔵文化財関係の窓口変更について／阪南市",
+              "url": "https://www.city.hannan.lg.jp/kakuka/syogai/syogai_s/5961.html"
+            }
+          ]
+        },
+        {
+          "kind": "source_type",
+          "text": "HTML"
+        },
+        {
+          "kind": "excerpt",
+          "text": "令和4(2022)年4月1日から、泉南市・阪南市・田尻町における埋蔵文化財関係の窓口が泉佐野市役所に変更となりました。",
+          "links": [
+            {
+              "text": "広域事務の窓口",
+              "url": "https://www.city.hannan.lg.jp/kakuka/syogai/syogai_s/5961.html"
+            }
+          ]
+        }
+      ]
     },
     {
       "municipality_code": "27301",
@@ -1247,7 +1272,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.misaki.osaka.jp/soshiki/kakuka.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },
@@ -1306,7 +1331,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.kanan.osaka.jp/soshiki/kyoikuiinkaijimukyoku/shogaimanabuka/gyomuannai/6_2/1/1/6339.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },

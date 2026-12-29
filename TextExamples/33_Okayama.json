@@ -187,7 +187,7 @@
       "source_catalog": {
         "collected_url": "https://www.city.kasaoka.okayama.jp/soshiki/39/",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },
@@ -253,16 +253,45 @@
       "municipality_code": "33209",
       "municipality_name": "高梁市",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-29",
       "heading_text": "33209　高梁市（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.city.takahashi.lg.jp/soshiki/3/soshikibetsudenwabangou.html",
-        "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "additional_check_url": "https://www.city.takahashi.lg.jp/uploaded/attachment/19844.pdf#page=105",
+        "source_status": "再検索・原文収録（開発・整備計画時の協議）"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "高梁市歴史的風致維持向上計画（令和２年３月）",
+          "links": [
+            {
+              "text": "高梁市歴史的風致維持向上計画（令和２年３月）",
+              "url": "https://www.city.takahashi.lg.jp/uploaded/attachment/19844.pdf#page=105"
+            }
+          ]
+        },
+        {
+          "kind": "source_type",
+          "text": "PDF 105頁"
+        },
+        {
+          "kind": "excerpt",
+          "text": "周知の埋蔵文化財包蔵地内での開発及び整備計画実施の場合は、協議の上、事前の確認調査を実施し、本発掘調査の必要性の有無を検討する。",
+          "links": [
+            {
+              "text": "PDF 105頁",
+              "url": "https://www.city.takahashi.lg.jp/uploaded/attachment/19844.pdf#page=105"
+            }
+          ]
+        },
+        {
+          "kind": "note",
+          "text": "計画文書の取扱方針。現行性は要確認。"
+        }
+      ]
     },
     {
       "municipality_code": "33210",
@@ -585,7 +614,7 @@
       "source_catalog": {
         "collected_url": null,
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（取得対象となる自治体資料を検索結果から特定できず）"
       },
       "paragraphs": []
     },
@@ -600,7 +629,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.kagamino.lg.jp/soshiki/7.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },
@@ -615,7 +644,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.shoo.lg.jp/life/15/index.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
       },
       "paragraphs": []
     },
@@ -679,7 +708,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.kumenan.lg.jp/administration/profile/profile/organization.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
       },
       "paragraphs": []
     },
@@ -694,7 +723,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.okayama-misaki.lg.jp/kakuka/shogaigakushu/gyomu/10/1/386.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },

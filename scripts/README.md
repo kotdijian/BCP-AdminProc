@@ -1,0 +1,62 @@
+# 原文未収録自治体の再調査
+
+## 調査単位
+
+基準版は `9108f492a809e5ab596ab71824dcd5975084fd39`。JSONの市区町村レコードに空白以外の excerpt がなく、基準版の municipality_pdf_recheck と search_review.csv のUIDの和集合に含まれないものが対象。分類表は照合検査にのみ使う。
+
+## 保存記録からの再現
+
+Python 3.11以上と beautifulsoup4（実行時4.15.0）を使う。更新済みのリポジトリ直下で以下を実行する。基準コミットを含む履歴が必要。最初のコマンドは現在の出力を検査し、以降は一時ディレクトリで基準版から再生成する。
+
+```bash
+python scripts/verify452.py
+base=9108f492a809e5ab596ab71824dcd5975084fd39
+tmp=$(mktemp -d)
+git archive "$base" | tar -x -C "$tmp"
+cp -R scripts "$tmp/"
+cp -R SourceMetadata/recheck_452 "$tmp/SourceMetadata/"
+(cd "$tmp" && python scripts/apply452.py)
+diff -qr TextExamples "$tmp/TextExamples"
+for f in observations.csv sources.csv source_roles.csv recheck_452/summary.csv
+do
+    cmp "SourceMetadata/$f" "$tmp/SourceMetadata/$f"
+done
+```
+
+apply452.py は基準版専用。既存の出典IDを保持し、同じ自治体の同じURLを再利用する。既存主資料がある場合は追加確認先、未登録なら主資料に採録し、JSONの抜粋から採録URLへリンクする。既存の heading_status と観測表の初期区分・原抜粋欄を保持する。未収録時は調査状況のみ更新する。再生成は今回の採録判断を固定する。検索順位や資料の公開状態は変化し得る。
+
+## 新たに検索・取得する場合
+
+別の空の作業ディレクトリへ基準版と scripts を上記同様に展開する。curl、Poppler（pdftotext、pdftoppm）、Tesseract と jpn 学習データを用意する。実行ごとにキャッシュを分ける。Python の最適化オプションは検査を無効にするので使わない。
+
+```bash
+python scripts/collect452.py prepare
+python scripts/collect452_search.py > requests.jsonl
+python scripts/collect452.py original
+```
+
+requests.jsonl は1行1検索。q は登録ドメイン内の照会・工事、q2 は地域名による横断探索、q3 は包蔵地と工事等、q5 はPDFを除外した検索。初期URLなしの場合、q と q3 で自治体名や教育委員会を探索し、q4 と q5 にはUID別の候補ドメインを使う。候補ドメインの正当性は採録前に確認する。
+
+今回の検索は ChatGPT Web検索（system2_search_query）を外部実行環境から呼び出した。1検索あたり上限5結果、1,600トークン。外部検索の呼出しには接続環境が必要。Pythonのみで同じ検索サービスへ接続できることは想定していない。Python の検索アダプターは、利用できる検索コマンドを引数にとる。下記の SEARCH_COMMAND は利用環境のコマンドのパス。標準入力は requests.jsonl の1行、標準出力は返却順の `{"hits":[{"title":"検索時の表題","url":"https://example.org/","terms":["埋蔵文化財"]}]}`。0件は空配列。サービス変更時は別の調査回としてプロバイダー名・設定を記録する。
+
+```bash
+python scripts/collect452_search.py "$SEARCH_COMMAND"
+python scripts/collect452.py search
+python scripts/collect452.py supplement
+python scripts/collect452.py expand
+python scripts/collect452.py links
+python scripts/collect452.py retry
+python scripts/collect452.py ocr
+python scripts/review452.py
+python scripts/audit452.py index
+```
+
+- 検索時の要旨から包蔵地、埋蔵文化財、照会、土木工事、事前相談、事前協議、遺跡地図、お問い合わせ、発掘届、有無、該当、開発行為、試掘、工事着手、文化財保護法、確認申請、教育委員会、分布図の出現語を重複なしで記録した。本文の引用には使わない。
+- 登録URLは全件試行。検索結果は同一自治体ドメインに限定し、表題・出現語・形式で優先し、基本探索は上位3 URLまで。補足検索はHTML優先で2 URLまで。強い関連語を含む残りの候補を追加。リンク追跡は同一ホストの関連リンクを各ページ最大5件、原則1階層。検索は段階的に実施したため、全検索を一括投入すると候補順は変わり得る。今回の実行範囲は fetches.csv に従う。
+- 取得は最大25,000,000バイト、転送5回、22秒。タイムアウト、転送上限、503はCookie処理を有効にして45秒で再試行。HTMLは主なナビゲーション等を除いて文字化し、PDFは先頭バイトから判別する。PDFの文字が抽出できない場合は検索結果のページ指定から先頭3箇所まで、指定がなければ1頁をOCR。画像・全頁の網羅的な確認はしていない。
+- 検索サービスから別途本文を開いた場合は .cache452/alternative.json に元の取得キー先頭10文字、URL、JST時刻、結果をキー key、url、t、status の配列として記録する。今回の補完経路は固定している。別の調査回ではIDの重複がないようにする。
+- review452.py は周辺文の確認用に .cache452/review.json を作る。原文の採録は公式性、自治体名、適用条件、本文と出典の対応を個別に確認して決める。該否の確認方法、相談、地図への案内、窓口、確認書類、対象条件を伴う手続等を含む。件数・実績や施設紹介だけの記載、個別物件の説明、様式のみ等は原則除外する。古い資料や特定分野の資料は使用範囲に留意する。
+- reviewed.json は確認した uid、取得 key、項目 topic、表題 title、PDF通し頁 page、原文配列 quotes、留保 note のリスト。空白・改行を整え、表・多段組は該当セルや段ごとに読む。再取得時は旧版の採録判断を自動流用しない。確認後に同じ形式で保存し、apply452.py を実行する。採録判断や生成物を確定する前に差分を確認する。
+- .cache452 以下の資料本体、スクリーンショット、未選別テキスト等は公開対象外。取得ログのハッシュは取得したバイト列の比較用。
+
+検索コマンドは、同サービスのテキストブロックを改行で結合した JSON の text フィールドでも受け渡せる。collect452_search.py の parse_search_text が順位・表題・URL・出現語を抽出する。今回のサービス呼出しと検索結果の一次整形は接続環境側で行い、同じ整形処理を Python に移した。サービス固有の認証・接続設定は同梱していない。

@@ -151,16 +151,65 @@
       "municipality_code": "35204",
       "municipality_name": "萩市",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-29",
       "heading_text": "35204　萩市（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.city.hagi.lg.jp/soshiki/18/",
-        "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "additional_check_url": "https://www.city.hagi.lg.jp/uploaded/attachment/9807.pdf#page=1",
+        "source_status": "再検索・原文収録（手続フロー冒頭）"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "埋蔵文化財に関するフローチャート",
+          "links": [
+            {
+              "text": "埋蔵文化財に関するフローチャート",
+              "url": "https://www.city.hagi.lg.jp/uploaded/attachment/9807.pdf#page=1"
+            }
+          ]
+        },
+        {
+          "kind": "source_type",
+          "text": "PDF 1頁"
+        },
+        {
+          "kind": "excerpt",
+          "text": "萩市文化財保護課への事前相談・照会",
+          "links": [
+            {
+              "text": "PDF 1頁",
+              "url": "https://www.city.hagi.lg.jp/uploaded/attachment/9807.pdf#page=1"
+            }
+          ]
+        },
+        {
+          "kind": "excerpt",
+          "text": "工事予定地が包蔵地に該当している",
+          "links": [
+            {
+              "text": "PDF 1頁",
+              "url": "https://www.city.hagi.lg.jp/uploaded/attachment/9807.pdf#page=1"
+            }
+          ]
+        },
+        {
+          "kind": "excerpt",
+          "text": "工事予定地が包蔵地に該当していない",
+          "links": [
+            {
+              "text": "PDF 1頁",
+              "url": "https://www.city.hagi.lg.jp/uploaded/attachment/9807.pdf#page=1"
+            }
+          ]
+        },
+        {
+          "kind": "note",
+          "text": "冒頭の項目と分岐先を別々に転記。"
+        }
+      ]
     },
     {
       "municipality_code": "35206",
@@ -469,7 +518,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.waki.lg.jp/soshiki/8/index-2.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
       },
       "paragraphs": []
     },

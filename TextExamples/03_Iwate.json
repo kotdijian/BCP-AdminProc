@@ -216,7 +216,7 @@
       "source_catalog": {
         "collected_url": "https://www.city.kuji.lg.jp/kosodate_kyoiku/kyoikuiinkai/1/4452.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
       },
       "paragraphs": []
     },
@@ -376,7 +376,7 @@
       "source_catalog": {
         "collected_url": "https://www.city.hachimantai.lg.jp/soshiki/4.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },
@@ -498,7 +498,7 @@
       "source_catalog": {
         "collected_url": "https://town.iwate.iwate.jp/town/gyosei/shakai-kyoiku-ka/",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },
@@ -571,7 +571,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.nishiwaga.lg.jp/gyomutorenrakusaki/2260.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
       },
       "paragraphs": []
     },
@@ -722,7 +722,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.iwaizumi.lg.jp/docs/2016022200463/",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },
@@ -766,7 +766,7 @@
       "source_catalog": {
         "collected_url": "https://vill.fudai.iwate.jp/docs/990.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },
@@ -859,7 +859,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.hirono.iwate.jp/reiki_int/reiki_honbun/r238RG00000484.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },
@@ -874,7 +874,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.ichinohe.iwate.jp/gyoseijoho/yakusho_madoguchiannai/2792.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     }

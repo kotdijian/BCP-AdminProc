@@ -129,7 +129,7 @@
       "source_catalog": {
         "collected_url": "https://www.city.nobeoka.miyazaki.jp/soshiki/9-2.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },
@@ -405,7 +405,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.aya.miyazaki.jp/soshiki/3.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },
@@ -469,7 +469,7 @@
       "source_catalog": {
         "collected_url": "https://www.vill.nishimera.lg.jp/village/a-00-villagelife/a-06/10001333",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
       },
       "paragraphs": []
     },
@@ -542,7 +542,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.tsuno.lg.jp/reiki/reiki_taikei/r_taikei_07.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
       },
       "paragraphs": []
     },
@@ -577,7 +577,7 @@
       "source_catalog": {
         "collected_url": "https://www.vill.morotsuka.miyazaki.jp/soshiki/1009/3/921.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
       },
       "paragraphs": []
     },
@@ -592,7 +592,7 @@
       "source_catalog": {
         "collected_url": "https://www.vill.shiiba.miyazaki.jp/education/culture/",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
       },
       "paragraphs": []
     },
@@ -607,7 +607,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.miyazaki-misato.lg.jp/kiji0036/index.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },
@@ -622,7 +622,7 @@
       "source_catalog": {
         "collected_url": "https://www.town-takachiho.jp/top/soshiki/kyoikuiinkai/2/2/kyouiku/index.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },
@@ -637,7 +637,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.hinokage.lg.jp/docs/2016031600018/",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },
@@ -652,7 +652,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.gokase.miyazaki.jp/kakuka/kyouiku/index.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
       },
       "paragraphs": []
     }

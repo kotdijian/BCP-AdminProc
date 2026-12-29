@@ -100,7 +100,7 @@
       "source_catalog": {
         "collected_url": "https://www.city.muroto.kochi.jp/kyoiku/kyoi/pages/pages008.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },
@@ -198,7 +198,7 @@
       "source_catalog": {
         "collected_url": "https://www.city.tosa.lg.jp/download/?fid=51579&id=5142&t=LD#page=3",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
       },
       "paragraphs": []
     },
@@ -213,7 +213,7 @@
       "source_catalog": {
         "collected_url": "https://www.city.susaki.lg.jp/life/detail.php?hdnKey=383",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
       },
       "paragraphs": []
     },
@@ -355,7 +355,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.toyo.kochi.jp/contents/t0005.php",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（取得した本文が短い・判読不能または対象外形式）"
       },
       "paragraphs": []
     },
@@ -370,7 +370,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.nahari.kochi.jp/download/?fid=3849&id=98&t=KH#page=27",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },
@@ -385,7 +385,7 @@
       "source_catalog": {
         "collected_url": "https://www.tanocho.jp/life/detail.php?hdnKey=146",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（直接取得失敗・採録可能な代替本文未確保）"
       },
       "paragraphs": []
     },
@@ -400,7 +400,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.yasuda.kochi.jp/mail/?hdnKey=1089",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },
@@ -415,7 +415,7 @@
       "source_catalog": {
         "collected_url": "https://www.kitagawamura.jp/life/dtl.php?hdnKey=1904",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
       },
       "paragraphs": []
     },
@@ -508,7 +508,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.otoyo.kochi.jp/download/?fid=2415&id=4&t=DWNLD#page=36",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
       },
       "paragraphs": []
     },
@@ -523,7 +523,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.tosa.kochi.jp/life/detail.php?hdnKey=426",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
       },
       "paragraphs": []
     },
@@ -538,7 +538,7 @@
       "source_catalog": {
         "collected_url": "https://www.vill.okawa.kochi.jp/life/list.php?hdnJPN=%EF%BF%BD%EF%BF%BD%EF%BF%BD%DC%B8%EF%BF%BD&hdnSKBN=C&hdnZoku=1004",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
       },
       "paragraphs": []
     },
@@ -582,7 +582,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.niyodogawa.lg.jp/kanko/life_dtl.php?hdnKey=1432",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },
@@ -597,7 +597,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.nakatosa.lg.jp/soshiki/",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },
@@ -661,7 +661,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.yusuhara.lg.jp/download/?fid=3130&id=256&t=KHN#page=12",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
       },
       "paragraphs": []
     },
@@ -696,7 +696,7 @@
       "source_catalog": {
         "collected_url": "https://town.kochi-tsuno.lg.jp/kurashi/telephone?doing_wp_cron=1797022176.6546769142150878906250",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
       },
       "paragraphs": []
     },
@@ -711,7 +711,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.shimanto.lg.jp/download/?fid=63049&id=11931&t=LD#page=1",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },
@@ -726,7 +726,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.otsuki.kochi.jp/life/dtl.php?hdnKey=1169",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
       },
       "paragraphs": []
     },
@@ -741,7 +741,7 @@
       "source_catalog": {
         "collected_url": "https://www.vill.mihara.kochi.jp/kyouiku/info/detail.php?hdnKey=179",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
       },
       "paragraphs": []
     },
@@ -756,7 +756,7 @@
       "source_catalog": {
         "collected_url": "https://www.library.town.kuroshio.lg.jp/pb/cont/honchou/18806",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（直接取得失敗・採録可能な代替本文未確保）"
       },
       "paragraphs": []
     }

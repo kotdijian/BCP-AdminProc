@@ -245,7 +245,7 @@
       "source_catalog": {
         "collected_url": "https://www.city.gojo.lg.jp/kankou/event/16232.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },
@@ -425,7 +425,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.heguri.nara.jp/soshiki/1.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },
@@ -440,7 +440,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.sango.nara.jp/soshiki/2/1576.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },
@@ -513,7 +513,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.nara-kawanishi.lg.jp/0000004160.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },
@@ -528,7 +528,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.miyake.lg.jp/soshiki/7-2.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },
@@ -650,7 +650,7 @@
       "source_catalog": {
         "collected_url": "https://www.asukamura.jp/inquiry/form_09.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },
@@ -665,7 +665,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.kanmaki.nara.jp/event_news/4303.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },
@@ -673,16 +673,41 @@
       "municipality_code": "29425",
       "municipality_name": "王寺町",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-29",
       "heading_text": "29425　王寺町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.town.oji.nara.jp/kakuka/kyoikuiinkai/syogaigakusyu/index.html",
-        "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "additional_check_url": "https://www.town.oji.nara.jp/kakuka/chiikiseibi/chiikikoryu/ojicyorekishishiryoshitsu/houzouti.html",
+        "source_status": "再検索・原文収録（包蔵地の範囲と届出）"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "王寺町内の周知の埋蔵文化財包蔵地で工事をされる方へ／王寺町",
+          "links": [
+            {
+              "text": "王寺町内の周知の埋蔵文化財包蔵地で工事をされる方へ／王寺町",
+              "url": "https://www.town.oji.nara.jp/kakuka/chiikiseibi/chiikikoryu/ojicyorekishishiryoshitsu/houzouti.html"
+            }
+          ]
+        },
+        {
+          "kind": "source_type",
+          "text": "HTML"
+        },
+        {
+          "kind": "excerpt",
+          "text": "下記の場所は、周知の埋蔵文化財包蔵地です。文化財保護法第93条に基づいて工事着手60日前までに奈良県知事に「発掘届（埋蔵文化財発掘の届出について）」を提出しなければなりません。",
+          "links": [
+            {
+              "text": "包蔵地の範囲と届出",
+              "url": "https://www.town.oji.nara.jp/kakuka/chiikiseibi/chiikikoryu/ojicyorekishishiryoshitsu/houzouti.html"
+            }
+          ]
+        }
+      ]
     },
     {
       "municipality_code": "29426",
@@ -811,7 +836,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.shimoichi.lg.jp/soshiki/2-1-0-0-0_1.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
       },
       "paragraphs": []
     },
@@ -826,7 +851,7 @@
       "source_catalog": {
         "collected_url": "https://www.vill.kurotaki.nara.jp/kurasi/lifelong_learning/",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
       },
       "paragraphs": []
     },
@@ -861,7 +886,7 @@
       "source_catalog": {
         "collected_url": "https://www.vill.nosegawa.nara.jp/top/soshiki/soumu/village_government/office_info/168.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
       },
       "paragraphs": []
     },
@@ -896,7 +921,7 @@
       "source_catalog": {
         "collected_url": "https://www.vill.shimokitayama.nara.jp/yakuba/yakuba2-6.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
       },
       "paragraphs": []
     },
@@ -911,7 +936,7 @@
       "source_catalog": {
         "collected_url": "https://www.vill.kamikitayama.nara.jp/kosodate_kyouiku/kyouikuiinnkai/index.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
       },
       "paragraphs": []
     },
@@ -955,7 +980,7 @@
       "source_catalog": {
         "collected_url": "https://vill.higashiyoshino.nara.jp/contact/",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
       },
       "paragraphs": []
     }

@@ -294,7 +294,7 @@
       "source_catalog": {
         "collected_url": "https://www.city.yubari.lg.jp/soshiki/4.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
       },
       "paragraphs": []
     },
@@ -392,7 +392,7 @@
       "source_catalog": {
         "collected_url": "https://www.e-rumoi.jp/gakkoukyouiku/gak_00001.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },
@@ -436,7 +436,7 @@
       "source_catalog": {
         "collected_url": "https://www.city.wakkanai.hokkaido.jp/group/group_46.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },
@@ -473,16 +473,61 @@
       "municipality_code": "01216",
       "municipality_name": "芦別市",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-29",
       "heading_text": "01216　芦別市（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.city.ashibetsu.hokkaido.jp/docs/9158.html",
-        "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "additional_check_url": "https://www.city.ashibetsu.hokkaido.jp/docs/5486.html",
+        "source_status": "再検索・原文収録（計画地の確認）"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "埋蔵文化財に関する届出・申請 -  芦別市",
+          "links": [
+            {
+              "text": "埋蔵文化財に関する届出・申請 -  芦別市",
+              "url": "https://www.city.ashibetsu.hokkaido.jp/docs/5486.html"
+            }
+          ]
+        },
+        {
+          "kind": "source_type",
+          "text": "HTML"
+        },
+        {
+          "kind": "excerpt",
+          "text": "土地開発の計画予定地内に埋蔵文化財包蔵地があるかどうか、担当窓口で台帳や分布図を見て調べていただきます。",
+          "links": [
+            {
+              "text": "計画地の確認",
+              "url": "https://www.city.ashibetsu.hokkaido.jp/docs/5486.html"
+            }
+          ]
+        },
+        {
+          "kind": "excerpt",
+          "text": "包蔵地がない場合は、そのまま工事を進めることができます。",
+          "links": [
+            {
+              "text": "計画地の確認",
+              "url": "https://www.city.ashibetsu.hokkaido.jp/docs/5486.html"
+            }
+          ]
+        },
+        {
+          "kind": "excerpt",
+          "text": "ただし、工事中に新たな埋蔵文化財を発見したときは、現状を変更することなく別の届出を行い指示に従う必要があります。",
+          "links": [
+            {
+              "text": "計画地の確認",
+              "url": "https://www.city.ashibetsu.hokkaido.jp/docs/5486.html"
+            }
+          ]
+        }
+      ]
     },
     {
       "municipality_code": "01217",
@@ -524,7 +569,7 @@
       "source_catalog": {
         "collected_url": "https://www.city.akabira.hokkaido.jp/docs/2013012300073.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },
@@ -539,7 +584,7 @@
       "source_catalog": {
         "collected_url": null,
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },
@@ -583,7 +628,7 @@
       "source_catalog": {
         "collected_url": "https://www.hokkai.or.jp/nayoro/",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（直接取得失敗・採録可能な代替本文未確保）"
       },
       "paragraphs": []
     },
@@ -598,7 +643,7 @@
       "source_catalog": {
         "collected_url": "https://www.city.mikasa.hokkaido.jp/education/detail_sp/00001534.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },
@@ -664,16 +709,41 @@
       "municipality_code": "01225",
       "municipality_name": "滝川市",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-29",
       "heading_text": "01225　滝川市（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.city.takikawa.lg.jp/soshiki/13.html",
-        "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "additional_check_url": "https://www.city.takikawa.lg.jp/page/2839.html",
+        "source_status": "再検索・原文収録（事前協議・面積条件）"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "滝川の埋蔵文化財について - 滝川市役所　公式ホームページ",
+          "links": [
+            {
+              "text": "滝川の埋蔵文化財について - 滝川市役所　公式ホームページ",
+              "url": "https://www.city.takikawa.lg.jp/page/2839.html"
+            }
+          ]
+        },
+        {
+          "kind": "source_type",
+          "text": "HTML"
+        },
+        {
+          "kind": "excerpt",
+          "text": "埋蔵文化財包蔵地内または隣接地で土木工事を実施する場合や住宅を建築する場合、工事着手前に埋蔵文化財の有無を確認するため、埋蔵文化財保護のための事前協議をされるようお願いしています。なお、事業予定地が1ヘクタールを超える場合にも事前協議の対象となります。",
+          "links": [
+            {
+              "text": "事前協議・面積条件",
+              "url": "https://www.city.takikawa.lg.jp/page/2839.html"
+            }
+          ]
+        }
+      ]
     },
     {
       "municipality_code": "01226",
@@ -686,7 +756,7 @@
       "source_catalog": {
         "collected_url": "https://www.city.sunagawa.hokkaido.jp/seikatsu_kurashi/bunka/bunkazaihogoseido.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
       },
       "paragraphs": []
     },
@@ -701,7 +771,7 @@
       "source_catalog": {
         "collected_url": "https://www.city.utashinai.hokkaido.jp/hotnews/group/",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
       },
       "paragraphs": []
     },
@@ -716,7 +786,7 @@
       "source_catalog": {
         "collected_url": "https://www.city.fukagawa.lg.jp/cms/section/gakuspo/index.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },
@@ -1038,7 +1108,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.kikonai.hokkaido.jp/kurashi/kyoiku/websiteopen.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },
@@ -1082,7 +1152,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.shikabe.lg.jp/choseijoho/shikabechonogaiyo/1190.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },
@@ -1161,7 +1231,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.yakumo.lg.jp/soshiki/2.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },
@@ -1196,7 +1266,7 @@
       "source_catalog": {
         "collected_url": "https://www.hokkaido-esashi.jp/modules/lifeinfo/content0654.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },
@@ -1284,7 +1354,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.otobe.lg.jp/section/kyoui/index.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },
@@ -1357,7 +1427,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.setana.lg.jp/facility/shisetsu/post_164.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },
@@ -1392,7 +1462,7 @@
       "source_catalog": {
         "collected_url": null,
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（取得対象となる自治体資料を検索結果から特定できず）"
       },
       "paragraphs": []
     },
@@ -1407,7 +1477,7 @@
       "source_catalog": {
         "collected_url": "https://kuromatsunaiedu.jimdofree.com/",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
       },
       "paragraphs": []
     },
@@ -1480,7 +1550,7 @@
       "source_catalog": {
         "collected_url": "https://www.vill.makkari.lg.jp/kurashi/kosodate_kyoiku/kyouiku/",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },
@@ -1495,7 +1565,7 @@
       "source_catalog": {
         "collected_url": "https://www.vill.rusutsu.lg.jp/hotnews/group/38.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
       },
       "paragraphs": []
     },
@@ -1530,7 +1600,7 @@
       "source_catalog": {
         "collected_url": "https://www.town-kyogoku.jp/soshiki/6.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },
@@ -1574,7 +1644,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.kyowa.hokkaido.jp/organization/detail.html?id=38",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },
@@ -1629,7 +1699,7 @@
       "source_catalog": {
         "collected_url": "https://www.vill.kamoenai.hokkaido.jp/reiki_int/reiki_honbun/a079RG00000196.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },
@@ -1664,7 +1734,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.furubira.lg.jp/info/detail.php?id=529",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
       },
       "paragraphs": []
     },
@@ -1708,7 +1778,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.yoichi.hokkaido.jp/reikishu/reiki_honbun/a083RG00000152.html?id=j8_k2",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },
@@ -1723,7 +1793,7 @@
       "source_catalog": {
         "collected_url": "https://www.akaigawa.com/profile/index3.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
       },
       "paragraphs": []
     },
@@ -1758,7 +1828,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.naie.hokkaido.jp/shisetsu/gyosei/iinkai/",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },
@@ -1773,7 +1843,7 @@
       "source_catalog": {
         "collected_url": "https://town.kamisunagawa.hokkaido.jp/kosodate_kyoiku/gakko/2654.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
       },
       "paragraphs": []
     },
@@ -1808,7 +1878,7 @@
       "source_catalog": {
         "collected_url": "https://www.maoi-net.jp/gyosei/kohyo_data/fuzokukikan_kaigi/bunkazaihogo.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },
@@ -1823,7 +1893,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.kuriyama.hokkaido.jp/site/news/22940.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
       },
       "paragraphs": []
     },
@@ -1838,7 +1908,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.tsukigata.hokkaido.jp/soshiki/4-2.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },
@@ -1853,7 +1923,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.urausu.hokkaido.jp/kurashi/gyosei/kyoiku/kyouiku.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },
@@ -1888,7 +1958,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.moseushi.hokkaido.jp/soshiki/2024-0123-1415-58.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
       },
       "paragraphs": []
     },
@@ -1923,7 +1993,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.uryu.hokkaido.jp/docs/lesson-telephone-number.html?cat=%2Fobj%2Fsub1%2F",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
       },
       "paragraphs": []
     },
@@ -1938,7 +2008,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.hokuryu.hokkaido.jp/kosodate/syougai-gakusyu/",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
       },
       "paragraphs": []
     },
@@ -1953,7 +2023,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.numata.hokkaido.jp/section/kyouiku/ujj7s30000001dn6.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
       },
       "paragraphs": []
     },
@@ -1968,7 +2038,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.takasu.hokkaido.jp/soshiki/20.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
       },
       "paragraphs": []
     },
@@ -2012,7 +2082,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.tohma.hokkaido.jp/contact/11/1067",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
       },
       "paragraphs": []
     },
@@ -2027,7 +2097,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.pippu.hokkaido.jp/cms/section/kyouiku/index.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },
@@ -2042,7 +2112,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.aibetsu.hokkaido.jp/08/01/09",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（取得した本文が短い・判読不能または対象外形式）"
       },
       "paragraphs": []
     },
@@ -2057,7 +2127,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.hokkaido-kamikawa.lg.jp/section/kyouiku/index.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
       },
       "paragraphs": []
     },
@@ -2072,7 +2142,7 @@
       "source_catalog": {
         "collected_url": "https://higashikawa-town.jp/portal/top/information/1636",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },
@@ -2165,7 +2235,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.minamifurano.hokkaido.jp/%E5%85%AC%E6%B0%91%E9%A4%A8%E5%9B%B3%E6%9B%B8%E5%AE%A4%E3%81%8B%E3%82%89%E3%81%AE%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B%EF%BC%88%E4%BB%A4%E5%92%8C%EF%BC%98%E5%B9%B4%E5%BA%A6%EF%BC%89/",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },
@@ -2180,7 +2250,7 @@
       "source_catalog": {
         "collected_url": "https://www.vill.shimukappu.lg.jp/shimukappu/section/kyouiku/index.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
       },
       "paragraphs": []
     },
@@ -2195,7 +2265,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.wassamu.hokkaido.jp/affairs/general-affairs/parliament-committee-list/cultural-heritage/",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
       },
       "paragraphs": []
     },
@@ -2210,7 +2280,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.kembuchi.hokkaido.jp/about-kembuchi/",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
       },
       "paragraphs": []
     },
@@ -2269,7 +2339,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.bifuka.hokkaido.jp/cms/section/kyouiku/index.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
       },
       "paragraphs": []
     },
@@ -2284,7 +2354,7 @@
       "source_catalog": {
         "collected_url": "https://www.vill.otoineppu.hokkaido.jp/kakuka/kyouikuiin/oshirase/2026-0423-1115-21.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
       },
       "paragraphs": []
     },
@@ -2299,7 +2369,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.nakagawa.hokkaido.jp/section/kyouikuiinkai/index.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
       },
       "paragraphs": []
     },
@@ -2314,7 +2384,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.horokanai.hokkaido.jp/kurashi-tel",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
       },
       "paragraphs": []
     },
@@ -2378,7 +2448,7 @@
       "source_catalog": {
         "collected_url": null,
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（取得対象となる自治体資料を検索結果から特定できず）"
       },
       "paragraphs": []
     },
@@ -2422,7 +2492,7 @@
       "source_catalog": {
         "collected_url": "https://www.vill.shosanbetsu.lg.jp/kankoumiryoku/shosanbetsumura/",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
       },
       "paragraphs": []
     },
@@ -2457,7 +2527,7 @@
       "source_catalog": {
         "collected_url": "https://www.teshiotown.hokkaido.jp/?p=18684",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
       },
       "paragraphs": []
     },
@@ -2516,7 +2586,7 @@
       "source_catalog": {
         "collected_url": null,
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（取得対象となる自治体資料を検索結果から特定できず）"
       },
       "paragraphs": []
     },
@@ -2531,7 +2601,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.nakatombetsu.hokkaido.jp/bunya/7551/",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
       },
       "paragraphs": []
     },
@@ -2546,7 +2616,7 @@
       "source_catalog": {
         "collected_url": "https://www.esashi.jp/otoiawase/index.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },
@@ -2712,7 +2782,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.bihoro.hokkaido.jp/site/kosodate/1132.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },
@@ -2756,7 +2826,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.shari.hokkaido.jp/soshikikarasagasu/somuka/somukakari/machinososhiki/371.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },
@@ -2771,7 +2841,7 @@
       "source_catalog": {
         "collected_url": "https://town.kiyosato.hokkaido.jp/administration/?content=961",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
       },
       "paragraphs": []
     },
@@ -2786,7 +2856,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.koshimizu.hokkaido.jp/education/detail/00000538.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
       },
       "paragraphs": []
     },
@@ -2801,7 +2871,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.kunneppu.hokkaido.jp/contact/kyouikuiinnkai.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
       },
       "paragraphs": []
     },
@@ -2816,7 +2886,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.oketo.hokkaido.jp/kyouiku_bunka/kyoikuiinnkai/",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },
@@ -2831,7 +2901,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.saroma.hokkaido.jp/reiki_int/reiki_honbun/a151RG00000233.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
       },
       "paragraphs": []
     },
@@ -2846,7 +2916,7 @@
       "source_catalog": {
         "collected_url": "https://engaru.jp/health/page.php?id=145",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },
@@ -2890,7 +2960,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.takinoue.hokkaido.jp/kyoikuiinkai/about/introduction/system.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },
@@ -2934,7 +3004,7 @@
       "source_catalog": {
         "collected_url": "https://www.vill.nishiokoppe.lg.jp/section/kyouiku/i2lndh000000cq93.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
       },
       "paragraphs": []
     },
@@ -2949,7 +3019,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.oumu.hokkaido.jp/kosodate_kyoiku/kyoikuiinkai/2911.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },
@@ -2993,7 +3063,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.toyoura.hokkaido.jp/hotnews/group_sp/",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },
@@ -3008,7 +3078,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.sobetsu.lg.jp/iju/kyo/2025/07/yozora250725.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
       },
       "paragraphs": []
     },
@@ -3081,7 +3151,7 @@
       "source_catalog": {
         "collected_url": null,
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（取得対象となる自治体資料を検索結果から特定できず）"
       },
       "paragraphs": []
     },
@@ -3096,7 +3166,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.abira.lg.jp/gyosei/soshiki",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },
@@ -3111,7 +3181,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.mukawa.lg.jp/dd.aspx?menuid=1041",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },
@@ -3126,7 +3196,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.hidaka.hokkaido.jp/culture/?content=214",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },
@@ -3170,7 +3240,7 @@
       "source_catalog": {
         "collected_url": "https://www.niikappu.jp/shisetsu/",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },
@@ -3185,7 +3255,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.urakawa.hokkaido.jp/reiki/reiki_honbun/a180RG00000194.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
       },
       "paragraphs": []
     },
@@ -3200,7 +3270,7 @@
       "source_catalog": {
         "collected_url": null,
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（取得対象となる自治体資料を検索結果から特定できず）"
       },
       "paragraphs": []
     },
@@ -3273,7 +3343,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.otofuke.hokkaido.jp/machi/soshiki/busho/syougaigakusyu/syougaigakusyukanosigoto.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },
@@ -3288,7 +3358,7 @@
       "source_catalog": {
         "collected_url": "https://www.shihoro.jp/town/detail.php?content=329",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },
@@ -3303,7 +3373,7 @@
       "source_catalog": {
         "collected_url": "https://www.kamishihoro.jp/section",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（直接取得失敗・採録可能な代替本文未確保）"
       },
       "paragraphs": []
     },
@@ -3318,7 +3388,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.shikaoi.lg.jp/kyouiku/3603/",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
       },
       "paragraphs": []
     },
@@ -3333,7 +3403,7 @@
       "source_catalog": {
         "collected_url": "https://www.shintoku-town.jp/bunka-sports/bunka/",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
       },
       "paragraphs": []
     },
@@ -3348,7 +3418,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.shimizu.hokkaido.jp/gikai/past/kaigiroku/details/2314.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },
@@ -3363,7 +3433,7 @@
       "source_catalog": {
         "collected_url": "https://www.memuro.net/administration/gaiyou/annai/renrakusaki.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },
@@ -3378,7 +3448,7 @@
       "source_catalog": {
         "collected_url": "https://www.vill.nakasatsunai.hokkaido.jp/kyouiku/iinkai/iinkai/",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
       },
       "paragraphs": []
     },
@@ -3393,7 +3463,7 @@
       "source_catalog": {
         "collected_url": "https://www.sarabetsu.jp/gyosei/gyomu/kyoikuiinkai/",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },
@@ -3408,7 +3478,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.taiki.hokkaido.jp/soshiki/gakkokyoikuka/2/486.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
       },
       "paragraphs": []
     },
@@ -3423,7 +3493,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.hiroo.lg.jp/reiki_int/reiki_honbun/a194RG00000510.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },
@@ -3487,7 +3557,7 @@
       "source_catalog": {
         "collected_url": "https://www.toyokoro.jp/soshiki/5.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },
@@ -3531,7 +3601,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.ashoro.hokkaido.jp/kyoiku-iinkai/about/soshiki/2-2/2-2-6.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },
@@ -3546,7 +3616,7 @@
       "source_catalog": {
         "collected_url": "https://www.rikubetsu.jp/kyoiku/kyouikugyousei/bunnkaazaiiinnkai/",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },
@@ -3561,7 +3631,7 @@
       "source_catalog": {
         "collected_url": "https://www.urahoro.jp/education/?content=1354",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
       },
       "paragraphs": []
     },
@@ -3576,7 +3646,7 @@
       "source_catalog": {
         "collected_url": null,
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（取得対象となる自治体資料を検索結果から特定できず）"
       },
       "paragraphs": []
     },
@@ -3591,7 +3661,7 @@
       "source_catalog": {
         "collected_url": "https://edu.town.akkeshi.hokkaido.jp/various_investigations/lifelong_learning_division/",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },
@@ -3599,16 +3669,41 @@
       "municipality_code": "01663",
       "municipality_name": "浜中町",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-29",
       "heading_text": "01663　浜中町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.townhamanaka.jp/kakuka/kyouikuiinkaisyougaigakusyuka/syakaikyouiku/index.html",
-        "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "additional_check_url": "https://www.townhamanaka.jp/kakuka/kyouikuiinkaisyougaigakusyuka/syakaikyouiku/2022-04-01_maizoubunkazaihogo-zizenkyougi.html",
+        "source_status": "再検索・原文収録（事前協議書と連絡時期）"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "埋蔵文化財の保護について（土木工事業者さま向け）｜町の組織｜浜中町ホームページ",
+          "links": [
+            {
+              "text": "埋蔵文化財の保護について（土木工事業者さま向け）｜町の組織｜浜中町ホームページ",
+              "url": "https://www.townhamanaka.jp/kakuka/kyouikuiinkaisyougaigakusyuka/syakaikyouiku/2022-04-01_maizoubunkazaihogo-zizenkyougi.html"
+            }
+          ]
+        },
+        {
+          "kind": "source_type",
+          "text": "HTML"
+        },
+        {
+          "kind": "excerpt",
+          "text": "そうしたことから、万が一、工事の最中に埋蔵文化財が出土または遺跡が発掘された場合に必要な事項を定めることを目的として、土木工事にあたりましては、事前に「埋蔵文化財保護に係る事前協議書」をご提出いただき、本町と土木工事施工業者さまとの間で「覚書」を交わすこととしております。土木工事を計画されている事業者さまは、施工区画および施工期間が決まり次第、社会教育係（☎62-2394、✉kyoui-syakyo@town.hamanaka.lg.jp）までご連絡くださいますようお願いいたします。",
+          "links": [
+            {
+              "text": "事前協議書と連絡時期",
+              "url": "https://www.townhamanaka.jp/kakuka/kyouikuiinkaisyougaigakusyuka/syakaikyouiku/2022-04-01_maizoubunkazaihogo-zizenkyougi.html"
+            }
+          ]
+        }
+      ]
     },
     {
       "municipality_code": "01664",
@@ -3679,7 +3774,7 @@
       "source_catalog": {
         "collected_url": "https://www.vill.tsurui.lg.jp/kurashi_tetsuzuki/1118.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },
@@ -3752,7 +3847,7 @@
       "source_catalog": {
         "collected_url": "https://www.nakashibetsu.jp/kyouiku_iinkai/syakaikyouiku/gakugei/",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },
@@ -3767,7 +3862,7 @@
       "source_catalog": {
         "collected_url": "https://www.shibetsutown.jp/organization/detail.html?content=22",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
       },
       "paragraphs": []
     },
@@ -3775,16 +3870,45 @@
       "municipality_code": "01694",
       "municipality_name": "羅臼町",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-29",
       "heading_text": "01694　羅臼町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.rausu-town.jp/",
-        "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "additional_check_url": "https://www.rausu-town.jp/img/files/1_life/02_gomi/2-2sannkou.pdf#page=11",
+        "source_status": "再検索・原文収録（再エネ区域設定の配慮事項）"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "令和６年度第２回羅臼町ゼロカーボン推進協議会　再エネ促進区域の設定等に向けたゾーニングについて",
+          "links": [
+            {
+              "text": "令和６年度第２回羅臼町ゼロカーボン推進協議会　再エネ促進区域の設定等に向けたゾーニングについて",
+              "url": "https://www.rausu-town.jp/img/files/1_life/02_gomi/2-2sannkou.pdf#page=11"
+            }
+          ]
+        },
+        {
+          "kind": "source_type",
+          "text": "PDF 11頁"
+        },
+        {
+          "kind": "excerpt",
+          "text": "埋蔵文化財包蔵地は新たな発見が続いているため、最新情報の把握に留意すること。",
+          "links": [
+            {
+              "text": "PDF 11頁",
+              "url": "https://www.rausu-town.jp/img/files/1_life/02_gomi/2-2sannkou.pdf#page=11"
+            }
+          ]
+        },
+        {
+          "kind": "note",
+          "text": "協議会資料。再生可能エネルギーの区域設定に関する記載。"
+        }
+      ]
     }
   ],
   "municipality_count": 179

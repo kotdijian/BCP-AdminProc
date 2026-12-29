@@ -144,7 +144,7 @@
       "source_catalog": {
         "collected_url": "https://www.city.takayama.lg.jp/kurashi/1000021/1000119/1000838/1016377.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },
@@ -362,7 +362,7 @@
       "source_catalog": {
         "collected_url": "https://www.city.minokamo.lg.jp/soshiki/36/2736.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
       },
       "paragraphs": []
     },
@@ -796,7 +796,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.yoro.gifu.jp/government/about/1002242/1003126/1003128.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },
@@ -840,7 +840,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.sekigahara.gifu.jp/2558.htm",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
       },
       "paragraphs": []
     },
@@ -949,7 +949,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.anpachi.lg.jp/school/",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
       },
       "paragraphs": []
     },
@@ -964,7 +964,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.ibigawa.lg.jp/page/2069.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },
@@ -1124,7 +1124,7 @@
       "source_catalog": {
         "collected_url": "https://www.kawabe-gifu.jp/?page_id=827&sosiki=gakusyu",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
       },
       "paragraphs": []
     },
@@ -1139,7 +1139,7 @@
       "source_catalog": {
         "collected_url": null,
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（直接取得失敗・採録可能な代替本文未確保）"
       },
       "paragraphs": []
     },
@@ -1212,7 +1212,7 @@
       "source_catalog": {
         "collected_url": "https://www.vill.higashishirakawa.gifu.jp/sonsei/iinkai/kyouiku/",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（直接取得失敗・採録可能な代替本文未確保）"
       },
       "paragraphs": []
     },
@@ -1256,7 +1256,7 @@
       "source_catalog": {
         "collected_url": "https://www.vill.shirakawa.lg.jp/1396.htm",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     }

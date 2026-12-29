@@ -216,7 +216,7 @@
       "source_catalog": {
         "collected_url": "https://www.city.fukuyama.hiroshima.jp/soumu/reiki_int/reiki_honbun/m308RG00000383.html?id=j9",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },
@@ -463,7 +463,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.fuchu.hiroshima.jp/site/education/index-2.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
       },
       "paragraphs": []
     },
@@ -500,16 +500,51 @@
       "municipality_code": "34307",
       "municipality_name": "熊野町",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-29",
       "heading_text": "34307　熊野町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.town.kumano.lg.jp/10/1/4828.html",
-        "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "additional_check_url": "https://www.town.kumano.lg.jp/1/1/4/1/10/1/1071.html",
+        "source_status": "再検索・原文収録（開発時の協議と対象範囲）"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "文化財等の有無及び取扱いについて／熊野町ホームページ",
+          "links": [
+            {
+              "text": "文化財等の有無及び取扱いについて／熊野町ホームページ",
+              "url": "https://www.town.kumano.lg.jp/1/1/4/1/10/1/1071.html"
+            }
+          ]
+        },
+        {
+          "kind": "source_type",
+          "text": "HTML"
+        },
+        {
+          "kind": "excerpt",
+          "text": "熊野町内で建築（個人住宅の建築・改築を含む）・擁壁・盛土・切土等の土木工事（農業関連を含む）や開発事業を行う場合、文化財等の有無とその取扱いについて事前協議していただくようお願いしています。工事の計画を立てられる際には、事前に産業観光課までご相談ください。",
+          "links": [
+            {
+              "text": "開発時の協議と対象範囲",
+              "url": "https://www.town.kumano.lg.jp/1/1/4/1/10/1/1071.html"
+            }
+          ]
+        },
+        {
+          "kind": "excerpt",
+          "text": "なお、埋蔵文化財包蔵地に該当してもしなくても、協議書の提出を求めています。",
+          "links": [
+            {
+              "text": "開発時の協議と対象範囲",
+              "url": "https://www.town.kumano.lg.jp/1/1/4/1/10/1/1071.html"
+            }
+          ]
+        }
+      ]
     },
     {
       "municipality_code": "34309",
@@ -551,7 +586,7 @@
       "source_catalog": {
         "collected_url": "https://www.akiota.jp/soshiki/9.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },
@@ -559,16 +594,41 @@
       "municipality_code": "34369",
       "municipality_name": "北広島町",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-29",
       "heading_text": "34369　北広島町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.town.kitahiroshima.lg.jp/rw-data/reiki_int/reiki_honbun/u303RG00000409.html",
-        "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "additional_check_url": "https://www.town.kitahiroshima.lg.jp/site/bunkazai/14639.html",
+        "source_status": "再検索・原文収録（埋蔵文化財の有無協議について）"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "文化財等の有無及び取扱い協議について - 北広島町ホームページ",
+          "links": [
+            {
+              "text": "文化財等の有無及び取扱い協議について - 北広島町ホームページ",
+              "url": "https://www.town.kitahiroshima.lg.jp/site/bunkazai/14639.html"
+            }
+          ]
+        },
+        {
+          "kind": "source_type",
+          "text": "HTML"
+        },
+        {
+          "kind": "excerpt",
+          "text": "北広島町内で店舗等家屋の建築、森林伐採に伴う作業道の開設、その他工作物の設置など地面の掘削や改変を伴う開発行為を行う場合、埋蔵文化財を保護するため、その計画地内の遺跡の有無について確認する必要があります。規模の大小に関係なく、切土、盛土など土地の形状を変更する全ての土木工事が、埋蔵文化財の手続きの対象となります。埋蔵文化財の保護のため、事前に協議書の提出をお願いします。",
+          "links": [
+            {
+              "text": "埋蔵文化財の有無協議について",
+              "url": "https://www.town.kitahiroshima.lg.jp/site/bunkazai/14639.html"
+            }
+          ]
+        }
+      ]
     },
     {
       "municipality_code": "34431",

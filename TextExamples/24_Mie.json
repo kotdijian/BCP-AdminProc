@@ -352,7 +352,7 @@
       "source_catalog": {
         "collected_url": "https://city.kumano.lg.jp/life/?content=2728",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },
@@ -454,7 +454,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.kisosaki.lg.jp/soshiki_list.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
       },
       "paragraphs": []
     },
@@ -556,7 +556,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.kawagoe.mie.jp/gyousei/soshiki/1002270/1002281.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
       },
       "paragraphs": []
     },
@@ -564,16 +564,41 @@
       "municipality_code": "24441",
       "municipality_name": "多気町",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-29",
       "heading_text": "24441　多気町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.town.taki.mie.jp/life/soshiki/somu/809.html",
-        "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "additional_check_url": "https://www.town.taki.mie.jp/life/soshiki/kyoiku/bunka_sport/3/bunkzai/5476.html",
+        "source_status": "再検索・原文収録（届出要否の確認）"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "埋蔵文化財包蔵地に関する発掘届について／多気町",
+          "links": [
+            {
+              "text": "埋蔵文化財包蔵地に関する発掘届について／多気町",
+              "url": "https://www.town.taki.mie.jp/life/soshiki/kyoiku/bunka_sport/3/bunkzai/5476.html"
+            }
+          ]
+        },
+        {
+          "kind": "source_type",
+          "text": "HTML"
+        },
+        {
+          "kind": "excerpt",
+          "text": "工事予定地が埋蔵文化財包蔵地内かどうか（届出が必要かどうか）は、多気町教育委員会で確認できます。メール、ファックスなどで、該当箇所がわかる地図などの書類をお送りください。",
+          "links": [
+            {
+              "text": "届出要否の確認",
+              "url": "https://www.town.taki.mie.jp/life/soshiki/kyoiku/bunka_sport/3/bunkzai/5476.html"
+            }
+          ]
+        }
+      ]
     },
     {
       "municipality_code": "24442",
@@ -747,7 +772,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.taiki.mie.jp/soshiki/somukikaku/gyomu/yakuba_madoguchi/461.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
       },
       "paragraphs": []
     },
@@ -791,7 +816,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.mie-kihoku.lg.jp/2023/04/01/1196/",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
       },
       "paragraphs": []
     },
@@ -806,7 +831,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.mihama.mie.jp/soshikikarasagasu/somuka/gyoseijoho/2/174.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
       },
       "paragraphs": []
     },
@@ -814,16 +839,55 @@
       "municipality_code": "24562",
       "municipality_name": "紀宝町",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-29",
       "heading_text": "24562　紀宝町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
-        "collected_url": null,
+        "collected_url": "https://www.town.kiho.lg.jp/wp-content/uploads/2020/04/67e5db590be1813caac56fcd6695faab.pdf#page=7",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・原文収録（小規模太陽光発電施設の立地調整）"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "紀宝町小規模太陽光発電施設の設置に関するガイドライン",
+          "links": [
+            {
+              "text": "紀宝町小規模太陽光発電施設の設置に関するガイドライン",
+              "url": "https://www.town.kiho.lg.jp/wp-content/uploads/2020/04/67e5db590be1813caac56fcd6695faab.pdf#page=7"
+            }
+          ]
+        },
+        {
+          "kind": "source_type",
+          "text": "PDF 7頁"
+        },
+        {
+          "kind": "excerpt",
+          "text": "埋蔵文化財包蔵地",
+          "links": [
+            {
+              "text": "PDF 7頁",
+              "url": "https://www.town.kiho.lg.jp/wp-content/uploads/2020/04/67e5db590be1813caac56fcd6695faab.pdf#page=7"
+            }
+          ]
+        },
+        {
+          "kind": "excerpt",
+          "text": "土木工事が埋蔵文化財に影響を及ぼす場合は、記録保存のための発掘調査を実施する必要があり、事業計画段階からの調整を要するため。",
+          "links": [
+            {
+              "text": "PDF 7頁",
+              "url": "https://www.town.kiho.lg.jp/wp-content/uploads/2020/04/67e5db590be1813caac56fcd6695faab.pdf#page=7"
+            }
+          ]
+        },
+        {
+          "kind": "note",
+          "text": "表の対象区域と理由。ページ画像で列を照合。"
+        }
+      ]
     }
   ],
   "municipality_count": 29

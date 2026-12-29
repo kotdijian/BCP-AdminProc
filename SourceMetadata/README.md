@@ -8,8 +8,8 @@
 
 | ファイル | 単位・件数 | キー |
 | --- | --- | --- |
-| `sources.csv` | 出典ID 7,482件（URL登録7,466件、廃止16件） | `source_id` |
-| `source_roles.csv` | 出典URLの役割・記録時の属性、9,988件 | `uid`, `source_id`, `source_role`, `legacy_table`, `legacy_row` の組合せ（同一行がある場合は元の記録を保持） |
+| `sources.csv` | 出典ID 7,518件（URL登録7,502件、廃止16件） | `source_id` |
+| `source_roles.csv` | 出典URLの役割・記録時の属性、10,024件 | `uid`, `source_id`, `source_role`, `legacy_table`, `legacy_row` の組合せ（同一行がある場合は元の記録を保持） |
 | `observations.csv` | 自治体別に収集した地図・手段等、1,788件 | `uid` |
 | `search_queries.csv` | 実行した検索式（0件を含む） | `query_id` |
 | `search_results.csv` | 検索結果の返却順 | `query_id`, `rank` |
@@ -112,3 +112,19 @@ print(evidence.loc[(evidence.uid == "01100") & (evidence.source_role == "article
 ```
 
 自治体コード順、URL重複の排除、全出典IDの参照整合性を検証済み。
+
+## 未収録自治体の再調査
+
+recheck_452/ は基準版を固定した調査回の記録。既存の search_*.csv は別の調査回で、対象UIDは重複しない。
+
+| ファイル | 単位と参照方法 |
+|---|---|
+| summary.csv | uidごとの起点、初回・再試行後の応答、検索数、延べ結果数、取得試行数、採録・未収録理由、次の確認案。selected_key から fetches、source_id から sources に結合 |
+| queries.csv | query_id ごとの実行式・JST日時・返却件数・エラー。0件も保持 |
+| results.csv | query_id と rank が返却順。表題は検索表示を短縮したもので正式名とは限らない。terms は検索要旨の出現語。fetch_key が空のものは同一UID・URLでの直接取得記録なし |
+| fetches.csv | key ごとの取得記録。route は登録、検索ID#返却順、リンク、再試行、検索サービス。parent はリンク元URLまたは先行試行キー。http と curl_exit、最終URL、転送数、MIME、バイト数、取得ハッシュ、文字数、OCR対象頁、抽出語を区別。別経路で不明な値は空欄 |
+| reviewed.json | 採録した原文と位置情報、留保を持つ再生成用の確定記録。原文の配布先は TextExamples |
+
+summary の usable はHTML・PDF抽出80文字以上またはOCRページのある試行数。term_hits はそのうち対象語の出現があった試行数。対象語は埋蔵文化財、包蔵地、遺跡地図、遺跡分布図、遺跡の有無、有無照会、埋文。いずれも延べ数。failed_or_other は本文抽出成功・OCR・別経路本文確認以外の試行数。候補が複数ある場合は採録、対象語検出、抽出範囲で未検出、取得対象なし、短文等、取得失敗の順で代表状態を記録する。不採録には個別案件・実績のみの記載や要精査の候補を含む。未検出を記載不存在と解釈しない。
+
+再調査では observations.checked_on に確認日、change_flag と change_description に更新内容を記録する。初回の区分は維持する。採録した資料に対応する source_roles の primary または additional_check に取得方法・日付を記録し、失敗した試行は fetches に残す。PDF欄は採録したPDFの位置と内容を示す。

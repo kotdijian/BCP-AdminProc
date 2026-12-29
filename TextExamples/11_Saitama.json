@@ -1209,7 +1209,7 @@
       "source_catalog": {
         "collected_url": "https://www.city.yoshikawa.saitama.jp/index.cfm/26%2C426%2C166%2C834%2Chtml",
         "additional_check_url": null,
-        "source_status": "照会文未確認・関連資料"
+        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
       },
       "paragraphs": [
         {
@@ -1385,7 +1385,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.ogose.saitama.jp/kamei/shogaigakushu/index.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認・関連資料"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": [
         {
@@ -1561,7 +1561,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.hatoyama.saitama.jp/gyousei/soshiki/gyoumu/syogaigakusyu.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認・関連資料"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": [
         {
@@ -1647,7 +1647,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.minano.saitama.jp/section/kyoiku/43/",
         "additional_check_url": null,
-        "source_status": "照会文未確認・関連資料"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": [
         {
@@ -1823,7 +1823,7 @@
       "source_catalog": {
         "collected_url": "https://www.im.licsre-saas.jp/kamisato/shisetsu/index02.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認・関連資料"
+        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
       },
       "paragraphs": [
         {

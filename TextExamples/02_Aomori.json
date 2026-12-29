@@ -296,16 +296,51 @@
       "municipality_code": "02209",
       "municipality_name": "つがる市",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-29",
       "heading_text": "02209　つがる市（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.city.tsugaru.aomori.jp/joho/mokuteki/administration/tsugarushinogaiyou/6/kyouikuiinkai/7045.html",
-        "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "additional_check_url": "https://www.city.tsugaru.aomori.jp/soshiki/kyoiku/bunkazai/bunnkazai/6575.html",
+        "source_status": "再検索・原文収録（開発協議書・遺跡範囲の閲覧）"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "遺跡内で開発を計画されている皆さまへ／つがる市",
+          "links": [
+            {
+              "text": "遺跡内で開発を計画されている皆さまへ／つがる市",
+              "url": "https://www.city.tsugaru.aomori.jp/soshiki/kyoiku/bunkazai/bunnkazai/6575.html"
+            }
+          ]
+        },
+        {
+          "kind": "source_type",
+          "text": "HTML"
+        },
+        {
+          "kind": "excerpt",
+          "text": "そのため、遺跡や国史跡内で開発を計画されている方は、具体的な計画を立てる前に、速やかにつがる市教育委員会文化財課までご連絡いただき、別紙の「開発協議書」を提出していただくよう、ご理解・ご協力をお願いします。",
+          "links": [
+            {
+              "text": "開発協議書・遺跡範囲の閲覧",
+              "url": "https://www.city.tsugaru.aomori.jp/soshiki/kyoiku/bunkazai/bunnkazai/6575.html"
+            }
+          ]
+        },
+        {
+          "kind": "excerpt",
+          "text": "遺跡範囲や、史跡の範囲は、下記で見ることができます。つがる市教育委員会文化財課（所在地・連絡先下記参照）に設置している『青森県遺跡地図』",
+          "links": [
+            {
+              "text": "開発協議書・遺跡範囲の閲覧",
+              "url": "https://www.city.tsugaru.aomori.jp/soshiki/kyoiku/bunkazai/bunnkazai/6575.html"
+            }
+          ]
+        }
+      ]
     },
     {
       "municipality_code": "02210",
@@ -376,7 +411,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.imabetsu.lg.jp/introduction/kiseki/shouwa.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },
@@ -391,7 +426,7 @@
       "source_catalog": {
         "collected_url": "https://www.vill.yomogita.lg.jp/sonsei/yakuba/shisetsu.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },
@@ -448,16 +483,55 @@
       "municipality_code": "02323",
       "municipality_name": "深浦町",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-29",
       "heading_text": "02323　深浦町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.town.fukaura.lg.jp/doc/2019091800015/",
-        "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "additional_check_url": "https://www.town.fukaura.lg.jp/doc/2019082000011/file_contents/2019082000011_fixed_docs_2019082000011_file_contents_gaidorain.pdf#page=3",
+        "source_status": "再検索・原文収録（風力発電施設の関係法令確認先）"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "深浦町風力発電施設建設に関するガイドライン",
+          "links": [
+            {
+              "text": "深浦町風力発電施設建設に関するガイドライン",
+              "url": "https://www.town.fukaura.lg.jp/doc/2019082000011/file_contents/2019082000011_fixed_docs_2019082000011_file_contents_gaidorain.pdf#page=3"
+            }
+          ]
+        },
+        {
+          "kind": "source_type",
+          "text": "PDF 3頁"
+        },
+        {
+          "kind": "excerpt",
+          "text": "埋蔵文化財包蔵地への該当の有無",
+          "links": [
+            {
+              "text": "PDF 3頁",
+              "url": "https://www.town.fukaura.lg.jp/doc/2019082000011/file_contents/2019082000011_fixed_docs_2019082000011_file_contents_gaidorain.pdf#page=3"
+            }
+          ]
+        },
+        {
+          "kind": "excerpt",
+          "text": "→ 深浦町教育委員会",
+          "links": [
+            {
+              "text": "PDF 3頁",
+              "url": "https://www.town.fukaura.lg.jp/doc/2019082000011/file_contents/2019082000011_fixed_docs_2019082000011_file_contents_gaidorain.pdf#page=3"
+            }
+          ]
+        },
+        {
+          "kind": "note",
+          "text": "関係法令一覧の文化財保護法の行。"
+        }
+      ]
     },
     {
       "municipality_code": "02343",
@@ -470,7 +544,7 @@
       "source_catalog": {
         "collected_url": "https://www.nishimeya.jp/sonseijoho/nishimeyamuranogaiyo/3/1/238.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },
@@ -514,7 +588,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.owani.lg.jp/gyousei/education/nizikai.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（直接取得失敗・採録可能な代替本文未確保）"
       },
       "paragraphs": []
     },
@@ -529,7 +603,7 @@
       "source_catalog": {
         "collected_url": null,
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（取得対象となる自治体資料を検索結果から特定できず）"
       },
       "paragraphs": []
     },
@@ -544,7 +618,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.itayanagi.aomori.jp/life/child/kyouikuiinkai_list.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
       },
       "paragraphs": []
     },
@@ -559,7 +633,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.tsuruta.lg.jp/kyouiku/chousa.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },
@@ -708,16 +782,51 @@
       "municipality_code": "02406",
       "municipality_name": "横浜町",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-29",
       "heading_text": "02406　横浜町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.town.yokohama.lg.jp/index.cfm/9%2C854%2C27%2C146%2Chtml",
-        "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "additional_check_url": "https://www.town.yokohama.lg.jp/index.cfm/16%2C7672%2C17%2C128%2Chtml",
+        "source_status": "再検索・原文収録（県遺跡地図の閲覧）"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "横浜町の埋蔵文化財包蔵地について - 横浜町役場",
+          "links": [
+            {
+              "text": "横浜町の埋蔵文化財包蔵地について - 横浜町役場",
+              "url": "https://www.town.yokohama.lg.jp/index.cfm/16%2C7672%2C17%2C128%2Chtml"
+            }
+          ]
+        },
+        {
+          "kind": "source_type",
+          "text": "HTML"
+        },
+        {
+          "kind": "excerpt",
+          "text": "横浜町内に所在する埋蔵文化財包蔵地は、下記のＵＲＬからご覧になることができます。",
+          "links": [
+            {
+              "text": "県遺跡地図の閲覧",
+              "url": "https://www.town.yokohama.lg.jp/index.cfm/16%2C7672%2C17%2C128%2Chtml"
+            }
+          ]
+        },
+        {
+          "kind": "excerpt",
+          "text": "◆青森県遺跡地図　トップページ",
+          "links": [
+            {
+              "text": "県遺跡地図の閲覧",
+              "url": "https://www.town.yokohama.lg.jp/index.cfm/16%2C7672%2C17%2C128%2Chtml"
+            }
+          ]
+        }
+      ]
     },
     {
       "municipality_code": "02408",
@@ -752,16 +861,51 @@
       "municipality_code": "02411",
       "municipality_name": "六ヶ所村",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-29",
       "heading_text": "02411　六ヶ所村（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.rokkasho.jp/index.cfm/17%2C0%2C31%2C195%2Chtml",
-        "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "additional_check_url": "https://www.rokkasho.jp/index.cfm/11,11619,31,195,html",
+        "source_status": "再検索・原文収録（地図の参照と事前協議）"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "埋蔵文化財包蔵地での建築・土木工事等について - 六ケ所村 Official Web Site",
+          "links": [
+            {
+              "text": "埋蔵文化財包蔵地での建築・土木工事等について - 六ケ所村 Official Web Site",
+              "url": "https://www.rokkasho.jp/index.cfm/11,11619,31,195,html"
+            }
+          ]
+        },
+        {
+          "kind": "source_type",
+          "text": "HTML"
+        },
+        {
+          "kind": "excerpt",
+          "text": "「周知の埋蔵文化財包蔵地」の場所については、青森県HP（以下のリンクURL）をご参照ください。",
+          "links": [
+            {
+              "text": "地図の参照と事前協議",
+              "url": "https://www.rokkasho.jp/index.cfm/11,11619,31,195,html"
+            }
+          ]
+        },
+        {
+          "kind": "excerpt",
+          "text": "埋蔵文化財包蔵地に該当する土地において、建築・土木工事等を行う際は、事前協議を行った上で現地確認・試掘調査等を実施し、「土木工事等のための発掘に関する届出書」を提出する必要があります。",
+          "links": [
+            {
+              "text": "地図の参照と事前協議",
+              "url": "https://www.rokkasho.jp/index.cfm/11,11619,31,195,html"
+            }
+          ]
+        }
+      ]
     },
     {
       "municipality_code": "02412",
@@ -823,7 +967,7 @@
       "source_catalog": {
         "collected_url": null,
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（取得対象となる自治体資料を検索結果から特定できず）"
       },
       "paragraphs": []
     },
@@ -838,7 +982,7 @@
       "source_catalog": {
         "collected_url": "https://www.kazamaura.jp/2026/08/06/%E9%A2%A8%E9%96%93%E6%B5%A6%E6%9D%91%E5%BD%B9%E5%A0%B4%E3%81%AE%E9%9B%BB%E8%A9%B1%E7%95%AA%E5%8F%B7%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6/",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },
@@ -931,7 +1075,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.takko.lg.jp/index.cfm/13%2C1422%2Chtml",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },
@@ -975,7 +1119,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.hashikami.lg.jp/index.cfm/9%2C3251%2C92%2C358%2Chtml",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },

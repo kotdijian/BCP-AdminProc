@@ -100,7 +100,7 @@
       "source_catalog": {
         "collected_url": "https://www.city.kainan.lg.jp/kakubusho/kyoikuiinkai/shogaigakusyuka/index.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },
@@ -389,31 +389,101 @@
       "municipality_code": "30344",
       "municipality_name": "高野町",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-29",
       "heading_text": "30344　高野町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.town.koya.wakayama.jp/town/section/582.html",
-        "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "additional_check_url": "https://www.town.koya.wakayama.jp/img_data/2026/01/a2d40bf516e7c85a8f2b39efd776cc5e.pdf#page=14",
+        "source_status": "再検索・原文収録（包蔵地内工事の連絡先）"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "高野町広報 2026年2月 Vol.139",
+          "links": [
+            {
+              "text": "高野町広報 2026年2月 Vol.139",
+              "url": "https://www.town.koya.wakayama.jp/img_data/2026/01/a2d40bf516e7c85a8f2b39efd776cc5e.pdf#page=14"
+            }
+          ]
+        },
+        {
+          "kind": "source_type",
+          "text": "PDF 14頁"
+        },
+        {
+          "kind": "excerpt",
+          "text": "周知の埋蔵文化財包蔵地内における工事等について",
+          "links": [
+            {
+              "text": "PDF 14頁",
+              "url": "https://www.town.koya.wakayama.jp/img_data/2026/01/a2d40bf516e7c85a8f2b39efd776cc5e.pdf#page=14"
+            }
+          ]
+        },
+        {
+          "kind": "excerpt",
+          "text": "詳しくは教育委員会へお問い合わせ下さい。",
+          "links": [
+            {
+              "text": "PDF 14頁",
+              "url": "https://www.town.koya.wakayama.jp/img_data/2026/01/a2d40bf516e7c85a8f2b39efd776cc5e.pdf#page=14"
+            }
+          ]
+        }
+      ]
     },
     {
       "municipality_code": "30361",
       "municipality_name": "湯浅町",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-29",
       "heading_text": "30361　湯浅町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.town.yuasa.wakayama.jp/soshiki/11/3011.html",
-        "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "additional_check_url": "https://www.town.yuasa.wakayama.jp/site/rekishi-bunka/5882.html",
+        "source_status": "再検索・原文収録（境界付近の申請と地図）"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "埋蔵文化財包蔵地について - 湯浅町公式ホームページ",
+          "links": [
+            {
+              "text": "埋蔵文化財包蔵地について - 湯浅町公式ホームページ",
+              "url": "https://www.town.yuasa.wakayama.jp/site/rekishi-bunka/5882.html"
+            }
+          ]
+        },
+        {
+          "kind": "source_type",
+          "text": "HTML"
+        },
+        {
+          "kind": "excerpt",
+          "text": "周知の埋蔵文化財包蔵地とは、地下に遺跡（遺構や遺物）が埋もれている可能性がある範囲を示したもので、この遺跡の範囲（境界付近を含む）で掘削を伴う開発行為等を行う場合には事前に申請が必要となるものです。",
+          "links": [
+            {
+              "text": "境界付近の申請と地図",
+              "url": "https://www.town.yuasa.wakayama.jp/site/rekishi-bunka/5882.html"
+            }
+          ]
+        },
+        {
+          "kind": "excerpt",
+          "text": "和歌山県が公開している地図は和歌山県地理情報システム＜外部リンク＞をご覧ください。",
+          "links": [
+            {
+              "text": "境界付近の申請と地図",
+              "url": "https://www.town.yuasa.wakayama.jp/site/rekishi-bunka/5882.html"
+            }
+          ]
+        }
+      ]
     },
     {
       "municipality_code": "30362",
@@ -528,7 +598,7 @@
       "source_catalog": {
         "collected_url": null,
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（取得対象となる自治体資料を検索結果から特定できず）"
       },
       "paragraphs": []
     },
@@ -543,7 +613,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.yura.lg.jp/tyousei/07/2014011600164.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
       },
       "paragraphs": []
     },
@@ -578,7 +648,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.minabe.lg.jp/kosodate/08/2013092000016.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },
@@ -680,7 +750,7 @@
       "source_catalog": {
         "collected_url": "https://town.susami.lg.jp/kyoikubunka/01/01/index.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（直接取得失敗・採録可能な代替本文未確保）"
       },
       "paragraphs": []
     },
@@ -695,7 +765,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.nachikatsuura.wakayama.jp/info/406",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },
@@ -725,7 +795,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.kozagawa.lg.jp/osirase/kozagawa_minwa.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },
@@ -740,7 +810,7 @@
       "source_catalog": {
         "collected_url": "https://www.vill.kitayama.wakayama.jp/about/sosikizu.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
       },
       "paragraphs": []
     },
@@ -755,7 +825,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.kushimoto.wakayama.jp/gyosei/yakuba/kyouiku.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
       },
       "paragraphs": []
     }

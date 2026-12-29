@@ -894,7 +894,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.inagawa.lg.jp/kosodate_kyoiku/kyoikuiinkai/4/3987.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },
@@ -909,7 +909,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.taka.lg.jp/category_guide/detail/id%3D18300",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（直接取得失敗・採録可能な代替本文未確保）"
       },
       "paragraphs": []
     },
@@ -973,7 +973,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.ichikawa.lg.jp/Info/243",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },
@@ -1095,7 +1095,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.sayo.hyogo.jp/cms-sypher/www/service/dl_result.jsp?genre=&institution_id=&key=&life_genre=&p=10&section_id=&type=rank",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（直接取得失敗・採録可能な代替本文未確保）"
       },
       "paragraphs": []
     },

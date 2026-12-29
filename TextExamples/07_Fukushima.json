@@ -296,16 +296,55 @@
       "municipality_code": "07210",
       "municipality_name": "二本松市",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-29",
       "heading_text": "07210　二本松市（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.city.nihonmatsu.lg.jp/section.php",
-        "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "additional_check_url": "https://www.city.nihonmatsu.lg.jp/data/doc/1509423879_doc_8_2.pdf#page=1",
+        "source_status": "再検索・原文収録（開発許可申請の確認窓口）"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "第２編　開発許可申請手続き",
+          "links": [
+            {
+              "text": "第２編　開発許可申請手続き",
+              "url": "https://www.city.nihonmatsu.lg.jp/data/doc/1509423879_doc_8_2.pdf#page=1"
+            }
+          ]
+        },
+        {
+          "kind": "source_type",
+          "text": "PDF 1頁"
+        },
+        {
+          "kind": "excerpt",
+          "text": "文化課",
+          "links": [
+            {
+              "text": "PDF 1頁",
+              "url": "https://www.city.nihonmatsu.lg.jp/data/doc/1509423879_doc_8_2.pdf#page=1"
+            }
+          ]
+        },
+        {
+          "kind": "excerpt",
+          "text": "埋蔵文化財重点地区等の確認",
+          "links": [
+            {
+              "text": "PDF 1頁",
+              "url": "https://www.city.nihonmatsu.lg.jp/data/doc/1509423879_doc_8_2.pdf#page=1"
+            }
+          ]
+        },
+        {
+          "kind": "note",
+          "text": "担当課と確認事項の表。"
+        }
+      ]
     },
     {
       "municipality_code": "07211",
@@ -434,7 +473,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.koori.fukushima.jp/soshiki/9/",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },
@@ -449,7 +488,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.kunimi.fukushima.jp/soshiki/1.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },
@@ -464,7 +503,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.kawamata.lg.jp/soshiki/9/",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },
@@ -479,7 +518,7 @@
       "source_catalog": {
         "collected_url": "https://www.vill.otama.fukushima.jp/gyousei_jouhou/gaiyou/jigyou/kyoui_shougaigakusyu/",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },
@@ -514,7 +553,7 @@
       "source_catalog": {
         "collected_url": "https://www.vill.tenei.fukushima.jp/soshiki/8/",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },
@@ -529,7 +568,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.shimogo.fukushima.jp/organization/kyouiku/2/186.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },
@@ -544,7 +583,7 @@
       "source_catalog": {
         "collected_url": "https://www.vill.hinoemata.lg.jp/kyoiku/",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
       },
       "paragraphs": []
     },
@@ -559,7 +598,7 @@
       "source_catalog": {
         "collected_url": "https://esdcenter.jp/kyoten_tadamikyoi/",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },
@@ -623,7 +662,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.nishiaizu.fukushima.jp/soshiki/1-2.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
       },
       "paragraphs": []
     },
@@ -750,7 +789,7 @@
       "source_catalog": {
         "collected_url": "https://www.vill.yugawa.fukushima.jp/soshiki/1.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },
@@ -765,7 +804,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.yanaizu.fukushima.jp/soshiki/",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },
@@ -800,7 +839,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.kaneyama.fukushima.jp/soshiki/",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },
@@ -893,7 +932,7 @@
       "source_catalog": {
         "collected_url": "https://www.vill.izumizaki.fukushima.jp/kyoiku-bunka-sports/kyoikuiinkai/page000607.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },
@@ -908,7 +947,7 @@
       "source_catalog": {
         "collected_url": "https://www.vill-nakajima.jp/page/page000045.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
       },
       "paragraphs": []
     },
@@ -981,7 +1020,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.yamatsuri.fukushima.jp/sp/page/page000027.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },
@@ -996,7 +1035,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.hanawa.fukushima.jp/section.php?code=16",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },
@@ -1060,7 +1099,7 @@
       "source_catalog": {
         "collected_url": "https://www.vill.tamakawa.fukushima.jp/reiki_int/reiki_honbun/c569RG00000370.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },
@@ -1075,7 +1114,7 @@
       "source_catalog": {
         "collected_url": "https://www.vill.hirata.fukushima.jp/soshiki/7/",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },
@@ -1119,7 +1158,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.furudono.fukushima.jp/machinoshoukai/sosikizu/",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },
@@ -1163,7 +1202,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.ono.fukushima.jp/soshiki/11/",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },
@@ -1265,7 +1304,7 @@
       "source_catalog": {
         "collected_url": "https://www.kawauchimura.jp/kurashi/news/page001542.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
       },
       "paragraphs": []
     },
@@ -1309,7 +1348,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.fukushima-futaba.lg.jp/item/4002.htm",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },
@@ -1324,7 +1363,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.namie.fukushima.jp/soshiki/1.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },
@@ -1412,7 +1451,7 @@
       "source_catalog": {
         "collected_url": "https://www.vill.iitate.fukushima.jp/soshiki/3.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
       },
       "paragraphs": []
     }

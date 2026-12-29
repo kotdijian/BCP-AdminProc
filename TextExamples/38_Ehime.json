@@ -158,7 +158,7 @@
       "source_catalog": {
         "collected_url": "https://cms.city.yawatahama.ehime.jp/gikai/2026112700049/",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
       },
       "paragraphs": []
     },
@@ -380,16 +380,41 @@
       "municipality_code": "38386",
       "municipality_name": "久万高原町",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-29",
       "heading_text": "38386　久万高原町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.kumakogen.jp/soshiki/3.html",
-        "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "additional_check_url": "https://www.kumakogen.jp/site/education/12699.html",
+        "source_status": "再検索・原文収録（事業者向け確認依頼）"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "史跡等・周知の埋蔵文化財包蔵地の確認について - 久万高原町ホームページ",
+          "links": [
+            {
+              "text": "史跡等・周知の埋蔵文化財包蔵地の確認について - 久万高原町ホームページ",
+              "url": "https://www.kumakogen.jp/site/education/12699.html"
+            }
+          ]
+        },
+        {
+          "kind": "source_type",
+          "text": "HTML"
+        },
+        {
+          "kind": "excerpt",
+          "text": "久万高原町内の史跡等・埋蔵文化財包蔵地の確認が必要な事業者は、添付した書類に所在地・面積・照会理由・工事予定日・特記事項を記載してください。書面にて回答いたします。",
+          "links": [
+            {
+              "text": "事業者向け確認依頼",
+              "url": "https://www.kumakogen.jp/site/education/12699.html"
+            }
+          ]
+        }
+      ]
     },
     {
       "municipality_code": "38401",
@@ -489,7 +514,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.ikata.ehime.jp/soshiki/10/24452.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },

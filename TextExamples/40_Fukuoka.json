@@ -419,7 +419,7 @@
       "source_catalog": {
         "collected_url": "https://www.city.buzen.lg.jp/iken/toiawase/bungei.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },
@@ -630,16 +630,41 @@
       "municipality_code": "40223",
       "municipality_name": "古賀市",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-29",
       "heading_text": "40223　古賀市（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.city.koga.fukuoka.jp/cityhall/reiki/reiki_honbun/q025RG00000694.html?id=j2",
-        "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "additional_check_url": "https://www.city.koga.fukuoka.jp/cityhall/work/bunka/001.php",
+        "source_status": "再検索・原文収録（開発地における文化財存在の有無）"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "文化財存在の有無照会・発掘調査手続き",
+          "links": [
+            {
+              "text": "文化財存在の有無照会・発掘調査手続き",
+              "url": "https://www.city.koga.fukuoka.jp/cityhall/work/bunka/001.php"
+            }
+          ]
+        },
+        {
+          "kind": "source_type",
+          "text": "HTML"
+        },
+        {
+          "kind": "excerpt",
+          "text": "1．開発地における文化財存在の有無を調べたい方申請ページ（以下のURLまたはQRコード）より必要事項を入力の上、申請してください。",
+          "links": [
+            {
+              "text": "開発地における文化財存在の有無",
+              "url": "https://www.city.koga.fukuoka.jp/cityhall/work/bunka/001.php"
+            }
+          ]
+        }
+      ]
     },
     {
       "municipality_code": "40224",
@@ -790,16 +815,41 @@
       "municipality_code": "40229",
       "municipality_name": "みやま市",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-29",
       "heading_text": "40229　みやま市（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.city.miyama.lg.jp/s050/kosodate/050/101/20251021120231.html",
-        "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "additional_check_url": "https://www.city.miyama.lg.jp/s050/kosodate/050/070/20241220113010.html",
+        "source_status": "再検索・原文収録（埋蔵文化財事前審査）"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "みやま市内埋蔵文化財事前審査｜みやま市",
+          "links": [
+            {
+              "text": "みやま市内埋蔵文化財事前審査｜みやま市",
+              "url": "https://www.city.miyama.lg.jp/s050/kosodate/050/070/20241220113010.html"
+            }
+          ]
+        },
+        {
+          "kind": "source_type",
+          "text": "HTML"
+        },
+        {
+          "kind": "excerpt",
+          "text": "みやま市内で開発行為を行う場合は、事前の開発対象地の「埋蔵文化財事前審査」が必要です。「埋蔵文化財事前審査」は社会教育課文化財係窓口（みやま市役所山川支所1階）または、FAX、メールにて受付・回答を行っています。必要書類（埋蔵文化財事前審査受付表）の提出をお願いします。",
+          "links": [
+            {
+              "text": "埋蔵文化財事前審査",
+              "url": "https://www.city.miyama.lg.jp/s050/kosodate/050/070/20241220113010.html"
+            }
+          ]
+        }
+      ]
     },
     {
       "municipality_code": "40230",
@@ -899,7 +949,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.sasaguri.fukuoka.jp/soshiki/somu/2/5/1441.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
       },
       "paragraphs": []
     },
@@ -1262,7 +1312,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.chikuzen.fukuoka.jp/soshiki/010/20180102212942.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },
@@ -1480,7 +1530,7 @@
       "source_catalog": {
         "collected_url": "https://www.town-kawasaki.com/?p=981",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },
@@ -1524,7 +1574,7 @@
       "source_catalog": {
         "collected_url": null,
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（取得対象となる自治体資料を検索結果から特定できず）"
       },
       "paragraphs": []
     },

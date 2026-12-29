@@ -819,7 +819,7 @@
       "source_catalog": {
         "collected_url": "https://www.city.urayasu.lg.jp/shisei/soshiki/1022197/1022291/1022292.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認・関連資料"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": [
         {
@@ -1355,7 +1355,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.kujukuri.chiba.jp/soshiki/12-3-0-0-0_1.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認・関連資料"
+        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
       },
       "paragraphs": [
         {
@@ -1404,25 +1404,43 @@
       "municipality_code": "12410",
       "municipality_name": "横芝光町",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-29",
       "heading_text": "12410　横芝光町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.town.yokoshibahikari.chiba.jp/soshiki/14/index-2.html",
-        "additional_check_url": null,
-        "source_status": "照会文未確認・関連資料"
+        "additional_check_url": "https://www.town.yokoshibahikari.chiba.jp/uploaded/attachment/20354.pdf#page=24",
+        "source_status": "再検索・原文収録（協議時の提出書類）"
       },
       "paragraphs": [
         {
           "kind": "source_title",
-          "text": "社会文化課 - 横芝光町公式ホームページ",
+          "text": "横芝光町まちづくり指導要綱（平成18年3月資料）",
           "links": [
             {
-              "text": "社会文化課 - 横芝光町公式ホームページ",
-              "url": "https://www.town.yokoshibahikari.chiba.jp/soshiki/14/index-2.html"
+              "text": "横芝光町まちづくり指導要綱（平成18年3月資料）",
+              "url": "https://www.town.yokoshibahikari.chiba.jp/uploaded/attachment/20354.pdf#page=24"
             }
           ]
+        },
+        {
+          "kind": "source_type",
+          "text": "PDF 24頁"
+        },
+        {
+          "kind": "excerpt",
+          "text": "21 埋蔵文化財の所在の有無及びその取扱いに関する書類",
+          "links": [
+            {
+              "text": "PDF 24頁",
+              "url": "https://www.town.yokoshibahikari.chiba.jp/uploaded/attachment/20354.pdf#page=24"
+            }
+          ]
+        },
+        {
+          "kind": "note",
+          "text": "提出書類一覧。現行性は要確認。"
         }
       ]
     },
@@ -1647,7 +1665,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.onjuku.chiba.jp/sub5/2/2013l.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認・関連資料"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": [
         {

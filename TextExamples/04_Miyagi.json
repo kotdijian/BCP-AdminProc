@@ -666,7 +666,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.marumori.miyagi.jp/town/detail.php?content=430",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },
@@ -674,16 +674,55 @@
       "municipality_code": "04361",
       "municipality_name": "亘理町",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-29",
       "heading_text": "04361　亘理町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.town.watari.miyagi.jp/town/detail.php?content=740",
-        "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "additional_check_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20220128_103218.pdf#page=4",
+        "source_status": "再検索・原文収録（開発計画と遺跡地図照会）"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "広報わたり No.553",
+          "links": [
+            {
+              "text": "広報わたり No.553",
+              "url": "https://www.town.watari.miyagi.jp/common/img/content/content_20220128_103218.pdf#page=4"
+            }
+          ]
+        },
+        {
+          "kind": "source_type",
+          "text": "PDF 4頁"
+        },
+        {
+          "kind": "excerpt",
+          "text": "遺跡範囲の中や近くで掘削や盛土を伴う土木工事を実施する計画がある際には、照会や協議、届出が必要になります。",
+          "links": [
+            {
+              "text": "PDF 4頁",
+              "url": "https://www.town.watari.miyagi.jp/common/img/content/content_20220128_103218.pdf#page=4"
+            }
+          ]
+        },
+        {
+          "kind": "excerpt",
+          "text": "1 遺跡地図による照会（工事計画場所が遺跡と係わりがあるか？）",
+          "links": [
+            {
+              "text": "PDF 4頁",
+              "url": "https://www.town.watari.miyagi.jp/common/img/content/content_20220128_103218.pdf#page=4"
+            }
+          ]
+        },
+        {
+          "kind": "note",
+          "text": "2012年の広報。見開き左欄。現行性は要確認。"
+        }
+      ]
     },
     {
       "municipality_code": "04362",
@@ -948,7 +987,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.wakuya.miyagi.jp/gyose/kakuka/gakushu/index.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
       },
       "paragraphs": []
     },
@@ -1036,7 +1075,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.minamisanriku.miyagi.jp/soshiki/1014/12/1/1410.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     }

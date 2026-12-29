@@ -418,7 +418,7 @@
       "source_catalog": {
         "collected_url": "https://www.vill.kunigami.okinawa.jp/education/",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },
@@ -462,7 +462,7 @@
       "source_catalog": {
         "collected_url": "https://www.vill.higashi.okinawa.jp/soshikikarasagasu/kyoikuiinkai/index.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（直接取得失敗・採録可能な代替本文未確保）"
       },
       "paragraphs": []
     },
@@ -477,7 +477,7 @@
       "source_catalog": {
         "collected_url": "https://www.nakijin.jp/pagtop/topics/4829.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },
@@ -880,7 +880,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.haebaru.lg.jp/soshiki/7.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },
@@ -895,7 +895,7 @@
       "source_catalog": {
         "collected_url": "https://www.vill.tokashiki.okinawa.jp/soshiki/sitekanri/1/40.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
       },
       "paragraphs": []
     },
@@ -925,7 +925,7 @@
       "source_catalog": {
         "collected_url": "https://www.vill.aguni.okinawa.jp/soshiki/kyouiku/index.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
       },
       "paragraphs": []
     },
@@ -960,7 +960,7 @@
       "source_catalog": {
         "collected_url": "https://www.vill.minamidaito.okinawa.jp/soshiki/2.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
       },
       "paragraphs": []
     },
@@ -975,7 +975,7 @@
       "source_catalog": {
         "collected_url": "https://vill.kitadaito.okinawa.jp/soshiki/",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
       },
       "paragraphs": []
     },
@@ -990,7 +990,7 @@
       "source_catalog": {
         "collected_url": "https://www.vill.iheya.okinawa.jp/soshiki/7.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
       },
       "paragraphs": []
     },
@@ -1005,7 +1005,7 @@
       "source_catalog": {
         "collected_url": "https://www.vill.izena.okinawa.jp/sp/soshiki/kyouiku/",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
       },
       "paragraphs": []
     },
@@ -1084,7 +1084,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.taketomi.lg.jp/administration/shisetsu/",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },

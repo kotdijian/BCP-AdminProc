@@ -346,7 +346,7 @@
       "source_catalog": {
         "collected_url": "https://www.city.katagami.lg.jp/soshiki/kyoikuiinkai_kyoiku/bunkasport/shakaikyoiku/index.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },
@@ -390,7 +390,7 @@
       "source_catalog": {
         "collected_url": null,
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（取得対象となる自治体資料を検索結果から特定できず）"
       },
       "paragraphs": []
     },
@@ -434,7 +434,7 @@
       "source_catalog": {
         "collected_url": "https://www.city.semboku.akita.jp/government/yakuba/kyoiku07.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },
@@ -449,7 +449,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.kosaka.akita.jp/section/reiki_int/reiki_honbun/c311RG00000194.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },
@@ -464,7 +464,7 @@
       "source_catalog": {
         "collected_url": "https://www.vill.kamikoani.akita.jp/info/79",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },
@@ -479,7 +479,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.fujisato.akita.jp/bunka/c135/bunkasonota/211",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
       },
       "paragraphs": []
     },
@@ -543,7 +543,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.gojome.akita.jp/town/sosikiannai/kyouikuiinkai/syogaigakusyuuka/",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },
@@ -558,7 +558,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.hachirogata.akita.jp/reiki_int/reiki_honbun/c328RG00000356.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },
@@ -573,7 +573,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.ikawa.akita.jp/soshiki/5.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
       },
       "paragraphs": []
     },
@@ -637,7 +637,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.ugo.lg.jp/administration/detail.html?id=138",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },
@@ -652,7 +652,7 @@
       "source_catalog": {
         "collected_url": "https://vill.higashinaruse.lg.jp/section/",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     }

@@ -389,7 +389,7 @@
       "source_catalog": {
         "collected_url": "https://town.ikeda.fukui.jp/dept/000007/index.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
       },
       "paragraphs": []
     },
@@ -520,7 +520,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.ohi.fukui.jp/1002/8145/8146/p10018.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
       },
       "paragraphs": []
     },

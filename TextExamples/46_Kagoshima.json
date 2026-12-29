@@ -186,7 +186,7 @@
       "source_catalog": {
         "collected_url": "https://www.city.akune.lg.jp/soshikikarasagasu/shogaigakushuuka/bunkagakari/4/2_1/4798.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },
@@ -433,7 +433,7 @@
       "source_catalog": {
         "collected_url": "https://www.city.ichikikushikino.lg.jp/shakyo1/syougaigakusyuutaikai.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },
@@ -622,7 +622,7 @@
       "source_catalog": {
         "collected_url": null,
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（取得対象となる自治体資料を検索結果から特定できず）"
       },
       "paragraphs": []
     },
@@ -637,7 +637,7 @@
       "source_catalog": {
         "collected_url": "https://www.tokara.jp/education/kyouiku/?id=003",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
       },
       "paragraphs": []
     },
@@ -681,7 +681,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.nagashima.lg.jp/administration/ad0002/",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },
@@ -803,7 +803,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.minamiosumi.lg.jp/kyoikushinko/kyoiku/kyoiku/kyoikuiinkai/iin.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
       },
       "paragraphs": []
     },
@@ -818,7 +818,7 @@
       "source_catalog": {
         "collected_url": "https://kimotsuki-town.jp/soshiki/shogaigakushuka/index.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },
@@ -826,16 +826,41 @@
       "municipality_code": "46501",
       "municipality_name": "中種子町",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-29",
       "heading_text": "46501　中種子町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://town.nakatane.kagoshima.jp/gyousei/machinojoho/gaiyo/soshikijoho/gyomunaiyo.html",
-        "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "additional_check_url": "https://town.nakatane.kagoshima.jp/naka-reiki/reiki_honbun/q781RG00000428.html?id=b1",
+        "source_status": "再検索・原文収録（土地利用対策要綱の協議）"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "中種子町土地利用対策要綱",
+          "links": [
+            {
+              "text": "中種子町土地利用対策要綱",
+              "url": "https://town.nakatane.kagoshima.jp/naka-reiki/reiki_honbun/q781RG00000428.html?id=b1"
+            }
+          ]
+        },
+        {
+          "kind": "source_type",
+          "text": "HTML"
+        },
+        {
+          "kind": "excerpt",
+          "text": "開発事業者は，史跡及び埋蔵文化財包蔵地並びにその周辺地域において開発行為を行う場合は中種子町教育委員会と協議しなければならない。",
+          "links": [
+            {
+              "text": "土地利用対策要綱の協議",
+              "url": "https://town.nakatane.kagoshima.jp/naka-reiki/reiki_honbun/q781RG00000428.html?id=b1"
+            }
+          ]
+        }
+      ]
     },
     {
       "municipality_code": "46502",
@@ -848,7 +873,7 @@
       "source_catalog": {
         "collected_url": "https://tanekan.jp/minamikyoudo/",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },
@@ -863,7 +888,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.yakushima.kagoshima.jp/soshiki/shakai_kyoiku/gakko_kyoiku/1/761.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },
@@ -878,7 +903,7 @@
       "source_catalog": {
         "collected_url": "https://www.vill.yamato.lg.jp/hpkanri/kurashi/kyoiku-bunka/gakkokyoiku/kyoikuinkai.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
       },
       "paragraphs": []
     },
@@ -893,7 +918,7 @@
       "source_catalog": {
         "collected_url": "https://www.uken.net/gakkoukyouiku/shisetsu/yakubakanke/002.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },
@@ -988,16 +1013,41 @@
       "municipality_code": "46530",
       "municipality_name": "徳之島町",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-29",
       "heading_text": "46530　徳之島町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.tokunoshima-town.org/kikakuka/chose/koho/photonews/20221124kenbunkazaikourousya.html",
-        "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "additional_check_url": "https://www.tokunoshima-town.org/shakaikyoikuka/kyodoshiryokan/bunnkazai.html",
+        "source_status": "再検索・原文収録（有無の確認方法）"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "徳之島町／文化財",
+          "links": [
+            {
+              "text": "徳之島町／文化財",
+              "url": "https://www.tokunoshima-town.org/shakaikyoikuka/kyodoshiryokan/bunnkazai.html"
+            }
+          ]
+        },
+        {
+          "kind": "source_type",
+          "text": "HTML"
+        },
+        {
+          "kind": "excerpt",
+          "text": "開発や工事を行う前に埋蔵文化財の有無を確認したい場合は、鹿児島県埋蔵文化財データベース（https://www2.jomon-no-mori.jp/kmai_public/kantan_index.html?search_type=map）でご確認ください。",
+          "links": [
+            {
+              "text": "有無の確認方法",
+              "url": "https://www.tokunoshima-town.org/shakaikyoikuka/kyodoshiryokan/bunnkazai.html"
+            }
+          ]
+        }
+      ]
     },
     {
       "municipality_code": "46531",
@@ -1010,7 +1060,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.amagi.lg.jp/docs/413.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },
@@ -1025,7 +1075,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.isen.kagoshima.jp/soumu/shisetsu/yakubakanke/002.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
       },
       "paragraphs": []
     },
@@ -1040,7 +1090,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.wadomari.lg.jp/kyouiku/kurashi/kyoiku/inkai.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },
@@ -1055,7 +1105,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.china.lg.jp/kosodate-kyoiku/kyoiku-iinkai/1944.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
       },
       "paragraphs": []
     },
@@ -1070,7 +1120,7 @@
       "source_catalog": {
         "collected_url": "https://www.yoron.jp/kyouiku/",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     }

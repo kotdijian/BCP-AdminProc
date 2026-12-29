@@ -671,7 +671,7 @@
       "source_catalog": {
         "collected_url": "https://www.minamimakimura.jp/main/gov/",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },
@@ -706,7 +706,7 @@
       "source_catalog": {
         "collected_url": null,
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（取得対象となる自治体資料を検索結果から特定できず）"
       },
       "paragraphs": []
     },
@@ -801,16 +801,45 @@
       "municipality_code": "20324",
       "municipality_name": "立科町",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-29",
       "heading_text": "20324　立科町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.town.tateshina.nagano.jp/gyoseijoho/yakusho_madoguchi/yakuba_annai/2675.html",
-        "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "additional_check_url": "https://www.town.tateshina.nagano.jp/material/files/group/3/2014_10.pdf#page=22",
+        "source_status": "再検索・原文収録（計画地の範囲確認）"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "広報たてしな 2014年10月　郷土の歴史を物語る埋蔵文化財",
+          "links": [
+            {
+              "text": "広報たてしな 2014年10月　郷土の歴史を物語る埋蔵文化財",
+              "url": "https://www.town.tateshina.nagano.jp/material/files/group/3/2014_10.pdf#page=22"
+            }
+          ]
+        },
+        {
+          "kind": "source_type",
+          "text": "PDF 22頁"
+        },
+        {
+          "kind": "excerpt",
+          "text": "なお、土木工事等を検討されている場合は、まず、その事業計画地が『周知の埋蔵文化財包蔵地』の範囲に含まれているかどうか、教育委員会で確認をお願いいたします。",
+          "links": [
+            {
+              "text": "PDF 22頁",
+              "url": "https://www.town.tateshina.nagano.jp/material/files/group/3/2014_10.pdf#page=22"
+            }
+          ]
+        },
+        {
+          "kind": "note",
+          "text": "2014年の広報。現行性は要確認。"
+        }
+      ]
     },
     {
       "municipality_code": "20349",
@@ -1225,7 +1254,7 @@
       "source_catalog": {
         "collected_url": null,
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（取得対象となる自治体資料を検索結果から特定できず）"
       },
       "paragraphs": []
     },
@@ -1240,7 +1269,7 @@
       "source_catalog": {
         "collected_url": "https://www.vill.achi.lg.jp/soshiki/4.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },
@@ -1255,7 +1284,7 @@
       "source_catalog": {
         "collected_url": "https://hiraya-kids-village.jp/",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
       },
       "paragraphs": []
     },
@@ -1263,16 +1292,45 @@
       "municipality_code": "20410",
       "municipality_name": "根羽村",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-29",
       "heading_text": "20410　根羽村（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.nebamura.jp/nebalife/education/",
-        "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "additional_check_url": "https://www.nebamura.jp/wp-content/uploads/2022/03/%E6%A0%B9%E7%BE%BD%E6%9D%91%E6%A3%AE%E6%9E%97%E6%95%B4%E5%82%99%E5%A4%89%E6%9B%B4%E8%A8%88%E7%94%BB.pdf#page=50",
+        "source_status": "再検索・原文収録（森林施業時の調整）"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "根羽村森林整備変更計画",
+          "links": [
+            {
+              "text": "根羽村森林整備変更計画",
+              "url": "https://www.nebamura.jp/wp-content/uploads/2022/03/%E6%A0%B9%E7%BE%BD%E6%9D%91%E6%A3%AE%E6%9E%97%E6%95%B4%E5%82%99%E5%A4%89%E6%9B%B4%E8%A8%88%E7%94%BB.pdf#page=50"
+            }
+          ]
+        },
+        {
+          "kind": "source_type",
+          "text": "PDF 50頁"
+        },
+        {
+          "kind": "excerpt",
+          "text": "埋蔵文化財包蔵地については、別添図面のとおりであり、当該地において森林施業等を実施する場合には、根羽村教育委員会と調整の上、関係法令に基づき適正に実施されるよう留意する。",
+          "links": [
+            {
+              "text": "PDF 50頁",
+              "url": "https://www.nebamura.jp/wp-content/uploads/2022/03/%E6%A0%B9%E7%BE%BD%E6%9D%91%E6%A3%AE%E6%9E%97%E6%95%B4%E5%82%99%E5%A4%89%E6%9B%B4%E8%A8%88%E7%94%BB.pdf#page=50"
+            }
+          ]
+        },
+        {
+          "kind": "note",
+          "text": "森林施業に限定。OCR結果をページ画像と照合し転記。"
+        }
+      ]
     },
     {
       "municipality_code": "20411",
@@ -1285,7 +1343,7 @@
       "source_catalog": {
         "collected_url": "https://www.vill-shimojo.jp/gyousei/mura/bunkazai/",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },
@@ -1300,7 +1358,7 @@
       "source_catalog": {
         "collected_url": "https://sanson.urugi.jp/contact-forum.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
       },
       "paragraphs": []
     },
@@ -1315,7 +1373,7 @@
       "source_catalog": {
         "collected_url": "https://www.vill-tenryu.jp/contact/",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
       },
       "paragraphs": []
     },
@@ -1323,16 +1381,41 @@
       "municipality_code": "20414",
       "municipality_name": "泰阜村",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-29",
       "heading_text": "20414　泰阜村（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.vill.yasuoka.nagano.jp/docs/308722.html",
-        "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "additional_check_url": "https://www.vill.yasuoka.nagano.jp/fs/1/7/2/1/8/1/_/%E6%B3%B0%E9%98%9C%E6%9D%91%E6%A3%AE%E6%9E%97%E6%95%B4%E5%82%99%E8%A8%88%E7%94%BB%E6%9B%B8.pdf#page=46",
+        "source_status": "再検索・原文収録（森林施業時の位置確認）"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "泰阜村森林整備計画　変更計画書",
+          "links": [
+            {
+              "text": "泰阜村森林整備計画　変更計画書",
+              "url": "https://www.vill.yasuoka.nagano.jp/fs/1/7/2/1/8/1/_/%E6%B3%B0%E9%98%9C%E6%9D%91%E6%A3%AE%E6%9E%97%E6%95%B4%E5%82%99%E8%A8%88%E7%94%BB%E6%9B%B8.pdf#page=46"
+            }
+          ]
+        },
+        {
+          "kind": "source_type",
+          "text": "PDF 46頁"
+        },
+        {
+          "kind": "excerpt",
+          "text": "埋蔵文化財包蔵地については、泰阜村教育委員会において閲覧可能であるので、森林施業等を実施する場合には、位置を確認し、該当する場合には、泰阜村教育委員会と調整の上、関係法令に基づき適正に実施されるよう留意する。",
+          "links": [
+            {
+              "text": "PDF 46頁",
+              "url": "https://www.vill.yasuoka.nagano.jp/fs/1/7/2/1/8/1/_/%E6%B3%B0%E9%98%9C%E6%9D%91%E6%A3%AE%E6%9E%97%E6%95%B4%E5%82%99%E8%A8%88%E7%94%BB%E6%9B%B8.pdf#page=46"
+            }
+          ]
+        }
+      ]
     },
     {
       "municipality_code": "20415",
@@ -1374,7 +1457,7 @@
       "source_catalog": {
         "collected_url": "https://www.vill.nagano-toyooka.lg.jp/11child/05kyouiku/05kyouiku-iin/",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },
@@ -1389,7 +1472,7 @@
       "source_catalog": {
         "collected_url": "https://www.vill.ooshika.nagano.jp/contact-telnumber/",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
       },
       "paragraphs": []
     },
@@ -1482,7 +1565,7 @@
       "source_catalog": {
         "collected_url": "https://www.vill.otaki.nagano.jp/kakuka_osirase/kyoikuiinkai.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },
@@ -1570,7 +1653,7 @@
       "source_catalog": {
         "collected_url": "https://www.vill.omi.nagano.jp/kurashi/kyoiku/kyoiku326.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },
@@ -1663,7 +1746,7 @@
       "source_catalog": {
         "collected_url": "https://www.vill.chikuhoku.lg.jp/shisetsu/list/002/",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },
@@ -1678,7 +1761,7 @@
       "source_catalog": {
         "collected_url": "https://www.ikedamachi.net/0000002838.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },
@@ -1693,7 +1776,7 @@
       "source_catalog": {
         "collected_url": "https://www.vill.matsukawa.nagano.jp/organization/detail.html?content=25",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
       },
       "paragraphs": []
     },
@@ -1975,7 +2058,7 @@
       "source_catalog": {
         "collected_url": "https://www.vill.ogawa.nagano.jp/docs/6863.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
       },
       "paragraphs": []
     },
@@ -2019,7 +2102,7 @@
       "source_catalog": {
         "collected_url": null,
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（取得対象となる自治体資料を検索結果から特定できず）"
       },
       "paragraphs": []
     }

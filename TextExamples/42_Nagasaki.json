@@ -121,16 +121,41 @@
       "municipality_code": "42202",
       "municipality_name": "佐世保市",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-29",
       "heading_text": "42202　佐世保市（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.city.sasebo.lg.jp/shise/soshiki/gyoumu_renrakusaki/kyouikuiinkai.html",
-        "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "additional_check_url": "https://www.city.sasebo.lg.jp/kyouiku/bunzai/maizou.html",
+        "source_status": "再検索・原文収録（遺跡区域の確認依頼）"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "開発に伴う埋蔵文化財発掘届出・通知書について｜佐世保市",
+          "links": [
+            {
+              "text": "開発に伴う埋蔵文化財発掘届出・通知書について｜佐世保市",
+              "url": "https://www.city.sasebo.lg.jp/kyouiku/bunzai/maizou.html"
+            }
+          ]
+        },
+        {
+          "kind": "source_type",
+          "text": "HTML"
+        },
+        {
+          "kind": "excerpt",
+          "text": "長崎県のホームページ「長崎県遺跡情報システム」で、長崎県遺跡地図を見ることができますが、最近新規で発見された遺跡や範囲が変わった遺跡（〈新規・修正のあった遺跡〉参照）は、同地図に反映されておりません。また、まだ知られていない未発見の遺跡がある可能性がありますので、次の要領でご確認をお願いします。「遺跡区域の該当確認依頼書」にご記入のうえ、調べたい場所の地図等を添えて文化財課に確認依頼を行ってください。",
+          "links": [
+            {
+              "text": "遺跡区域の確認依頼",
+              "url": "https://www.city.sasebo.lg.jp/kyouiku/bunzai/maizou.html"
+            }
+          ]
+        }
+      ]
     },
     {
       "municipality_code": "42203",
@@ -511,7 +536,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.higashisonogi.lg.jp/soshiki/somuka/1/273.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
       },
       "paragraphs": []
     },
@@ -526,7 +551,7 @@
       "source_catalog": {
         "collected_url": "https://www.kawatana.jp/",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
       },
       "paragraphs": []
     },
@@ -534,16 +559,41 @@
       "municipality_code": "42323",
       "municipality_name": "波佐見町",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-29",
       "heading_text": "42323　波佐見町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.town.hasami.lg.jp/list00018.html",
-        "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "additional_check_url": "https://www.town.hasami.lg.jp/dynamic/faq2/pub/detail.aspx?c_id=33&id=233&mst_pt=17&pg=1",
+        "source_status": "再検索・原文収録（開発・建築計画地の確認）"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "FAQ　開発や建築計画地が埋蔵文化財包蔵地（遺跡）に該当するか知りたい。",
+          "links": [
+            {
+              "text": "FAQ　開発や建築計画地が埋蔵文化財包蔵地（遺跡）に該当するか知りたい。",
+              "url": "https://www.town.hasami.lg.jp/dynamic/faq2/pub/detail.aspx?c_id=33&id=233&mst_pt=17&pg=1"
+            }
+          ]
+        },
+        {
+          "kind": "source_type",
+          "text": "HTML"
+        },
+        {
+          "kind": "excerpt",
+          "text": "開発や建築計画地が埋蔵文化財包蔵地（遺跡）に該当するか知りたい。建設予定地の地図を持参のうえ波佐見町歴史文化交流館までお越しいただくか、建設予定地の住所や詳細地図をFAXにてお送りください。",
+          "links": [
+            {
+              "text": "開発・建築計画地の確認",
+              "url": "https://www.town.hasami.lg.jp/dynamic/faq2/pub/detail.aspx?c_id=33&id=233&mst_pt=17&pg=1"
+            }
+          ]
+        }
+      ]
     },
     {
       "municipality_code": "42383",
@@ -556,7 +606,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.ojika.lg.jp/soshiki/kyouikuiinkai/2/1570.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
       },
       "paragraphs": []
     },

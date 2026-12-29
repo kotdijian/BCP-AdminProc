@@ -104,6 +104,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 01216,01216-S0002,prefecture_reference,,,,additional_39,17,0,,unknown,
 01216,01216-S0003,prefecture_reference_2,,,,additional_39,17,0,,unknown,
 01216,01216-S0004,article93_evidence,,未確認,2026-12-29,reclassified_municipality,17,0,,unknown,
+01216,01216-S0005,additional_check,埋蔵文化財に関する届出・申請 -  芦別市,再検索・原文収録（計画地の確認）,2026-12-29,,,1,原文未収録から更新。01216_ddde6404467c520d ,automatic,2026-12-29
 01217,01217-S0001,primary,江別市の埋蔵文化財包蔵地 - 教育委員会 - 北海道江別市公式ホームページ（郷土資料館）,本文抽出・暫定,2026-12-28,additional_39,18,0,,unknown,
 01217,01217-S0001,collected_in_reclassification,,本文抽出・暫定,,reclassified_municipality,18,0,,unknown,
 01217,01217-S0002,related,,,,additional_39,18,0,,unknown,
@@ -153,6 +154,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 01225,01225-S0002,prefecture_reference,,,,additional_39,26,0,,unknown,
 01225,01225-S0003,prefecture_reference_2,,,,additional_39,26,0,,unknown,
 01225,01225-S0004,article93_evidence,,未確認,2026-12-29,reclassified_municipality,26,0,,unknown,
+01225,01225-S0005,additional_check,滝川の埋蔵文化財について - 滝川市役所　公式ホームページ,再検索・原文収録（事前協議・面積条件）,2026-12-29,,,1,原文未収録から更新。01225_retryf10e5a7d2b80929a ,automatic,2026-12-29
 01226,01226-S0001,primary,文化財保護制度について｜生活・くらし｜砂川市ホームページ,照会文未確認,2026-12-28,additional_39,27,0,,unknown,
 01226,01226-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,27,0,,unknown,
 01226,01226-S0002,prefecture_reference,,,,additional_39,27,0,,unknown,
@@ -952,6 +954,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 01663,01663-S0002,prefecture_reference,,,,additional_39,172,0,,unknown,
 01663,01663-S0003,prefecture_reference_2,,,,additional_39,172,0,,unknown,
 01663,01663-S0004,article93_evidence,,未確認,2026-12-29,reclassified_municipality,172,0,,unknown,
+01663,01663-S0005,additional_check,埋蔵文化財の保護について（土木工事業者さま向け）｜町の組織｜浜中町ホームページ,再検索・原文収録（事前協議書と連絡時期）,2026-12-29,,,1,原文未収録から更新。01663_2313ea37672600a2 ,automatic,2026-12-29
 01664,01664-S0001,primary,一太郎 11/10/9/8 文書,本文抽出・暫定,2026-12-28,additional_39,173,0,,unknown,
 01664,01664-S0001,collected_in_reclassification,,本文抽出・暫定,,reclassified_municipality,173,0,,unknown,
 01664,01664-S0002,prefecture_reference,,,,additional_39,173,0,,unknown,
@@ -996,6 +999,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 01694,01694-S0002,prefecture_reference,,,,additional_39,180,0,,unknown,
 01694,01694-S0003,prefecture_reference_2,,,,additional_39,180,0,,unknown,
 01694,01694-S0004,article93_evidence,,未確認,2026-12-29,reclassified_municipality,180,0,,unknown,
+01694,01694-S0005,additional_check,令和６年度第２回羅臼町ゼロカーボン推進協議会　再エネ促進区域の設定等に向けたゾーニングについて,再検索・原文収録（再エネ区域設定の配慮事項）,2026-12-29,,,1,原文未収録から更新。01694_94849603166fcc22 協議会資料。再生可能エネルギーの区域設定に関する記載。,automatic,2026-12-29
 02000,02000-S0001,primary,青森県遺跡地図｜青森県庁ウェブサイト Aomori Prefectural Government,本文・案内,,national_prefecture,3,0,,unknown,
 02000,02000-S0001,collected_in_reclassification,,既収集要旨に基づく暫定,,reclassified_prefecture,3,0,,unknown,
 02000,02000-S0002,article93_evidence,,法令原則のみ,2026-12-29,reclassified_prefecture,3,0,,unknown,
@@ -1050,6 +1054,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 02209,02209-S0001,department_evidence,,公式資料・機械抽出暫定,2026-12-29,reclassified_municipality,189,0,,unknown,
 02209,02209-S0002,prefecture_reference,,,,additional_39,189,0,,unknown,
 02209,02209-S0003,article93_evidence,,未確認,2026-12-29,reclassified_municipality,189,0,,unknown,
+02209,02209-S0004,additional_check,遺跡内で開発を計画されている皆さまへ／つがる市,再検索・原文収録（開発協議書・遺跡範囲の閲覧）,2026-12-29,,,1,原文未収録から更新。02209_177c4393e7c7d441 ,automatic,2026-12-29
 02210,02210-S0001,primary,埋蔵文化財 | 平川市,本文抽出・暫定,2026-12-28,additional_39,190,0,,unknown,
 02210,02210-S0001,collected_in_reclassification,,本文抽出・暫定,,reclassified_municipality,190,0,,unknown,
 02210,02210-S0002,related,,,,additional_39,190,0,,unknown,
@@ -1084,6 +1089,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 02323,02323-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,196,0,,unknown,
 02323,02323-S0002,prefecture_reference,,,,additional_39,196,0,,unknown,
 02323,02323-S0003,article93_evidence,,未確認,2026-12-29,reclassified_municipality,196,0,,unknown,
+02323,02323-S0004,additional_check,深浦町風力発電施設建設に関するガイドライン,再検索・原文収録（風力発電施設の関係法令確認先）,2026-12-29,,,1,原文未収録から更新。02323_2d98d5597caffd67 関係法令一覧の文化財保護法の行。,automatic,2026-12-29
 02343,02343-S0001,primary,教育委員会／西目屋村,照会文未確認,2026-12-28,additional_39,197,0,,unknown,
 02343,02343-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,197,0,,unknown,
 02343,02343-S0002,prefecture_reference,,,,additional_39,197,0,,unknown,
@@ -1135,6 +1141,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 02406,02406-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,207,0,,unknown,
 02406,02406-S0002,prefecture_reference,,,,additional_39,207,0,,unknown,
 02406,02406-S0003,article93_evidence,,未確認,2026-12-29,reclassified_municipality,207,0,,unknown,
+02406,02406-S0004,additional_check,横浜町の埋蔵文化財包蔵地について - 横浜町役場,再検索・原文収録（県遺跡地図の閲覧）,2026-12-29,,,1,原文未収録から更新。02406_846b215cfb52a12b ,automatic,2026-12-29
 02408,02408-S0001,map_or_map_entry,,,,additional_39,208,0,,unknown,
 02408,02408-S0001,primary,東北町ホームページ | 工事等を行う際の遺跡等の確認について,本文抽出・暫定,2026-12-28,additional_39,208,0,,unknown,
 02408,02408-S0001,collected_in_reclassification,,本文抽出・暫定,,reclassified_municipality,208,0,,unknown,
@@ -1145,6 +1152,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 02411,02411-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,209,0,,unknown,
 02411,02411-S0002,prefecture_reference,,,,additional_39,209,0,,unknown,
 02411,02411-S0003,article93_evidence,,未確認,2026-12-29,reclassified_municipality,209,0,,unknown,
+02411,02411-S0004,additional_check,埋蔵文化財包蔵地での建築・土木工事等について - 六ケ所村 Official Web Site,再検索・原文収録（地図の参照と事前協議）,2026-12-29,,,1,原文未収録から更新。02411_7fa425a1d37f891a ,automatic,2026-12-29
 02412,02412-S0001,primary,埋蔵文化財包蔵地の確認 - おいらせ町ホームページ,本文抽出・暫定,2026-12-28,additional_39,210,0,,unknown,
 02412,02412-S0001,collected_in_reclassification,,本文抽出・暫定,,reclassified_municipality,210,0,,unknown,
 02412,02412-S0002,related,,,,additional_39,210,0,,unknown,
@@ -1559,6 +1567,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 04361,04361-S0002,prefecture_reference,,,,additional_39,275,0,,unknown,
 04361,04361-S0003,prefecture_reference_2,,,,additional_39,275,0,,unknown,
 04361,04361-S0004,article93_evidence,,県公式資料・他の特例要照合,2026-12-29,reclassified_municipality,275,0,,unknown,
+04361,04361-S0005,additional_check,広報わたり No.553,再検索・原文収録（開発計画と遺跡地図照会）,2026-12-29,,,1,原文未収録から更新。04361_478de98da844d884 2012年の広報。見開き左欄。現行性は要確認。,automatic,2026-12-29
 04362,04362-S0001,map_or_map_entry,,,,additional_39,276,0,,unknown,
 04362,04362-S0001,primary,埋蔵文化財の行政手続き - 山元町ホームページ,本文抽出・暫定,2026-12-28,additional_39,276,0,,unknown,
 04362,04362-S0001,collected_in_reclassification,,本文抽出・暫定,,reclassified_municipality,276,0,,unknown,
@@ -2044,6 +2053,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 07210,07210-S0002,prefecture_reference,,,,additional_39,357,0,,unknown,
 07210,07210-S0003,prefecture_reference_2,,,,additional_39,357,0,,unknown,
 07210,07210-S0004,article93_evidence,,県公式手続確認・個別例外要照合,2026-12-29,reclassified_municipality,357,0,,unknown,
+07210,07210-S0005,additional_check,第２編　開発許可申請手続き,再検索・原文収録（開発許可申請の確認窓口）,2026-12-29,,,1,原文未収録から更新。07210_df9df573fc5053ee 担当課と確認事項の表。,automatic,2026-12-29
 07211,07211-S0001,primary,埋蔵文化財の手続きについて - 田村市ホームページ,本文抽出・暫定,2026-12-28,additional_39,358,0,,unknown,
 07211,07211-S0001,collected_in_reclassification,,本文抽出・暫定,,reclassified_municipality,358,0,,unknown,
 07211,07211-S0001,department_evidence,,公式資料・機械抽出暫定,2026-12-29,reclassified_municipality,358,0,,unknown,
@@ -3400,6 +3410,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 12410,12410-S0001,collected_in_reclassification,,照会文未確認・関連資料,,reclassified_municipality,619,0,,unknown,
 12410,12410-S0002,prefecture_reference,,,,capital_7,213,0,,unknown,
 12410,12410-S0003,article93_evidence,,未確認,2026-12-29,reclassified_municipality,619,0,,unknown,
+12410,12410-S0004,additional_check,横芝光町まちづくり指導要綱（平成18年3月資料）,再検索・原文収録（協議時の提出書類）,2026-12-29,,,1,原文未収録から更新。12410_67932b36e4f8a830 提出書類一覧。現行性は要確認。,automatic,2026-12-29
 12421,12421-S0001,primary,埋蔵文化財の取り扱いについて,本文,2026-12-28,capital_7,214,0,,unknown,
 12421,12421-S0001,collected_in_reclassification,,本文,,reclassified_municipality,620,0,,unknown,
 12421,12421-S0001,department_evidence,,既収集記載・暫定,2026-12-29,reclassified_municipality,620,0,,unknown,
@@ -4110,6 +4121,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 15342,15342-S0003,prefecture_reference_2,,,,additional_39,429,0,,unknown,
 15342,15342-S0004,article93_evidence,,県公式手続確認・個別例外要照合,2026-12-29,reclassified_municipality,745,0,,unknown,
 15342,15342-S0005,department_evidence,,公式資料・機械抽出暫定,2026-12-29,reclassified_municipality,745,0,,unknown,
+15342,15342-S0006,additional_check,埋蔵文化財遺跡｜文化財｜弥彦村,再検索・原文収録（遺跡一覧の閲覧）,2026-12-29,,,1,原文未収録から更新。15342_00b8431d9e36321a ,automatic,2026-12-29
 15361,15361-S0001,primary,組織 - 新潟県田上町,照会文未確認,2026-12-28,additional_39,430,0,,unknown,
 15361,15361-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,746,0,,unknown,
 15361,15361-S0002,prefecture_reference,,,,additional_39,430,0,,unknown,
@@ -4784,6 +4796,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 20324,20324-S0002,prefecture_reference,,,,additional_39,516,0,,unknown,
 20324,20324-S0003,article93_evidence,,未確認,2026-12-29,reclassified_municipality,859,0,,unknown,
 20324,20324-S0004,department_evidence,,公式資料・機械抽出暫定,2026-12-29,reclassified_municipality,859,0,,unknown,
+20324,20324-S0005,additional_check,広報たてしな 2014年10月　郷土の歴史を物語る埋蔵文化財,再検索・原文収録（計画地の範囲確認）,2026-12-29,,,1,原文未収録から更新。20324_389dca076b7335bd 2014年の広報。現行性は要確認。,automatic,2026-12-29
 20349,20349-S0001,primary,建築確認申請 | 青木村役場,本文抽出・暫定,2026-12-28,additional_39,517,0,,unknown,
 20349,20349-S0001,collected_in_reclassification,,本文抽出・暫定,,reclassified_municipality,860,0,,unknown,
 20349,20349-S0002,related,,,,additional_39,517,0,,unknown,
@@ -4872,6 +4885,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 20410,20410-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,876,0,,unknown,
 20410,20410-S0002,prefecture_reference,,,,additional_39,533,0,,unknown,
 20410,20410-S0003,article93_evidence,,未確認,2026-12-29,reclassified_municipality,876,0,,unknown,
+20410,20410-S0004,additional_check,根羽村森林整備変更計画,再検索・原文収録（森林施業時の調整）,2026-12-29,,,1,原文未収録から更新。20410_dc7f2caa3ebb1e1f 森林施業に限定。OCR結果をページ画像と照合し転記。,automatic,2026-12-29
 20411,20411-S0001,primary,文化財｜むらの紹介｜下條村ホームページ,照会文未確認,2026-12-28,additional_39,534,0,,unknown,
 20411,20411-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,877,0,,unknown,
 20411,20411-S0002,prefecture_reference,,,,additional_39,534,0,,unknown,
@@ -4888,6 +4902,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 20414,20414-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,880,0,,unknown,
 20414,20414-S0002,prefecture_reference,,,,additional_39,537,0,,unknown,
 20414,20414-S0003,article93_evidence,,未確認,2026-12-29,reclassified_municipality,880,0,,unknown,
+20414,20414-S0004,additional_check,泰阜村森林整備計画　変更計画書,再検索・原文収録（森林施業時の位置確認）,2026-12-29,,,1,原文未収録から更新。20414_09ac08dffdd765f9 ,automatic,2026-12-29
 20415,20415-S0001,map_or_map_entry,,,,additional_39,538,0,,unknown,
 20415,20415-S0001,primary,喬木村埋蔵文化財包蔵地等分布図について | 喬木村,本文抽出・暫定,2026-12-28,additional_39,538,0,,unknown,
 20415,20415-S0001,collected_in_reclassification,,本文抽出・暫定,,reclassified_municipality,881,0,,unknown,
@@ -5457,6 +5472,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 23203,23203-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,989,0,,unknown,
 23203,23203-S0002,prefecture_reference,,,,additional_39,646,0,,unknown,
 23203,23203-S0003,article93_evidence,,未確認,2026-12-29,reclassified_municipality,989,0,,unknown,
+23203,23203-S0004,additional_check,工事をしたいのですが、埋蔵文化財の包蔵地かどうか教えてください。｜一宮市,再検索・原文収録（包蔵地該否のFAQ）,2026-12-29,,,1,原文未収録から更新。23203_web 直接GETは再試行時403。検索サービス経由で市公式FAQの回答本文を確認。,automatic,2026-12-29
 23204,23204-S0001,primary,埋蔵文化財 | 瀬戸市,本文抽出・暫定,2026-12-28,additional_39,647,0,,unknown,
 23204,23204-S0001,collected_in_reclassification,,本文抽出・暫定,,reclassified_municipality,990,0,,unknown,
 23204,23204-S0002,related,,,,additional_39,647,0,,unknown,
@@ -5487,6 +5503,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 23208,23208-S0002,prefecture_reference,,,,additional_39,651,0,,unknown,
 23208,23208-S0003,article93_evidence,,未確認,2026-12-29,reclassified_municipality,994,0,,unknown,
 23208,23208-S0004,department_evidence,,公式資料・機械抽出暫定,2026-12-29,reclassified_municipality,994,0,,unknown,
+23208,23208-S0005,additional_check,埋蔵文化財届出について,再検索・原文収録（遺跡分布図と照会）,2026-12-29,,,1,原文未収録から更新。23208_321cedad786d6c19 津島市公式サイトから案内される文化財サイト。,automatic,2026-12-29
 23209,23209-S0001,map_or_map_entry,,,,additional_39,652,0,,unknown,
 23209,23209-S0001,primary,碧南市内で土木工事等を行おうとする方へ／碧南市,本文抽出・暫定,2026-12-28,additional_39,652,0,,unknown,
 23209,23209-S0001,collected_in_reclassification,,本文抽出・暫定,,reclassified_municipality,995,0,,unknown,
@@ -5854,6 +5871,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 24441,24441-S0002,prefecture_reference,,,,additional_39,716,0,,unknown,
 24441,24441-S0003,prefecture_reference_2,,,,additional_39,716,0,,unknown,
 24441,24441-S0004,article93_evidence,,未確認,2026-12-29,reclassified_municipality,1059,0,,unknown,
+24441,24441-S0005,additional_check,埋蔵文化財包蔵地に関する発掘届について／多気町,再検索・原文収録（届出要否の確認）,2026-12-29,,,1,原文未収録から更新。24441_bc84bd7c521011fd ,automatic,2026-12-29
 24442,24442-S0001,primary,文化財関係（埋蔵文化財関係）申請届出書類／明和町ホームページ - 多気郡,本文抽出・暫定,2026-12-28,additional_39,717,0,,unknown,
 24442,24442-S0001,collected_in_reclassification,,本文抽出・暫定,,reclassified_municipality,1060,0,,unknown,
 24442,24442-S0002,related,,,,additional_39,717,0,,unknown,
@@ -5901,6 +5919,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 24562,24562-S0001,prefecture_reference,,,,additional_39,725,0,,unknown,
 24562,24562-S0002,prefecture_reference_2,,,,additional_39,725,0,,unknown,
 24562,24562-S0003,article93_evidence,,未確認,2026-12-29,reclassified_municipality,1068,0,,unknown,
+24562,24562-S0004,primary,紀宝町小規模太陽光発電施設の設置に関するガイドライン,再検索・原文収録（小規模太陽光発電施設の立地調整）,2026-12-29,,,1,原文未収録から更新。24562_1692c8232c399a5a 表の対象区域と理由。ページ画像で列を照合。,automatic,2026-12-29
 25000,25000-S0001,primary,埋蔵文化財センター｜滋賀県,本文・案内,,national_prefecture,26,0,,unknown,
 25000,25000-S0001,collected_in_reclassification,,既収集要旨に基づく暫定,,reclassified_prefecture,26,0,,unknown,
 25000,25000-S0002,article93_evidence,,法令原則のみ,2026-12-29,reclassified_prefecture,26,0,,unknown,
@@ -6403,6 +6422,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 27232,27232-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,1146,0,,unknown,
 27232,27232-S0002,prefecture_reference,,,,additional_39,803,0,,unknown,
 27232,27232-S0003,article93_evidence,,現行条例確認,2026-12-29,reclassified_municipality,1146,0,,unknown,
+27232,27232-S0004,additional_check,埋蔵文化財関係の窓口変更について／阪南市,再検索・原文収録（広域事務の窓口）,2026-12-29,,,1,原文未収録から更新。27232_e202eccb462e0845 ,automatic,2026-12-29
 27301,27301-S0001,map_or_map_entry,,,,additional_39,804,0,,unknown,
 27301,27301-S0001,primary,埋蔵文化財包蔵地（遺跡）の範囲内での土木工事等について,本文抽出・暫定,2026-12-28,additional_39,804,0,,unknown,
 27301,27301-S0001,collected_in_reclassification,,本文抽出・暫定,,reclassified_municipality,1147,0,,unknown,
@@ -6889,6 +6909,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 29425,29425-S0002,prefecture_reference,,,,additional_39,880,0,,unknown,
 29425,29425-S0003,prefecture_reference_2,,,,additional_39,880,0,,unknown,
 29425,29425-S0004,article93_evidence,,条例資料確認（版時点）,2026-12-29,reclassified_municipality,1223,0,,unknown,
+29425,29425-S0005,additional_check,王寺町内の周知の埋蔵文化財包蔵地で工事をされる方へ／王寺町,再検索・原文収録（包蔵地の範囲と届出）,2026-12-29,,,1,原文未収録から更新。29425_f4bce74b4ac73db0 ,automatic,2026-12-29
 29426,29426-S0001,primary,土木工事を行うときは | 広陵町,本文抽出・暫定,2026-12-28,additional_39,881,0,,unknown,
 29426,29426-S0001,collected_in_reclassification,,本文抽出・暫定,,reclassified_municipality,1224,0,,unknown,
 29426,29426-S0002,related,,,,additional_39,881,0,,unknown,
@@ -7050,10 +7071,12 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 30344,30344-S0002,prefecture_reference,,,,additional_39,906,0,,unknown,
 30344,30344-S0003,article93_evidence,,未確認,2026-12-29,reclassified_municipality,1249,0,,unknown,
 30344,30344-S0004,department_evidence,,担当課一覧確認,2026-12-29,reclassified_municipality,1249,0,,unknown,
+30344,30344-S0005,additional_check,高野町広報 2026年2月 Vol.139,再検索・原文収録（包蔵地内工事の連絡先）,2026-12-29,,,1,原文未収録から更新。30344_6bcb9e7f82c60a7b ,automatic,2026-12-29
 30361,30361-S0001,primary,教育委員会 - 湯浅町公式ホームページ,照会文未確認,2026-12-28,additional_39,907,0,,unknown,
 30361,30361-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,1250,0,,unknown,
 30361,30361-S0002,prefecture_reference,,,,additional_39,907,0,,unknown,
 30361,30361-S0003,article93_evidence,,未確認,2026-12-29,reclassified_municipality,1250,0,,unknown,
+30361,30361-S0004,additional_check,埋蔵文化財包蔵地について - 湯浅町公式ホームページ,再検索・原文収録（境界付近の申請と地図）,2026-12-29,,,1,原文未収録から更新。30361_retry5cfaabd451a7527c ,automatic,2026-12-29
 30362,30362-S0001,primary,広川町歴史的風致維持向上計画,照会文未確認,2026-12-28,additional_39,908,0,,unknown,
 30362,30362-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,1251,0,,unknown,
 30362,30362-S0002,prefecture_reference,,,,additional_39,908,0,,unknown,
@@ -7280,6 +7303,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 32205,32205-S0002,prefecture_reference,,,,additional_39,947,0,,unknown,
 32205,32205-S0003,prefecture_reference_2,,,,additional_39,947,0,,unknown,
 32205,32205-S0004,article93_evidence,,未確認,2026-12-29,reclassified_municipality,1290,0,,unknown,
+32205,32205-S0005,additional_check,開発事業に伴う埋蔵文化財の取り扱い | 島根県大田市公式サイト,再検索・原文収録（遺跡の有無の確認について）,2026-12-29,,,1,原文未収録から更新。32205_9c8a9ac6f7dad3f8 ,automatic,2026-12-29
 32206,32206-S0001,primary,島根県安来市：くらし：埋蔵文化財調査について,本文抽出・暫定,2026-12-28,additional_39,948,0,,unknown,
 32206,32206-S0001,collected_in_reclassification,,本文抽出・暫定,,reclassified_municipality,1291,0,,unknown,
 32206,32206-S0002,related,,,,additional_39,948,0,,unknown,
@@ -7418,6 +7442,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 33209,33209-S0002,prefecture_reference,,,,additional_39,969,0,,unknown,
 33209,33209-S0003,prefecture_reference_2,,,,additional_39,969,0,,unknown,
 33209,33209-S0004,article93_evidence,,未確認,2026-12-29,reclassified_municipality,1312,0,,unknown,
+33209,33209-S0005,additional_check,高梁市歴史的風致維持向上計画（令和２年３月）,再検索・原文収録（開発・整備計画時の協議）,2026-12-29,,,1,原文未収録から更新。33209_6e69c77c7f33ccbb 計画文書の取扱方針。現行性は要確認。,automatic,2026-12-29
 33210,33210-S0001,primary,建築・土木工事などを行う場合は、「周知の埋蔵文化財包蔵地」の確認をしてください | 事業者向け | 新見市 | 岡山県新見市 公式ホームページ,本文抽出・暫定,2026-12-28,additional_39,970,0,,unknown,
 33210,33210-S0001,collected_in_reclassification,,本文抽出・暫定,,reclassified_municipality,1313,0,,unknown,
 33210,33210-S0001,department_evidence,,公式資料・機械抽出暫定,2026-12-29,reclassified_municipality,1313,0,,unknown,
@@ -7625,6 +7650,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 34307,34307-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,1348,0,,unknown,
 34307,34307-S0002,prefecture_reference,,,,additional_39,1005,0,,unknown,
 34307,34307-S0003,article93_evidence,,未確認,2026-12-29,reclassified_municipality,1348,0,,unknown,
+34307,34307-S0004,additional_check,文化財等の有無及び取扱いについて／熊野町ホームページ,再検索・原文収録（開発時の協議と対象範囲）,2026-12-29,,,1,原文未収録から更新。34307_1bbe10d04dca78bb ,automatic,2026-12-29
 34309,34309-S0001,map_or_map_entry,,,,additional_39,1006,0,,unknown,
 34309,34309-S0001,primary,文化財等の有無及び取扱いについて – 広島県　坂町役場　ホームページ,本文抽出・暫定,2026-12-28,additional_39,1006,0,,unknown,
 34309,34309-S0001,collected_in_reclassification,,本文抽出・暫定,,reclassified_municipality,1349,0,,unknown,
@@ -7640,6 +7666,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 34369,34369-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,1351,0,,unknown,
 34369,34369-S0002,prefecture_reference,,,,additional_39,1008,0,,unknown,
 34369,34369-S0003,article93_evidence,,未確認,2026-12-29,reclassified_municipality,1351,0,,unknown,
+34369,34369-S0004,additional_check,文化財等の有無及び取扱い協議について - 北広島町ホームページ,再検索・原文収録（埋蔵文化財の有無協議について）,2026-12-29,,,1,原文未収録から更新。34369_6ee3dec85dd81310 ,automatic,2026-12-29
 34431,34431-S0001,primary,大崎上島町教育委員会会議録,照会文未確認,2026-12-28,additional_39,1009,0,,unknown,
 34431,34431-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,1352,0,,unknown,
 34431,34431-S0002,prefecture_reference,,,,additional_39,1009,0,,unknown,
@@ -7682,6 +7709,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 35204,35204-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,1358,0,,unknown,
 35204,35204-S0002,prefecture_reference,,,,additional_39,1015,0,,unknown,
 35204,35204-S0003,article93_evidence,,未確認,2026-12-29,reclassified_municipality,1358,0,,unknown,
+35204,35204-S0004,additional_check,埋蔵文化財に関するフローチャート,再検索・原文収録（手続フロー冒頭）,2026-12-29,,,1,原文未収録から更新。35204_3f77ffbf6695cc4f 冒頭の項目と分岐先を別々に転記。,automatic,2026-12-29
 35206,35206-S0001,primary,埋蔵文化財の所在の有無について（公式照会）様式 - 防府市公式ホームページ,本文抽出・暫定,2026-12-28,additional_39,1016,0,,unknown,
 35206,35206-S0001,collected_in_reclassification,,本文抽出・暫定,,reclassified_municipality,1359,0,,unknown,
 35206,35206-S0002,related,,,,additional_39,1016,0,,unknown,
@@ -8106,6 +8134,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 38386,38386-S0002,prefecture_reference,,,,additional_39,1084,0,,unknown,
 38386,38386-S0003,prefecture_reference_2,,,,additional_39,1084,0,,unknown,
 38386,38386-S0004,article93_evidence,,未確認,2026-12-29,reclassified_municipality,1427,0,,unknown,
+38386,38386-S0005,additional_check,史跡等・周知の埋蔵文化財包蔵地の確認について - 久万高原町ホームページ,再検索・原文収録（事業者向け確認依頼）,2026-12-29,,,1,原文未収録から更新。38386_89e25d08f17c96aa ,automatic,2026-12-29
 38401,38401-S0001,primary,埋蔵文化財 - 松前町公式ホームページ｜四国・愛媛　まさき,本文抽出・暫定,2026-12-28,additional_39,1085,0,,unknown,
 38401,38401-S0001,collected_in_reclassification,,本文抽出・暫定,,reclassified_municipality,1428,0,,unknown,
 38401,38401-S0001,department_evidence,,既収集記載・暫定,2026-12-29,reclassified_municipality,1428,0,,unknown,
@@ -8490,6 +8519,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 40223,40223-S0002,prefecture_reference,,,,additional_39,1146,0,,unknown,
 40223,40223-S0003,prefecture_reference_2,,,,additional_39,1146,0,,unknown,
 40223,40223-S0004,article93_evidence,,未確認,2026-12-29,reclassified_municipality,1489,0,,unknown,
+40223,40223-S0005,additional_check,文化財存在の有無照会・発掘調査手続き,再検索・原文収録（開発地における文化財存在の有無）,2026-12-29,,,1,原文未収録から更新。40223_086579f76959d37d ,automatic,2026-12-29
 40224,40224-S0001,primary,埋蔵文化財手続き／福津市,本文抽出・暫定,2026-12-28,additional_39,1147,0,,unknown,
 40224,40224-S0001,collected_in_reclassification,,本文抽出・暫定,,reclassified_municipality,1490,0,,unknown,
 40224,40224-S0001,department_evidence,,既収集記載・暫定,2026-12-29,reclassified_municipality,1490,0,,unknown,
@@ -8529,6 +8559,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 40229,40229-S0002,prefecture_reference,,,,additional_39,1152,0,,unknown,
 40229,40229-S0003,prefecture_reference_2,,,,additional_39,1152,0,,unknown,
 40229,40229-S0004,article93_evidence,,未確認,2026-12-29,reclassified_municipality,1495,0,,unknown,
+40229,40229-S0005,additional_check,みやま市内埋蔵文化財事前審査｜みやま市,再検索・原文収録（埋蔵文化財事前審査）,2026-12-29,,,1,原文未収録から更新。40229_17936e2b4fa655cc ,automatic,2026-12-29
 40230,40230-S0001,primary,埋蔵文化財事前審査の流れ,本文抽出・暫定,2026-12-28,additional_39,1153,0,,unknown,
 40230,40230-S0001,collected_in_reclassification,,本文抽出・暫定,,reclassified_municipality,1496,0,,unknown,
 40230,40230-S0002,related,,,,additional_39,1153,0,,unknown,
@@ -8893,6 +8924,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 42202,42202-S0002,prefecture_reference,,,,additional_39,1207,0,,unknown,
 42202,42202-S0003,article93_evidence,,未確認,2026-12-29,reclassified_municipality,1550,0,,unknown,
 42202,42202-S0004,department_evidence,,公式資料・機械抽出暫定,2026-12-29,reclassified_municipality,1550,0,,unknown,
+42202,42202-S0005,additional_check,開発に伴う埋蔵文化財発掘届出・通知書について｜佐世保市,再検索・原文収録（遺跡区域の確認依頼）,2026-12-29,,,1,原文未収録から更新。42202_e35047cbc96fc5ed ,automatic,2026-12-29
 42203,42203-S0001,map_or_map_entry,,,,additional_39,1208,0,,unknown,
 42203,42203-S0001,primary,周知の埋蔵文化財包蔵地での工事等について / 島原市,本文抽出・暫定,2026-12-28,additional_39,1208,0,,unknown,
 42203,42203-S0001,collected_in_reclassification,,本文抽出・暫定,,reclassified_municipality,1551,0,,unknown,
@@ -8974,6 +9006,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 42323,42323-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,1566,0,,unknown,
 42323,42323-S0002,prefecture_reference,,,,additional_39,1223,0,,unknown,
 42323,42323-S0003,article93_evidence,,未確認,2026-12-29,reclassified_municipality,1566,0,,unknown,
+42323,42323-S0004,additional_check,FAQ　開発や建築計画地が埋蔵文化財包蔵地（遺跡）に該当するか知りたい。,再検索・原文収録（開発・建築計画地の確認）,2026-12-29,,,1,原文未収録から更新。42323_c8c81d0266df246a ,automatic,2026-12-29
 42383,42383-S0001,primary,〖年末年始に伴う休館のお知らせ〗／小値賀町,照会文未確認,2026-12-28,additional_39,1224,0,,unknown,
 42383,42383-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,1567,0,,unknown,
 42383,42383-S0002,prefecture_reference,,,,additional_39,1224,0,,unknown,
@@ -9234,6 +9267,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 44203,44203-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,1617,0,,unknown,
 44203,44203-S0002,prefecture_reference,,,,additional_39,1274,0,,unknown,
 44203,44203-S0003,article93_evidence,,未確認,2026-12-29,reclassified_municipality,1617,0,,unknown,
+44203,44203-S0004,additional_check,農地法に係る各申請についての添付書類,再検索・原文収録（農地転用等の添付書類）,2026-12-29,,,1,原文未収録から更新。44203_71edb7bd1266d037 農地法第４条・５条等の表で対応する２欄。,automatic,2026-12-29
 44204,44204-S0001,primary,工事等に関する埋蔵文化財の取扱い手続 - 日田市,本文抽出・暫定,2026-12-28,additional_39,1275,0,,unknown,
 44204,44204-S0001,collected_in_reclassification,,本文抽出・暫定,,reclassified_municipality,1618,0,,unknown,
 44204,44204-S0002,related,,,,additional_39,1275,0,,unknown,
@@ -9666,6 +9700,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 46501,46501-S0002,prefecture_reference,,,,additional_39,1345,0,,unknown,
 46501,46501-S0003,prefecture_reference_2,,,,additional_39,1345,0,,unknown,
 46501,46501-S0004,article93_evidence,,未確認,2026-12-29,reclassified_municipality,1688,0,,unknown,
+46501,46501-S0005,additional_check,中種子町土地利用対策要綱,再検索・原文収録（土地利用対策要綱の協議）,2026-12-29,,,1,原文未収録から更新。46501_f7bb9ac761873584 ,automatic,2026-12-29
 46502,46502-S0001,primary,南種子町郷土館,照会文未確認,2026-12-28,additional_39,1346,0,,unknown,
 46502,46502-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,1689,0,,unknown,
 46502,46502-S0002,prefecture_reference,,,,additional_39,1346,0,,unknown,
@@ -9711,6 +9746,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 46530,46530-S0002,prefecture_reference,,,,additional_39,1353,0,,unknown,
 46530,46530-S0003,prefecture_reference_2,,,,additional_39,1353,0,,unknown,
 46530,46530-S0004,article93_evidence,,未確認,2026-12-29,reclassified_municipality,1696,0,,unknown,
+46530,46530-S0005,additional_check,徳之島町／文化財,再検索・原文収録（有無の確認方法）,2026-12-29,,,1,原文未収録から更新。46530_6fb2f4f56744eca4 ,automatic,2026-12-29
 46531,46531-S0001,primary,天城町関係施設 - 天城町,照会文未確認,2026-12-28,additional_39,1354,0,,unknown,
 46531,46531-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,1697,0,,unknown,
 46531,46531-S0002,prefecture_reference,,,,additional_39,1354,0,,unknown,

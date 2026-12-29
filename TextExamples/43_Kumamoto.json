@@ -585,7 +585,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.nagasu.lg.jp/soshiki/gakusyuu/bunkazai/kiji0036566/",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },
@@ -687,7 +687,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.minamioguni.lg.jp/kosodate/kyouiku/kyouiku-iinkai.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
       },
       "paragraphs": []
     },
@@ -702,7 +702,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.kumamoto-oguni.lg.jp/resource.php?e=b0c6d211451078dd6a94482ab967ebf9118583f31baaa2d73df3e25de9a0a202725cd546bc70882c0215a42f653ea28a#page=5",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（直接取得失敗・採録可能な代替本文未確保）"
       },
       "paragraphs": []
     },
@@ -717,7 +717,7 @@
       "source_catalog": {
         "collected_url": "https://www.ubuyama-v.jp/ubuyamamurahomepage/index.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },
@@ -732,7 +732,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.kumamoto-takamori.lg.jp/site/kyoiku-blog/5996.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },
@@ -776,7 +776,7 @@
       "source_catalog": {
         "collected_url": "https://www.vill.minamiaso.lg.jp/dynamic/info/pub/detail.aspx?c_id=29&id=111",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },
@@ -994,7 +994,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.tsunagi.lg.jp/page1037.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
       },
       "paragraphs": []
     },
@@ -1009,7 +1009,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.kumamoto-nishiki.lg.jp/reiki_menu/reiki_honbun/q470RG00000235.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
       },
       "paragraphs": []
     },
@@ -1024,7 +1024,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.taragi.lg.jp/gyousei/soshiki/soumu/contactus/53.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },
@@ -1093,7 +1093,7 @@
       "source_catalog": {
         "collected_url": "https://www.vill.mizukami.lg.jp/dynamic/entry/pub/ansForm.aspx?c_id=23&entry_ins=7&pg=1&rk_id=9&slrg=3&type=ranking",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },
@@ -1108,7 +1108,7 @@
       "source_catalog": {
         "collected_url": "https://www.vill.sagara.lg.jp/q/aview/75/466.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },
@@ -1123,7 +1123,7 @@
       "source_catalog": {
         "collected_url": "https://www.vill.itsuki.lg.jp/classset002.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },
@@ -1138,7 +1138,7 @@
       "source_catalog": {
         "collected_url": "https://www.vill.yamae.lg.jp/kiji0031312/index.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },
@@ -1153,7 +1153,7 @@
       "source_catalog": {
         "collected_url": "https://www.kumamura.com/list00028.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     },
@@ -1197,7 +1197,7 @@
       "source_catalog": {
         "collected_url": "https://reihoku-kumamoto.jp/kiji003763/index.html",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
       },
       "paragraphs": []
     }
