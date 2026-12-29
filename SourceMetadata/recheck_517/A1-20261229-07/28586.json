@@ -1,0 +1,56 @@
+{
+  "uid": "28586",
+  "time": "2026-12-29T23:31:10+09:00",
+  "query": "site:www.town.shinonsen.hyogo.jp 新温泉町 \"埋蔵文化財\" (開発 OR 工事 OR 照会 OR 事前協議 OR 要綱)",
+  "service": "web.run system2_search_query",
+  "status": "ok",
+  "count": 5,
+  "hits": [
+    {
+      "title": "区域外ということになっておりますけども、字区域設定の方針に沿って同じように小字を変更するものでございます。",
+      "rank": 1,
+      "url": "https://www.town.shinonsen.hyogo.jp/uppdf/1548997531.pdf#page=44",
+      "reason": "検索結果群の判断：工事遅延・施工条件・個別事業"
+    },
+    {
+      "title": "新温泉町　設計変更ガイドライン（土木請負工事）",
+      "rank": 2,
+      "url": "https://www.town.shinonsen.hyogo.jp/uppdf/1551408374.pdf#page=32",
+      "reason": "検索結果群の判断：工事遅延・施工条件・個別事業"
+    },
+    {
+      "title": "新温泉町　設計変更ガイドライン（土木請負工事）",
+      "rank": 3,
+      "url": "https://www.town.shinonsen.hyogo.jp/uppdf/1551408374.pdf#page=16",
+      "reason": "検索結果群の判断：工事遅延・施工条件・個別事業"
+    },
+    {
+      "title": "新温泉町　設計変更ガイドライン（土木請負工事）",
+      "rank": 4,
+      "url": "https://www.town.shinonsen.hyogo.jp/uppdf/1551408374.pdf#page=19",
+      "reason": "検索結果群の判断：工事遅延・施工条件・個別事業"
+    },
+    {
+      "title": "第３章 文化財の保存・活用の目標と方針",
+      "rank": 5,
+      "url": "https://www.town.shinonsen.hyogo.jp/uppdf/1679096014.pdf#page=62",
+      "reason": "検索結果群の判断：工事遅延・施工条件・個別事業"
+    }
+  ],
+  "views": [
+    {
+      "rank": 4,
+      "time": "2026-12-29T23:33:21+09:00",
+      "method": "web.open 検索結果参照",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "decision": {
+    "note": "本文・検索結果の確認範囲で採録なし。工事遅延・施工条件・個別事業"
+  }
+}

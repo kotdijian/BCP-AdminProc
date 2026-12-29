@@ -1,0 +1,20 @@
+{
+  "uid": "30390",
+  "time": "2026-12-29T23:31:10+09:00",
+  "query": "site:www.town.wakayama-inami.lg.jp 印南町 \"埋蔵文化財\" (開発 OR 工事 OR 照会 OR 事前協議 OR 要綱)",
+  "service": "web.run system2_search_query",
+  "status": "ok",
+  "count": 1,
+  "hits": [
+    {
+      "title": "令和5年 第1回定例会【3月議会】",
+      "rank": 1,
+      "url": "https://www.town.wakayama-inami.lg.jp/cmsfiles/contents/0000001/1534/R5.4.97.pdf#page=3",
+      "reason": "検索結果群の判断：事務協議会名"
+    }
+  ],
+  "views": [],
+  "decision": {
+    "note": "検索結果の確認範囲で採録なし。事務協議会名"
+  }
+}

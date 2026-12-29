@@ -1,0 +1,20 @@
+{
+  "batch_id": "A1-20261229-07",
+  "base": "76c4446f1b9919d605824a9812147feab5995480",
+  "search_base": "af76f5b6c5d6fda444c110961679952299c0d6b2",
+  "group": "A1",
+  "scope": "公式ドメインの案内・開発手続・例規を横断。旧PDF除外。各1式、上位5件以内、関連する新規候補の本文を各2件まで確認。検索結果だけで採録しない。",
+  "queries": {
+    "28381": "site:www.town.hyogo-inami.lg.jp 稲美町 \"埋蔵文化財\" (開発 OR 工事 OR 照会 OR 事前協議 OR 要綱)",
+    "28446": "site:www.town.kamikawa.hyogo.jp 神河町 \"埋蔵文化財\" (開発 OR 工事 OR 照会 OR 事前協議 OR 要綱)",
+    "28586": "site:www.town.shinonsen.hyogo.jp 新温泉町 \"埋蔵文化財\" (開発 OR 工事 OR 照会 OR 事前協議 OR 要綱)",
+    "29209": "site:www.city.ikoma.lg.jp 生駒市 \"埋蔵文化財\" (開発 OR 工事 OR 照会 OR 事前協議 OR 要綱)",
+    "29385": "site:www.vill.soni.nara.jp 曽爾村 \"埋蔵文化財\" (開発 OR 工事 OR 照会 OR 事前協議 OR 要綱)",
+    "29446": "site:www.vill.tenkawa.nara.jp 天川村 \"埋蔵文化財\" (開発 OR 工事 OR 照会 OR 事前協議 OR 要綱)",
+    "29449": "site:www.vill.totsukawa.lg.jp 十津川村 \"埋蔵文化財\" (開発 OR 工事 OR 照会 OR 事前協議 OR 要綱)",
+    "30343": "site:www.town.kudoyama.lg.jp 九度山町 \"埋蔵文化財\" (開発 OR 工事 OR 照会 OR 事前協議 OR 要綱)",
+    "30390": "site:www.town.wakayama-inami.lg.jp 印南町 \"埋蔵文化財\" (開発 OR 工事 OR 照会 OR 事前協議 OR 要綱)",
+    "33461": "site:www.town.yakage.okayama.jp 矢掛町 \"埋蔵文化財\" (開発 OR 工事 OR 照会 OR 事前協議 OR 要綱)"
+  },
+  "search_scope": "全82件を同じ入力版・検索条件で一括検索し、UID昇順で反映。"
+}

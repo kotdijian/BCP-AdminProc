@@ -1,0 +1,13 @@
+{
+  "uid": "29385",
+  "time": "2026-12-29T23:31:10+09:00",
+  "query": "site:www.vill.soni.nara.jp 曽爾村 \"埋蔵文化財\" (開発 OR 工事 OR 照会 OR 事前協議 OR 要綱)",
+  "service": "web.run system2_search_query",
+  "status": "zero",
+  "count": 0,
+  "hits": [],
+  "views": [],
+  "decision": {
+    "note": "指定検索式で0件。本文未確認。"
+  }
+}

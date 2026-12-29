@@ -1,0 +1,59 @@
+{
+  "uid": "28446",
+  "time": "2026-12-29T23:31:10+09:00",
+  "query": "site:www.town.kamikawa.hyogo.jp 神河町 \"埋蔵文化財\" (開発 OR 工事 OR 照会 OR 事前協議 OR 要綱)",
+  "service": "web.run system2_search_query",
+  "status": "ok",
+  "count": 5,
+  "hits": [
+    {
+      "title": "第８７回神河町議会定例会に提出された議案",
+      "rank": 1,
+      "url": "https://www.town.kamikawa.hyogo.jp/cmsfiles/contents/0000000/928/87-H30.12.06.pdf#page=58",
+      "reason": "検索結果群の判断：個別事業・予算等より建築確認の担当表示を優先"
+    },
+    {
+      "title": "次に、健康福祉課に移ります。生活支援協議体の推進状況についてですが、この協議体の設",
+      "rank": 2,
+      "url": "https://www.town.kamikawa.hyogo.jp/cmsfiles/contents/0000000/928/85-H30.06.15.pdf#page=16",
+      "reason": "検索結果群の判断：個別事業・予算等より建築確認の担当表示を優先"
+    },
+    {
+      "title": "建築確認申請について | 兵庫県神河町",
+      "rank": 3,
+      "url": "https://www.town.kamikawa.hyogo.jp/0000000469.html",
+      "reason": "建築確認に関する担当課一覧。法令名は原文のまま。照会義務や対象範囲の記載とは区別。"
+    },
+    {
+      "title": "<88F38DFC8169905F89CD92AC91E6373289F192E897E13238944E82588C8E816A>",
+      "rank": 4,
+      "url": "https://www.town.kamikawa.hyogo.jp/cmsfiles/contents/0000000/559/72-H28.9.6.pdf#page=72",
+      "reason": "検索結果群の判断：個別事業・予算等より建築確認の担当表示を優先"
+    },
+    {
+      "title": "広報かみかわ144号.indd",
+      "rank": 5,
+      "url": "https://www.town.kamikawa.hyogo.jp/cmsfiles/contents/0000000/40/201711kouhou144.pdf#page=4",
+      "reason": "検索結果群の判断：個別事業・予算等より建築確認の担当表示を優先"
+    }
+  ],
+  "views": [
+    {
+      "rank": 3,
+      "time": "2026-12-29T23:33:21+09:00",
+      "method": "web.open 検索結果参照",
+      "status": "ok",
+      "content_type": "text/html",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "decision": {
+    "rank": 3,
+    "title": "建築確認申請について 関係法例等",
+    "quote": "5. 埋蔵文化財保護法(神河町：教育課)",
+    "note": "建築確認に関する担当課一覧。法令名は原文のまま。照会義務や対象範囲の記載とは区別。"
+  }
+}

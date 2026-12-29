@@ -1,0 +1,38 @@
+{
+  "uid": "28381",
+  "time": "2026-12-29T23:31:09+09:00",
+  "query": "site:www.town.hyogo-inami.lg.jp 稲美町 \"埋蔵文化財\" (開発 OR 工事 OR 照会 OR 事前協議 OR 要綱)",
+  "service": "web.run system2_search_query",
+  "status": "ok",
+  "count": 2,
+  "hits": [
+    {
+      "title": "開発指導要綱",
+      "rank": 1,
+      "url": "https://www.town.hyogo-inami.lg.jp/reiki/reiki_honbun/k333RG00000610.html",
+      "reason": "検索結果群の判断：施工中の発見時対応・事務分掌"
+    },
+    {
+      "title": "稲美町教育委員会事務決裁規程",
+      "rank": 2,
+      "url": "https://www.town.hyogo-inami.lg.jp/reiki/reiki_honbun/k333RG00000649.html",
+      "reason": "検索結果群の判断：施工中の発見時対応・事務分掌"
+    }
+  ],
+  "views": [
+    {
+      "rank": 1,
+      "time": "2026-12-29T23:33:21+09:00",
+      "method": "web.open 検索結果参照",
+      "status": "ok",
+      "content_type": "text/html",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "decision": {
+    "note": "本文・検索結果の確認範囲で採録なし。施工中の発見時対応・事務分掌"
+  }
+}

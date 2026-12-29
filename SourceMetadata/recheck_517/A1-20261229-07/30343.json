@@ -1,0 +1,68 @@
+{
+  "uid": "30343",
+  "time": "2026-12-29T23:31:10+09:00",
+  "query": "site:www.town.kudoyama.lg.jp 九度山町 \"埋蔵文化財\" (開発 OR 工事 OR 照会 OR 事前協議 OR 要綱)",
+  "service": "web.run system2_search_query",
+  "status": "ok",
+  "count": 1,
+  "hits": [
+    {
+      "title": "埋蔵文化財包蔵地｜九度山町教育委員会",
+      "rank": 1,
+      "url": "https://www.town.kudoyama.lg.jp/kyouiku/bunkazai/2017-0817-1544-45.html",
+      "reason": "包蔵地内の掘削等を伴う工事。町教育委員会への相談と地図・一覧へのリンクを確認。"
+    }
+  ],
+  "views": [
+    {
+      "rank": 1,
+      "time": "2026-12-29T23:33:21+09:00",
+      "method": "web.open 検索結果参照",
+      "status": "error",
+      "content_type": null,
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    },
+    {
+      "rank": 1,
+      "time": "2026-12-29T23:34:20+09:00",
+      "method": "web url",
+      "status": "error",
+      "content_type": null,
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    },
+    {
+      "rank": 1,
+      "time": "2026-12-29T23:34:26+09:00",
+      "method": "web find",
+      "status": "error",
+      "content_type": null,
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    },
+    {
+      "rank": 1,
+      "time": "2026-12-29T23:35:54+09:00",
+      "method": "Chrome 公式ページの表示本文を直接確認",
+      "status": "ok",
+      "content_type": "text/html",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "decision": {
+    "rank": 1,
+    "title": "埋蔵文化財包蔵地",
+    "quote": "この埋蔵文化財が含まれている可能性が高い地域を埋蔵文化財包蔵地として指定し、図示して周知に努めています。\n\nこの範囲の中で土地の掘削等を伴う工事などを行う場合、工事の着工から60日前までに和歌山県へ届出書を提出する必要があります。工事の内容により和歌山県から施行に際しての指導がありますので、それまでは工事を開始しないようにしてください。\n\n届出書は、九度山町教育委員会を経由して和歌山県へ提出となりますので、工事の内容等が決まり次第、九度山町教育委員会へご相談ください。",
+    "note": "包蔵地内の掘削等を伴う工事。町教育委員会への相談と地図・一覧へのリンクを確認。"
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "uid": "29209",
+  "time": "2026-12-29T23:31:10+09:00",
+  "query": "site:www.city.ikoma.lg.jp 生駒市 \"埋蔵文化財\" (開発 OR 工事 OR 照会 OR 事前協議 OR 要綱)",
+  "service": "web.run system2_search_query",
+  "status": "ok",
+  "count": 5,
+  "hits": [
+    {
+      "title": "生駒市文化財保護審議会",
+      "rank": 1,
+      "url": "https://www.city.ikoma.lg.jp/cmsfiles/contents/0000000/562/siryou.pdf#page=9",
+      "reason": "検索結果群の判断：個別協議・調査集計・普及活動"
+    },
+    {
+      "title": "事務局　考古学の専門である。",
+      "rank": 2,
+      "url": "https://www.city.ikoma.lg.jp/cmsfiles/contents/0000000/562/R4bunakazaikaigiroku.pdf#page=3",
+      "reason": "検索結果群の判断：個別協議・調査集計・普及活動"
+    },
+    {
+      "title": "生駒市文化財保護審議会",
+      "rank": 3,
+      "url": "https://www.city.ikoma.lg.jp/cmsfiles/contents/0000000/562/siryou.pdf#page=2",
+      "reason": "検索結果群の判断：個別協議・調査集計・普及活動"
+    },
+    {
+      "title": "令和７年度 第1 回生駒市文化財保護審議会",
+      "rank": 4,
+      "url": "https://www.city.ikoma.lg.jp/cmsfiles/contents/0000000/562/haihusiryou.pdf#page=18",
+      "reason": "検索結果群の判断：個別協議・調査集計・普及活動"
+    },
+    {
+      "title": "資料2生駒ふるさとミュージアムの指定管理における基本方針1　地域の特色生駒は奈良県の北西端に位置し、生駒山の自然と矢田丘陵に囲まれた山あいの土地で",
+      "rank": 5,
+      "url": "https://www.city.ikoma.lg.jp/cmsfiles/contents/0000030/30093/02FurusatoKihonHousin.pdf#page=2",
+      "reason": "検索結果群の判断：個別協議・調査集計・普及活動"
+    }
+  ],
+  "views": [
+    {
+      "rank": 3,
+      "time": "2026-12-29T23:33:21+09:00",
+      "method": "web.open 検索結果参照",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    },
+    {
+      "rank": 4,
+      "time": "2026-12-29T23:33:21+09:00",
+      "method": "web.open 検索結果参照",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "decision": {
+    "note": "本文・検索結果の確認範囲で採録なし。個別協議・調査集計・普及活動"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "uid": "33461",
+  "time": "2026-12-29T23:31:10+09:00",
+  "query": "site:www.town.yakage.okayama.jp 矢掛町 \"埋蔵文化財\" (開発 OR 工事 OR 照会 OR 事前協議 OR 要綱)",
+  "service": "web.run system2_search_query",
+  "status": "ok",
+  "count": 2,
+  "hits": [
+    {
+      "title": "令和8 年4 月30 日作成",
+      "rank": 1,
+      "url": "https://www.town.yakage.okayama.jp/news/files/%E3%80%90%E6%9C%AC%E6%96%87%E3%80%91%E7%9F%A2%E6%8E%9B%E7%94%BA%E6%96%87%E5%8C%96%E8%B2%A1%E4%BF%9D%E5%AD%98%E6%B4%BB%E7%94%A8%E5%9C%B0%E5%9F%9F%E8%A8%88%E7%94%BB.pdf#page=52",
+      "reason": "検索結果群の判断：個別物件の所在"
+    },
+    {
+      "title": "空き地 | 矢掛町移住支援サイト YAKAGE LIFE",
+      "rank": 2,
+      "url": "https://www.town.yakage.okayama.jp/ijyu/vacant-house/vacantland.html",
+      "reason": "検索結果群の判断：個別物件の所在"
+    }
+  ],
+  "views": [
+    {
+      "rank": 2,
+      "time": "2026-12-29T23:33:21+09:00",
+      "method": "web.open 検索結果参照",
+      "status": "ok",
+      "content_type": "text/html",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "decision": {
+    "note": "本文・検索結果の確認範囲で採録なし。個別物件の所在"
+  }
+}

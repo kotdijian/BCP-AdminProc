@@ -375,13 +375,37 @@
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.town.kudoyama.lg.jp/kyouiku/files/r7kyoikuiinkaihyouka.pdf#page=35",
-        "additional_check_url": null,
-        "source_status": "PDF自動抽出・該当抜粋なし"
+        "additional_check_url": "https://www.town.kudoyama.lg.jp/kyouiku/bunkazai/2017-0817-1544-45.html",
+        "source_status": "再検索・原文収録（対象限定）"
       },
       "paragraphs": [
         {
+          "kind": "source_title",
+          "text": "埋蔵文化財包蔵地",
+          "links": [
+            {
+              "text": "埋蔵文化財包蔵地",
+              "url": "https://www.town.kudoyama.lg.jp/kyouiku/bunkazai/2017-0817-1544-45.html"
+            }
+          ]
+        },
+        {
+          "kind": "source_type",
+          "text": "ウェブ資料"
+        },
+        {
+          "kind": "excerpt",
+          "text": "この埋蔵文化財が含まれている可能性が高い地域を埋蔵文化財包蔵地として指定し、図示して周知に努めています。\n\nこの範囲の中で土地の掘削等を伴う工事などを行う場合、工事の着工から60日前までに和歌山県へ届出書を提出する必要があります。工事の内容により和歌山県から施行に際しての指導がありますので、それまでは工事を開始しないようにしてください。\n\n届出書は、九度山町教育委員会を経由して和歌山県へ提出となりますので、工事の内容等が決まり次第、九度山町教育委員会へご相談ください。",
+          "links": [
+            {
+              "text": "ウェブ資料",
+              "url": "https://www.town.kudoyama.lg.jp/kyouiku/bunkazai/2017-0817-1544-45.html"
+            }
+          ]
+        },
+        {
           "kind": "note",
-          "text": "PDFの抽出テキストから該否照会に関する記載を特定できなかった。図表・画像を含めた記載の有無は未確定。"
+          "text": "包蔵地内の掘削等を伴う工事。町教育委員会への相談と地図・一覧へのリンクを確認。"
         }
       ]
     },
@@ -628,7 +652,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.wakayama-inami.lg.jp/cmsfiles/contents/0000000/181/2025inamichou_kyouikukeikaku.pdf#page=24",
         "additional_check_url": null,
-        "source_status": "PDF自動抽出・該当抜粋なし"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": [
         {
