@@ -1,0 +1,75 @@
+{
+  "uid": "29207",
+  "time": "2026-12-30T01:35:29+09:00",
+  "query": "site:www.city.gojo.lg.jp \"五條市\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "ok",
+  "count": 3,
+  "hits": [
+    {
+      "title": "五條市宅地開発事業指導要綱",
+      "rank": 1,
+      "url": "https://www.city.gojo.lg.jp/section/reiki_int/reiki_honbun/k408RG00000419.html",
+      "reason": "指導要綱の対象となる開発。周辺を含む。"
+    },
+    {
+      "title": "文化財関連サイト(外部リンク)／五條市",
+      "rank": 2,
+      "url": "https://www.city.gojo.lg.jp/soshiki/bunka/1_1/3/1908.html",
+      "reason": "本文確認範囲で採録見送り。選択資料を優先"
+    },
+    {
+      "title": "五條市伝統的建造物群保存地区保存条例施行規則",
+      "rank": 3,
+      "url": "https://www.city.gojo.lg.jp/section/reiki_int/reiki_honbun/k408RG00000810.html",
+      "reason": "検索表示から案内候補を特定できず"
+    }
+  ],
+  "views": [
+    {
+      "rank": 1,
+      "time": "2026-12-30T01:35:30+09:00",
+      "method": "web.open 検索結果参照",
+      "status": "ok",
+      "content_type": "text/html",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    },
+    {
+      "rank": 2,
+      "time": "2026-12-30T01:35:30+09:00",
+      "method": "web.open 検索結果参照",
+      "status": "ok",
+      "content_type": "text/html",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "decision": {
+    "rank": 1,
+    "title": "五條市宅地開発事業指導要綱 第19条",
+    "quote": "第19条　開発者は、旧跡、埋蔵文化財、包蔵地及びその周辺において開発事業を行う場合は、整備基準に基づく処置等について、市教育委員会の指導に基づき、開発者の責任において調査、保存等の対策を講じなければならない。",
+    "note": "指導要綱の対象となる開発。周辺を含む。"
+  },
+  "prior": {
+    "url": "https://www.city.gojo.lg.jp/soshiki/bunka/1_1/2/3120.html",
+    "time": "2026-12-30T01:35:28+09:00",
+    "method": "curl + HTMLParser",
+    "ocr_pages": [],
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.city.gojo.lg.jp/soshiki/bunka/1_1/2/3120.html",
+    "sha256": "2af6f605972444eeb143fd117d865a57127d58080d576bf46bd05ce324c8e8b9",
+    "content_type": "text/html",
+    "curl_code": 0,
+    "pages": 1,
+    "matches": 3,
+    "match_pages": [
+      1
+    ]
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "uid": "28301",
+  "time": "2026-12-30T01:35:29+09:00",
+  "query": "site:www.town.inagawa.lg.jp \"猪名川町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "ok",
+  "count": 2,
+  "hits": [
+    {
+      "title": "猪名川町予算説明書",
+      "rank": 1,
+      "url": "https://www.town.inagawa.lg.jp/material/files/group/6/R6yosansetumeisho.pdf#page=33",
+      "reason": "検索表示から案内候補を特定できず"
+    },
+    {
+      "title": "猪名川町予算説明書",
+      "rank": 2,
+      "url": "https://www.town.inagawa.lg.jp/material/files/group/6/79667184.pdf#page=33",
+      "reason": "検索表示から案内候補を特定できず"
+    }
+  ],
+  "views": [],
+  "prior": {
+    "url": "https://www.town.inagawa.lg.jp/material/files/group/37/3-4.pdf#page=9",
+    "time": "2026-12-30T01:35:28+09:00",
+    "method": "curl + pdftotext -layout",
+    "ocr_pages": [],
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.town.inagawa.lg.jp/material/files/group/37/3-4.pdf#page=9",
+    "sha256": "6446b878cf0bce5774fc49c6f0054d75c05f1f17b59147a5cdd287f56d7986ad",
+    "content_type": "application/pdf",
+    "curl_code": 0,
+    "pages": 10,
+    "matches": 4,
+    "match_pages": [
+      9,
+      10
+    ]
+  },
+  "decision": {
+    "note": "元資料の該当箇所・前後を抽出。代替検索2件。史跡範囲"
+  }
+}

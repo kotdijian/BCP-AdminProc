@@ -1,0 +1,87 @@
+{
+  "uid": "26407",
+  "time": "2026-12-30T01:35:29+09:00",
+  "query": "site:www.town.kyotamba.kyoto.jp \"京丹波町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "ok",
+  "count": 5,
+  "hits": [
+    {
+      "title": "【都市計画に関する制限等一覧】　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　京丹波町土木建築課作成（2025.05.01 改定）",
+      "rank": 1,
+      "url": "https://www.town.kyotamba.kyoto.jp/material/files/group/12/20250501_toshikeikakukisei.pdf#page=1",
+      "reason": "一覧表の該当欄。"
+    },
+    {
+      "title": "# 【都市計画に関する制限等一覧】",
+      "rank": 2,
+      "url": "https://www.town.kyotamba.kyoto.jp/material/files/group/12/20250501_1001_toshikeikakukisei.pdf#page=1",
+      "reason": "候補上限外"
+    },
+    {
+      "title": "総合計画実施計画（表紙）",
+      "rank": 3,
+      "url": "https://www.town.kyotamba.kyoto.jp/material/files/group/2/r4sougoukeikakujishikeikaku.pdf#page=80",
+      "reason": "本文確認範囲で採録見送り。選択資料を優先"
+    },
+    {
+      "title": "【28.5.16 京丹波町総合計画審議会提出】",
+      "rank": 4,
+      "url": "https://www.town.kyotamba.kyoto.jp/material/files/group/2/sou2.pdf#page=75",
+      "reason": "候補上限外"
+    },
+    {
+      "title": "京丹波町土木建築課作成（2023.09.20 改定）",
+      "rank": 5,
+      "url": "https://www.town.kyotamba.kyoto.jp/material/files/group/12/toshikeikakukiseiichiran_20230920.pdf#page=1",
+      "reason": "検索表示から案内候補を特定できず"
+    }
+  ],
+  "views": [
+    {
+      "rank": 1,
+      "time": "2026-12-30T01:35:30+09:00",
+      "method": "web.open 検索結果参照",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    },
+    {
+      "rank": 3,
+      "time": "2026-12-30T01:35:30+09:00",
+      "method": "web.open 検索結果参照",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "decision": {
+    "rank": 1,
+    "title": "都市計画に関する制限等一覧（2025.05.01 改定）",
+    "quote": "【都市計画・建築関係の問い合わせ先】\n〔略〕\n〇埋蔵文化財　京丹波町教育委員会",
+    "note": "一覧表の該当欄。"
+  },
+  "prior": {
+    "url": "https://www.town.kyotamba.kyoto.jp/material/files/group/3/24-a47ks1.pdf#page=5",
+    "time": "2026-12-30T01:35:28+09:00",
+    "method": "curl + pdftotext -layout",
+    "ocr_pages": [],
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.town.kyotamba.kyoto.jp/material/files/group/3/24-a47ks1.pdf#page=5",
+    "sha256": "e8baa5f3c6eeb5245c52580193858f7c4f8ca0e66a3bcccb0622d5d87e049963",
+    "content_type": "application/pdf",
+    "curl_code": 0,
+    "pages": 17,
+    "matches": 1,
+    "match_pages": [
+      5
+    ]
+  }
+}

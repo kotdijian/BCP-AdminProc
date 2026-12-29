@@ -1,0 +1,30 @@
+{
+  "uid": "24212",
+  "time": "2026-12-30T01:35:29+09:00",
+  "query": "site:www.city.kumano.lg.jp \"熊野市\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "zero",
+  "count": 0,
+  "hits": [],
+  "views": [],
+  "prior": {
+    "url": "https://www.city.kumano.lg.jp/administration/?content=253",
+    "time": "2026-12-30T01:35:28+09:00",
+    "method": "curl + HTMLParser",
+    "ocr_pages": [],
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.city.kumano.lg.jp/administration/",
+    "sha256": "5650408b52fb1a8e2245defc34b7ad19986b34f180baa60c5e6641f0c3dc846f",
+    "content_type": "text/html",
+    "curl_code": 0,
+    "pages": 1,
+    "matches": 1,
+    "match_pages": [
+      1
+    ]
+  },
+  "decision": {
+    "note": "元資料の該当箇所・前後を抽出。代替検索0件。展示催事"
+  }
+}

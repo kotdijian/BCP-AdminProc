@@ -5467,6 +5467,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 22424,22424-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,983,0,,unknown,
 22424,22424-S0002,prefecture_reference,,,,additional_39,640,0,,unknown,
 22424,22424-S0003,article93_evidence,,未確認,2026-12-29,reclassified_municipality,983,0,,unknown,
+22424,22424-S0004,additional_check,吉田町太陽光発電設備の適正導入に向けたガイドライン,再検索・原文収録（対象限定）,2026-12-30,,,1,A2-20261230-14 太陽光発電設備に関する計画段階の情報提供。,automatic,2026-12-30
 22429,22429-S0001,primary,埋蔵文化財発掘の届出書（文化財保護法第93条の届出）／川根本町公式ホームページ,本文抽出・暫定,2026-12-28,additional_39,641,0,,unknown,
 22429,22429-S0001,collected_in_reclassification,,本文抽出・暫定,,reclassified_municipality,984,0,,unknown,
 22429,22429-S0002,related,,,,additional_39,641,0,,unknown,
@@ -6244,6 +6245,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 26407,26407-S0002,prefecture_reference,,,,additional_39,768,0,,unknown,
 26407,26407-S0003,prefecture_reference_2,,,,additional_39,768,0,,unknown,
 26407,26407-S0004,article93_evidence,,未確認,2026-12-29,reclassified_municipality,1111,0,,unknown,
+26407,26407-S0005,additional_check,都市計画に関する制限等一覧（2025.05.01 改定）,再検索・原文収録（対象限定）,2026-12-30,,,1,A2-20261230-14 一覧表の該当欄。,automatic,2026-12-30
 26463,26463-S0001,primary,社会教育文化財保護係／伊根町ホームページ,照会文未確認,2026-12-28,additional_39,769,0,,unknown,
 26463,26463-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,1112,0,,unknown,
 26463,26463-S0002,prefecture_reference,,,,additional_39,769,0,,unknown,
@@ -6507,6 +6509,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 27382,27382-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,1155,0,,unknown,
 27382,27382-S0002,prefecture_reference,,,,additional_39,812,0,,unknown,
 27382,27382-S0003,article93_evidence,,現行条例確認,2026-12-29,reclassified_municipality,1155,0,,unknown,
+27382,27382-S0004,additional_check,河南町公開型GIS「かなんマップ」,再検索・原文収録（対象限定）,2026-12-30,,,1,A2-20261230-14 地図内容に関する問い合わせ先。,automatic,2026-12-30
 27383,27383-S0001,primary,千早赤阪村　広報等（資料名要確認）,本文抽出・暫定,2026-12-28,additional_39,813,0,,unknown,
 27383,27383-S0001,collected_in_reclassification,,本文抽出・暫定,,reclassified_municipality,1156,0,,unknown,
 27383,27383-S0002,related,,,,additional_39,813,0,,unknown,
@@ -6833,6 +6836,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 29207,29207-S0003,prefecture_reference_2,,,,additional_39,861,0,,unknown,
 29207,29207-S0004,article93_evidence,,条例資料確認（版時点）,2026-12-29,reclassified_municipality,1204,0,,unknown,
 29207,29207-S0005,department_evidence,,公式資料・機械抽出暫定,2026-12-29,reclassified_municipality,1204,0,,unknown,
+29207,29207-S0006,additional_check,五條市宅地開発事業指導要綱 第19条,再検索・原文収録（対象限定）,2026-12-30,,,1,A2-20261230-14 指導要綱の対象となる開発。周辺を含む。,automatic,2026-12-30
 29208,29208-S0001,primary,埋蔵文化財包蔵地 | 御所市,本文抽出・暫定,2026-12-28,additional_39,862,0,,unknown,
 29208,29208-S0001,collected_in_reclassification,,本文抽出・暫定,,reclassified_municipality,1205,0,,unknown,
 29208,29208-S0002,related,,,,additional_39,862,0,,unknown,

@@ -1,0 +1,66 @@
+{
+  "uid": "28442",
+  "time": "2026-12-30T01:35:29+09:00",
+  "query": "site:www.town.ichikawa.lg.jp \"市川町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "ok",
+  "count": 2,
+  "hits": [
+    {
+      "title": "第26 回 市川町農業委員会 議事録",
+      "rank": 1,
+      "url": "https://www.town.ichikawa.lg.jp/div/nourin/pdf/nourin/nougyoiinkai/R0609No26.pdf#page=4",
+      "reason": "本文確認範囲で採録見送り。候補地評価・申請地個別事例"
+    },
+    {
+      "title": "令和5年度第1回警察官募集",
+      "rank": 2,
+      "url": "https://www.town.ichikawa.lg.jp/div/kouhou/pdf/2023/648-P1-19.pdf#page=19",
+      "reason": "本文確認範囲で採録見送り。候補地評価・申請地個別事例"
+    }
+  ],
+  "views": [
+    {
+      "rank": 1,
+      "time": "2026-12-30T01:35:30+09:00",
+      "method": "web.open 検索結果参照",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    },
+    {
+      "rank": 2,
+      "time": "2026-12-30T01:35:30+09:00",
+      "method": "web.open 検索結果参照",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "prior": {
+    "url": "https://www.town.ichikawa.lg.jp/div/clean/pdf/sasikaedhyoukahouhouan.pdf#page=9",
+    "time": "2026-12-30T01:35:28+09:00",
+    "method": "curl + pdftotext -layout",
+    "ocr_pages": [],
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.town.ichikawa.lg.jp/div/clean/pdf/sasikaedhyoukahouhouan.pdf#page=9",
+    "sha256": "35bf9d7086e31517bb1a04ec08f475947c2262f336c4af325a174242ee471701",
+    "content_type": "application/pdf",
+    "curl_code": 0,
+    "pages": 16,
+    "matches": 2,
+    "match_pages": [
+      9
+    ]
+  },
+  "decision": {
+    "note": "元資料の該当箇所・前後を抽出。代替検索2件。候補地評価・申請地個別事例"
+  }
+}

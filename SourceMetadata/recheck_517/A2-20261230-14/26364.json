@@ -1,0 +1,30 @@
+{
+  "uid": "26364",
+  "time": "2026-12-30T01:35:29+09:00",
+  "query": "site:www.town.kasagi.lg.jp \"笠置町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "zero",
+  "count": 0,
+  "hits": [],
+  "views": [],
+  "prior": {
+    "url": "https://www.town.kasagi.lg.jp/cmsfiles/contents/0000000/583/setumeisyo_2018020915110769.pdf#page=13",
+    "time": "2026-12-30T01:35:28+09:00",
+    "method": "curl + pdftotext -layout",
+    "ocr_pages": [],
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.town.kasagi.lg.jp/cmsfiles/contents/0000000/583/setumeisyo_2018020915110769.pdf#page=13",
+    "sha256": "6ab69c0d7caefe54003521e797b6f9aea31b79cff321ad51cfcc15005abf6b1e",
+    "content_type": "application/pdf",
+    "curl_code": 0,
+    "pages": 18,
+    "matches": 1,
+    "match_pages": [
+      13
+    ]
+  },
+  "decision": {
+    "note": "元資料の該当箇所・前後を抽出。代替検索0件。施工中の立会"
+  }
+}

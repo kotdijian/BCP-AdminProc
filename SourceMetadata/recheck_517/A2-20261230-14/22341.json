@@ -1,0 +1,30 @@
+{
+  "uid": "22341",
+  "time": "2026-12-30T01:35:29+09:00",
+  "query": "site:www.town.shimizu.shizuoka.jp \"清水町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "zero",
+  "count": 0,
+  "hits": [],
+  "views": [],
+  "prior": {
+    "url": "https://www.town.shimizu.shizuoka.jp/content/300333382.pdf#page=22",
+    "time": "2026-12-30T01:35:28+09:00",
+    "method": "curl + pdftotext -layout",
+    "ocr_pages": [],
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.town.shimizu.shizuoka.jp/content/300333382.pdf#page=22",
+    "sha256": "11b1c119c4bb3da1893b7a439dae291734d0c00262bd7312cbe302109d6ff336",
+    "content_type": "application/pdf",
+    "curl_code": 0,
+    "pages": 68,
+    "matches": 1,
+    "match_pages": [
+      22
+    ]
+  },
+  "decision": {
+    "note": "元資料の該当箇所・前後を抽出。代替検索0件。個別城跡"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "batch_id": "A2-20261230-14",
+  "base": "2bb78479fdfed96dade84449c130ba2f964eb9b3",
+  "group": "A2",
+  "scope": "前回候補URLを再取得し埋蔵文化財・包蔵地の前後や表を確認。公式ドメインで代替資料を各1式上位5件、関連性上位2資料まで本文確認。同一資料は再取得の補完に使用。検索断片のみの採録不可。取得不能・未確定は留保。",
+  "references": {
+    "22341": "https://www.town.shimizu.shizuoka.jp/content/300333382.pdf#page=22",
+    "22342": "https://www.town.nagaizumi.lg.jp/soshiki/syogai/200/1992.html",
+    "22424": "https://www.town.yoshida.shizuoka.jp/secure/5850/%E5%90%89%E7%94%B0%E7%94%BA%E5%A4%AA%E9%99%BD%E5%85%89%E7%99%BA%E9%9B%BB%E8%A8%AD%E5%82%99%E3%81%AE%E9%81%A9%E6%AD%A3%E5%B0%8E%E5%85%A5%E3%81%AB%E5%90%91%E3%81%91%E3%81%9F%E3%82%AC%E3%82%A4%E3%83%89%E3%83%A9%E3%82%A4%E3%83%B3.pdf#page=19",
+    "24212": "https://www.city.kumano.lg.jp/administration/?content=253",
+    "26364": "https://www.town.kasagi.lg.jp/cmsfiles/contents/0000000/583/setumeisyo_2018020915110769.pdf#page=13",
+    "26407": "https://www.town.kyotamba.kyoto.jp/material/files/group/3/24-a47ks1.pdf#page=5",
+    "27382": "https://www.town.kanan.osaka.jp/soshiki/seisakusoumubu/somuka/oshirase/7615.html",
+    "28301": "https://www.town.inagawa.lg.jp/material/files/group/37/3-4.pdf#page=9",
+    "28442": "https://www.town.ichikawa.lg.jp/div/clean/pdf/sasikaedhyoukahouhouan.pdf#page=9",
+    "29207": "https://www.city.gojo.lg.jp/soshiki/bunka/1_1/2/3120.html"
+  },
+  "queries": {
+    "22341": "site:www.town.shimizu.shizuoka.jp \"清水町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "22342": "site:www.town.nagaizumi.lg.jp \"長泉町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "22424": "site:www.town.yoshida.shizuoka.jp \"吉田町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "24212": "site:www.city.kumano.lg.jp \"熊野市\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "26364": "site:www.town.kasagi.lg.jp \"笠置町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "26407": "site:www.town.kyotamba.kyoto.jp \"京丹波町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "27382": "site:www.town.kanan.osaka.jp \"河南町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "28301": "site:www.town.inagawa.lg.jp \"猪名川町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "28442": "site:www.town.ichikawa.lg.jp \"市川町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "29207": "site:www.city.gojo.lg.jp \"五條市\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)"
+  }
+}

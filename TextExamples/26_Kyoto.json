@@ -622,7 +622,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.kasagi.lg.jp/m/",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },
@@ -717,16 +717,45 @@
       "municipality_code": "26407",
       "municipality_name": "京丹波町",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-30",
       "heading_text": "26407　京丹波町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.town.kyotamba.kyoto.jp/kakukakarasagasu/kyoikuiinkai_gakkokyoikuka/gyomuannai/3/3064.html",
-        "additional_check_url": null,
-        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
+        "additional_check_url": "https://www.town.kyotamba.kyoto.jp/material/files/group/12/20250501_toshikeikakukisei.pdf#page=1",
+        "source_status": "再検索・原文収録（対象限定）"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "都市計画に関する制限等一覧（2025.05.01 改定）",
+          "links": [
+            {
+              "text": "都市計画に関する制限等一覧（2025.05.01 改定）",
+              "url": "https://www.town.kyotamba.kyoto.jp/material/files/group/12/20250501_toshikeikakukisei.pdf#page=1"
+            }
+          ]
+        },
+        {
+          "kind": "source_type",
+          "text": "PDF"
+        },
+        {
+          "kind": "excerpt",
+          "text": "【都市計画・建築関係の問い合わせ先】\n〔略〕\n〇埋蔵文化財　京丹波町教育委員会",
+          "links": [
+            {
+              "text": "PDF",
+              "url": "https://www.town.kyotamba.kyoto.jp/material/files/group/12/20250501_toshikeikakukisei.pdf#page=1"
+            }
+          ]
+        },
+        {
+          "kind": "note",
+          "text": "一覧表の該当欄。"
+        }
+      ]
     },
     {
       "municipality_code": "26463",

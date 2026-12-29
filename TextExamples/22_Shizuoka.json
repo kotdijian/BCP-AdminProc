@@ -920,7 +920,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.shimizu.shizuoka.jp/kodomo/kodomo00039.html",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },
@@ -935,7 +935,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.nagaizumi.lg.jp/soshiki/gyosei/12/713.html",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },
@@ -958,16 +958,45 @@
       "municipality_code": "22424",
       "municipality_name": "吉田町",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-30",
       "heading_text": "22424　吉田町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.town.yoshida.shizuoka.jp/3003.htm",
-        "additional_check_url": null,
-        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
+        "additional_check_url": "https://www.town.yoshida.shizuoka.jp/secure/5850/%E5%90%89%E7%94%B0%E7%94%BA%E5%A4%AA%E9%99%BD%E5%85%89%E7%99%BA%E9%9B%BB%E8%A8%AD%E5%82%99%E3%81%AE%E9%81%A9%E6%AD%A3%E5%B0%8E%E5%85%A5%E3%81%AB%E5%90%91%E3%81%91%E3%81%9F%E3%82%AC%E3%82%A4%E3%83%89%E3%83%A9%E3%82%A4%E3%83%B3.pdf#page=19",
+        "source_status": "再検索・原文収録（対象限定）"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "吉田町太陽光発電設備の適正導入に向けたガイドライン",
+          "links": [
+            {
+              "text": "吉田町太陽光発電設備の適正導入に向けたガイドライン",
+              "url": "https://www.town.yoshida.shizuoka.jp/secure/5850/%E5%90%89%E7%94%B0%E7%94%BA%E5%A4%AA%E9%99%BD%E5%85%89%E7%99%BA%E9%9B%BB%E8%A8%AD%E5%82%99%E3%81%AE%E9%81%A9%E6%AD%A3%E5%B0%8E%E5%85%A5%E3%81%AB%E5%90%91%E3%81%91%E3%81%9F%E3%82%AC%E3%82%A4%E3%83%89%E3%83%A9%E3%82%A4%E3%83%B3.pdf#page=19"
+            }
+          ]
+        },
+        {
+          "kind": "source_type",
+          "text": "PDF"
+        },
+        {
+          "kind": "excerpt",
+          "text": "埋蔵文化財とは、地中に埋もれている文化財のことであり、それを包蔵している土地のことを埋蔵文化財包蔵地（遺跡）と呼んでいる。文化財保護法では周知の埋蔵文化財包蔵地の範囲内で建築・土木工事等を行う場合の事前届出等の手続き及び工事中に遺跡を発見した場合の届出等の手続きを定めている。周知の埋蔵文化財包蔵地の状況及び工事内容によっては、記録保存のための本発掘調査が必要となる場合があるため、工事計画段階から事業予定地の町文化財所管課に情報提供すること。",
+          "links": [
+            {
+              "text": "PDF",
+              "url": "https://www.town.yoshida.shizuoka.jp/secure/5850/%E5%90%89%E7%94%B0%E7%94%BA%E5%A4%AA%E9%99%BD%E5%85%89%E7%99%BA%E9%9B%BB%E8%A8%AD%E5%82%99%E3%81%AE%E9%81%A9%E6%AD%A3%E5%B0%8E%E5%85%A5%E3%81%AB%E5%90%91%E3%81%91%E3%81%9F%E3%82%AC%E3%82%A4%E3%83%89%E3%83%A9%E3%82%A4%E3%83%B3.pdf#page=19"
+            }
+          ]
+        },
+        {
+          "kind": "note",
+          "text": "太陽光発電設備に関する計画段階の情報提供。"
+        }
+      ]
     },
     {
       "municipality_code": "22429",

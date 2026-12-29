@@ -1,0 +1,52 @@
+{
+  "uid": "27382",
+  "time": "2026-12-30T01:35:29+09:00",
+  "query": "site:www.town.kanan.osaka.jp \"河南町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "ok",
+  "count": 1,
+  "hits": [
+    {
+      "title": "<8D4C95F182A982C882F132303235944E31308C8E3633342E706466>",
+      "rank": 1,
+      "url": "https://www.town.kanan.osaka.jp/material/files/group/1/202510kouhou.pdf#page=18",
+      "reason": "本文確認範囲で採録見送り。選択資料を優先"
+    }
+  ],
+  "views": [
+    {
+      "rank": 1,
+      "time": "2026-12-30T01:35:30+09:00",
+      "method": "web.open 検索結果参照",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "decision": {
+    "rank": -1,
+    "title": "河南町公開型GIS「かなんマップ」",
+    "quote": "各地図（台帳）の内容については、以下の担当課へお問い合わせください。\n〔略〕\n埋蔵文化財包蔵地　生涯まなぶ課",
+    "note": "地図内容に関する問い合わせ先。"
+  },
+  "prior": {
+    "url": "https://www.town.kanan.osaka.jp/soshiki/seisakusoumubu/somuka/oshirase/7615.html",
+    "time": "2026-12-30T01:35:28+09:00",
+    "method": "curl + HTMLParser",
+    "ocr_pages": [],
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.town.kanan.osaka.jp/soshiki/seisakusoumubu/somuka/oshirase/7615.html",
+    "sha256": "de41c71ee1569cc6933616cdad5dcf5773b37f83436c55ab1fddade22a93db91",
+    "content_type": "text/html",
+    "curl_code": 0,
+    "pages": 1,
+    "matches": 1,
+    "match_pages": [
+      1
+    ]
+  }
+}

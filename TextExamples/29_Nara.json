@@ -238,16 +238,45 @@
       "municipality_code": "29207",
       "municipality_name": "五條市",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-30",
       "heading_text": "29207　五條市（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.city.gojo.lg.jp/kankou/event/16232.html",
-        "additional_check_url": null,
-        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
+        "additional_check_url": "https://www.city.gojo.lg.jp/section/reiki_int/reiki_honbun/k408RG00000419.html",
+        "source_status": "再検索・原文収録（対象限定）"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "五條市宅地開発事業指導要綱 第19条",
+          "links": [
+            {
+              "text": "五條市宅地開発事業指導要綱 第19条",
+              "url": "https://www.city.gojo.lg.jp/section/reiki_int/reiki_honbun/k408RG00000419.html"
+            }
+          ]
+        },
+        {
+          "kind": "source_type",
+          "text": "ウェブ資料"
+        },
+        {
+          "kind": "excerpt",
+          "text": "第19条　開発者は、旧跡、埋蔵文化財、包蔵地及びその周辺において開発事業を行う場合は、整備基準に基づく処置等について、市教育委員会の指導に基づき、開発者の責任において調査、保存等の対策を講じなければならない。",
+          "links": [
+            {
+              "text": "ウェブ資料",
+              "url": "https://www.city.gojo.lg.jp/section/reiki_int/reiki_honbun/k408RG00000419.html"
+            }
+          ]
+        },
+        {
+          "kind": "note",
+          "text": "指導要綱の対象となる開発。周辺を含む。"
+        }
+      ]
     },
     {
       "municipality_code": "29208",
