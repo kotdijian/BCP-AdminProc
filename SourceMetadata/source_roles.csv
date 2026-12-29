@@ -1663,6 +1663,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 04606,04606-S0002,prefecture_reference,,,,additional_39,288,0,,unknown,
 04606,04606-S0003,prefecture_reference_2,,,,additional_39,288,0,,unknown,
 04606,04606-S0004,article93_evidence,,県公式資料・他の特例要照合,2026-12-29,reclassified_municipality,288,0,,unknown,
+04606,04606-S0001,additional_check,文化財／南三陸町,再検索・原文収録（対象限定）,2026-12-30,,,1,A2-20261230-07 指定文化財と遺跡の現状変更に係る事前相談。,automatic,2026-12-30
 05000,05000-S0001,primary,秋田県遺跡地図情報ガイド | 秋田県遺跡地図情報,入口・抄録併用,,national_prefecture,6,0,,unknown,
 05000,05000-S0001,collected_in_reclassification,,既収集要旨に基づく暫定,,reclassified_prefecture,6,0,,unknown,
 05000,05000-S0002,article93_evidence,,法令原則のみ,2026-12-29,reclassified_prefecture,6,0,,unknown,
@@ -1768,6 +1769,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 05363,05363-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,308,0,,unknown,
 05363,05363-S0002,prefecture_reference,,,,additional_39,308,0,,unknown,
 05363,05363-S0003,article93_evidence,,未確認,2026-12-29,reclassified_municipality,308,0,,unknown,
+05363,05363-S0004,additional_check,平成27年八郎潟町議会6月定例会 会議録 第1日目,再検索・原文収録（対象限定）,2026-12-30,,,1,A2-20261230-07 PDF15頁。当時の議会答弁。浦城趾の建設計画を例に届出経路を説明。,automatic,2026-12-30
 05366,05366-S0001,primary,教育委員会 - 秋田県井川町公式ホームページ,照会文未確認,2026-12-28,additional_39,309,0,,unknown,
 05366,05366-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,309,0,,unknown,
 05366,05366-S0002,prefecture_reference,,,,additional_39,309,0,,unknown,

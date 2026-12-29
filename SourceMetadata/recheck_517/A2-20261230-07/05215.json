@@ -1,0 +1,37 @@
+{
+  "uid": "05215",
+  "time": "2026-12-30T01:30:37+09:00",
+  "query": "site:www.city.semboku.akita.jp \"仙北市\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "ok",
+  "count": 1,
+  "hits": [
+    {
+      "title": "仙北市文書事務取扱規程",
+      "rank": 1,
+      "url": "https://www.city.semboku.akita.jp/reiki/H417902200006/H417902200006_j.html",
+      "reason": "検索表示から案内候補を特定できず"
+    }
+  ],
+  "views": [],
+  "prior": {
+    "url": "https://www.city.semboku.akita.jp/government/mayor/documents/20260218_siseihosin.pdf#page=19",
+    "time": "2026-12-30T01:30:37+09:00",
+    "method": "curl + pdftotext -layout",
+    "ocr_pages": [],
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.city.semboku.akita.jp/government/mayor/documents/20260218_siseihosin.pdf#page=19",
+    "sha256": "61e93bb16f973a4c1a937e5c0db1283b8b802854fe714eef1bffb7a2f2ccf42d",
+    "content_type": "application/pdf",
+    "curl_code": 0,
+    "pages": 22,
+    "matches": 1,
+    "match_pages": [
+      19
+    ]
+  },
+  "decision": {
+    "note": "元資料の該当箇所・前後を抽出。代替検索1件。調査実績"
+  }
+}

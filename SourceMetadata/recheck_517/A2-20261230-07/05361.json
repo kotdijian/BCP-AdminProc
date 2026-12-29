@@ -1,0 +1,30 @@
+{
+  "uid": "05361",
+  "time": "2026-12-30T01:30:37+09:00",
+  "query": "site:www.town.gojome.akita.jp \"五城目町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "zero",
+  "count": 0,
+  "hits": [],
+  "views": [],
+  "prior": {
+    "url": "https://www.town.gojome.akita.jp/up/files/town/gikai/kaigiroku/%E7%AC%AC%EF%BC%94%E5%9B%9E%E5%AE%9A%E4%BE%8B%E4%BC%9A%20%E7%AC%AC%EF%BC%93%E5%8F%B7%EF%BC%88%EF%BC%91%EF%BC%92%E6%9C%88%EF%BC%91%EF%BC%91%E6%97%A5%EF%BC%89%281%29.pdf#page=45",
+    "time": "2026-12-30T01:30:37+09:00",
+    "method": "curl + pdftotext -layout",
+    "ocr_pages": [],
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.town.gojome.akita.jp/up/files/town/gikai/kaigiroku/%E7%AC%AC%EF%BC%94%E5%9B%9E%E5%AE%9A%E4%BE%8B%E4%BC%9A%20%E7%AC%AC%EF%BC%93%E5%8F%B7%EF%BC%88%EF%BC%91%EF%BC%92%E6%9C%88%EF%BC%91%EF%BC%91%E6%97%A5%EF%BC%89%281%29.pdf#page=45",
+    "sha256": "6fe0167fd45828fe58c1aacab1e0d760100387d50112cfff9df5bf7770a4643c",
+    "content_type": "application/pdf",
+    "curl_code": 0,
+    "pages": 50,
+    "matches": 1,
+    "match_pages": [
+      45
+    ]
+  },
+  "decision": {
+    "note": "元資料の該当箇所・前後を抽出。代替検索0件。試掘費の予算"
+  }
+}

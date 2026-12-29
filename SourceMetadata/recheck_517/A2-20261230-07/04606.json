@@ -1,0 +1,80 @@
+{
+  "uid": "04606",
+  "time": "2026-12-30T01:30:37+09:00",
+  "query": "site:www.town.minamisanriku.miyagi.jp \"南三陸町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "ok",
+  "count": 3,
+  "hits": [
+    {
+      "title": "文化財／南三陸町",
+      "rank": 1,
+      "url": "https://www.town.minamisanriku.miyagi.jp/soshiki/1014/12/1/1410.html",
+      "reason": "指定文化財と遺跡の現状変更に係る事前相談。"
+    },
+    {
+      "title": "「南三陸町自然環境等と再生可能エネルギー発電事業との調和に関する条例」に係る説明",
+      "rank": 2,
+      "url": "https://www.town.minamisanriku.miyagi.jp/material/files/group/7/20230621-154026.pdf#page=2",
+      "reason": "本文確認範囲で採録見送り。選択資料を優先"
+    },
+    {
+      "title": "南三陸町自然環境等と再生可能エネルギー発電事業との調和に関する条例施行規則",
+      "rank": 3,
+      "url": "https://www.town.minamisanriku.miyagi.jp/section/reiki_int/reiki_honbun/r231RG00001010.html",
+      "reason": "候補上限外"
+    }
+  ],
+  "views": [
+    {
+      "rank": 1,
+      "time": "2026-12-30T01:30:38+09:00",
+      "method": "web.open 検索結果参照",
+      "status": "ok",
+      "content_type": "text/html",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    },
+    {
+      "rank": 2,
+      "time": "2026-12-30T01:30:38+09:00",
+      "method": "web.open 検索結果参照",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "decision": {
+    "rank": 1,
+    "title": "文化財／南三陸町",
+    "quote": "南三陸町には50件の指定文化財と96箇所の遺跡（埋蔵文化財包蔵地）が存在します。\nこれらは文化財保護法等によって保護されており、現状を変更しようとする場合は許可申請や届出等の手続きが必要になります。\n内容によっては許可されないことがありますし、仮に無許可や無届で現状を変更した場合、処罰の対象ともなりますので、必ず事前にご相談ください。",
+    "note": "指定文化財と遺跡の現状変更に係る事前相談。"
+  },
+  "prior": {
+    "url": "https://www.town.minamisanriku.miyagi.jp/material/files/group/3/20240411-172939.pdf#page=33",
+    "time": "2026-12-30T01:30:37+09:00",
+    "method": "curl + pdftotext -layout",
+    "ocr_pages": [],
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.town.minamisanriku.miyagi.jp/material/files/group/3/20240411-172939.pdf#page=33",
+    "sha256": "69eae52533bffb4ffab962c363bfa43b009e531de6a94a67687d88f3ecd5eca9",
+    "content_type": "application/pdf",
+    "curl_code": 0,
+    "pages": 51,
+    "matches": 16,
+    "match_pages": [
+      1,
+      6,
+      18,
+      19,
+      32,
+      33
+    ]
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "uid": "05303",
+  "time": "2026-12-30T01:30:37+09:00",
+  "query": "site:www.town.kosaka.akita.jp \"小坂町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "ok",
+  "count": 3,
+  "hits": [
+    {
+      "title": "１．指定等文化",
+      "rank": 1,
+      "url": "https://www.town.kosaka.akita.jp/material/files/group/20/bunkazaitiikikeikaku_2.pdf#page=13",
+      "reason": "本文確認範囲で採録見送り。遺跡数・文献目録"
+    },
+    {
+      "title": "鹿角市教育委員会・小坂町教育委",
+      "rank": 2,
+      "url": "https://www.town.kosaka.akita.jp/material/files/group/20/bunkazaitiikikeikaku_siryouhen.pdf#page=32",
+      "reason": "本文確認範囲で採録見送り。遺跡数・文献目録"
+    },
+    {
+      "title": "②外貨獲得と近代日本の国際化に貢献した観光産業草創期の歩みを物語る近代化産業遺産群［構成する文化資産：十和田ホテル］",
+      "rank": 3,
+      "url": "https://www.town.kosaka.akita.jp/material/files/group/20/bunkazaitiikikeikaku_honpen.pdf#page=59",
+      "reason": "既存資料と同一URL"
+    }
+  ],
+  "views": [
+    {
+      "rank": 1,
+      "time": "2026-12-30T01:30:38+09:00",
+      "method": "web.open 検索結果参照",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    },
+    {
+      "rank": 2,
+      "time": "2026-12-30T01:30:38+09:00",
+      "method": "web.open 検索結果参照",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "prior": {
+    "url": "https://www.town.kosaka.akita.jp/material/files/group/20/bunkazaitiikikeikaku_honpen.pdf#page=59",
+    "time": "2026-12-30T01:30:37+09:00",
+    "method": "curl + pdftotext -layout",
+    "ocr_pages": [],
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.town.kosaka.akita.jp/material/files/group/20/bunkazaitiikikeikaku_honpen.pdf#page=59",
+    "sha256": "9a1b48cfd898e387ba25e0308c9eb2a47f8f19a2be005e1c2f499cb75f622a61",
+    "content_type": "application/pdf",
+    "curl_code": 0,
+    "pages": 128,
+    "matches": 17,
+    "match_pages": [
+      6,
+      8,
+      59,
+      60,
+      65,
+      68,
+      80,
+      91,
+      92,
+      115,
+      117,
+      124
+    ]
+  },
+  "decision": {
+    "note": "元資料の該当箇所・前後を抽出。代替検索3件。遺跡数・文献目録"
+  }
+}

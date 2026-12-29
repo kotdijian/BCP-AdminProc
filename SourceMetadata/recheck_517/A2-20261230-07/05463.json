@@ -1,0 +1,30 @@
+{
+  "uid": "05463",
+  "time": "2026-12-30T01:30:37+09:00",
+  "query": "site:www.town.ugo.lg.jp \"羽後町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "zero",
+  "count": 0,
+  "hits": [],
+  "views": [],
+  "prior": {
+    "url": "https://www.town.ugo.lg.jp/sightseeing/detail.html?id=357",
+    "time": "2026-12-30T01:30:37+09:00",
+    "method": "curl + HTMLParser",
+    "ocr_pages": [],
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.town.ugo.lg.jp/sightseeing/detail.html",
+    "sha256": "ef3147e8edbc9d17eb425cde3760e76d17911f5dcbdbe7ac0242b03edfd47648",
+    "content_type": "text/html",
+    "curl_code": 0,
+    "pages": 1,
+    "matches": 1,
+    "match_pages": [
+      1
+    ]
+  },
+  "decision": {
+    "note": "元資料の該当箇所・前後を抽出。代替検索0件。沿革"
+  }
+}

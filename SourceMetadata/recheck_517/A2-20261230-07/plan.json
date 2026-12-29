@@ -1,0 +1,30 @@
+{
+  "batch_id": "A2-20261230-07",
+  "base": "769c017473d10a4c27e1ec5db494a6faeb9994d2",
+  "group": "A2",
+  "scope": "前回候補URLを再取得し埋蔵文化財・包蔵地の前後や表を確認。公式ドメインで代替資料を各1式上位5件、関連性上位2資料まで本文確認。同一資料は再取得の補完に使用。検索断片のみの採録不可。取得不能・未確定は留保。",
+  "references": {
+    "04341": "https://www.town.marumori.miyagi.jp/common/img/content/content_20231227_113618.pdf#page=35",
+    "04606": "https://www.town.minamisanriku.miyagi.jp/material/files/group/3/20240411-172939.pdf#page=33",
+    "05211": "https://www.city.katagami.lg.jp/material/files/group/4/sekkeihenkou20180313.pdf#page=5",
+    "05215": "https://www.city.semboku.akita.jp/government/mayor/documents/20260218_siseihosin.pdf#page=19",
+    "05303": "https://www.town.kosaka.akita.jp/material/files/group/20/bunkazaitiikikeikaku_honpen.pdf#page=59",
+    "05327": "https://www.vill.kamikoani.akita.jp/div/kensetsu/pdf/koukyoukouji/H29-4sekkeihenkougaidorain.pdf#page=19",
+    "05361": "https://www.town.gojome.akita.jp/up/files/town/gikai/kaigiroku/%E7%AC%AC%EF%BC%94%E5%9B%9E%E5%AE%9A%E4%BE%8B%E4%BC%9A%20%E7%AC%AC%EF%BC%93%E5%8F%B7%EF%BC%88%EF%BC%91%EF%BC%92%E6%9C%88%EF%BC%91%EF%BC%91%E6%97%A5%EF%BC%89%281%29.pdf#page=45",
+    "05363": "https://www.town.hachirogata.akita.jp/_res/projects/default_project/_page_/001/001/952/1001952_001.pdf#page=15",
+    "05463": "https://www.town.ugo.lg.jp/sightseeing/detail.html?id=357",
+    "05464": "https://vill.higashinaruse.lg.jp/wp-content/uploads/2022/11/H30sekkeihenkouguideline.pdf#page=18"
+  },
+  "queries": {
+    "04341": "site:www.town.marumori.miyagi.jp \"丸森町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "04606": "site:www.town.minamisanriku.miyagi.jp \"南三陸町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "05211": "site:www.city.katagami.lg.jp \"潟上市\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "05215": "site:www.city.semboku.akita.jp \"仙北市\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "05303": "site:www.town.kosaka.akita.jp \"小坂町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "05327": "site:www.vill.kamikoani.akita.jp \"上小阿仁村\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "05361": "site:www.town.gojome.akita.jp \"五城目町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "05363": "site:www.town.hachirogata.akita.jp \"八郎潟町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "05463": "site:www.town.ugo.lg.jp \"羽後町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "05464": "site:vill.higashinaruse.lg.jp \"東成瀬村\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)"
+  }
+}

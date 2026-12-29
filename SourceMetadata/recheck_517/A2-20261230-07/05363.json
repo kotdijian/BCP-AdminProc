@@ -1,0 +1,46 @@
+{
+  "uid": "05363",
+  "time": "2026-12-30T01:30:37+09:00",
+  "query": "site:www.town.hachirogata.akita.jp \"八郎潟町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "ok",
+  "count": 2,
+  "hits": [
+    {
+      "title": "000面付2.indd",
+      "rank": 1,
+      "url": "https://www.town.hachirogata.akita.jp/_res/projects/default_project/_page_/001/002/062/1002062_001.pdf#page=7",
+      "reason": "検索表示から案内候補を特定できず"
+    },
+    {
+      "title": "八郎潟広報R4年4月号",
+      "rank": 2,
+      "url": "https://www.town.hachirogata.akita.jp/_res/projects/default_project/_page_/001/003/214/kouhou_r404.pdf#page=13",
+      "reason": "検索表示から案内候補を特定できず"
+    }
+  ],
+  "views": [],
+  "decision": {
+    "rank": -1,
+    "title": "平成27年八郎潟町議会6月定例会 会議録 第1日目",
+    "quote": "二つ目の浦城趾の史跡調査についてですが、埋蔵文化財の包蔵地内での建設・土木工事等何も計画されていない時点で、町で埋蔵文化財包蔵地内全域を試掘・発掘調査することはありません。例えば、ＮＰＯのほうで、東屋等の建設計画がある場合は、工事に入る６０日前までに計画書を添えて町に届けていただいて、町ではその工事計画・内容等を審査した上で、町としての意見を付けて県に進達します。それを受けて県では、「遺跡への影響がでないように慎重に工事してもらう必要あり」とか、「工事の際は，町の職員の立ち合いが必要」とか、「工事の前に発掘調査が必要」などの診断結果を、町をとおしてＮＰＯに通知しますので、その指示により工事を進めることになります。",
+    "note": "PDF15頁。当時の議会答弁。浦城趾の建設計画を例に届出経路を説明。"
+  },
+  "prior": {
+    "url": "https://www.town.hachirogata.akita.jp/_res/projects/default_project/_page_/001/001/952/1001952_001.pdf#page=15",
+    "time": "2026-12-30T01:30:37+09:00",
+    "method": "curl + pdftotext -layout",
+    "ocr_pages": [],
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.town.hachirogata.akita.jp/_res/projects/default_project/_page_/001/001/952/1001952_001.pdf#page=15",
+    "sha256": "8cebdb1c001b6f1b0ce229015a7822c991a0fff9528c60536b38ce131743505d",
+    "content_type": "application/pdf",
+    "curl_code": 0,
+    "pages": 51,
+    "matches": 2,
+    "match_pages": [
+      15
+    ]
+  }
+}

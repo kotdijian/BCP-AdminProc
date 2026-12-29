@@ -1,0 +1,74 @@
+{
+  "uid": "04341",
+  "time": "2026-12-30T01:30:37+09:00",
+  "query": "site:www.town.marumori.miyagi.jp \"丸森町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "ok",
+  "count": 5,
+  "hits": [
+    {
+      "title": "■学校教育支援事業実績",
+      "rank": 1,
+      "url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20231227_113618.pdf#page=18",
+      "reason": "既存資料と同一URL"
+    },
+    {
+      "title": "執行の状況の点検及び評価報告",
+      "rank": 2,
+      "url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20221223_173851.pdf#page=33",
+      "reason": "本文確認範囲で採録見送り。調査件数"
+    },
+    {
+      "title": "丸森町文化財保護条例施行規則",
+      "rank": 3,
+      "url": "https://www.town.marumori.miyagi.jp/reiki/reiki_honbun/c218RG00000688.html",
+      "reason": "検索表示から案内候補を特定できず"
+    },
+    {
+      "title": "丸森町再生可能エネルギー発電設備の設置の規制に関する条例",
+      "rank": 4,
+      "url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20220120_152322.pdf#page=3",
+      "reason": "検索表示から案内候補を特定できず"
+    },
+    {
+      "title": "丸森町再生可能エネルギー発電設備の設置の規制に関する条例",
+      "rank": 5,
+      "url": "https://www.town.marumori.miyagi.jp/reiki/reiki_honbun/c218RG00001139.html",
+      "reason": "検索表示から案内候補を特定できず"
+    }
+  ],
+  "views": [
+    {
+      "rank": 2,
+      "time": "2026-12-30T01:30:38+09:00",
+      "method": "web.open 検索結果参照",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "prior": {
+    "url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20231227_113618.pdf#page=35",
+    "time": "2026-12-30T01:30:37+09:00",
+    "method": "curl + pdftotext -layout",
+    "ocr_pages": [],
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.town.marumori.miyagi.jp/common/img/content/content_20231227_113618.pdf#page=35",
+    "sha256": "1b869844918f16d6b428deed6bf25b2e580b17e68325b47ebdbc37ae21f3197b",
+    "content_type": "application/pdf",
+    "curl_code": 0,
+    "pages": 37,
+    "matches": 3,
+    "match_pages": [
+      18,
+      35
+    ]
+  },
+  "decision": {
+    "note": "元資料の該当箇所・前後を抽出。代替検索5件。調査件数"
+  }
+}

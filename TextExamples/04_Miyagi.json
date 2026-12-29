@@ -666,7 +666,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.marumori.miyagi.jp/town/detail.php?content=430",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },
@@ -1092,16 +1092,45 @@
       "municipality_code": "04606",
       "municipality_name": "南三陸町",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-30",
       "heading_text": "04606　南三陸町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.town.minamisanriku.miyagi.jp/soshiki/1014/12/1/1410.html",
-        "additional_check_url": null,
-        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
+        "additional_check_url": "https://www.town.minamisanriku.miyagi.jp/soshiki/1014/12/1/1410.html",
+        "source_status": "再検索・原文収録（対象限定）"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "文化財／南三陸町",
+          "links": [
+            {
+              "text": "文化財／南三陸町",
+              "url": "https://www.town.minamisanriku.miyagi.jp/soshiki/1014/12/1/1410.html"
+            }
+          ]
+        },
+        {
+          "kind": "source_type",
+          "text": "ウェブ資料"
+        },
+        {
+          "kind": "excerpt",
+          "text": "南三陸町には50件の指定文化財と96箇所の遺跡（埋蔵文化財包蔵地）が存在します。\nこれらは文化財保護法等によって保護されており、現状を変更しようとする場合は許可申請や届出等の手続きが必要になります。\n内容によっては許可されないことがありますし、仮に無許可や無届で現状を変更した場合、処罰の対象ともなりますので、必ず事前にご相談ください。",
+          "links": [
+            {
+              "text": "ウェブ資料",
+              "url": "https://www.town.minamisanriku.miyagi.jp/soshiki/1014/12/1/1410.html"
+            }
+          ]
+        },
+        {
+          "kind": "note",
+          "text": "指定文化財と遺跡の現状変更に係る事前相談。"
+        }
+      ]
     }
   ],
   "municipality_count": 35

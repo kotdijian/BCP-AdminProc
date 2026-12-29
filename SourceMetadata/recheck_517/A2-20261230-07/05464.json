@@ -1,0 +1,30 @@
+{
+  "uid": "05464",
+  "time": "2026-12-30T01:30:37+09:00",
+  "query": "site:vill.higashinaruse.lg.jp \"東成瀬村\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "zero",
+  "count": 0,
+  "hits": [],
+  "views": [],
+  "prior": {
+    "url": "https://vill.higashinaruse.lg.jp/wp-content/uploads/2022/11/H30sekkeihenkouguideline.pdf#page=18",
+    "time": "2026-12-30T01:30:37+09:00",
+    "method": "curl + pdftotext -layout",
+    "ocr_pages": [],
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://vill.higashinaruse.lg.jp/wp-content/uploads/2022/11/H30sekkeihenkouguideline.pdf#page=18",
+    "sha256": "06af272f6967a2a19b7a51d6ae47a60b16dcb7e984991b34898183f952163ab9",
+    "content_type": "application/pdf",
+    "curl_code": 0,
+    "pages": 20,
+    "matches": 1,
+    "match_pages": [
+      18
+    ]
+  },
+  "decision": {
+    "note": "元資料の該当箇所・前後を抽出。代替検索0件。施工条件明示"
+  }
+}
