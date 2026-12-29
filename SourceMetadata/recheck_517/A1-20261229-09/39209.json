@@ -1,0 +1,56 @@
+{
+  "uid": "39209",
+  "time": "2026-12-29T23:31:10+09:00",
+  "query": "site:www.city.tosashimizu.kochi.jp 土佐清水市 \"埋蔵文化財\" (開発 OR 工事 OR 照会 OR 事前協議 OR 要綱)",
+  "service": "web.run system2_search_query",
+  "status": "ok",
+  "count": 5,
+  "hits": [
+    {
+      "title": "土佐清水市教育委員会生涯学習課",
+      "rank": 1,
+      "url": "https://www.city.tosashimizu.kochi.jp/fs/4/1/9/3/8/2/_/hist_news_r2_10.pdf#page=1",
+      "reason": "検索結果群の判断：個別遺跡の試掘・開発事例等"
+    },
+    {
+      "title": "第11 号 2020 年9 月4 日(金)発行",
+      "rank": 2,
+      "url": "https://www.city.tosashimizu.kochi.jp/fs/4/1/9/3/8/8/_/hist_news_r2_11.pdf#page=1",
+      "reason": "検索結果群の判断：個別遺跡の試掘・開発事例等"
+    },
+    {
+      "title": "活性化を図ってまいります。さらに、今年の日本ジオパーク認定を目指し、ジオパーク推進に関する費用及び竜串ビジターセンターの管理運営費用として総額で1,306万6,000円を計上、ふるさと魅力推進事業では2億円の寄附金額を見込んだ必要経費として3億407万4,000円を計上するなど、基幹産業の復興と雇用対策全体で約14億円を計上いたしました。",
+      "rank": 3,
+      "url": "https://www.city.tosashimizu.kochi.jp/fs/3/1/2/4/8/0/_/____R3.3.1_________.pdf#page=9",
+      "reason": "検索結果群の判断：個別遺跡の試掘・開発事例等"
+    },
+    {
+      "title": "# 市史編さん便り一覧",
+      "rank": 4,
+      "url": "https://www.city.tosashimizu.kochi.jp/fs/4/1/9/3/6/3/_/hist_news_r3_list.pdf#page=2",
+      "reason": "検索結果群の判断：個別遺跡の試掘・開発事例等"
+    },
+    {
+      "title": "広報とさしみずR4.6.01-18.ai",
+      "rank": 5,
+      "url": "https://www.city.tosashimizu.kochi.jp/fs/4/1/6/2/4/3/_/koho_r04_06.pdf#page=15",
+      "reason": "検索結果群の判断：個別遺跡の試掘・開発事例等"
+    }
+  ],
+  "views": [
+    {
+      "rank": 1,
+      "time": "2026-12-29T23:34:06+09:00",
+      "method": "web.open 検索結果参照",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "decision": {
+    "note": "本文・検索結果の確認範囲で採録なし。個別遺跡の試掘・開発事例等"
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "uid": "43210",
+  "time": "2026-12-29T23:31:11+09:00",
+  "query": "site:www.city.kikuchi.lg.jp 菊池市 \"埋蔵文化財\" (開発 OR 工事 OR 照会 OR 事前協議 OR 要綱)",
+  "service": "web.run system2_search_query",
+  "status": "ok",
+  "count": 5,
+  "hits": [
+    {
+      "title": "令和７年第１回菊池市教育委員会会議録",
+      "rank": 1,
+      "url": "https://www.city.kikuchi.lg.jp/dl/ee4be6852216a1575f138da012c4b5ef.pdf#page=10",
+      "reason": "検索結果群の判断：調査事業・議事録・広報目次より事前調査の流れを優先"
+    },
+    {
+      "title": "○教育長（田中忠彦君）　１点目、２点目の、「確認調査で、どのような埋蔵文化財が確認されたか」と、また、「この報告書の早急な要求について」でございますが、今回の確認調査では、平成１７年度、１８年度の発掘調査で発見されました中世時代の堀の延長部分と、時代的に新しいと思われる柱穴が見つかっております。",
+      "rank": 2,
+      "url": "https://www.city.kikuchi.lg.jp/dl/42bf2c6fa6013f304acf9855593525c2.pdf#page=274",
+      "reason": "検索結果群の判断：調査事業・議事録・広報目次より事前調査の流れを優先"
+    },
+    {
+      "title": "実 施",
+      "rank": 3,
+      "url": "https://www.city.kikuchi.lg.jp/dl/337aa5481e8c41c9164e9ffa70b0d7ff.pdf#page=28",
+      "reason": "検索結果群の判断：調査事業・議事録・広報目次より事前調査の流れを優先"
+    },
+    {
+      "title": "Contents ～今月号の掲載項目～",
+      "rank": 4,
+      "url": "https://www.city.kikuchi.lg.jp/d?q=8d4e6fa079c4b92fdfdf6ede52647612.PDF#page=1",
+      "reason": "検索結果群の判断：調査事業・議事録・広報目次より事前調査の流れを優先"
+    },
+    {
+      "title": "【宅地開発等の事前調査 イメージ】",
+      "rank": 5,
+      "url": "https://www.city.kikuchi.lg.jp/d?q=7bb7cd1a505f8e9e6d0324d6731d47cc.pdf#page=1",
+      "reason": "事前調査の図から文化課の欄と訪問・連絡部分を抜粋。地域開発推進室を介する手順の例。"
+    }
+  ],
+  "views": [
+    {
+      "rank": 4,
+      "time": "2026-12-29T23:34:06+09:00",
+      "method": "web.open 検索結果参照",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    },
+    {
+      "rank": 5,
+      "time": "2026-12-29T23:34:06+09:00",
+      "method": "web.open 検索結果参照",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    },
+    {
+      "rank": 4,
+      "time": "2026-12-29T23:36:05+09:00",
+      "method": "web find",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "decision": {
+    "rank": 5,
+    "title": "宅地開発等の事前調査 イメージ",
+    "quote": "○文化課\n（埋蔵文化財等）\n〔略〕\n④来庁予定日に各課へ訪問\n※メールもしくはFAXを送信された場合は、相互の確認漏れを防ぐために地域開発推進室（0968-41-8171）までご連絡ください。",
+    "note": "事前調査の図から文化課の欄と訪問・連絡部分を抜粋。地域開発推進室を介する手順の例。"
+  }
+}

@@ -273,13 +273,37 @@
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.city.kikuchi.lg.jp/dl/34ea9b1373083bbad791605ac4ea8d96.pdf#page=1",
-        "additional_check_url": null,
-        "source_status": "PDF自動抽出・該当抜粋なし"
+        "additional_check_url": "https://www.city.kikuchi.lg.jp/d?q=7bb7cd1a505f8e9e6d0324d6731d47cc.pdf#page=1",
+        "source_status": "再検索・原文収録（対象限定）"
       },
       "paragraphs": [
         {
+          "kind": "source_title",
+          "text": "宅地開発等の事前調査 イメージ",
+          "links": [
+            {
+              "text": "宅地開発等の事前調査 イメージ",
+              "url": "https://www.city.kikuchi.lg.jp/d?q=7bb7cd1a505f8e9e6d0324d6731d47cc.pdf#page=1"
+            }
+          ]
+        },
+        {
+          "kind": "source_type",
+          "text": "PDF"
+        },
+        {
+          "kind": "excerpt",
+          "text": "○文化課\n（埋蔵文化財等）\n〔略〕\n④来庁予定日に各課へ訪問\n※メールもしくはFAXを送信された場合は、相互の確認漏れを防ぐために地域開発推進室（0968-41-8171）までご連絡ください。",
+          "links": [
+            {
+              "text": "PDF",
+              "url": "https://www.city.kikuchi.lg.jp/d?q=7bb7cd1a505f8e9e6d0324d6731d47cc.pdf#page=1"
+            }
+          ]
+        },
+        {
           "kind": "note",
-          "text": "PDFの抽出テキストから該否照会に関する記載を特定できなかった。図表・画像を含めた記載の有無は未確定。"
+          "text": "事前調査の図から文化課の欄と訪問・連絡部分を抜粋。地域開発推進室を介する手順の例。"
         }
       ]
     },

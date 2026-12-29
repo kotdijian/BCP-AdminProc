@@ -8858,6 +8858,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 41327,41327-S0004,article93_evidence,,県公式資料・他の特例要照合,2026-12-29,reclassified_municipality,1539,0,,unknown,
 41327,41327-S0005,department_evidence,,担当課一覧確認,2026-12-29,reclassified_municipality,1539,0,,unknown,
 41327,41327-S0001,municipality_pdf_recheck,吉野ヶ里町　関連資料・探索先（資料名要確認）,PDF自動抽出・該当抜粋なし,2026-12-29,,,1,初回は原文未抽出。PDF全25頁からテキストを抽出。抽出テキストから収録対象の記載を特定できず。,automatic,2026-12-29
+41327,41327-S0006,additional_check,埋蔵文化財等の所在の有無及びその取扱いについて（照会）記入例,再検索・原文収録（対象限定）,2026-12-29,,,1,A1-20261229-09 工事主体が町教育委員会教育長宛てに照会する記入例。提出前の記入内容確認の依頼を含む。全開発に照会を求める根拠とはしない。,automatic,2026-12-29
 41341,41341-S0001,primary,埋蔵文化財の取り扱い（土木工事・建築工事を行うには・・・） / 基山町,本文抽出・暫定,2026-12-28,additional_39,1197,0,,unknown,
 41341,41341-S0001,collected_in_reclassification,,本文抽出・暫定,,reclassified_municipality,1540,0,,unknown,
 41341,41341-S0002,related,,,,additional_39,1197,0,,unknown,
@@ -9083,6 +9084,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 43210,43210-S0002,prefecture_reference,,,,additional_39,1234,0,,unknown,
 43210,43210-S0003,article93_evidence,,未確認,2026-12-29,reclassified_municipality,1577,0,,unknown,
 43210,43210-S0001,municipality_pdf_recheck,菊池市内国・県・市指定登録文化財,PDF自動抽出・該当抜粋なし,2026-12-29,,,1,初回は原文未抽出。PDF全4頁からテキストを抽出。抽出テキストから収録対象の記載を特定できず。,automatic,2026-12-29
+43210,43210-S0004,additional_check,宅地開発等の事前調査 イメージ,再検索・原文収録（対象限定）,2026-12-29,,,1,A1-20261229-09 事前調査の図から文化課の欄と訪問・連絡部分を抜粋。地域開発推進室を介する手順の例。,automatic,2026-12-29
 43211,43211-S0001,primary,令和４年度教育に関する事務の管理及び執行の,照会文未確認,2026-12-28,additional_39,1235,0,,unknown,
 43211,43211-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,1578,0,,unknown,
 43211,43211-S0002,prefecture_reference,,,,additional_39,1235,0,,unknown,
@@ -9452,6 +9454,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 45401,45401-S0003,prefecture_reference_2,,,,additional_39,1303,0,,unknown,
 45401,45401-S0004,article93_evidence,,未確認,2026-12-29,reclassified_municipality,1646,0,,unknown,
 45401,45401-S0001,municipality_pdf_recheck,令和６年第10 回高鍋町教育委員会定例会議事録,PDF自動抽出・該当抜粋なし,2026-12-29,,,1,初回は原文未抽出。PDF全3頁からテキストを抽出。抽出テキストから収録対象の記載を特定できず。,automatic,2026-12-29
+45401,45401-S0005,additional_check,高鍋町議会会議録 社会教育課長答弁（花守山計画）,再検索・原文収録（対象限定）,2026-12-29,,,1,A1-20261229-09 個別計画への答弁中、古墳周辺等での計画段階の協議に関する一般説明。現行手続は未確認。,automatic,2026-12-29
 45402,45402-S0001,primary,埋蔵文化財に関する手続き／新富町,本文抽出・暫定,2026-12-28,additional_39,1304,0,,unknown,
 45402,45402-S0001,collected_in_reclassification,,本文抽出・暫定,,reclassified_municipality,1647,0,,unknown,
 45402,45402-S0002,related,,,,additional_39,1304,0,,unknown,

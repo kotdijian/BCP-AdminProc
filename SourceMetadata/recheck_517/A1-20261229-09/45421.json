@@ -1,0 +1,38 @@
+{
+  "uid": "45421",
+  "time": "2026-12-29T23:31:11+09:00",
+  "query": "site:www.town.kadogawa.lg.jp 門川町 \"埋蔵文化財\" (開発 OR 工事 OR 照会 OR 事前協議 OR 要綱)",
+  "service": "web.run system2_search_query",
+  "status": "ok",
+  "count": 4,
+  "hits": [
+    {
+      "title": "Microsoft Word - •Ý:ç†\u000eá0:\t0òtmÙ\b2Þ\tdocx.docx",
+      "rank": 1,
+      "url": "https://www.town.kadogawa.lg.jp/news/data/1c7bde74f7e5c681a277aca2d2884ab9_4.pdf#page=6",
+      "reason": "検索結果群の判断：個別事業の条件・調査・施工遅延"
+    },
+    {
+      "title": "表紙は10月22日に行われた町内小学校の運",
+      "rank": 2,
+      "url": "https://www.town.kadogawa.lg.jp/magazine/data/d26fd43df5cb8aba5292749acafa0698.pdf#page=10",
+      "reason": "検索結果群の判断：個別事業の条件・調査・施工遅延"
+    },
+    {
+      "title": "Microsoft Word - \u0010Hˆ•Ý:\u0011å‰",
+      "rank": 3,
+      "url": "https://www.town.kadogawa.lg.jp/download/data/7aea996ab44b8157951ccc9fbdc7ba1a.pdf#page=11",
+      "reason": "検索結果群の判断：個別事業の条件・調査・施工遅延"
+    },
+    {
+      "title": "Microsoft Word - \u0010Hˆ•Ý:\u0011-\b\tô¬¤Éé¤ó\b®\u000e\fŒ(\t.doc",
+      "rank": 4,
+      "url": "https://www.town.kadogawa.lg.jp/download/data/620b5b58cc8740cfa7cc9067df57afce.pdf#page=16",
+      "reason": "検索結果群の判断：個別事業の条件・調査・施工遅延"
+    }
+  ],
+  "views": [],
+  "decision": {
+    "note": "検索結果の確認範囲で採録なし。個別事業の条件・調査・施工遅延"
+  }
+}

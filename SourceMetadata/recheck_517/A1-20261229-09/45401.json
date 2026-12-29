@@ -1,0 +1,70 @@
+{
+  "uid": "45401",
+  "time": "2026-12-29T23:31:11+09:00",
+  "query": "site:www.town.takanabe.lg.jp 高鍋町 \"埋蔵文化財\" (開発 OR 工事 OR 照会 OR 事前協議 OR 要綱)",
+  "service": "web.run system2_search_query",
+  "status": "ok",
+  "count": 5,
+  "hits": [
+    {
+      "title": "令和５年 第１２回 高鍋町農業委員会 総会 議事録",
+      "rank": 1,
+      "url": "https://www.town.takanabe.lg.jp/material/files/group/11/R5nen12.pdf#page=9",
+      "reason": "検索結果群の判断：個別案件の判断・事業計画より計画時の協議に関する答弁を優先"
+    },
+    {
+      "title": "令和４年 第９回 高鍋町農業委員会 総会 議事録",
+      "rank": 2,
+      "url": "https://www.town.takanabe.lg.jp/material/files/group/11/R4dai9tukisokai.pdf#page=6",
+      "reason": "検索結果群の判断：個別案件の判断・事業計画より計画時の協議に関する答弁を優先"
+    },
+    {
+      "title": "～　対話でつながる豊か",
+      "rank": 3,
+      "url": "https://www.town.takanabe.lg.jp/material/files/group/4/6th_late_takanabe_town_comp_plan.pdf#page=38",
+      "reason": "検索結果群の判断：個別案件の判断・事業計画より計画時の協議に関する答弁を優先"
+    },
+    {
+      "title": "Microsoft Word - giji-424-1-4240314.doc",
+      "rank": 4,
+      "url": "https://www.town.takanabe.lg.jp/material/files/group/15/T201211192035090f.pdf#page=22",
+      "reason": "個別計画への答弁中、古墳周辺等での計画段階の協議に関する一般説明。現行手続は未確認。"
+    },
+    {
+      "title": "土地利用計画として１２９．９６㎡の住宅１棟、駐車場として３０．２５㎡、残り１６",
+      "rank": 5,
+      "url": "https://www.town.takanabe.lg.jp/material/files/group/11/R7nen6.pdf#page=15",
+      "reason": "検索結果群の判断：個別案件の判断・事業計画より計画時の協議に関する答弁を優先"
+    }
+  ],
+  "views": [
+    {
+      "rank": 3,
+      "time": "2026-12-29T23:34:06+09:00",
+      "method": "web.open 検索結果参照",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    },
+    {
+      "rank": 4,
+      "time": "2026-12-29T23:34:06+09:00",
+      "method": "web.open 検索結果参照",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "decision": {
+    "rank": 4,
+    "title": "高鍋町議会会議録 社会教育課長答弁（花守山計画）",
+    "quote": "古墳周辺や埋蔵文化財のある場所での土木工事については、計画を策定する段階で、事業者は、高鍋町教育委員会と埋蔵文化財の保存について協議を重ねることになっております。それで、この中で、計画に、必要に応じてですけど、試掘をする必要が出てくる場合があります。この結果をもとに、事業者と埋蔵文化財の保存の協議を行ってまいります。",
+    "note": "個別計画への答弁中、古墳周辺等での計画段階の協議に関する一般説明。現行手続は未確認。"
+  }
+}

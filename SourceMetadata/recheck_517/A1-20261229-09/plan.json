@@ -1,0 +1,20 @@
+{
+  "batch_id": "A1-20261229-09",
+  "base": "7ec95b240ae101655b5508e2649f1d5530fff943",
+  "search_base": "af76f5b6c5d6fda444c110961679952299c0d6b2",
+  "group": "A1",
+  "scope": "公式ドメインの案内・開発手続・例規を横断。旧PDF除外。各1式、上位5件以内、関連する新規候補の本文を各2件まで確認。検索結果だけで採録しない。",
+  "queries": {
+    "39209": "site:www.city.tosashimizu.kochi.jp 土佐清水市 \"埋蔵文化財\" (開発 OR 工事 OR 照会 OR 事前協議 OR 要綱)",
+    "39306": "site:vill.umaji.lg.jp 馬路村 \"埋蔵文化財\" (開発 OR 工事 OR 照会 OR 事前協議 OR 要綱)",
+    "39403": "site:www.town.ochi.kochi.jp 越知町 \"埋蔵文化財\" (開発 OR 工事 OR 照会 OR 事前協議 OR 要綱)",
+    "39410": "site:www.vill.hidaka.kochi.jp 日高村 \"埋蔵文化財\" (開発 OR 工事 OR 照会 OR 事前協議 OR 要綱)",
+    "41327": "site:www.town.yoshinogari.lg.jp 吉野ヶ里町 \"埋蔵文化財\" (開発 OR 工事 OR 照会 OR 事前協議 OR 要綱)",
+    "42308": "site:www.town.togitsu.nagasaki.jp 時津町 \"埋蔵文化財\" (開発 OR 工事 OR 照会 OR 事前協議 OR 要綱)",
+    "43210": "site:www.city.kikuchi.lg.jp 菊池市 \"埋蔵文化財\" (開発 OR 工事 OR 照会 OR 事前協議 OR 要綱)",
+    "45401": "site:www.town.takanabe.lg.jp 高鍋町 \"埋蔵文化財\" (開発 OR 工事 OR 照会 OR 事前協議 OR 要綱)",
+    "45421": "site:www.town.kadogawa.lg.jp 門川町 \"埋蔵文化財\" (開発 OR 工事 OR 照会 OR 事前協議 OR 要綱)",
+    "46490": "site:www.town.kinko.lg.jp 錦江町 \"埋蔵文化財\" (開発 OR 工事 OR 照会 OR 事前協議 OR 要綱)"
+  },
+  "search_scope": "全82件を同じ入力版・検索条件で一括検索し、UID昇順で反映。"
+}

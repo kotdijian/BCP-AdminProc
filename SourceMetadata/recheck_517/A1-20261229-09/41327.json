@@ -1,0 +1,70 @@
+{
+  "uid": "41327",
+  "time": "2026-12-29T23:31:11+09:00",
+  "query": "site:www.town.yoshinogari.lg.jp 吉野ヶ里町 \"埋蔵文化財\" (開発 OR 工事 OR 照会 OR 事前協議 OR 要綱)",
+  "service": "web.run system2_search_query",
+  "status": "ok",
+  "count": 5,
+  "hits": [
+    {
+      "title": "※提出前にFAX(0952-52-2521",
+      "rank": 1,
+      "url": "https://www.town.yoshinogari.lg.jp/material/files/group/8/bunkazai.pdf#page=1",
+      "reason": "検索結果群の判断：届出様式等と区別し、照会の記入例・提出前確認を採録"
+    },
+    {
+      "title": "※提出前にFAX(0952-52-2521",
+      "rank": 2,
+      "url": "https://www.town.yoshinogari.lg.jp/material/files/group/8/bunkazai.pdf#page=2",
+      "reason": "検索結果群の判断：届出様式等と区別し、照会の記入例・提出前確認を採録"
+    },
+    {
+      "title": "※提出前にFAX(0952-52-25",
+      "rank": 3,
+      "url": "https://www.town.yoshinogari.lg.jp/material/files/group/8/kinyuurei.pdf#page=1",
+      "reason": "工事主体が町教育委員会教育長宛てに照会する記入例。提出前の記入内容確認の依頼を含む。全開発に照会を求める根拠とはしない。"
+    },
+    {
+      "title": "豊かな自然の恵みと心ふれあう",
+      "rank": 4,
+      "url": "https://www.town.yoshinogari.lg.jp/material/files/group/31/Yshinogari-cho-kyouiku.pdf#page=27",
+      "reason": "検索結果群の判断：届出様式等と区別し、照会の記入例・提出前確認を採録"
+    },
+    {
+      "title": "各種申請書ダウンロード／吉野ヶ里町",
+      "rank": 5,
+      "url": "https://www.town.yoshinogari.lg.jp/lifeinfo/download/334.html",
+      "reason": "検索結果群の判断：届出様式等と区別し、照会の記入例・提出前確認を採録"
+    }
+  ],
+  "views": [
+    {
+      "rank": 1,
+      "time": "2026-12-29T23:34:06+09:00",
+      "method": "web.open 検索結果参照",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    },
+    {
+      "rank": 3,
+      "time": "2026-12-29T23:34:06+09:00",
+      "method": "web.open 検索結果参照",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "decision": {
+    "rank": 3,
+    "title": "埋蔵文化財等の所在の有無及びその取扱いについて（照会）記入例",
+    "quote": "※提出前にFAX(0952-52-2521)等での記入内容確認をお願いします。\n吉野ヶ里町教育委員会教育長 様\n〔略〕\n埋蔵文化財等の所在の有無及びその取扱いについて（照会）\n下記のとおり      ○□△      として工事を計画しておりますが、計画地内の埋蔵文化財及びその他の文化財の所在の有無とその取扱いについて照会します。",
+    "note": "工事主体が町教育委員会教育長宛てに照会する記入例。提出前の記入内容確認の依頼を含む。全開発に照会を求める根拠とはしない。"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "uid": "39410",
+  "time": "2026-12-29T23:31:11+09:00",
+  "query": "site:www.vill.hidaka.kochi.jp 日高村 \"埋蔵文化財\" (開発 OR 工事 OR 照会 OR 事前協議 OR 要綱)",
+  "service": "web.run system2_search_query",
+  "status": "ok",
+  "count": 5,
+  "hits": [
+    {
+      "title": "東側は民地と接している。",
+      "rank": 1,
+      "url": "https://www.vill.hidaka.kochi.jp/kurashi/files/2024829173321.pdf#page=8",
+      "reason": "検索結果群の判断：事業計画地が範囲外との個別判定"
+    },
+    {
+      "title": "5.6. 自主事業（事業者の自由提案により実施を可能とする）",
+      "rank": 2,
+      "url": "https://www.vill.hidaka.kochi.jp/kurashi/files/2021930151944.pdf#page=6",
+      "reason": "検索結果群の判断：事業計画地が範囲外との個別判定"
+    },
+    {
+      "title": "ア　住戸や共用スペースの配置計画にあたっては、高齢世帯や子育て世帯等の多様な世帯構成の入居者がともに支え合い、交流できるよう配慮する。",
+      "rank": 3,
+      "url": "https://www.vill.hidaka.kochi.jp/kurashi/files/2024813182157.pdf#page=6",
+      "reason": "検索結果群の判断：事業計画地が範囲外との個別判定"
+    },
+    {
+      "title": "日高村",
+      "rank": 4,
+      "url": "https://www.vill.hidaka.kochi.jp/kurashi/files/202472311937.pdf#page=8",
+      "reason": "検索結果群の判断：事業計画地が範囲外との個別判定"
+    },
+    {
+      "title": "h　浸水予想区域：指定無",
+      "rank": 5,
+      "url": "https://www.vill.hidaka.kochi.jp/kurashi/files/2024829173321.pdf#page=7",
+      "reason": "検索結果群の判断：事業計画地が範囲外との個別判定"
+    }
+  ],
+  "views": [],
+  "decision": {
+    "note": "検索結果の確認範囲で採録なし。事業計画地が範囲外との個別判定"
+  }
+}

@@ -346,13 +346,37 @@
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.town.yoshinogari.lg.jp/material/files/group/8/kouhou202501.pdf#page=17",
-        "additional_check_url": null,
-        "source_status": "PDF自動抽出・該当抜粋なし"
+        "additional_check_url": "https://www.town.yoshinogari.lg.jp/material/files/group/8/kinyuurei.pdf#page=1",
+        "source_status": "再検索・原文収録（対象限定）"
       },
       "paragraphs": [
         {
+          "kind": "source_title",
+          "text": "埋蔵文化財等の所在の有無及びその取扱いについて（照会）記入例",
+          "links": [
+            {
+              "text": "埋蔵文化財等の所在の有無及びその取扱いについて（照会）記入例",
+              "url": "https://www.town.yoshinogari.lg.jp/material/files/group/8/kinyuurei.pdf#page=1"
+            }
+          ]
+        },
+        {
+          "kind": "source_type",
+          "text": "PDF"
+        },
+        {
+          "kind": "excerpt",
+          "text": "※提出前にFAX(0952-52-2521)等での記入内容確認をお願いします。\n吉野ヶ里町教育委員会教育長 様\n〔略〕\n埋蔵文化財等の所在の有無及びその取扱いについて（照会）\n下記のとおり      ○□△      として工事を計画しておりますが、計画地内の埋蔵文化財及びその他の文化財の所在の有無とその取扱いについて照会します。",
+          "links": [
+            {
+              "text": "PDF",
+              "url": "https://www.town.yoshinogari.lg.jp/material/files/group/8/kinyuurei.pdf#page=1"
+            }
+          ]
+        },
+        {
           "kind": "note",
-          "text": "PDFの抽出テキストから該否照会に関する記載を特定できなかった。図表・画像を含めた記載の有無は未確定。"
+          "text": "工事主体が町教育委員会教育長宛てに照会する記入例。提出前の記入内容確認の依頼を含む。全開発に照会を求める根拠とはしない。"
         }
       ]
     },
