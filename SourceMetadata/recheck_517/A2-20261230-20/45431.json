@@ -1,0 +1,34 @@
+{
+  "uid": "45431",
+  "time": "2026-12-30T01:40:49+09:00",
+  "query": "site:www.town.miyazaki-misato.lg.jp \"美郷町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "zero",
+  "count": 0,
+  "hits": [],
+  "views": [],
+  "decision": {
+    "rank": -1,
+    "title": "宮崎県 土地利用規制ガイド 令和3年7月",
+    "quote": "周知の埋蔵文化財包蔵地において土木工事等を行おうとする場合は、工事着手の60日前までに所在地を管轄する市町村を経由して、宮崎県教育委員会に届け出ることが義務づけられています。（文化財保護法第93条第１項、第184条第１項６号、文化財保護法施行細則第２条）",
+    "note": "美郷町掲載の県資料。町独自の案内とは区別。"
+  },
+  "prior": {
+    "url": "https://www.town.miyazaki-misato.lg.jp/kiji003608/3_608_966_up_erlz785e.pdf#page=96",
+    "time": "2026-12-30T01:40:48+09:00",
+    "method": "curl + pdftotext -layout",
+    "ocr_pages": [],
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.town.miyazaki-misato.lg.jp/kiji003608/3_608_966_up_erlz785e.pdf#page=96",
+    "sha256": "bf3a05cb3f39dc37226c60cf62ff76c1590ce7aa9029eb313e478e9719640eaa",
+    "content_type": "application/pdf",
+    "curl_code": 0,
+    "pages": 108,
+    "matches": 4,
+    "match_pages": [
+      7,
+      96
+    ]
+  }
+}

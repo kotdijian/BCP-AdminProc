@@ -1,0 +1,30 @@
+{
+  "uid": "46524",
+  "time": "2026-12-30T01:40:49+09:00",
+  "query": "site:www.uken.net \"宇検村\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "zero",
+  "count": 0,
+  "hits": [],
+  "views": [],
+  "prior": {
+    "url": "https://www.uken.net/bunkashinkou/kyoiku-bunka/bunkazai/murashite/ukenson.html",
+    "time": "2026-12-30T01:40:48+09:00",
+    "method": "curl + HTMLParser",
+    "ocr_pages": [],
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.uken.net/bunkashinkou/kyoiku-bunka/bunkazai/murashite/ukenson.html",
+    "sha256": "93720fdaa84d12413e894b9c88fef3b99d703a8c35976fd902606d64093fca66",
+    "content_type": "text/html",
+    "curl_code": 0,
+    "pages": 1,
+    "matches": 2,
+    "match_pages": [
+      1
+    ]
+  },
+  "decision": {
+    "note": "元資料の該当箇所・前後を抽出。代替検索0件。遺跡紹介"
+  }
+}

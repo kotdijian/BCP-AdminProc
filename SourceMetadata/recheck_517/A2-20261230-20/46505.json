@@ -1,0 +1,55 @@
+{
+  "uid": "46505",
+  "time": "2026-12-30T01:40:49+09:00",
+  "query": "site:www.town.yakushima.kagoshima.jp \"屋久島町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "ok",
+  "count": 2,
+  "hits": [
+    {
+      "title": "YAKUSHIMA  TOWN  PUBLIC  INFOR",
+      "rank": 1,
+      "url": "https://www.town.yakushima.kagoshima.jp/material/files/group/1/202508yakushima.pdf#page=4",
+      "reason": "本文確認範囲で採録見送り。個別募集地"
+    },
+    {
+      "title": "尾之間支所庁舎跡地利活用事業に係る",
+      "rank": 2,
+      "url": "https://www.town.yakushima.kagoshima.jp/material/files/group/6/20250627_02_boshuyoko-03.pdf#page=14",
+      "reason": "既存資料と同一URL"
+    }
+  ],
+  "views": [
+    {
+      "rank": 1,
+      "time": "2026-12-30T01:40:50+09:00",
+      "method": "web.open 検索結果参照",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "prior": {
+    "url": "https://www.town.yakushima.kagoshima.jp/material/files/group/6/20250627_02_boshuyoko-03.pdf#page=14",
+    "time": "2026-12-30T01:40:48+09:00",
+    "method": "curl + pdftotext -layout",
+    "ocr_pages": [],
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.town.yakushima.kagoshima.jp/material/files/group/6/20250627_02_boshuyoko-03.pdf#page=14",
+    "sha256": "445d2975ebb4b039512fe08181f44495752df39cfa929c10220d4ccbe2aedccb",
+    "content_type": "application/pdf",
+    "curl_code": 0,
+    "pages": 17,
+    "matches": 2,
+    "match_pages": [
+      14
+    ]
+  },
+  "decision": {
+    "note": "元資料の該当箇所・前後を抽出。代替検索2件。個別募集地"
+  }
+}

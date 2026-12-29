@@ -1,0 +1,30 @@
+{
+  "uid": "46502",
+  "time": "2026-12-30T01:40:49+09:00",
+  "query": "site:town.minamitane.kagoshima.jp \"南種子町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "zero",
+  "count": 0,
+  "hits": [],
+  "views": [],
+  "prior": {
+    "url": "https://tanekan.jp/minamikyoudo/",
+    "time": "2026-12-30T01:40:48+09:00",
+    "method": "curl + HTMLParser",
+    "ocr_pages": [],
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://tanekan.jp/minamikyoudo/",
+    "sha256": "ac1c1451797dcaa1b28c8a41bfdd2622e4998ff4d79b756eb82fc9c35337b4b7",
+    "content_type": "text/html",
+    "curl_code": 0,
+    "pages": 1,
+    "matches": 4,
+    "match_pages": [
+      1
+    ]
+  },
+  "decision": {
+    "note": "元資料の該当箇所・前後を抽出。代替検索0件。施設案内"
+  }
+}

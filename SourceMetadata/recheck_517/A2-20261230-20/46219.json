@@ -1,0 +1,34 @@
+{
+  "uid": "46219",
+  "time": "2026-12-30T01:40:49+09:00",
+  "query": "site:www.city.ichikikushikino.lg.jp \"いちき串木野市\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "zero",
+  "count": 0,
+  "hits": [],
+  "views": [],
+  "supplement": {
+    "method": "pdftoppm 画像確認",
+    "page": 53,
+    "status": "ok",
+    "time": "2026-12-30T01:41:51+09:00"
+  },
+  "prior": {
+    "url": "https://www.city.ichikikushikino.lg.jp/kyosomu1/kyoiku/documents/no4kyouikusinkoukeikaku.pdf#page=53",
+    "time": "2026-12-30T01:40:48+09:00",
+    "method": "curl + pdftotext -layout",
+    "ocr_pages": [],
+    "status": "error",
+    "http": 200,
+    "redirect": "https://www.city.ichikikushikino.lg.jp/kyosomu1/kyoiku/documents/no4kyouikusinkoukeikaku.pdf#page=53",
+    "sha256": "d3e66a090f9df835e021f2eb278047240c305c543d9319a500edb3b8430a51f0",
+    "content_type": "application/pdf",
+    "curl_code": 0,
+    "pages": 1,
+    "matches": 0,
+    "match_pages": []
+  },
+  "decision": {
+    "note": "元資料再抽出不能。代替検索0件。PDF53頁を画像確認。関係機関と連絡し周知する方針のみ"
+  }
+}

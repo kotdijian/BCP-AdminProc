@@ -653,16 +653,45 @@
       "municipality_code": "45431",
       "municipality_name": "美郷町",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-30",
       "heading_text": "45431　美郷町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.town.miyazaki-misato.lg.jp/kiji0036/index.html",
-        "additional_check_url": null,
-        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
+        "additional_check_url": "https://www.town.miyazaki-misato.lg.jp/kiji003608/3_608_966_up_erlz785e.pdf#page=96",
+        "source_status": "再検索・原文収録（対象限定）"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "宮崎県 土地利用規制ガイド 令和3年7月",
+          "links": [
+            {
+              "text": "宮崎県 土地利用規制ガイド 令和3年7月",
+              "url": "https://www.town.miyazaki-misato.lg.jp/kiji003608/3_608_966_up_erlz785e.pdf#page=96"
+            }
+          ]
+        },
+        {
+          "kind": "source_type",
+          "text": "PDF"
+        },
+        {
+          "kind": "excerpt",
+          "text": "周知の埋蔵文化財包蔵地において土木工事等を行おうとする場合は、工事着手の60日前までに所在地を管轄する市町村を経由して、宮崎県教育委員会に届け出ることが義務づけられています。（文化財保護法第93条第１項、第184条第１項６号、文化財保護法施行細則第２条）",
+          "links": [
+            {
+              "text": "PDF",
+              "url": "https://www.town.miyazaki-misato.lg.jp/kiji003608/3_608_966_up_erlz785e.pdf#page=96"
+            }
+          ]
+        },
+        {
+          "kind": "note",
+          "text": "美郷町掲載の県資料。町独自の案内とは区別。"
+        }
+      ]
     },
     {
       "municipality_code": "45441",
@@ -675,7 +704,7 @@
       "source_catalog": {
         "collected_url": "https://www.town-takachiho.jp/top/soshiki/kyoikuiinkai/2/2/kyouiku/index.html",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },
@@ -690,7 +719,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.hinokage.lg.jp/docs/2016031600018/",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },

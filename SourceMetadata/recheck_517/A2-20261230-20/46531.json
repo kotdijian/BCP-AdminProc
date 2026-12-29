@@ -1,0 +1,30 @@
+{
+  "uid": "46531",
+  "time": "2026-12-30T01:40:49+09:00",
+  "query": "site:www.town.amagi.lg.jp \"天城町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "zero",
+  "count": 0,
+  "hits": [],
+  "views": [],
+  "prior": {
+    "url": "https://www.town.amagi.lg.jp/fs/2/0/6/2/7/_/R6___1__2__3_6_.pdf#page=50",
+    "time": "2026-12-30T01:40:48+09:00",
+    "method": "curl + pdftotext -layout",
+    "ocr_pages": [],
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.town.amagi.lg.jp/fs/2/0/6/2/7/_/R6___1__2__3_6_.pdf#page=50",
+    "sha256": "94ff1759a0f8b482a54d76fdf50f5013465bf6e5e08b6bfa34258d6a94849c23",
+    "content_type": "application/pdf",
+    "curl_code": 0,
+    "pages": 58,
+    "matches": 2,
+    "match_pages": [
+      50
+    ]
+  },
+  "decision": {
+    "note": "元資料の該当箇所・前後を抽出。代替検索0件。調査実績"
+  }
+}

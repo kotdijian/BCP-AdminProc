@@ -1,0 +1,85 @@
+{
+  "uid": "46206",
+  "time": "2026-12-30T01:40:49+09:00",
+  "query": "site:www.city.akune.lg.jp \"阿久根市\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "ok",
+  "count": 3,
+  "hits": [
+    {
+      "title": "○　本市には、牛之浜景勝地や阿久根大島、黒之瀬戸の渦潮に代表さ",
+      "rank": 1,
+      "url": "https://www.city.akune.lg.jp/material/files/group/91/masterplan_dai3syo.pdf#page=13",
+      "reason": "本文確認範囲で採録見送り。選択資料を優先"
+    },
+    {
+      "title": "### 児童扶養手当制度とは",
+      "rank": 2,
+      "url": "https://www.city.akune.lg.jp/material/files/group/67/kohoH0208.pdf#page=20",
+      "reason": "過年度の市広報20頁。公共・民間を問わない計画策定前の照会。現行方針への適用は未確認。"
+    },
+    {
+      "title": "<table id=\"e1\">",
+      "rank": 3,
+      "url": "https://www.city.akune.lg.jp/material/files/group/104/5685_5.pdf#page=8",
+      "reason": "既存資料と同一URL"
+    }
+  ],
+  "views": [
+    {
+      "rank": 2,
+      "time": "2026-12-30T01:40:50+09:00",
+      "method": "web.open 検索結果参照",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    },
+    {
+      "rank": 1,
+      "time": "2026-12-30T01:40:50+09:00",
+      "method": "web.open 検索結果参照",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "decision": {
+    "rank": 2,
+    "title": "阿久根市広報 平成2年8月「土木工事する時は埋蔵文化財の照会を」",
+    "quote": "市内で道路建設、宅地造成、工場建設、砂利採取、上下水道整備など土木工事等の計画がある時は、公共・民間の区別なく計画策定前に埋蔵文化財包蔵地の有無について市教育委員会社会教育課に照会してください。",
+    "note": "過年度の市広報20頁。公共・民間を問わない計画策定前の照会。現行方針への適用は未確認。"
+  },
+  "supplement": {
+    "method": "curl + pdftoppm 画像確認",
+    "page": 20,
+    "url": "https://www.city.akune.lg.jp/material/files/group/67/kohoH0208.pdf#page=20",
+    "http": 200,
+    "content_type": "application/pdf",
+    "sha256": "0dc97282a634f0f9c15ffaf017dbca22b54114e8ec04e3b7630c8c6aa87e5783",
+    "time": "2026-12-30T01:41:20+09:00",
+    "status": "ok"
+  },
+  "prior": {
+    "url": "https://www.city.akune.lg.jp/material/files/group/104/5685_5.pdf#page=8",
+    "time": "2026-12-30T01:40:48+09:00",
+    "method": "curl + pdftotext -layout",
+    "ocr_pages": [],
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.city.akune.lg.jp/material/files/group/104/5685_5.pdf#page=8",
+    "sha256": "5d0e90cf7f5218fe98cba43520cebcb38a82ce4a35ede3b2f720b5c22b8dba8b",
+    "content_type": "application/pdf",
+    "curl_code": 0,
+    "pages": 27,
+    "matches": 1,
+    "match_pages": [
+      8
+    ]
+  }
+}
