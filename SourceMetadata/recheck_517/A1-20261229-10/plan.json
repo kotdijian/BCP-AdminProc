@@ -1,0 +1,12 @@
+{
+  "batch_id": "A1-20261229-10",
+  "base": "56c43dd20b617214d3f8f42ccd79ff10edb7fe26",
+  "search_base": "af76f5b6c5d6fda444c110961679952299c0d6b2",
+  "group": "A1",
+  "scope": "公式ドメインの案内・開発手続・例規を横断。旧PDF除外。各1式、上位5件以内、関連する新規候補の本文を各2件まで確認。検索結果だけで採録しない。",
+  "queries": {
+    "47356": "site:www.vill.tonaki.okinawa.jp 渡名喜村 \"埋蔵文化財\" (開発 OR 工事 OR 照会 OR 事前協議 OR 要綱)",
+    "47375": "site:www.vill.tarama.okinawa.jp 多良間村 \"埋蔵文化財\" (開発 OR 工事 OR 照会 OR 事前協議 OR 要綱)"
+  },
+  "search_scope": "全82件を同じ入力版・検索条件で一括検索し、UID昇順で反映。"
+}
