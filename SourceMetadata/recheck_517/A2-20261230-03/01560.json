@@ -1,0 +1,30 @@
+{
+  "uid": "01560",
+  "time": "2026-12-30T01:27:49+09:00",
+  "query": "site:town.takinoue.hokkaido.jp \"滝上町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "zero",
+  "count": 0,
+  "hits": [],
+  "views": [],
+  "prior": {
+    "url": "https://town.takinoue.hokkaido.jp/chosei/oshirase/20250912.html",
+    "time": "2026-12-30T01:27:48+09:00",
+    "method": "curl + HTMLParser",
+    "ocr_pages": [],
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://town.takinoue.hokkaido.jp/chosei/oshirase/20250912.html",
+    "sha256": "791b7cc48e42dd5c1e73f8306fa667782de9396616952e93beae87c1dd5a6e5f",
+    "content_type": "text/html",
+    "curl_code": 0,
+    "pages": 1,
+    "matches": 1,
+    "match_pages": [
+      1
+    ]
+  },
+  "decision": {
+    "note": "元資料の該当箇所・前後を抽出。代替検索0件。会場案内"
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "uid": "01543",
+  "time": "2026-12-30T01:27:49+09:00",
+  "query": "site:www.town.bihoro.hokkaido.jp \"美幌町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "ok",
+  "count": 5,
+  "hits": [
+    {
+      "title": "報 告 書",
+      "rank": 1,
+      "url": "https://www.town.bihoro.hokkaido.jp/uploaded/attachment/9271.pdf#page=73",
+      "reason": "検索表示から案内候補を特定できず"
+    },
+    {
+      "title": "報 告 書",
+      "rank": 2,
+      "url": "https://www.town.bihoro.hokkaido.jp/uploaded/attachment/1498.pdf#page=72",
+      "reason": "検索表示から案内候補を特定できず"
+    },
+    {
+      "title": "会、及びびほろスポーツクラブＢｅｅｔとさらに連携・協働しながら、安全で活動しやすいスポーツ環境づくりを推進してまいります。",
+      "rank": 3,
+      "url": "https://www.town.bihoro.hokkaido.jp/uploaded/attachment/7014.pdf#page=47",
+      "reason": "検索表示から案内候補を特定できず"
+    },
+    {
+      "title": "・子どもの頃から、また、大人になって",
+      "rank": 4,
+      "url": "https://www.town.bihoro.hokkaido.jp/uploaded/attachment/4276.pdf#page=32",
+      "reason": "検索表示から案内候補を特定できず"
+    },
+    {
+      "title": "、町行政と連携しながら取り組んでまいります。新図書館整備は、引き続き、関係者と議論を深めながら、来るべき時期に着手できるよう万全の準備を整えるとともに「誰もが いつでも 集える 魅力的な図書館」として、未来に向けた持続可能な図書館づくりに取り組んでまいります。",
+      "rank": 5,
+      "url": "https://www.town.bihoro.hokkaido.jp/uploaded/attachment/7085.pdf#page=49",
+      "reason": "検索表示から案内候補を特定できず"
+    }
+  ],
+  "views": [],
+  "prior": {
+    "url": "https://www.town.bihoro.hokkaido.jp/uploaded/attachment/6952.pdf#page=39",
+    "time": "2026-12-30T01:27:48+09:00",
+    "method": "curl + pdftotext -layout",
+    "ocr_pages": [],
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.town.bihoro.hokkaido.jp/uploaded/attachment/6952.pdf#page=39",
+    "sha256": "962c4ef2a0ca2927ad7497f6d9033b5693fc485673b741e3944cc231f896f56a",
+    "content_type": "application/pdf",
+    "curl_code": 0,
+    "pages": 57,
+    "matches": 2,
+    "match_pages": [
+      39
+    ]
+  },
+  "decision": {
+    "note": "元資料の該当箇所・前後を抽出。代替検索5件。個別案件の試掘経緯"
+  }
+}

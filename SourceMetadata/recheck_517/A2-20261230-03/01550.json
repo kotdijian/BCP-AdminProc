@@ -1,0 +1,69 @@
+{
+  "uid": "01550",
+  "time": "2026-12-30T01:27:49+09:00",
+  "query": "site:www.town.oketo.hokkaido.jp \"置戸町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "ok",
+  "count": 2,
+  "hits": [
+    {
+      "title": "置戸町太陽光発電施設の適正な設置及び管理に関する条例施行規則",
+      "rank": 1,
+      "url": "https://www.town.oketo.hokkaido.jp/file/contents/2453/19737/kisoku.pdf#page=2",
+      "reason": "本文確認範囲で採録見送り。調査実績・区域列挙"
+    },
+    {
+      "title": "置戸町太陽光発電施設の適正な設置及び管理に関する条例 | 環境 | 町政情報 | 置戸町役場",
+      "rank": 2,
+      "url": "https://www.town.oketo.hokkaido.jp/chosei/kankyou/taiyoukou/",
+      "reason": "本文確認範囲で採録見送り。調査実績・区域列挙"
+    }
+  ],
+  "views": [
+    {
+      "rank": 1,
+      "time": "2026-12-30T01:27:49+09:00",
+      "method": "web.open 検索結果参照",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    },
+    {
+      "rank": 2,
+      "time": "2026-12-30T01:27:49+09:00",
+      "method": "web.open 検索結果参照",
+      "status": "ok",
+      "content_type": "text/html",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "prior": {
+    "url": "https://www.town.oketo.hokkaido.jp/file/contents/1430/12001/202103.pdf#page=61",
+    "time": "2026-12-30T01:27:48+09:00",
+    "method": "curl + pdftotext -layout",
+    "ocr_pages": [],
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.town.oketo.hokkaido.jp/file/contents/1430/12001/202103.pdf#page=61",
+    "sha256": "9a98e48c90ee05956c1b6d98a8b749bf8fae5f1c911ad270e34310f9329b07ba",
+    "content_type": "application/pdf",
+    "curl_code": 0,
+    "pages": 205,
+    "matches": 5,
+    "match_pages": [
+      61,
+      62,
+      172,
+      173
+    ]
+  },
+  "decision": {
+    "note": "元資料の該当箇所・前後を抽出。代替検索2件。調査実績・区域列挙"
+  }
+}

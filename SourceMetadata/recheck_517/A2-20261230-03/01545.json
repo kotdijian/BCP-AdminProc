@@ -1,0 +1,47 @@
+{
+  "uid": "01545",
+  "time": "2026-12-30T01:27:49+09:00",
+  "query": "site:www.town.shari.hokkaido.jp \"斜里町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "ok",
+  "count": 1,
+  "hits": [
+    {
+      "title": "# 広報しゃり 2025.5（6～7ページ）",
+      "rank": 1,
+      "url": "https://www.town.shari.hokkaido.jp/material/files/group/3/202505a3.pdf#page=4",
+      "reason": "本文確認範囲で採録見送り。代替は施設前の時刻表"
+    }
+  ],
+  "views": [
+    {
+      "rank": 1,
+      "time": "2026-12-30T01:27:49+09:00",
+      "method": "web.open 検索結果参照",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "prior": {
+    "url": "https://www.town.shari.hokkaido.jp/material/files/group/21/shougaikeikaku.pdf#page=68",
+    "time": "2026-12-30T01:27:48+09:00",
+    "method": "curl",
+    "ocr_pages": [],
+    "status": "error",
+    "http": 200,
+    "redirect": "https://www.town.shari.hokkaido.jp/material/files/group/21/shougaikeikaku.pdf#page=68",
+    "sha256": null,
+    "content_type": null,
+    "curl_code": 28,
+    "pages": 0,
+    "matches": 0,
+    "match_pages": []
+  },
+  "decision": {
+    "note": "元資料再抽出不能。代替検索1件。代替は施設前の時刻表"
+  }
+}

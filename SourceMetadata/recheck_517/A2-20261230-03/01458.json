@@ -1,0 +1,31 @@
+{
+  "uid": "01458",
+  "time": "2026-12-30T01:27:49+09:00",
+  "query": "site:higashikawa-town.jp \"東川町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "zero",
+  "count": 0,
+  "hits": [],
+  "views": [],
+  "prior": {
+    "url": "https://higashikawa-town.jp/storage/files/files/panel/011/town-history-vol3-1-6B.pdf#page=2",
+    "time": "2026-12-30T01:27:48+09:00",
+    "method": "curl + pdftotext -layout",
+    "ocr_pages": [],
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://higashikawa-town.jp/storage/files/files/panel/011/town-history-vol3-1-6B.pdf#page=2",
+    "sha256": "ab790dbcf0dd2bd0569093179bdc0047aa6f0b02c689ec60cb7a8f178ee499eb",
+    "content_type": "application/pdf",
+    "curl_code": 0,
+    "pages": 11,
+    "matches": 3,
+    "match_pages": [
+      2,
+      5
+    ]
+  },
+  "decision": {
+    "note": "元資料の該当箇所・前後を抽出。代替検索0件。遺跡数・調査史"
+  }
+}

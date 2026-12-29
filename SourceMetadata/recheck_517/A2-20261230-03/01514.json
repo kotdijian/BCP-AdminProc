@@ -1,0 +1,76 @@
+{
+  "uid": "01514",
+  "time": "2026-12-30T01:27:49+09:00",
+  "query": "site:www.esashi.jp \"枝幸町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "ok",
+  "count": 3,
+  "hits": [
+    {
+      "title": "再生可能エネルギー設備の",
+      "rank": 1,
+      "url": "https://www.esashi.jp/files/00003400/00003418/20251113130454.pdf#page=19",
+      "reason": "再生可能エネルギー案件における計画段階の情報提供。"
+    },
+    {
+      "title": "再生可能エネルギー設備の",
+      "rank": 2,
+      "url": "https://www.esashi.jp/files/00003400/00003418/20251113130454.pdf#page=37",
+      "reason": "本文確認範囲で採録見送り。選択資料を優先"
+    },
+    {
+      "title": "再生可能エネルギー設備の",
+      "rank": 3,
+      "url": "https://www.esashi.jp/files/00003400/00003418/20251113130454.pdf#page=12",
+      "reason": "候補上限外"
+    }
+  ],
+  "views": [
+    {
+      "rank": 1,
+      "time": "2026-12-30T01:27:49+09:00",
+      "method": "web.open 検索結果参照",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    },
+    {
+      "rank": 2,
+      "time": "2026-12-30T01:27:49+09:00",
+      "method": "web.open 検索結果参照",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "decision": {
+    "rank": 1,
+    "title": "再生可能エネルギー設備に関する資料　文化財保護法等の欄",
+    "quote": "埋蔵文化財とは、地中に埋もれている文化財のことであり、それを包蔵している土地のことを埋蔵文化財包蔵地（遺跡）と呼んでいる。文化財保護法では周知の埋蔵文化財包蔵地の範囲内で建築・土木工事等を行う場合の事前届出等の手続及び工事中に遺跡を発見した場合の届出等の手続を定めている。周知の埋蔵文化財包蔵地の状況及び工事内容によっては、記録保存のための本発掘調査が必要となる場合があるため、工事計画段階から事業予定地について情報提供すること。",
+    "note": "再生可能エネルギー案件における計画段階の情報提供。"
+  },
+  "prior": {
+    "url": "https://www.esashi.jp/files/00000100/00000132/20251222092530.pdf#page=41",
+    "time": "2026-12-30T01:27:48+09:00",
+    "method": "curl + pdftotext -layout",
+    "ocr_pages": [],
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.esashi.jp/files/00000100/00000132/20251222092530.pdf#page=41",
+    "sha256": "917e6932ceb5fc78b00ddb202061044397528b3b234f84836193b6f4d06ad270",
+    "content_type": "application/pdf",
+    "curl_code": 0,
+    "pages": 46,
+    "matches": 4,
+    "match_pages": [
+      40,
+      41
+    ]
+  }
+}

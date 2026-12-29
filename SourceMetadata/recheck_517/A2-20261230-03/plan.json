@@ -1,0 +1,30 @@
+{
+  "batch_id": "A2-20261230-03",
+  "base": "7a3e6a3c2923313658eaf3a098d9286181576458",
+  "group": "A2",
+  "scope": "前回候補URLを再取得し埋蔵文化財・包蔵地の前後や表を確認。公式ドメインで代替資料を各1式上位5件、関連性上位2資料まで本文確認。同一資料は再取得の補完に使用。検索断片のみの採録不可。取得不能・未確定は留保。",
+  "references": {
+    "01431": "https://www.town.urausu.hokkaido.jp/kurashi/tyousei/mati-keikaku/taiyoukou.html",
+    "01455": "https://www.town.pippu.hokkaido.jp/cms/mobile/section/soumu/f7bo9e000000079i-att/qgaulj0000000hrl.pdf#page=8",
+    "01458": "https://higashikawa-town.jp/storage/files/files/panel/011/town-history-vol3-1-6B.pdf#page=2",
+    "01462": "https://www.town.minamifurano.hokkaido.jp/kurashi-info/%E6%96%87%E5%8C%96/",
+    "01514": "https://www.esashi.jp/files/00000100/00000132/20251222092530.pdf#page=41",
+    "01543": "https://www.town.bihoro.hokkaido.jp/uploaded/attachment/6952.pdf#page=39",
+    "01545": "https://www.town.shari.hokkaido.jp/material/files/group/21/shougaikeikaku.pdf#page=68",
+    "01550": "https://www.town.oketo.hokkaido.jp/file/contents/1430/12001/202103.pdf#page=61",
+    "01555": "https://engaru.jp/common/img/content/content_20200212_114528.pdf#page=16",
+    "01560": "https://town.takinoue.hokkaido.jp/chosei/oshirase/20250912.html"
+  },
+  "queries": {
+    "01431": "site:www.town.urausu.hokkaido.jp \"浦臼町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "01455": "site:www.town.pippu.hokkaido.jp \"比布町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "01458": "site:higashikawa-town.jp \"東川町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "01462": "site:www.town.minamifurano.hokkaido.jp \"南富良野町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "01514": "site:www.esashi.jp \"枝幸町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "01543": "site:www.town.bihoro.hokkaido.jp \"美幌町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "01545": "site:www.town.shari.hokkaido.jp \"斜里町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "01550": "site:www.town.oketo.hokkaido.jp \"置戸町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "01555": "site:engaru.jp \"遠軽町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "01560": "site:town.takinoue.hokkaido.jp \"滝上町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)"
+  }
+}

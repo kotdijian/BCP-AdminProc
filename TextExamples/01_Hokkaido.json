@@ -2058,7 +2058,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.urausu.hokkaido.jp/kurashi/gyosei/kyoiku/kyouiku.html",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },
@@ -2232,7 +2232,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.pippu.hokkaido.jp/cms/section/kyouiku/index.html",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },
@@ -2277,7 +2277,7 @@
       "source_catalog": {
         "collected_url": "https://higashikawa-town.jp/portal/top/information/1636",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },
@@ -2370,7 +2370,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.minamifurano.hokkaido.jp/%E5%85%AC%E6%B0%91%E9%A4%A8%E5%9B%B3%E6%9B%B8%E5%AE%A4%E3%81%8B%E3%82%89%E3%81%AE%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B%EF%BC%88%E4%BB%A4%E5%92%8C%EF%BC%98%E5%B9%B4%E5%BA%A6%EF%BC%89/",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },
@@ -2744,16 +2744,45 @@
       "municipality_code": "01514",
       "municipality_name": "枝幸町",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-30",
       "heading_text": "01514　枝幸町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.esashi.jp/otoiawase/index.html",
-        "additional_check_url": null,
-        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
+        "additional_check_url": "https://www.esashi.jp/files/00003400/00003418/20251113130454.pdf#page=19",
+        "source_status": "再検索・原文収録（対象限定）"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "再生可能エネルギー設備に関する資料　文化財保護法等の欄",
+          "links": [
+            {
+              "text": "再生可能エネルギー設備に関する資料　文化財保護法等の欄",
+              "url": "https://www.esashi.jp/files/00003400/00003418/20251113130454.pdf#page=19"
+            }
+          ]
+        },
+        {
+          "kind": "source_type",
+          "text": "PDF"
+        },
+        {
+          "kind": "excerpt",
+          "text": "埋蔵文化財とは、地中に埋もれている文化財のことであり、それを包蔵している土地のことを埋蔵文化財包蔵地（遺跡）と呼んでいる。文化財保護法では周知の埋蔵文化財包蔵地の範囲内で建築・土木工事等を行う場合の事前届出等の手続及び工事中に遺跡を発見した場合の届出等の手続を定めている。周知の埋蔵文化財包蔵地の状況及び工事内容によっては、記録保存のための本発掘調査が必要となる場合があるため、工事計画段階から事業予定地について情報提供すること。",
+          "links": [
+            {
+              "text": "PDF",
+              "url": "https://www.esashi.jp/files/00003400/00003418/20251113130454.pdf#page=19"
+            }
+          ]
+        },
+        {
+          "kind": "note",
+          "text": "再生可能エネルギー案件における計画段階の情報提供。"
+        }
+      ]
     },
     {
       "municipality_code": "01516",
@@ -2917,7 +2946,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.bihoro.hokkaido.jp/site/kosodate/1132.html",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },
@@ -2961,7 +2990,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.shari.hokkaido.jp/soshikikarasagasu/somuka/somukakari/machinososhiki/371.html",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },
@@ -3021,7 +3050,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.oketo.hokkaido.jp/kyouiku_bunka/kyoikuiinnkai/",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },
@@ -3051,7 +3080,7 @@
       "source_catalog": {
         "collected_url": "https://engaru.jp/health/page.php?id=145",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },
@@ -3095,7 +3124,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.takinoue.hokkaido.jp/kyoikuiinkai/about/introduction/system.html",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },

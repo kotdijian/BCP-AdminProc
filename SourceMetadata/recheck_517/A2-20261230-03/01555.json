@@ -1,0 +1,65 @@
+{
+  "uid": "01555",
+  "time": "2026-12-30T01:27:49+09:00",
+  "query": "site:engaru.jp \"遠軽町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "ok",
+  "count": 5,
+  "hits": [
+    {
+      "title": "# ◆町関係施設の休日",
+      "rank": 1,
+      "url": "https://engaru.jp/common/img/content/content_20200220_183758.pdf#page=36",
+      "reason": "検索表示から案内候補を特定できず"
+    },
+    {
+      "title": "P01【表紙】校正.indd",
+      "rank": 2,
+      "url": "https://engaru.jp/common/img/content/content_20221128_134203.pdf#page=36",
+      "reason": "検索表示から案内候補を特定できず"
+    },
+    {
+      "title": "同じく別紙赤番５の７ページをお開き願います。",
+      "rank": 3,
+      "url": "https://engaru.jp/common/img/content/content_20200212_112443.pdf#page=82",
+      "reason": "検索表示から案内候補を特定できず"
+    },
+    {
+      "title": "遠軽町財務規則",
+      "rank": 4,
+      "url": "https://www.engaru.jp/reiki/reiki_honbun/r266RG00000135.html",
+      "reason": "検索表示から案内候補を特定できず"
+    },
+    {
+      "title": "遠軽町財務規則",
+      "rank": 5,
+      "url": "https://engaru.jp/reiki/reiki_honbun/r266RG00000135.html",
+      "reason": "検索表示から案内候補を特定できず"
+    }
+  ],
+  "views": [],
+  "prior": {
+    "url": "https://engaru.jp/common/img/content/content_20200212_114528.pdf#page=16",
+    "time": "2026-12-30T01:27:48+09:00",
+    "method": "curl + pdftotext -layout",
+    "ocr_pages": [],
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://engaru.jp/common/img/content/content_20200212_114528.pdf#page=16",
+    "sha256": "0227eb7b4b15e5a91fd28ee87c12ce6b7fa998ea8b2c868c0c1e3e56721300a8",
+    "content_type": "application/pdf",
+    "curl_code": 0,
+    "pages": 84,
+    "matches": 12,
+    "match_pages": [
+      13,
+      16,
+      23,
+      69,
+      82
+    ]
+  },
+  "decision": {
+    "note": "元資料の該当箇所・前後を抽出。代替検索5件。センター整備"
+  }
+}
