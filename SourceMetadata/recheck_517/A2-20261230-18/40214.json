@@ -1,0 +1,58 @@
+{
+  "uid": "40214",
+  "time": "2026-12-30T01:39:20+09:00",
+  "query": "site:www.city.buzen.lg.jp \"豊前市\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "ok",
+  "count": 2,
+  "hits": [
+    {
+      "title": "Microsoft Word - ■豊前市景観計画.doc",
+      "rank": 1,
+      "url": "https://www.city.buzen.lg.jp/machi/keikan/documents/keikan.pdf#page=96",
+      "reason": "PDF96頁。規制表の届出条件。"
+    },
+    {
+      "title": "豊前市一般会計予算書",
+      "rank": 2,
+      "url": "https://www.city.buzen.lg.jp/documents/r8_tousyoyosannsyo.pdf#page=18",
+      "reason": "検索表示から案内候補を特定できず"
+    }
+  ],
+  "views": [
+    {
+      "rank": 1,
+      "time": "2026-12-30T01:39:21+09:00",
+      "method": "web.open 検索結果参照",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "decision": {
+    "rank": 1,
+    "title": "豊前市景観計画 行為規制の内容",
+    "quote": "土木工事等を目的として周知の埋蔵文化財包蔵地の発掘をしようとするときは、文化庁長官に届出を行うことが義務付けられている。",
+    "note": "PDF96頁。規制表の届出条件。"
+  },
+  "prior": {
+    "url": "https://www.city.buzen.lg.jp/sisetu/bunka/maizoubunkazaisenta.html",
+    "time": "2026-12-30T01:39:20+09:00",
+    "method": "curl + HTMLParser",
+    "ocr_pages": [],
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.city.buzen.lg.jp/sisetu/bunka/maizoubunkazaisenta.html",
+    "sha256": "04b606ffb233a913356da38b7a75f9d5b256c20116b52662404c0d39f659953e",
+    "content_type": "text/html",
+    "curl_code": 0,
+    "pages": 1,
+    "matches": 5,
+    "match_pages": [
+      1
+    ]
+  }
+}

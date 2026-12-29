@@ -1,0 +1,76 @@
+{
+  "uid": "41424",
+  "time": "2026-12-30T01:39:20+09:00",
+  "query": "site:www.town.kouhoku.saga.jp \"江北町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "ok",
+  "count": 3,
+  "hits": [
+    {
+      "title": "Microsoft Word - 03)H29.12.11　江北町（一般質問）.doc",
+      "rank": 1,
+      "url": "https://www.town.kouhoku.saga.jp/kiji003695/3_695_532_up_OZUWN8LD.pdf#page=64",
+      "reason": "既存資料と同一URL"
+    },
+    {
+      "title": "基本方針　Ⅲ－3　文化財の保護・継承",
+      "rank": 2,
+      "url": "https://www.town.kouhoku.saga.jp/kiji0031611/3_1611_up_n4rm5bzb.pdf#page=14",
+      "reason": "本文確認範囲で採録見送り。選択資料を優先"
+    },
+    {
+      "title": "　ア　維持管理補助金を交付し、管理者と共に文化",
+      "rank": 3,
+      "url": "https://www.town.kouhoku.saga.jp/kiji0031451/3_1451_3966_up_wonqahih.pdf#page=13",
+      "reason": "開発行為の事前把握の方針。照会義務の有無は未判定。"
+    }
+  ],
+  "views": [
+    {
+      "rank": 2,
+      "time": "2026-12-30T01:39:21+09:00",
+      "method": "web.open 検索結果参照",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    },
+    {
+      "rank": 3,
+      "time": "2026-12-30T01:39:21+09:00",
+      "method": "web.open 検索結果参照",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "decision": {
+    "rank": 3,
+    "title": "江北町 文化財保護のための各種開発と埋蔵文化財保護との調整",
+    "quote": "（4）文化財保護のための各種開発と埋蔵文化財保護との調整\nア　埋蔵文化財包蔵地における開発行為の事前把握を徹底します。\nイ　確認調査・本調査による記録保存を図ります。",
+    "note": "開発行為の事前把握の方針。照会義務の有無は未判定。"
+  },
+  "prior": {
+    "url": "https://www.town.kouhoku.saga.jp/kiji003695/3_695_532_up_OZUWN8LD.pdf#page=64",
+    "time": "2026-12-30T01:39:20+09:00",
+    "method": "curl + pdftotext -layout",
+    "ocr_pages": [],
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.town.kouhoku.saga.jp/kiji003695/3_695_532_up_OZUWN8LD.pdf#page=64",
+    "sha256": "09a58fcfd88e056ace49d8418e2579cb9c59cd77f2b5cac139d74b5b9cbd82e3",
+    "content_type": "application/pdf",
+    "curl_code": 0,
+    "pages": 91,
+    "matches": 2,
+    "match_pages": [
+      63,
+      64
+    ]
+  }
+}

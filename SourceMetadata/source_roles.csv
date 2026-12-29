@@ -8521,6 +8521,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 40214,40214-S0002,prefecture_reference,,,,additional_39,1138,0,,unknown,
 40214,40214-S0003,prefecture_reference_2,,,,additional_39,1138,0,,unknown,
 40214,40214-S0004,article93_evidence,,未確認,2026-12-29,reclassified_municipality,1481,0,,unknown,
+40214,40214-S0005,additional_check,豊前市景観計画 行為規制の内容,再検索・原文収録（対象限定）,2026-12-30,,,1,A2-20261230-18 PDF96頁。規制表の届出条件。,automatic,2026-12-30
 40215,40215-S0001,primary,中間市内の埋蔵文化財包蔵地の確認及び手続き - 中間市公式ホームページ,本文抽出・暫定,2026-12-28,additional_39,1139,0,,unknown,
 40215,40215-S0001,collected_in_reclassification,,本文抽出・暫定,,reclassified_municipality,1482,0,,unknown,
 40215,40215-S0002,related,,,,additional_39,1139,0,,unknown,
@@ -8720,6 +8721,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 40447,40447-S0002,prefecture_reference,,,,additional_39,1169,0,,unknown,
 40447,40447-S0003,prefecture_reference_2,,,,additional_39,1169,0,,unknown,
 40447,40447-S0004,article93_evidence,,未確認,2026-12-29,reclassified_municipality,1512,0,,unknown,
+40447,40447-S0005,additional_check,令和2年度筑前町決算審査特別委員会記録（2日目）,再検索・原文収録（対象限定）,2026-12-30,,,1,A2-20261230-18 当時の事前協議・試掘調査の手順の説明。,automatic,2026-12-30
 40448,40448-S0001,primary,東峰村　PDF（資料名要確認）,本文抽出・暫定,2026-12-28,additional_39,1170,0,,unknown,
 40448,40448-S0001,collected_in_reclassification,,本文抽出・暫定,,reclassified_municipality,1513,0,,unknown,
 40448,40448-S0002,prefecture_reference,,,,additional_39,1170,0,,unknown,
@@ -8949,6 +8951,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 41424,41424-S0003,prefecture_reference_2,,,,additional_39,1203,0,,unknown,
 41424,41424-S0004,article93_evidence,,県公式資料・他の特例要照合,2026-12-29,reclassified_municipality,1546,0,,unknown,
 41424,41424-S0005,department_evidence,,担当課一覧確認,2026-12-29,reclassified_municipality,1546,0,,unknown,
+41424,41424-S0006,additional_check,江北町 文化財保護のための各種開発と埋蔵文化財保護との調整,再検索・原文収録（対象限定）,2026-12-30,,,1,A2-20261230-18 開発行為の事前把握の方針。照会義務の有無は未判定。,automatic,2026-12-30
 41425,41425-S0001,primary,白石町ホームページ ｜工事(開発)前の埋蔵文化財の手続きについて,本文抽出・暫定,2026-12-28,additional_39,1204,0,,unknown,
 41425,41425-S0001,collected_in_reclassification,,本文抽出・暫定,,reclassified_municipality,1547,0,,unknown,
 41425,41425-S0002,related,,,,additional_39,1204,0,,unknown,

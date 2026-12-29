@@ -1,0 +1,30 @@
+{
+  "batch_id": "A2-20261230-18",
+  "base": "7b2e8b615c7f6f243b38a9a0054d2ad26912e70e",
+  "group": "A2",
+  "scope": "前回候補URLを再取得し埋蔵文化財・包蔵地の前後や表を確認。公式ドメインで代替資料を各1式上位5件、関連性上位2資料まで本文確認。同一資料は再取得の補完に使用。検索断片のみの採録不可。取得不能・未確定は留保。",
+  "references": {
+    "39412": "https://www.town.shimanto.lg.jp/download/?fid=63140&id=10754&t=LD#page=50",
+    "40214": "https://www.city.buzen.lg.jp/sisetu/bunka/maizoubunkazaisenta.html",
+    "40447": "https://www.town.chikuzen.fukuoka.jp/S027/010/020/003/R3.9.14kessanshinsa1.pdf#page=50",
+    "40605": "https://www.town-kawasaki.com/wp-content/uploads/2019/04/K206_H310405_gijiroku_2901nouin.pdf#page=10",
+    "41424": "https://www.town.kouhoku.saga.jp/kiji003695/3_695_532_up_OZUWN8LD.pdf#page=64",
+    "43368": "https://www.town.nagasu.lg.jp/nagasutown/switch/2020/kiji0036240/3_6240_4476_up_7vk866ee.pdf#page=19",
+    "43425": "https://www.ubuyama-v.jp/material/files/group/2/e1945c3cf45569bf4b590b531e05cd27.pdf#page=42",
+    "43428": "https://www.town.kumamoto-takamori.lg.jp/uploaded/attachment/4220.pdf#page=16",
+    "43505": "https://www.town.taragi.lg.jp/gyousei/soshiki/syougaigakusyu/shisetsu/131.html",
+    "43507": "https://www.vill.mizukami.lg.jp/kiji0031364/index.html"
+  },
+  "queries": {
+    "39412": "site:www.town.shimanto.lg.jp \"四万十町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "40214": "site:www.city.buzen.lg.jp \"豊前市\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "40447": "site:www.town.chikuzen.fukuoka.jp \"筑前町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "40605": "site:www.town-kawasaki.com \"川崎町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "41424": "site:www.town.kouhoku.saga.jp \"江北町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "43368": "site:www.town.nagasu.lg.jp \"長洲町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "43425": "site:www.ubuyama-v.jp \"産山村\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "43428": "site:www.town.kumamoto-takamori.lg.jp \"高森町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "43505": "site:www.town.taragi.lg.jp \"多良木町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "43507": "site:www.vill.mizukami.lg.jp \"水上村\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)"
+  }
+}

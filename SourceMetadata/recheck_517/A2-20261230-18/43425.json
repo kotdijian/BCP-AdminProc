@@ -1,0 +1,32 @@
+{
+  "uid": "43425",
+  "time": "2026-12-30T01:39:20+09:00",
+  "query": "site:www.ubuyama-v.jp \"産山村\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "zero",
+  "count": 0,
+  "hits": [],
+  "views": [],
+  "prior": {
+    "url": "https://www.ubuyama-v.jp/material/files/group/2/e1945c3cf45569bf4b590b531e05cd27.pdf#page=42",
+    "time": "2026-12-30T01:39:20+09:00",
+    "method": "curl + pdftotext -layout",
+    "ocr_pages": [],
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.ubuyama-v.jp/material/files/group/2/e1945c3cf45569bf4b590b531e05cd27.pdf#page=42",
+    "sha256": "96bb79775fce08b34f66acec29b4a7bb9df6f2c8e551bdb3aed98422461dbb95",
+    "content_type": "application/pdf",
+    "curl_code": 0,
+    "pages": 73,
+    "matches": 3,
+    "match_pages": [
+      42,
+      67,
+      73
+    ]
+  },
+  "decision": {
+    "note": "元資料の該当箇所・前後を抽出。代替検索0件。災害対応"
+  }
+}

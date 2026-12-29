@@ -412,16 +412,45 @@
       "municipality_code": "40214",
       "municipality_name": "豊前市",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-30",
       "heading_text": "40214　豊前市（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.city.buzen.lg.jp/iken/toiawase/bungei.html",
-        "additional_check_url": null,
-        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
+        "additional_check_url": "https://www.city.buzen.lg.jp/machi/keikan/documents/keikan.pdf#page=96",
+        "source_status": "再検索・原文収録（対象限定）"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "豊前市景観計画 行為規制の内容",
+          "links": [
+            {
+              "text": "豊前市景観計画 行為規制の内容",
+              "url": "https://www.city.buzen.lg.jp/machi/keikan/documents/keikan.pdf#page=96"
+            }
+          ]
+        },
+        {
+          "kind": "source_type",
+          "text": "PDF"
+        },
+        {
+          "kind": "excerpt",
+          "text": "土木工事等を目的として周知の埋蔵文化財包蔵地の発掘をしようとするときは、文化庁長官に届出を行うことが義務付けられている。",
+          "links": [
+            {
+              "text": "PDF",
+              "url": "https://www.city.buzen.lg.jp/machi/keikan/documents/keikan.pdf#page=96"
+            }
+          ]
+        },
+        {
+          "kind": "note",
+          "text": "PDF96頁。規制表の届出条件。"
+        }
+      ]
     },
     {
       "municipality_code": "40215",
@@ -1305,16 +1334,45 @@
       "municipality_code": "40447",
       "municipality_name": "筑前町",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-30",
       "heading_text": "40447　筑前町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.town.chikuzen.fukuoka.jp/soshiki/010/20180102212942.html",
-        "additional_check_url": null,
-        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
+        "additional_check_url": "https://www.town.chikuzen.fukuoka.jp/S027/010/020/003/R3.9.14kessanshinsa1.pdf#page=50",
+        "source_status": "再検索・原文収録（対象限定）"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "令和2年度筑前町決算審査特別委員会記録（2日目）",
+          "links": [
+            {
+              "text": "令和2年度筑前町決算審査特別委員会記録（2日目）",
+              "url": "https://www.town.chikuzen.fukuoka.jp/S027/010/020/003/R3.9.14kessanshinsa1.pdf#page=50"
+            }
+          ]
+        },
+        {
+          "kind": "source_type",
+          "text": "PDF"
+        },
+        {
+          "kind": "excerpt",
+          "text": "埋蔵文化財調査事業については、開発する予定地の事前協議を行い、必要に応じて試掘調査を実施することにより、開発と文化財確保の調整を図ったところでございます。２年度は年間４００件を超える問い合せや照会の対応を行ったところでございます。",
+          "links": [
+            {
+              "text": "PDF",
+              "url": "https://www.town.chikuzen.fukuoka.jp/S027/010/020/003/R3.9.14kessanshinsa1.pdf#page=50"
+            }
+          ]
+        },
+        {
+          "kind": "note",
+          "text": "当時の事前協議・試掘調査の手順の説明。"
+        }
+      ]
     },
     {
       "municipality_code": "40448",
@@ -1530,7 +1588,7 @@
       "source_catalog": {
         "collected_url": "https://www.town-kawasaki.com/?p=981",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },

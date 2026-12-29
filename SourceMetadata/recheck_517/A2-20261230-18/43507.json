@@ -1,0 +1,30 @@
+{
+  "uid": "43507",
+  "time": "2026-12-30T01:39:20+09:00",
+  "query": "site:www.vill.mizukami.lg.jp \"水上村\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "zero",
+  "count": 0,
+  "hits": [],
+  "views": [],
+  "prior": {
+    "url": "https://www.vill.mizukami.lg.jp/kiji0031364/index.html",
+    "time": "2026-12-30T01:39:20+09:00",
+    "method": "curl + HTMLParser",
+    "ocr_pages": [],
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.vill.mizukami.lg.jp/kiji0031364/index.html",
+    "sha256": "9f12238df1c1dca81923c8894de6e30ae5fadfa935d8e78ab53a7ae242baaec8",
+    "content_type": "text/html",
+    "curl_code": 0,
+    "pages": 1,
+    "matches": 1,
+    "match_pages": [
+      1
+    ]
+  },
+  "decision": {
+    "note": "元資料の該当箇所・前後を抽出。代替検索0件。施設紹介"
+  }
+}

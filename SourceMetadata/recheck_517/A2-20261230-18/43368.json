@@ -1,0 +1,35 @@
+{
+  "uid": "43368",
+  "time": "2026-12-30T01:39:20+09:00",
+  "query": "site:www.town.nagasu.lg.jp \"長洲町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "zero",
+  "count": 0,
+  "hits": [],
+  "views": [],
+  "prior": {
+    "url": "https://www.town.nagasu.lg.jp/nagasutown/switch/2020/kiji0036240/3_6240_4476_up_7vk866ee.pdf#page=19",
+    "time": "2026-12-30T01:39:20+09:00",
+    "method": "curl + pdftotext -layout",
+    "ocr_pages": [],
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.town.nagasu.lg.jp/nagasutown/switch/2020/kiji0036240/3_6240_4476_up_7vk866ee.pdf#page=19",
+    "sha256": "c4867adba3733e2d10282d266b22fe6b676c424a7cd34f01fde6d2d4b5a75d67",
+    "content_type": "application/pdf",
+    "curl_code": 0,
+    "pages": 79,
+    "matches": 24,
+    "match_pages": [
+      19,
+      20,
+      21,
+      34,
+      49,
+      76
+    ]
+  },
+  "decision": {
+    "note": "元資料の該当箇所・前後を抽出。代替検索0件。墓周辺の個別整備"
+  }
+}

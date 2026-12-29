@@ -558,16 +558,45 @@
       "municipality_code": "41424",
       "municipality_name": "江北町",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-30",
       "heading_text": "41424　江北町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.town.kouhoku.saga.jp/list00624.html",
-        "additional_check_url": null,
-        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
+        "additional_check_url": "https://www.town.kouhoku.saga.jp/kiji0031451/3_1451_3966_up_wonqahih.pdf#page=13",
+        "source_status": "再検索・原文収録（対象限定）"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "江北町 文化財保護のための各種開発と埋蔵文化財保護との調整",
+          "links": [
+            {
+              "text": "江北町 文化財保護のための各種開発と埋蔵文化財保護との調整",
+              "url": "https://www.town.kouhoku.saga.jp/kiji0031451/3_1451_3966_up_wonqahih.pdf#page=13"
+            }
+          ]
+        },
+        {
+          "kind": "source_type",
+          "text": "PDF"
+        },
+        {
+          "kind": "excerpt",
+          "text": "（4）文化財保護のための各種開発と埋蔵文化財保護との調整\nア　埋蔵文化財包蔵地における開発行為の事前把握を徹底します。\nイ　確認調査・本調査による記録保存を図ります。",
+          "links": [
+            {
+              "text": "PDF",
+              "url": "https://www.town.kouhoku.saga.jp/kiji0031451/3_1451_3966_up_wonqahih.pdf#page=13"
+            }
+          ]
+        },
+        {
+          "kind": "note",
+          "text": "開発行為の事前把握の方針。照会義務の有無は未判定。"
+        }
+      ]
     },
     {
       "municipality_code": "41425",

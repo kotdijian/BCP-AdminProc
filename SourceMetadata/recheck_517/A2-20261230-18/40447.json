@@ -1,0 +1,66 @@
+{
+  "uid": "40447",
+  "time": "2026-12-30T01:39:20+09:00",
+  "query": "site:www.town.chikuzen.fukuoka.jp \"筑前町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "ok",
+  "count": 5,
+  "hits": [
+    {
+      "title": "令和６年度筑前町予算審査特別委員会記録（１日目） 招集年月日 | 令和 ６年 ３月 １１日 (月)",
+      "rank": 1,
+      "url": "https://www.town.chikuzen.fukuoka.jp/S027/010/020/006/20240311_yosan1.pdf#page=47",
+      "reason": "検索表示から案内候補を特定できず"
+    },
+    {
+      "title": "令和２年度筑前町決算審査特別委員会記録（２日目） 招集年月日 | 令和 ３年 ９月 １３日 (月)",
+      "rank": 2,
+      "url": "https://www.town.chikuzen.fukuoka.jp/S027/010/020/003/R3.9.14kessanshinsa1.pdf#page=50",
+      "reason": "既存資料と同一URL"
+    },
+    {
+      "title": "１１２ページ、２目の埋蔵文化財調査費については、１，８３７千円を計上しています。ここでは、開発行為に伴う試掘調査費用について、計上しています。",
+      "rank": 3,
+      "url": "https://www.town.chikuzen.fukuoka.jp/S027/010/020/026/050/6164.pdf#page=21",
+      "reason": "検索表示から案内候補を特定できず"
+    },
+    {
+      "title": "令和２年度筑前町決算審査特別委員会記録（２日目） 招集年月日 | 令和 ３年 ９月 １３日 (月)",
+      "rank": 4,
+      "url": "https://www.town.chikuzen.fukuoka.jp/S027/010/020/003/R3.9.14kessanshinsa1.pdf#page=48",
+      "reason": "既存資料と同一URL"
+    },
+    {
+      "title": "審査委員全員の合計得点が、満点に対し60%に満たない場合は、その応募事業者を選定外とする。",
+      "rank": 5,
+      "url": "https://www.town.chikuzen.fukuoka.jp/S043/1.pdf#page=7",
+      "reason": "検索表示から案内候補を特定できず"
+    }
+  ],
+  "views": [],
+  "decision": {
+    "rank": -1,
+    "title": "令和2年度筑前町決算審査特別委員会記録（2日目）",
+    "quote": "埋蔵文化財調査事業については、開発する予定地の事前協議を行い、必要に応じて試掘調査を実施することにより、開発と文化財確保の調整を図ったところでございます。２年度は年間４００件を超える問い合せや照会の対応を行ったところでございます。",
+    "note": "当時の事前協議・試掘調査の手順の説明。"
+  },
+  "prior": {
+    "url": "https://www.town.chikuzen.fukuoka.jp/S027/010/020/003/R3.9.14kessanshinsa1.pdf#page=50",
+    "time": "2026-12-30T01:39:20+09:00",
+    "method": "curl + pdftotext -layout",
+    "ocr_pages": [],
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.town.chikuzen.fukuoka.jp/S027/010/020/003/R3.9.14kessanshinsa1.pdf#page=50",
+    "sha256": "8a14d7eafa3f037c0342a552fc71133eae009e092eec1d6a8f34699a17590daa",
+    "content_type": "application/pdf",
+    "curl_code": 0,
+    "pages": 57,
+    "matches": 6,
+    "match_pages": [
+      48,
+      50,
+      52
+    ]
+  }
+}

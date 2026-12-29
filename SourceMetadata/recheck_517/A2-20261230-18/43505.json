@@ -1,0 +1,30 @@
+{
+  "uid": "43505",
+  "time": "2026-12-30T01:39:20+09:00",
+  "query": "site:www.town.taragi.lg.jp \"多良木町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "zero",
+  "count": 0,
+  "hits": [],
+  "views": [],
+  "prior": {
+    "url": "https://www.town.taragi.lg.jp/gyousei/soshiki/syougaigakusyu/shisetsu/131.html",
+    "time": "2026-12-30T01:39:20+09:00",
+    "method": "curl + HTMLParser",
+    "ocr_pages": [],
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.town.taragi.lg.jp/gyousei/soshiki/syougaigakusyu/shisetsu/131.html",
+    "sha256": "904418d939cc24c605ca035bc26835af37348fb9bf6bc1f61612ebc20224836f",
+    "content_type": "text/html",
+    "curl_code": 0,
+    "pages": 1,
+    "matches": 1,
+    "match_pages": [
+      1
+    ]
+  },
+  "decision": {
+    "note": "元資料の該当箇所・前後を抽出。代替検索0件。施設紹介"
+  }
+}

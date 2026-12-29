@@ -1,0 +1,84 @@
+{
+  "uid": "39412",
+  "time": "2026-12-30T01:39:20+09:00",
+  "query": "site:www.town.shimanto.lg.jp \"四万十町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "ok",
+  "count": 5,
+  "hits": [
+    {
+      "title": "# これまでの経過（申請・手続き等）",
+      "rank": 1,
+      "url": "https://www.town.shimanto.lg.jp/download/?fid=54777&id=11086&t=LD#page=14",
+      "reason": "本文確認範囲で採録見送り。事業項目・個別地"
+    },
+    {
+      "title": "<table id=\"e1\">",
+      "rank": 2,
+      "url": "https://www.town.shimanto.lg.jp/download/?fid=50925&id=10754&t=LD#page=106",
+      "reason": "本文確認範囲で採録見送り。事業項目・個別地"
+    },
+    {
+      "title": "01_表紙",
+      "rank": 3,
+      "url": "https://www.town.shimanto.lg.jp/download/?fid=63140&id=10754&t=LD#page=50",
+      "reason": "既存資料と同一URL"
+    },
+    {
+      "title": "<table id=\"e1\">",
+      "rank": 4,
+      "url": "https://www.town.shimanto.lg.jp/download/?fid=62869&id=11959&t=LD#page=53",
+      "reason": "候補上限外"
+    },
+    {
+      "title": "Microsoft Word - ��",
+      "rank": 5,
+      "url": "https://www.town.shimanto.lg.jp/download/?fid=58812&id=11524&t=LD#page=39",
+      "reason": "候補上限外"
+    }
+  ],
+  "views": [
+    {
+      "rank": 1,
+      "time": "2026-12-30T01:39:21+09:00",
+      "method": "web.open 検索結果参照",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    },
+    {
+      "rank": 2,
+      "time": "2026-12-30T01:39:21+09:00",
+      "method": "web.open 検索結果参照",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "prior": {
+    "url": "https://www.town.shimanto.lg.jp/download/?fid=63140&id=10754&t=LD#page=50",
+    "time": "2026-12-30T01:39:20+09:00",
+    "method": "curl + pdftotext -layout",
+    "ocr_pages": [],
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.town.shimanto.lg.jp/download/",
+    "sha256": "222c0e9bd6cac5533a76241a45f8a571bc1a1e593bab658a694963e768c98a05",
+    "content_type": "application/pdf",
+    "curl_code": 0,
+    "pages": 57,
+    "matches": 2,
+    "match_pages": [
+      50
+    ]
+  },
+  "decision": {
+    "note": "元資料の該当箇所・前後を抽出。代替検索5件。事業項目・個別地"
+  }
+}
