@@ -1,0 +1,152 @@
+{
+  "uid": "01437",
+  "query": [
+    "site:town.hokuryu.hokkaido.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+    "site:town.hokuryu.hokkaido.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+    "北海道 \"北竜町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+    "site:town.hokuryu.hokkaido.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+  ],
+  "time": "2026-12-30T01:51:16+09:00",
+  "service": "web.run system2_search_query",
+  "searches": [
+    {
+      "query": "site:town.hokuryu.hokkaido.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "time": "2026-12-30T01:51:16+09:00",
+      "count": 0,
+      "status": "zero"
+    },
+    {
+      "query": "site:town.hokuryu.hokkaido.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "time": "2026-12-30T01:51:18+09:00",
+      "count": 0,
+      "status": "zero"
+    },
+    {
+      "query": "北海道 \"北竜町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "time": "2026-12-30T01:51:19+09:00",
+      "count": 4,
+      "status": "ok"
+    },
+    {
+      "query": "site:town.hokuryu.hokkaido.jp (\"埋蔵文化財\" OR \"包蔵地\")",
+      "time": "2026-12-30T01:51:20+09:00",
+      "count": 0,
+      "status": "zero"
+    }
+  ],
+  "hits": [
+    {
+      "rank": 1,
+      "search": 3,
+      "position": 1,
+      "title": "開発実績 | 札幌の開発行為・土木設計・測量のことなら株式会社 拓殖設計",
+      "url": "https://www.takushoku.co.jp/works.html?m=s",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 2,
+      "search": 3,
+      "position": 2,
+      "title": "企業の転職・求人・中途採用情報｜転職エージェントはリクルートエージェント",
+      "url": "https://www.r-agent.com/job_search/kw/%E4%BC%81%E6%A5%AD/",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 3,
+      "search": 3,
+      "position": 3,
+      "title": "区・自治会・町内会 活動の手引き",
+      "url": "https://happylibus.com/doc/567482/%E5%8C%BA%E3%83%BB%E8%87%AA%E6%B2%BB%E4%BC%9A%E3%83%BB%E7%94%BA%E5%86%85%E4%BC%9A-%E6%B4%BB%E5%8B%95%E3%81%AE%E6%89%8B%E5%BC%95%E3%81%8D",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 4,
+      "search": 3,
+      "position": 4,
+      "title": "緩行転車 : 2015年08月",
+      "url": "https://aj31076.doorblog.jp/archives/2015-08.html",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    }
+  ],
+  "views": [],
+  "count": 4,
+  "status": "ok",
+  "links": {
+    "root": {
+      "url": "https://www.town.hokuryu.hokkaido.jp/kosodate/syougai-gakusyu/",
+      "time": "2026-12-30T01:51:15+09:00",
+      "method": "curl",
+      "status": "ok",
+      "http": 200,
+      "redirect": "https://www.town.hokuryu.hokkaido.jp/kosodate/syougai-gakusyu/",
+      "sha256": "5c740c95104dffdb9e07a5c9a3ca90083c20d6e425d710ff2d33b317e84a48cc",
+      "content_type": "text/html",
+      "ocr_pages": [],
+      "curl_code": 0
+    },
+    "candidates": [
+      {
+        "url": "https://www.town.hokuryu.hokkaido.jp/kosodate/",
+        "label": "生涯学習",
+        "priority": 1,
+        "old": false,
+        "fetch": {
+          "url": "https://www.town.hokuryu.hokkaido.jp/kosodate/",
+          "time": "2026-12-30T01:51:23+09:00",
+          "method": "curl",
+          "status": "ok",
+          "http": 200,
+          "redirect": "https://www.town.hokuryu.hokkaido.jp/kosodate/",
+          "sha256": "aa62319cf8a8c9b35d5e5f0d627fda9dc03de1d5ea238c88fb9c62d5b4b75314",
+          "content_type": "text/html",
+          "ocr_pages": [],
+          "curl_code": 0,
+          "matches": 0
+        },
+        "reason": "関連語未検出"
+      },
+      {
+        "url": "https://www.town.hokuryu.hokkaido.jp/wp-content/uploads/2026/06/syougaigakusyuukarennda-9-12-1.pdf",
+        "label": "PDF生涯学習カレンダー　9～12月",
+        "priority": 1,
+        "old": false,
+        "fetch": {
+          "url": "https://www.town.hokuryu.hokkaido.jp/wp-content/uploads/2026/06/syougaigakusyuukarennda-9-12-1.pdf",
+          "time": "2026-12-30T01:51:28+09:00",
+          "method": "curl + pdftotext -layout",
+          "status": "ok",
+          "http": 200,
+          "redirect": "https://www.town.hokuryu.hokkaido.jp/wp-content/uploads/2026/06/syougaigakusyuukarennda-9-12-1.pdf",
+          "sha256": "884cac43a8655832b62c15a1e8ed0d2931dea9f1695833a15e8fed13b836ca08",
+          "content_type": "application/pdf",
+          "ocr_pages": [],
+          "curl_code": 0,
+          "matches": 0
+        },
+        "reason": "関連語未検出"
+      },
+      {
+        "url": "https://www.town.hokuryu.hokkaido.jp/kosodate/taiiku-shiseitsu/",
+        "label": "社会教育・体育施設の利用について",
+        "priority": 1,
+        "old": false,
+        "reason": "候補上限外"
+      }
+    ]
+  },
+  "decision": {
+    "note": "再探索4件（延べ）。地元案内候補なし。該否案内の原文は未採録。"
+  }
+}

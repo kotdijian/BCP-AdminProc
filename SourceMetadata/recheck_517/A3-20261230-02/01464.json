@@ -1,0 +1,265 @@
+{
+  "uid": "01464",
+  "query": [
+    "site:town.wassamu.hokkaido.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+    "site:town.wassamu.hokkaido.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+    "北海道 \"和寒町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+    "site:town.wassamu.hokkaido.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+  ],
+  "time": "2026-12-30T01:51:16+09:00",
+  "service": "web.run system2_search_query",
+  "searches": [
+    {
+      "query": "site:town.wassamu.hokkaido.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "time": "2026-12-30T01:51:16+09:00",
+      "count": 0,
+      "status": "zero"
+    },
+    {
+      "query": "site:town.wassamu.hokkaido.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "time": "2026-12-30T01:51:18+09:00",
+      "count": 2,
+      "status": "ok"
+    },
+    {
+      "query": "北海道 \"和寒町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "time": "2026-12-30T01:51:19+09:00",
+      "count": 4,
+      "status": "ok"
+    },
+    {
+      "query": "site:town.wassamu.hokkaido.jp (\"埋蔵文化財\" OR \"包蔵地\")",
+      "time": "2026-12-30T01:51:20+09:00",
+      "count": 0,
+      "status": "zero"
+    }
+  ],
+  "hits": [
+    {
+      "rank": 1,
+      "search": 2,
+      "position": 1,
+      "title": "和寒町 総務課",
+      "url": "https://www.town.wassamu.hokkaido.jp/affairs/",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 2,
+      "search": 2,
+      "position": 2,
+      "title": "和寒町 総務課 » 情報防災安全係（旧情報管理係）",
+      "url": "https://www.town.wassamu.hokkaido.jp/affairs/information-management/",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 3,
+      "search": 3,
+      "position": 1,
+      "title": "3ページ｜業種〖建設・プラント・不動産業界〗の企業一覧 － 転職ならdoda（デューダ）",
+      "url": "https://doda.jp/DodaFront/View/CompanySearch/j_ind__08L/-page__3/",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 4,
+      "search": 3,
+      "position": 2,
+      "title": "転職サポートの転職・求人・中途採用情報〖doda（デューダ）〗 - 1712ページ",
+      "url": "https://doda.jp/keyword/%E8%BB%A2%E8%81%B7%E3%82%B5%E3%83%9D%E3%83%BC%E3%83%88/1712/",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 5,
+      "search": 3,
+      "position": 3,
+      "title": "記事一覧[チャンネル:自然][タグ:観光]5ページ目 - クールジャパンビデオ｜日本の観光・旅行・グルメ・面白情報をまとめた動画キュレーションサイト「COOL JAPAN VIDEOS」",
+      "url": "https://cooljapan-videos.com/jp/articles?channel=18&page=5&tags=356",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 6,
+      "search": 3,
+      "position": 4,
+      "title": "緩行転車 : 2015年08月",
+      "url": "https://aj31076.doorblog.jp/archives/2015-08.html",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    }
+  ],
+  "views": [],
+  "count": 6,
+  "status": "ok",
+  "links": {
+    "root": {
+      "url": "https://www.town.wassamu.hokkaido.jp/affairs/general-affairs/parliament-committee-list/cultural-heritage/",
+      "time": "2026-12-30T01:51:15+09:00",
+      "method": "curl",
+      "status": "ok",
+      "http": 200,
+      "redirect": "https://www.town.wassamu.hokkaido.jp/affairs/general-affairs/parliament-committee-list/cultural-heritage/",
+      "sha256": "bd291d78927a6aa8aefd3111b74b36873a93aa5bbd28e07d80a5143295c83bed",
+      "content_type": "text/html",
+      "ocr_pages": [],
+      "curl_code": 0
+    },
+    "candidates": [
+      {
+        "url": "https://www.town.wassamu.hokkaido.jp/affairs/files/2026/12/3594599fbb89e5709c03d09f4ab86f0d.pdf",
+        "label": "会議結果概要書　文化財保護委員会議R081125(PDF)",
+        "priority": 2,
+        "old": false,
+        "fetch": {
+          "url": "https://www.town.wassamu.hokkaido.jp/affairs/files/2026/12/3594599fbb89e5709c03d09f4ab86f0d.pdf",
+          "time": "2026-12-30T01:51:24+09:00",
+          "method": "curl + pdftotext -layout",
+          "status": "ok",
+          "http": 200,
+          "redirect": "https://www.town.wassamu.hokkaido.jp/affairs/files/2026/12/3594599fbb89e5709c03d09f4ab86f0d.pdf",
+          "sha256": "cbb3542551849939e00aa63ff3409a0c24e079837af417ba7c92b173ce9b6c04",
+          "content_type": "application/pdf",
+          "ocr_pages": [],
+          "curl_code": 0,
+          "matches": 0
+        },
+        "reason": "関連語未検出"
+      },
+      {
+        "url": "https://www.town.wassamu.hokkaido.jp/affairs/files/2026/03/285e7996a74e30119772d173fef7db53.pdf",
+        "label": "会議結果概要書　文化財保護委員会議R080227(PDF)",
+        "priority": 2,
+        "old": false,
+        "fetch": {
+          "url": "https://www.town.wassamu.hokkaido.jp/affairs/files/2026/03/285e7996a74e30119772d173fef7db53.pdf",
+          "time": "2026-12-30T01:51:28+09:00",
+          "method": "curl + pdftotext -layout",
+          "status": "ok",
+          "http": 200,
+          "redirect": "https://www.town.wassamu.hokkaido.jp/affairs/files/2026/03/285e7996a74e30119772d173fef7db53.pdf",
+          "sha256": "ebc2b80c99236ddc83f551e445faa2d71f0384d70fbe6b5bea66c188fbd3fd2d",
+          "content_type": "application/pdf",
+          "ocr_pages": [],
+          "curl_code": 0,
+          "matches": 0
+        },
+        "reason": "関連語未検出"
+      },
+      {
+        "url": "https://www.town.wassamu.hokkaido.jp/affairs/files/2024/08/68841f5593e1d92319a66b2f7c2e7881.pdf",
+        "label": "会議結果概要書　文化財保護委員会議R060806(PDF)",
+        "priority": 2,
+        "old": false,
+        "reason": "候補上限外"
+      },
+      {
+        "url": "https://www.town.wassamu.hokkaido.jp/affairs/files/2023/08/4de0eaf08a81679daa4585dfab9dbe96.pdf",
+        "label": "会議結果概要書　文化財保護委員会議R050809(PDF)",
+        "priority": 2,
+        "old": false,
+        "reason": "候補上限外"
+      },
+      {
+        "url": "https://www.town.wassamu.hokkaido.jp/affairs/files/2023/03/4b11b841625b7d1932dfc8ec55e316f4.pdf",
+        "label": "会議結果概要書_文化財保護委員会議R040711(PDF)",
+        "priority": 2,
+        "old": false,
+        "reason": "候補上限外"
+      },
+      {
+        "url": "https://www.town.wassamu.hokkaido.jp/affairs/files/2023/03/cdfaa688e146f53f9a494605f89caf01.pdf",
+        "label": "会議結果概要書_文化財保護委員会議R040715(PDF)",
+        "priority": 2,
+        "old": false,
+        "reason": "候補上限外"
+      },
+      {
+        "url": "https://www.town.wassamu.hokkaido.jp/affairs/files/2023/03/774d00968f565130b563a384d90da557.pdf",
+        "label": "会議結果概要書_文化財保護委員会議R040902(PDF)",
+        "priority": 2,
+        "old": false,
+        "reason": "候補上限外"
+      },
+      {
+        "url": "https://www.town.wassamu.hokkaido.jp/affairs/files/2023/03/2d517910567e68b51ed0a2e5e8b13e98.pdf",
+        "label": "会議結果概要書_文化財保護委員会議R030430(PDF)",
+        "priority": 2,
+        "old": false,
+        "reason": "候補上限外"
+      },
+      {
+        "url": "https://www.town.wassamu.hokkaido.jp/affairs/files/2023/03/7b344b23b58c7a5bb276e0f9f32c34ab.pdf",
+        "label": "会議結果概要書_文化財保護委員会議R040325(PDF)",
+        "priority": 2,
+        "old": false,
+        "reason": "候補上限外"
+      },
+      {
+        "url": "https://www.town.wassamu.hokkaido.jp/affairs/files/2023/03/bead81e3a23bec21a2f43ccb645a46f2.pdf",
+        "label": "会議結果概要書_文化財保護委員会議H300926(PDF)",
+        "priority": 2,
+        "old": false,
+        "reason": "候補上限外"
+      },
+      {
+        "url": "https://www.town.wassamu.hokkaido.jp/affairs/files/2023/03/631eb9bcd86a5c462cc2680ca2f5249c.pdf",
+        "label": "会議結果概要書_文化財保護委員会議H301005(PDF)",
+        "priority": 2,
+        "old": false,
+        "reason": "候補上限外"
+      },
+      {
+        "url": "https://www.town.wassamu.hokkaido.jp/affairs/files/2017/11/c52734485bb8595d65980eb151c7b376.pdf",
+        "label": "会議結果概要書_文化財保護委員会議H290911(PDF)",
+        "priority": 2,
+        "old": false,
+        "reason": "候補上限外"
+      },
+      {
+        "url": "https://www.town.wassamu.hokkaido.jp/affairs/files/2018/03/c193cb6f7d2b1514deef037f93c4fca9.pdf",
+        "label": "会議結果概要書_文化財保護委員会議H300309(PDF)",
+        "priority": 2,
+        "old": false,
+        "reason": "候補上限外"
+      },
+      {
+        "url": "https://www.town.wassamu.hokkaido.jp/affairs/files/2012/01/ec6d14add23e658c6dfd6e69eabd97f0.pdf",
+        "label": "文化財保護委員会議H290307(PDF)",
+        "priority": 2,
+        "old": false,
+        "reason": "候補上限外"
+      },
+      {
+        "url": "https://www.town.wassamu.hokkaido.jp/affairs/general-affairs/parliament-committee-list/cultural-heritage/%e6%96%87%e5%8c%96%e8%b2%a1%e4%bf%9d%e8%ad%b7%e5%a7%94%e5%93%a1%e4%bc%9a%e8%ad%b0h24-2-7/",
+        "label": "会議結果概要書_文化財保護委員会議H240207(PDF)",
+        "priority": 2,
+        "old": false,
+        "reason": "候補上限外"
+      },
+      {
+        "url": "https://www.town.wassamu.hokkaido.jp/affairs/general-affairs/parliament-committee-list/community-center-social-education/",
+        "label": "公民館運営審議会・社会教育委員",
+        "priority": 1,
+        "old": false,
+        "reason": "候補上限外"
+      }
+    ]
+  },
+  "decision": {
+    "note": "再探索6件（延べ）。地元案内候補なし。該否案内の原文は未採録。"
+  }
+}

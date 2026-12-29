@@ -1,0 +1,138 @@
+{
+  "uid": "01454",
+  "query": [
+    "site:town.tohma.hokkaido.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+    "site:town.tohma.hokkaido.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+    "北海道 \"当麻町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+    "site:town.tohma.hokkaido.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+  ],
+  "time": "2026-12-30T01:51:16+09:00",
+  "service": "web.run system2_search_query",
+  "searches": [
+    {
+      "query": "site:town.tohma.hokkaido.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "time": "2026-12-30T01:51:16+09:00",
+      "count": 0,
+      "status": "zero"
+    },
+    {
+      "query": "site:town.tohma.hokkaido.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "time": "2026-12-30T01:51:18+09:00",
+      "count": 1,
+      "status": "ok"
+    },
+    {
+      "query": "北海道 \"当麻町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "time": "2026-12-30T01:51:19+09:00",
+      "count": 4,
+      "status": "ok"
+    },
+    {
+      "query": "site:town.tohma.hokkaido.jp (\"埋蔵文化財\" OR \"包蔵地\")",
+      "time": "2026-12-30T01:51:20+09:00",
+      "count": 1,
+      "status": "ok"
+    }
+  ],
+  "hits": [
+    {
+      "rank": 1,
+      "search": 2,
+      "position": 1,
+      "title": "地域防災計画書",
+      "url": "https://www.town.tohma.hokkaido.jp/sites/default/files/user-data/soumu/pdf/jishinsaigai.pdf#page=16",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 2,
+      "search": 3,
+      "position": 1,
+      "title": "業務委託＆無人化見聞録",
+      "url": "https://ameblo.jp/haioku-ya/",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 3,
+      "search": 3,
+      "position": 2,
+      "title": "第一技研の転職・求人情報｜リクナビNEXTで転職",
+      "url": "https://next.rikunabi.com/job_search/kw/%E7%AC%AC%E4%B8%80%E6%8A%80%E7%A0%94/",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 4,
+      "search": 3,
+      "position": 3,
+      "title": "発掘調査報告書有償頒布 – 公益財団法人 かながわ考古学財団",
+      "url": "https://koukogakuzaidan.or.jp/research/book/",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 5,
+      "search": 3,
+      "position": 4,
+      "title": "コラム1　さがみ縦貫道路の発掘調査",
+      "url": "https://www.pref.kanagawa.jp/documents/95200/r02zuroku1.pdf#page=10",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 6,
+      "search": 4,
+      "position": 1,
+      "title": "2022年度の町政・教育行政を執行するにあたり、３",
+      "url": "https://www.town.tohma.hokkaido.jp/sites/default/files/image/public-relations/pdf/jouhou/2022_04.pdf#page=18",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "経歴紹介"
+    }
+  ],
+  "views": [
+    {
+      "rank": 6,
+      "time": "2026-12-30T01:51:21+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "count": 6,
+  "status": "ok",
+  "links": {
+    "root": {
+      "url": "https://www.town.tohma.hokkaido.jp/contact/11/1067",
+      "time": "2026-12-30T01:51:15+09:00",
+      "method": "curl",
+      "status": "ok",
+      "http": 200,
+      "redirect": "https://www.town.tohma.hokkaido.jp/contact/11/1067",
+      "sha256": "2a619162f81bdda31979e7d9bb06879050d6eebf2e4f623ecaab759b95ccdf04",
+      "content_type": "text/html",
+      "ocr_pages": [],
+      "curl_code": 0
+    },
+    "candidates": []
+  },
+  "decision": {
+    "note": "再探索6件（延べ）。経歴紹介。該否案内の原文は未採録。"
+  }
+}

@@ -1,0 +1,167 @@
+{
+  "uid": "01457",
+  "query": [
+    "site:town.hokkaido-kamikawa.lg.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+    "site:town.hokkaido-kamikawa.lg.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+    "北海道 \"上川町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+    "site:town.hokkaido-kamikawa.lg.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+  ],
+  "time": "2026-12-30T01:51:16+09:00",
+  "service": "web.run system2_search_query",
+  "searches": [
+    {
+      "query": "site:town.hokkaido-kamikawa.lg.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "time": "2026-12-30T01:51:16+09:00",
+      "count": 0,
+      "status": "zero"
+    },
+    {
+      "query": "site:town.hokkaido-kamikawa.lg.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "time": "2026-12-30T01:51:18+09:00",
+      "count": 2,
+      "status": "ok"
+    },
+    {
+      "query": "北海道 \"上川町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "time": "2026-12-30T01:51:19+09:00",
+      "count": 4,
+      "status": "ok"
+    },
+    {
+      "query": "site:town.hokkaido-kamikawa.lg.jp (\"埋蔵文化財\" OR \"包蔵地\")",
+      "time": "2026-12-30T01:51:20+09:00",
+      "count": 0,
+      "status": "zero"
+    }
+  ],
+  "hits": [
+    {
+      "rank": 1,
+      "search": 2,
+      "position": 1,
+      "title": "第10次上川町総合計画体系図",
+      "url": "https://www.town.hokkaido-kamikawa.lg.jp/section/chiikimiryoku/chs81200000009vw-att/chs8120000000a57.pdf#page=41",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 2,
+      "search": 2,
+      "position": 2,
+      "title": "P0",
+      "url": "https://www.town.hokkaido-kamikawa.lg.jp/section/chiikimiryoku/chs81200000009vw-att/chs8120000000a5c.pdf#page=9",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 3,
+      "search": 3,
+      "position": 1,
+      "title": "レイヤー図鑑｜MAPRISE が重ねて見られる地図レイヤー | MAPRISE",
+      "url": "https://maprise.jp/ja/layers/",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 4,
+      "search": 3,
+      "position": 2,
+      "title": "東京都江戸川区の解体工事おすすめ業者一覧| 口コミ・評判から探す | 解体工事.com",
+      "url": "https://xn--3kqvs447ab16b.com/tokyo/edogawaku?page=1",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 5,
+      "search": 3,
+      "position": 3,
+      "title": "3章 新たな取組 2節 住宅再建・復興まちづくりの加速化の取組｜復興政策10年間の振り返り｜東日本大震災の教訓継承サイト",
+      "url": "https://www.reconstruction.go.jp/311kyoukun/archive/chapter3-verse2.html",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 6,
+      "search": 3,
+      "position": 4,
+      "title": "橿原市で仲介手数料無料｜新築・中古戸建て・マンション｜0円仲介の家タダ",
+      "url": "https://www.ietada.com/nara/kashihara/",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    }
+  ],
+  "views": [],
+  "count": 6,
+  "status": "ok",
+  "links": {
+    "root": {
+      "url": "https://www.town.hokkaido-kamikawa.lg.jp/section/kyouiku/index.html",
+      "time": "2026-12-30T01:51:15+09:00",
+      "method": "curl",
+      "status": "ok",
+      "http": 200,
+      "redirect": "https://www.town.hokkaido-kamikawa.lg.jp/section/kyouiku/index.html",
+      "sha256": "26c78d7c63e6dec60c074a0f13244cbf17e5e7540b3e91d8c2badd757cf2cbc9",
+      "content_type": "text/html",
+      "ocr_pages": [],
+      "curl_code": 0
+    },
+    "candidates": [
+      {
+        "url": "https://www.town.hokkaido-kamikawa.lg.jp/category/edu/index.html",
+        "label": "文化・生涯学習・スポーツ",
+        "priority": 1,
+        "old": false,
+        "fetch": {
+          "url": "https://www.town.hokkaido-kamikawa.lg.jp/category/edu/index.html",
+          "time": "2026-12-30T01:51:23+09:00",
+          "method": "curl",
+          "status": "ok",
+          "http": 200,
+          "redirect": "https://www.town.hokkaido-kamikawa.lg.jp/category/edu/index.html",
+          "sha256": "132b272fbdfba80e57bcf2c0a5651a04f0d22bca39e9ac62f6b4d6e890bf6cf8",
+          "content_type": "text/html",
+          "ocr_pages": [],
+          "curl_code": 0,
+          "matches": 0
+        },
+        "reason": "関連語未検出"
+      },
+      {
+        "url": "https://www.town.hokkaido-kamikawa.lg.jp/section/kyouiku/chs8120000000xn1.html",
+        "label": "第10次上川町社会教育中期振興計画",
+        "priority": 1,
+        "old": false,
+        "fetch": {
+          "url": "https://www.town.hokkaido-kamikawa.lg.jp/section/kyouiku/chs8120000000xn1.html",
+          "time": "2026-12-30T01:51:27+09:00",
+          "method": "curl",
+          "status": "ok",
+          "http": 200,
+          "redirect": "https://www.town.hokkaido-kamikawa.lg.jp/section/kyouiku/chs8120000000xn1.html",
+          "sha256": "1fd9fd9ec3aa082d04cfdf70bb814bc44d96193152a54d6742ac67b396ad8f8f",
+          "content_type": "text/html",
+          "ocr_pages": [],
+          "curl_code": 0,
+          "matches": 0
+        },
+        "reason": "関連語未検出"
+      }
+    ]
+  },
+  "decision": {
+    "note": "再探索6件（延べ）。地元案内候補なし。該否案内の原文は未採録。"
+  }
+}

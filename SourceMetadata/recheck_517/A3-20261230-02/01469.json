@@ -1,0 +1,157 @@
+{
+  "uid": "01469",
+  "query": [
+    "site:town.bifuka.hokkaido.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+    "site:town.bifuka.hokkaido.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+    "北海道 \"美深町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+    "site:town.bifuka.hokkaido.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+  ],
+  "time": "2026-12-30T01:51:16+09:00",
+  "service": "web.run system2_search_query",
+  "searches": [
+    {
+      "query": "site:town.bifuka.hokkaido.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "time": "2026-12-30T01:51:16+09:00",
+      "count": 0,
+      "status": "zero"
+    },
+    {
+      "query": "site:town.bifuka.hokkaido.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "time": "2026-12-30T01:51:18+09:00",
+      "count": 0,
+      "status": "zero"
+    },
+    {
+      "query": "北海道 \"美深町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "time": "2026-12-30T01:51:19+09:00",
+      "count": 3,
+      "status": "ok"
+    },
+    {
+      "query": "site:town.bifuka.hokkaido.jp (\"埋蔵文化財\" OR \"包蔵地\")",
+      "time": "2026-12-30T01:51:20+09:00",
+      "count": 1,
+      "status": "ok"
+    }
+  ],
+  "hits": [
+    {
+      "rank": 1,
+      "search": 3,
+      "position": 1,
+      "title": "[メルマガ★]の記事一覧 | 江別市ブログ - 楽天ブログ",
+      "url": "https://plaza.rakuten.co.jp/ebetsu01/diary/ctgylist/?ctgy=7&scid=we_blg_pc_lastctgy_more",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 2,
+      "search": 3,
+      "position": 2,
+      "title": "北海道建設部土木工事共通仕様書",
+      "url": "https://happylibus.com/doc/229514/%E5%8C%97%E6%B5%B7%E9%81%93%E5%BB%BA%E8%A8%AD%E9%83%A8%E5%9C%9F%E6%9C%A8%E5%B7%A5%E4%BA%8B%E5%85%B1%E9%80%9A%E4%BB%95%E6%A7%98%E6%9B%B8",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 3,
+      "search": 3,
+      "position": 3,
+      "title": "2026年12月11日(金)の新着入札情報（1,495件） | bidscope",
+      "url": "https://bid-scope.jp/bids/new/2026-12-11",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 4,
+      "search": 4,
+      "position": 1,
+      "title": "美　深　町",
+      "url": "https://www.town.bifuka.hokkaido.jp/cms/section/soumu/qlmcaj0000003y6f-att/qlmcaj0000003ybo.pdf#page=5",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "発掘調査年表"
+    }
+  ],
+  "views": [
+    {
+      "rank": 4,
+      "time": "2026-12-30T01:51:21+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "count": 4,
+  "status": "ok",
+  "links": {
+    "root": {
+      "url": "https://www.town.bifuka.hokkaido.jp/cms/section/kyouiku/index.html",
+      "time": "2026-12-30T01:51:15+09:00",
+      "method": "curl",
+      "status": "ok",
+      "http": 200,
+      "redirect": "https://www.town.bifuka.hokkaido.jp/cms/section/kyouiku/index.html",
+      "sha256": "d4664af2ab00a7e58c1e3d1407188e5e0f94b376f21556c750efe23da59461e4",
+      "content_type": "text/html",
+      "ocr_pages": [],
+      "curl_code": 0
+    },
+    "candidates": [
+      {
+        "url": "https://www.town.bifuka.hokkaido.jp/cms/section/kyouiku/qlmcaj0000006o09.html",
+        "label": "生涯学習だより「ピウカ」",
+        "priority": 1,
+        "old": false,
+        "fetch": {
+          "url": "https://www.town.bifuka.hokkaido.jp/cms/section/kyouiku/qlmcaj0000006o09.html",
+          "time": "2026-12-30T01:51:23+09:00",
+          "method": "curl",
+          "status": "ok",
+          "http": 200,
+          "redirect": "https://www.town.bifuka.hokkaido.jp/cms/section/kyouiku/qlmcaj0000006o09.html",
+          "sha256": "237589ce6194c46035eedfdd07a4cd9441c82c64bdb5392af013298498ffa601",
+          "content_type": "text/html",
+          "ocr_pages": [],
+          "curl_code": 0,
+          "matches": 0
+        },
+        "reason": "関連語未検出"
+      },
+      {
+        "url": "https://www.town.bifuka.hokkaido.jp/cms/life/qlmcaj00000074mn.html",
+        "label": "情報紙生涯学習だよりピウカスポーツアイランド",
+        "priority": 1,
+        "old": false,
+        "fetch": {
+          "url": "https://www.town.bifuka.hokkaido.jp/cms/life/qlmcaj00000074mn.html",
+          "time": "2026-12-30T01:51:27+09:00",
+          "method": "curl",
+          "status": "ok",
+          "http": 200,
+          "redirect": "https://www.town.bifuka.hokkaido.jp/cms/life/qlmcaj00000074mn.html",
+          "sha256": "9f9bd6fdd8207659ccb4516d7e9e4f0cc27e7c805d5094a3f25a8ce5cb7bad75",
+          "content_type": "text/html",
+          "ocr_pages": [],
+          "curl_code": 0,
+          "matches": 0
+        },
+        "reason": "関連語未検出"
+      }
+    ]
+  },
+  "decision": {
+    "note": "再探索4件（延べ）。発掘調査年表。該否案内の原文は未採録。"
+  }
+}

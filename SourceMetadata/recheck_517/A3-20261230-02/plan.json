@@ -1,0 +1,124 @@
+{
+  "batch_id": "A3-20261230-02",
+  "base": "649a71137b956e3501bd7beba82032905041a8c6",
+  "group": "A3",
+  "scope": "4式各上位5件。前回取得URLを照合し未取得の公式案内・添付・様式を優先。登録先のリンクも調査し、検索候補を最大3件開き、必要時にリンクや該当頁を追跡。検索断片のみでは採録しない。",
+  "queries": {
+    "01436": [
+      "site:town.uryu.hokkaido.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "site:town.uryu.hokkaido.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "北海道 \"雨竜町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "site:town.uryu.hokkaido.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+    ],
+    "01437": [
+      "site:town.hokuryu.hokkaido.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "site:town.hokuryu.hokkaido.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "北海道 \"北竜町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "site:town.hokuryu.hokkaido.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+    ],
+    "01438": [
+      "site:town.numata.hokkaido.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "site:town.numata.hokkaido.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "北海道 \"沼田町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "site:town.numata.hokkaido.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+    ],
+    "01452": [
+      "site:town.takasu.hokkaido.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "site:town.takasu.hokkaido.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "北海道 \"鷹栖町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "site:town.takasu.hokkaido.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+    ],
+    "01454": [
+      "site:town.tohma.hokkaido.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "site:town.tohma.hokkaido.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "北海道 \"当麻町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "site:town.tohma.hokkaido.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+    ],
+    "01457": [
+      "site:town.hokkaido-kamikawa.lg.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "site:town.hokkaido-kamikawa.lg.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "北海道 \"上川町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "site:town.hokkaido-kamikawa.lg.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+    ],
+    "01463": [
+      "site:vill.shimukappu.lg.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "site:vill.shimukappu.lg.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "北海道 \"占冠村\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "site:vill.shimukappu.lg.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+    ],
+    "01464": [
+      "site:town.wassamu.hokkaido.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "site:town.wassamu.hokkaido.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "北海道 \"和寒町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "site:town.wassamu.hokkaido.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+    ],
+    "01465": [
+      "site:town.kembuchi.hokkaido.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "site:town.kembuchi.hokkaido.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "北海道 \"剣淵町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "site:town.kembuchi.hokkaido.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+    ],
+    "01469": [
+      "site:town.bifuka.hokkaido.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "site:town.bifuka.hokkaido.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "北海道 \"美深町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "site:town.bifuka.hokkaido.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+    ]
+  },
+  "references": {
+    "01436": "https://www.town.uryu.hokkaido.jp/docs/lesson-telephone-number.html?cat=%2Fobj%2Fsub1%2F",
+    "01437": "https://www.town.hokuryu.hokkaido.jp/kosodate/syougai-gakusyu/",
+    "01438": "https://www.town.numata.hokkaido.jp/section/kyouiku/ujj7s30000001dn6.html",
+    "01452": "https://www.town.takasu.hokkaido.jp/soshiki/20.html",
+    "01454": "https://www.town.tohma.hokkaido.jp/contact/11/1067",
+    "01457": "https://www.town.hokkaido-kamikawa.lg.jp/section/kyouiku/index.html",
+    "01463": "https://www.vill.shimukappu.lg.jp/shimukappu/section/kyouiku/index.html",
+    "01464": "https://www.town.wassamu.hokkaido.jp/affairs/general-affairs/parliament-committee-list/cultural-heritage/",
+    "01465": "https://www.town.kembuchi.hokkaido.jp/about-kembuchi/",
+    "01469": "https://www.town.bifuka.hokkaido.jp/cms/section/kyouiku/index.html"
+  },
+  "previous": {
+    "01436": [
+      "https://www.town.uryu.hokkaido.jp/docs/lesson-telephone-number.html?cat=%2Fobj%2Fsub1%2F"
+    ],
+    "01437": [
+      "https://www.town.hokuryu.hokkaido.jp/kosodate/syougai-gakusyu/"
+    ],
+    "01438": [
+      "https://www.town.numata.hokkaido.jp/section/kyouiku/ujj7s30000001dn6.html"
+    ],
+    "01452": [
+      "https://www.town.takasu.hokkaido.jp/soshiki/20.html"
+    ],
+    "01454": [
+      "https://www.town.tohma.hokkaido.jp/contact/11/1067"
+    ],
+    "01457": [
+      "https://www.town.hokkaido-kamikawa.lg.jp/section/kyouiku/index.html"
+    ],
+    "01463": [
+      "https://www.vill.shimukappu.lg.jp/shimukappu/section/kyouiku/index.html"
+    ],
+    "01464": [
+      "https://www.town.wassamu.hokkaido.jp/affairs/general-affairs/parliament-committee-list/cultural-heritage/"
+    ],
+    "01465": [
+      "https://www.town.kembuchi.hokkaido.jp/about-kembuchi/"
+    ],
+    "01469": [
+      "https://www.town.bifuka.hokkaido.jp/cms/section/kyouiku/index.html"
+    ]
+  },
+  "domains": {
+    "01436": "town.uryu.hokkaido.jp",
+    "01437": "town.hokuryu.hokkaido.jp",
+    "01438": "town.numata.hokkaido.jp",
+    "01452": "town.takasu.hokkaido.jp",
+    "01454": "town.tohma.hokkaido.jp",
+    "01457": "town.hokkaido-kamikawa.lg.jp",
+    "01463": "vill.shimukappu.lg.jp",
+    "01464": "town.wassamu.hokkaido.jp",
+    "01465": "town.kembuchi.hokkaido.jp",
+    "01469": "town.bifuka.hokkaido.jp"
+  }
+}
