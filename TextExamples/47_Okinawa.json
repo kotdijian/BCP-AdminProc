@@ -1033,7 +1033,7 @@
       "source_catalog": {
         "collected_url": "https://vill.kitadaito.okinawa.jp/soshiki/",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },
@@ -1048,7 +1048,7 @@
       "source_catalog": {
         "collected_url": "https://www.vill.iheya.okinawa.jp/soshiki/7.html",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },
@@ -1063,7 +1063,7 @@
       "source_catalog": {
         "collected_url": "https://www.vill.izena.okinawa.jp/sp/soshiki/kyouiku/",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },

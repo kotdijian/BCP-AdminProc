@@ -1,0 +1,50 @@
+{
+  "batch_id": "A3-20261230-16",
+  "base": "20a38b68d967eefbe7c441f4f45c7c5462a53323",
+  "group": "A3",
+  "scope": "4式各上位5件。前回取得URLを照合し未取得の公式案内・添付・様式を優先。登録先のリンクも調査し、検索候補を最大3件開き、必要時にリンクや該当頁を追跡。検索断片のみでは採録しない。",
+  "queries": {
+    "47358": [
+      "site:vill.kitadaito.okinawa.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "site:vill.kitadaito.okinawa.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "沖縄県 \"北大東村\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "site:vill.kitadaito.okinawa.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+    ],
+    "47359": [
+      "site:vill.iheya.okinawa.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "site:vill.iheya.okinawa.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "沖縄県 \"伊平屋村\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "site:vill.iheya.okinawa.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+    ],
+    "47360": [
+      "site:vill.izena.okinawa.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "site:vill.izena.okinawa.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "沖縄県 \"伊是名村\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "site:vill.izena.okinawa.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+    ]
+  },
+  "references": {
+    "47358": "https://vill.kitadaito.okinawa.jp/soshiki/",
+    "47359": "https://www.vill.iheya.okinawa.jp/soshiki/7.html",
+    "47360": "https://www.vill.izena.okinawa.jp/sp/soshiki/kyouiku/"
+  },
+  "previous": {
+    "47358": [
+      "https://vill.kitadaito.okinawa.jp/soshiki/"
+    ],
+    "47359": [
+      "https://www.vill.iheya.okinawa.jp/soshiki/7.html",
+      "https://www.vill.iheya.okinawa.jp/uploaded/attachment/250.pdf",
+      "https://www.vill.iheya.okinawa.jp/uploaded/attachment/274.pdf"
+    ],
+    "47360": [
+      "https://vill.izena.okinawa.jp/sp/soshiki/kyouiku/",
+      "https://www.vill.izena.okinawa.jp/sp/soshiki/kyouiku/"
+    ]
+  },
+  "domains": {
+    "47358": "vill.kitadaito.okinawa.jp",
+    "47359": "vill.iheya.okinawa.jp",
+    "47360": "vill.izena.okinawa.jp"
+  }
+}

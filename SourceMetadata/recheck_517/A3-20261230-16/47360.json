@@ -1,0 +1,226 @@
+{
+  "uid": "47360",
+  "query": [
+    "site:vill.izena.okinawa.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+    "site:vill.izena.okinawa.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+    "沖縄県 \"伊是名村\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+    "site:vill.izena.okinawa.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+  ],
+  "time": "2026-12-30T02:00:37+09:00",
+  "service": "web.run system2_search_query",
+  "searches": [
+    {
+      "query": "site:vill.izena.okinawa.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "time": "2026-12-30T02:00:37+09:00",
+      "count": 0,
+      "status": "zero"
+    },
+    {
+      "query": "site:vill.izena.okinawa.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "time": "2026-12-30T02:00:38+09:00",
+      "count": 2,
+      "status": "ok"
+    },
+    {
+      "query": "沖縄県 \"伊是名村\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "time": "2026-12-30T02:00:38+09:00",
+      "count": 5,
+      "status": "ok"
+    },
+    {
+      "query": "site:vill.izena.okinawa.jp (\"埋蔵文化財\" OR \"包蔵地\")",
+      "time": "2026-12-30T02:00:39+09:00",
+      "count": 5,
+      "status": "ok"
+    }
+  ],
+  "hits": [
+    {
+      "rank": 1,
+      "search": 2,
+      "position": 1,
+      "title": "会 期 ５日間 自 令和３年９月１３日 至 令和３年９月１７日 ９月１６日 | 木 | 休会 令和３年 第３回伊是名村議会定例会会期日程 会 期 ５日間 自 令和３年９月１３日 至 令和３年９月１７日 ９月１７日 | 金 | 本会議（議案審議、一般質問、閉会）",
+      "url": "https://vill.izena.okinawa.jp/userfiles/files/teireikai3_3.pdf#page=96",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 2,
+      "search": 2,
+      "position": 2,
+      "title": "平成２４年",
+      "url": "https://vill.izena.okinawa.jp/userfiles/files/gikai/daisannkaiteireikai.pdf#page=45",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 3,
+      "search": 3,
+      "position": 1,
+      "title": "（1）開発協議（文化財の有無及び取扱いの照会・協議）",
+      "url": "https://www.pref.okinawa.lg.jp/_res/projects/default_project/_page_/001/037/716/0801bunkazaihogo.pdf#page=27",
+      "old": false,
+      "domain": false,
+      "score": 13,
+      "reason": "県の開発協議回答一覧・保存の議論"
+    },
+    {
+      "rank": 4,
+      "search": 3,
+      "position": 2,
+      "title": "（１）開発協議（文化財の有無及び取扱いの照会・協議）",
+      "url": "https://www.pref.okinawa.jp/_res/projects/default_project/_page_/001/032/320/8bunkazaihogosono1.pdf#page=25",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 5,
+      "search": 3,
+      "position": 3,
+      "title": "①大宜味村役場旧庁舎　建造物保存修理（耐震診断）事業（",
+      "url": "https://www.pref.okinawa.lg.jp/_res/projects/default_project/_page_/001/032/320/8bunkazaihogosono1.pdf#page=25",
+      "old": false,
+      "domain": false,
+      "score": 6,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 6,
+      "search": 3,
+      "position": 4,
+      "title": "①大宜味村役場旧庁舎　建造物保存修理（耐震診断）事業（",
+      "url": "https://www.pref.okinawa.jp/_res/projects/default_project/_page_/001/037/716/0801bunkazaihogo.pdf#page=27",
+      "old": false,
+      "domain": false,
+      "score": 13,
+      "reason": "県の開発協議回答一覧・保存の議論"
+    },
+    {
+      "rank": 7,
+      "search": 3,
+      "position": 5,
+      "title": "【資料３】R5nd対象_離島PDCA施策総括表（様式１）",
+      "url": "https://www.pref.okinawa.jp/_res/projects/default_project/_page_/001/033/047/r5shiryo3.pdf#page=19",
+      "old": false,
+      "domain": false,
+      "score": 6,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 8,
+      "search": 4,
+      "position": 1,
+      "title": "平成２４年",
+      "url": "https://vill.izena.okinawa.jp/userfiles/files/gikai/daisannkaiteireikai.pdf#page=49",
+      "old": false,
+      "domain": true,
+      "score": 9,
+      "reason": "県の開発協議回答一覧・保存の議論"
+    },
+    {
+      "rank": 9,
+      "search": 4,
+      "position": 2,
+      "title": "Q1　尚円王御庭公園の管理者の常駐はでき",
+      "url": "https://vill.izena.okinawa.jp/userfiles/files/autoupload/2023/11/1700644780.pdf#page=9",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 10,
+      "search": 4,
+      "position": 3,
+      "title": "尚円王生誕５８０年を記念して、平成８年度に整備されました。",
+      "url": "https://vill.izena.okinawa.jp/userfiles/files/reiwa5teirei3.pdf#page=107",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 11,
+      "search": 4,
+      "position": 4,
+      "title": "会 期 ５日間 自 令和３年９月１３日 至 令和３年９月１７日 ９月１６日 | 木 | 休会 令和３年 第３回伊是名村議会定例会会期日程 会 期 ５日間 自 令和３年９月１３日 至 令和３年９月１７日 ９月１７日 | 金 | 本会議（議案審議、一般質問、閉会）",
+      "url": "https://vill.izena.okinawa.jp/userfiles/files/teireikai3_3.pdf#page=96",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "重複"
+    },
+    {
+      "rank": 12,
+      "search": 4,
+      "position": 5,
+      "title": "方向にいくのか、確かに観光名所でもありますし、多くの人が訪れる場所でありますので、みんなが気持ちいいような場所にしていきたいと考えておりますので、よろしくお願いします。",
+      "url": "https://vill.izena.okinawa.jp/userfiles/files/reiwa5teirei3.pdf#page=110",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "表示情報による選定外"
+    }
+  ],
+  "views": [
+    {
+      "rank": 3,
+      "time": "2026-12-30T02:00:40+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    },
+    {
+      "rank": 6,
+      "time": "2026-12-30T02:00:40+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    },
+    {
+      "rank": 8,
+      "time": "2026-12-30T02:00:40+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "count": 12,
+  "status": "ok",
+  "links": {
+    "root": {
+      "url": "https://www.vill.izena.okinawa.jp/sp/soshiki/kyouiku/",
+      "time": "2026-12-30T02:00:37+09:00",
+      "method": "curl",
+      "status": "ok",
+      "http": 200,
+      "redirect": "https://vill.izena.okinawa.jp/sp/soshiki/kyouiku/",
+      "sha256": "a7b059868c95b46ca60ef68d4a7bf8255c8d0330aff1e1aff262d7d25f2bf062",
+      "content_type": "text/html",
+      "ocr_pages": [],
+      "curl_code": 0
+    },
+    "candidates": []
+  },
+  "decision": {
+    "note": "再探索12件（延べ）。県の開発協議回答一覧・保存の議論。該否案内の原文は未採録。"
+  }
+}

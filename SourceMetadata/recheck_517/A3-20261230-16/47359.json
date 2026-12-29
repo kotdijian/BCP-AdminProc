@@ -1,0 +1,149 @@
+{
+  "uid": "47359",
+  "query": [
+    "site:vill.iheya.okinawa.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+    "site:vill.iheya.okinawa.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+    "沖縄県 \"伊平屋村\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+    "site:vill.iheya.okinawa.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+  ],
+  "time": "2026-12-30T02:00:37+09:00",
+  "service": "web.run system2_search_query",
+  "searches": [
+    {
+      "query": "site:vill.iheya.okinawa.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "time": "2026-12-30T02:00:37+09:00",
+      "count": 0,
+      "status": "zero"
+    },
+    {
+      "query": "site:vill.iheya.okinawa.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "time": "2026-12-30T02:00:38+09:00",
+      "count": 2,
+      "status": "ok"
+    },
+    {
+      "query": "沖縄県 \"伊平屋村\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "time": "2026-12-30T02:00:38+09:00",
+      "count": 1,
+      "status": "ok"
+    },
+    {
+      "query": "site:vill.iheya.okinawa.jp (\"埋蔵文化財\" OR \"包蔵地\")",
+      "time": "2026-12-30T02:00:39+09:00",
+      "count": 3,
+      "status": "ok"
+    }
+  ],
+  "hits": [
+    {
+      "rank": 1,
+      "search": 2,
+      "position": 1,
+      "title": "<30303220955C8E86814596DA8E9F2E786477>",
+      "url": "https://www.vill.iheya.okinawa.jp/uploaded/attachment/28.pdf#page=29",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 2,
+      "search": 2,
+      "position": 2,
+      "title": "<30303220955C8E86814596DA8E9F2E786477>",
+      "url": "https://www.vill.iheya.okinawa.jp/uploaded/attachment/28.pdf#page=7",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 3,
+      "search": 3,
+      "position": 1,
+      "title": "【資料３】R5nd対象_離島PDCA施策総括表（様式１）",
+      "url": "https://www.pref.okinawa.jp/_res/projects/default_project/_page_/001/033/047/r5shiryo3.pdf#page=19",
+      "old": false,
+      "domain": false,
+      "score": 6,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 4,
+      "search": 4,
+      "position": 1,
+      "title": "広報いへや№335.indd",
+      "url": "https://www.vill.iheya.okinawa.jp/uploaded/attachment/250.pdf#page=7",
+      "old": true,
+      "domain": true,
+      "score": 0,
+      "reason": "取得履歴あり"
+    },
+    {
+      "rank": 5,
+      "search": 4,
+      "position": 2,
+      "title": "教育長の挨拶 - 伊平屋村ホームページ",
+      "url": "https://www.vill.iheya.okinawa.jp/soshiki/0/966.html",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "調査保存施策・協力者"
+    },
+    {
+      "rank": 6,
+      "search": 4,
+      "position": 3,
+      "title": "## 教育施策・事業の推進（6ページ）",
+      "url": "https://www.vill.iheya.okinawa.jp/uploaded/attachment/262.pdf#page=7",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "調査保存施策・協力者"
+    }
+  ],
+  "views": [
+    {
+      "rank": 5,
+      "time": "2026-12-30T02:00:40+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "text/html",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    },
+    {
+      "rank": 6,
+      "time": "2026-12-30T02:00:40+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "count": 6,
+  "status": "ok",
+  "links": {
+    "root": {
+      "url": "https://www.vill.iheya.okinawa.jp/soshiki/7.html",
+      "time": "2026-12-30T02:00:37+09:00",
+      "method": "curl",
+      "status": "ok",
+      "http": 200,
+      "redirect": "https://www.vill.iheya.okinawa.jp/soshiki/7.html",
+      "sha256": "84a51c9f88c674fb065b5c958e06a7377f8809ee14fb1e68b4f1eadfa8d78970",
+      "content_type": "text/html",
+      "ocr_pages": [],
+      "curl_code": 0
+    },
+    "candidates": []
+  },
+  "decision": {
+    "note": "再探索6件（延べ）。調査保存施策・協力者。該否案内の原文は未採録。"
+  }
+}

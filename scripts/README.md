@@ -139,3 +139,5 @@ plan.json は前回 recheck_452/queries.csv と同じ式を除外し、fetches.c
 検索は外部接続側から web.run system2_search_query を1式ずつ（5件・2500トークン上限）実行。案内・様式、開発手続、自治体名による横断、サイト内の広い条件の順。search は式番号、position は当該式の順位、rank は4式の結果をつなげた通番。title は表示見出しの断片を含む。前回の取得先は優先度を下げ、地名・ドメインと関連語の文脈から上位3資料まで web.open で部分確認する。リンクと本文の突合は個別に行う。検索結果の総数は重複・他自治体を含む。取得環境から確認できない値は null。decision.rank が -1 なら登録先からたどった prior を使用、正数なら hits の通番。掲載元からさらにリンクをたどった場合は linked_url に採録本文のURLを記録する。
 
 レビュー済みのUID別JSONを1自治体1行で並べ、python scripts/a3_batch.py "$batch" < reviewed.jsonl で中断再開・基準版との差分検証・台帳更新を行う。再生成は保存ログとscriptsを各入力版にコピーし、python scripts/recheck517.py apply "$batch" を実行。未取得・未検出・未採録を区別し、該否照会の分類は後日行う。
+
+A3全組の再適用検査は、入力版1a8e287の展開先を引数に python scripts/verify_a3.py /path/to/baseline をA3完了版で実行する。
