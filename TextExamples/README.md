@@ -7,6 +7,8 @@
 - ファイル名は `NN_Prefecture.json`。ファイルと自治体配列はコード昇順。地域ブロックは総務省地域別表章ガイドライン類型Ⅰによる原資料の区分を保持。
 - UTF-8、BOMなし。空欄は `null` または空配列。原文の省略記号、表記、改行境界（段落単位）、原資料の順序を保持。
 
+`municipality_code` は他のCSVデータ群の5桁 `uid` と一致する。都道府県レベルの記録は2桁の `prefecture_code` に `000` を付したUIDで結合する。出典の正規化明細は[SourceMetadata](../SourceMetadata/README.md)、行政属性は[AdminMetadata](../AdminMetadata/README.md)、判定・集計は[Analysis](../Analysis/README.md)を参照する。
+
 ## 構造
 
 | キー | 意味 |

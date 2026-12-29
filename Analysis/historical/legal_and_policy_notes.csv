@@ -1,0 +1,24 @@
+reference_id,uid,record_type,issuer_or_topic,section_or_title,evaluation_or_design_summary,interpretive_note,legacy_table,legacy_row
+REF-laws_notices-002,,document,国｜文化財保護法,92条1項・93条1項、2項,,事業地の事前照会と発掘届を別に扱う。93条から管内全事業の個別照会義務は導けない。,laws_notices,2
+REF-laws_notices-003,,document,国｜文化財保護法,94条・95条・96条,,95条はウェブ公開だけを指定していない。窓口閲覧・図の配布・個別回答の範囲を区別。,laws_notices,3
+REF-laws_notices-004,,document,文化庁次長通知｜埋蔵文化財の保護と発掘調査の円滑化等について,平成10年9月29日 庁保記第75号／事業者との調整,,行政側の早期調整を求める。事業者の一律の照会義務とは区別。,laws_notices,4
+REF-laws_notices-005,,document,同通知｜埋蔵文化財包蔵地の把握と周知,所在・範囲の決定、地図・台帳への登載,,地図が公開されていても、更新の遅れ・表示精度・個別確認の効力を別々に評価する。,laws_notices,5
+REF-laws_notices-009,,document,文化庁資料｜東京都の江戸遺跡の事例,本文中「江戸遺跡」で検索,,地図の表示対象がすべて93条対象とは限らない。近接地や指導要綱対象地も分ける。,laws_notices,9
+REF-laws_notices-010,,document,奥多摩町｜宅地開発等指導要綱,2条・27条,,一般案内とは資料の性質が違う。Cからこの1件を外した数も参照。,laws_notices,10
+REF-prefecture_policy-002,,document,国,文化財保護法93〜96条,,事前の該否照会を93条届出、94条の通知、96条の発見届と区別。,prefecture_policy,2
+REF-prefecture_policy-003,,document,文化庁,平成10年9月29日 庁保記第75号　埋蔵文化財の保護と発掘調査の円滑化等について,,事業者との早期調整を促す。通知は私人に一律の照会義務を課す根拠にはならない。,prefecture_policy,3
+REF-prefecture_policy-013,,policy_evaluation_or_design,評価①,図を閲覧できず個別回答のみ,ウェブ非公開だけで95条違反とはいえない。紙・台帳・県図を含めて地域全体を把握する手段がない場合、通知の閲覧可能化との整合性は弱い。,那須町では図の閲覧等がないことを確認。他の資料提供まで皆無とは断定しない。寒川町はウェブ不可のみ。,prefecture_policy,13
+REF-prefecture_policy-014,,policy_evaluation_or_design,評価②,地図を公開し全件照会を要請,範囲変更、精度、区域外の新発見、隣接地の協議などを理由に任意の照会を求めることには合理性がある。,照会がないと着工や別手続を認めない場合は根拠・適用範囲・不利益の実態を別途確認。空白地にも一律の文書を求める必要性を検証。,prefecture_policy,14
+REF-prefecture_policy-015,,policy_evaluation_or_design,調査設計,対象自治体と比較単位,茨城44、栃木25、群馬35、埼玉63、千葉54、神奈川33、山梨27。5桁コード、政令市は市単位。,受付と回答経路、図面の閲覧と職員による照合を区別。担当部署への直接の聞取りは行っていない。,prefecture_policy,15
+REF-prefecture_policy-004,08000,document,08 茨城,茨城県教育委員会　土木工事を行う場合の遺跡の取扱い,,地図と個別確認を併記。水戸市は表示区域の内外を問わず必要手続を確認。,prefecture_policy,4
+REF-prefecture_policy-005,09000,document,09 栃木,とちぎの文化財　包蔵地の取扱いと手続き,,作成と閲覧提供は別。足利市はウェブ公開、那須町は閲覧・コピーサービスなし。,prefecture_policy,5
+REF-prefecture_policy-006,10000,document,10 群馬,開発時の手続き／マッピングぐんま,,富岡市は県図による自己判定に注意喚起。,prefecture_policy,6
+REF-prefecture_policy-007,10000,document,10 群馬,群馬県埋蔵文化財発掘調査取扱い基準　周知の方法,,閲覧の手段を選べる。個別回答のみで代替できるとは書かれていない。,prefecture_policy,7
+REF-prefecture_policy-008,11000,document,11 埼玉,県教育委員会　史跡・埋蔵文化財担当,,越谷市は県図で空白の場所の登録を指摘。更新差が照会の理由になる。,prefecture_policy,8
+REF-prefecture_policy-009,12000,document,12 千葉,ふさの国文化財ナビゲーション　利用許諾,,柏市の原則全員への文書依頼は市の行政指導。市川市の区域外リストと対照。,prefecture_policy,9
+REF-prefecture_policy-010,12000,document,12 千葉,千葉県埋蔵文化財取扱要綱関連資料（検索抄録）,,原本の該当箇所・版は再照合対象。市町村の受付条件には適用していない。,prefecture_policy,10
+REF-laws_notices-006,13000,document,東京都｜東京都文化財保護条例,57条1号・58条,,窓口での事前回答、届書等の受理、届出後の指示を別の段階として読む。,laws_notices,6
+REF-laws_notices-007,13000,document,東京都教育委員会｜都内の文化財情報,東京都遺跡地図の案内,,開発一般への相談要請。ウェブ上の案内であり、条例・通知と区別。,laws_notices,7
+REF-laws_notices-008,13000,document,東京都｜東京都遺跡地図情報インターネット提供サービス,利用上の注意,,前行と「必ず」の範囲が異なる。各自治体の文面に都の案内を自動的に補わない。,laws_notices,8
+REF-prefecture_policy-011,14000,document,14 神奈川,神奈川県環境影響評価技術指針解説　文化財,,環境影響評価の対象事業に限定。全開発への統一基準は未確認。平塚市の100mは市の制度。,prefecture_policy,11
+REF-prefecture_policy-012,19000,document,19 山梨,山梨県埋蔵文化財事務取扱要項 第2条,,行政間での更新の仕組み。全事業者に照会を要求する条項とは読めない。小菅村は変更可能性を都度照会の理由とする。,prefecture_policy,12

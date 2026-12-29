@@ -1,0 +1,3 @@
+scope,definition,n_high_match,n_high_mismatch,n_not_high_match,n_not_high_mismatch,n_pending
+観測値,判読可能な類型のみ、低判読県を含む,4,2,4,7,3
+評価条件つき,基準n≥5 かつ判読率≥50%,1,0,3,4,12

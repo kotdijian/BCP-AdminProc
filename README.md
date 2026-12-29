@@ -12,13 +12,111 @@ National Survey on Inquiry Procedures for Areas Known to Have BCP (Buried Cultur
 
 都道府県の案内と市区町村の案内は独立した調査対象とする。政令指定市は基礎自治体に含まれるが、行政権限の区別を可能にするため、自治体区分を別途記録する。
 
-## 2. 調査単位と識別子
+## 2. リポジトリ構成・データ仕様
 
-- 市区町村：全国地方公共団体コードの先頭5桁を使用する（検査数字を除く）。先頭のゼロを保持するため文字列として扱う。
-- 都道府県：2桁の都道府県コードを使用する。
-- 自治体区分：都道府県、政令指定市、特別区、その他の市・町・村。
-- 同じ自治体に複数の案内、地図、例規、様式等がある場合も、自治体の基本レコードは一つとし、根拠資料と条件別判定は別明細として紐付ける。
-- 一覧は自治体コードの昇順で整理する。
+### 2.1 データの正本と構成
+
+本リポジトリを調査データの正本とする。収集・更新・再分類・集計は、GitHub上のデータを起点とし、再現性確保のため使用したコミットSHAを記録する。自治体等の公式ウェブページ・法令・通知は、収録内容を確認するための一次出典として扱い、出典URLを保持する。
+
+```text
+BCP-AdminProc/
+├── README.md
+├── TextExamples/           # 記載文例（47都道府県別 JSON）
+│   ├── README.md
+│   ├── 01_Hokkaido.json
+│   ├── ...
+│   └── 47_Okinawa.json
+├── SourceMetadata/         # 出典・資料からの観測データ
+│   ├── README.md
+│   ├── sources.csv
+│   ├── source_roles.csv
+│   ├── observations.csv
+│   ├── reference_documents.csv
+│   └── reference_links.csv
+├── AdminMetadata/          # 自治体の行政属性、権限、部局
+│   ├── README.md
+│   └── municipalities.csv
+└── Analysis/               # 分類・判定・集計
+    ├── README.md
+    ├── classification.csv
+    ├── classification_matrix.csv
+    ├── prefecture_agreement.csv
+    ├── designated_city_quadrants.csv
+    ├── classification_summary.csv
+    ├── subclass_strength_summary.csv
+    ├── agreement_summary.csv
+    ├── quadrant_summary.csv
+    ├── sensitivity_analysis.csv
+    └── historical/
+```
+
+| データ群 | 形式・記録単位 | 内容 |
+| --- | --- | --- |
+| [TextExamples](TextExamples/README.md) | JSON・都道府県別47ファイル、1,741市区町村 | 記載例、資料名、資料種別、原文リンク、注記。類型・強度の判定を含まない |
+| [SourceMetadata](SourceMetadata/README.md) | 全国CSV・自治体単位の観測1,788件、出典7,467件、出典の役割9,807件 | 出典URL、資料名、調査状況、地図・照会手段等の抽出情報、関連法令・通知 |
+| [AdminMetadata](AdminMetadata/README.md) | 全国CSV・1,788自治体 | 自治体属性、第93条事務処理権限、文化財担当部局、確認状況 |
+| [Analysis](Analysis/README.md) | 全国CSV・1,788自治体の判定レコード、判定基準・集計 | 類型・細分・強度・判定根拠、県内一致度等。従来の分類・集計は履歴として分離 |
+
+2026年12月29日時点の収集・判定内容を保持する。全1,788自治体について案内・権限等を確認済みという意味ではない。従来の集計は島嶼部9町村を含まない1,732市区町村等を分母とするため、資料レコード数と分析の対象数は区別する。
+
+### 2.2 UID・結合キー
+
+- 各自治体の `uid` は全国地方公共団体コードから検査数字を除いた先頭5桁。先頭ゼロを保持する文字列とし、都道府県（例：東京都 `13000`）、政令指定市（例：札幌市 `01100`）、特別区、その他の市町村に共通して適用する。
+- 対象は47都道府県と1,741市区町村の計1,788自治体。政令指定市の行政区は独立した自治体として記録しない。
+- `prefecture_code` は2桁のまま保持し、都道府県のUIDを得る場合は末尾に `000` を付す。
+- `TextExamples` の `municipality_code` は市区町村の `uid` と一致する。都道府県レベルの記載は `prefecture_code` から都道府県UIDに結合する。
+- 同一自治体に複数の出典があるため、`source_id` を個々の出典の識別子とする（例：`01100-S0001`）。出典の役割・確認状況は別明細で保持する。
+- `analysis_id` は判定の識別子（例：`01100-A0001`）。現時点は自治体単位の代表判定。複数条件・再判定の追加時は既存IDを再割当せず、別明細を追加する。
+
+### 2.3 共通フォーマット
+
+| 項目 | 仕様 |
+| --- | --- |
+| 文字コード | UTF-8、BOMなし |
+| CSV | カンマ区切り、ヘッダーは英語snake_case。カンマ、引用符、改行を含むフィールドはCSV規則に従って引用する |
+| JSON | 都道府県別 `NN_Prefecture.json`、スキーマ版 `1.0` |
+| ID | 文字列。CSV読込時にUID・都道府県コード・各IDを数値化しない |
+| 日付 | YYYY-MM-DD（既収集値がない場合は空欄） |
+| 欠損・未確認 | CSVの欠損は空欄、JSONはnullまたは空配列。未確認・暫定・不可は明示的な状態値で区別。強度NAは未判定の空欄や強度0と区別 |
+| 並び順 | UIDを持つ明細はUID昇順。全国・地域の集計行や判定マトリクス、履歴は論理順 |
+| 数値 | CSVの数値・比率は移行時の値を保持。比率は各テーブルの仕様に従い、過去の百分率表記は履歴に保持 |
+| 複数値 | 出典の複数登録は `source_roles.csv` の明細で表現。既収集時の複合細分ラベルは保持 |
+| 仕様 | 各データ群のREADMEにフィールド・確認状態・統計対象を記載 |
+
+### 2.4 TextExamplesのJSON構造
+
+**ファイル単位（都道府県）**
+
+| キー | 型 | 内容 |
+| --- | --- | --- |
+| `schema_version` | string | JSON構造の版 |
+| `prefecture_code` | string | 2桁都道府県コード |
+| `prefecture_name` | string | 都道府県名 |
+| `region_block` | string | 総務省の地域別表章ガイドライン類型Ⅰによる地域ブロック |
+| `source_title` | string | 収録資料群の名称 |
+| `export_date` | string | 構造化・出力日（YYYY-MM-DD） |
+| `prefecture_materials` | array | 都道府県レベルの記載・要約。未収録の場合は空配列 |
+| `section_notes` | array | 補足注記。必要に応じて `before_municipality_code` で挿入位置を指定 |
+| `municipality_count` | integer | 市区町村レコード件数 |
+| `municipalities` | array | 市区町村レコードの配列 |
+
+**自治体レコード（`municipalities[]`）**
+
+| キー | 型 | 内容 |
+| --- | --- | --- |
+| `municipality_code` | string | 5桁自治体コード（結合キー） |
+| `municipality_name` | string | 自治体名 |
+| `municipality_type` | string | 政令指定市・特別区・市町村の別 |
+| `heading_text` | string | 記載例の見出し文字列 |
+| `heading_status` | string / null | 見出しで明示された未確認状態。nullは確認済みを意味しない |
+| `heading_links` | array | 見出しに紐付くリンク |
+| `source_catalog` | object | 出典カタログ：`collected_url`（既収集出典URL）、`additional_check_url`（追加確認URL）、`source_status`（確認区分）。URLは未収録時にnull |
+| `paragraphs` | array | 記載例・資料情報・注記の段落配列。未収録の場合は空配列 |
+
+段落要素は `kind`（種別）、`text`（本文）、存在する場合は `links`（`text` と `url` のオブジェクト配列）を持つ。`kind` は `excerpt`（記載例・抜粋）、`source_title`（資料名・出典）、`source_type`（資料種別）、`subheading`（小見出し）、`note`（注記）等。都道府県要約には `prefecture_summary` を用いる。これらは資料の構造区分であり、分析上の分類を示さない。
+
+原文を分析するときは `municipalities[].paragraphs[]` のうち `kind == "excerpt"` を抽出する。要約や注記と混同せず、個々の出典との対応が明示されていない場合は段落ごとのURLを推定しない。未確認・空欄は記載の不存在を意味しない。
+
 
 ## 3. 情報の収集手順
 
@@ -37,7 +135,7 @@ National Survey on Inquiry Procedures for Areas Known to Have BCP (Buried Cultur
 
 ### 3.2 根拠の記録
 
-資料ごとに、次の項目を記録する。
+資料ごとに、次の項目を記録する。出典のURLと識別子は `SourceMetadata/sources.csv`、資料名・役割・確認状態は `SourceMetadata/source_roles.csv`、自治体別の観測内容は `SourceMetadata/observations.csv`、記載文例は `TextExamples/` に保存する。下記は収集目標であり、既収集データに欠ける項目を確認済みとみなさない。
 
 | 項目 | 記録内容 |
 | --- | --- |
@@ -117,6 +215,8 @@ A1・A2・B1〜B5は原則として強度1〜3、Cは0、Dは0〜3またはNA、
 5. 関連案内を確認できても、照会の対象や判断主体を確定できなければDとする。
 6. 照会を求める各条件と強度を対応付け、根拠原文・URL・留保を記録する。
 
+判定は `Analysis/classification.csv` に保存し、判定マトリクスは `Analysis/classification_matrix.csv` に示す。古い定義・判定値・集計は `Analysis/historical/` に保存し、新しい判定値と混同しない。
+
 判定例（既収集時点の記載に基づく例であり、利用時に現行ページを再確認すること）：
 
 - [大田区](https://www.city.ota.tokyo.jp/kyouiku/bunkazai/bunkazai_hogo/maizobunkazai/maizoubunkazai.html)：開発予定地について早期の問い合わせを求める一般的な案内 → **A2 × 2**。
@@ -124,7 +224,7 @@ A1・A2・B1〜B5は原則として強度1〜3、Cは0、Dは0〜3またはNA、
 
 ## 5. 関連情報の独立した記録
 
-次の項目は照会類型・強度と独立に記録する。地図公開の有無だけでA〜Cを判定しない。
+次の項目は照会類型・強度と独立に記録する。地図公開の有無だけでA〜Cを判定しない。地図・受付手段・担当候補等の観測情報は `SourceMetadata/observations.csv` に保存する。事業者・行政の判断範囲に関する旧判定・要旨は `Analysis/historical/legacy_classification_details.csv` に保持し、今後の確定判定と区別する。
 
 | 調査項目 | 記録する内容 |
 | --- | --- |
@@ -140,7 +240,7 @@ WebGISによる自己検索とWebフォームによる個別照会を区別す�
 
 ## 6. 第93条事務処理権限の確認
 
-都道府県・市区町村それぞれについて、埋蔵文化財の照会窓口と第93条の法定事務の処理主体を区別する。
+都道府県・市区町村それぞれについて、埋蔵文化財の照会窓口と第93条の法定事務の処理主体を区別する。確認結果は `AdminMetadata/municipalities.csv` に、根拠URLは `SourceMetadata/source_roles.csv` の `article93_evidence` に保存する。
 
 1. 現行の文化財保護法、同施行令、関連する地方教育行政法制を確認し、法令上の原則と指定都市等への権限の規定を確認する。
 2. 各都道府県の事務処理特例条例、別表、施行規則、教育委員会規則、権限移譲一覧、公式手続案内を照合する。
@@ -156,7 +256,7 @@ WebGISによる自己検索とWebフォームによる個別照会を区別す�
 
 ## 7. 文化財担当部局の所属確認
 
-文化財保護、特に埋蔵文化財の該否照会・第93条関係事務を担当する部局を確認する。
+文化財保護、特に埋蔵文化財の該否照会・第93条関係事務を担当する部局を確認する。確認結果は `AdminMetadata/municipalities.csv` に、根拠URLは `SourceMetadata/source_roles.csv` の `department_evidence` に保存する。
 
 - 公式の行政組織図、組織規則、事務分掌、所管を定める条例・規則、担当課案内を照合する。
 - 「教育委員会系」「首長部局系」「分掌・補助執行等により単純区分不可」「未確認」を区別する。
@@ -164,68 +264,16 @@ WebGISによる自己検索とWebフォームによる個別照会を区別す�
 - 担当部局名、行政組織上の所属、法的な所管・執行権限、根拠・留保、URL、確認状況、確認日を記録する。
 - 課名、ウェブサイトのURL階層だけで所属を確定しない。所管移管、組織改編、委任・補助執行、共同処理等を確認する。
 
-## 8. リポジトリと資料データ
-
-### 8.1 データの正本
-
-本リポジトリを、調査データ・出典メタデータ・判定基準・分析用データの一元的な管理先（正本）とする。収集、更新、再分類、集計は、GitHub上のデータを起点とし、使用したコミットSHAを記録する。自治体等の公式ウェブページ・法令・通知は、収録内容を確認するための一次出典として扱い、URLを保持する。
-
-現時点で登録されている資料データは [`TextExamples/`](TextExamples/) の都道府県別JSONである。出典メタデータ・行政権限・行政組織に関する追加項目、分類・集計結果は、資料本文とは分離し、リポジトリに登録されたデータを利用する。未登録の項目は登録済みの正本とはみなさない。
-
-### 8.2 TextExamples — 記載文例データ
-
-[`TextExamples/README.md`](TextExamples/README.md) に詳細なデータ仕様と読み込み例を示す。
-
-- 47都道府県につき1ファイル（例：[`13_Tokyo.json`](TextExamples/13_Tokyo.json)）。
-- 1,741市区町村の基本レコードを収録。東京都は島嶼部9町村を含む62区市町村。全件について照会文を確認済みであることを意味しない。
-- UTF-8（BOMなし）、JSON、スキーマ版 `1.0`。ファイル名は `NN_Prefecture.json`、都道府県コード・自治体コードの昇順。コードは先頭ゼロを保持する文字列。
-- 自治体の記載例、資料名、資料種別、出典リンク、調査注記を保持する。記載例本文と都道府県要約は区別し、類型・文言強度の判定列や分析結果は含めない。
-- 2026年12月29日時点の収録データでは、都道府県レベルの要約は39件（残る8都県の配列は空）。市区町村の基本レコードには、記載例未確認や本文抜粋のないものも含む。
-
-### 8.3 JSON構造
-
-**ファイル単位（都道府県）**
-
-| キー | 型 | 内容 |
-| --- | --- | --- |
-| `schema_version` | string | JSON構造の版 |
-| `prefecture_code` | string | 2桁都道府県コード |
-| `prefecture_name` | string | 都道府県名 |
-| `region_block` | string | 総務省の地域別表章ガイドライン類型Ⅰによる地域ブロック |
-| `source_title` | string | 収録資料群の名称 |
-| `export_date` | string | 構造化・出力日（YYYY-MM-DD） |
-| `prefecture_materials` | array | 都道府県レベルの記載・要約。未収録の場合は空配列 |
-| `section_notes` | array | 補足注記。必要に応じて `before_municipality_code` で挿入位置を指定 |
-| `municipality_count` | integer | 市区町村レコード件数 |
-| `municipalities` | array | 市区町村レコードの配列 |
-
-**自治体レコード（`municipalities[]`）**
-
-| キー | 型 | 内容 |
-| --- | --- | --- |
-| `municipality_code` | string | 5桁自治体コード（結合キー） |
-| `municipality_name` | string | 自治体名 |
-| `municipality_type` | string | 政令指定市・特別区・市町村の別 |
-| `heading_text` | string | 記載例の見出し文字列 |
-| `heading_status` | string / null | 見出しで明示された未確認状態。nullは確認済みを意味しない |
-| `heading_links` | array | 見出しに紐付くリンク |
-| `source_catalog` | object | 出典カタログ：`collected_url`（既収集出典URL）、`additional_check_url`（追加確認URL）、`source_status`（確認区分）。URLは未収録時にnull |
-| `paragraphs` | array | 記載例・資料情報・注記の段落配列。未収録の場合は空配列 |
-
-段落要素は `kind`（種別）、`text`（本文）、存在する場合は `links`（`text` と `url` のオブジェクト配列）を持つ。`kind` は `excerpt`（記載例・抜粋）、`source_title`（資料名・出典）、`source_type`（資料種別）、`subheading`（小見出し）、`note`（注記）等。都道府県要約には `prefecture_summary` を用いる。これらは資料の構造区分であり、分析上の分類を示さない。
-
-原文を分析するときは `municipalities[].paragraphs[]` のうち `kind == "excerpt"` を抽出する。要約や注記と混同せず、個々の出典との対応が明示されていない場合は段落ごとのURLを推定しない。未確認・空欄は記載の不存在を意味しない。
-
-## 9. データ管理と判定の品質管理
+## 8. データ管理と判定の品質管理
 
 - 元資料の記録（URL、原文、要旨、確認状況）と再分類結果を分けて保存する。旧分類と新分類のラベルを単純に置換せず、根拠原文から再判定する。
-- 資料本文、出典メタデータ、行政権限・部局情報、分類・集計結果を分離し、自治体コードまたは都道府県コードで対応付ける。条件別判定や複数根拠資料は別明細で管理できる。追加・修正はリポジトリにコミットし、出典と変更履歴を追跡可能にする。
+- 資料本文、出典メタデータ、行政権限・部局情報、分類・集計結果を分離し、5桁の `uid` で対応付ける。条件別判定や複数根拠資料は別明細で管理できる。追加・修正はリポジトリにコミットし、出典と変更履歴を追跡可能にする。
 - 確認済み、暫定・部分確認、未確認を区別する。原典未確認の機械抽出結果を確定値として扱わない。
 - 分類定義・判定基準を変更する場合は変更日と変更理由を残す。従前の判定値・出典・留保を追跡可能にする。
 - 都道府県単位で調査、記録、再読確認を行う。自治体コードの重複・欠落、分類と細分の組合せ、強度と原文の対応、根拠資料・確認日の有無を確認する。
 - 更新後は、保存された内容を読み戻して入力ミスや欠落を検査する。未確認の対象は次回確認の対象として保持する。
 
-## 10. 参照すべき公的資料
+## 9. 参照すべき公的資料
 
 調査時には次の法令・通知等の現行性と、所在地を管轄する自治体の関連例規を確認する。
 

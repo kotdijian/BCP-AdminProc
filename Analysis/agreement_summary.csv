@@ -1,0 +1,3 @@
+metric,definition,n_high,n_not_high,n_pending
+県内H,最頻比率≥2/3,8,5,34
+県-市町村P,県類型との一致率≥2/3,3,6,38
