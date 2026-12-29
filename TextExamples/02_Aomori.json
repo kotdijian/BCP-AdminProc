@@ -428,16 +428,21 @@
       "municipality_code": "02321",
       "municipality_name": "鰺ヶ沢町",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-29",
       "heading_text": "02321　鰺ヶ沢町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.town.ajigasawa.lg.jp/bosai_jyoho/kikakusinkou.files/saigaikirokushi20241008.pdf#page=54",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "PDF自動抽出・該当抜粋なし"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "note",
+          "text": "PDFの抽出テキストから該否照会に関する記載を特定できなかった。図表・画像を含めた記載の有無は未確定。"
+        }
+      ]
     },
     {
       "municipality_code": "02323",
@@ -591,16 +596,55 @@
       "municipality_code": "02401",
       "municipality_name": "野辺地町",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-29",
       "heading_text": "02401　野辺地町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.town.noheji.aomori.jp/application/files/2817/9359/3518/04_R7_bessatsu3_jimuhyouka_sheets_rekishi-bunka-geijutsu.pdf#page=12",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "PDF本文確認・関連記載のみ"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "令和7年度 事務事業評価シート【歴史・文化・芸術分野】別冊3",
+          "links": [
+            {
+              "text": "令和7年度 事務事業評価シート【歴史・文化・芸術分野】別冊3",
+              "url": "https://www.town.noheji.aomori.jp/application/files/2817/9359/3518/04_R7_bessatsu3_jimuhyouka_sheets_rekishi-bunka-geijutsu.pdf#page=12"
+            }
+          ]
+        },
+        {
+          "kind": "source_type",
+          "text": "PDF 12頁"
+        },
+        {
+          "kind": "excerpt",
+          "text": "開発業者からの周知の埋蔵文化財包蔵地照会事務を随時実施。",
+          "links": [
+            {
+              "text": "PDF 12頁",
+              "url": "https://www.town.noheji.aomori.jp/application/files/2817/9359/3518/04_R7_bessatsu3_jimuhyouka_sheets_rekishi-bunka-geijutsu.pdf#page=12"
+            }
+          ]
+        },
+        {
+          "kind": "excerpt",
+          "text": "埋蔵文化財包蔵地内での無届開発が懸念されることから、届出に関する周知が必要と思われる。",
+          "links": [
+            {
+              "text": "PDF 12頁",
+              "url": "https://www.town.noheji.aomori.jp/application/files/2817/9359/3518/04_R7_bessatsu3_jimuhyouka_sheets_rekishi-bunka-geijutsu.pdf#page=12"
+            }
+          ]
+        },
+        {
+          "kind": "note",
+          "text": "埋蔵文化財発掘調査事業の実績と課題。 この抜粋から一般の事業者に対する該否の個別照会要請は確認できない。"
+        }
+      ]
     },
     {
       "municipality_code": "02402",
@@ -752,16 +796,21 @@
       "municipality_code": "02423",
       "municipality_name": "大間町",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-29",
       "heading_text": "02423　大間町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.town.ooma.lg.jp/introduction/files/r4_07_7_.pdf#page=71",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "PDF自動抽出・該当抜粋なし"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "note",
+          "text": "PDFの抽出テキストから該否照会に関する記載を特定できなかった。図表・画像を含めた記載の有無は未確定。"
+        }
+      ]
     },
     {
       "municipality_code": "02424",
@@ -826,16 +875,21 @@
       "municipality_code": "02441",
       "municipality_name": "三戸町",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-29",
       "heading_text": "02441　三戸町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.town.sannohe.aomori.jp/material/files/group/4/20240500.pdf#page=9",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "PDF自動抽出・該当抜粋なし"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "note",
+          "text": "PDFの抽出テキストから該否照会に関する記載を特定できなかった。図表・画像を含めた記載の有無は未確定。"
+        }
+      ]
     },
     {
       "municipality_code": "02442",

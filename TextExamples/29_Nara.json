@@ -282,16 +282,21 @@
       "municipality_code": "29209",
       "municipality_name": "生駒市",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-29",
       "heading_text": "29209　生駒市（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.city.ikoma.lg.jp/cmsfiles/contents/0000000/562/kaigiroku2.pdf#page=1",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "PDF自動抽出・該当抜粋なし"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "note",
+          "text": "PDFの抽出テキストから該否照会に関する記載を特定できなかった。図表・画像を含めた記載の有無は未確定。"
+        }
+      ]
     },
     {
       "municipality_code": "29210",
@@ -560,16 +565,21 @@
       "municipality_code": "29385",
       "municipality_name": "曽爾村",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-29",
       "heading_text": "29385　曽爾村（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.vill.soni.nara.jp/div/kyoiku/pdf/koukoku/keikakusho.pdf#page=15",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "PDF自動抽出・該当抜粋なし"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "note",
+          "text": "PDFの抽出テキストから該否照会に関する記載を特定できなかった。図表・画像を含めた記載の有無は未確定。"
+        }
+      ]
     },
     {
       "municipality_code": "29386",
@@ -824,16 +834,21 @@
       "municipality_code": "29446",
       "municipality_name": "天川村",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-29",
       "heading_text": "29446　天川村（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.vill.tenkawa.nara.jp/office/wp-content/uploads/2017/12/6c040b0ef9eb5be78317dbfa5c77db5b.pdf#page=9",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "PDF自動抽出・該当抜粋なし"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "note",
+          "text": "PDFの抽出テキストから該否照会に関する記載を特定できなかった。図表・画像を含めた記載の有無は未確定。"
+        }
+      ]
     },
     {
       "municipality_code": "29447",
@@ -854,16 +869,21 @@
       "municipality_code": "29449",
       "municipality_name": "十津川村",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-29",
       "heading_text": "29449　十津川村（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.vill.totsukawa.lg.jp/administration/gyousei/pdf/hyoka_r0.pdf#page=7",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "PDF自動抽出・該当抜粋なし"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "note",
+          "text": "PDFの抽出テキストから該否照会に関する記載を特定できなかった。図表・画像を含めた記載の有無は未確定。"
+        }
+      ]
     },
     {
       "municipality_code": "29450",

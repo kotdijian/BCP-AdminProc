@@ -93,16 +93,45 @@
       "municipality_code": "21202",
       "municipality_name": "大垣市",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-29",
       "heading_text": "21202　大垣市（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.city.ogaki.lg.jp/cmsfiles/contents/0000005/5383/2.pdf#page=5",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "PDF本文確認・関連記載のみ"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "大垣市 第2章 教育行政",
+          "links": [
+            {
+              "text": "大垣市 第2章 教育行政",
+              "url": "https://www.city.ogaki.lg.jp/cmsfiles/contents/0000005/5383/2.pdf#page=5"
+            }
+          ]
+        },
+        {
+          "kind": "source_type",
+          "text": "PDF 25頁"
+        },
+        {
+          "kind": "excerpt",
+          "text": "埋蔵文化財の保護及び調査に関すること。",
+          "links": [
+            {
+              "text": "PDF 25頁",
+              "url": "https://www.city.ogaki.lg.jp/cmsfiles/contents/0000005/5383/2.pdf#page=25"
+            }
+          ]
+        },
+        {
+          "kind": "note",
+          "text": "事務分掌。 この抜粋から一般の事業者に対する該否の個別照会要請は確認できない。"
+        }
+      ]
     },
     {
       "municipality_code": "21203",
@@ -551,16 +580,45 @@
       "municipality_code": "21217",
       "municipality_name": "飛騨市",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-29",
       "heading_text": "21217　飛騨市（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.city.hida.gifu.jp/uploaded/attachment/34315.pdf#page=8",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "PDF本文確認・関連記載のみ"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "令和７年第３回飛騨市教育委員会定例会議事録",
+          "links": [
+            {
+              "text": "令和７年第３回飛騨市教育委員会定例会議事録",
+              "url": "https://www.city.hida.gifu.jp/uploaded/attachment/34315.pdf#page=8"
+            }
+          ]
+        },
+        {
+          "kind": "source_type",
+          "text": "PDF 8頁"
+        },
+        {
+          "kind": "excerpt",
+          "text": "埋蔵文化財包蔵地の照会や、文化財資料の見学の対応を行いました。",
+          "links": [
+            {
+              "text": "PDF 8頁",
+              "url": "https://www.city.hida.gifu.jp/uploaded/attachment/34315.pdf#page=8"
+            }
+          ]
+        },
+        {
+          "kind": "note",
+          "text": "第4四半期の執行実績。 この抜粋から一般の事業者に対する該否の個別照会要請は確認できない。"
+        }
+      ]
     },
     {
       "municipality_code": "21218",
@@ -711,16 +769,21 @@
       "municipality_code": "21303",
       "municipality_name": "笠松町",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-29",
       "heading_text": "21303　笠松町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.town.kasamatsu.gifu.jp/docs/2018042600018/file_contents/zenbu.pdf#page=6",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "PDF自動抽出・該当抜粋なし"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "note",
+          "text": "PDFの抽出テキストから該否照会に関する記載を特定できなかった。図表・画像を含めた記載の有無は未確定。"
+        }
+      ]
     },
     {
       "municipality_code": "21341",
@@ -785,16 +848,21 @@
       "municipality_code": "21381",
       "municipality_name": "神戸町",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-29",
       "heading_text": "21381　神戸町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.town.godo.gifu.jp/politics/pdf/15_02.pdf#page=1",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "PDF自動抽出・該当抜粋なし"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "note",
+          "text": "PDFの抽出テキストから該否照会に関する記載を特定できなかった。図表・画像を含めた記載の有無は未確定。"
+        }
+      ]
     },
     {
       "municipality_code": "21382",

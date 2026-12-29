@@ -53,6 +53,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 01207,01207-S0002,prefecture_reference,,,,additional_39,8,0,,unknown,
 01207,01207-S0003,prefecture_reference_2,,,,additional_39,8,0,,unknown,
 01207,01207-S0004,article93_evidence,,未確認,2026-12-29,reclassified_municipality,8,0,,unknown,
+01207,01207-S0001,municipality_pdf_recheck,令和７年度　第４回帯広市社会教育委員会議　議事要旨,PDF自動抽出・該当抜粋なし,2026-12-29,,,1,初回は原文未抽出。PDF全3頁からテキストを抽出。抽出テキストから収録対象の記載を特定できず。,automatic,2026-12-29
 01208,01208-S0001,primary,埋蔵文化財包蔵地に関する照会 | 北見市,本文抽出・暫定,2026-12-28,additional_39,9,0,,unknown,
 01208,01208-S0001,collected_in_reclassification,,本文抽出・暫定,,reclassified_municipality,9,0,,unknown,
 01208,01208-S0002,related,,,,additional_39,9,0,,unknown,
@@ -69,6 +70,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 01210,01210-S0002,prefecture_reference,,,,additional_39,11,0,,unknown,
 01210,01210-S0003,prefecture_reference_2,,,,additional_39,11,0,,unknown,
 01210,01210-S0004,article93_evidence,,未確認,2026-12-29,reclassified_municipality,11,0,,unknown,
+01210,01210-S0001,municipality_pdf_attempt,(5) 学校給食運営委員会委員（任期2年）,自動取得未完了・手動取得対象,2026-12-29,,,1,HTTP 404（登録URLで見つからず）。手動取得待ち。,automatic,
 01211,01211-S0001,primary,埋蔵文化財包蔵地の照会について - 網走市公式サイト,本文抽出・暫定,2026-12-28,additional_39,12,0,,unknown,
 01211,01211-S0001,collected_in_reclassification,,本文抽出・暫定,,reclassified_municipality,12,0,,unknown,
 01211,01211-S0001,department_evidence,,公式資料・機械抽出暫定,2026-12-29,reclassified_municipality,12,0,,unknown,
@@ -216,16 +218,19 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 01236,01236-S0002,prefecture_reference,,,,additional_39,36,0,,unknown,
 01236,01236-S0003,prefecture_reference_2,,,,additional_39,36,0,,unknown,
 01236,01236-S0004,article93_evidence,,未確認,2026-12-29,reclassified_municipality,36,0,,unknown,
+01236,01236-S0001,municipality_pdf_recheck,令和７年度北斗市功労者表彰,PDF自動抽出・該当抜粋なし,2026-12-29,,,1,初回は原文未抽出。PDF全20頁からテキストを抽出。抽出テキストから収録対象の記載を特定できず。,automatic,2026-12-29
 01303,01303-S0001,primary,00_H29当別町の教育（全体）.xbd,照会文未確認,2026-12-28,additional_39,37,0,,unknown,
 01303,01303-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,37,0,,unknown,
 01303,01303-S0002,prefecture_reference,,,,additional_39,37,0,,unknown,
 01303,01303-S0003,prefecture_reference_2,,,,additional_39,37,0,,unknown,
 01303,01303-S0004,article93_evidence,,未確認,2026-12-29,reclassified_municipality,37,0,,unknown,
+01303,01303-S0001,municipality_pdf_attempt,00_H29当別町の教育（全体）.xbd,自動取得未完了・手動取得対象,2026-12-29,,,1,HTTP 404（登録URLで見つからず）。手動取得待ち。,automatic,
 01304,01304-S0001,primary,新篠津村　関連資料・探索先（資料名要確認）,照会文未確認,2026-12-28,additional_39,38,0,,unknown,
 01304,01304-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,38,0,,unknown,
 01304,01304-S0002,prefecture_reference,,,,additional_39,38,0,,unknown,
 01304,01304-S0003,prefecture_reference_2,,,,additional_39,38,0,,unknown,
 01304,01304-S0004,article93_evidence,,未確認,2026-12-29,reclassified_municipality,38,0,,unknown,
+01304,01304-S0001,municipality_pdf_recheck,新篠津村　関連資料・探索先（資料名要確認）,PDF自動抽出・該当抜粋なし,2026-12-29,,,1,初回は原文未抽出。PDF全52頁からテキストを抽出。抽出テキストから収録対象の記載を特定できず。,automatic,2026-12-29
 01331,01331-S0001,primary,よくあるご質問｜まつまえの文化財,本文抽出・暫定,2026-12-28,additional_39,39,0,,unknown,
 01331,01331-S0001,collected_in_reclassification,,本文抽出・暫定,,reclassified_municipality,39,0,,unknown,
 01331,01331-S0002,related,,,,additional_39,39,0,,unknown,
@@ -238,6 +243,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 01332,01332-S0002,prefecture_reference,,,,additional_39,40,0,,unknown,
 01332,01332-S0003,prefecture_reference_2,,,,additional_39,40,0,,unknown,
 01332,01332-S0004,article93_evidence,,未確認,2026-12-29,reclassified_municipality,40,0,,unknown,
+01332,01332-S0001,municipality_pdf_recheck,福島町　関連資料・探索先（資料名要確認）,PDF自動抽出・該当抜粋なし,2026-12-29,,,1,初回は原文未抽出。PDF全1頁からテキストを抽出。抽出テキストから収録対象の記載を特定できず。,automatic,2026-12-29
 01333,01333-S0001,primary,知内町　PDF（資料名要確認）,本文抽出・暫定,2026-12-28,additional_39,41,0,,unknown,
 01333,01333-S0001,collected_in_reclassification,,本文抽出・暫定,,reclassified_municipality,41,0,,unknown,
 01333,01333-S0002,related,,,,additional_39,41,0,,unknown,
@@ -278,6 +284,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 01347,01347-S0002,prefecture_reference,,,,additional_39,47,0,,unknown,
 01347,01347-S0003,prefecture_reference_2,,,,additional_39,47,0,,unknown,
 01347,01347-S0004,article93_evidence,,未確認,2026-12-29,reclassified_municipality,47,0,,unknown,
+01347,01347-S0001,municipality_pdf_recheck,★８１３号（９月号）.pwd,PDF自動抽出・該当抜粋なし,2026-12-29,,,1,初回は原文未抽出。PDF全24頁からテキストを抽出。1頁にOCRを併用。抽出テキストから収録対象の記載を特定できず。,automatic,2026-12-29
 01361,01361-S0001,primary,江差町公式ホームページ（北海道檜山） - お問い合わせ,照会文未確認,2026-12-28,additional_39,48,0,,unknown,
 01361,01361-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,48,0,,unknown,
 01361,01361-S0002,prefecture_reference,,,,additional_39,48,0,,unknown,
@@ -296,6 +303,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 01363,01363-S0002,prefecture_reference,,,,additional_39,50,0,,unknown,
 01363,01363-S0003,prefecture_reference_2,,,,additional_39,50,0,,unknown,
 01363,01363-S0004,article93_evidence,,未確認,2026-12-29,reclassified_municipality,50,0,,unknown,
+01363,01363-S0001,municipality_pdf_recheck,厚沢部町 会議録（3月11日）,PDF本文確認・関連記載のみ,2026-12-29,,,1,初回は原文未抽出。PDF全68頁からテキストを抽出。PDF 11頁から関連記載を追加。公共事業等の事前協議に関する答弁。,automatic,2026-12-29
 01364,01364-S0001,primary,教育委員会 | 各課の仕事 | 北海道乙部町,照会文未確認,2026-12-28,additional_39,51,0,,unknown,
 01364,01364-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,51,0,,unknown,
 01364,01364-S0002,prefecture_reference,,,,additional_39,51,0,,unknown,
@@ -324,6 +332,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 01391,01391-S0002,prefecture_reference,,,,additional_39,55,0,,unknown,
 01391,01391-S0003,prefecture_reference_2,,,,additional_39,55,0,,unknown,
 01391,01391-S0004,article93_evidence,,未確認,2026-12-29,reclassified_municipality,55,0,,unknown,
+01391,01391-S0001,municipality_pdf_recheck,島牧村地域防災計画令和７年（２０２５年）９月島牧村防災会議,PDF自動抽出・該当抜粋なし,2026-12-29,,,1,初回は原文未抽出。PDF全243頁からテキストを抽出。抽出テキストから収録対象の記載を特定できず。,automatic,2026-12-29
 01392,01392-S0001,prefecture_reference,,,,additional_39,56,0,,unknown,
 01392,01392-S0002,prefecture_reference_2,,,,additional_39,56,0,,unknown,
 01392,01392-S0003,article93_evidence,,未確認,2026-12-29,reclassified_municipality,56,0,,unknown,
@@ -359,6 +368,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 01398,01398-S0002,prefecture_reference,,,,additional_39,62,0,,unknown,
 01398,01398-S0003,prefecture_reference_2,,,,additional_39,62,0,,unknown,
 01398,01398-S0004,article93_evidence,,未確認,2026-12-29,reclassified_municipality,62,0,,unknown,
+01398,01398-S0001,municipality_pdf_recheck,【町民、読者のみなさんへのお願い】,PDF自動抽出・該当抜粋なし,2026-12-29,,,1,初回は原文未抽出。PDF全60頁からテキストを抽出。抽出テキストから収録対象の記載を特定できず。,automatic,2026-12-29
 01399,01399-S0001,primary,教育委員会 - 北海道京極町公式ホームページ,照会文未確認,2026-12-28,additional_39,63,0,,unknown,
 01399,01399-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,63,0,,unknown,
 01399,01399-S0002,prefecture_reference,,,,additional_39,63,0,,unknown,
@@ -380,11 +390,13 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 01402,01402-S0002,prefecture_reference,,,,additional_39,66,0,,unknown,
 01402,01402-S0003,prefecture_reference_2,,,,additional_39,66,0,,unknown,
 01402,01402-S0004,article93_evidence,,未確認,2026-12-29,reclassified_municipality,66,0,,unknown,
+01402,01402-S0001,municipality_pdf_recheck,岩内町　関連資料・探索先（資料名要確認）,PDF自動抽出・該当抜粋なし,2026-12-29,,,1,初回は原文未抽出。PDF全94頁からテキストを抽出。抽出テキストから収録対象の記載を特定できず。,automatic,2026-12-29
 01403,01403-S0001,primary,とまり保育所　じゃがいも掘り〈令和３年９月14日〉,照会文未確認,2026-12-28,additional_39,67,0,,unknown,
 01403,01403-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,67,0,,unknown,
 01403,01403-S0002,prefecture_reference,,,,additional_39,67,0,,unknown,
 01403,01403-S0003,prefecture_reference_2,,,,additional_39,67,0,,unknown,
 01403,01403-S0004,article93_evidence,,未確認,2026-12-29,reclassified_municipality,67,0,,unknown,
+01403,01403-S0001,municipality_pdf_recheck,とまり保育所　じゃがいも掘り〈令和３年９月14日〉,PDF自動抽出・該当抜粋なし,2026-12-29,,,1,初回は原文未抽出。PDF全15頁からテキストを抽出。抽出テキストから収録対象の記載を特定できず。,automatic,2026-12-29
 01404,01404-S0001,primary,神恵内村文化財保護条例,照会文未確認,2026-12-28,additional_39,68,0,,unknown,
 01404,01404-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,68,0,,unknown,
 01404,01404-S0002,prefecture_reference,,,,additional_39,68,0,,unknown,
@@ -395,6 +407,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 01405,01405-S0002,prefecture_reference,,,,additional_39,69,0,,unknown,
 01405,01405-S0003,prefecture_reference_2,,,,additional_39,69,0,,unknown,
 01405,01405-S0004,article93_evidence,,未確認,2026-12-29,reclassified_municipality,69,0,,unknown,
+01405,01405-S0001,municipality_pdf_recheck,積丹町　関連資料・探索先（資料名要確認）,PDF自動抽出・該当抜粋なし,2026-12-29,,,1,初回は原文未抽出。PDF全3頁からテキストを抽出。抽出テキストから収録対象の記載を特定できず。,automatic,2026-12-29
 01406,01406-S0001,primary,「第52回古平町文化祭作品展示会、第59回古平町文化祭発表会」開催について｜子育て・教育｜新着情報｜北海道古平町オフィシャルホームページ,照会文未確認,2026-12-28,additional_39,70,0,,unknown,
 01406,01406-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,70,0,,unknown,
 01406,01406-S0002,prefecture_reference,,,,additional_39,70,0,,unknown,
@@ -420,6 +433,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 01423,01423-S0002,prefecture_reference,,,,additional_39,74,0,,unknown,
 01423,01423-S0003,prefecture_reference_2,,,,additional_39,74,0,,unknown,
 01423,01423-S0004,article93_evidence,,未確認,2026-12-29,reclassified_municipality,74,0,,unknown,
+01423,01423-S0001,municipality_pdf_recheck,南幌町社会教育審議会委員名簿（敬称略）,PDF自動抽出・該当抜粋なし,2026-12-29,,,1,初回は原文未抽出。PDF全40頁からテキストを抽出。抽出テキストから収録対象の記載を特定できず。,automatic,2026-12-29
 01424,01424-S0001,primary,教育委員会 | 行政施設 | 町内施設一覧 | 健康と福祉のまち　北海道奈井江町ホームページ,照会文未確認,2026-12-28,additional_39,75,0,,unknown,
 01424,01424-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,75,0,,unknown,
 01424,01424-S0002,prefecture_reference,,,,additional_39,75,0,,unknown,
@@ -435,6 +449,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 01427,01427-S0002,prefecture_reference,,,,additional_39,77,0,,unknown,
 01427,01427-S0003,prefecture_reference_2,,,,additional_39,77,0,,unknown,
 01427,01427-S0004,article93_evidence,,未確認,2026-12-29,reclassified_municipality,77,0,,unknown,
+01427,01427-S0001,municipality_pdf_recheck,由仁町　関連資料・探索先（資料名要確認）,PDF自動抽出・該当抜粋なし,2026-12-29,,,1,初回は原文未抽出。PDF全186頁からテキストを抽出。抽出テキストから収録対象の記載を特定できず。,automatic,2026-12-29
 01428,01428-S0001,primary,長沼町文化財保護委員会について｜北海道長沼町[まおいネット],照会文未確認,2026-12-28,additional_39,78,0,,unknown,
 01428,01428-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,78,0,,unknown,
 01428,01428-S0001,department_evidence,,公式資料・機械抽出暫定,2026-12-29,reclassified_municipality,78,0,,unknown,
@@ -461,6 +476,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 01432,01432-S0002,prefecture_reference,,,,additional_39,82,0,,unknown,
 01432,01432-S0003,prefecture_reference_2,,,,additional_39,82,0,,unknown,
 01432,01432-S0004,article93_evidence,,未確認,2026-12-29,reclassified_municipality,82,0,,unknown,
+01432,01432-S0001,municipality_pdf_recheck,新十津川町　関連資料・探索先（資料名要確認）,PDF自動抽出・該当抜粋なし,2026-12-29,,,1,初回は原文未抽出。PDF全64頁からテキストを抽出。抽出テキストから収録対象の記載を特定できず。,automatic,2026-12-29
 01433,01433-S0001,primary,教育委員会｜組織から探す｜妹背牛町ホームページ,照会文未確認,2026-12-28,additional_39,83,0,,unknown,
 01433,01433-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,83,0,,unknown,
 01433,01433-S0002,prefecture_reference,,,,additional_39,83,0,,unknown,
@@ -471,6 +487,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 01434,01434-S0002,prefecture_reference,,,,additional_39,84,0,,unknown,
 01434,01434-S0003,prefecture_reference_2,,,,additional_39,84,0,,unknown,
 01434,01434-S0004,article93_evidence,,未確認,2026-12-29,reclassified_municipality,84,0,,unknown,
+01434,01434-S0001,municipality_pdf_recheck,ち っ ぷ べ つ ち ょ う,PDF自動抽出・該当抜粋なし,2026-12-29,,,1,初回は原文未抽出。PDF全5頁からテキストを抽出。抽出テキストから収録対象の記載を特定できず。,automatic,2026-12-29
 01436,01436-S0001,primary,雨竜町役場各課担当の電話番号と業務内容 - 北海道雨竜町,照会文未確認,2026-12-28,additional_39,85,0,,unknown,
 01436,01436-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,85,0,,unknown,
 01436,01436-S0002,prefecture_reference,,,,additional_39,85,0,,unknown,
@@ -526,6 +543,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 01459,01459-S0002,prefecture_reference,,,,additional_39,95,0,,unknown,
 01459,01459-S0003,prefecture_reference_2,,,,additional_39,95,0,,unknown,
 01459,01459-S0004,article93_evidence,,未確認,2026-12-29,reclassified_municipality,95,0,,unknown,
+01459,01459-S0001,municipality_pdf_recheck,美瑛町　関連資料・探索先（資料名要確認）,PDF自動抽出・該当抜粋なし,2026-12-29,,,1,初回は原文未抽出。PDF全8頁からテキストを抽出。抽出テキストから収録対象の記載を特定できず。,automatic,2026-12-29
 01460,01460-S0001,primary,上富良野町　PDF（資料名要確認）,本文抽出・暫定,2026-12-28,additional_39,96,0,,unknown,
 01460,01460-S0001,collected_in_reclassification,,本文抽出・暫定,,reclassified_municipality,96,0,,unknown,
 01460,01460-S0002,related,,,,additional_39,96,0,,unknown,
@@ -563,6 +581,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 01468,01468-S0002,prefecture_reference,,,,additional_39,102,0,,unknown,
 01468,01468-S0003,prefecture_reference_2,,,,additional_39,102,0,,unknown,
 01468,01468-S0004,article93_evidence,,未確認,2026-12-29,reclassified_municipality,102,0,,unknown,
+01468,01468-S0001,municipality_pdf_recheck,令和元年度 下川町教育の概要,PDF本文確認・関連記載のみ,2026-12-29,,,1,初回は原文未抽出。PDF全40頁からテキストを抽出。PDF 36頁から関連記載を追加。分布図の図題。,automatic,2026-12-29
 01469,01469-S0001,primary,北海道美深町［各課からの案内］教育委員会,照会文未確認,2026-12-28,additional_39,103,0,,unknown,
 01469,01469-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,103,0,,unknown,
 01469,01469-S0002,prefecture_reference,,,,additional_39,103,0,,unknown,
@@ -588,6 +607,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 01481,01481-S0002,prefecture_reference,,,,additional_39,107,0,,unknown,
 01481,01481-S0003,prefecture_reference_2,,,,additional_39,107,0,,unknown,
 01481,01481-S0004,article93_evidence,,未確認,2026-12-29,reclassified_municipality,107,0,,unknown,
+01481,01481-S0001,municipality_pdf_recheck,増毛町　関連資料・探索先（資料名要確認）,PDF自動抽出・該当抜粋なし,2026-12-29,,,1,初回は原文未抽出。PDF全41頁からテキストを抽出。抽出テキストから収録対象の記載を特定できず。,automatic,2026-12-29
 01482,01482-S0001,primary,埋蔵文化財包蔵地の照会・事前協議の要否の照会,本文抽出・暫定,2026-12-28,additional_39,108,0,,unknown,
 01482,01482-S0001,collected_in_reclassification,,本文抽出・暫定,,reclassified_municipality,108,0,,unknown,
 01482,01482-S0002,related,,,,additional_39,108,0,,unknown,
@@ -613,6 +633,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 01486,01486-S0002,prefecture_reference,,,,additional_39,112,0,,unknown,
 01486,01486-S0003,prefecture_reference_2,,,,additional_39,112,0,,unknown,
 01486,01486-S0004,article93_evidence,,未確認,2026-12-29,reclassified_municipality,112,0,,unknown,
+01486,01486-S0001,municipality_pdf_recheck,遠別町　関連資料・探索先（資料名要確認）,PDF自動抽出・該当抜粋なし,2026-12-29,,,1,初回は原文未抽出。PDF全16頁からテキストを抽出。抽出テキストから収録対象の記載を特定できず。,automatic,2026-12-29
 01487,01487-S0001,primary,各課直通ダイヤルの設置について – 北海道天塩町,照会文未確認,2026-12-28,additional_39,113,0,,unknown,
 01487,01487-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,113,0,,unknown,
 01487,01487-S0002,prefecture_reference,,,,additional_39,113,0,,unknown,
@@ -623,6 +644,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 01511,01511-S0002,prefecture_reference,,,,additional_39,114,0,,unknown,
 01511,01511-S0003,prefecture_reference_2,,,,additional_39,114,0,,unknown,
 01511,01511-S0004,article93_evidence,,未確認,2026-12-29,reclassified_municipality,114,0,,unknown,
+01511,01511-S0001,municipality_pdf_recheck,猿払村議会の質疑（遺跡の保護）,PDF本文確認・関連記載のみ,2026-12-29,,,1,初回は原文未抽出。PDF全16頁からテキストを抽出。PDF 12頁から関連記載を追加。大規模事業についての答弁。右段を転記。,automatic,2026-12-29
 01512,01512-S0001,prefecture_reference,,,,additional_39,115,0,,unknown,
 01512,01512-S0002,prefecture_reference_2,,,,additional_39,115,0,,unknown,
 01512,01512-S0003,article93_evidence,,未確認,2026-12-29,reclassified_municipality,115,0,,unknown,
@@ -641,6 +663,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 01516,01516-S0002,prefecture_reference,,,,additional_39,118,0,,unknown,
 01516,01516-S0003,prefecture_reference_2,,,,additional_39,118,0,,unknown,
 01516,01516-S0004,article93_evidence,,未確認,2026-12-29,reclassified_municipality,118,0,,unknown,
+01516,01516-S0001,municipality_pdf_recheck,豊富町　関連資料・探索先（資料名要確認）,PDF自動抽出・該当抜粋なし,2026-12-29,,,1,初回は原文未抽出。PDF全25頁からテキストを抽出。抽出テキストから収録対象の記載を特定できず。,automatic,2026-12-29
 01517,01517-S0001,primary,埋蔵文化財包蔵地 | 礼文町教育委員会,本文抽出・暫定,2026-12-28,additional_39,119,0,,unknown,
 01517,01517-S0001,collected_in_reclassification,,本文抽出・暫定,,reclassified_municipality,119,0,,unknown,
 01517,01517-S0001,department_evidence,,既収集記載・暫定,2026-12-29,reclassified_municipality,119,0,,unknown,
@@ -665,6 +688,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 01520,01520-S0002,prefecture_reference,,,,additional_39,122,0,,unknown,
 01520,01520-S0003,prefecture_reference_2,,,,additional_39,122,0,,unknown,
 01520,01520-S0004,article93_evidence,,未確認,2026-12-29,reclassified_municipality,122,0,,unknown,
+01520,01520-S0001,municipality_pdf_recheck,幌延町 文化財関係資料の管理、整理保存,PDF本文確認・関連記載のみ,2026-12-29,,,1,初回は原文未抽出。PDF全26頁からテキストを抽出。PDF 11頁から関連記載を追加。事業計画表の調査項目。,automatic,2026-12-29
 01543,01543-S0001,primary,教育委員会の構成 - 子育て支援サイト | 美幌町公式ホームページ（学校教育課）,照会文未確認,2026-12-28,additional_39,123,0,,unknown,
 01543,01543-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,123,0,,unknown,
 01543,01543-S0002,prefecture_reference,,,,additional_39,123,0,,unknown,
@@ -888,6 +912,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 01644,01644-S0002,prefecture_reference,,,,additional_39,164,0,,unknown,
 01644,01644-S0003,prefecture_reference_2,,,,additional_39,164,0,,unknown,
 01644,01644-S0004,article93_evidence,,未確認,2026-12-29,reclassified_municipality,164,0,,unknown,
+01644,01644-S0001,municipality_pdf_recheck,池田町教育委員会の権限に属する事務の管理及び執行状況についての点検及び評価,PDF自動抽出・該当抜粋なし,2026-12-29,,,1,初回は原文未抽出。PDF全80頁からテキストを抽出。80頁にOCRを併用。抽出テキストから収録対象の記載を特定できず。,automatic,2026-12-29
 01645,01645-S0001,primary,豊頃町教育委員会 - 北海道豊頃町公式ホームページ,照会文未確認,2026-12-28,additional_39,165,0,,unknown,
 01645,01645-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,165,0,,unknown,
 01645,01645-S0002,prefecture_reference,,,,additional_39,165,0,,unknown,
@@ -1057,6 +1082,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 02321,02321-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,195,0,,unknown,
 02321,02321-S0002,prefecture_reference,,,,additional_39,195,0,,unknown,
 02321,02321-S0003,article93_evidence,,未確認,2026-12-29,reclassified_municipality,195,0,,unknown,
+02321,02321-S0001,municipality_pdf_recheck,鰺ヶ沢町　関連資料・探索先（資料名要確認）,PDF自動抽出・該当抜粋なし,2026-12-29,,,1,初回は原文未抽出。PDF全126頁からテキストを抽出。抽出テキストから収録対象の記載を特定できず。,automatic,2026-12-29
 02323,02323-S0001,primary,教育・生涯学習 | 深浦町,照会文未確認,2026-12-28,additional_39,196,0,,unknown,
 02323,02323-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,196,0,,unknown,
 02323,02323-S0002,prefecture_reference,,,,additional_39,196,0,,unknown,
@@ -1095,6 +1121,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 02401,02401-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,204,0,,unknown,
 02401,02401-S0002,prefecture_reference,,,,additional_39,204,0,,unknown,
 02401,02401-S0003,article93_evidence,,未確認,2026-12-29,reclassified_municipality,204,0,,unknown,
+02401,02401-S0001,municipality_pdf_recheck,令和7年度 事務事業評価シート【歴史・文化・芸術分野】別冊3,PDF本文確認・関連記載のみ,2026-12-29,,,1,初回は原文未抽出。PDF全12頁からテキストを抽出。PDF 12頁から関連記載を追加。埋蔵文化財発掘調査事業の実績と課題。,automatic,2026-12-29
 02402,02402-S0001,map_or_map_entry,,,,additional_39,205,0,,unknown,
 02402,02402-S0001,primary,遺跡（埋蔵文化財）の取扱について ｜ 町政情報 ｜ 青森県七戸町～ともに育み　未来へつなぐ　田園文化都市しちのへ,本文抽出・暫定,2026-12-28,additional_39,205,0,,unknown,
 02402,02402-S0001,collected_in_reclassification,,本文抽出・暫定,,reclassified_municipality,205,0,,unknown,
@@ -1130,6 +1157,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 02423,02423-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,211,0,,unknown,
 02423,02423-S0002,prefecture_reference,,,,additional_39,211,0,,unknown,
 02423,02423-S0003,article93_evidence,,未確認,2026-12-29,reclassified_municipality,211,0,,unknown,
+02423,02423-S0001,municipality_pdf_recheck,大間町　関連資料・探索先（資料名要確認）,PDF自動抽出・該当抜粋なし,2026-12-29,,,1,初回は原文未抽出。PDF全74頁からテキストを抽出。抽出テキストから収録対象の記載を特定できず。,automatic,2026-12-29
 02424,02424-S0001,prefecture_reference,,,,additional_39,212,0,,unknown,
 02424,02424-S0002,article93_evidence,,未確認,2026-12-29,reclassified_municipality,212,0,,unknown,
 02425,02425-S0001,primary,風間浦村役場の電話番号について – 青森県風間浦村,照会文未確認,2026-12-28,additional_39,213,0,,unknown,
@@ -1146,6 +1174,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 02441,02441-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,215,0,,unknown,
 02441,02441-S0002,prefecture_reference,,,,additional_39,215,0,,unknown,
 02441,02441-S0003,article93_evidence,,未確認,2026-12-29,reclassified_municipality,215,0,,unknown,
+02441,02441-S0001,municipality_pdf_recheck,三戸町　関連資料・探索先（資料名要確認）,PDF自動抽出・該当抜粋なし,2026-12-29,,,1,初回は原文未抽出。PDF全22頁からテキストを抽出。抽出テキストから収録対象の記載を特定できず。,automatic,2026-12-29
 02442,02442-S0001,primary,〈分類１〉 学校教育の充実,本文抽出・暫定,2026-12-28,additional_39,216,0,,unknown,
 02442,02442-S0001,collected_in_reclassification,,本文抽出・暫定,,reclassified_municipality,216,0,,unknown,
 02442,02442-S0002,related,,,,additional_39,216,0,,unknown,
@@ -1280,6 +1309,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 03302,03302-S0002,prefecture_reference,,,,additional_39,236,0,,unknown,
 03302,03302-S0003,prefecture_reference_2,,,,additional_39,236,0,,unknown,
 03302,03302-S0004,article93_evidence,,未確認,2026-12-29,reclassified_municipality,236,0,,unknown,
+03302,03302-S0001,municipality_pdf_recheck,葛巻暮らし ガイドブック,PDF自動抽出・該当抜粋なし,2026-12-29,,,1,初回は原文未抽出。PDF全44頁からテキストを抽出。抽出テキストから収録対象の記載を特定できず。,automatic,2026-12-29
 03303,03303-S0001,primary,社会教育課 | 〖岩手町〗公式ウェブサイト,照会文未確認,2026-12-28,additional_39,237,0,,unknown,
 03303,03303-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,237,0,,unknown,
 03303,03303-S0002,prefecture_reference,,,,additional_39,237,0,,unknown,
@@ -1331,6 +1361,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 03482,03482-S0002,prefecture_reference,,,,additional_39,245,0,,unknown,
 03482,03482-S0003,prefecture_reference_2,,,,additional_39,245,0,,unknown,
 03482,03482-S0004,article93_evidence,,未確認,2026-12-29,reclassified_municipality,245,0,,unknown,
+03482,03482-S0001,municipality_pdf_recheck,令和３年第２回山田町議会定例会会議録（第１日）,PDF自動抽出・該当抜粋なし,2026-12-29,,,1,初回は原文未抽出。PDF全142頁からテキストを抽出。抽出テキストから収録対象の記載を特定できず。,automatic,2026-12-29
 03483,03483-S0001,primary,教育委員会事務局 | 岩泉町,照会文未確認,2026-12-28,additional_39,246,0,,unknown,
 03483,03483-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,246,0,,unknown,
 03483,03483-S0002,prefecture_reference,,,,additional_39,246,0,,unknown,
@@ -1365,6 +1396,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 03506,03506-S0002,prefecture_reference,,,,additional_39,251,0,,unknown,
 03506,03506-S0003,prefecture_reference_2,,,,additional_39,251,0,,unknown,
 03506,03506-S0004,article93_evidence,,未確認,2026-12-29,reclassified_municipality,251,0,,unknown,
+03506,03506-S0001,municipality_pdf_recheck,九戸村　関連資料・探索先（資料名要確認）,PDF自動抽出・該当抜粋なし,2026-12-29,,,1,初回は原文未抽出。PDF全1頁からテキストを抽出。抽出テキストから収録対象の記載を特定できず。,automatic,2026-12-29
 03507,03507-S0001,primary,洋野町教育委員会行政組織規則,照会文未確認,2026-12-28,additional_39,252,0,,unknown,
 03507,03507-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,252,0,,unknown,
 03507,03507-S0002,prefecture_reference,,,,additional_39,252,0,,unknown,
@@ -1493,6 +1525,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 04302,04302-S0002,prefecture_reference,,,,additional_39,269,0,,unknown,
 04302,04302-S0003,prefecture_reference_2,,,,additional_39,269,0,,unknown,
 04302,04302-S0004,article93_evidence,,県公式資料・他の特例要照合,2026-12-29,reclassified_municipality,269,0,,unknown,
+04302,04302-S0001,municipality_pdf_recheck,七ヶ宿町 教育関係資料（郷土の文化遺産）,PDF本文確認・関連記載のみ,2026-12-29,,,1,初回は原文未抽出。PDF全59頁からテキストを抽出。PDF 15頁から関連記載を追加。町の調査方針。,automatic,2026-12-29
 04321,04321-S0001,primary,埋蔵文化財/大河原町,本文抽出・暫定,2026-12-28,additional_39,270,0,,unknown,
 04321,04321-S0001,collected_in_reclassification,,本文抽出・暫定,,reclassified_municipality,270,0,,unknown,
 04321,04321-S0001,department_evidence,,既収集記載・暫定,2026-12-29,reclassified_municipality,270,0,,unknown,
@@ -1588,6 +1621,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 04445,04445-S0003,prefecture_reference_2,,,,additional_39,284,0,,unknown,
 04445,04445-S0004,article93_evidence,,県公式資料・他の特例要照合,2026-12-29,reclassified_municipality,284,0,,unknown,
 04445,04445-S0005,department_evidence,,公式資料・機械抽出暫定,2026-12-29,reclassified_municipality,284,0,,unknown,
+04445,04445-S0001,municipality_pdf_recheck,令和６年度加美町議会決算審査特別委員会会議録第４号,PDF自動抽出・該当抜粋なし,2026-12-29,,,1,初回は原文未抽出。PDF全89頁からテキストを抽出。抽出テキストから収録対象の記載を特定できず。,automatic,2026-12-29
 04501,04501-S0001,primary,涌谷町／生涯学習課,照会文未確認,2026-12-28,additional_39,285,0,,unknown,
 04501,04501-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,285,0,,unknown,
 04501,04501-S0002,prefecture_reference,,,,additional_39,285,0,,unknown,
@@ -1605,6 +1639,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 04581,04581-S0002,prefecture_reference,,,,additional_39,287,0,,unknown,
 04581,04581-S0003,prefecture_reference_2,,,,additional_39,287,0,,unknown,
 04581,04581-S0004,article93_evidence,,県公式資料・他の特例要照合,2026-12-29,reclassified_municipality,287,0,,unknown,
+04581,04581-S0001,municipality_pdf_recheck,女川町 文化財保護事業の評価,PDF本文確認・関連記載のみ,2026-12-29,,,1,初回は原文未抽出。PDF全65頁からテキストを抽出。PDF 55頁から関連記載を追加。調査結果の記述。,automatic,2026-12-29
 04606,04606-S0001,primary,文化財／南三陸町,照会文未確認,2026-12-28,additional_39,288,0,,unknown,
 04606,04606-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,288,0,,unknown,
 04606,04606-S0001,department_evidence,,公式資料・機械抽出暫定,2026-12-29,reclassified_municipality,288,0,,unknown,
@@ -1625,6 +1660,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 05202,05202-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,290,0,,unknown,
 05202,05202-S0002,prefecture_reference,,,,additional_39,290,0,,unknown,
 05202,05202-S0003,article93_evidence,,未確認,2026-12-29,reclassified_municipality,290,0,,unknown,
+05202,05202-S0001,municipality_pdf_recheck,河戸川・浅内地区農地集積加速化整備事業に伴う埋蔵文化財調査報告書Ⅱ,PDF本文確認・関連記載のみ,2026-12-29,,,1,初回は原文未抽出。PDF全348頁からテキストを抽出。PDF 16頁から関連記載を追加。秋田県山本地域振興局による個別事業の照会事例。,automatic,2026-12-29
 05203,05203-S0001,primary,第５章　開発許可基準（技術基準）,本文抽出・暫定,2026-12-28,additional_39,291,0,,unknown,
 05203,05203-S0001,collected_in_reclassification,,本文抽出・暫定,,reclassified_municipality,291,0,,unknown,
 05203,05203-S0002,related,,,,additional_39,291,0,,unknown,
@@ -1706,6 +1742,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 05349,05349-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,306,0,,unknown,
 05349,05349-S0002,prefecture_reference,,,,additional_39,306,0,,unknown,
 05349,05349-S0003,article93_evidence,,未確認,2026-12-29,reclassified_municipality,306,0,,unknown,
+05349,05349-S0001,municipality_pdf_recheck,10-11.eps,PDF自動抽出・該当抜粋なし,2026-12-29,,,1,初回は原文未抽出。PDF全1頁からテキストを抽出。抽出テキストから収録対象の記載を特定できず。,automatic,2026-12-29
 05361,05361-S0001,primary,生涯学習課 - 五城目町,照会文未確認,2026-12-28,additional_39,307,0,,unknown,
 05361,05361-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,307,0,,unknown,
 05361,05361-S0002,prefecture_reference,,,,additional_39,307,0,,unknown,
@@ -1722,6 +1759,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 05368,05368-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,310,0,,unknown,
 05368,05368-S0002,prefecture_reference,,,,additional_39,310,0,,unknown,
 05368,05368-S0003,article93_evidence,,未確認,2026-12-29,reclassified_municipality,310,0,,unknown,
+05368,05368-S0001,municipality_pdf_recheck,R6年度大潟村の教育,PDF自動抽出・該当抜粋なし,2026-12-29,,,1,初回は原文未抽出。PDF全85頁からテキストを抽出。抽出テキストから収録対象の記載を特定できず。,automatic,2026-12-29
 05434,05434-S0001,map_or_map_entry,,,,additional_39,311,0,,unknown,
 05434,05434-S0001,primary,開発行為が予定されている土地が遺跡にかかっている場合は届け出が必要です,本文抽出・暫定,2026-12-28,additional_39,311,0,,unknown,
 05434,05434-S0001,collected_in_reclassification,,本文抽出・暫定,,reclassified_municipality,311,0,,unknown,
@@ -1775,6 +1813,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 06205,06205-S0002,prefecture_reference,,,,additional_39,318,0,,unknown,
 06205,06205-S0003,prefecture_reference_2,,,,additional_39,318,0,,unknown,
 06205,06205-S0004,article93_evidence,,未確認,2026-12-29,reclassified_municipality,318,0,,unknown,
+06205,06205-S0001,municipality_pdf_recheck,国登録有形文化財（建造物）,PDF自動抽出・該当抜粋なし,2026-12-29,,,1,初回は原文未抽出。PDF全58頁からテキストを抽出。抽出テキストから収録対象の記載を特定できず。,automatic,2026-12-29
 06206,06206-S0001,primary,寒河江市議会第４回定例会　15・12・４　名簿・日程,本文抽出・暫定,2026-12-28,additional_39,319,0,,unknown,
 06206,06206-S0001,collected_in_reclassification,,本文抽出・暫定,,reclassified_municipality,319,0,,unknown,
 06206,06206-S0002,prefecture_reference,,,,additional_39,319,0,,unknown,
@@ -1790,6 +1829,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 06208,06208-S0002,prefecture_reference,,,,additional_39,321,0,,unknown,
 06208,06208-S0003,prefecture_reference_2,,,,additional_39,321,0,,unknown,
 06208,06208-S0004,article93_evidence,,未確認,2026-12-29,reclassified_municipality,321,0,,unknown,
+06208,06208-S0001,municipality_pdf_recheck,村山市　関連資料・探索先（資料名要確認）,PDF自動抽出・該当抜粋なし,2026-12-29,,,1,初回は原文未抽出。PDF全65頁からテキストを抽出。抽出テキストから収録対象の記載を特定できず。,automatic,2026-12-29
 06209,06209-S0001,map_or_map_entry,,,,additional_39,322,0,,unknown,
 06209,06209-S0001,primary,埋蔵文化財の取り扱いと手続きについて／長井市ホームページ,本文抽出・暫定,2026-12-28,additional_39,322,0,,unknown,
 06209,06209-S0001,collected_in_reclassification,,本文抽出・暫定,,reclassified_municipality,322,0,,unknown,
@@ -1802,6 +1842,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 06210,06210-S0002,prefecture_reference,,,,additional_39,323,0,,unknown,
 06210,06210-S0003,prefecture_reference_2,,,,additional_39,323,0,,unknown,
 06210,06210-S0004,article93_evidence,,未確認,2026-12-29,reclassified_municipality,323,0,,unknown,
+06210,06210-S0001,municipality_pdf_recheck,天童市西沼田遺跡第Ⅴ次・第Ⅵ次・第Ⅶ次発掘調査報告書,PDF自動抽出・該当抜粋なし,2026-12-29,,,1,初回は原文未抽出。PDF全104頁からテキストを抽出。104頁にOCRを併用。抽出テキストから収録対象の記載を特定できず。,automatic,2026-12-29
 06211,06211-S0001,primary,埋蔵文化財の取扱いについて | 東根市 「ようこそ果樹王国ひがしねへ」,本文抽出・暫定,2026-12-28,additional_39,324,0,,unknown,
 06211,06211-S0001,collected_in_reclassification,,本文抽出・暫定,,reclassified_municipality,324,0,,unknown,
 06211,06211-S0002,related,,,,additional_39,324,0,,unknown,
@@ -1813,6 +1854,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 06212,06212-S0002,prefecture_reference,,,,additional_39,325,0,,unknown,
 06212,06212-S0003,prefecture_reference_2,,,,additional_39,325,0,,unknown,
 06212,06212-S0004,article93_evidence,,未確認,2026-12-29,reclassified_municipality,325,0,,unknown,
+06212,06212-S0001,municipality_pdf_recheck,第３回教育委員会　会議録,PDF自動抽出・該当抜粋なし,2026-12-29,,,1,初回は原文未抽出。PDF全10頁からテキストを抽出。抽出テキストから収録対象の記載を特定できず。,automatic,2026-12-29
 06213,06213-S0001,primary,南陽市芸術文化協会 | 山形県生涯学習センター「遊学館」,照会文未確認,2026-12-28,additional_39,326,0,,unknown,
 06213,06213-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,326,0,,unknown,
 06213,06213-S0002,prefecture_reference,,,,additional_39,326,0,,unknown,
@@ -1824,6 +1866,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 06301,06301-S0003,prefecture_reference,,,,additional_39,327,0,,unknown,
 06301,06301-S0004,prefecture_reference_2,,,,additional_39,327,0,,unknown,
 06301,06301-S0005,article93_evidence,,未確認,2026-12-29,reclassified_municipality,327,0,,unknown,
+06301,06301-S0001,municipality_pdf_recheck,山辺町　PDF（資料名要確認）,PDF自動抽出・該当抜粋なし,2026-12-29,,,1,初回は原文未抽出。PDF全10頁からテキストを抽出。抽出テキストから収録対象の記載を特定できず。,automatic,2026-12-29
 06302,06302-S0001,primary,教育課生涯学習グループ／『いも煮会発祥のまち』山形県中山町ホームページ,照会文未確認,2026-12-28,additional_39,328,0,,unknown,
 06302,06302-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,328,0,,unknown,
 06302,06302-S0002,prefecture_reference,,,,additional_39,328,0,,unknown,
@@ -1855,6 +1898,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 06324,06324-S0002,prefecture_reference,,,,additional_39,332,0,,unknown,
 06324,06324-S0003,prefecture_reference_2,,,,additional_39,332,0,,unknown,
 06324,06324-S0004,article93_evidence,,未確認,2026-12-29,reclassified_municipality,332,0,,unknown,
+06324,06324-S0001,municipality_pdf_recheck,大江町　関連資料・探索先（資料名要確認）,PDF自動抽出・該当抜粋なし,2026-12-29,,,1,初回は原文未抽出。PDF全60頁からテキストを抽出。抽出テキストから収録対象の記載を特定できず。,automatic,2026-12-29
 06341,06341-S0001,primary,令和8年度学校施設開放に係る利用団体の募集について：大石田町公式ウェブサイト,照会文未確認,2026-12-28,additional_39,333,0,,unknown,
 06341,06341-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,333,0,,unknown,
 06341,06341-S0002,prefecture_reference,,,,additional_39,333,0,,unknown,
@@ -1880,6 +1924,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 06364,06364-S0002,prefecture_reference,,,,additional_39,337,0,,unknown,
 06364,06364-S0003,prefecture_reference_2,,,,additional_39,337,0,,unknown,
 06364,06364-S0004,article93_evidence,,未確認,2026-12-29,reclassified_municipality,337,0,,unknown,
+06364,06364-S0001,municipality_pdf_recheck,真室川町　関連資料・探索先（資料名要確認）,PDF自動抽出・該当抜粋なし,2026-12-29,,,1,初回は原文未抽出。PDF全14頁からテキストを抽出。抽出テキストから収録対象の記載を特定できず。,automatic,2026-12-29
 06365,06365-S0001,primary,教育委員会／大蔵村,照会文未確認,2026-12-28,additional_39,338,0,,unknown,
 06365,06365-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,338,0,,unknown,
 06365,06365-S0002,prefecture_reference,,,,additional_39,338,0,,unknown,
@@ -1895,6 +1940,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 06367,06367-S0002,prefecture_reference,,,,additional_39,340,0,,unknown,
 06367,06367-S0003,prefecture_reference_2,,,,additional_39,340,0,,unknown,
 06367,06367-S0004,article93_evidence,,未確認,2026-12-29,reclassified_municipality,340,0,,unknown,
+06367,06367-S0001,municipality_pdf_attempt,戸沢村教育委員会だより,自動取得未完了・手動取得対象,2026-12-29,,,1,HTTP 404（登録URLで見つからず）。手動取得待ち。,automatic,
 06381,06381-S0001,primary,高畠町役場 - 高畠町ホームページ,照会文未確認,2026-12-28,additional_39,341,0,,unknown,
 06381,06381-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,341,0,,unknown,
 06381,06381-S0002,prefecture_reference,,,,additional_39,341,0,,unknown,
@@ -1921,6 +1967,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 06403,06403-S0002,prefecture_reference,,,,additional_39,345,0,,unknown,
 06403,06403-S0003,prefecture_reference_2,,,,additional_39,345,0,,unknown,
 06403,06403-S0004,article93_evidence,,未確認,2026-12-29,reclassified_municipality,345,0,,unknown,
+06403,06403-S0001,municipality_pdf_recheck,飯豊町 文化財保護と利活用の推進,PDF本文確認・関連記載のみ,2026-12-29,,,1,初回は原文未抽出。PDF全28頁からテキストを抽出。28頁にOCRを併用。PDF 24頁から関連記載を追加。事業評価表の記載。OCR結果を画像と照合。,automatic,2026-12-29
 06426,06426-S0001,primary,組織・機構：三川町公式サイト,照会文未確認,2026-12-28,additional_39,346,0,,unknown,
 06426,06426-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,346,0,,unknown,
 06426,06426-S0002,prefecture_reference,,,,additional_39,346,0,,unknown,
@@ -2054,6 +2101,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 07342,07342-S0002,prefecture_reference,,,,additional_39,366,0,,unknown,
 07342,07342-S0003,prefecture_reference_2,,,,additional_39,366,0,,unknown,
 07342,07342-S0004,article93_evidence,,県公式手続確認・個別例外要照合,2026-12-29,reclassified_municipality,366,0,,unknown,
+07342,07342-S0001,municipality_pdf_recheck,健やかに、元気あふれ、みんなでささえあう,PDF自動抽出・該当抜粋なし,2026-12-29,,,1,初回は原文未抽出。PDF全97頁からテキストを抽出。抽出テキストから収録対象の記載を特定できず。,automatic,2026-12-29
 07344,07344-S0001,primary,生涯学習課 - 天栄村ホームページ,照会文未確認,2026-12-28,additional_39,367,0,,unknown,
 07344,07344-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,367,0,,unknown,
 07344,07344-S0002,prefecture_reference,,,,additional_39,367,0,,unknown,
@@ -2080,6 +2128,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 07368,07368-S0003,prefecture_reference_2,,,,additional_39,371,0,,unknown,
 07368,07368-S0004,article93_evidence,,県公式手続確認・個別例外要照合,2026-12-29,reclassified_municipality,371,0,,unknown,
 07368,07368-S0005,department_evidence,,公式資料・機械抽出暫定,2026-12-29,reclassified_municipality,371,0,,unknown,
+07368,07368-S0001,municipality_pdf_recheck,南会津町　関連資料・探索先（資料名要確認）,PDF自動抽出・該当抜粋なし,2026-12-29,,,1,初回は原文未抽出。PDF全17頁からテキストを抽出。抽出テキストから収録対象の記載を特定できず。,automatic,2026-12-29
 07402,07402-S0001,primary,開発行為等に伴う埋蔵文化財包蔵地の照会について - 北塩原村ホームページ,本文抽出・暫定,2026-12-28,additional_39,372,0,,unknown,
 07402,07402-S0001,collected_in_reclassification,,本文抽出・暫定,,reclassified_municipality,372,0,,unknown,
 07402,07402-S0002,related,,,,additional_39,372,0,,unknown,
@@ -2127,6 +2176,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 07444,07444-S0002,prefecture_reference,,,,additional_39,379,0,,unknown,
 07444,07444-S0003,prefecture_reference_2,,,,additional_39,379,0,,unknown,
 07444,07444-S0004,article93_evidence,,県公式手続確認・個別例外要照合,2026-12-29,reclassified_municipality,379,0,,unknown,
+07444,07444-S0001,municipality_pdf_recheck,三島町　関連資料・探索先（資料名要確認）,PDF自動抽出・該当抜粋なし,2026-12-29,,,1,初回は原文未抽出。PDF全2頁からテキストを抽出。抽出テキストから収録対象の記載を特定できず。,automatic,2026-12-29
 07445,07445-S0001,primary,組織でさがす - 福島県金山町公式ホームページ　自然の恵みと笑顔あふれる　かねやま,照会文未確認,2026-12-28,additional_39,380,0,,unknown,
 07445,07445-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,380,0,,unknown,
 07445,07445-S0002,prefecture_reference,,,,additional_39,380,0,,unknown,
@@ -2137,6 +2187,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 07446,07446-S0002,prefecture_reference,,,,additional_39,381,0,,unknown,
 07446,07446-S0003,prefecture_reference_2,,,,additional_39,381,0,,unknown,
 07446,07446-S0004,article93_evidence,,県公式手続確認・個別例外要照合,2026-12-29,reclassified_municipality,381,0,,unknown,
+07446,07446-S0001,municipality_pdf_recheck,村のデキゴト（Topics）,PDF自動抽出・該当抜粋なし,2026-12-29,,,1,初回は原文未抽出。PDF全18頁からテキストを抽出。抽出テキストから収録対象の記載を特定できず。,automatic,2026-12-29
 07447,07447-S0001,primary,埋蔵文化財包蔵地の照会について／会津美里町,本文抽出・暫定,2026-12-28,additional_39,382,0,,unknown,
 07447,07447-S0001,collected_in_reclassification,,本文抽出・暫定,,reclassified_municipality,382,0,,unknown,
 07447,07447-S0002,related,,,,additional_39,382,0,,unknown,
@@ -2187,6 +2238,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 07484,07484-S0002,prefecture_reference,,,,additional_39,390,0,,unknown,
 07484,07484-S0003,prefecture_reference_2,,,,additional_39,390,0,,unknown,
 07484,07484-S0004,article93_evidence,,県公式手続確認・個別例外要照合,2026-12-29,reclassified_municipality,390,0,,unknown,
+07484,07484-S0001,municipality_pdf_recheck,鮫川村　関連資料・探索先（資料名要確認）,PDF自動抽出・該当抜粋なし,2026-12-29,,,1,初回は原文未抽出。PDF全8頁からテキストを抽出。抽出テキストから収録対象の記載を特定できず。,automatic,2026-12-29
 07501,07501-S0001,primary,石川町　関連資料（表題要確認）,本文抽出・暫定,2026-12-28,additional_39,391,0,,unknown,
 07501,07501-S0001,collected_in_reclassification,,本文抽出・暫定,,reclassified_municipality,391,0,,unknown,
 07501,07501-S0002,prefecture_reference,,,,additional_39,391,0,,unknown,
@@ -2275,6 +2327,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 07561,07561-S0002,prefecture_reference,,,,additional_39,406,0,,unknown,
 07561,07561-S0003,prefecture_reference_2,,,,additional_39,406,0,,unknown,
 07561,07561-S0004,article93_evidence,,県公式手続確認・個別例外要照合,2026-12-29,reclassified_municipality,406,0,,unknown,
+07561,07561-S0001,municipality_pdf_recheck,復興交付金事業計画の個別事業の実績に関する評価様式 A-4-6,PDF本文確認・関連記載のみ,2026-12-29,,,1,初回は原文未抽出。PDF全3頁からテキストを抽出。1頁にOCRを併用。PDF 1頁から関連記載を追加。復興事業の事業目的。,automatic,2026-12-29
 07564,07564-S0001,primary,交流センター - 飯舘村ホームページ,照会文未確認,2026-12-28,additional_39,407,0,,unknown,
 07564,07564-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,407,0,,unknown,
 07564,07564-S0002,prefecture_reference,,,,additional_39,407,0,,unknown,
@@ -2484,6 +2537,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 08447,08447-S0001,collected_in_reclassification,,照会文未確認・関連資料,,reclassified_municipality,447,0,,unknown,
 08447,08447-S0002,prefecture_reference,,,,capital_7,41,0,,unknown,
 08447,08447-S0003,article93_evidence,,未確認,2026-12-29,reclassified_municipality,447,0,,unknown,
+08447,08447-S0001,municipality_pdf_recheck,KAWACHIＴＥＬガイド定　例　相　談,PDF自動抽出・該当抜粋なし,2026-12-29,,,1,初回は原文未抽出。PDF全11頁からテキストを抽出。1頁にOCRを併用。抽出テキストから収録対象の記載を特定できず。,automatic,2026-12-29
 08521,08521-S0001,primary,埋蔵文化財の取扱いについて | 八千代町公式ホームページ,本文,2026-12-28,capital_7,42,0,,unknown,
 08521,08521-S0001,collected_in_reclassification,,本文,,reclassified_municipality,448,0,,unknown,
 08521,08521-S0001,department_evidence,,既収集記載・暫定,2026-12-29,reclassified_municipality,448,0,,unknown,
@@ -2781,6 +2835,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 10448,10448-S0001,collected_in_reclassification,,照会文未確認・関連資料,,reclassified_municipality,504,0,,unknown,
 10448,10448-S0002,prefecture_reference,,,,capital_7,98,0,,unknown,
 10448,10448-S0003,article93_evidence,,県公式資料・町村特例要照合,2026-12-29,reclassified_municipality,504,0,,unknown,
+10448,10448-S0001,municipality_pdf_recheck,昭和村 統合小中学校建設候補地の位置図,PDF本文確認・関連記載のみ,2026-12-29,,,1,初回は原文未抽出。PDF全13頁からテキストを抽出。PDF 12頁から関連記載を追加。候補地図の注記。,automatic,2026-12-29
 10449,10449-S0001,primary,埋蔵文化財包蔵地確認 | みなかみ町,本文,2026-12-28,capital_7,99,0,,unknown,
 10449,10449-S0001,collected_in_reclassification,,本文,,reclassified_municipality,505,0,,unknown,
 10449,10449-S0001,department_evidence,,既収集記載・暫定,2026-12-29,reclassified_municipality,505,0,,unknown,
@@ -3612,6 +3667,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 13223,13223-S0001,collected_in_reclassification,,照会未確認,,reclassified_municipality,672,0,,unknown,
 13223,13223-S0001,primary,埋蔵文化財発掘届出・通知様式,照会未確認,2026-12-28,tokyo,45,0,,unknown,
 13223,13223-S0002,article93_evidence,,未確認,2026-12-29,reclassified_municipality,672,0,,unknown,
+13223,13223-S0001,municipality_pdf_recheck,埋蔵文化財発掘届出・通知様式,PDF本文確認・関連記載のみ,2026-12-29,,,1,既存の関連抜粋を再確認。PDF全2頁からテキストを抽出。既存の抜粋を保持。,automatic,2026-12-29
 13224,13224-S0001,collected_in_reclassification,,検索抜粋含む,,reclassified_municipality,673,0,,unknown,
 13224,13224-S0001,primary,埋蔵文化財,検索抜粋含む,2026-12-28,tokyo,46,0,,unknown,
 13224,13224-S0002,map_or_map_entry,,,,tokyo,46,0,,unknown,
@@ -3676,6 +3732,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 13362,13362-S0004,related_3,,,,tokyo,56,0,,unknown,
 13362,13362-S0005,article93_evidence,,条例・法令確認,2026-12-29,reclassified_municipality,683,0,,unknown,
 13362,13362-S0006,article93_evidence,,条例・法令確認,2026-12-29,reclassified_municipality,683,0,,unknown,
+13362,13362-S0001,municipality_pdf_recheck,利島村教育委員会 組織体制と業務内容（令和6年度）,PDF本文確認・関連記載のみ,2026-12-29,,,1,既存の関連抜粋を再確認。PDF全1頁からテキストを抽出。既存の抜粋を保持。,automatic,2026-12-29
 13363,13363-S0001,collected_in_reclassification,,照会未確認,,reclassified_municipality,684,0,,unknown,
 13363,13363-S0001,department_evidence,,公式資料確認,2026-12-29,reclassified_municipality,684,0,,unknown,
 13363,13363-S0001,primary,教育委員会 体制・仕事内容（博物館係）,照会未確認,2026-12-29,tokyo,57,0,,unknown,
@@ -3732,6 +3789,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 13402,13402-S0004,related_3,,,,tokyo,62,0,,unknown,
 13402,13402-S0005,article93_evidence,,条例・法令確認,2026-12-29,reclassified_municipality,689,0,,unknown,
 13402,13402-S0006,article93_evidence,,条例・法令確認,2026-12-29,reclassified_municipality,689,0,,unknown,
+13402,13402-S0001,municipality_pdf_recheck,青ヶ島村教育委員会 文化財デジタル化資料送信サービス,PDF本文確認・関連記載のみ,2026-12-29,,,1,既存の関連抜粋を再確認。PDF全5頁からテキストを抽出。既存の抜粋を保持。,automatic,2026-12-29
 13421,13421-S0001,collected_in_reclassification,,照会未確認,,reclassified_municipality,690,0,,unknown,
 13421,13421-S0001,department_evidence,,公式資料確認,2026-12-29,reclassified_municipality,690,0,,unknown,
 13421,13421-S0001,primary,教育課（教育委員会の事務）,照会未確認,2026-12-29,tokyo,63,0,,unknown,
@@ -3961,12 +4019,14 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 15209,15209-S0002,prefecture_reference,,,,additional_39,414,0,,unknown,
 15209,15209-S0003,prefecture_reference_2,,,,additional_39,414,0,,unknown,
 15209,15209-S0004,article93_evidence,,県公式手続確認・個別例外要照合,2026-12-29,reclassified_municipality,730,0,,unknown,
+15209,15209-S0001,municipality_pdf_recheck,加茂市　関連資料・探索先（資料名要確認）,PDF自動抽出・該当抜粋なし,2026-12-29,,,1,初回は原文未抽出。PDF全6頁からテキストを抽出。6頁にOCRを併用。抽出テキストから収録対象の記載を特定できず。,automatic,2026-12-29
 15210,15210-S0001,primary,令和５年度第１回十日町市総合教育会議　議事録,照会文未確認,2026-12-28,additional_39,415,0,,unknown,
 15210,15210-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,731,0,,unknown,
 15210,15210-S0002,prefecture_reference,,,,additional_39,415,0,,unknown,
 15210,15210-S0003,prefecture_reference_2,,,,additional_39,415,0,,unknown,
 15210,15210-S0004,article93_evidence,,県公式手続確認・個別例外要照合,2026-12-29,reclassified_municipality,731,0,,unknown,
 15210,15210-S0005,department_evidence,,公式資料・機械抽出暫定,2026-12-29,reclassified_municipality,731,0,,unknown,
+15210,15210-S0001,municipality_pdf_recheck,令和５年度第１回十日町市総合教育会議　議事録,PDF自動抽出・該当抜粋なし,2026-12-29,,,1,初回は原文未抽出。PDF全13頁からテキストを抽出。抽出テキストから収録対象の記載を特定できず。,automatic,2026-12-29
 15211,15211-S0001,primary,開発や土木工事等に伴う法的手続きについて（埋蔵文化財） - 見附市ホームページ,関連記載・要照合,2026-12-28,additional_39,416,0,,unknown,
 15211,15211-S0001,collected_in_reclassification,,関連記載・要照合,,reclassified_municipality,732,0,,unknown,
 15211,15211-S0002,related,,,,additional_39,416,0,,unknown,
@@ -3985,6 +4045,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 15213,15213-S0003,prefecture_reference_2,,,,additional_39,418,0,,unknown,
 15213,15213-S0004,article93_evidence,,県公式手続確認・個別例外要照合,2026-12-29,reclassified_municipality,734,0,,unknown,
 15213,15213-S0005,department_evidence,,公式資料・機械抽出暫定,2026-12-29,reclassified_municipality,734,0,,unknown,
+15213,15213-S0001,municipality_pdf_recheck,燕市 県営経営体育成基盤整備事業に伴う埋蔵文化財試掘調査,PDF本文確認・関連記載のみ,2026-12-29,,,1,初回は原文未抽出。PDF全4頁からテキストを抽出。PDF 3頁から関連記載を追加。本町地区の事業例。,automatic,2026-12-29
 15216,15216-S0001,primary,埋蔵文化財の諸手続き - 糸魚川市ホームページ（文化財係）,本文抽出・暫定,2026-12-28,additional_39,419,0,,unknown,
 15216,15216-S0001,collected_in_reclassification,,本文抽出・暫定,,reclassified_municipality,735,0,,unknown,
 15216,15216-S0002,related,,,,additional_39,419,0,,unknown,
@@ -3996,6 +4057,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 15217,15217-S0002,prefecture_reference,,,,additional_39,420,0,,unknown,
 15217,15217-S0003,prefecture_reference_2,,,,additional_39,420,0,,unknown,
 15217,15217-S0004,article93_evidence,,県公式手続確認・個別例外要照合,2026-12-29,reclassified_municipality,736,0,,unknown,
+15217,15217-S0001,municipality_pdf_attempt,令和６年度 第１回社会教育委員会議・公民館運営審議会  次第,自動取得未完了・手動取得対象,2026-12-29,,,1,HTTP 404（登録URLで見つからず）。手動取得待ち。,automatic,
 15218,15218-S0001,primary,五泉市埋蔵文化財包蔵地照会用紙,本文抽出・暫定,2026-12-28,additional_39,421,0,,unknown,
 15218,15218-S0001,collected_in_reclassification,,本文抽出・暫定,,reclassified_municipality,737,0,,unknown,
 15218,15218-S0002,related,,,,additional_39,421,0,,unknown,
@@ -4069,11 +4131,13 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 15405,15405-S0002,prefecture_reference,,,,additional_39,432,0,,unknown,
 15405,15405-S0003,prefecture_reference_2,,,,additional_39,432,0,,unknown,
 15405,15405-S0004,article93_evidence,,県公式手続確認・個別例外要照合,2026-12-29,reclassified_municipality,748,0,,unknown,
+15405,15405-S0001,municipality_pdf_recheck,令和7年第2回（3月）出雲崎町議会定例会会議録,PDF本文確認・関連記載のみ,2026-12-29,,,1,初回は原文未抽出。PDF全53頁からテキストを抽出。PDF 24頁から関連記載を追加。個別事業の方法書に関する議会答弁。,automatic,2026-12-29
 15461,15461-S0001,primary,第３次湯沢町生涯学習推進プラン,照会文未確認,2026-12-28,additional_39,433,0,,unknown,
 15461,15461-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,749,0,,unknown,
 15461,15461-S0002,prefecture_reference,,,,additional_39,433,0,,unknown,
 15461,15461-S0003,prefecture_reference_2,,,,additional_39,433,0,,unknown,
 15461,15461-S0004,article93_evidence,,県公式手続確認・個別例外要照合,2026-12-29,reclassified_municipality,749,0,,unknown,
+15461,15461-S0001,municipality_pdf_recheck,第３次湯沢町生涯学習推進プラン,PDF本文確認・関連記載のみ,2026-12-29,,,1,初回は原文未抽出。PDF全80頁からテキストを抽出。PDF 51頁から関連記載を追加。事業者に対する啓発方針。,automatic,2026-12-29
 15482,15482-S0001,primary,津南町　広報等（資料名要確認）,本文抽出・暫定,2026-12-28,additional_39,434,0,,unknown,
 15482,15482-S0001,collected_in_reclassification,,本文抽出・暫定,,reclassified_municipality,750,0,,unknown,
 15482,15482-S0002,related,,,,additional_39,434,0,,unknown,
@@ -4095,6 +4159,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 15586,15586-S0002,prefecture_reference,,,,additional_39,437,0,,unknown,
 15586,15586-S0003,prefecture_reference_2,,,,additional_39,437,0,,unknown,
 15586,15586-S0004,article93_evidence,,県公式手続確認・個別例外要照合,2026-12-29,reclassified_municipality,753,0,,unknown,
+15586,15586-S0001,municipality_pdf_recheck,## 15　その他（「粟島」について理解していただきたいこと）,PDF自動抽出・該当抜粋なし,2026-12-29,,,1,初回は原文未抽出。PDF全18頁からテキストを抽出。抽出テキストから収録対象の記載を特定できず。,automatic,2026-12-29
 16000,16000-S0001,primary,富山県／文化財GIS,本文・案内,,national_prefecture,17,0,,unknown,
 16000,16000-S0001,collected_in_reclassification,,既収集要旨に基づく暫定,,reclassified_prefecture,17,0,,unknown,
 16000,16000-S0002,related,,,,national_prefecture,17,0,,unknown,
@@ -4120,6 +4185,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 16204,16204-S0002,prefecture_reference,,,,additional_39,440,0,,unknown,
 16204,16204-S0003,prefecture_reference_2,,,,additional_39,440,0,,unknown,
 16204,16204-S0004,article93_evidence,,未確認,2026-12-29,reclassified_municipality,756,0,,unknown,
+16204,16204-S0001,municipality_pdf_recheck,魚津市公告第95号 大町コミュニティセンター整備事業等,PDF本文確認・関連記載のみ,2026-12-29,,,1,初回は原文未抽出。PDF全184頁からテキストを抽出。PDF 13頁から関連記載を追加。個別事業の技術提案に関する条件。,automatic,2026-12-29
 16205,16205-S0001,primary,埋蔵文化財について／氷見市,本文抽出・暫定,2026-12-28,additional_39,441,0,,unknown,
 16205,16205-S0001,collected_in_reclassification,,本文抽出・暫定,,reclassified_municipality,757,0,,unknown,
 16205,16205-S0002,related,,,,additional_39,441,0,,unknown,
@@ -4138,6 +4204,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 16207,16207-S0002,prefecture_reference,,,,additional_39,443,0,,unknown,
 16207,16207-S0003,prefecture_reference_2,,,,additional_39,443,0,,unknown,
 16207,16207-S0004,article93_evidence,,未確認,2026-12-29,reclassified_municipality,759,0,,unknown,
+16207,16207-S0001,municipality_pdf_recheck,令和7年　黒部市教育委員会10月定例会　議事録,PDF自動抽出・該当抜粋なし,2026-12-29,,,1,初回は原文未抽出。PDF全6頁からテキストを抽出。抽出テキストから収録対象の記載を特定できず。,automatic,2026-12-29
 16208,16208-S0001,primary,埋蔵文化財の所在確認依頼書,本文抽出・暫定,2026-12-28,additional_39,444,0,,unknown,
 16208,16208-S0001,collected_in_reclassification,,本文抽出・暫定,,reclassified_municipality,760,0,,unknown,
 16208,16208-S0002,related,,,,additional_39,444,0,,unknown,
@@ -4271,6 +4338,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 17324,17324-S0002,prefecture_reference,,,,additional_39,464,0,,unknown,
 17324,17324-S0003,prefecture_reference_2,,,,additional_39,464,0,,unknown,
 17324,17324-S0004,article93_evidence,,未確認,2026-12-29,reclassified_municipality,780,0,,unknown,
+17324,17324-S0001,municipality_pdf_attempt,１ 教育委員会事務の点検・評価について,自動取得未完了・手動取得対象,2026-12-29,,,1,HTTP 404（登録URLで見つからず）。手動取得待ち。,automatic,
 17361,17361-S0001,primary,教育部（教育委員会） - 津幡町ホームページ,照会文未確認,2026-12-28,additional_39,465,0,,unknown,
 17361,17361-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,781,0,,unknown,
 17361,17361-S0002,prefecture_reference,,,,additional_39,465,0,,unknown,
@@ -4683,6 +4751,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 20303,20303-S0002,prefecture_reference,,,,additional_39,508,0,,unknown,
 20303,20303-S0003,article93_evidence,,未確認,2026-12-29,reclassified_municipality,851,0,,unknown,
 20303,20303-S0004,department_evidence,,公式資料・機械抽出暫定,2026-12-29,reclassified_municipality,851,0,,unknown,
+20303,20303-S0001,municipality_pdf_recheck,役場の課・係等の主な仕事,PDF自動抽出・該当抜粋なし,2026-12-29,,,1,初回は原文未抽出。PDF全3頁からテキストを抽出。抽出テキストから収録対象の記載を特定できず。,automatic,2026-12-29
 20304,20304-S0001,map_or_map_entry,,,,additional_39,509,0,,unknown,
 20304,20304-S0001,primary,埋蔵文化財包蔵地（遺跡）について｜川上村,本文抽出・暫定,2026-12-28,additional_39,509,0,,unknown,
 20304,20304-S0001,collected_in_reclassification,,本文抽出・暫定,,reclassified_municipality,852,0,,unknown,
@@ -4698,6 +4767,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 20306,20306-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,854,0,,unknown,
 20306,20306-S0002,prefecture_reference,,,,additional_39,511,0,,unknown,
 20306,20306-S0003,article93_evidence,,未確認,2026-12-29,reclassified_municipality,854,0,,unknown,
+20306,20306-S0001,municipality_pdf_recheck,南相木村　関連資料・探索先（資料名要確認）,PDF自動抽出・該当抜粋なし,2026-12-29,,,1,初回は原文未抽出。PDF全15頁からテキストを抽出。抽出テキストから収録対象の記載を特定できず。,automatic,2026-12-29
 20307,20307-S0001,prefecture_reference,,,,additional_39,512,0,,unknown,
 20307,20307-S0002,article93_evidence,,未確認,2026-12-29,reclassified_municipality,855,0,,unknown,
 20309,20309-S0001,primary,佐久穂町 | 土木工事等のための埋蔵文化財発掘の届出,本文抽出・暫定,2026-12-28,additional_39,513,0,,unknown,
@@ -4731,6 +4801,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 20350,20350-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,861,0,,unknown,
 20350,20350-S0002,prefecture_reference,,,,additional_39,518,0,,unknown,
 20350,20350-S0003,article93_evidence,,未確認,2026-12-29,reclassified_municipality,861,0,,unknown,
+20350,20350-S0001,municipality_pdf_recheck,令和５年度 自治会長及び区長合同会議,PDF本文確認・関連記載のみ,2026-12-29,,,1,"初回は原文未抽出。PDF全42頁からテキストを抽出。PDF 35,37頁から関連記載を追加。遺跡包蔵地の問い合わせ窓口と分布調査の説明。",automatic,2026-12-29
 20361,20361-S0001,primary,08kouhou,本文抽出・暫定,2026-12-28,additional_39,519,0,,unknown,
 20361,20361-S0001,collected_in_reclassification,,本文抽出・暫定,,reclassified_municipality,862,0,,unknown,
 20361,20361-S0002,related,,,,additional_39,519,0,,unknown,
@@ -4852,6 +4923,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 20425,20425-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,886,0,,unknown,
 20425,20425-S0002,prefecture_reference,,,,additional_39,543,0,,unknown,
 20425,20425-S0003,article93_evidence,,未確認,2026-12-29,reclassified_municipality,886,0,,unknown,
+20425,20425-S0001,municipality_pdf_recheck,木祖村　関連資料・探索先（資料名要確認）,PDF自動抽出・該当抜粋なし,2026-12-29,,,1,初回は原文未抽出。PDF全20頁からテキストを抽出。抽出テキストから収録対象の記載を特定できず。,automatic,2026-12-29
 20429,20429-S0001,primary,教育委員会事務局 | 王滝村,照会文未確認,2026-12-28,additional_39,544,0,,unknown,
 20429,20429-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,887,0,,unknown,
 20429,20429-S0002,prefecture_reference,,,,additional_39,544,0,,unknown,
@@ -4860,6 +4932,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 20430,20430-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,888,0,,unknown,
 20430,20430-S0002,prefecture_reference,,,,additional_39,545,0,,unknown,
 20430,20430-S0003,article93_evidence,,未確認,2026-12-29,reclassified_municipality,888,0,,unknown,
+20430,20430-S0001,municipality_pdf_recheck,大桑村森林整備計画,PDF本文確認・関連記載のみ,2026-12-29,,,1,初回は原文未抽出。PDF全57頁からテキストを抽出。PDF 53頁から関連記載を追加。森林施業時の地図確認と包蔵地周辺の作業に関する方針。,automatic,2026-12-29
 20432,20432-S0001,map_or_map_entry,,,,additional_39,546,0,,unknown,
 20432,20432-S0001,primary,埋蔵文化財に関する手続きのご案内 - 木曽町公式サイト,本文抽出・暫定,2026-12-28,additional_39,546,0,,unknown,
 20432,20432-S0001,collected_in_reclassification,,本文抽出・暫定,,reclassified_municipality,889,0,,unknown,
@@ -4873,6 +4946,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 20448,20448-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,891,0,,unknown,
 20448,20448-S0002,prefecture_reference,,,,additional_39,548,0,,unknown,
 20448,20448-S0003,article93_evidence,,未確認,2026-12-29,reclassified_municipality,891,0,,unknown,
+20448,20448-S0001,municipality_pdf_recheck,生坂村　関連資料・探索先（資料名要確認）,PDF自動抽出・該当抜粋なし,2026-12-29,,,1,初回は原文未抽出。PDF全1頁からテキストを抽出。1頁にOCRを併用。抽出テキストから収録対象の記載を特定できず。,automatic,2026-12-29
 20450,20450-S0001,primary,文化財の保護 - 長野県山形村,本文抽出・暫定,2026-12-28,additional_39,549,0,,unknown,
 20450,20450-S0001,collected_in_reclassification,,本文抽出・暫定,,reclassified_municipality,892,0,,unknown,
 20450,20450-S0002,related,,,,additional_39,549,0,,unknown,
@@ -4906,6 +4980,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 20486,20486-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,898,0,,unknown,
 20486,20486-S0002,prefecture_reference,,,,additional_39,555,0,,unknown,
 20486,20486-S0003,article93_evidence,,未確認,2026-12-29,reclassified_municipality,898,0,,unknown,
+20486,20486-S0001,municipality_pdf_attempt,令和３年度 小谷村教育委員会３月定例会 会議録,自動取得未完了・手動取得対象,2026-12-29,,,1,HTTP 404（登録URLで見つからず）。手動取得待ち。,automatic,
 20521,20521-S0001,map_or_map_entry,,,,additional_39,556,0,,unknown,
 20521,20521-S0001,primary,埋蔵文化財について - 長野県坂城町（さかきまち）公式ホームページ（文化財センター）,本文抽出・暫定,2026-12-28,additional_39,556,0,,unknown,
 20521,20521-S0001,collected_in_reclassification,,本文抽出・暫定,,reclassified_municipality,899,0,,unknown,
@@ -4942,6 +5017,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 20563,20563-S0002,prefecture_reference,,,,additional_39,561,0,,unknown,
 20563,20563-S0003,article93_evidence,,未確認,2026-12-29,reclassified_municipality,904,0,,unknown,
 20563,20563-S0004,department_evidence,,担当課一覧確認,2026-12-29,reclassified_municipality,904,0,,unknown,
+20563,20563-S0001,municipality_pdf_recheck,令和７年４月定例教育委員会会議録,PDF自動抽出・該当抜粋なし,2026-12-29,,,1,初回は原文未抽出。PDF全3頁からテキストを抽出。抽出テキストから収録対象の記載を特定できず。,automatic,2026-12-29
 20583,20583-S0001,primary,土木工事・開発行為等に伴う埋蔵文化財の保護について - 信濃町,本文抽出・暫定,2026-12-28,additional_39,562,0,,unknown,
 20583,20583-S0001,collected_in_reclassification,,本文抽出・暫定,,reclassified_municipality,905,0,,unknown,
 20583,20583-S0001,department_evidence,,既収集記載・暫定,2026-12-29,reclassified_municipality,905,0,,unknown,
@@ -4973,6 +5049,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 21202,21202-S0002,prefecture_reference,,,,additional_39,567,0,,unknown,
 21202,21202-S0003,article93_evidence,,未確認,2026-12-29,reclassified_municipality,910,0,,unknown,
 21202,21202-S0004,department_evidence,,公式資料・機械抽出暫定,2026-12-29,reclassified_municipality,910,0,,unknown,
+21202,21202-S0001,municipality_pdf_recheck,大垣市 第2章 教育行政,PDF本文確認・関連記載のみ,2026-12-29,,,1,初回は原文未抽出。PDF全28頁からテキストを抽出。PDF 25頁から関連記載を追加。事務分掌。,automatic,2026-12-29
 21203,21203-S0001,primary,過去の語り部養成講座｜高山市,照会文未確認,2026-12-28,additional_39,568,0,,unknown,
 21203,21203-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,911,0,,unknown,
 21203,21203-S0002,prefecture_reference,,,,additional_39,568,0,,unknown,
@@ -5050,6 +5127,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 21217,21217-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,925,0,,unknown,
 21217,21217-S0002,prefecture_reference,,,,additional_39,582,0,,unknown,
 21217,21217-S0003,article93_evidence,,未確認,2026-12-29,reclassified_municipality,925,0,,unknown,
+21217,21217-S0001,municipality_pdf_recheck,令和７年第３回飛騨市教育委員会定例会議事録,PDF本文確認・関連記載のみ,2026-12-29,,,1,初回は原文未抽出。PDF全20頁からテキストを抽出。PDF 8頁から関連記載を追加。第4四半期の執行実績。,automatic,2026-12-29
 21218,21218-S0001,primary,本巣市　様式等（資料名要確認）,本文抽出・暫定,2026-12-28,additional_39,583,0,,unknown,
 21218,21218-S0001,collected_in_reclassification,,本文抽出・暫定,,reclassified_municipality,926,0,,unknown,
 21218,21218-S0001,department_evidence,,既収集記載・暫定,2026-12-29,reclassified_municipality,926,0,,unknown,
@@ -5081,6 +5159,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 21303,21303-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,931,0,,unknown,
 21303,21303-S0002,prefecture_reference,,,,additional_39,588,0,,unknown,
 21303,21303-S0003,article93_evidence,,未確認,2026-12-29,reclassified_municipality,931,0,,unknown,
+21303,21303-S0001,municipality_pdf_recheck,笠松町　関連資料・探索先（資料名要確認）,PDF自動抽出・該当抜粋なし,2026-12-29,,,1,初回は原文未抽出。PDF全31頁からテキストを抽出。抽出テキストから収録対象の記載を特定できず。,automatic,2026-12-29
 21341,21341-S0001,primary,生涯学習課｜養老町公式ホームページ,照会文未確認,2026-12-28,additional_39,589,0,,unknown,
 21341,21341-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,932,0,,unknown,
 21341,21341-S0002,prefecture_reference,,,,additional_39,589,0,,unknown,
@@ -5098,6 +5177,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 21381,21381-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,935,0,,unknown,
 21381,21381-S0002,prefecture_reference,,,,additional_39,592,0,,unknown,
 21381,21381-S0003,article93_evidence,,未確認,2026-12-29,reclassified_municipality,935,0,,unknown,
+21381,21381-S0001,municipality_pdf_recheck,神戸町　関連資料・探索先（資料名要確認）,PDF自動抽出・該当抜粋なし,2026-12-29,,,1,初回は原文未抽出。PDF全5頁からテキストを抽出。抽出テキストから収録対象の記載を特定できず。,automatic,2026-12-29
 21382,21382-S0001,primary,輪之内町埋立て等の規制に関する条例 申請フロー図,照会文未確認,2026-12-28,additional_39,593,0,,unknown,
 21382,21382-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,936,0,,unknown,
 21382,21382-S0002,prefecture_reference,,,,additional_39,593,0,,unknown,
@@ -5309,6 +5389,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 22302,22302-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,975,0,,unknown,
 22302,22302-S0002,prefecture_reference,,,,additional_39,632,0,,unknown,
 22302,22302-S0003,article93_evidence,,未確認,2026-12-29,reclassified_municipality,975,0,,unknown,
+22302,22302-S0001,municipality_pdf_recheck,回覧　R6.10.2河津町職員募集次のとおり令和７年４月１日採用予定職員の採用試験を実施します。<table>,PDF自動抽出・該当抜粋なし,2026-12-29,,,1,初回は原文未抽出。PDF全33頁からテキストを抽出。33頁にOCRを併用。抽出テキストから収録対象の記載を特定できず。,automatic,2026-12-29
 22304,22304-S0001,primary,教育委員会事務局　学校教育係 | 南伊豆町ホームページ,照会文未確認,2026-12-28,additional_39,633,0,,unknown,
 22304,22304-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,976,0,,unknown,
 22304,22304-S0002,prefecture_reference,,,,additional_39,633,0,,unknown,
@@ -5317,6 +5398,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 22305,22305-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,977,0,,unknown,
 22305,22305-S0002,prefecture_reference,,,,additional_39,634,0,,unknown,
 22305,22305-S0003,article93_evidence,,未確認,2026-12-29,reclassified_municipality,977,0,,unknown,
+22305,22305-S0001,municipality_pdf_recheck,0604T00松崎町R06年６月定例会■表紙,PDF自動抽出・該当抜粋なし,2026-12-29,,,1,初回は原文未抽出。PDF全199頁からテキストを抽出。抽出テキストから収録対象の記載を特定できず。,automatic,2026-12-29
 22306,22306-S0001,primary,社会教育係 | 教育委員会事務局 | 西伊豆町役場,照会文未確認,2026-12-28,additional_39,635,0,,unknown,
 22306,22306-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,978,0,,unknown,
 22306,22306-S0002,prefecture_reference,,,,additional_39,635,0,,unknown,
@@ -5599,6 +5681,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 23424,23424-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,1028,0,,unknown,
 23424,23424-S0002,prefecture_reference,,,,additional_39,685,0,,unknown,
 23424,23424-S0003,article93_evidence,,未確認,2026-12-29,reclassified_municipality,1028,0,,unknown,
+23424,23424-S0001,municipality_pdf_recheck,Ⅲ　教育委員会の事務の管理・執行,PDF自動抽出・該当抜粋なし,2026-12-29,,,1,初回は原文未抽出。公式PDFの抽出全文を別経路で取得。抽出テキストから収録対象の記載を特定できず。,automatic,2026-12-29
 23425,23425-S0001,primary,教育委員会 - 愛知県蟹江町公式ホームページ,照会文未確認,2026-12-28,additional_39,686,0,,unknown,
 23425,23425-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,1029,0,,unknown,
 23425,23425-S0002,prefecture_reference,,,,additional_39,686,0,,unknown,
@@ -5616,6 +5699,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 23442,23442-S0002,prefecture_reference,,,,additional_39,689,0,,unknown,
 23442,23442-S0003,article93_evidence,,未確認,2026-12-29,reclassified_municipality,1032,0,,unknown,
 23442,23442-S0004,department_evidence,,公式資料・機械抽出暫定,2026-12-29,reclassified_municipality,1032,0,,unknown,
+23442,23442-S0001,municipality_pdf_attempt,令和４年度(対象年度：令和３年度)東浦町教育委員会事務点検・評価報告書令　和　４　年　１０月,自動取得未完了・手動取得対象,2026-12-29,,,1,HTTP 403。別経路で冒頭のみ取得、指定ページ未確認。手動取得待ち。,automatic,
 23445,23445-S0001,primary,南知多町　関連資料（表題要確認）,本文抽出・暫定,2026-12-28,additional_39,690,0,,unknown,
 23445,23445-S0001,collected_in_reclassification,,本文抽出・暫定,,reclassified_municipality,1033,0,,unknown,
 23445,23445-S0001,department_evidence,,既収集記載・暫定,2026-12-29,reclassified_municipality,1033,0,,unknown,
@@ -5626,6 +5710,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 23446,23446-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,1034,0,,unknown,
 23446,23446-S0002,prefecture_reference,,,,additional_39,691,0,,unknown,
 23446,23446-S0003,article93_evidence,,未確認,2026-12-29,reclassified_municipality,1034,0,,unknown,
+23446,23446-S0001,municipality_pdf_attempt,美浜の社会教育,自動取得未完了・手動取得対象,2026-12-29,,,1,HTTP 403（アクセス拒否）。手動取得待ち。,automatic,
 23447,23447-S0001,primary,埋蔵文化財の取り扱い｜武豊町公式ホームページ,本文抽出・暫定,2026-12-28,additional_39,692,0,,unknown,
 23447,23447-S0001,collected_in_reclassification,,本文抽出・暫定,,reclassified_municipality,1035,0,,unknown,
 23447,23447-S0002,related,,,,additional_39,692,0,,unknown,
@@ -5647,6 +5732,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 23563,23563-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,1039,0,,unknown,
 23563,23563-S0002,prefecture_reference,,,,additional_39,696,0,,unknown,
 23563,23563-S0003,article93_evidence,,未確認,2026-12-29,reclassified_municipality,1039,0,,unknown,
+23563,23563-S0001,municipality_pdf_recheck,2　住んでみて!豊根村,PDF自動抽出・該当抜粋なし,2026-12-29,,,1,初回は原文未抽出。公式PDFの抽出全文を別経路で取得。抽出テキストから収録対象の記載を特定できず。,automatic,2026-12-29
 24000,24000-S0001,primary,三重県｜埋蔵文化財センター：しくみと仕事,本文・案内,,national_prefecture,25,0,,unknown,
 24000,24000-S0001,collected_in_reclassification,,追加資料を確認,,reclassified_prefecture,25,0,,unknown,
 24000,24000-S0002,related,,,,national_prefecture,25,0,,unknown,
@@ -5707,6 +5793,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 24209,24209-S0002,prefecture_reference,,,,additional_39,704,0,,unknown,
 24209,24209-S0003,prefecture_reference_2,,,,additional_39,704,0,,unknown,
 24209,24209-S0004,article93_evidence,,未確認,2026-12-29,reclassified_municipality,1047,0,,unknown,
+24209,24209-S0001,municipality_pdf_recheck,令和７年度　第７回教育委員会会議録,PDF自動抽出・該当抜粋なし,2026-12-29,,,1,初回は原文未抽出。PDF全4頁からテキストを抽出。抽出テキストから収録対象の記載を特定できず。,automatic,2026-12-29
 24210,24210-S0001,primary,埋蔵文化財包蔵地に関する手続きについて | 亀山市,本文抽出・暫定,2026-12-28,additional_39,705,0,,unknown,
 24210,24210-S0001,collected_in_reclassification,,本文抽出・暫定,,reclassified_municipality,1048,0,,unknown,
 24210,24210-S0002,related,,,,additional_39,705,0,,unknown,
@@ -5883,6 +5970,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 25210,25210-S0002,prefecture_reference,,,,additional_39,734,0,,unknown,
 25210,25210-S0003,article93_evidence,,未確認,2026-12-29,reclassified_municipality,1077,0,,unknown,
 25210,25210-S0004,department_evidence,,公式資料・機械抽出暫定,2026-12-29,reclassified_municipality,1077,0,,unknown,
+25210,25210-S0001,municipality_pdf_attempt,令和６年第１２回野洲市教育委員会定例会 議事録,自動取得未完了・手動取得対象,2026-12-29,,,1,HTTP 404（登録URLで見つからず）。手動取得待ち。,automatic,
 25211,25211-S0001,primary,埋蔵文化財の照会及び発掘の届出について／湖南市,本文抽出・暫定,2026-12-28,additional_39,735,0,,unknown,
 25211,25211-S0001,collected_in_reclassification,,本文抽出・暫定,,reclassified_municipality,1078,0,,unknown,
 25211,25211-S0002,related,,,,additional_39,735,0,,unknown,
@@ -6338,10 +6426,12 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 27321,27321-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,1148,0,,unknown,
 27321,27321-S0002,prefecture_reference,,,,additional_39,805,0,,unknown,
 27321,27321-S0003,article93_evidence,,現行条例確認,2026-12-29,reclassified_municipality,1148,0,,unknown,
+27321,27321-S0001,municipality_pdf_recheck,令和６年度　第９回豊能町教育委員会会議（１２月定例会）会議録,PDF自動抽出・該当抜粋なし,2026-12-29,,,1,初回は原文未抽出。PDF全8頁からテキストを抽出。抽出テキストから収録対象の記載を特定できず。,automatic,2026-12-29
 27322,27322-S0001,primary,令和７年度　第１回能勢町文化財保護審議会　議事録（要旨）,照会文未確認,2026-12-28,additional_39,806,0,,unknown,
 27322,27322-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,1149,0,,unknown,
 27322,27322-S0002,prefecture_reference,,,,additional_39,806,0,,unknown,
 27322,27322-S0003,article93_evidence,,現行条例確認,2026-12-29,reclassified_municipality,1149,0,,unknown,
+27322,27322-S0001,municipality_pdf_recheck,令和７年度 第１回能勢町文化財保護審議会 議事録（要旨）,PDF本文確認・関連記載のみ,2026-12-29,,,1,初回は原文未抽出。PDF全10頁からテキストを抽出。PDF 2頁から関連記載を追加。届出等の件数。,automatic,2026-12-29
 27341,27341-S0001,map_or_map_entry,,,,additional_39,807,0,,unknown,
 27341,27341-S0001,primary,埋蔵文化財包蔵地内で工事を行う場合の届出について／忠岡町役場ホームページ,本文抽出・暫定,2026-12-28,additional_39,807,0,,unknown,
 27341,27341-S0001,collected_in_reclassification,,本文抽出・暫定,,reclassified_municipality,1150,0,,unknown,
@@ -6368,6 +6458,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 27381,27381-S0002,prefecture_reference,,,,additional_39,811,0,,unknown,
 27381,27381-S0003,article93_evidence,,現行条例確認,2026-12-29,reclassified_municipality,1154,0,,unknown,
 27381,27381-S0004,department_evidence,,公式資料・機械抽出暫定,2026-12-29,reclassified_municipality,1154,0,,unknown,
+27381,27381-S0001,municipality_pdf_recheck,国指定史跡二子塚古墳保存活用計画（素案）,PDF本文確認・関連記載のみ,2026-12-29,,,1,初回は原文未抽出。PDF全60頁からテキストを抽出。PDF 48頁から関連記載を追加。特定地区の取扱いについての素案。,automatic,2026-12-29
 27382,27382-S0001,primary,歴史文化振興係について／河南町,照会文未確認,2026-12-28,additional_39,812,0,,unknown,
 27382,27382-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,1155,0,,unknown,
 27382,27382-S0002,prefecture_reference,,,,additional_39,812,0,,unknown,
@@ -6465,6 +6556,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 28212,28212-S0003,prefecture_reference_2,,,,additional_39,825,0,,unknown,
 28212,28212-S0004,article93_evidence,,未確認,2026-12-29,reclassified_municipality,1168,0,,unknown,
 28212,28212-S0005,department_evidence,,公式資料・機械抽出暫定,2026-12-29,reclassified_municipality,1168,0,,unknown,
+28212,28212-S0001,municipality_pdf_recheck,赤穂市　関連資料・探索先（資料名要確認）,PDF自動抽出・該当抜粋なし,2026-12-29,,,1,初回は原文未抽出。PDF全7頁からテキストを抽出。抽出テキストから収録対象の記載を特定できず。,automatic,2026-12-29
 28213,28213-S0001,primary,埋蔵文化財包蔵地／西脇市,本文抽出・暫定,2026-12-28,additional_39,826,0,,unknown,
 28213,28213-S0001,collected_in_reclassification,,本文抽出・暫定,,reclassified_municipality,1169,0,,unknown,
 28213,28213-S0002,related,,,,additional_39,826,0,,unknown,
@@ -6568,6 +6660,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 28228,28228-S0002,prefecture_reference,,,,additional_39,841,0,,unknown,
 28228,28228-S0003,prefecture_reference_2,,,,additional_39,841,0,,unknown,
 28228,28228-S0004,article93_evidence,,未確認,2026-12-29,reclassified_municipality,1184,0,,unknown,
+28228,28228-S0001,municipality_pdf_recheck,別記様式（第4条関係）,PDF自動抽出・該当抜粋なし,2026-12-29,,,1,初回は原文未抽出。PDF全3頁からテキストを抽出。抽出テキストから収録対象の記載を特定できず。,automatic,2026-12-29
 28229,28229-S0001,primary,遺跡（埋蔵文化財包蔵地）の確認／たつの市ホームページ,本文抽出・暫定,2026-12-28,additional_39,842,0,,unknown,
 28229,28229-S0001,collected_in_reclassification,,本文抽出・暫定,,reclassified_municipality,1185,0,,unknown,
 28229,28229-S0002,related,,,,additional_39,842,0,,unknown,
@@ -6589,6 +6682,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 28381,28381-S0002,prefecture_reference,,,,additional_39,845,0,,unknown,
 28381,28381-S0003,prefecture_reference_2,,,,additional_39,845,0,,unknown,
 28381,28381-S0004,article93_evidence,,未確認,2026-12-29,reclassified_municipality,1188,0,,unknown,
+28381,28381-S0001,municipality_pdf_recheck,定例教育委員会,PDF自動抽出・該当抜粋なし,2026-12-29,,,1,初回は原文未抽出。PDF全4頁からテキストを抽出。抽出テキストから収録対象の記載を特定できず。,automatic,2026-12-29
 28382,28382-S0001,primary,播磨町　埋蔵文化財に関する届出について,検索抄録・要照合,2026-12-28,additional_39,846,0,,unknown,
 28382,28382-S0001,collected_in_reclassification,,検索抄録・要照合,,reclassified_municipality,1189,0,,unknown,
 28382,28382-S0002,related,,,,additional_39,846,0,,unknown,
@@ -6612,6 +6706,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 28446,28446-S0002,prefecture_reference,,,,additional_39,849,0,,unknown,
 28446,28446-S0003,prefecture_reference_2,,,,additional_39,849,0,,unknown,
 28446,28446-S0004,article93_evidence,,未確認,2026-12-29,reclassified_municipality,1192,0,,unknown,
+28446,28446-S0001,municipality_pdf_recheck,表　神河町文化財保存活用地域計画作成協議会,PDF自動抽出・該当抜粋なし,2026-12-29,,,1,初回は原文未抽出。PDF全124頁からテキストを抽出。抽出テキストから収録対象の記載を特定できず。,automatic,2026-12-29
 28464,28464-S0001,map_or_map_entry,,,,additional_39,850,0,,unknown,
 28464,28464-S0001,primary,埋蔵文化財のご案内／兵庫県太子町,本文抽出・暫定,2026-12-28,additional_39,850,0,,unknown,
 28464,28464-S0001,collected_in_reclassification,,本文抽出・暫定,,reclassified_municipality,1193,0,,unknown,
@@ -6635,11 +6730,13 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 28585,28585-S0002,prefecture_reference,,,,additional_39,853,0,,unknown,
 28585,28585-S0003,prefecture_reference_2,,,,additional_39,853,0,,unknown,
 28585,28585-S0004,article93_evidence,,未確認,2026-12-29,reclassified_municipality,1196,0,,unknown,
+28585,28585-S0001,municipality_pdf_attempt,第7章　文化財・歴史文化遺産の保存・活用の推進体制,自動取得未完了・手動取得対象,2026-12-29,,,1,HTTP 404（登録URLで見つからず）。手動取得待ち。,automatic,
 28586,28586-S0001,primary,新温泉町　関連資料・探索先（資料名要確認）,照会文未確認,2026-12-28,additional_39,854,0,,unknown,
 28586,28586-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,1197,0,,unknown,
 28586,28586-S0002,prefecture_reference,,,,additional_39,854,0,,unknown,
 28586,28586-S0003,prefecture_reference_2,,,,additional_39,854,0,,unknown,
 28586,28586-S0004,article93_evidence,,未確認,2026-12-29,reclassified_municipality,1197,0,,unknown,
+28586,28586-S0001,municipality_pdf_recheck,新温泉町　関連資料・探索先（資料名要確認）,PDF自動抽出・該当抜粋なし,2026-12-29,,,1,初回は原文未抽出。PDF全13頁からテキストを抽出。抽出テキストから収録対象の記載を特定できず。,automatic,2026-12-29
 29000,29000-S0001,primary,橿原考古学研究所 ｜ 遺跡地図,本文・案内,,national_prefecture,30,0,,unknown,
 29000,29000-S0001,collected_in_reclassification,,既収集要旨に基づく暫定,,reclassified_prefecture,30,0,,unknown,
 29000,29000-S0002,related,,,,national_prefecture,30,0,,unknown,
@@ -6704,6 +6801,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 29209,29209-S0002,prefecture_reference,,,,additional_39,863,0,,unknown,
 29209,29209-S0003,prefecture_reference_2,,,,additional_39,863,0,,unknown,
 29209,29209-S0004,article93_evidence,,条例資料確認（版時点）,2026-12-29,reclassified_municipality,1206,0,,unknown,
+29209,29209-S0001,municipality_pdf_recheck,生駒市文化財保護審議会会議録　要点筆記,PDF自動抽出・該当抜粋なし,2026-12-29,,,1,初回は原文未抽出。PDF全3頁からテキストを抽出。抽出テキストから収録対象の記載を特定できず。,automatic,2026-12-29
 29210,29210-S0001,primary,埋蔵文化財の問い合わせ - 香芝市公式ホームページ,本文抽出・暫定,2026-12-28,additional_39,864,0,,unknown,
 29210,29210-S0001,collected_in_reclassification,,本文抽出・暫定,,reclassified_municipality,1207,0,,unknown,
 29210,29210-S0001,department_evidence,,公式資料・機械抽出暫定,2026-12-29,reclassified_municipality,1207,0,,unknown,
@@ -6776,6 +6874,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 29385,29385-S0002,prefecture_reference,,,,additional_39,875,0,,unknown,
 29385,29385-S0003,prefecture_reference_2,,,,additional_39,875,0,,unknown,
 29385,29385-S0004,article93_evidence,,条例資料確認（版時点）,2026-12-29,reclassified_municipality,1218,0,,unknown,
+29385,29385-S0001,municipality_pdf_recheck,表紙　240129野口改（完）,PDF自動抽出・該当抜粋なし,2026-12-29,,,1,初回は原文未抽出。PDF全136頁からテキストを抽出。抽出テキストから収録対象の記載を特定できず。,automatic,2026-12-29
 29386,29386-S0001,primary,埋蔵文化財包蔵地確認・遺跡有無確認踏査願／御杖村,本文抽出・暫定,2026-12-28,additional_39,876,0,,unknown,
 29386,29386-S0001,collected_in_reclassification,,本文抽出・暫定,,reclassified_municipality,1219,0,,unknown,
 29386,29386-S0002,related,,,,additional_39,876,0,,unknown,
@@ -6847,6 +6946,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 29446,29446-S0002,prefecture_reference,,,,additional_39,887,0,,unknown,
 29446,29446-S0003,prefecture_reference_2,,,,additional_39,887,0,,unknown,
 29446,29446-S0004,article93_evidence,,条例資料確認（版時点）,2026-12-29,reclassified_municipality,1230,0,,unknown,
+29446,29446-S0001,municipality_pdf_recheck,天川村　関連資料・探索先（資料名要確認）,PDF自動抽出・該当抜粋なし,2026-12-29,,,1,初回は原文未抽出。PDF全24頁からテキストを抽出。抽出テキストから収録対象の記載を特定できず。,automatic,2026-12-29
 29447,29447-S0001,primary,野迫川村組織機構図／野迫川村,照会文未確認,2026-12-28,additional_39,888,0,,unknown,
 29447,29447-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,1231,0,,unknown,
 29447,29447-S0002,prefecture_reference,,,,additional_39,888,0,,unknown,
@@ -6857,6 +6957,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 29449,29449-S0002,prefecture_reference,,,,additional_39,889,0,,unknown,
 29449,29449-S0003,prefecture_reference_2,,,,additional_39,889,0,,unknown,
 29449,29449-S0004,article93_evidence,,条例資料確認（版時点）,2026-12-29,reclassified_municipality,1232,0,,unknown,
+29449,29449-S0001,municipality_pdf_recheck,はじめに,PDF自動抽出・該当抜粋なし,2026-12-29,,,1,初回は原文未抽出。PDF全65頁からテキストを抽出。抽出テキストから収録対象の記載を特定できず。,automatic,2026-12-29
 29450,29450-S0001,primary,各課のご案内 - 教育委員会 - 役場情報 ｜ 下北山村公式ホームページ - 奈良県吉野郡,照会文未確認,2026-12-28,additional_39,890,0,,unknown,
 29450,29450-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,1233,0,,unknown,
 29450,29450-S0002,prefecture_reference,,,,additional_39,890,0,,unknown,
@@ -6958,6 +7059,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 30343,30343-S0002,prefecture_reference,,,,additional_39,905,0,,unknown,
 30343,30343-S0003,article93_evidence,,未確認,2026-12-29,reclassified_municipality,1248,0,,unknown,
 30343,30343-S0004,department_evidence,,担当課一覧確認,2026-12-29,reclassified_municipality,1248,0,,unknown,
+30343,30343-S0001,municipality_pdf_recheck,令和７年度九度山町教育委員会事務事業点検評価報告書九度山町教育委員会はじめに 平成１９年６月に「地方教育行政の組織及び運,PDF自動抽出・該当抜粋なし,2026-12-29,,,1,初回は原文未抽出。PDF全51頁からテキストを抽出。抽出テキストから収録対象の記載を特定できず。,automatic,2026-12-29
 30344,30344-S0001,primary,高野町 | 教育委員会,照会文未確認,2026-12-28,additional_39,906,0,,unknown,
 30344,30344-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,1249,0,,unknown,
 30344,30344-S0002,prefecture_reference,,,,additional_39,906,0,,unknown,
@@ -6971,6 +7073,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 30362,30362-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,1251,0,,unknown,
 30362,30362-S0002,prefecture_reference,,,,additional_39,908,0,,unknown,
 30362,30362-S0003,article93_evidence,,未確認,2026-12-29,reclassified_municipality,1251,0,,unknown,
+30362,30362-S0001,municipality_pdf_recheck,広川町歴史的風致維持向上計画,PDF本文確認・関連記載のみ,2026-12-29,,,1,初回は原文未抽出。PDF全200頁からテキストを抽出。PDF 157頁から関連記載を追加。届出と開発関係者との協議方針。,automatic,2026-12-29
 30366,30366-S0001,primary,埋蔵文化財包蔵地内における土木工事の際の手続き／有田川町,検索抄録・要照合,2026-12-28,additional_39,909,0,,unknown,
 30366,30366-S0001,collected_in_reclassification,,検索抄録・要照合,,reclassified_municipality,1252,0,,unknown,
 30366,30366-S0001,department_evidence,,既収集記載・暫定,2026-12-29,reclassified_municipality,1252,0,,unknown,
@@ -6993,6 +7096,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 30390,30390-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,1256,0,,unknown,
 30390,30390-S0002,prefecture_reference,,,,additional_39,913,0,,unknown,
 30390,30390-S0003,article93_evidence,,未確認,2026-12-29,reclassified_municipality,1256,0,,unknown,
+30390,30390-S0001,municipality_pdf_recheck,印南町　関連資料・探索先（資料名要確認）,PDF自動抽出・該当抜粋なし,2026-12-29,,,1,初回は原文未抽出。PDF全25頁からテキストを抽出。抽出テキストから収録対象の記載を特定できず。,automatic,2026-12-29
 30391,30391-S0001,primary,教育委員会｜みなべ町,照会文未確認,2026-12-28,additional_39,914,0,,unknown,
 30391,30391-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,1257,0,,unknown,
 30391,30391-S0002,prefecture_reference,,,,additional_39,914,0,,unknown,
@@ -7026,6 +7130,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 30422,30422-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,1263,0,,unknown,
 30422,30422-S0002,prefecture_reference,,,,additional_39,920,0,,unknown,
 30422,30422-S0003,article93_evidence,,未確認,2026-12-29,reclassified_municipality,1263,0,,unknown,
+30422,30422-S0001,municipality_pdf_attempt,太地町地域防災計画,自動取得未完了・手動取得対象,2026-12-29,,,1,HTTP 503（サービス利用不可）。手動取得待ち。,automatic,
 30424,30424-S0001,primary,古座川町からのお知らせ：,照会文未確認,2026-12-28,additional_39,921,0,,unknown,
 30424,30424-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,1264,0,,unknown,
 30424,30424-S0002,prefecture_reference,,,,additional_39,921,0,,unknown,
@@ -7403,6 +7508,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 33461,33461-S0002,prefecture_reference,,,,additional_39,980,0,,unknown,
 33461,33461-S0003,prefecture_reference_2,,,,additional_39,980,0,,unknown,
 33461,33461-S0004,article93_evidence,,未確認,2026-12-29,reclassified_municipality,1323,0,,unknown,
+33461,33461-S0001,municipality_pdf_recheck,おしらせ information,PDF自動抽出・該当抜粋なし,2026-12-29,,,1,初回は原文未抽出。PDF全24頁からテキストを抽出。抽出テキストから収録対象の記載を特定できず。,automatic,2026-12-29
 33586,33586-S0001,prefecture_reference,,,,additional_39,981,0,,unknown,
 33586,33586-S0002,prefecture_reference_2,,,,additional_39,981,0,,unknown,
 33586,33586-S0003,article93_evidence,,未確認,2026-12-29,reclassified_municipality,1324,0,,unknown,
@@ -7427,6 +7533,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 33643,33643-S0002,prefecture_reference,,,,additional_39,985,0,,unknown,
 33643,33643-S0003,prefecture_reference_2,,,,additional_39,985,0,,unknown,
 33643,33643-S0004,article93_evidence,,未確認,2026-12-29,reclassified_municipality,1328,0,,unknown,
+33643,33643-S0001,municipality_pdf_recheck,01西粟倉村地域防災計画,PDF自動抽出・該当抜粋なし,2026-12-29,,,1,初回は原文未抽出。PDF全435頁からテキストを抽出。抽出テキストから収録対象の記載を特定できず。,automatic,2026-12-29
 33663,33663-S0001,primary,久米南町／組織案内,照会文未確認,2026-12-28,additional_39,986,0,,unknown,
 33663,33663-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,1329,0,,unknown,
 33663,33663-S0002,prefecture_reference,,,,additional_39,986,0,,unknown,
@@ -7554,6 +7661,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 34431,34431-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,1352,0,,unknown,
 34431,34431-S0002,prefecture_reference,,,,additional_39,1009,0,,unknown,
 34431,34431-S0003,article93_evidence,,未確認,2026-12-29,reclassified_municipality,1352,0,,unknown,
+34431,34431-S0001,municipality_pdf_recheck,大崎上島町教育委員会会議録,PDF自動抽出・該当抜粋なし,2026-12-29,,,1,初回は原文未抽出。PDF全4頁からテキストを抽出。抽出テキストから収録対象の記載を特定できず。,automatic,2026-12-29
 34462,34462-S0001,primary,○議長（米重典子）　建設課長。,本文抽出・暫定,2026-12-28,additional_39,1010,0,,unknown,
 34462,34462-S0001,collected_in_reclassification,,本文抽出・暫定,,reclassified_municipality,1353,0,,unknown,
 34462,34462-S0002,related,,,,additional_39,1010,0,,unknown,
@@ -7621,6 +7729,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 35212,35212-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,1364,0,,unknown,
 35212,35212-S0002,prefecture_reference,,,,additional_39,1021,0,,unknown,
 35212,35212-S0003,article93_evidence,,未確認,2026-12-29,reclassified_municipality,1364,0,,unknown,
+35212,35212-S0001,municipality_pdf_recheck,総務文教常任委員会記録,PDF自動抽出・該当抜粋なし,2026-12-29,,,1,初回は原文未抽出。PDF全14頁からテキストを抽出。抽出テキストから収録対象の記載を特定できず。,automatic,2026-12-29
 35213,35213-S0001,primary,埋蔵文化財包蔵地の所在の照会／美祢市ホームページ,本文抽出・暫定,2026-12-28,additional_39,1022,0,,unknown,
 35213,35213-S0001,collected_in_reclassification,,本文抽出・暫定,,reclassified_municipality,1365,0,,unknown,
 35213,35213-S0002,related,,,,additional_39,1022,0,,unknown,
@@ -7643,6 +7752,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 35305,35305-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,1368,0,,unknown,
 35305,35305-S0002,prefecture_reference,,,,additional_39,1025,0,,unknown,
 35305,35305-S0003,article93_evidence,,未確認,2026-12-29,reclassified_municipality,1368,0,,unknown,
+35305,35305-S0001,municipality_pdf_recheck,令和３年度（令和２年度事業）教育委員会に関する事務の点検・評価報告書,PDF本文確認・関連記載のみ,2026-12-29,,,1,初回は原文未抽出。PDF全33頁からテキストを抽出。PDF 15頁から関連記載を追加。包蔵地内の手続きと照会対応の実績。,automatic,2026-12-29
 35321,35321-S0001,primary,教育委員会 - 和木町ホームページ,照会文未確認,2026-12-28,additional_39,1026,0,,unknown,
 35321,35321-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,1369,0,,unknown,
 35321,35321-S0002,prefecture_reference,,,,additional_39,1026,0,,unknown,
@@ -7651,6 +7761,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 35341,35341-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,1370,0,,unknown,
 35341,35341-S0002,prefecture_reference,,,,additional_39,1027,0,,unknown,
 35341,35341-S0003,article93_evidence,,未確認,2026-12-29,reclassified_municipality,1370,0,,unknown,
+35341,35341-S0001,municipality_pdf_recheck,上関町　関連資料・探索先（資料名要確認）,PDF自動抽出・該当抜粋なし,2026-12-29,,,1,初回は原文未抽出。PDF全1頁からテキストを抽出。抽出テキストから収録対象の記載を特定できず。,automatic,2026-12-29
 35343,35343-S0001,primary,地面を削る時には、埋蔵文化財の有無の確認が必要です。,本文抽出・暫定,2026-12-28,additional_39,1028,0,,unknown,
 35343,35343-S0001,collected_in_reclassification,,本文抽出・暫定,,reclassified_municipality,1371,0,,unknown,
 35343,35343-S0002,related,,,,additional_39,1028,0,,unknown,
@@ -7661,10 +7772,12 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 35344,35344-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,1372,0,,unknown,
 35344,35344-S0002,prefecture_reference,,,,additional_39,1029,0,,unknown,
 35344,35344-S0003,article93_evidence,,未確認,2026-12-29,reclassified_municipality,1372,0,,unknown,
+35344,35344-S0001,municipality_pdf_recheck,## 左ページ（17ページ）広報ひらお 令和4年4月号,PDF自動抽出・該当抜粋なし,2026-12-29,,,1,初回は原文未抽出。PDF全16頁からテキストを抽出。抽出テキストから収録対象の記載を特定できず。,automatic,2026-12-29
 35502,35502-S0001,primary,"阿武町広報紙R5,12月号",照会文未確認,2026-12-28,additional_39,1030,0,,unknown,
 35502,35502-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,1373,0,,unknown,
 35502,35502-S0002,prefecture_reference,,,,additional_39,1030,0,,unknown,
 35502,35502-S0003,article93_evidence,,未確認,2026-12-29,reclassified_municipality,1373,0,,unknown,
+35502,35502-S0001,municipality_pdf_recheck,"阿武町広報紙R5,12月号",PDF自動抽出・該当抜粋なし,2026-12-29,,,1,初回は原文未抽出。PDF全18頁からテキストを抽出。抽出テキストから収録対象の記載を特定できず。,automatic,2026-12-29
 36000,36000-S0001,primary,徳島県遺跡地図について｜徳島県ホームページ,本文・案内,,national_prefecture,37,0,,unknown,
 36000,36000-S0001,collected_in_reclassification,,既収集要旨に基づく暫定,,reclassified_prefecture,37,0,,unknown,
 36000,36000-S0002,related,,,,national_prefecture,37,0,,unknown,
@@ -7784,6 +7897,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 36403,36403-S0002,prefecture_reference,,,,additional_39,1050,0,,unknown,
 36403,36403-S0003,prefecture_reference_2,,,,additional_39,1050,0,,unknown,
 36403,36403-S0004,article93_evidence,,県公式手続確認・個別例外要照合,2026-12-29,reclassified_municipality,1393,0,,unknown,
+36403,36403-S0001,municipality_pdf_attempt,藍住町　関連資料・探索先（資料名要確認）,自動取得未完了・手動取得対象,2026-12-29,,,1,HTTP 404（登録URLで見つからず）。手動取得待ち。,automatic,
 36404,36404-S0001,primary,お問い合わせ | 板野町,照会文未確認,2026-12-28,additional_39,1051,0,,unknown,
 36404,36404-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,1394,0,,unknown,
 36404,36404-S0002,prefecture_reference,,,,additional_39,1051,0,,unknown,
@@ -7892,6 +8006,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 37386,37386-S0002,prefecture_reference,,,,additional_39,1067,0,,unknown,
 37386,37386-S0003,prefecture_reference_2,,,,additional_39,1067,0,,unknown,
 37386,37386-S0004,article93_evidence,,未確認,2026-12-29,reclassified_municipality,1410,0,,unknown,
+37386,37386-S0001,municipality_pdf_recheck,宇多津町　関連資料・探索先（資料名要確認）,PDF自動抽出・該当抜粋なし,2026-12-29,,,1,初回は原文未抽出。PDF全61頁からテキストを抽出。抽出テキストから収録対象の記載を特定できず。,automatic,2026-12-29
 37387,37387-S0001,primary,周知の埋蔵文化財包蔵地の取扱いについて | 綾川町,本文抽出・暫定,2026-12-28,additional_39,1068,0,,unknown,
 37387,37387-S0001,collected_in_reclassification,,本文抽出・暫定,,reclassified_municipality,1411,0,,unknown,
 37387,37387-S0002,related,,,,additional_39,1068,0,,unknown,
@@ -7985,6 +8100,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 38213,38213-S0003,prefecture_reference_2,,,,additional_39,1080,0,,unknown,
 38213,38213-S0004,article93_evidence,,未確認,2026-12-29,reclassified_municipality,1423,0,,unknown,
 38213,38213-S0005,department_evidence,,公式資料・機械抽出暫定,2026-12-29,reclassified_municipality,1423,0,,unknown,
+38213,38213-S0001,municipality_pdf_recheck,四国中央市　関連資料・探索先（資料名要確認）,PDF自動抽出・該当抜粋なし,2026-12-29,,,1,初回は原文未抽出。PDF全8頁からテキストを抽出。抽出テキストから収録対象の記載を特定できず。,automatic,2026-12-29
 38214,38214-S0001,primary,埋蔵文化財／西予市,本文抽出・暫定,2026-12-28,additional_39,1081,0,,unknown,
 38214,38214-S0001,collected_in_reclassification,,本文抽出・暫定,,reclassified_municipality,1424,0,,unknown,
 38214,38214-S0002,related,,,,additional_39,1081,0,,unknown,
@@ -8002,6 +8118,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 38356,38356-S0002,prefecture_reference,,,,additional_39,1083,0,,unknown,
 38356,38356-S0003,prefecture_reference_2,,,,additional_39,1083,0,,unknown,
 38356,38356-S0004,article93_evidence,,未確認,2026-12-29,reclassified_municipality,1426,0,,unknown,
+38356,38356-S0001,municipality_pdf_recheck,史跡弓削島荘遺跡保存活用計画,PDF自動抽出・該当抜粋なし,2026-12-29,,,1,初回は原文未抽出。PDF全201頁からテキストを抽出。抽出テキストから収録対象の記載を特定できず。,automatic,2026-12-29
 38386,38386-S0001,primary,教育委員会 - 久万高原町ホームページ,照会文未確認,2026-12-28,additional_39,1084,0,,unknown,
 38386,38386-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,1427,0,,unknown,
 38386,38386-S0002,prefecture_reference,,,,additional_39,1084,0,,unknown,
@@ -8073,6 +8190,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 39203,39203-S0002,prefecture_reference,,,,additional_39,1094,0,,unknown,
 39203,39203-S0002,article93_evidence,,県公式手続確認・個別例外要照合,2026-12-29,reclassified_municipality,1437,0,,unknown,
 39203,39203-S0003,prefecture_reference_2,,,,additional_39,1094,0,,unknown,
+39203,39203-S0001,municipality_pdf_attempt,令和２年第１回定例会（３月16日）,自動取得未完了・手動取得対象,2026-12-29,,,1,HTTP 404（登録URLで見つからず）。手動取得待ち。,automatic,
 39204,39204-S0001,primary,南国市　案内等（資料名要確認）,本文抽出・暫定,2026-12-28,additional_39,1095,0,,unknown,
 39204,39204-S0001,collected_in_reclassification,,本文抽出・暫定,,reclassified_municipality,1438,0,,unknown,
 39204,39204-S0001,department_evidence,,公式資料・機械抽出暫定,2026-12-29,reclassified_municipality,1438,0,,unknown,
@@ -8095,11 +8213,13 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 39208,39208-S0002,prefecture_reference,,,,additional_39,1098,0,,unknown,
 39208,39208-S0002,article93_evidence,,県公式手続確認・個別例外要照合,2026-12-29,reclassified_municipality,1441,0,,unknown,
 39208,39208-S0003,prefecture_reference_2,,,,additional_39,1098,0,,unknown,
+39208,39208-S0001,municipality_pdf_recheck,令和４年　　第２回令和四年第二回宿毛市議会定例会会議録宿毛市議会定例会会議録令和４年６月７日開会,PDF自動抽出・該当抜粋なし,2026-12-29,,,1,初回は原文未抽出。PDF全152頁からテキストを抽出。抽出テキストから収録対象の記載を特定できず。,automatic,2026-12-29
 39209,39209-S0001,primary,二市史編さん便り【46号】　令和3年11月1日（月）発行。,照会文未確認,2026-12-28,additional_39,1099,0,,unknown,
 39209,39209-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,1442,0,,unknown,
 39209,39209-S0002,prefecture_reference,,,,additional_39,1099,0,,unknown,
 39209,39209-S0002,article93_evidence,,県公式手続確認・個別例外要照合,2026-12-29,reclassified_municipality,1442,0,,unknown,
 39209,39209-S0003,prefecture_reference_2,,,,additional_39,1099,0,,unknown,
+39209,39209-S0001,municipality_pdf_recheck,二市史編さん便り【46号】　令和3年11月1日（月）発行。,PDF自動抽出・該当抜粋なし,2026-12-29,,,1,初回は原文未抽出。PDF全3頁からテキストを抽出。抽出テキストから収録対象の記載を特定できず。,automatic,2026-12-29
 39210,39210-S0001,primary,埋蔵文化財の届出 - 四万十市公式ホームページ,本文抽出・暫定,2026-12-28,additional_39,1100,0,,unknown,
 39210,39210-S0001,collected_in_reclassification,,本文抽出・暫定,,reclassified_municipality,1443,0,,unknown,
 39210,39210-S0001,department_evidence,,既収集記載・暫定,2026-12-29,reclassified_municipality,1443,0,,unknown,
@@ -8149,6 +8269,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 39306,39306-S0002,prefecture_reference,,,,additional_39,1108,0,,unknown,
 39306,39306-S0002,article93_evidence,,県公式手続確認・個別例外要照合,2026-12-29,reclassified_municipality,1451,0,,unknown,
 39306,39306-S0003,prefecture_reference_2,,,,additional_39,1108,0,,unknown,
+39306,39306-S0001,municipality_pdf_recheck,第214号平成15年12月1日発行村にパン屋さんができました,PDF自動抽出・該当抜粋なし,2026-12-29,,,1,初回は原文未抽出。PDF全16頁からテキストを抽出。16頁にOCRを併用。抽出テキストから収録対象の記載を特定できず。,automatic,2026-12-29
 39307,39307-S0001,primary,芸西村土地利用に関する指導要綱,本文抽出・暫定,2026-12-28,additional_39,1109,0,,unknown,
 39307,39307-S0001,collected_in_reclassification,,本文抽出・暫定,,reclassified_municipality,1452,0,,unknown,
 39307,39307-S0002,related,,,,additional_39,1109,0,,unknown,
@@ -8207,6 +8328,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 39403,39403-S0002,prefecture_reference,,,,additional_39,1118,0,,unknown,
 39403,39403-S0002,article93_evidence,,県公式手続確認・個別例外要照合,2026-12-29,reclassified_municipality,1461,0,,unknown,
 39403,39403-S0003,prefecture_reference_2,,,,additional_39,1118,0,,unknown,
+39403,39403-S0001,municipality_pdf_recheck,R7ochinokyouiku05.pdf,PDF自動抽出・該当抜粋なし,2026-12-29,,,1,初回は原文未抽出。PDF全65頁からテキストを抽出。65頁にOCRを併用。抽出テキストから収録対象の記載を特定できず。,automatic,2026-12-29
 39405,39405-S0001,primary,P1（表紙R7）,照会文未確認,2026-12-28,additional_39,1119,0,,unknown,
 39405,39405-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,1462,0,,unknown,
 39405,39405-S0002,prefecture_reference,,,,additional_39,1119,0,,unknown,
@@ -8217,6 +8339,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 39410,39410-S0002,prefecture_reference,,,,additional_39,1120,0,,unknown,
 39410,39410-S0002,article93_evidence,,県公式手続確認・個別例外要照合,2026-12-29,reclassified_municipality,1463,0,,unknown,
 39410,39410-S0003,prefecture_reference_2,,,,additional_39,1120,0,,unknown,
+39410,39410-S0001,municipality_pdf_recheck,（２）調査および計画の素案作成に係る体制,PDF自動抽出・該当抜粋なし,2026-12-29,,,1,初回は原文未抽出。PDF全146頁からテキストを抽出。抽出テキストから収録対象の記載を特定できず。,automatic,2026-12-29
 39411,39411-S0001,primary,電話番号一覧 | 津野町,照会文未確認,2026-12-28,additional_39,1121,0,,unknown,
 39411,39411-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,1464,0,,unknown,
 39411,39411-S0002,prefecture_reference,,,,additional_39,1121,0,,unknown,
@@ -8619,6 +8742,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 40646,40646-S0002,prefecture_reference,,,,additional_39,1184,0,,unknown,
 40646,40646-S0003,prefecture_reference_2,,,,additional_39,1184,0,,unknown,
 40646,40646-S0004,article93_evidence,,未確認,2026-12-29,reclassified_municipality,1527,0,,unknown,
+40646,40646-S0001,municipality_pdf_recheck,上毛町文化財保存活用地域計画,PDF本文確認・関連記載のみ,2026-12-29,,,1,初回は原文未抽出。PDF全70頁からテキストを抽出。PDF 33頁から関連記載を追加。既存調査の記述。,automatic,2026-12-29
 40647,40647-S0001,primary,埋蔵文化財事前調査にご協力ください｜福岡県築上町,本文抽出・暫定,2026-12-28,additional_39,1185,0,,unknown,
 40647,40647-S0001,collected_in_reclassification,,本文抽出・暫定,,reclassified_municipality,1528,0,,unknown,
 40647,40647-S0002,related,,,,additional_39,1185,0,,unknown,
@@ -8695,6 +8819,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 41209,41209-S0003,prefecture_reference_2,,,,additional_39,1194,0,,unknown,
 41209,41209-S0004,article93_evidence,,県公式資料・他の特例要照合,2026-12-29,reclassified_municipality,1537,0,,unknown,
 41209,41209-S0005,department_evidence,,担当課一覧確認,2026-12-29,reclassified_municipality,1537,0,,unknown,
+41209,41209-S0001,municipality_pdf_attempt,平成２７年度　嬉野市教育委員会　教育基本目標評価シート,自動取得未完了・手動取得対象,2026-12-29,,,1,HTTP 404（登録URLで見つからず）。手動取得待ち。,automatic,
 41210,41210-S0001,primary,申請書ダウンロード｜神埼市,本文抽出・暫定,2026-12-28,additional_39,1195,0,,unknown,
 41210,41210-S0001,collected_in_reclassification,,本文抽出・暫定,,reclassified_municipality,1538,0,,unknown,
 41210,41210-S0002,related,,,,additional_39,1195,0,,unknown,
@@ -8708,6 +8833,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 41327,41327-S0003,prefecture_reference_2,,,,additional_39,1196,0,,unknown,
 41327,41327-S0004,article93_evidence,,県公式資料・他の特例要照合,2026-12-29,reclassified_municipality,1539,0,,unknown,
 41327,41327-S0005,department_evidence,,担当課一覧確認,2026-12-29,reclassified_municipality,1539,0,,unknown,
+41327,41327-S0001,municipality_pdf_recheck,吉野ヶ里町　関連資料・探索先（資料名要確認）,PDF自動抽出・該当抜粋なし,2026-12-29,,,1,初回は原文未抽出。PDF全25頁からテキストを抽出。抽出テキストから収録対象の記載を特定できず。,automatic,2026-12-29
 41341,41341-S0001,primary,埋蔵文化財の取り扱い（土木工事・建築工事を行うには・・・） / 基山町,本文抽出・暫定,2026-12-28,additional_39,1197,0,,unknown,
 41341,41341-S0001,collected_in_reclassification,,本文抽出・暫定,,reclassified_municipality,1540,0,,unknown,
 41341,41341-S0002,related,,,,additional_39,1197,0,,unknown,
@@ -8855,6 +8981,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 42308,42308-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,1563,0,,unknown,
 42308,42308-S0002,prefecture_reference,,,,additional_39,1220,0,,unknown,
 42308,42308-S0003,article93_evidence,,未確認,2026-12-29,reclassified_municipality,1563,0,,unknown,
+42308,42308-S0001,municipality_pdf_recheck,令和５年 第８回 時津町教育委員会の会議,PDF自動抽出・該当抜粋なし,2026-12-29,,,1,初回は原文未抽出。PDF全7頁からテキストを抽出。抽出テキストから収録対象の記載を特定できず。,automatic,2026-12-29
 42321,42321-S0001,primary,各課業務内容、お問い合せ先／東彼杵町,照会文未確認,2026-12-28,additional_39,1221,0,,unknown,
 42321,42321-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,1564,0,,unknown,
 42321,42321-S0002,prefecture_reference,,,,additional_39,1221,0,,unknown,
@@ -8876,6 +9003,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 42391,42391-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,1568,0,,unknown,
 42391,42391-S0002,prefecture_reference,,,,additional_39,1225,0,,unknown,
 42391,42391-S0003,article93_evidence,,未確認,2026-12-29,reclassified_municipality,1568,0,,unknown,
+42391,42391-S0001,municipality_pdf_recheck,令和7年第4回（12月）佐々町議会定例会（2日目）,PDF本文確認・関連記載のみ,2026-12-29,,,1,初回は原文未抽出。PDF全63頁からテキストを抽出。PDF 51頁から関連記載を追加。個別案件での照会と試掘についての答弁。,automatic,2026-12-29
 42411,42411-S0001,primary,埋蔵文化財の工事届に関するお知らせ | 新上五島町公式サイト | 長崎県 五島列島 しんかみごとうちょう,本文抽出・暫定,2026-12-28,additional_39,1226,0,,unknown,
 42411,42411-S0001,collected_in_reclassification,,本文抽出・暫定,,reclassified_municipality,1569,0,,unknown,
 42411,42411-S0002,prefecture_reference,,,,additional_39,1226,0,,unknown,
@@ -8928,10 +9056,12 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 43210,43210-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,1577,0,,unknown,
 43210,43210-S0002,prefecture_reference,,,,additional_39,1234,0,,unknown,
 43210,43210-S0003,article93_evidence,,未確認,2026-12-29,reclassified_municipality,1577,0,,unknown,
+43210,43210-S0001,municipality_pdf_recheck,菊池市内国・県・市指定登録文化財,PDF自動抽出・該当抜粋なし,2026-12-29,,,1,初回は原文未抽出。PDF全4頁からテキストを抽出。抽出テキストから収録対象の記載を特定できず。,automatic,2026-12-29
 43211,43211-S0001,primary,令和４年度教育に関する事務の管理及び執行の,照会文未確認,2026-12-28,additional_39,1235,0,,unknown,
 43211,43211-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,1578,0,,unknown,
 43211,43211-S0002,prefecture_reference,,,,additional_39,1235,0,,unknown,
 43211,43211-S0003,article93_evidence,,未確認,2026-12-29,reclassified_municipality,1578,0,,unknown,
+43211,43211-S0001,municipality_pdf_recheck,令和４年度 教育に関する事務の管理及び執行の状況の点検及び評価の結果報告書,PDF本文確認・関連記載のみ,2026-12-29,,,1,初回は原文未抽出。PDF全24頁からテキストを抽出。PDF 15頁から関連記載を追加。開発行為の把握と試掘の実績。,automatic,2026-12-29
 43212,43212-S0001,primary,埋蔵文化財包蔵地の確認について｜上天草市,本文抽出・暫定,2026-12-28,additional_39,1236,0,,unknown,
 43212,43212-S0001,collected_in_reclassification,,本文抽出・暫定,,reclassified_municipality,1579,0,,unknown,
 43212,43212-S0002,related,,,,additional_39,1236,0,,unknown,
@@ -8965,6 +9095,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 43348,43348-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,1584,0,,unknown,
 43348,43348-S0002,prefecture_reference,,,,additional_39,1241,0,,unknown,
 43348,43348-S0003,article93_evidence,,未確認,2026-12-29,reclassified_municipality,1584,0,,unknown,
+43348,43348-S0001,municipality_pdf_recheck,美里町中央北地区宅地等開発構想,PDF本文確認・関連記載のみ,2026-12-29,,,1,初回は原文未抽出。PDF全34頁からテキストを抽出。PDF 17頁から関連記載を追加。特定区域の試掘調査に関する記述。,automatic,2026-12-29
 43364,43364-S0001,primary,玉東町の文化財（遺跡＝埋蔵文化財）の保護について / 玉東町,本文抽出・暫定,2026-12-28,additional_39,1242,0,,unknown,
 43364,43364-S0001,collected_in_reclassification,,本文抽出・暫定,,reclassified_municipality,1585,0,,unknown,
 43364,43364-S0002,related,,,,additional_39,1242,0,,unknown,
@@ -9076,6 +9207,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 43506,43506-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,1607,0,,unknown,
 43506,43506-S0002,prefecture_reference,,,,additional_39,1264,0,,unknown,
 43506,43506-S0003,article93_evidence,,未確認,2026-12-29,reclassified_municipality,1607,0,,unknown,
+43506,43506-S0001,municipality_pdf_recheck,湯前町 第５章 文化財の保存及び活用に関する事項,PDF本文確認・関連記載のみ,2026-12-29,,,1,"初回は原文未抽出。PDF全12頁からテキストを抽出。PDF 6,12頁から関連記載を追加。町の保存方針と重点区域の計画。",automatic,2026-12-29
 43507,43507-S0001,primary,教育課 / 各課お問い合わせ / 熊本県水上村公式サイト,照会文未確認,2026-12-28,additional_39,1265,0,,unknown,
 43507,43507-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,1608,0,,unknown,
 43507,43507-S0002,prefecture_reference,,,,additional_39,1265,0,,unknown,
@@ -9292,6 +9424,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 45401,45401-S0002,prefecture_reference,,,,additional_39,1303,0,,unknown,
 45401,45401-S0003,prefecture_reference_2,,,,additional_39,1303,0,,unknown,
 45401,45401-S0004,article93_evidence,,未確認,2026-12-29,reclassified_municipality,1646,0,,unknown,
+45401,45401-S0001,municipality_pdf_recheck,令和６年第10 回高鍋町教育委員会定例会議事録,PDF自動抽出・該当抜粋なし,2026-12-29,,,1,初回は原文未抽出。PDF全3頁からテキストを抽出。抽出テキストから収録対象の記載を特定できず。,automatic,2026-12-29
 45402,45402-S0001,primary,埋蔵文化財に関する手続き／新富町,本文抽出・暫定,2026-12-28,additional_39,1304,0,,unknown,
 45402,45402-S0001,collected_in_reclassification,,本文抽出・暫定,,reclassified_municipality,1647,0,,unknown,
 45402,45402-S0002,related,,,,additional_39,1304,0,,unknown,
@@ -9327,6 +9460,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 45421,45421-S0002,prefecture_reference,,,,additional_39,1309,0,,unknown,
 45421,45421-S0003,prefecture_reference_2,,,,additional_39,1309,0,,unknown,
 45421,45421-S0004,article93_evidence,,未確認,2026-12-29,reclassified_municipality,1652,0,,unknown,
+45421,45421-S0001,municipality_pdf_recheck,門川町　関連資料・探索先（資料名要確認）,PDF自動抽出・該当抜粋なし,2026-12-29,,,1,初回は原文未抽出。PDF全3頁からテキストを抽出。抽出テキストから収録対象の記載を特定できず。,automatic,2026-12-29
 45429,45429-S0001,primary,生涯学習カレンダー／諸塚村公式ホームページ,照会文未確認,2026-12-28,additional_39,1310,0,,unknown,
 45429,45429-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,1653,0,,unknown,
 45429,45429-S0002,prefecture_reference,,,,additional_39,1310,0,,unknown,
@@ -9537,6 +9671,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 46490,46490-S0002,prefecture_reference,,,,additional_39,1342,0,,unknown,
 46490,46490-S0003,prefecture_reference_2,,,,additional_39,1342,0,,unknown,
 46490,46490-S0004,article93_evidence,,未確認,2026-12-29,reclassified_municipality,1685,0,,unknown,
+46490,46490-S0001,municipality_pdf_recheck,錦江町　関連資料・探索先（資料名要確認）,PDF自動抽出・該当抜粋なし,2026-12-29,,,1,初回は原文未抽出。PDF全15頁からテキストを抽出。抽出テキストから収録対象の記載を特定できず。,automatic,2026-12-29
 46491,46491-S0001,primary,鹿児島県南大隅町／教育長及び教育委員紹介,照会文未確認,2026-12-28,additional_39,1343,0,,unknown,
 46491,46491-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,1686,0,,unknown,
 46491,46491-S0002,prefecture_reference,,,,additional_39,1343,0,,unknown,
@@ -9731,6 +9866,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 47308,47308-S0002,prefecture_reference,,,,additional_39,1374,0,,unknown,
 47308,47308-S0003,prefecture_reference_2,,,,additional_39,1374,0,,unknown,
 47308,47308-S0004,article93_evidence,,未確認,2026-12-29,reclassified_municipality,1717,0,,unknown,
+47308,47308-S0001,municipality_pdf_recheck,令和５年第１回本部町議会定例会会議録,PDF本文確認・関連記載のみ,2026-12-29,,,1,初回は原文未抽出。PDF全50頁からテキストを抽出。PDF 14頁から関連記載を追加。議員の質問における言及。,automatic,2026-12-29
 47311,47311-S0001,primary,建築工事届・建築物除却届 | 沖縄県恩納村 | 恩（めぐみ）の青　豊かな緑　輝く人々　未来へつなごう恩納村,本文抽出・暫定,2026-12-28,additional_39,1375,0,,unknown,
 47311,47311-S0001,collected_in_reclassification,,本文抽出・暫定,,reclassified_municipality,1718,0,,unknown,
 47311,47311-S0002,related,,,,additional_39,1375,0,,unknown,
@@ -9760,6 +9896,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 47324,47324-S0002,prefecture_reference,,,,additional_39,1379,0,,unknown,
 47324,47324-S0003,prefecture_reference_2,,,,additional_39,1379,0,,unknown,
 47324,47324-S0004,article93_evidence,,未確認,2026-12-29,reclassified_municipality,1722,0,,unknown,
+47324,47324-S0001,municipality_pdf_recheck,読谷村 令和３年度事業内容（文化財）,PDF本文確認・関連記載のみ,2026-12-29,,,1,初回は原文未抽出。PDF全159頁からテキストを抽出。159頁にOCRを併用。PDF 149頁から関連記載を追加。OCR結果を画像と照合。,automatic,2026-12-29
 47325,47325-S0001,primary,嘉手納町　PDF（資料名要確認）,本文抽出・暫定,2026-12-28,additional_39,1380,0,,unknown,
 47325,47325-S0001,collected_in_reclassification,,本文抽出・暫定,,reclassified_municipality,1723,0,,unknown,
 47325,47325-S0002,related,,,,additional_39,1380,0,,unknown,
@@ -9812,6 +9949,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 47354,47354-S0002,prefecture_reference,,,,additional_39,1388,0,,unknown,
 47354,47354-S0003,prefecture_reference_2,,,,additional_39,1388,0,,unknown,
 47354,47354-S0004,article93_evidence,,未確認,2026-12-29,reclassified_municipality,1731,0,,unknown,
+47354,47354-S0001,municipality_pdf_attempt,第１回座間味村議会定例会,自動取得未完了・手動取得対象,2026-12-29,,,1,HTTP 404（登録URLで見つからず）。手動取得待ち。,automatic,
 47355,47355-S0001,primary,教育委員会／粟国村,照会文未確認,2026-12-28,additional_39,1389,0,,unknown,
 47355,47355-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,1732,0,,unknown,
 47355,47355-S0002,prefecture_reference,,,,additional_39,1389,0,,unknown,
@@ -9822,6 +9960,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 47356,47356-S0002,prefecture_reference,,,,additional_39,1390,0,,unknown,
 47356,47356-S0003,prefecture_reference_2,,,,additional_39,1390,0,,unknown,
 47356,47356-S0004,article93_evidence,,未確認,2026-12-29,reclassified_municipality,1733,0,,unknown,
+47356,47356-S0001,municipality_pdf_recheck,第一次選考者を対象に、渡名喜村役場にて面接試験の実施を予定しています。,PDF自動抽出・該当抜粋なし,2026-12-29,,,1,初回は原文未抽出。PDF全4頁からテキストを抽出。抽出テキストから収録対象の記載を特定できず。,automatic,2026-12-29
 47357,47357-S0001,primary,教育委員会 - 南大東村ホームページ,照会文未確認,2026-12-28,additional_39,1391,0,,unknown,
 47357,47357-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,1734,0,,unknown,
 47357,47357-S0002,prefecture_reference,,,,additional_39,1391,0,,unknown,
@@ -9847,6 +9986,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 47361,47361-S0002,prefecture_reference,,,,additional_39,1395,0,,unknown,
 47361,47361-S0003,prefecture_reference_2,,,,additional_39,1395,0,,unknown,
 47361,47361-S0004,article93_evidence,,未確認,2026-12-29,reclassified_municipality,1738,0,,unknown,
+47361,47361-S0001,municipality_pdf_attempt,久米島町公告第25-1 号,自動取得未完了・手動取得対象,2026-12-29,,,1,HTTP 404（登録URLで見つからず）。手動取得待ち。,automatic,
 47362,47362-S0001,map_or_map_entry,,,,additional_39,1396,0,,unknown,
 47362,47362-S0001,primary,文化財の有無について | 八重瀬町,本文抽出・暫定,2026-12-28,additional_39,1396,0,,unknown,
 47362,47362-S0001,collected_in_reclassification,,本文抽出・暫定,,reclassified_municipality,1739,0,,unknown,
@@ -9860,6 +10000,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 47375,47375-S0002,prefecture_reference,,,,additional_39,1397,0,,unknown,
 47375,47375-S0003,prefecture_reference_2,,,,additional_39,1397,0,,unknown,
 47375,47375-S0004,article93_evidence,,未確認,2026-12-29,reclassified_municipality,1740,0,,unknown,
+47375,47375-S0001,municipality_pdf_recheck,沖縄振興特別推進交付金活用　多良間村自然文化継承事業,PDF自動抽出・該当抜粋なし,2026-12-29,,,1,初回は原文未抽出。PDF全1頁からテキストを抽出。抽出テキストから収録対象の記載を特定できず。,automatic,2026-12-29
 47381,47381-S0001,primary,公共施設案内 | 竹富町ホームページ,照会文未確認,2026-12-28,additional_39,1398,0,,unknown,
 47381,47381-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,1741,0,,unknown,
 47381,47381-S0002,prefecture_reference,,,,additional_39,1398,0,,unknown,

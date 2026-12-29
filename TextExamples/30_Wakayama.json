@@ -369,16 +369,21 @@
       "municipality_code": "30343",
       "municipality_name": "九度山町",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-29",
       "heading_text": "30343　九度山町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.town.kudoyama.lg.jp/kyouiku/files/r7kyoikuiinkaihyouka.pdf#page=35",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "PDF自動抽出・該当抜粋なし"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "note",
+          "text": "PDFの抽出テキストから該否照会に関する記載を特定できなかった。図表・画像を含めた記載の有無は未確定。"
+        }
+      ]
     },
     {
       "municipality_code": "30344",
@@ -414,16 +419,45 @@
       "municipality_code": "30362",
       "municipality_name": "広川町",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-29",
       "heading_text": "30362　広川町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.town.hirogawa.wakayama.jp/kyouiku/rekishibunka/pdf/rekisitekihuutiijikoujoukeikaku_R6.3s.pdf#page=159",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "PDF本文確認・関連記載のみ"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "広川町歴史的風致維持向上計画",
+          "links": [
+            {
+              "text": "広川町歴史的風致維持向上計画",
+              "url": "https://www.town.hirogawa.wakayama.jp/kyouiku/rekishibunka/pdf/rekisitekihuutiijikoujoukeikaku_R6.3s.pdf#page=159"
+            }
+          ]
+        },
+        {
+          "kind": "source_type",
+          "text": "PDF 157頁"
+        },
+        {
+          "kind": "excerpt",
+          "text": "周知の埋蔵文化財包蔵地において土木工事等を行う際の届出や、それ以外の場所における歴史を理解する上で重要な遺構が発見された場合の届出・通知等について、その義務を徹底するとともに、和歌山県教育委員会の指導助言を仰ぎながら、開発に係る関係者と十分な協議の上、その保存を図る。",
+          "links": [
+            {
+              "text": "PDF 157頁",
+              "url": "https://www.town.hirogawa.wakayama.jp/kyouiku/rekishibunka/pdf/rekisitekihuutiijikoujoukeikaku_R6.3s.pdf#page=157"
+            }
+          ]
+        },
+        {
+          "kind": "note",
+          "text": "届出と開発関係者との協議方針。 この抜粋から一般の事業者に対する該否の個別照会要請は確認できない。"
+        }
+      ]
     },
     {
       "municipality_code": "30366",
@@ -517,16 +551,21 @@
       "municipality_code": "30390",
       "municipality_name": "印南町",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-29",
       "heading_text": "30390　印南町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.town.wakayama-inami.lg.jp/cmsfiles/contents/0000000/181/2025inamichou_kyouikukeikaku.pdf#page=24",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "PDF自動抽出・該当抜粋なし"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "note",
+          "text": "PDFの抽出テキストから該否照会に関する記載を特定できなかった。図表・画像を含めた記載の有無は未確定。"
+        }
+      ]
     },
     {
       "municipality_code": "30391",

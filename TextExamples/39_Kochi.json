@@ -182,31 +182,41 @@
       "municipality_code": "39208",
       "municipality_name": "宿毛市",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-29",
       "heading_text": "39208　宿毛市（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.city.sukumo.kochi.jp/fs/5/7/6/1/0/_/__4__2_______.pdf#page=69",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "PDF自動抽出・該当抜粋なし"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "note",
+          "text": "PDFの抽出テキストから該否照会に関する記載を特定できなかった。図表・画像を含めた記載の有無は未確定。"
+        }
+      ]
     },
     {
       "municipality_code": "39209",
       "municipality_name": "土佐清水市",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-29",
       "heading_text": "39209　土佐清水市（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.city.tosashimizu.kochi.jp/fs/4/1/9/3/5/5/_/hist_news_r3_46.pdf#page=1",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "PDF自動抽出・該当抜粋なし"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "note",
+          "text": "PDFの抽出テキストから該否照会に関する記載を特定できなかった。図表・画像を含めた記載の有無は未確定。"
+        }
+      ]
     },
     {
       "municipality_code": "39210",
@@ -374,16 +384,21 @@
       "municipality_code": "39306",
       "municipality_name": "馬路村",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-29",
       "heading_text": "39306　馬路村（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://vill.umaji.lg.jp/wp/wp-content/uploads/2023/10/d8b1fd0b706976722322c62d6560fd29.pdf#page=11",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "PDF自動抽出・該当抜粋なし"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "note",
+          "text": "PDFの抽出テキストから該否照会に関する記載を特定できなかった。図表・画像を含めた記載の有無は未確定。"
+        }
+      ]
     },
     {
       "municipality_code": "39307",
@@ -580,16 +595,21 @@
       "municipality_code": "39403",
       "municipality_name": "越知町",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-29",
       "heading_text": "39403　越知町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.town.ochi.kochi.jp/storage/files/gakkou/gakko/ochinokyouiku/R7ochinokyouiku/R7ochinokyouiku05.pdf#page=22",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "PDF自動抽出・該当抜粋なし"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "note",
+          "text": "PDFの抽出テキストから該否照会に関する記載を特定できなかった。図表・画像を含めた記載の有無は未確定。"
+        }
+      ]
     },
     {
       "municipality_code": "39405",
@@ -610,16 +630,21 @@
       "municipality_code": "39410",
       "municipality_name": "日高村",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-29",
       "heading_text": "39410　日高村（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.vill.hidaka.kochi.jp/kurashi/files/202615184747.pdf#page=18",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "PDF自動抽出・該当抜粋なし"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "note",
+          "text": "PDFの抽出テキストから該否照会に関する記載を特定できなかった。図表・画像を含めた記載の有無は未確定。"
+        }
+      ]
     },
     {
       "municipality_code": "39411",

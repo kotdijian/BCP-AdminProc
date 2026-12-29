@@ -180,16 +180,21 @@
       "municipality_code": "06205",
       "municipality_name": "新庄市",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-29",
       "heading_text": "06205　新庄市（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.city.shinjo.yamagata.jp/k001/020/010/030/120/99EG2025ShiteikanriShiryo/12HozonKatsuyoKeikaku.pdf#page=57",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "PDF自動抽出・該当抜粋なし"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "note",
+          "text": "PDFの抽出テキストから該否照会に関する記載を特定できなかった。図表・画像を含めた記載の有無は未確定。"
+        }
+      ]
     },
     {
       "municipality_code": "06206",
@@ -239,16 +244,21 @@
       "municipality_code": "06208",
       "municipality_name": "村山市",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-29",
       "heading_text": "06208　村山市（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.city.murayama.lg.jp/kurashi/gakko/kyoikuiinkai/kyouikuiinnkaigi.files/R7houkokusyo.pdf#page=61",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "PDF自動抽出・該当抜粋なし"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "note",
+          "text": "PDFの抽出テキストから該否照会に関する記載を特定できなかった。図表・画像を含めた記載の有無は未確定。"
+        }
+      ]
     },
     {
       "municipality_code": "06209",
@@ -283,16 +293,21 @@
       "municipality_code": "06210",
       "municipality_name": "天童市",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-29",
       "heading_text": "06210　天童市（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.city.tendo.yamagata.jp/lifeinfo/kyouiku/nisinuma567.pdf#page=6",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "PDF自動抽出・該当抜粋なし"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "note",
+          "text": "PDFの抽出テキストから該否照会に関する記載を特定できなかった。図表・画像を含めた記載の有無は未確定。"
+        }
+      ]
     },
     {
       "municipality_code": "06211",
@@ -327,16 +342,21 @@
       "municipality_code": "06212",
       "municipality_name": "尾花沢市",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-29",
       "heading_text": "06212　尾花沢市（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.city.obanazawa.yamagata.jp/files/original/20220721120827118e0985f9d.pdf#page=1",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "PDF自動抽出・該当抜粋なし"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "note",
+          "text": "PDFの抽出テキストから該否照会に関する記載を特定できなかった。図表・画像を含めた記載の有無は未確定。"
+        }
+      ]
     },
     {
       "municipality_code": "06213",
@@ -357,16 +377,21 @@
       "municipality_code": "06301",
       "municipality_name": "山辺町",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-29",
       "heading_text": "06301　山辺町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.town.yamanobe.yamagata.jp/uploaded/attachment/8870.pdf#page=8",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "PDF自動抽出・該当抜粋なし"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "note",
+          "text": "PDFの抽出テキストから該否照会に関する記載を特定できなかった。図表・画像を含めた記載の有無は未確定。"
+        }
+      ]
     },
     {
       "municipality_code": "06302",
@@ -460,16 +485,21 @@
       "municipality_code": "06324",
       "municipality_name": "大江町",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-29",
       "heading_text": "06324　大江町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.town.oe.yamagata.jp/files/original/20210604120819433293cf942.pdf#page=6",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "PDF自動抽出・該当抜粋なし"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "note",
+          "text": "PDFの抽出テキストから該否照会に関する記載を特定できなかった。図表・画像を含めた記載の有無は未確定。"
+        }
+      ]
     },
     {
       "municipality_code": "06341",
@@ -535,16 +565,21 @@
       "municipality_code": "06364",
       "municipality_name": "真室川町",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-29",
       "heading_text": "06364　真室川町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.town.mamurogawa.yamagata.jp/material/files/group/9/kouhou04_45770234.pdf#page=4",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "PDF自動抽出・該当抜粋なし"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "note",
+          "text": "PDFの抽出テキストから該否照会に関する記載を特定できなかった。図表・画像を含めた記載の有無は未確定。"
+        }
+      ]
     },
     {
       "municipality_code": "06365",
@@ -655,16 +690,55 @@
       "municipality_code": "06403",
       "municipality_name": "飯豊町",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-29",
       "heading_text": "06403　飯豊町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.town.iide.yamagata.jp/007/R03_kyouikujimu_hyouka.pdf#page=24",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "PDF本文確認・関連記載のみ"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "飯豊町 文化財保護と利活用の推進",
+          "links": [
+            {
+              "text": "飯豊町 文化財保護と利活用の推進",
+              "url": "https://www.town.iide.yamagata.jp/007/R03_kyouikujimu_hyouka.pdf#page=24"
+            }
+          ]
+        },
+        {
+          "kind": "source_type",
+          "text": "PDF 24頁"
+        },
+        {
+          "kind": "excerpt",
+          "text": "開発事業に対する埋蔵文化財対応（7件）",
+          "links": [
+            {
+              "text": "PDF 24頁",
+              "url": "https://www.town.iide.yamagata.jp/007/R03_kyouikujimu_hyouka.pdf#page=24"
+            }
+          ]
+        },
+        {
+          "kind": "excerpt",
+          "text": "開発に伴う埋蔵文化財問い合わせ対応",
+          "links": [
+            {
+              "text": "PDF 24頁",
+              "url": "https://www.town.iide.yamagata.jp/007/R03_kyouikujimu_hyouka.pdf#page=24"
+            }
+          ]
+        },
+        {
+          "kind": "note",
+          "text": "事業評価表の記載。OCR結果を画像と照合。 この抜粋から一般の事業者に対する該否の個別照会要請は確認できない。"
+        }
+      ]
     },
     {
       "municipality_code": "06426",

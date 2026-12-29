@@ -485,16 +485,45 @@
       "municipality_code": "47308",
       "municipality_name": "本部町",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-29",
       "heading_text": "47308　本部町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.town.motobu.okinawa.jp/doc/2023103100062/file_contents/reiwa5-3.pdf#page=14",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "PDF本文確認・関連記載のみ"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "令和５年第１回本部町議会定例会会議録",
+          "links": [
+            {
+              "text": "令和５年第１回本部町議会定例会会議録",
+              "url": "https://www.town.motobu.okinawa.jp/doc/2023103100062/file_contents/reiwa5-3.pdf#page=14"
+            }
+          ]
+        },
+        {
+          "kind": "source_type",
+          "text": "PDF 14頁"
+        },
+        {
+          "kind": "excerpt",
+          "text": "いわゆる開発業者から埋蔵文化財の事前申請願ですか、それが出て試掘調査を行わないといけないと。",
+          "links": [
+            {
+              "text": "PDF 14頁",
+              "url": "https://www.town.motobu.okinawa.jp/doc/2023103100062/file_contents/reiwa5-3.pdf#page=14"
+            }
+          ]
+        },
+        {
+          "kind": "note",
+          "text": "議員の質問における言及。 この抜粋から一般の事業者に対する該否の個別照会要請は確認できない。"
+        }
+      ]
     },
     {
       "municipality_code": "47311",
@@ -616,16 +645,55 @@
       "municipality_code": "47324",
       "municipality_name": "読谷村",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-29",
       "heading_text": "47324　読谷村（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.vill.yomitan.okinawa.jp/material/files/group/20/R3_kyouikuyouran.pdf#page=24",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "PDF本文確認・関連記載のみ"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "読谷村 令和３年度事業内容（文化財）",
+          "links": [
+            {
+              "text": "読谷村 令和３年度事業内容（文化財）",
+              "url": "https://www.vill.yomitan.okinawa.jp/material/files/group/20/R3_kyouikuyouran.pdf#page=24"
+            }
+          ]
+        },
+        {
+          "kind": "source_type",
+          "text": "PDF 149頁"
+        },
+        {
+          "kind": "excerpt",
+          "text": "開発に伴う発掘調査、試掘調査",
+          "links": [
+            {
+              "text": "PDF 149頁",
+              "url": "https://www.vill.yomitan.okinawa.jp/material/files/group/20/R3_kyouikuyouran.pdf#page=149"
+            }
+          ]
+        },
+        {
+          "kind": "excerpt",
+          "text": "文化財保存のための開発計画との調整",
+          "links": [
+            {
+              "text": "PDF 149頁",
+              "url": "https://www.vill.yomitan.okinawa.jp/material/files/group/20/R3_kyouikuyouran.pdf#page=149"
+            }
+          ]
+        },
+        {
+          "kind": "note",
+          "text": "OCR結果を画像と照合。 この抜粋から一般の事業者に対する該否の個別照会要請は確認できない。"
+        }
+      ]
     },
     {
       "municipality_code": "47325",
@@ -865,16 +933,21 @@
       "municipality_code": "47356",
       "municipality_name": "渡名喜村",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-29",
       "heading_text": "47356　渡名喜村（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.vill.tonaki.okinawa.jp/UserFiles/File/soumu/R6_%E5%85%B1%E5%90%8C%E8%A9%A6%E9%A8%93/%E3%80%90%E6%8E%B2%E8%BC%89%E3%80%91R7.4%E6%9C%88%E6%8E%A1%E7%94%A8_%E6%B8%A1%E5%90%8D%E5%96%9C%E6%9D%91%E5%9C%B0%E5%9F%9F%E3%81%8A%E3%81%93%E3%81%97%E5%8D%94%E5%8A%9B%E9%9A%8A%E5%93%A1%E5%8B%9F%E9%9B%86%E8%A6%81%E9%A0%85.pdf#page=4",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "PDF自動抽出・該当抜粋なし"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "note",
+          "text": "PDFの抽出テキストから該否照会に関する記載を特定できなかった。図表・画像を含めた記載の有無は未確定。"
+        }
+      ]
     },
     {
       "municipality_code": "47357",
@@ -984,16 +1057,21 @@
       "municipality_code": "47375",
       "municipality_name": "多良間村",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-29",
       "heading_text": "47375　多良間村（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.vill.tarama.okinawa.jp/common/uploads/76579e17792220f6bcf0067feaf4abea.pdf#page=1",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "PDF自動抽出・該当抜粋なし"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "note",
+          "text": "PDFの抽出テキストから該否照会に関する記載を特定できなかった。図表・画像を含めた記載の有無は未確定。"
+        }
+      ]
     },
     {
       "municipality_code": "47381",

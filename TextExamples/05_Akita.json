@@ -121,16 +121,45 @@
       "municipality_code": "05202",
       "municipality_name": "能代市",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-29",
       "heading_text": "05202　能代市（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.city.noshiro.lg.jp/up/files/www/res/rekishi/hakkutsu-chosa/%E8%B5%A4%E3%83%8F%E3%82%B21%E9%81%BA%E8%B7%A1%E9%81%BA%E6%A7%8B%E7%AF%87%E7%AC%AC20%E9%9B%86%E3%80%80.pdf#page=16",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "PDF本文確認・関連記載のみ"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "河戸川・浅内地区農地集積加速化整備事業に伴う埋蔵文化財調査報告書Ⅱ",
+          "links": [
+            {
+              "text": "河戸川・浅内地区農地集積加速化整備事業に伴う埋蔵文化財調査報告書Ⅱ",
+              "url": "https://www.city.noshiro.lg.jp/up/files/www/res/rekishi/hakkutsu-chosa/%E8%B5%A4%E3%83%8F%E3%82%B21%E9%81%BA%E8%B7%A1%E9%81%BA%E6%A7%8B%E7%AF%87%E7%AC%AC20%E9%9B%86%E3%80%80.pdf#page=16"
+            }
+          ]
+        },
+        {
+          "kind": "source_type",
+          "text": "PDF 16頁"
+        },
+        {
+          "kind": "excerpt",
+          "text": "能代市教育委員会に事業予定地内における埋蔵文化財の有無を照会した。市教育委員会は、当該地域が周知の赤ハゲⅠ・Ⅱ遺跡を含むこと、また此掛沢Ⅰ・Ⅱ遺跡に近接していることから、事前調査の必要がある旨を回答した。",
+          "links": [
+            {
+              "text": "PDF 16頁",
+              "url": "https://www.city.noshiro.lg.jp/up/files/www/res/rekishi/hakkutsu-chosa/%E8%B5%A4%E3%83%8F%E3%82%B21%E9%81%BA%E8%B7%A1%E9%81%BA%E6%A7%8B%E7%AF%87%E7%AC%AC20%E9%9B%86%E3%80%80.pdf#page=16"
+            }
+          ]
+        },
+        {
+          "kind": "note",
+          "text": "秋田県山本地域振興局による個別事業の照会事例。 この抜粋から一般の事業者に対する該否の個別照会要請は確認できない。"
+        }
+      ]
     },
     {
       "municipality_code": "05203",
@@ -487,16 +516,21 @@
       "municipality_code": "05349",
       "municipality_name": "八峰町",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-29",
       "heading_text": "05349　八峰町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.town.happo.lg.jp/uploads/public/archive_0000000552_00/012_2014-06-10-11.pdf#page=1",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "PDF自動抽出・該当抜粋なし"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "note",
+          "text": "PDFの抽出テキストから該否照会に関する記載を特定できなかった。図表・画像を含めた記載の有無は未確定。"
+        }
+      ]
     },
     {
       "municipality_code": "05361",
@@ -547,16 +581,21 @@
       "municipality_code": "05368",
       "municipality_name": "大潟村",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-29",
       "heading_text": "05368　大潟村（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.vill.ogata.akita.jp/uploads/workspace/news_0000004352_00/user_67/R6%E5%B9%B4%E5%BA%A6%E5%A4%A7%E6%BD%9F%E6%9D%91%E3%81%AE%E6%95%99%E8%82%B2.pdf#page=64",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "PDF自動抽出・該当抜粋なし"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "note",
+          "text": "PDFの抽出テキストから該否照会に関する記載を特定できなかった。図表・画像を含めた記載の有無は未確定。"
+        }
+      ]
     },
     {
       "municipality_code": "05434",

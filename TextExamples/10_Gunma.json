@@ -856,25 +856,53 @@
       "municipality_code": "10448",
       "municipality_name": "昭和村",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-29",
       "heading_text": "10448　昭和村（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.vill.showa.gunma.jp/kurashi/kyouiku/etc/20230830-02-01.pdf#page=12",
         "additional_check_url": null,
-        "source_status": "照会文未確認・関連資料"
+        "source_status": "PDF本文確認・関連記載のみ"
       },
       "paragraphs": [
         {
           "kind": "source_title",
-          "text": "昭和村周辺の埋蔵文化財包蔵区域と統合小中学校の建設候補地①～⑦を示した位置図。",
+          "text": "昭和村 統合小中学校建設候補地の位置図",
           "links": [
             {
-              "text": "昭和村周辺の埋蔵文化財包蔵区域と統合小中学校の建設候補地①～⑦を示した位置図。",
+              "text": "昭和村 統合小中学校建設候補地の位置図",
               "url": "https://www.vill.showa.gunma.jp/kurashi/kyouiku/etc/20230830-02-01.pdf#page=12"
             }
           ]
+        },
+        {
+          "kind": "source_type",
+          "text": "PDF 12頁"
+        },
+        {
+          "kind": "excerpt",
+          "text": "※赤い点が包蔵区域（埋蔵文化財の可能性のある区域）を表す",
+          "links": [
+            {
+              "text": "PDF 12頁",
+              "url": "https://www.vill.showa.gunma.jp/kurashi/kyouiku/etc/20230830-02-01.pdf#page=12"
+            }
+          ]
+        },
+        {
+          "kind": "excerpt",
+          "text": "※無地の地域でも未調査のエリアも含まれているため包蔵の可能性もある。",
+          "links": [
+            {
+              "text": "PDF 12頁",
+              "url": "https://www.vill.showa.gunma.jp/kurashi/kyouiku/etc/20230830-02-01.pdf#page=12"
+            }
+          ]
+        },
+        {
+          "kind": "note",
+          "text": "候補地図の注記。 この抜粋から一般の事業者に対する該否の個別照会要請は確認できない。"
         }
       ]
     },

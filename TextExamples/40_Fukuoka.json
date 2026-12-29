@@ -1648,16 +1648,45 @@
       "municipality_code": "40646",
       "municipality_name": "上毛町",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-29",
       "heading_text": "40646　上毛町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.town.koge.lg.jp/material/files/group/10/00.pdf#page=61",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "PDF本文確認・関連記載のみ"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "上毛町文化財保存活用地域計画",
+          "links": [
+            {
+              "text": "上毛町文化財保存活用地域計画",
+              "url": "https://www.town.koge.lg.jp/material/files/group/10/00.pdf#page=61"
+            }
+          ]
+        },
+        {
+          "kind": "source_type",
+          "text": "PDF 33頁"
+        },
+        {
+          "kind": "excerpt",
+          "text": "県及び町で実施した各遺跡の詳細調査（開発行為に伴う埋蔵文化財の発掘調査）などがあります。",
+          "links": [
+            {
+              "text": "PDF 33頁",
+              "url": "https://www.town.koge.lg.jp/material/files/group/10/00.pdf#page=33"
+            }
+          ]
+        },
+        {
+          "kind": "note",
+          "text": "既存調査の記述。 この抜粋から一般の事業者に対する該否の個別照会要請は確認できない。"
+        }
+      ]
     },
     {
       "municipality_code": "40647",

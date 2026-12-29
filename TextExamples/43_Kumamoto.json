@@ -267,31 +267,65 @@
       "municipality_code": "43210",
       "municipality_name": "菊池市",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-29",
       "heading_text": "43210　菊池市（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.city.kikuchi.lg.jp/dl/34ea9b1373083bbad791605ac4ea8d96.pdf#page=1",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "PDF自動抽出・該当抜粋なし"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "note",
+          "text": "PDFの抽出テキストから該否照会に関する記載を特定できなかった。図表・画像を含めた記載の有無は未確定。"
+        }
+      ]
     },
     {
       "municipality_code": "43211",
       "municipality_name": "宇土市",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-29",
       "heading_text": "43211　宇土市（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.city.uto.lg.jp/d?q=39aeb5ca2b6cbfacce40b76ce0594236.pdf#page=15",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "PDF本文確認・関連記載のみ"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "令和４年度 教育に関する事務の管理及び執行の状況の点検及び評価の結果報告書",
+          "links": [
+            {
+              "text": "令和４年度 教育に関する事務の管理及び執行の状況の点検及び評価の結果報告書",
+              "url": "https://www.city.uto.lg.jp/d?q=39aeb5ca2b6cbfacce40b76ce0594236.pdf#page=15"
+            }
+          ]
+        },
+        {
+          "kind": "source_type",
+          "text": "PDF 15頁"
+        },
+        {
+          "kind": "excerpt",
+          "text": "周知の埋蔵文化財包蔵地における開発行為の把握に努め，必要に応じて試掘・確認調査を実施している。",
+          "links": [
+            {
+              "text": "PDF 15頁",
+              "url": "https://www.city.uto.lg.jp/d?q=39aeb5ca2b6cbfacce40b76ce0594236.pdf#page=15"
+            }
+          ]
+        },
+        {
+          "kind": "note",
+          "text": "開発行為の把握と試掘の実績。 この抜粋から一般の事業者に対する該否の個別照会要請は確認できない。"
+        }
+      ]
     },
     {
       "municipality_code": "43212",
@@ -442,16 +476,45 @@
       "municipality_code": "43348",
       "municipality_name": "美里町",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-29",
       "heading_text": "43348　美里町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.town.kumamoto-misato.lg.jp/material/files/group/12/kaihatukousou.pdf#page=17",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "PDF本文確認・関連記載のみ"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "美里町中央北地区宅地等開発構想",
+          "links": [
+            {
+              "text": "美里町中央北地区宅地等開発構想",
+              "url": "https://www.town.kumamoto-misato.lg.jp/material/files/group/12/kaihatukousou.pdf#page=17"
+            }
+          ]
+        },
+        {
+          "kind": "source_type",
+          "text": "PDF 17頁"
+        },
+        {
+          "kind": "excerpt",
+          "text": "「埋蔵文化財位置図」によると、区域内または隣接地に埋蔵文化財包蔵地が存在する可能性があるため、工事着手前には試掘調査を実施し、文化財の有無を確認する必要があります。",
+          "links": [
+            {
+              "text": "PDF 17頁",
+              "url": "https://www.town.kumamoto-misato.lg.jp/material/files/group/12/kaihatukousou.pdf#page=17"
+            }
+          ]
+        },
+        {
+          "kind": "note",
+          "text": "特定区域の試掘調査に関する記述。 この抜粋から一般の事業者に対する該否の個別照会要請は確認できない。"
+        }
+      ]
     },
     {
       "municipality_code": "43364",
@@ -969,16 +1032,55 @@
       "municipality_code": "43506",
       "municipality_name": "湯前町",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-29",
       "heading_text": "43506　湯前町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.town.yunomae.lg.jp/kiji0032283/3_2283_up_euggtqdj.pdf#page=8",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "PDF本文確認・関連記載のみ"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "湯前町 第５章 文化財の保存及び活用に関する事項",
+          "links": [
+            {
+              "text": "湯前町 第５章 文化財の保存及び活用に関する事項",
+              "url": "https://www.town.yunomae.lg.jp/kiji0032283/3_2283_up_euggtqdj.pdf#page=8"
+            }
+          ]
+        },
+        {
+          "kind": "source_type",
+          "text": "PDF 6,12頁"
+        },
+        {
+          "kind": "excerpt",
+          "text": "周知の埋蔵文化財包蔵地において土木工事等を行う際、届出の必要を周知し、その義務を徹底するとともに、該当する場合は開発事業者との事前調整を経て、試掘・確認調査、発掘調査などで現状把握を行い、その調査結果をもとに、適切な保護措置を熊本県教育委員会に指導・助言を仰ぎながら実施する。",
+          "links": [
+            {
+              "text": "PDF 6頁",
+              "url": "https://www.town.yunomae.lg.jp/kiji0032283/3_2283_up_euggtqdj.pdf#page=6"
+            }
+          ]
+        },
+        {
+          "kind": "excerpt",
+          "text": "また、開発行為等で埋蔵文化財が破壊されることがないよう、地権者への周知を図るとともに、実際の開発に際しては関係者と十分な事前協議を行い、できるかぎり現状保存を図るものとする。",
+          "links": [
+            {
+              "text": "PDF 12頁",
+              "url": "https://www.town.yunomae.lg.jp/kiji0032283/3_2283_up_euggtqdj.pdf#page=12"
+            }
+          ]
+        },
+        {
+          "kind": "note",
+          "text": "町の保存方針と重点区域の計画。 この抜粋から一般の事業者に対する該否の個別照会要請は確認できない。"
+        }
+      ]
     },
     {
       "municipality_code": "43507",

@@ -238,31 +238,41 @@
       "municipality_code": "15209",
       "municipality_name": "加茂市",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-29",
       "heading_text": "15209　加茂市（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.city.kamo.niigata.jp/fs/1/5/4/0/3/6/_/r5%20kaigiroku2023%283%29re.pdf#page=2",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "PDF自動抽出・該当抜粋なし"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "note",
+          "text": "PDFの抽出テキストから該否照会に関する記載を特定できなかった。図表・画像を含めた記載の有無は未確定。"
+        }
+      ]
     },
     {
       "municipality_code": "15210",
       "municipality_name": "十日町市",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-29",
       "heading_text": "15210　十日町市（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.city.tokamachi.lg.jp/material/files/group/3/r5-gijiroku.pdf#page=1",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "PDF自動抽出・該当抜粋なし"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "note",
+          "text": "PDFの抽出テキストから該否照会に関する記載を特定できなかった。図表・画像を含めた記載の有無は未確定。"
+        }
+      ]
     },
     {
       "municipality_code": "15211",
@@ -326,16 +336,45 @@
       "municipality_code": "15213",
       "municipality_name": "燕市",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-29",
       "heading_text": "15213　燕市（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.city.tsubame.niigata.jp/material/files/group/29/100789921.pdf#page=3",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "PDF本文確認・関連記載のみ"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "燕市 県営経営体育成基盤整備事業に伴う埋蔵文化財試掘調査",
+          "links": [
+            {
+              "text": "燕市 県営経営体育成基盤整備事業に伴う埋蔵文化財試掘調査",
+              "url": "https://www.city.tsubame.niigata.jp/material/files/group/29/100789921.pdf#page=3"
+            }
+          ]
+        },
+        {
+          "kind": "source_type",
+          "text": "PDF 3頁"
+        },
+        {
+          "kind": "excerpt",
+          "text": "県営経営体育成基盤整備事業（本町地区）の実施に伴い、事業地内の遺跡の有無や内容を確認するため、試掘調査を実施しました。",
+          "links": [
+            {
+              "text": "PDF 3頁",
+              "url": "https://www.city.tsubame.niigata.jp/material/files/group/29/100789921.pdf#page=3"
+            }
+          ]
+        },
+        {
+          "kind": "note",
+          "text": "本町地区の事業例。 この抜粋から一般の事業者に対する該否の個別照会要請は確認できない。"
+        }
+      ]
     },
     {
       "municipality_code": "15216",
@@ -648,31 +687,89 @@
       "municipality_code": "15405",
       "municipality_name": "出雲崎町",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-29",
       "heading_text": "15405　出雲崎町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.town.izumozaki.niigata.jp/_files/00081375/0311kaigiroku.pdf#page=20",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "PDF本文確認・関連記載のみ"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "令和7年第2回（3月）出雲崎町議会定例会会議録",
+          "links": [
+            {
+              "text": "令和7年第2回（3月）出雲崎町議会定例会会議録",
+              "url": "https://www.town.izumozaki.niigata.jp/_files/00081375/0311kaigiroku.pdf#page=20"
+            }
+          ]
+        },
+        {
+          "kind": "source_type",
+          "text": "PDF 24頁"
+        },
+        {
+          "kind": "excerpt",
+          "text": "しかし、隣接地の地形を大幅に変革することで遺跡に影響が及ぶことが考えられるので、工事計画等が具体化した段階で教育委員会と事前協議が必ず必要になりますというふうなことで前回入れてあります。",
+          "links": [
+            {
+              "text": "PDF 24頁",
+              "url": "https://www.town.izumozaki.niigata.jp/_files/00081375/0311kaigiroku.pdf#page=24"
+            }
+          ]
+        },
+        {
+          "kind": "note",
+          "text": "個別事業の方法書に関する議会答弁。 この抜粋から一般の事業者に対する該否の個別照会要請は確認できない。"
+        }
+      ]
     },
     {
       "municipality_code": "15461",
       "municipality_name": "湯沢町",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-29",
       "heading_text": "15461　湯沢町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.town.yuzawa.lg.jp/material/files/group/14/syougaigakusyuupurann.pdf#page=51",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "PDF本文確認・関連記載のみ"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "第３次湯沢町生涯学習推進プラン",
+          "links": [
+            {
+              "text": "第３次湯沢町生涯学習推進プラン",
+              "url": "https://www.town.yuzawa.lg.jp/material/files/group/14/syougaigakusyuupurann.pdf#page=51"
+            }
+          ]
+        },
+        {
+          "kind": "source_type",
+          "text": "PDF 51頁"
+        },
+        {
+          "kind": "excerpt",
+          "text": "開発事業により遺跡・史跡等の包蔵地が破壊されることがないよう、町民や事業者に対して啓発を実施します。",
+          "links": [
+            {
+              "text": "PDF 51頁",
+              "url": "https://www.town.yuzawa.lg.jp/material/files/group/14/syougaigakusyuupurann.pdf#page=51"
+            }
+          ]
+        },
+        {
+          "kind": "note",
+          "text": "事業者に対する啓発方針。 この抜粋から一般の事業者に対する該否の個別照会要請は確認できない。"
+        }
+      ]
     },
     {
       "municipality_code": "15482",
@@ -737,16 +834,21 @@
       "municipality_code": "15586",
       "municipality_name": "粟島浦村",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-29",
       "heading_text": "15586　粟島浦村（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.vill.awashimaura.lg.jp/wp-content/uploads/2025/07/cc03588ae63cb6759e2977b166efe285.pdf#page=8",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "PDF自動抽出・該当抜粋なし"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "note",
+          "text": "PDFの抽出テキストから該否照会に関する記載を特定できなかった。図表・画像を含めた記載の有無は未確定。"
+        }
+      ]
     }
   ],
   "municipality_count": 30

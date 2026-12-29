@@ -1820,14 +1820,14 @@
       "municipality_code": "13223",
       "municipality_name": "武蔵村山市",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-29",
       "heading_text": "13223　武蔵村山市",
       "heading_status": null,
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.city.musashimurayama.lg.jp/_res/projects/default_project/_page_/001/021/703/hakkutu9394.pdf#page=1",
         "additional_check_url": null,
-        "source_status": "照会未確認"
+        "source_status": "PDF本文確認・関連記載のみ"
       },
       "paragraphs": [
         {
@@ -2273,7 +2273,7 @@
       "source_catalog": {
         "collected_url": "https://www.toshimamura.org/fs/2/6/2/1/8/3/_/R6___________________.pdf#page=1",
         "additional_check_url": "https://toshimamura.org/about/institution.html",
-        "source_status": "照会未確認"
+        "source_status": "PDF本文確認・関連記載のみ"
       },
       "paragraphs": [
         {
@@ -2491,7 +2491,7 @@
       "source_catalog": {
         "collected_url": "https://www.vill.aogashima.tokyo.jp/bunkazai_digital.pdf",
         "additional_check_url": "https://www.vill.aogashima.tokyo.jp/contact/",
-        "source_status": "照会未確認"
+        "source_status": "PDF本文確認・関連記載のみ"
       },
       "paragraphs": [
         {

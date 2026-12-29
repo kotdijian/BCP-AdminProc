@@ -311,16 +311,21 @@
       "municipality_code": "35212",
       "municipality_name": "柳井市",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-29",
       "heading_text": "35212　柳井市（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.city-yanai.jp/uploaded/attachment/38045.pdf#page=1",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "PDF自動抽出・該当抜粋なし"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "note",
+          "text": "PDFの抽出テキストから該否照会に関する記載を特定できなかった。図表・画像を含めた記載の有無は未確定。"
+        }
+      ]
     },
     {
       "municipality_code": "35213",
@@ -413,16 +418,45 @@
       "municipality_code": "35305",
       "municipality_name": "周防大島町",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-29",
       "heading_text": "35305　周防大島町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.town.suo-oshima.lg.jp/uploaded/attachment/13390.pdf#page=15",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "PDF本文確認・関連記載のみ"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "令和３年度（令和２年度事業）教育委員会に関する事務の点検・評価報告書",
+          "links": [
+            {
+              "text": "令和３年度（令和２年度事業）教育委員会に関する事務の点検・評価報告書",
+              "url": "https://www.town.suo-oshima.lg.jp/uploaded/attachment/13390.pdf#page=15"
+            }
+          ]
+        },
+        {
+          "kind": "source_type",
+          "text": "PDF 15頁"
+        },
+        {
+          "kind": "excerpt",
+          "text": "町内には 62 の埋蔵文化財包蔵地が点在しており、文化財保護法により、包蔵地内の建設工事等を実施する場合、事前の手続きが必要となる。今年度、土木工事等について、計画地が包蔵地内に位置しているかの照会が複数あり、調査した。",
+          "links": [
+            {
+              "text": "PDF 15頁",
+              "url": "https://www.town.suo-oshima.lg.jp/uploaded/attachment/13390.pdf#page=15"
+            }
+          ]
+        },
+        {
+          "kind": "note",
+          "text": "包蔵地内の手続きと照会対応の実績。 この抜粋から一般の事業者に対する該否の個別照会要請は確認できない。"
+        }
+      ]
     },
     {
       "municipality_code": "35321",
@@ -443,16 +477,21 @@
       "municipality_code": "35341",
       "municipality_name": "上関町",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-29",
       "heading_text": "35341　上関町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.town.kaminoseki.lg.jp/wp-content/uploads/2026/03/74b62d84056a580b8a753e29bc5c503b.pdf#page=1",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "PDF自動抽出・該当抜粋なし"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "note",
+          "text": "PDFの抽出テキストから該否照会に関する記載を特定できなかった。図表・画像を含めた記載の有無は未確定。"
+        }
+      ]
     },
     {
       "municipality_code": "35343",
@@ -487,31 +526,41 @@
       "municipality_code": "35344",
       "municipality_name": "平生町",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-29",
       "heading_text": "35344　平生町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.town.hirao.lg.jp/material/files/group/12/2204.pdf#page=9",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "PDF自動抽出・該当抜粋なし"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "note",
+          "text": "PDFの抽出テキストから該否照会に関する記載を特定できなかった。図表・画像を含めた記載の有無は未確定。"
+        }
+      ]
     },
     {
       "municipality_code": "35502",
       "municipality_name": "阿武町",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-29",
       "heading_text": "35502　阿武町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.town.abu.lg.jp/wp/wp-content/uploads/2023/11/e5a718c168fdc5b4c28e7ee60af2a43f.pdf#page=9",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "PDF自動抽出・該当抜粋なし"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "note",
+          "text": "PDFの抽出テキストから該否照会に関する記載を特定できなかった。図表・画像を含めた記載の有無は未確定。"
+        }
+      ]
     }
   ],
   "municipality_count": 19

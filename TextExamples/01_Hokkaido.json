@@ -238,16 +238,21 @@
       "municipality_code": "01207",
       "municipality_name": "帯広市",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-29",
       "heading_text": "01207　帯広市（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.city.obihiro.hokkaido.jp/_res/projects/default_project/_page_/001/003/427/r7.4syakyo.pdf#page=1",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "PDF自動抽出・該当抜粋なし"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "note",
+          "text": "PDFの抽出テキストから該否照会に関する記載を特定できなかった。図表・画像を含めた記載の有無は未確定。"
+        }
+      ]
     },
     {
       "municipality_code": "01208",
@@ -854,16 +859,21 @@
       "municipality_code": "01236",
       "municipality_name": "北斗市",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-29",
       "heading_text": "01236　北斗市（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.city.hokuto.hokkaido.jp/fs/2/3/0/4/9/3/_/HOKUTO2026-02-4C.pdf#page=6",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "PDF自動抽出・該当抜粋なし"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "note",
+          "text": "PDFの抽出テキストから該否照会に関する記載を特定できなかった。図表・画像を含めた記載の有無は未確定。"
+        }
+      ]
     },
     {
       "municipality_code": "01303",
@@ -884,16 +894,21 @@
       "municipality_code": "01304",
       "municipality_name": "新篠津村",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-29",
       "heading_text": "01304　新篠津村（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.vill.shinshinotsu.hokkaido.jp/hotnews/files/00001600/00001617/20230127171138.pdf#page=49",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "PDF自動抽出・該当抜粋なし"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "note",
+          "text": "PDFの抽出テキストから該否照会に関する記載を特定できなかった。図表・画像を含めた記載の有無は未確定。"
+        }
+      ]
     },
     {
       "municipality_code": "01331",
@@ -928,16 +943,21 @@
       "municipality_code": "01332",
       "municipality_name": "福島町",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-29",
       "heading_text": "01332　福島町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.town.fukushima.hokkaido.jp/wp-content/uploads/2024/07/b4bc92f7adfaef30c774ee3a35149d76.pdf#page=1",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "PDF自動抽出・該当抜粋なし"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "note",
+          "text": "PDFの抽出テキストから該否照会に関する記載を特定できなかった。図表・画像を含めた記載の有無は未確定。"
+        }
+      ]
     },
     {
       "municipality_code": "01333",
@@ -1110,16 +1130,21 @@
       "municipality_code": "01347",
       "municipality_name": "長万部町",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-29",
       "heading_text": "01347　長万部町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.town.oshamambe.lg.jp/uploaded/attachment/2792.pdf#page=11",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "PDF自動抽出・該当抜粋なし"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "note",
+          "text": "PDFの抽出テキストから該否照会に関する記載を特定できなかった。図表・画像を含めた記載の有無は未確定。"
+        }
+      ]
     },
     {
       "municipality_code": "01361",
@@ -1169,16 +1194,45 @@
       "municipality_code": "01363",
       "municipality_name": "厚沢部町",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-29",
       "heading_text": "01363　厚沢部町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.town.assabu.lg.jp/uploaded/attachment/3029.pdf#page=11",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "PDF本文確認・関連記載のみ"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "厚沢部町 会議録（3月11日）",
+          "links": [
+            {
+              "text": "厚沢部町 会議録（3月11日）",
+              "url": "https://www.town.assabu.lg.jp/uploaded/attachment/3029.pdf#page=11"
+            }
+          ]
+        },
+        {
+          "kind": "source_type",
+          "text": "PDF 11頁"
+        },
+        {
+          "kind": "excerpt",
+          "text": "ここに文化財があるので、そこが工事区間になっていれば事前にその埋蔵文化財のあるなしを確認して、そういう事前協議を行いなさいということになっておりますので、公共事業等による事前協議の内容となっています。",
+          "links": [
+            {
+              "text": "PDF 11頁",
+              "url": "https://www.town.assabu.lg.jp/uploaded/attachment/3029.pdf#page=11"
+            }
+          ]
+        },
+        {
+          "kind": "note",
+          "text": "公共事業等の事前協議に関する答弁。 この抜粋から一般の事業者に対する該否の個別照会要請は確認できない。"
+        }
+      ]
     },
     {
       "municipality_code": "01364",
@@ -1272,16 +1326,21 @@
       "municipality_code": "01391",
       "municipality_name": "島牧村",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-29",
       "heading_text": "01391　島牧村（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.vill.shimamaki.lg.jp/common/img/content/content_20250929_143159.pdf#page=8",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "PDF自動抽出・該当抜粋なし"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "note",
+          "text": "PDFの抽出テキストから該否照会に関する記載を特定できなかった。図表・画像を含めた記載の有無は未確定。"
+        }
+      ]
     },
     {
       "municipality_code": "01392",
@@ -1405,16 +1464,21 @@
       "municipality_code": "01398",
       "municipality_name": "喜茂別町",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-29",
       "heading_text": "01398　喜茂別町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.town.kimobetsu.hokkaido.jp/common/img/content/content_20220304_163959.pdf#page=59",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "PDF自動抽出・該当抜粋なし"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "note",
+          "text": "PDFの抽出テキストから該否照会に関する記載を特定できなかった。図表・画像を含めた記載の有無は未確定。"
+        }
+      ]
     },
     {
       "municipality_code": "01399",
@@ -1479,31 +1543,41 @@
       "municipality_code": "01402",
       "municipality_name": "岩内町",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-29",
       "heading_text": "01402　岩内町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.town.iwanai.hokkaido.jp/wp-content/uploads/2024/07/d150d57e43134d2b3e189d00a700fc71.pdf#page=89",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "PDF自動抽出・該当抜粋なし"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "note",
+          "text": "PDFの抽出テキストから該否照会に関する記載を特定できなかった。図表・画像を含めた記載の有無は未確定。"
+        }
+      ]
     },
     {
       "municipality_code": "01403",
       "municipality_name": "泊村",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-29",
       "heading_text": "01403　泊村（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.vill.tomari.hokkaido.jp/fs/4/7/2/3/_/WEB_2021_10.pdf#page=3",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "PDF自動抽出・該当抜粋なし"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "note",
+          "text": "PDFの抽出テキストから該否照会に関する記載を特定できなかった。図表・画像を含めた記載の有無は未確定。"
+        }
+      ]
     },
     {
       "municipality_code": "01404",
@@ -1524,16 +1598,21 @@
       "municipality_code": "01405",
       "municipality_name": "積丹町",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-29",
       "heading_text": "01405　積丹町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.town.shakotan.lg.jp/uploads/photos1/1238.pdf#page=2",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "PDF自動抽出・該当抜粋なし"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "note",
+          "text": "PDFの抽出テキストから該否照会に関する記載を特定できなかった。図表・画像を含めた記載の有無は未確定。"
+        }
+      ]
     },
     {
       "municipality_code": "01406",
@@ -1613,16 +1692,21 @@
       "municipality_code": "01423",
       "municipality_name": "南幌町",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-29",
       "heading_text": "01423　南幌町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.town.nanporo.hokkaido.jp/files/2022/03/%E7%A4%BE%E4%BC%9A%E6%95%99%E8%82%B2%E4%B8%AD%E6%9C%9F%E6%8E%A8%E9%80%B2%E8%A8%88%E7%94%BB%E5%AE%8C%E6%88%90%E7%89%88.pdf#page=39",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "PDF自動抽出・該当抜粋なし"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "note",
+          "text": "PDFの抽出テキストから該否照会に関する記載を特定できなかった。図表・画像を含めた記載の有無は未確定。"
+        }
+      ]
     },
     {
       "municipality_code": "01424",
@@ -1658,16 +1742,21 @@
       "municipality_code": "01427",
       "municipality_name": "由仁町",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-29",
       "heading_text": "01427　由仁町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.town.yuni.lg.jp/wp-content/uploads/2026/04/%E7%94%B1%E4%BB%81%E7%94%BA%E5%9C%B0%E5%9F%9F%E9%98%B2%E7%81%BD%E8%A8%88%E7%94%BB.pdf#page=13",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "PDF自動抽出・該当抜粋なし"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "note",
+          "text": "PDFの抽出テキストから該否照会に関する記載を特定できなかった。図表・画像を含めた記載の有無は未確定。"
+        }
+      ]
     },
     {
       "municipality_code": "01428",
@@ -1733,16 +1822,21 @@
       "municipality_code": "01432",
       "municipality_name": "新十津川町",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-29",
       "heading_text": "01432　新十津川町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.town.shintotsukawa.lg.jp/hotnews/files/00001100/00001181/20250410113409.pdf#page=56",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "PDF自動抽出・該当抜粋なし"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "note",
+          "text": "PDFの抽出テキストから該否照会に関する記載を特定できなかった。図表・画像を含めた記載の有無は未確定。"
+        }
+      ]
     },
     {
       "municipality_code": "01433",
@@ -1763,16 +1857,21 @@
       "municipality_code": "01434",
       "municipality_name": "秩父別町",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-29",
       "heading_text": "01434　秩父別町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.town.chippubetsu.hokkaido.jp/common/img/content/content_20250529_150713.pdf#page=5",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "PDF自動抽出・該当抜粋なし"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "note",
+          "text": "PDFの抽出テキストから該否照会に関する記載を特定できなかった。図表・画像を含めた記載の有無は未確定。"
+        }
+      ]
     },
     {
       "municipality_code": "01436",
@@ -1942,16 +2041,21 @@
       "municipality_code": "01459",
       "municipality_name": "美瑛町",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-29",
       "heading_text": "01459　美瑛町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://town.biei.hokkaido.jp/files/00000200/00000200/20250507103228.pdf#page=7",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "PDF自動抽出・該当抜粋なし"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "note",
+          "text": "PDFの抽出テキストから該否照会に関する記載を特定できなかった。図表・画像を含めた記載の有無は未確定。"
+        }
+      ]
     },
     {
       "municipality_code": "01460",
@@ -2075,16 +2179,45 @@
       "municipality_code": "01468",
       "municipality_name": "下川町",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-29",
       "heading_text": "01468　下川町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.town.shimokawa.hokkaido.jp/section/.assets/R1kyouikunogaiyou.pdf#page=11",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "PDF本文確認・関連記載のみ"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "令和元年度 下川町教育の概要",
+          "links": [
+            {
+              "text": "令和元年度 下川町教育の概要",
+              "url": "https://www.town.shimokawa.hokkaido.jp/section/.assets/R1kyouikunogaiyou.pdf#page=11"
+            }
+          ]
+        },
+        {
+          "kind": "source_type",
+          "text": "PDF 36頁"
+        },
+        {
+          "kind": "excerpt",
+          "text": "町内遺跡包蔵地地図",
+          "links": [
+            {
+              "text": "PDF 36頁",
+              "url": "https://www.town.shimokawa.hokkaido.jp/section/.assets/R1kyouikunogaiyou.pdf#page=36"
+            }
+          ]
+        },
+        {
+          "kind": "note",
+          "text": "分布図の図題。 この抜粋から一般の事業者に対する該否の個別照会要請は確認できない。"
+        }
+      ]
     },
     {
       "municipality_code": "01469",
@@ -2150,16 +2283,21 @@
       "municipality_code": "01481",
       "municipality_name": "増毛町",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-29",
       "heading_text": "01481　増毛町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.town.mashike.hokkaido.jp/documents/m_files/1653367662.pdf#page=6",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "PDF自動抽出・該当抜粋なし"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "note",
+          "text": "PDFの抽出テキストから該否照会に関する記載を特定できなかった。図表・画像を含めた記載の有無は未確定。"
+        }
+      ]
     },
     {
       "municipality_code": "01482",
@@ -2253,16 +2391,21 @@
       "municipality_code": "01486",
       "municipality_name": "遠別町",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-29",
       "heading_text": "01486　遠別町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.town.embetsu.hokkaido.jp/fs/1/8/5/2/3/_/__6______________.pdf#page=12",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "PDF自動抽出・該当抜粋なし"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "note",
+          "text": "PDFの抽出テキストから該否照会に関する記載を特定できなかった。図表・画像を含めた記載の有無は未確定。"
+        }
+      ]
     },
     {
       "municipality_code": "01487",
@@ -2283,16 +2426,45 @@
       "municipality_code": "01511",
       "municipality_name": "猿払村",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-29",
       "heading_text": "01511　猿払村（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.vill.sarufutsu.hokkaido.jp/hotnews/files/00004300/00004343/20240228172406.pdf#page=12",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "PDF本文確認・関連記載のみ"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "猿払村議会の質疑（遺跡の保護）",
+          "links": [
+            {
+              "text": "猿払村議会の質疑（遺跡の保護）",
+              "url": "https://www.vill.sarufutsu.hokkaido.jp/hotnews/files/00004300/00004343/20240228172406.pdf#page=12"
+            }
+          ]
+        },
+        {
+          "kind": "source_type",
+          "text": "PDF 12頁"
+        },
+        {
+          "kind": "excerpt",
+          "text": "比較的大きな事業、風力発電もそうですけれども、予定地がおおよそわかる事業については、現在、包蔵地と確認されている場所であってもその近くであれば、包蔵している可能性がある地域ということで、北海道教育委員会に事前協議をして調査をしていただくことは可能ですし、これまでもそういう形で調査を行ってきているところでございます。",
+          "links": [
+            {
+              "text": "PDF 12頁",
+              "url": "https://www.vill.sarufutsu.hokkaido.jp/hotnews/files/00004300/00004343/20240228172406.pdf#page=12"
+            }
+          ]
+        },
+        {
+          "kind": "note",
+          "text": "大規模事業についての答弁。右段を転記。 この抜粋から一般の事業者に対する該否の個別照会要請は確認できない。"
+        }
+      ]
     },
     {
       "municipality_code": "01512",
@@ -2343,16 +2515,21 @@
       "municipality_code": "01516",
       "municipality_name": "豊富町",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-29",
       "heading_text": "01516　豊富町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.town.toyotomi.hokkaido.jp/section/gikaijimukyoku/ufvuj5000000101a-att/ufvuj5000000hpr4.pdf#page=12",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "PDF自動抽出・該当抜粋なし"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "note",
+          "text": "PDFの抽出テキストから該否照会に関する記載を特定できなかった。図表・画像を含めた記載の有無は未確定。"
+        }
+      ]
     },
     {
       "municipality_code": "01517",
@@ -2445,16 +2622,45 @@
       "municipality_code": "01520",
       "municipality_name": "幌延町",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-29",
       "heading_text": "01520　幌延町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.town.horonobe.lg.jp/www4/section/edu/le009f0000008clu-att/le009f000001biak.pdf#page=24",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "PDF本文確認・関連記載のみ"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "幌延町 文化財関係資料の管理、整理保存",
+          "links": [
+            {
+              "text": "幌延町 文化財関係資料の管理、整理保存",
+              "url": "https://www.town.horonobe.lg.jp/www4/section/edu/le009f0000008clu-att/le009f000001biak.pdf#page=24"
+            }
+          ]
+        },
+        {
+          "kind": "source_type",
+          "text": "PDF 11頁"
+        },
+        {
+          "kind": "excerpt",
+          "text": "史跡標柱の管理や埋蔵文化財保護のための所在・範囲確認調査を行う。",
+          "links": [
+            {
+              "text": "PDF 11頁",
+              "url": "https://www.town.horonobe.lg.jp/www4/section/edu/le009f0000008clu-att/le009f000001biak.pdf#page=11"
+            }
+          ]
+        },
+        {
+          "kind": "note",
+          "text": "事業計画表の調査項目。 この抜粋から一般の事業者に対する該否の個別照会要請は確認できない。"
+        }
+      ]
     },
     {
       "municipality_code": "01543",
@@ -3215,16 +3421,21 @@
       "municipality_code": "01644",
       "municipality_name": "池田町",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-29",
       "heading_text": "01644　池田町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.town.hokkaido-ikeda.lg.jp/files/00004000/00004039/%E4%BB%A4%E5%92%8C2%E5%B9%B4%E5%BA%A6%E7%82%B9%E6%A4%9C%E8%A9%95%E4%BE%A1%EF%BC%88%E4%BF%AE%E6%AD%A3%EF%BC%89.pdf#page=41",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "PDF自動抽出・該当抜粋なし"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "note",
+          "text": "PDFの抽出テキストから該否照会に関する記載を特定できなかった。図表・画像を含めた記載の有無は未確定。"
+        }
+      ]
     },
     {
       "municipality_code": "01645",

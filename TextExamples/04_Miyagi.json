@@ -499,16 +499,45 @@
       "municipality_code": "04302",
       "municipality_name": "七ヶ宿町",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-29",
       "heading_text": "04302　七ヶ宿町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://town.shichikashuku.miyagi.jp/town/admin/upload_images/fc2a8d1989b5dc0ed4c6165fc07a1b5f96f8213c.pdf#page=58",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "PDF本文確認・関連記載のみ"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "七ヶ宿町 教育関係資料（郷土の文化遺産）",
+          "links": [
+            {
+              "text": "七ヶ宿町 教育関係資料（郷土の文化遺産）",
+              "url": "https://town.shichikashuku.miyagi.jp/town/admin/upload_images/fc2a8d1989b5dc0ed4c6165fc07a1b5f96f8213c.pdf#page=58"
+            }
+          ]
+        },
+        {
+          "kind": "source_type",
+          "text": "PDF 15頁"
+        },
+        {
+          "kind": "excerpt",
+          "text": "町内には埋蔵文化財は約８０カ所の遺跡（埋蔵文化財包蔵地）の存在が周知されており、その保護を行うため公共事業及び民間の開発事業等に伴う調査を行う。",
+          "links": [
+            {
+              "text": "PDF 15頁",
+              "url": "https://town.shichikashuku.miyagi.jp/town/admin/upload_images/fc2a8d1989b5dc0ed4c6165fc07a1b5f96f8213c.pdf#page=15"
+            }
+          ]
+        },
+        {
+          "kind": "note",
+          "text": "町の調査方針。 この抜粋から一般の事業者に対する該否の個別照会要請は確認できない。"
+        }
+      ]
     },
     {
       "municipality_code": "04321",
@@ -892,16 +921,21 @@
       "municipality_code": "04445",
       "municipality_name": "加美町",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-29",
       "heading_text": "04445　加美町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.town.kami.miyagi.jp/material/files/group/42/r07-k-04-0918.pdf#page=44",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "PDF自動抽出・該当抜粋なし"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "note",
+          "text": "PDFの抽出テキストから該否照会に関する記載を特定できなかった。図表・画像を含めた記載の有無は未確定。"
+        }
+      ]
     },
     {
       "municipality_code": "04501",
@@ -951,16 +985,45 @@
       "municipality_code": "04581",
       "municipality_name": "女川町",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-29",
       "heading_text": "04581　女川町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.town.onagawa.miyagi.jp/pdf/kyoiku/r01_iinkai_hyoka.pdf#page=54",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "PDF本文確認・関連記載のみ"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "女川町 文化財保護事業の評価",
+          "links": [
+            {
+              "text": "女川町 文化財保護事業の評価",
+              "url": "https://www.town.onagawa.miyagi.jp/pdf/kyoiku/r01_iinkai_hyoka.pdf#page=54"
+            }
+          ]
+        },
+        {
+          "kind": "source_type",
+          "text": "PDF 55頁"
+        },
+        {
+          "kind": "excerpt",
+          "text": "また、遺跡範囲内での無届工事もなかった。",
+          "links": [
+            {
+              "text": "PDF 55頁",
+              "url": "https://www.town.onagawa.miyagi.jp/pdf/kyoiku/r01_iinkai_hyoka.pdf#page=55"
+            }
+          ]
+        },
+        {
+          "kind": "note",
+          "text": "調査結果の記述。 この抜粋から一般の事業者に対する該否の個別照会要請は確認できない。"
+        }
+      ]
     },
     {
       "municipality_code": "04606",

@@ -1089,31 +1089,65 @@
       "municipality_code": "27321",
       "municipality_name": "豊能町",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-29",
       "heading_text": "27321　豊能町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.town.toyono.osaka.jp/data/doc/1738896058_doc_94_0.pdf#page=1",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "PDF自動抽出・該当抜粋なし"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "note",
+          "text": "PDFの抽出テキストから該否照会に関する記載を特定できなかった。図表・画像を含めた記載の有無は未確定。"
+        }
+      ]
     },
     {
       "municipality_code": "27322",
       "municipality_name": "能勢町",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-29",
       "heading_text": "27322　能勢町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.town.nose.osaka.jp/material/files/group/30/R7dai1kaisinngikaigijiroku.pdf#page=1",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "PDF本文確認・関連記載のみ"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "令和７年度 第１回能勢町文化財保護審議会 議事録（要旨）",
+          "links": [
+            {
+              "text": "令和７年度 第１回能勢町文化財保護審議会 議事録（要旨）",
+              "url": "https://www.town.nose.osaka.jp/material/files/group/30/R7dai1kaisinngikaigijiroku.pdf#page=1"
+            }
+          ]
+        },
+        {
+          "kind": "source_type",
+          "text": "PDF 2頁"
+        },
+        {
+          "kind": "excerpt",
+          "text": "埋蔵文化財に関する届出等件数 16 件（R６・R７）",
+          "links": [
+            {
+              "text": "PDF 2頁",
+              "url": "https://www.town.nose.osaka.jp/material/files/group/30/R7dai1kaisinngikaigijiroku.pdf#page=2"
+            }
+          ]
+        },
+        {
+          "kind": "note",
+          "text": "届出等の件数。 この抜粋から一般の事業者に対する該否の個別照会要請は確認できない。"
+        }
+      ]
     },
     {
       "municipality_code": "27341",
@@ -1221,16 +1255,45 @@
       "municipality_code": "27381",
       "municipality_name": "太子町",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-29",
       "heading_text": "27381　太子町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.town.taishi.osaka.jp/material/files/group/23/22757848.pdf#page=48",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "PDF本文確認・関連記載のみ"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "国指定史跡二子塚古墳保存活用計画（素案）",
+          "links": [
+            {
+              "text": "国指定史跡二子塚古墳保存活用計画（素案）",
+              "url": "https://www.town.taishi.osaka.jp/material/files/group/23/22757848.pdf#page=48"
+            }
+          ]
+        },
+        {
+          "kind": "source_type",
+          "text": "PDF 48頁"
+        },
+        {
+          "kind": "excerpt",
+          "text": "Ⅱ地区のうちⅡＢ地区は、今後周知の埋蔵文化財包蔵地の取り扱いとし、建築・土木工事など、土地の掘削を伴う行為を行う場合は、事前に発掘調査の届出・通知を行わなければならない。",
+          "links": [
+            {
+              "text": "PDF 48頁",
+              "url": "https://www.town.taishi.osaka.jp/material/files/group/23/22757848.pdf#page=48"
+            }
+          ]
+        },
+        {
+          "kind": "note",
+          "text": "特定地区の取扱いについての素案。 この抜粋から一般の事業者に対する該否の個別照会要請は確認できない。"
+        }
+      ]
     },
     {
       "municipality_code": "27382",

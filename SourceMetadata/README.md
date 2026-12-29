@@ -9,7 +9,7 @@
 | ファイル | 単位・件数 | キー |
 | --- | --- | --- |
 | `sources.csv` | 自治体内で重複しないURL、7,475件 | `source_id` |
-| `source_roles.csv` | 出典URLの役割・記録時の属性、9,872件 | `uid`, `source_id`, `source_role`, `legacy_table`, `legacy_row` の組合せ（同一行がある場合は元の記録を保持） |
+| `source_roles.csv` | 出典URLの役割・記録時の属性、10,013件 | `uid`, `source_id`, `source_role`, `legacy_table`, `legacy_row` の組合せ（同一行がある場合は元の記録を保持） |
 | `observations.csv` | 自治体別に収集した地図・手段等、1,788件 | `uid` |
 | `reference_documents.csv` | 法令・通知・都県の関連資料の資料別記録、20件 | `reference_id` |
 | `reference_links.csv` | 上記資料のリンク、28件 | `reference_id`, `link_role` |
@@ -31,7 +31,7 @@
 | フィールド | 内容 |
 | --- | --- |
 | uid, source_id | 自治体UID、出典カタログへの外部キー |
-| source_role | primary（主資料・探索先）、map_or_map_entry（地図・地図入口）、related / related_2 / related_3（関連資料）、prefecture_reference / prefecture_reference_2（都道府県資料）、prefecture_map（都道府県図）、map_supplement（地図補足）、collected_in_reclassification（再分類に使用した既収集URL）、additional_check（追加確認URL）、article93_evidence（93条権限根拠）、department_evidence（担当部局所属根拠）、prefecture_recheck（都道府県の再確認主資料）、prefecture_recheck_support（同補足資料）、municipality_pdf_recheck（市区町村PDFの再確認） |
+| source_role | primary（主資料・探索先）、map_or_map_entry（地図・地図入口）、related / related_2 / related_3（関連資料）、prefecture_reference / prefecture_reference_2（都道府県資料）、prefecture_map（都道府県図）、map_supplement（地図補足）、collected_in_reclassification（再分類に使用した既収集URL）、additional_check（追加確認URL）、article93_evidence（93条権限根拠）、department_evidence（担当部局所属根拠）、prefecture_recheck（都道府県の再確認主資料）、prefecture_recheck_support（同補足資料）、municipality_pdf_recheck（市区町村PDFの再確認）、municipality_pdf_attempt（自動取得未完了） |
 | source_title | 資料名（元の役割に対応する情報のみ） |
 | verification_status | その役割の資料確認区分（未記録なら空欄） |
 | checked_on | 当該記録の確認日。別段階の日付を補完しない |
@@ -81,6 +81,13 @@ reference_documentsはreference_id、uid（全国資料は空欄）、issuer_or_
 | change_flag, change_description | 追加・修正の記録の有無（1／0）と具体的な変更内容 |
 
 「原文未抽出」は初回JSONに `excerpt` がない状態。「関連記載のみ」は抜粋があるが該否の個別照会を呼びかける文を確認できない状態。いずれも資料の取得失敗や自治体全体の照会不要を示さない。
+
+### 自動取得結果の読み方
+
+- `municipality_pdf_recheck` で `acquisition_method=automatic` の場合、PDFファイルまたは公式PDFの抽出全文を入手した。別経路の全文取得やOCRの併用は `change_description` に記録する。
+- 「PDF自動抽出・該当抜粋なし」は収録対象を抽出テキスト中で特定できなかった状態。全ページの目視確認を意味しない。抜粋位置のない場合は `pdf_pages` を空欄とする。表題を確認できない場合は観測表の `pdf_title` を空欄とし、役割表では登録時の見出しを保持する。
+- `municipality_pdf_attempt` は自動取得を試みた記録。取得方法は試行した方法、`checked_on` は試行日、`acquisition_date` は空欄。手動取得対象を抽出する際は、同一の出典IDで以後に取得済みの明細がないか確認する。
+- 初回の分類は入力コミットの `Analysis/classification.csv` とUIDで照合する。確認状態から分類を推定しない。
 
 ## 結合例
 

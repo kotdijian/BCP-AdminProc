@@ -487,16 +487,21 @@
       "municipality_code": "07342",
       "municipality_name": "鏡石町",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-29",
       "heading_text": "07342　鏡石町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.town.kagamiishi.fukushima.jp/kurashi/files/2025/01/21/e7b8b578e7364d898c7713f62c5404b6_1.pdf#page=95",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "PDF自動抽出・該当抜粋なし"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "note",
+          "text": "PDFの抽出テキストから該否照会に関する記載を特定できなかった。図表・画像を含めた記載の有無は未確定。"
+        }
+      ]
     },
     {
       "municipality_code": "07344",
@@ -562,16 +567,21 @@
       "municipality_code": "07368",
       "municipality_name": "南会津町",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-29",
       "heading_text": "07368　南会津町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.town.minamiaizu.lg.jp/material/files/group/3/2021-04.pdf#page=6",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "PDF自動抽出・該当抜粋なし"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "note",
+          "text": "PDFの抽出テキストから該否照会に関する記載を特定できなかった。図表・画像を含めた記載の有無は未確定。"
+        }
+      ]
     },
     {
       "municipality_code": "07402",
@@ -763,16 +773,21 @@
       "municipality_code": "07444",
       "municipality_name": "三島町",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-29",
       "heading_text": "07444　三島町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.town.mishima.fukushima.jp/uploaded/attachment/3900.pdf#page=2",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "PDF自動抽出・該当抜粋なし"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "note",
+          "text": "PDFの抽出テキストから該否照会に関する記載を特定できなかった。図表・画像を含めた記載の有無は未確定。"
+        }
+      ]
     },
     {
       "municipality_code": "07445",
@@ -793,16 +808,21 @@
       "municipality_code": "07446",
       "municipality_name": "昭和村",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-29",
       "heading_text": "07446　昭和村（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.vill.showa.fukushima.jp/uploads/2024/05/20240508.pdf#page=3",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "PDF自動抽出・該当抜粋なし"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "note",
+          "text": "PDFの抽出テキストから該否照会に関する記載を特定できなかった。図表・画像を含めた記載の有無は未確定。"
+        }
+      ]
     },
     {
       "municipality_code": "07447",
@@ -984,16 +1004,21 @@
       "municipality_code": "07484",
       "municipality_name": "鮫川村",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-29",
       "heading_text": "07484　鮫川村（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.vill.samegawa.fukushima.jp/file/webook/pdf/r01/781.pdf#page=4",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "PDF自動抽出・該当抜粋なし"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "note",
+          "text": "PDFの抽出テキストから該否照会に関する記載を特定できなかった。図表・画像を含めた記載の有無は未確定。"
+        }
+      ]
     },
     {
       "municipality_code": "07501",
@@ -1336,16 +1361,45 @@
       "municipality_code": "07561",
       "municipality_name": "新地町",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-29",
       "heading_text": "07561　新地町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.shinchi-town.jp/uploaded/attachment/6538.pdf#page=1",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "PDF本文確認・関連記載のみ"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "復興交付金事業計画の個別事業の実績に関する評価様式 A-4-6",
+          "links": [
+            {
+              "text": "復興交付金事業計画の個別事業の実績に関する評価様式 A-4-6",
+              "url": "https://www.shinchi-town.jp/uploaded/attachment/6538.pdf#page=1"
+            }
+          ]
+        },
+        {
+          "kind": "source_type",
+          "text": "PDF 1頁"
+        },
+        {
+          "kind": "excerpt",
+          "text": "復興事業の円滑な推進と埋蔵文化財の適切な保護の両立を図るためには、事業着工前に遺跡の有無やその範囲・内容（種別や年代）等を明らかにすることが不可欠となる。",
+          "links": [
+            {
+              "text": "PDF 1頁",
+              "url": "https://www.shinchi-town.jp/uploaded/attachment/6538.pdf#page=1"
+            }
+          ]
+        },
+        {
+          "kind": "note",
+          "text": "復興事業の事業目的。 この抜粋から一般の事業者に対する該否の個別照会要請は確認できない。"
+        }
+      ]
     },
     {
       "municipality_code": "07564",

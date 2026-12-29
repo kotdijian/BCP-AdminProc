@@ -484,16 +484,21 @@
       "municipality_code": "42308",
       "municipality_name": "時津町",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-29",
       "heading_text": "42308　時津町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.town.togitsu.nagasaki.jp/material/files/group/21/kaigiroku20230802.pdf#page=6",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "PDF自動抽出・該当抜粋なし"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "note",
+          "text": "PDFの抽出テキストから該否照会に関する記載を特定できなかった。図表・画像を含めた記載の有無は未確定。"
+        }
+      ]
     },
     {
       "municipality_code": "42321",
@@ -559,16 +564,45 @@
       "municipality_code": "42391",
       "municipality_name": "佐々町",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-29",
       "heading_text": "42391　佐々町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.sazacho-nagasaki.jp/gikai/kiji0036115/3_6115_9723_up_8sox87bz.pdf#page=51",
         "additional_check_url": null,
-        "source_status": "照会文未確認"
+        "source_status": "PDF本文確認・関連記載のみ"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "令和7年第4回（12月）佐々町議会定例会（2日目）",
+          "links": [
+            {
+              "text": "令和7年第4回（12月）佐々町議会定例会（2日目）",
+              "url": "https://www.sazacho-nagasaki.jp/gikai/kiji0036115/3_6115_9723_up_8sox87bz.pdf#page=51"
+            }
+          ]
+        },
+        {
+          "kind": "source_type",
+          "text": "PDF 51頁"
+        },
+        {
+          "kind": "excerpt",
+          "text": "こちらは、開発業者より、埋蔵文化財包蔵地の該当確認依頼があっておりまして、当該開発地が埋蔵文化財包蔵地内又は隣接地でしたので、試掘をして埋蔵文化財がないか事前に確認をするものでございます。",
+          "links": [
+            {
+              "text": "PDF 51頁",
+              "url": "https://www.sazacho-nagasaki.jp/gikai/kiji0036115/3_6115_9723_up_8sox87bz.pdf#page=51"
+            }
+          ]
+        },
+        {
+          "kind": "note",
+          "text": "個別案件での照会と試掘についての答弁。 この抜粋から一般の事業者に対する該否の個別照会要請は確認できない。"
+        }
+      ]
     },
     {
       "municipality_code": "42411",
