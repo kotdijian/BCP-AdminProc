@@ -1,0 +1,138 @@
+{
+  "uid": "24561",
+  "query": [
+    "site:town.mihama.mie.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+    "site:town.mihama.mie.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+    "三重県 \"御浜町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+    "site:town.mihama.mie.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+  ],
+  "time": "2026-12-30T01:55:56+09:00",
+  "service": "web.run system2_search_query",
+  "searches": [
+    {
+      "query": "site:town.mihama.mie.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "time": "2026-12-30T01:55:56+09:00",
+      "count": 0,
+      "status": "zero"
+    },
+    {
+      "query": "site:town.mihama.mie.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "time": "2026-12-30T01:55:58+09:00",
+      "count": 4,
+      "status": "ok"
+    },
+    {
+      "query": "三重県 \"御浜町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "time": "2026-12-30T01:55:59+09:00",
+      "count": 2,
+      "status": "ok"
+    },
+    {
+      "query": "site:town.mihama.mie.jp (\"埋蔵文化財\" OR \"包蔵地\")",
+      "time": "2026-12-30T01:56:00+09:00",
+      "count": 0,
+      "status": "zero"
+    }
+  ],
+  "hits": [
+    {
+      "rank": 1,
+      "search": 2,
+      "position": 1,
+      "title": "# 基本構想（基本理念・将来像・基本目標）",
+      "url": "https://www.town.mihama.mie.jp/material/files/group/2/1103kouhou.pdf#page=7",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 2,
+      "search": 2,
+      "position": 2,
+      "title": "前期基本計画",
+      "url": "https://www.town.mihama.mie.jp/material/files/group/3/07dai6jimihamachousougoukeikakudaisannbuzennkikihonnkeikaku.pdf#page=9",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 3,
+      "search": 2,
+      "position": 3,
+      "title": "2.重点プロジェクトの展開",
+      "url": "https://www.town.mihama.mie.jp/material/files/group/3/06mihamasougoukeikaku-min.pdf#page=50",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 4,
+      "search": 2,
+      "position": 4,
+      "title": "年中みかんのとれるまち み は ま 広報 Public Relations Mihama 卒 業 お",
+      "url": "https://www.town.mihama.mie.jp/material/files/group/2/kouhou0804.pdf#page=6",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 5,
+      "search": 3,
+      "position": 1,
+      "title": "見出し不明 BC0541525X.pdf#page=33",
+      "url": "https://repository.nabunken.go.jp/dspace/bitstream/11177/8304/1/BC0541525X.pdf#page=33",
+      "old": false,
+      "domain": false,
+      "score": 13,
+      "reason": "他地域の手引き目録"
+    },
+    {
+      "rank": 6,
+      "search": 3,
+      "position": 2,
+      "title": "<table id=\"e1\">",
+      "url": "https://www.pref.mie.lg.jp/common/content/000847195.pdf#page=56",
+      "old": false,
+      "domain": false,
+      "score": 1,
+      "reason": "別ドメイン・優先外"
+    }
+  ],
+  "views": [
+    {
+      "rank": 5,
+      "time": "2026-12-30T01:56:01+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "count": 6,
+  "status": "ok",
+  "links": {
+    "root": {
+      "url": "https://www.town.mihama.mie.jp/soshikikarasagasu/somuka/gyoseijoho/2/174.html",
+      "time": "2026-12-30T01:55:56+09:00",
+      "method": "curl",
+      "status": "ok",
+      "http": 200,
+      "redirect": "https://www.town.mihama.mie.jp/soshikikarasagasu/somuka/gyoseijoho/2/174.html",
+      "sha256": "2db56d5e88df001928c862c74a9633039c8514a14b961430fd3e97edbab9d643",
+      "content_type": "text/html",
+      "ocr_pages": [],
+      "curl_code": 0
+    },
+    "candidates": []
+  },
+  "decision": {
+    "note": "再探索6件（延べ）。他地域の手引き目録。該否案内の原文は未採録。"
+  }
+}

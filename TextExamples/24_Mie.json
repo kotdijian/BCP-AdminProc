@@ -478,7 +478,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.kisosaki.lg.jp/soshiki_list.html",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },
@@ -580,7 +580,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.kawagoe.mie.jp/gyousei/soshiki/1002270/1002281.html",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },
@@ -796,7 +796,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.taiki.mie.jp/soshiki/somukikaku/gyomu/yakuba_madoguchi/461.html",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },
@@ -840,7 +840,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.mie-kihoku.lg.jp/2023/04/01/1196/",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },
@@ -855,7 +855,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.mihama.mie.jp/soshikikarasagasu/somuka/gyoseijoho/2/174.html",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },

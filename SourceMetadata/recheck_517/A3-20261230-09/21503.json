@@ -1,0 +1,229 @@
+{
+  "uid": "21503",
+  "query": [
+    "site:kawabe-gifu.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+    "site:kawabe-gifu.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+    "岐阜県 \"川辺町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+    "site:kawabe-gifu.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+  ],
+  "time": "2026-12-30T01:55:56+09:00",
+  "service": "web.run system2_search_query",
+  "searches": [
+    {
+      "query": "site:kawabe-gifu.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "time": "2026-12-30T01:55:56+09:00",
+      "count": 1,
+      "status": "ok"
+    },
+    {
+      "query": "site:kawabe-gifu.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "time": "2026-12-30T01:55:58+09:00",
+      "count": 3,
+      "status": "ok"
+    },
+    {
+      "query": "岐阜県 \"川辺町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "time": "2026-12-30T01:55:59+09:00",
+      "count": 3,
+      "status": "ok"
+    },
+    {
+      "query": "site:kawabe-gifu.jp (\"埋蔵文化財\" OR \"包蔵地\")",
+      "time": "2026-12-30T01:56:00+09:00",
+      "count": 5,
+      "status": "ok"
+    }
+  ],
+  "hits": [
+    {
+      "rank": 1,
+      "search": 1,
+      "position": 1,
+      "title": "様式第１号（第５条関係）",
+      "url": "https://www.kawabe-gifu.jp/wp-content/uploads/2018/01/%E5%B7%9D%E8%BE%BA%E7%94%BA%E9%96%8B%E7%99%BA%E4%BA%8B%E6%A5%AD%E6%8C%87%E5%B0%8E%E8%A6%81%E7%B6%B1%E7%94%B3%E8%AB%8B%E6%A7%98%E5%BC%8F.pdf#page=10",
+      "old": false,
+      "domain": true,
+      "score": 9,
+      "reason": "別サイト掲載基準・工事中発見時の条項"
+    },
+    {
+      "rank": 2,
+      "search": 2,
+      "position": 1,
+      "title": "様式第１号（第５条関係）",
+      "url": "https://www.kawabe-gifu.jp/wp-content/uploads/2018/01/%E5%B7%9D%E8%BE%BA%E7%94%BA%E9%96%8B%E7%99%BA%E4%BA%8B%E6%A5%AD%E6%8C%87%E5%B0%8E%E8%A6%81%E7%B6%B1%E7%94%B3%E8%AB%8B%E6%A7%98%E5%BC%8F.pdf#page=10",
+      "old": false,
+      "domain": true,
+      "score": 9,
+      "reason": "重複"
+    },
+    {
+      "rank": 3,
+      "search": 2,
+      "position": 2,
+      "title": "第５次川辺町総合計画 後期基本計画 構成",
+      "url": "https://www.kawabe-gifu.jp/wp-content/uploads/2019/05/koukikeikakukosshi.pdf#page=1",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 4,
+      "search": 2,
+      "position": 3,
+      "title": "川 辺 町 一 般 会 計 予 算",
+      "url": "https://www.kawabe-gifu.jp/wp-content/uploads/2026/03/R8tousyoyosannippann.pdf#page=29",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 5,
+      "search": 3,
+      "position": 1,
+      "title": "（3）開発事業により発生が予想されるテレビ等の電波障害及び井戸水等の枯渇については、事前に調査を行い、障害発生の恐れがあるときは、必要な措置を講ずるものとする。",
+      "url": "https://demo-kawabe.wikii.jp/wp-content/uploads/2013/01/%E5%B7%9D%E8%BE%BA%E7%94%BA%E5%9C%9F%E5%9C%B0%E9%96%8B%E7%99%BA%E5%9F%BA%E6%BA%96.pdf#page=2",
+      "old": false,
+      "domain": false,
+      "score": 13,
+      "reason": "別サイト掲載基準・工事中発見時の条項"
+    },
+    {
+      "rank": 6,
+      "search": 3,
+      "position": 2,
+      "title": "昭和54年度教育委員会事務局 - 岐阜県公式ホームページ（歴史資料館）",
+      "url": "https://www.pref.gifu.lg.jp/page/2235.html",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 7,
+      "search": 3,
+      "position": 3,
+      "title": "固定給25万円以上、400万円以上の転職・求人情報｜リクナビNEXTで転職",
+      "url": "https://next.rikunabi.com/job_search/prf-038/sal-over400/",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 8,
+      "search": 4,
+      "position": 1,
+      "title": "<table id=\"e1\">",
+      "url": "https://www.kawabe-gifu.jp/wp-content/uploads/2025/05/%E7%94%A8%E9%80%94%E5%9C%B0%E5%9F%9F%E3%81%A8%E5%90%84%E7%A8%AE%E5%88%B6%E9%99%90%E3%81%AE%E4%B8%80%E8%A6%A7%E8%A1%A8%E3%80%802025.4.10-1.pdf#page=2",
+      "old": false,
+      "domain": true,
+      "score": 9,
+      "reason": "一覧表の内容・有無・確認先の順。別サイト掲載の土地開発基準は現行性未確認のため不採用。"
+    },
+    {
+      "rank": 9,
+      "search": 4,
+      "position": 2,
+      "title": "<table id=\"e1\">",
+      "url": "https://www.kawabe-gifu.jp/wp-content/uploads/2025/01/%E7%94%A8%E9%80%94%E5%9C%B0%E5%9F%9F%E3%81%A8%E5%90%84%E7%A8%AE%E5%88%B6%E9%99%90%E3%81%AE%E4%B8%80%E8%A6%A7%E8%A1%A8%E3%80%802025.1.9.pdf#page=2",
+      "old": false,
+      "domain": true,
+      "score": 9,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 10,
+      "search": 4,
+      "position": 3,
+      "title": "川辺町の用途地域と各種制限",
+      "url": "https://www.kawabe-gifu.jp/wp-content/uploads/2025/04/%E7%94%A8%E9%80%94%E5%9C%B0%E5%9F%9F%E3%81%A8%E5%90%84%E7%A8%AE%E5%88%B6%E9%99%90%E3%81%AE%E4%B8%80%E8%A6%A7%E8%A1%A8%E3%80%802025.4.10.pdf#page=2",
+      "old": false,
+      "domain": true,
+      "score": 9,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 11,
+      "search": 4,
+      "position": 4,
+      "title": "様式第１号（第５条関係）",
+      "url": "https://www.kawabe-gifu.jp/wp-content/uploads/2018/01/%E5%B7%9D%E8%BE%BA%E7%94%BA%E9%96%8B%E7%99%BA%E4%BA%8B%E6%A5%AD%E6%8C%87%E5%B0%8E%E8%A6%81%E7%B6%B1%E7%94%B3%E8%AB%8B%E6%A7%98%E5%BC%8F.pdf#page=10",
+      "old": false,
+      "domain": true,
+      "score": 9,
+      "reason": "重複"
+    },
+    {
+      "rank": 12,
+      "search": 4,
+      "position": 5,
+      "title": "広報かわべ　No.104　　　　　　　　　昭和52年11月1日発行",
+      "url": "https://www.kawabe-gifu.jp/wp-content/uploads/2015/09/197711_104.pdf#page=11",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "表示情報による選定外"
+    }
+  ],
+  "views": [
+    {
+      "rank": 5,
+      "time": "2026-12-30T01:56:01+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    },
+    {
+      "rank": 1,
+      "time": "2026-12-30T01:56:01+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    },
+    {
+      "rank": 8,
+      "time": "2026-12-30T01:56:01+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "count": 12,
+  "status": "ok",
+  "links": {
+    "root": {
+      "url": "https://www.kawabe-gifu.jp/?page_id=827&sosiki=gakusyu",
+      "time": "2026-12-30T01:55:56+09:00",
+      "method": "curl",
+      "status": "ok",
+      "http": 200,
+      "redirect": "https://www.kawabe-gifu.jp/",
+      "sha256": "a49c26760023dd371dcd1044dd8c2634df8ad92e2f4f508ab3fd502694c5ffca",
+      "content_type": "text/html",
+      "ocr_pages": [],
+      "curl_code": 0
+    },
+    "candidates": []
+  },
+  "decision": {
+    "rank": 8,
+    "title": "川辺町の用途地域と各種制限（令和7年4月10日作成）",
+    "quote": "＊埋蔵文化財 | 要確認 | 川辺町教育委員会 生涯学習課　53-2623",
+    "note": "一覧表の内容・有無・確認先の順。別サイト掲載の土地開発基準は現行性未確認のため不採用。"
+  }
+}

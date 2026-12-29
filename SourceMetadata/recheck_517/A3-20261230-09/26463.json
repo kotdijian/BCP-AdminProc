@@ -1,0 +1,171 @@
+{
+  "uid": "26463",
+  "query": [
+    "site:town.ine.kyoto.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+    "site:town.ine.kyoto.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+    "京都府 \"伊根町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+    "site:town.ine.kyoto.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+  ],
+  "time": "2026-12-30T01:55:56+09:00",
+  "service": "web.run system2_search_query",
+  "searches": [
+    {
+      "query": "site:town.ine.kyoto.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "time": "2026-12-30T01:55:56+09:00",
+      "count": 0,
+      "status": "zero"
+    },
+    {
+      "query": "site:town.ine.kyoto.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "time": "2026-12-30T01:55:58+09:00",
+      "count": 1,
+      "status": "ok"
+    },
+    {
+      "query": "京都府 \"伊根町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "time": "2026-12-30T01:55:59+09:00",
+      "count": 3,
+      "status": "ok"
+    },
+    {
+      "query": "site:town.ine.kyoto.jp (\"埋蔵文化財\" OR \"包蔵地\")",
+      "time": "2026-12-30T01:56:00+09:00",
+      "count": 3,
+      "status": "ok"
+    }
+  ],
+  "hits": [
+    {
+      "rank": 1,
+      "search": 2,
+      "position": 1,
+      "title": "# 現状変更行為に係る手続き要領",
+      "url": "https://www.town.ine.kyoto.jp/material/files/group/8/H28tetudukikyouryou.pdf#page=1",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 2,
+      "search": 3,
+      "position": 1,
+      "title": "京都府埋蔵文化財情報 - 京都府埋蔵文化財調査研究センター",
+      "url": "https://expydoc.com/doc/7381433/%E4%BA%AC%E9%83%BD%E5%BA%9C%E5%9F%8B%E8%94%B5%E6%96%87%E5%8C%96%E8%B2%A1%E6%83%85%E5%A0%B1---%E4%BA%AC%E9%83%BD%E5%BA%9C%E5%9F%8B%E8%94%B5%E6%96%87%E5%8C%96%E8%B2%A1%E8%AA%BF%E6%9F%BB%E7%A0%94%E7%A9%B6%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC",
+      "old": false,
+      "domain": false,
+      "score": 5,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 3,
+      "search": 3,
+      "position": 2,
+      "title": "京都府埋蔵文化財情報 - 京都府埋蔵文化財調査研究センター",
+      "url": "https://expydoc.com/doc/7522458/%E4%BA%AC%E9%83%BD%E5%BA%9C%E5%9F%8B%E8%94%B5%E6%96%87%E5%8C%96%E8%B2%A1%E6%83%85%E5%A0%B1---%E4%BA%AC%E9%83%BD%E5%BA%9C%E5%9F%8B%E8%94%B5%E6%96%87%E5%8C%96%E8%B2%A1%E8%AA%BF%E6%9F%BB%E7%A0%94%E7%A9%B6%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC",
+      "old": false,
+      "domain": false,
+      "score": 5,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 4,
+      "search": 3,
+      "position": 3,
+      "title": "随意契約公表（令和8年5月分）／京都府ホームページ",
+      "url": "https://www.pref.kyoto.jp/kaikei/zuikei0806.html",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 5,
+      "search": 4,
+      "position": 1,
+      "title": "第２章 災害応急対策計画",
+      "url": "https://www.town.ine.kyoto.jp/material/files/group/2/bousaikeikakusoan2.pdf#page=189",
+      "old": false,
+      "domain": true,
+      "score": 9,
+      "reason": "既知包蔵地の被災後の復旧協議・保存行為"
+    },
+    {
+      "rank": 6,
+      "search": 4,
+      "position": 2,
+      "title": "【伊根町伊根浦伝統的建造物群保存地区関係例規集",
+      "url": "https://www.town.ine.kyoto.jp/material/files/group/8/reikisyuu.pdf#page=22",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "既知包蔵地の被災後の復旧協議・保存行為"
+    },
+    {
+      "rank": 7,
+      "search": 4,
+      "position": 3,
+      "title": "（１）河川法（昭和３９年法律第１６７",
+      "url": "https://www.town.ine.kyoto.jp/material/files/group/8/H28tetudukikyouryou.pdf#page=4",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "既知包蔵地の被災後の復旧協議・保存行為"
+    }
+  ],
+  "views": [
+    {
+      "rank": 5,
+      "time": "2026-12-30T01:56:01+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    },
+    {
+      "rank": 6,
+      "time": "2026-12-30T01:56:01+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    },
+    {
+      "rank": 7,
+      "time": "2026-12-30T01:56:01+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "count": 7,
+  "status": "ok",
+  "links": {
+    "root": {
+      "url": "https://www.town.ine.kyoto.jp/soshiki/kyoikuiinkai/2/index.html",
+      "time": "2026-12-30T01:55:56+09:00",
+      "method": "curl",
+      "status": "ok",
+      "http": 200,
+      "redirect": "https://www.town.ine.kyoto.jp/soshiki/kyoikuiinkai/2/index.html",
+      "sha256": "f2971062aa61e42b4b9fa537ec49fb90f6435348b1424ce9ebc08aca2136e606",
+      "content_type": "text/html",
+      "ocr_pages": [],
+      "curl_code": 0
+    },
+    "candidates": []
+  },
+  "decision": {
+    "note": "再探索7件（延べ）。既知包蔵地の被災後の復旧協議・保存行為。該否案内の原文は未採録。"
+  }
+}

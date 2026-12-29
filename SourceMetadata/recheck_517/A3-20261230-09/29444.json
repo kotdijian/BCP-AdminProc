@@ -1,0 +1,259 @@
+{
+  "uid": "29444",
+  "query": [
+    "site:vill.kurotaki.nara.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+    "site:vill.kurotaki.nara.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+    "奈良県 \"黒滝村\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+    "site:vill.kurotaki.nara.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+  ],
+  "time": "2026-12-30T01:55:56+09:00",
+  "service": "web.run system2_search_query",
+  "searches": [
+    {
+      "query": "site:vill.kurotaki.nara.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "time": "2026-12-30T01:55:56+09:00",
+      "count": 4,
+      "status": "ok"
+    },
+    {
+      "query": "site:vill.kurotaki.nara.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "time": "2026-12-30T01:55:58+09:00",
+      "count": 0,
+      "status": "zero"
+    },
+    {
+      "query": "奈良県 \"黒滝村\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "time": "2026-12-30T01:55:59+09:00",
+      "count": 3,
+      "status": "ok"
+    },
+    {
+      "query": "site:vill.kurotaki.nara.jp (\"埋蔵文化財\" OR \"包蔵地\")",
+      "time": "2026-12-30T01:56:00+09:00",
+      "count": 3,
+      "status": "ok"
+    }
+  ],
+  "hits": [
+    {
+      "rank": 1,
+      "search": 1,
+      "position": 1,
+      "title": "令和６・７年度入札参加資格審査申請（村外物品役務等）",
+      "url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2025/06/%E3%80%90%E6%9A%AB%E5%AE%9A%E7%89%88%E3%80%91R6-4%E3%80%90%E5%85%A5%E5%8A%9B%E3%83%BB%E9%96%B2%E8%A6%A7%E7%94%A8%E3%80%91%E5%85%A5%E6%9C%AD%E5%8F%82%E5%8A%A0%E8%B3%87%E6%A0%BC%E8%80%85%E5%90%8D%E7%B0%BF%EF%BC%88%E7%89%A9%E5%93%81%E5%BD%B9%E5%8B%99%EF%BC%89%E6%9D%91%E5%A4%9620250613.pdf#page=16",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "入札業種区分"
+    },
+    {
+      "rank": 2,
+      "search": 1,
+      "position": 2,
+      "title": "# 令和６・７年度入札参加資格審査申請（村外物品役務等）",
+      "url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2025/01/R6-4%E3%80%90%E5%85%A5%E5%8A%9B%E3%83%BB%E9%96%B2%E8%A6%A7%E7%94%A8%E3%80%91%E5%85%A5%E6%9C%AD%E5%8F%82%E5%8A%A0%E8%B3%87%E6%A0%BC%E8%80%85%E5%90%8D%E7%B0%BF%EF%BC%88%E7%89%A9%E5%93%81%E5%BD%B9%E5%8B%99%EF%BC%89%E6%9D%91%E5%A4%9620250106.pdf#page=16",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "入札業種区分"
+    },
+    {
+      "rank": 3,
+      "search": 1,
+      "position": 3,
+      "title": "令和４・５年度入札参加資格審査申請（村外物品役務等）",
+      "url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2017/04/f2deb3066697abaf34608d3f0d218dde-1.pdf#page=7",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "入札業種区分"
+    },
+    {
+      "rank": 4,
+      "search": 1,
+      "position": 4,
+      "title": "令和６・７年度入札参加資格審査申請（村外物品役務等）",
+      "url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2025/06/%E3%80%90%E6%9A%AB%E5%AE%9A%E7%89%88%E3%80%91R6-4%E3%80%90%E5%85%A5%E5%8A%9B%E3%83%BB%E9%96%B2%E8%A6%A7%E7%94%A8%E3%80%91%E5%85%A5%E6%9C%AD%E5%8F%82%E5%8A%A0%E8%B3%87%E6%A0%BC%E8%80%85%E5%90%8D%E7%B0%BF%EF%BC%88%E7%89%A9%E5%93%81%E5%BD%B9%E5%8B%99%EF%BC%89%E6%9D%91%E5%A4%9620250613.pdf#page=26",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 5,
+      "search": 3,
+      "position": 1,
+      "title": "前期基本計画（素案） （ファイル名：zenki_keikaku サイズ",
+      "url": "https://expydoc.com/doc/12065766/%E5%89%8D%E6%9C%9F%E5%9F%BA%E6%9C%AC%E8%A8%88%E7%94%BB%EF%BC%88%E7%B4%A0%E6%A1%88%EF%BC%89-%EF%BC%88%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E5%90%8D%EF%BC%9Azenki_keikaku-%E3%82%B5%E3%82%A4%E3%82%BA",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 6,
+      "search": 3,
+      "position": 2,
+      "title": "目次・本編（PDF：6138KB）",
+      "url": "https://happylibus.com/doc/171331/%E7%9B%AE%E6%AC%A1%E3%83%BB%E6%9C%AC%E7%B7%A8%EF%BC%88pdf%EF%BC%9A6138kb%EF%BC%89",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 7,
+      "search": 3,
+      "position": 3,
+      "title": "我が国の文化政策",
+      "url": "https://happylibus.com/doc/156702/%E6%88%91%E3%81%8C%E5%9B%BD%E3%81%AE%E6%96%87%E5%8C%96%E6%94%BF%E7%AD%96",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 8,
+      "search": 4,
+      "position": 1,
+      "title": "# 令和６・７年度入札参加資格審査申請（村外物品役務等）",
+      "url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2025/01/R6-4%E3%80%90%E5%85%A5%E5%8A%9B%E3%83%BB%E9%96%B2%E8%A6%A7%E7%94%A8%E3%80%91%E5%85%A5%E6%9C%AD%E5%8F%82%E5%8A%A0%E8%B3%87%E6%A0%BC%E8%80%85%E5%90%8D%E7%B0%BF%EF%BC%88%E7%89%A9%E5%93%81%E5%BD%B9%E5%8B%99%EF%BC%89%E6%9D%91%E5%A4%9620250106.pdf#page=11",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 9,
+      "search": 4,
+      "position": 2,
+      "title": "令和６・７年度入札参加資格審査申請（村外物品役務等）",
+      "url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2025/06/%E3%80%90%E6%9A%AB%E5%AE%9A%E7%89%88%E3%80%91R6-4%E3%80%90%E5%85%A5%E5%8A%9B%E3%83%BB%E9%96%B2%E8%A6%A7%E7%94%A8%E3%80%91%E5%85%A5%E6%9C%AD%E5%8F%82%E5%8A%A0%E8%B3%87%E6%A0%BC%E8%80%85%E5%90%8D%E7%B0%BF%EF%BC%88%E7%89%A9%E5%93%81%E5%BD%B9%E5%8B%99%EF%BC%89%E6%9D%91%E5%A4%9620250613.pdf#page=26",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "重複"
+    },
+    {
+      "rank": 10,
+      "search": 4,
+      "position": 3,
+      "title": "令和４・５年度入札参加資格審査申請（村外物品役務等）",
+      "url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2017/04/f2deb3066697abaf34608d3f0d218dde-1.pdf#page=2",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "表示情報による選定外"
+    }
+  ],
+  "views": [
+    {
+      "rank": 1,
+      "time": "2026-12-30T01:56:01+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    },
+    {
+      "rank": 2,
+      "time": "2026-12-30T01:56:01+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    },
+    {
+      "rank": 3,
+      "time": "2026-12-30T01:56:01+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "count": 10,
+  "status": "ok",
+  "links": {
+    "root": {
+      "url": "https://www.vill.kurotaki.nara.jp/kurasi/lifelong_learning/",
+      "time": "2026-12-30T01:55:56+09:00",
+      "method": "curl",
+      "status": "ok",
+      "http": 200,
+      "redirect": "https://www.vill.kurotaki.nara.jp/kurasi/lifelong_learning/",
+      "sha256": "03113d5b6db256f876abc5caeb9c639d63150227a7ba4c6fb4bf7dd9de36594c",
+      "content_type": "text/html",
+      "ocr_pages": [],
+      "curl_code": 0
+    },
+    "candidates": [
+      {
+        "url": "https://www.vill.kurotaki.nara.jp/kurasi_cat/kyoiku/",
+        "label": "教育・文化財",
+        "priority": 1,
+        "old": false,
+        "fetch": {
+          "url": "https://www.vill.kurotaki.nara.jp/kurasi_cat/kyoiku/",
+          "time": "2026-12-30T01:56:00+09:00",
+          "method": "curl",
+          "status": "ok",
+          "http": 200,
+          "redirect": "https://www.vill.kurotaki.nara.jp/kurasi_cat/kyoiku/",
+          "sha256": "08976b9e5563f47bcc117a517d0b810f1ebafb5eb9b30e5665a46923d0927664",
+          "content_type": "text/html",
+          "ocr_pages": [],
+          "curl_code": 0,
+          "matches": 0
+        },
+        "reason": "関連語未検出"
+      },
+      {
+        "url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2023/01/R08募集ちらし（広報3月号折込）パート3.pdf",
+        "label": "令和８年度 生涯学習講座申込書",
+        "priority": 1,
+        "old": false,
+        "fetch": {
+          "url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2023/01/R08募集ちらし（広報3月号折込）パート3.pdf",
+          "time": "2026-12-30T01:56:04+09:00",
+          "method": "curl + pdftotext -layout",
+          "status": "ok",
+          "http": 200,
+          "redirect": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2023/01/R08募集ちらし（広報3月号折込）パート3.pdf",
+          "sha256": "632de6446ddb21649a9b62557feacd6eea939d64047fc8ded129d93f3bbf4107",
+          "content_type": "application/pdf",
+          "ocr_pages": [],
+          "curl_code": 0,
+          "matches": 0
+        },
+        "reason": "関連語未検出"
+      },
+      {
+        "url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2023/01/R08年間計画表.pdf",
+        "label": "令和８年度 生涯学習講座年間計画表",
+        "priority": 1,
+        "old": false,
+        "reason": "候補上限外"
+      },
+      {
+        "url": "https://www.vill.kurotaki.nara.jp/kurasi_cat/kyoiku",
+        "label": "教育・文化財",
+        "priority": 1,
+        "old": false,
+        "reason": "候補上限外"
+      }
+    ]
+  },
+  "decision": {
+    "note": "再探索10件（延べ）。入札業種区分。該否案内の原文は未採録。"
+  }
+}

@@ -1,0 +1,247 @@
+{
+  "uid": "24344",
+  "query": [
+    "site:town.kawagoe.mie.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+    "site:town.kawagoe.mie.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+    "三重県 \"川越町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+    "site:town.kawagoe.mie.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+  ],
+  "time": "2026-12-30T01:55:56+09:00",
+  "service": "web.run system2_search_query",
+  "searches": [
+    {
+      "query": "site:town.kawagoe.mie.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "time": "2026-12-30T01:55:56+09:00",
+      "count": 2,
+      "status": "ok"
+    },
+    {
+      "query": "site:town.kawagoe.mie.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "time": "2026-12-30T01:55:58+09:00",
+      "count": 2,
+      "status": "ok"
+    },
+    {
+      "query": "三重県 \"川越町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "time": "2026-12-30T01:55:59+09:00",
+      "count": 4,
+      "status": "ok"
+    },
+    {
+      "query": "site:town.kawagoe.mie.jp (\"埋蔵文化財\" OR \"包蔵地\")",
+      "time": "2026-12-30T01:56:00+09:00",
+      "count": 4,
+      "status": "ok"
+    }
+  ],
+  "hits": [
+    {
+      "rank": 1,
+      "search": 1,
+      "position": 1,
+      "title": "（法令に基づく処分整理表）",
+      "url": "https://www.town.kawagoe.mie.jp/_res/projects/default_project/_page_/001/003/566/hourei_ichiran_r6.9.pdf#page=21",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "仕様・処分権限等"
+    },
+    {
+      "rank": 2,
+      "search": 1,
+      "position": 2,
+      "title": "# 特記仕様書（改修）",
+      "url": "https://www.town.kawagoe.mie.jp/_res/projects/default_project/_page_/001/001/901/zumen_hokubu_re.pdf#page=2",
+      "old": false,
+      "domain": true,
+      "score": 9,
+      "reason": "仕様・処分権限等"
+    },
+    {
+      "rank": 3,
+      "search": 2,
+      "position": 1,
+      "title": "Microsoft Word - 00_表紙　目次.doc",
+      "url": "https://www.town.kawagoe.mie.jp/_res/projects/default_project/_page_/001/002/092/midori_plan.pdf#page=57",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "仕様・処分権限等"
+    },
+    {
+      "rank": 4,
+      "search": 2,
+      "position": 2,
+      "title": "川越町役場｜三重県川越町公式サイト",
+      "url": "https://www.town.kawagoe.mie.jp/gyousei/shisetsu/1002483/1002049.html",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 5,
+      "search": 3,
+      "position": 1,
+      "title": "四日市港緑地・公園内屋外トイレ改修工事（その２）",
+      "url": "https://www.yokkaichi-port.or.jp/nyusatu/kouji/r3-65toire%282%2913.pdf#page=24",
+      "old": false,
+      "domain": false,
+      "score": 6,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 6,
+      "search": 3,
+      "position": 2,
+      "title": "電気設備工事特記仕様書",
+      "url": "https://www.yokkaichi-port.or.jp/nyusatu/kouji/r4-38Tankuzousetsu11.pdf#page=1",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 7,
+      "search": 3,
+      "position": 3,
+      "title": "# 電気設備工事特記仕様書",
+      "url": "https://www.yokkaichi-port.or.jp/nyusatu/kouji/r3-91turitenjyo12.pdf#page=14",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 8,
+      "search": 3,
+      "position": 4,
+      "title": "レイヤー図鑑｜MAPRISE が重ねて見られる地図レイヤー | MAPRISE",
+      "url": "https://maprise.jp/ja/layers/",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 9,
+      "search": 4,
+      "position": 1,
+      "title": "土 | 所 在 地 地 目 （ 公 簿 ／ 現 況 ） | 三重郡川越町大字豊田字古",
+      "url": "https://www.town.kawagoe.mie.jp/_res/projects/default_project/_page_/001/003/727/12.pdf#page=1",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 10,
+      "search": 4,
+      "position": 2,
+      "title": "# 特記仕様書（改修）",
+      "url": "https://www.town.kawagoe.mie.jp/_res/projects/default_project/_page_/001/001/901/zumen_hokubu_re.pdf#page=2",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "重複"
+    },
+    {
+      "rank": 11,
+      "search": 4,
+      "position": 3,
+      "title": "（法令に基づく処分整理表）",
+      "url": "https://www.town.kawagoe.mie.jp/_res/projects/default_project/_page_/001/003/566/hourei_ichiran_r6.9.pdf#page=21",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "重複"
+    },
+    {
+      "rank": 12,
+      "search": 4,
+      "position": 4,
+      "title": "Microsoft Word - 00_表紙　目次.doc",
+      "url": "https://www.town.kawagoe.mie.jp/_res/projects/default_project/_page_/001/002/092/midori_plan.pdf#page=57",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "重複"
+    }
+  ],
+  "views": [
+    {
+      "rank": 2,
+      "time": "2026-12-30T01:56:01+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    },
+    {
+      "rank": 1,
+      "time": "2026-12-30T01:56:01+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    },
+    {
+      "rank": 3,
+      "time": "2026-12-30T01:56:01+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "count": 12,
+  "status": "ok",
+  "links": {
+    "root": {
+      "url": "https://www.town.kawagoe.mie.jp/gyousei/soshiki/1002270/1002281.html",
+      "time": "2026-12-30T01:55:56+09:00",
+      "method": "curl",
+      "status": "ok",
+      "http": 200,
+      "redirect": "https://www.town.kawagoe.mie.jp/gyousei/soshiki/1002270/1002281.html",
+      "sha256": "1f7660b04cd3093708e76a88e2dbbce081b3ac1b4294eeeb8865f98a16840963",
+      "content_type": "text/html",
+      "ocr_pages": [],
+      "curl_code": 0
+    },
+    "candidates": [
+      {
+        "url": "https://www.town.kawagoe.mie.jp/kosodate-kyoiku/shogaikyoiku/index.html",
+        "label": "生涯学習",
+        "priority": 1,
+        "old": false,
+        "fetch": {
+          "url": "https://www.town.kawagoe.mie.jp/kosodate-kyoiku/shogaikyoiku/index.html",
+          "time": "2026-12-30T01:56:01+09:00",
+          "method": "curl",
+          "status": "ok",
+          "http": 200,
+          "redirect": "https://www.town.kawagoe.mie.jp/kosodate-kyoiku/shogaikyoiku/index.html",
+          "sha256": "1ea748bd9d9ad7cc62a032ce8f036f5c26738e15e9893209c48755a0bc9b6888",
+          "content_type": "text/html",
+          "ocr_pages": [],
+          "curl_code": 0,
+          "matches": 0
+        },
+        "reason": "関連語未検出"
+      }
+    ]
+  },
+  "decision": {
+    "note": "再探索12件（延べ）。仕様・処分権限等。該否案内の原文は未採録。"
+  }
+}

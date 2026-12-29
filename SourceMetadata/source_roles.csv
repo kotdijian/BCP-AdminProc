@@ -5266,6 +5266,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 21503,21503-S0002,prefecture_reference,,,,additional_39,601,0,,unknown,
 21503,21503-S0003,article93_evidence,,未確認,2026-12-29,reclassified_municipality,944,0,,unknown,
 21503,21503-S0004,department_evidence,,公式資料・機械抽出暫定,2026-12-29,reclassified_municipality,944,0,,unknown,
+21503,21503-S0004,additional_check,川辺町の用途地域と各種制限（令和7年4月10日作成）,再検索・原文収録,2026-12-30,,,1,A3-20261230-09 一覧表の内容・有無・確認先の順。別サイト掲載の土地開発基準は現行性未確認のため不採用。,automatic,2026-12-30
 21504,21504-S0001,prefecture_reference,,,,additional_39,602,0,,unknown,
 21504,21504-S0002,article93_evidence,,未確認,2026-12-29,reclassified_municipality,945,0,,unknown,
 21505,21505-S0001,primary,埋蔵文化財の確認/八百津町,本文抽出・暫定,2026-12-28,additional_39,603,0,,unknown,

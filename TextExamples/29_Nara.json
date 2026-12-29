@@ -923,7 +923,7 @@
       "source_catalog": {
         "collected_url": "https://www.town.shimoichi.lg.jp/soshiki/2-1-0-0-0_1.html",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },
@@ -938,7 +938,7 @@
       "source_catalog": {
         "collected_url": "https://www.vill.kurotaki.nara.jp/kurasi/lifelong_learning/",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（取得したテキストの範囲で対象語未検出）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },

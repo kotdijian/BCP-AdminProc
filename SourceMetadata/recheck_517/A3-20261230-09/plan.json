@@ -1,0 +1,125 @@
+{
+  "batch_id": "A3-20261230-09",
+  "base": "101d8d0639342313c051538608096f9f3f11a0ec",
+  "group": "A3",
+  "scope": "4式各上位5件。前回取得URLを照合し未取得の公式案内・添付・様式を優先。登録先のリンクも調査し、検索候補を最大3件開き、必要時にリンクや該当頁を追跡。検索断片のみでは採録しない。",
+  "queries": {
+    "21503": [
+      "site:kawabe-gifu.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "site:kawabe-gifu.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "岐阜県 \"川辺町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "site:kawabe-gifu.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+    ],
+    "22344": [
+      "site:fuji-oyama.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "site:fuji-oyama.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "静岡県 \"小山町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "site:fuji-oyama.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+    ],
+    "24303": [
+      "site:town.kisosaki.lg.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "site:town.kisosaki.lg.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "三重県 \"木曽岬町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "site:town.kisosaki.lg.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+    ],
+    "24344": [
+      "site:town.kawagoe.mie.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "site:town.kawagoe.mie.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "三重県 \"川越町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "site:town.kawagoe.mie.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+    ],
+    "24471": [
+      "site:town.taiki.mie.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "site:town.taiki.mie.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "三重県 \"大紀町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "site:town.taiki.mie.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+    ],
+    "24543": [
+      "site:town.mie-kihoku.lg.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "site:town.mie-kihoku.lg.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "三重県 \"紀北町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "site:town.mie-kihoku.lg.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+    ],
+    "24561": [
+      "site:town.mihama.mie.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "site:town.mihama.mie.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "三重県 \"御浜町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "site:town.mihama.mie.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+    ],
+    "26463": [
+      "site:town.ine.kyoto.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "site:town.ine.kyoto.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "京都府 \"伊根町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "site:town.ine.kyoto.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+    ],
+    "29443": [
+      "site:town.shimoichi.lg.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "site:town.shimoichi.lg.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "奈良県 \"下市町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "site:town.shimoichi.lg.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+    ],
+    "29444": [
+      "site:vill.kurotaki.nara.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "site:vill.kurotaki.nara.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "奈良県 \"黒滝村\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "site:vill.kurotaki.nara.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+    ]
+  },
+  "references": {
+    "21503": "https://www.kawabe-gifu.jp/?page_id=827&sosiki=gakusyu",
+    "22344": "https://www.fuji-oyama.jp/page/1150.html",
+    "24303": "https://www.town.kisosaki.lg.jp/soshiki_list.html",
+    "24344": "https://www.town.kawagoe.mie.jp/gyousei/soshiki/1002270/1002281.html",
+    "24471": "https://www.town.taiki.mie.jp/soshiki/somukikaku/gyomu/yakuba_madoguchi/461.html",
+    "24543": "https://www.town.mie-kihoku.lg.jp/2023/04/01/1196/",
+    "24561": "https://www.town.mihama.mie.jp/soshikikarasagasu/somuka/gyoseijoho/2/174.html",
+    "26463": "https://www.town.ine.kyoto.jp/soshiki/kyoikuiinkai/2/index.html",
+    "29443": "https://www.town.shimoichi.lg.jp/soshiki/2-1-0-0-0_1.html",
+    "29444": "https://www.vill.kurotaki.nara.jp/kurasi/lifelong_learning/"
+  },
+  "previous": {
+    "21503": [
+      "https://www.kawabe-gifu.jp/?page_id=827&sosiki=gakusyu"
+    ],
+    "22344": [
+      "https://www.fuji-oyama.jp/page/1150.html"
+    ],
+    "24303": [
+      "https://www.town.kisosaki.lg.jp/cmsfiles/contents/0000002/2820/102-zumenkikai.pdf",
+      "https://www.town.kisosaki.lg.jp/soshiki_list.html"
+    ],
+    "24344": [
+      "https://www.town.kawagoe.mie.jp/gyousei/soshiki/1002270/1002281.html"
+    ],
+    "24471": [
+      "https://www.town.taiki.mie.jp/soshiki/somukikaku/gyomu/yakuba_madoguchi/461.html"
+    ],
+    "24543": [
+      "https://www.town.mie-kihoku.lg.jp/2023/04/01/1196/"
+    ],
+    "24561": [
+      "https://www.town.mihama.mie.jp/soshikikarasagasu/somuka/gyoseijoho/2/174.html"
+    ],
+    "26463": [
+      "https://www.town.ine.kyoto.jp/soshiki/kyoikuiinkai/2/index.html"
+    ],
+    "29443": [
+      "https://www.town.shimoichi.lg.jp/soshiki/2-1-0-0-0_1.html"
+    ],
+    "29444": [
+      "https://www.vill.kurotaki.nara.jp/kurasi/lifelong_learning/"
+    ]
+  },
+  "domains": {
+    "21503": "kawabe-gifu.jp",
+    "22344": "fuji-oyama.jp",
+    "24303": "town.kisosaki.lg.jp",
+    "24344": "town.kawagoe.mie.jp",
+    "24471": "town.taiki.mie.jp",
+    "24543": "town.mie-kihoku.lg.jp",
+    "24561": "town.mihama.mie.jp",
+    "26463": "town.ine.kyoto.jp",
+    "29443": "town.shimoichi.lg.jp",
+    "29444": "vill.kurotaki.nara.jp"
+  }
+}

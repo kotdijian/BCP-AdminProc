@@ -1,0 +1,181 @@
+{
+  "uid": "24303",
+  "query": [
+    "site:town.kisosaki.lg.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+    "site:town.kisosaki.lg.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+    "三重県 \"木曽岬町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+    "site:town.kisosaki.lg.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+  ],
+  "time": "2026-12-30T01:55:56+09:00",
+  "service": "web.run system2_search_query",
+  "searches": [
+    {
+      "query": "site:town.kisosaki.lg.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "time": "2026-12-30T01:55:56+09:00",
+      "count": 1,
+      "status": "ok"
+    },
+    {
+      "query": "site:town.kisosaki.lg.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "time": "2026-12-30T01:55:58+09:00",
+      "count": 1,
+      "status": "ok"
+    },
+    {
+      "query": "三重県 \"木曽岬町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "time": "2026-12-30T01:55:59+09:00",
+      "count": 5,
+      "status": "ok"
+    },
+    {
+      "query": "site:town.kisosaki.lg.jp (\"埋蔵文化財\" OR \"包蔵地\")",
+      "time": "2026-12-30T01:56:00+09:00",
+      "count": 1,
+      "status": "ok"
+    }
+  ],
+  "hits": [
+    {
+      "rank": 1,
+      "search": 1,
+      "position": 1,
+      "title": "■ 別契約の関係受注者（下請け工事の場合は元請け）が定置し",
+      "url": "https://www.town.kisosaki.lg.jp/cmsfiles/contents/0000002/2820/102-zumenkikai.pdf#page=1",
+      "old": true,
+      "domain": true,
+      "score": 5,
+      "reason": "受注者の調査協力"
+    },
+    {
+      "rank": 2,
+      "search": 2,
+      "position": 1,
+      "title": "木曽岬町委員会の委員等の報酬及び費用弁償に関する条例",
+      "url": "https://www.town.kisosaki.lg.jp/reiki/reiki_honbun/i617RG00000104.html",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 3,
+      "search": 3,
+      "position": 1,
+      "title": "令和8年度 上水道第6号 弘法池受水場耐震補強工事｜三重県木曾岬町の入札情報 | 公募ナビ",
+      "url": "https://kobonavi.co.jp/projects/11413106",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 4,
+      "search": 3,
+      "position": 2,
+      "title": "令和8年度 北部公民館避難階段設置工事 | 三重県木曾岬町 | 入札公告 - 会社情報DX",
+      "url": "https://companyinformation.jp/bid/282839/",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 5,
+      "search": 3,
+      "position": 3,
+      "title": "契約名称及び内容 契約職等の氏名並びにその所属する部局の名称及び所在地 契約締結日 契約の相手方の商号又は名称及び住所 随意契約によることと... | Law Insider",
+      "url": "https://www.lawinsider.com/zh/contracts/47bJLXkjyaH",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 6,
+      "search": 3,
+      "position": 4,
+      "title": "三重県議会 令和３年３月１２日　環境生活農林水産常任委員会　予算決算常任委員会環境生活農林水産分科会　会議録",
+      "url": "https://www.pref.mie.lg.jp/KENGIKAI/000254440.htm",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 7,
+      "search": 3,
+      "position": 5,
+      "title": "令和8年度 上水道第6号 弘法池受水場耐震補強工事 | 三重県木曾岬町 | 入札公告 - 会社情報DX",
+      "url": "https://companyinformation.jp/bid/274765/",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 8,
+      "search": 4,
+      "position": 1,
+      "title": "■ 別契約の関係受注者（下請け工事の場合は元請け）が定置し",
+      "url": "https://www.town.kisosaki.lg.jp/cmsfiles/contents/0000002/2820/102-zumenkikai.pdf#page=1",
+      "old": true,
+      "domain": true,
+      "score": 5,
+      "reason": "重複"
+    }
+  ],
+  "views": [
+    {
+      "rank": 1,
+      "time": "2026-12-30T01:56:01+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "count": 8,
+  "status": "ok",
+  "links": {
+    "root": {
+      "url": "https://www.town.kisosaki.lg.jp/soshiki_list.html",
+      "time": "2026-12-30T01:55:56+09:00",
+      "method": "curl",
+      "status": "ok",
+      "http": 200,
+      "redirect": "https://www.town.kisosaki.lg.jp/soshiki_list.html",
+      "sha256": "8cebc15a2a54d321000f2b01c53866d4882262250bf0c487f77d7ee6210192dd",
+      "content_type": "text/html",
+      "ocr_pages": [],
+      "curl_code": 0
+    },
+    "candidates": [
+      {
+        "url": "https://www.town.kisosaki.lg.jp/category/16-8-0-0-0-0-0-0-0-0.html",
+        "label": "生涯学習",
+        "priority": 1,
+        "old": false,
+        "fetch": {
+          "url": "https://www.town.kisosaki.lg.jp/category/16-8-0-0-0-0-0-0-0-0.html",
+          "time": "2026-12-30T01:56:01+09:00",
+          "method": "curl",
+          "status": "ok",
+          "http": 200,
+          "redirect": "https://www.town.kisosaki.lg.jp/category/16-8-0-0-0-0-0-0-0-0.html",
+          "sha256": "77786d2cafd852590eac7801601736f62d6504d9c52a260ed6b73ee7c0402987",
+          "content_type": "text/html",
+          "ocr_pages": [],
+          "curl_code": 0,
+          "matches": 0
+        },
+        "reason": "関連語未検出"
+      }
+    ]
+  },
+  "decision": {
+    "note": "再探索8件（延べ）。受注者の調査協力。該否案内の原文は未採録。"
+  }
+}

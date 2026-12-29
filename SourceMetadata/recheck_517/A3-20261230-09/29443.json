@@ -1,0 +1,147 @@
+{
+  "uid": "29443",
+  "query": [
+    "site:town.shimoichi.lg.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+    "site:town.shimoichi.lg.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+    "奈良県 \"下市町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+    "site:town.shimoichi.lg.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+  ],
+  "time": "2026-12-30T01:55:56+09:00",
+  "service": "web.run system2_search_query",
+  "searches": [
+    {
+      "query": "site:town.shimoichi.lg.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "time": "2026-12-30T01:55:56+09:00",
+      "count": 0,
+      "status": "zero"
+    },
+    {
+      "query": "site:town.shimoichi.lg.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "time": "2026-12-30T01:55:58+09:00",
+      "count": 2,
+      "status": "ok"
+    },
+    {
+      "query": "奈良県 \"下市町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "time": "2026-12-30T01:55:59+09:00",
+      "count": 4,
+      "status": "ok"
+    },
+    {
+      "query": "site:town.shimoichi.lg.jp (\"埋蔵文化財\" OR \"包蔵地\")",
+      "time": "2026-12-30T01:56:00+09:00",
+      "count": 0,
+      "status": "zero"
+    }
+  ],
+  "hits": [
+    {
+      "rank": 1,
+      "search": 2,
+      "position": 1,
+      "title": "令和３年３月",
+      "url": "https://www.town.shimoichi.lg.jp/cmsfiles/contents/0000001/1576/chiikibousaikeikaku.pdf#page=24",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 2,
+      "search": 2,
+      "position": 2,
+      "title": "【黒文字化・マーカーなし】＿◆下市町地域防災計画01_表紙目次・第１編総則_v2_260218",
+      "url": "https://www.town.shimoichi.lg.jp/cmsfiles/contents/0000001/1576/shimoichichiikibouR8-2.pdf#page=30",
+      "old": false,
+      "domain": true,
+      "score": 0,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 3,
+      "search": 3,
+      "position": 1,
+      "title": "ブログ｜株式会社とまとリビング",
+      "url": "https://tomatoliving.jp/archives/category/area/saga-area",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 4,
+      "search": 3,
+      "position": 2,
+      "title": "レイヤー図鑑｜MAPRISE が重ねて見られる地図レイヤー | MAPRISE",
+      "url": "https://maprise.jp/ja/layers/",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 5,
+      "search": 3,
+      "position": 3,
+      "title": "入札情報サーチ（無料）｜中小企業庁APIで全国自治体の案件を無料検索",
+      "url": "https://digital-supporter.net/newbid/app/?pref=29",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    },
+    {
+      "rank": 6,
+      "search": 3,
+      "position": 4,
+      "title": "見出し不明 bunya_0020000.html",
+      "url": "https://www.city.kashihara.nara.jp/section/reiki/bunya_0020000.html",
+      "old": false,
+      "domain": false,
+      "score": 0,
+      "reason": "別ドメイン・優先外"
+    }
+  ],
+  "views": [],
+  "count": 6,
+  "status": "ok",
+  "links": {
+    "root": {
+      "url": "https://www.town.shimoichi.lg.jp/soshiki/2-1-0-0-0_1.html",
+      "time": "2026-12-30T01:55:56+09:00",
+      "method": "curl",
+      "status": "ok",
+      "http": 200,
+      "redirect": "https://www.town.shimoichi.lg.jp/soshiki/2-1-0-0-0_1.html",
+      "sha256": "bb3c893755cffd9513cb1480acc54ec96927432310267e8695dd84ec3faba7f5",
+      "content_type": "text/html",
+      "ocr_pages": [],
+      "curl_code": 0
+    },
+    "candidates": [
+      {
+        "url": "https://www.town.shimoichi.lg.jp/0000000102.html",
+        "label": "文化財の一覧表",
+        "priority": 1,
+        "old": false,
+        "fetch": {
+          "url": "https://www.town.shimoichi.lg.jp/0000000102.html",
+          "time": "2026-12-30T01:56:00+09:00",
+          "method": "curl",
+          "status": "ok",
+          "http": 200,
+          "redirect": "https://www.town.shimoichi.lg.jp/0000000102.html",
+          "sha256": "7895c367d156081068a1f95cdc8c34cd621037d430138470ff9fe651628b2b42",
+          "content_type": "text/html",
+          "ocr_pages": [],
+          "curl_code": 0,
+          "matches": 0
+        },
+        "reason": "関連語未検出"
+      }
+    ]
+  },
+  "decision": {
+    "note": "再探索6件（延べ）。地元案内候補なし。該否案内の原文は未採録。"
+  }
+}

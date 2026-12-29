@@ -1,0 +1,171 @@
+{
+  "uid": "24471",
+  "query": [
+    "site:town.taiki.mie.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+    "site:town.taiki.mie.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+    "三重県 \"大紀町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+    "site:town.taiki.mie.jp (\"埋蔵文化財\" OR \"包蔵地\")"
+  ],
+  "time": "2026-12-30T01:55:56+09:00",
+  "service": "web.run system2_search_query",
+  "searches": [
+    {
+      "query": "site:town.taiki.mie.jp \"埋蔵文化財\" (様式 OR 申請 OR 発掘届 OR 届出 OR 通知書)",
+      "time": "2026-12-30T01:55:56+09:00",
+      "count": 0,
+      "status": "zero"
+    },
+    {
+      "query": "site:town.taiki.mie.jp (遺跡 OR 文化財) (事前協議 OR 開発指導 OR 土地利用 OR 建築確認) 埋蔵",
+      "time": "2026-12-30T01:55:58+09:00",
+      "count": 1,
+      "status": "ok"
+    },
+    {
+      "query": "三重県 \"大紀町\" \"埋蔵文化財\" (所在の有無 OR 取扱い OR 確認依頼 OR 事前審査 OR 施工前) -site:sitereports.nabunken.go.jp",
+      "time": "2026-12-30T01:55:59+09:00",
+      "count": 1,
+      "status": "ok"
+    },
+    {
+      "query": "site:town.taiki.mie.jp (\"埋蔵文化財\" OR \"包蔵地\")",
+      "time": "2026-12-30T01:56:00+09:00",
+      "count": 5,
+      "status": "ok"
+    }
+  ],
+  "hits": [
+    {
+      "rank": 1,
+      "search": 2,
+      "position": 1,
+      "title": "各課の業務・連絡先／大紀町ホームページ",
+      "url": "https://www.town.taiki.mie.jp/soshiki/somukikaku/gyomu/yakuba_madoguchi/461.html",
+      "old": true,
+      "domain": true,
+      "score": 0,
+      "reason": "取得履歴あり"
+    },
+    {
+      "rank": 2,
+      "search": 3,
+      "position": 1,
+      "title": "<table id=\"e1\">",
+      "url": "https://www.pref.mie.lg.jp/common/content/000847195.pdf#page=56",
+      "old": false,
+      "domain": false,
+      "score": 13,
+      "reason": "修復教室等"
+    },
+    {
+      "rank": 3,
+      "search": 4,
+      "position": 1,
+      "title": "見出し不明 2024041-5.pdf#page=2",
+      "url": "https://www.town.taiki.mie.jp/material/files/group/2/2024041-5.pdf#page=2",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "修復教室等"
+    },
+    {
+      "rank": 4,
+      "search": 4,
+      "position": 2,
+      "title": "<table id=\"e1\">",
+      "url": "https://www.town.taiki.mie.jp/material/files/group/18/kyo_r3-jimutenkenhyokahoukoku.pdf#page=18",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "修復教室等"
+    },
+    {
+      "rank": 5,
+      "search": 4,
+      "position": 3,
+      "title": "<table id=\"e1\">",
+      "url": "https://www.town.taiki.mie.jp/material/files/group/18/kyouikuiinnkai_tenken_R04.pdf#page=18",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 6,
+      "search": 4,
+      "position": 4,
+      "title": "平成１７年度",
+      "url": "https://www.town.taiki.mie.jp/material/files/group/2/2025033kouminkan.pdf#page=2",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "表示情報による選定外"
+    },
+    {
+      "rank": 7,
+      "search": 4,
+      "position": 5,
+      "title": "untitled",
+      "url": "https://www.town.taiki.mie.jp/material/files/group/24/kouhoutaiki_h25_08.pdf#page=4",
+      "old": false,
+      "domain": true,
+      "score": 4,
+      "reason": "表示情報による選定外"
+    }
+  ],
+  "views": [
+    {
+      "rank": 2,
+      "time": "2026-12-30T01:56:01+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    },
+    {
+      "rank": 3,
+      "time": "2026-12-30T01:56:01+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    },
+    {
+      "rank": 4,
+      "time": "2026-12-30T01:56:01+09:00",
+      "method": "web.open",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "count": 7,
+  "status": "ok",
+  "links": {
+    "root": {
+      "url": "https://www.town.taiki.mie.jp/soshiki/somukikaku/gyomu/yakuba_madoguchi/461.html",
+      "time": "2026-12-30T01:55:56+09:00",
+      "method": "curl",
+      "status": "ok",
+      "http": 200,
+      "redirect": "https://www.town.taiki.mie.jp/soshiki/somukikaku/gyomu/yakuba_madoguchi/461.html",
+      "sha256": "6fb602f762dcc7130382ee9c3a88f97baae50034f2f6b28feb86b6b8643fa9d3",
+      "content_type": "text/html",
+      "ocr_pages": [],
+      "curl_code": 0
+    },
+    "candidates": []
+  },
+  "decision": {
+    "note": "再探索7件（延べ）。修復教室等。該否案内の原文は未採録。"
+  }
+}
