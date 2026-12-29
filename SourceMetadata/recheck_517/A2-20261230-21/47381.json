@@ -1,0 +1,100 @@
+{
+  "uid": "47381",
+  "time": "2026-12-30T01:42:03+09:00",
+  "query": "site:www.town.taketomi.lg.jp \"竹富町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "ok",
+  "count": 5,
+  "hits": [
+    {
+      "title": "特定行政庁又は指定確",
+      "rank": 1,
+      "url": "https://www.town.taketomi.lg.jp/sp/userfiles/files/taketomir06jizenchousei.pdf#page=1",
+      "reason": "候補上限外"
+    },
+    {
+      "title": "taketomir04jizenchousei",
+      "rank": 2,
+      "url": "https://www.town.taketomi.lg.jp/userfiles/files/taketomir04jizenchousei.pdf#page=1",
+      "reason": "候補上限外"
+    },
+    {
+      "title": "竹富町ホームページ",
+      "rank": 3,
+      "url": "https://www.town.taketomi.lg.jp/",
+      "reason": "町公式のリンクから教育委員会の本文を確認。包蔵地と隣接地が対象。"
+    },
+    {
+      "title": "竹富町ホームページ",
+      "rank": 4,
+      "url": "https://www.town.taketomi.lg.jp/?o=JP3626",
+      "reason": "本文確認範囲で採録見送り。選択資料を優先"
+    },
+    {
+      "title": "20180725_第2次竹富町海洋基本計画_印刷用(修正箇所_竹富町+LASC)_Cleanモード_0726",
+      "rank": 5,
+      "url": "https://www.town.taketomi.lg.jp/userfiles/files/dai2jikeikaku20180810.pdf#page=64",
+      "reason": "候補上限外"
+    }
+  ],
+  "views": [
+    {
+      "rank": 3,
+      "time": "2026-12-30T01:42:04+09:00",
+      "method": "web.open 検索結果参照",
+      "status": "ok",
+      "content_type": "text/html",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    },
+    {
+      "rank": 4,
+      "time": "2026-12-30T01:42:04+09:00",
+      "method": "web.open 検索結果参照",
+      "status": "ok",
+      "content_type": "text/html",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "supplement": {
+    "method": "web.click 町公式サイトから町教育委員会の案内本文へ",
+    "rank": 3,
+    "time": "2026-12-30T01:42:57+09:00",
+    "status": "ok",
+    "content_type": "text/html",
+    "url": "https://taketomicho-boe.jp/01/%E7%A4%BE%E4%BC%9A%E6%96%87%E5%8C%96%E8%AA%B2/page_20250821012129",
+    "http": null,
+    "redirect": null,
+    "sha256": null,
+    "ocr_pages": null
+  },
+  "decision": {
+    "rank": 3,
+    "title": "竹富町内における開発行為に係る埋蔵文化財の取扱いについて",
+    "quote": "竹富町内にて開発行為を行う際、その施工範囲が周知の埋蔵文化財包蔵地において実施しようとする場合、文化財保護法に基づく手続きが必要となります。周知の埋蔵文化財包蔵地内およびそれに隣接する箇所で、工事等を実施しようとする場合には、計画段階においてできるだけ早い時期（少なくとも着工60日前までに）に、必ず社会文化課窓口まで照会を行ってください。\nなお、工事等により文化財が新たに発見された場合にも、社会文化課まで連絡をお願いします。\n・照会方法\n「様式1 文化財所在の有無について（照会）」へ記入し必要書類を添付した上、社会文化課窓口にお越しいただくか、郵送か、Mailによる提出をお願い致します。口頭、電話、Faxによる照会は受け付けておりません。ご了承いただきますよう、よろしくお願い致します。",
+    "note": "町公式のリンクから教育委員会の本文を確認。包蔵地と隣接地が対象。",
+    "linked_url": "https://taketomicho-boe.jp/01/%E7%A4%BE%E4%BC%9A%E6%96%87%E5%8C%96%E8%AA%B2/page_20250821012129"
+  },
+  "prior": {
+    "url": "https://www.town.taketomi.lg.jp/userfiles/files/topics/choumin/ippangomihonnpen.pdf#page=100",
+    "time": "2026-12-30T01:42:02+09:00",
+    "method": "curl + pdftotext -layout",
+    "ocr_pages": [],
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.town.taketomi.lg.jp/userfiles/files/topics/choumin/ippangomihonnpen.pdf#page=100",
+    "sha256": "6545b67af7365cfe3aafe3cf04a1723dad94c41ce6457994dc97fd7b4105b46c",
+    "content_type": "application/pdf",
+    "curl_code": 0,
+    "pages": 133,
+    "matches": 1,
+    "match_pages": [
+      100
+    ]
+  }
+}

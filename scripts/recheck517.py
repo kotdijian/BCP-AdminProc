@@ -92,6 +92,9 @@ def check(r):
         if d["rank"] == -1:
             assert p["references"][u] == r["prior"]["url"] and r["prior"]["status"] == "ok"
             return
+        if d.get("linked_url"):
+            assert r["supplement"]["url"] == d["linked_url"]
+            assert r["supplement"]["status"] == "ok" and r["supplement"]["rank"] == d["rank"]
         assert 1 <= d["rank"] <= r["count"]
         assert any(v["rank"] == d["rank"] and v["status"] == "ok" for v in r["views"])
 
@@ -150,6 +153,9 @@ for u, r in logs.items():
         rank = d["rank"]
         url = r["prior"]["url"] if rank == -1 else r["hits"][rank-1]["url"]
         date = r["prior"]["time"][:10] if rank == -1 else next(v["time"][:10] for v in r["views"] if v["rank"] == rank and v["status"] == "ok")
+        if d.get("linked_url"):
+            url = d["linked_url"]
+            date = r["supplement"]["time"][:10]
         assert not cat["additional_check_url"] and not o["additional_check_source_id"]
         pool = [s for s in sources if s["uid"] == u]
         sid = next((s["source_id"] for s in pool if s["url"] == url), None)

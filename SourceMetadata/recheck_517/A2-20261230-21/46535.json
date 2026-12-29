@@ -1,0 +1,30 @@
+{
+  "uid": "46535",
+  "time": "2026-12-30T01:42:03+09:00",
+  "query": "site:www.yoron.jp \"与論町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "zero",
+  "count": 0,
+  "hits": [],
+  "views": [],
+  "prior": {
+    "url": "https://www.yoron.jp/kiji0032034/3_2034_6_28_1518_4_up_HS6WM00Y%E4%B8%8E%E8%AB%96%E7%94%BA%E4%B8%80%E8%88%AC%E5%BB%83%E6%A3%84%E7%89%A9%E5%87%A6%E7%90%86%E5%9F%BA%E6%9C%AC%E8%A8%88%E7%94%BB%EF%BC%88%E8%B3%87%E6%96%99%E7%B7%A8p.43-72%EF%BC%89.pdf#page=1",
+    "time": "2026-12-30T01:42:02+09:00",
+    "method": "curl + pdftotext -layout",
+    "ocr_pages": [],
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.yoron.jp/kiji0032034/3_2034_6_28_1518_4_up_HS6WM00Y%E4%B8%8E%E8%AB%96%E7%94%BA%E4%B8%80%E8%88%AC%E5%BB%83%E6%A3%84%E7%89%A9%E5%87%A6%E7%90%86%E5%9F%BA%E6%9C%AC%E8%A8%88%E7%94%BB%EF%BC%88%E8%B3%87%E6%96%99%E7%B7%A8p.43-72%EF%BC%89.pdf#page=1",
+    "sha256": "c8a15035d545ca3ea40974422e46d08c285e3fdc4e2c5d242223df46638a843e",
+    "content_type": "application/pdf",
+    "curl_code": 0,
+    "pages": 31,
+    "matches": 1,
+    "match_pages": [
+      1
+    ]
+  },
+  "decision": {
+    "note": "元資料の該当箇所・前後を抽出。代替検索0件。廃棄物処理施設の法令適用項目のみ"
+  }
+}

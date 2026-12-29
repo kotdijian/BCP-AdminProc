@@ -1,0 +1,77 @@
+{
+  "uid": "47350",
+  "time": "2026-12-30T01:42:03+09:00",
+  "query": "site:www.town.haebaru.lg.jp \"南風原町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "ok",
+  "count": 3,
+  "hits": [
+    {
+      "title": "地域指定(統合)年度  |  |  | 昭和 50 年３月",
+      "rank": 1,
+      "url": "https://www.town.haebaru.lg.jp/docs/2022031800044/files/nougyousinkou.pdf#page=6",
+      "reason": "農業振興関係計画での調整方針。"
+    },
+    {
+      "title": "南風原町地域エネルギービジョン",
+      "rank": 2,
+      "url": "https://www.town.haebaru.lg.jp/uploaded/attachment/6367.pdf#page=13",
+      "reason": "本文確認範囲で採録見送り。選択資料を優先"
+    },
+    {
+      "title": "ンとして都市化の著しい本町においては、都市的な土地需要が高いため農用地の他用途への転用希望が多くみられ、優良農地の分断、形状変更が生じているとともに、輸入農畜産物との競争、農業従事者の高齢化などに起因する耕作放棄地の増大など様々な課題を抱えています。",
+      "rank": 3,
+      "url": "https://www.town.haebaru.lg.jp/uploaded/attachment/4449.pdf#page=4",
+      "reason": "候補上限外"
+    }
+  ],
+  "views": [
+    {
+      "rank": 1,
+      "time": "2026-12-30T01:42:04+09:00",
+      "method": "web.open 検索結果参照",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    },
+    {
+      "rank": 2,
+      "time": "2026-12-30T01:42:04+09:00",
+      "method": "web.open 検索結果参照",
+      "status": "ok",
+      "content_type": "application/pdf",
+      "http": null,
+      "redirect": null,
+      "sha256": null,
+      "ocr_pages": null
+    }
+  ],
+  "decision": {
+    "rank": 1,
+    "title": "南風原町 農業振興関係計画 文化財担当課との相互調整",
+    "quote": "また、「文化財保護法」及び県もしくは町の「文化財保護条例」により保護されている周知の埋蔵文化財包蔵地や天然記念物などの取り扱いについては、文化財担当課との相互調整を行うものと致します。",
+    "note": "農業振興関係計画での調整方針。"
+  },
+  "prior": {
+    "url": "https://www.town.haebaru.lg.jp/uploaded/attachment/13216.pdf#page=3",
+    "time": "2026-12-30T01:42:02+09:00",
+    "method": "curl + pdftotext -layout",
+    "ocr_pages": [],
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.town.haebaru.lg.jp/uploaded/attachment/13216.pdf#page=3",
+    "sha256": "01bc946c927fafb2ceaf9300a109c6ecd3d79f44b18c69604bdfcadb883d36ab",
+    "content_type": "application/pdf",
+    "curl_code": 0,
+    "pages": 10,
+    "matches": 5,
+    "match_pages": [
+      3,
+      9,
+      10
+    ]
+  }
+}

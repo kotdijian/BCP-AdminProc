@@ -1,0 +1,22 @@
+{
+  "batch_id": "A2-20261230-21",
+  "base": "dfe2e0c9f549b35ea3c8636609ad9513b522f4e5",
+  "group": "A2",
+  "scope": "前回候補URLを再取得し埋蔵文化財・包蔵地の前後や表を確認。公式ドメインで代替資料を各1式上位5件、関連性上位2資料まで本文確認。同一資料は再取得の補完に使用。検索断片のみの採録不可。取得不能・未確定は留保。",
+  "references": {
+    "46533": "https://www.town.wadomari.lg.jp/kouchi/chika-dam.html",
+    "46535": "https://www.yoron.jp/kiji0032034/3_2034_6_28_1518_4_up_HS6WM00Y%E4%B8%8E%E8%AB%96%E7%94%BA%E4%B8%80%E8%88%AC%E5%BB%83%E6%A3%84%E7%89%A9%E5%87%A6%E7%90%86%E5%9F%BA%E6%9C%AC%E8%A8%88%E7%94%BB%EF%BC%88%E8%B3%87%E6%96%99%E7%B7%A8p.43-72%EF%BC%89.pdf#page=1",
+    "47301": "https://www.vill.kunigami.okinawa.jp/kunigami-village/wp-content/uploads/2015/04/%E6%9D%91%E5%86%85%E9%81%BA%E8%B7%A1%E8%A9%B3%E7%B4%B0%E5%88%86%E5%B8%83%E8%AA%BF%E6%9F%BB%E5%A0%B1%E5%91%8A%E6%9B%B8%EF%BC%881%EF%BC%89%EF%BC%8D%E5%B9%B3%E6%88%9024%EF%BD%9E26%E5%B9%B4%E5%BA%A6%E8%AA%BF%E6%9F%BB%E5%A0%B1%E5%91%8A%EF%BC%8D.pdf#page=100",
+    "47306": "https://www.nakijin.jp/material/files/group/39/16-1kouribaru.pdf#page=5",
+    "47350": "https://www.town.haebaru.lg.jp/uploaded/attachment/13216.pdf#page=3",
+    "47381": "https://www.town.taketomi.lg.jp/userfiles/files/topics/choumin/ippangomihonnpen.pdf#page=100"
+  },
+  "queries": {
+    "46533": "site:www.town.wadomari.lg.jp \"和泊町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "46535": "site:www.yoron.jp \"与論町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "47301": "site:www.vill.kunigami.okinawa.jp \"国頭村\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "47306": "site:www.nakijin.jp \"今帰仁村\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "47350": "site:www.town.haebaru.lg.jp \"南風原町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+    "47381": "site:www.town.taketomi.lg.jp \"竹富町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)"
+  }
+}

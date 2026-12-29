@@ -9941,6 +9941,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 47306,47306-S0003,prefecture_reference_2,,,,additional_39,1373,0,,unknown,
 47306,47306-S0004,article93_evidence,,未確認,2026-12-29,reclassified_municipality,1716,0,,unknown,
 47306,47306-S0005,department_evidence,,公式資料・機械抽出暫定,2026-12-29,reclassified_municipality,1716,0,,unknown,
+47306,47306-S0006,additional_check,古宇利原Ｂ遺跡発掘調査報告書 第Ⅱ章 調査の概要,再検索・原文収録（対象限定）,2026-12-30,,,1,A2-20261230-21 PDF9頁、本文3頁の画像を確認。報告書刊行時の事前協議の説明。,automatic,2026-12-30
 47308,47308-S0001,primary,本部町　関連資料・探索先（資料名要確認）,照会文未確認,2026-12-28,additional_39,1374,0,,unknown,
 47308,47308-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,1717,0,,unknown,
 47308,47308-S0002,prefecture_reference,,,,additional_39,1374,0,,unknown,
@@ -10019,6 +10020,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 47350,47350-S0002,prefecture_reference,,,,additional_39,1386,0,,unknown,
 47350,47350-S0003,prefecture_reference_2,,,,additional_39,1386,0,,unknown,
 47350,47350-S0004,article93_evidence,,未確認,2026-12-29,reclassified_municipality,1729,0,,unknown,
+47350,47350-S0005,additional_check,南風原町 農業振興関係計画 文化財担当課との相互調整,再検索・原文収録（対象限定）,2026-12-30,,,1,A2-20261230-21 農業振興関係計画での調整方針。,automatic,2026-12-30
 47353,47353-S0001,primary,教育委員会／渡嘉敷村,照会文未確認,2026-12-28,additional_39,1387,0,,unknown,
 47353,47353-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,1730,0,,unknown,
 47353,47353-S0002,prefecture_reference,,,,additional_39,1387,0,,unknown,
@@ -10082,6 +10084,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 47381,47381-S0002,prefecture_reference,,,,additional_39,1398,0,,unknown,
 47381,47381-S0003,prefecture_reference_2,,,,additional_39,1398,0,,unknown,
 47381,47381-S0004,article93_evidence,,未確認,2026-12-29,reclassified_municipality,1741,0,,unknown,
+47381,47381-S0005,additional_check,竹富町内における開発行為に係る埋蔵文化財の取扱いについて,再検索・原文収録（対象限定）,2026-12-30,,,1,A2-20261230-21 町公式のリンクから教育委員会の本文を確認。包蔵地と隣接地が対象。,automatic,2026-12-30
 47382,47382-S0001,primary,埋蔵文化財包蔵地の照会 | 与那国町役場,本文抽出・暫定,2026-12-28,additional_39,1399,0,,unknown,
 47382,47382-S0001,collected_in_reclassification,,本文抽出・暫定,,reclassified_municipality,1742,0,,unknown,
 47382,47382-S0002,related,,,,additional_39,1399,0,,unknown,

@@ -75,7 +75,7 @@ for prefix in {u[:2] for u in uids}:
         sid = obs[u]["additional_check_source_id"]
         url = src[sid]["url"]
         assert src[sid]["uid"] == u and url == b[u]["source_catalog"]["additional_check_url"]
-        assert url == (r["prior"]["url"] if r["decision"]["rank"] == -1 else r["hits"][r["decision"]["rank"]-1]["url"]) == quotes[0]["links"][0]["url"]
+        assert url == (r["prior"]["url"] if r["decision"]["rank"] == -1 else r["decision"].get("linked_url",r["hits"][r["decision"]["rank"]-1]["url"])) == quotes[0]["links"][0]["url"]
         assert sum(z["source_id"]==sid and z["source_role"]=="additional_check" for z in roles)==1
 assert found == uids
 print("checked",len(found),"collected",sum(tasks[u]["outcome"]=="collected" for u in found),"excerpts",n)

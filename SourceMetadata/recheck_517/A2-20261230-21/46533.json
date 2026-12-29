@@ -1,0 +1,43 @@
+{
+  "uid": "46533",
+  "time": "2026-12-30T01:42:03+09:00",
+  "query": "site:www.town.wadomari.lg.jp \"和泊町\" \"埋蔵文化財\" (照会 OR 事前相談 OR 届出 OR 開発行為 OR 遺跡地図)",
+  "service": "web.run system2_search_query",
+  "status": "ok",
+  "count": 2,
+  "hits": [
+    {
+      "title": "和泊町／3月6日（一般質問：桂弘一議員）",
+      "rank": 1,
+      "url": "https://www.town.wadomari.lg.jp/gikai/wadomaricho/gikai/gikaigijiroku/r6_1teirei/r6-03-09.html",
+      "reason": "検索表示から案内候補を特定できず"
+    },
+    {
+      "title": "和泊町／令和元年第3回定例会",
+      "rank": 2,
+      "url": "https://www.town.wadomari.lg.jp/gikai/wadomaricho/gikai/gikaigijiroku/r1_3_teirei.html",
+      "reason": "検索表示から案内候補を特定できず"
+    }
+  ],
+  "views": [],
+  "prior": {
+    "url": "https://www.town.wadomari.lg.jp/kouchi/chika-dam.html",
+    "time": "2026-12-30T01:42:02+09:00",
+    "method": "curl + HTMLParser",
+    "ocr_pages": [],
+    "status": "ok",
+    "http": 200,
+    "redirect": "https://www.town.wadomari.lg.jp/kouchi/chika-dam.html",
+    "sha256": "1dd180a11b2df780464c54140ba40ab6109cdb744ae65aa8d8b18d85c848ae85",
+    "content_type": "text/html",
+    "curl_code": 0,
+    "pages": 1,
+    "matches": 2,
+    "match_pages": [
+      1
+    ]
+  },
+  "decision": {
+    "note": "元資料の該当箇所・前後を抽出。代替検索2件。地下ダムの個別事例"
+  }
+}

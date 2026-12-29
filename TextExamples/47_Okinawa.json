@@ -418,7 +418,7 @@
       "source_catalog": {
         "collected_url": "https://www.vill.kunigami.okinawa.jp/education/",
         "additional_check_url": null,
-        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
+        "source_status": "再検索・未収録"
       },
       "paragraphs": []
     },
@@ -470,16 +470,45 @@
       "municipality_code": "47306",
       "municipality_name": "今帰仁村",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-30",
       "heading_text": "47306　今帰仁村（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.nakijin.jp/pagtop/topics/4829.html",
-        "additional_check_url": null,
-        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
+        "additional_check_url": "https://www.nakijin.jp/material/files/group/39/16-1kouribaru.pdf#page=5",
+        "source_status": "再検索・原文収録（対象限定）"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "古宇利原Ｂ遺跡発掘調査報告書 第Ⅱ章 調査の概要",
+          "links": [
+            {
+              "text": "古宇利原Ｂ遺跡発掘調査報告書 第Ⅱ章 調査の概要",
+              "url": "https://www.nakijin.jp/material/files/group/39/16-1kouribaru.pdf#page=5"
+            }
+          ]
+        },
+        {
+          "kind": "source_type",
+          "text": "PDF"
+        },
+        {
+          "kind": "excerpt",
+          "text": "村内における埋蔵文化財の取り扱いについては、昭和56年度～58年度に遺跡の分布調査が実施されて以後、これに報告された遺跡を「周知の遺跡」とし（上原ほか1984）、報告される遺跡については取り扱いに関して事前協議を図っている。",
+          "links": [
+            {
+              "text": "PDF",
+              "url": "https://www.nakijin.jp/material/files/group/39/16-1kouribaru.pdf#page=5"
+            }
+          ]
+        },
+        {
+          "kind": "note",
+          "text": "PDF9頁、本文3頁の画像を確認。報告書刊行時の事前協議の説明。"
+        }
+      ]
     },
     {
       "municipality_code": "47308",
@@ -873,16 +902,45 @@
       "municipality_code": "47350",
       "municipality_name": "南風原町",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-30",
       "heading_text": "47350　南風原町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.town.haebaru.lg.jp/soshiki/7.html",
-        "additional_check_url": null,
-        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
+        "additional_check_url": "https://www.town.haebaru.lg.jp/docs/2022031800044/files/nougyousinkou.pdf#page=6",
+        "source_status": "再検索・原文収録（対象限定）"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "南風原町 農業振興関係計画 文化財担当課との相互調整",
+          "links": [
+            {
+              "text": "南風原町 農業振興関係計画 文化財担当課との相互調整",
+              "url": "https://www.town.haebaru.lg.jp/docs/2022031800044/files/nougyousinkou.pdf#page=6"
+            }
+          ]
+        },
+        {
+          "kind": "source_type",
+          "text": "PDF"
+        },
+        {
+          "kind": "excerpt",
+          "text": "また、「文化財保護法」及び県もしくは町の「文化財保護条例」により保護されている周知の埋蔵文化財包蔵地や天然記念物などの取り扱いについては、文化財担当課との相互調整を行うものと致します。",
+          "links": [
+            {
+              "text": "PDF",
+              "url": "https://www.town.haebaru.lg.jp/docs/2022031800044/files/nougyousinkou.pdf#page=6"
+            }
+          ]
+        },
+        {
+          "kind": "note",
+          "text": "農業振興関係計画での調整方針。"
+        }
+      ]
     },
     {
       "municipality_code": "47353",
@@ -1077,16 +1135,45 @@
       "municipality_code": "47381",
       "municipality_name": "竹富町",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-30",
       "heading_text": "47381　竹富町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.town.taketomi.lg.jp/administration/shisetsu/",
-        "additional_check_url": null,
-        "source_status": "再検索・未収録（関連語あり・確認方法や手続に関する採録箇所を確定できず）"
+        "additional_check_url": "https://taketomicho-boe.jp/01/%E7%A4%BE%E4%BC%9A%E6%96%87%E5%8C%96%E8%AA%B2/page_20250821012129",
+        "source_status": "再検索・原文収録（対象限定）"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "竹富町内における開発行為に係る埋蔵文化財の取扱いについて",
+          "links": [
+            {
+              "text": "竹富町内における開発行為に係る埋蔵文化財の取扱いについて",
+              "url": "https://taketomicho-boe.jp/01/%E7%A4%BE%E4%BC%9A%E6%96%87%E5%8C%96%E8%AA%B2/page_20250821012129"
+            }
+          ]
+        },
+        {
+          "kind": "source_type",
+          "text": "ウェブ資料"
+        },
+        {
+          "kind": "excerpt",
+          "text": "竹富町内にて開発行為を行う際、その施工範囲が周知の埋蔵文化財包蔵地において実施しようとする場合、文化財保護法に基づく手続きが必要となります。周知の埋蔵文化財包蔵地内およびそれに隣接する箇所で、工事等を実施しようとする場合には、計画段階においてできるだけ早い時期（少なくとも着工60日前までに）に、必ず社会文化課窓口まで照会を行ってください。\nなお、工事等により文化財が新たに発見された場合にも、社会文化課まで連絡をお願いします。\n・照会方法\n「様式1 文化財所在の有無について（照会）」へ記入し必要書類を添付した上、社会文化課窓口にお越しいただくか、郵送か、Mailによる提出をお願い致します。口頭、電話、Faxによる照会は受け付けておりません。ご了承いただきますよう、よろしくお願い致します。",
+          "links": [
+            {
+              "text": "ウェブ資料",
+              "url": "https://taketomicho-boe.jp/01/%E7%A4%BE%E4%BC%9A%E6%96%87%E5%8C%96%E8%AA%B2/page_20250821012129"
+            }
+          ]
+        },
+        {
+          "kind": "note",
+          "text": "町公式のリンクから教育委員会の本文を確認。包蔵地と隣接地が対象。"
+        }
+      ]
     },
     {
       "municipality_code": "47382",
