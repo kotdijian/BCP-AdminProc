@@ -1,0 +1,458 @@
+{
+  "schema_version": "1.0",
+  "prefecture_code": "37",
+  "prefecture_name": "香川県",
+  "region_block": "四国",
+  "source_title": "埋蔵文化財包蔵地照会記載例一覧",
+  "export_date": "2026-12-29",
+  "prefecture_materials": [
+    {
+      "kind": "prefecture_summary",
+      "text": "広域資料（既収集の要約）　県PDF図　｜　図と相談を選択。大規模開発なら区域外でも相談",
+      "links": [
+        {
+          "text": "広域資料（既収集の要約）　県PDF図　｜　図と相談を選択。大規模開発なら区域外でも相談",
+          "url": "https://www.pref.kagawa.lg.jp/kenkyoui/bunkazai/1020650/1020676/1020677.html"
+        }
+      ]
+    }
+  ],
+  "section_notes": [],
+  "municipalities": [
+    {
+      "municipality_code": "37201",
+      "municipality_name": "高松市",
+      "municipality_type": "市町村",
+      "heading_text": "37201　高松市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "37201　高松市",
+          "url": "https://www.city.takamatsu.kagawa.jp/kurashi/sogo/shinseisho/shinseisho/bunka/buibun_irai.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.takamatsu.kagawa.jp/kurashi/sogo/shinseisho/shinseisho/bunka/buibun_irai.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "周知の埋蔵文化財包蔵地に関する照会及び届出等について"
+        }
+      ]
+    },
+    {
+      "municipality_code": "37202",
+      "municipality_name": "丸亀市",
+      "municipality_type": "市町村",
+      "heading_text": "37202　丸亀市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "37202　丸亀市",
+          "url": "https://www.city.marugame.lg.jp/site/download/2871.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.marugame.lg.jp/site/download/2871.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "工事等の計画地が周知の埋蔵文化財包蔵地（遺跡）の範囲に含まれているか、ご確認していただくため、文化財保存活用課窓口、Fax、電子メールによる問い合わせを行っていま す。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "37203",
+      "municipality_name": "坂出市",
+      "municipality_type": "市町村",
+      "heading_text": "37203　坂出市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "37203　坂出市",
+          "url": "https://www.city.sakaide.lg.jp/soshiki/bunkashinkou/maizoubunkazai-houzouchi.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.sakaide.lg.jp/soshiki/bunkashinkou/maizoubunkazai-houzouchi.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "掘削を伴う土木工事等の開発を行う場合は必ず、市教育委員会文化振興課までご照会ください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "37204",
+      "municipality_name": "善通寺市",
+      "municipality_type": "市町村",
+      "heading_text": "37204　善通寺市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "37204　善通寺市",
+          "url": "https://www.city.zentsuji.kagawa.jp/soshiki/50/houzouchi.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.zentsuji.kagawa.jp/soshiki/50/houzouchi.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：様式等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "包蔵地照会申請書内容に関しては任意様式となりますが、以下の内容を記載してください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "37205",
+      "municipality_name": "観音寺市",
+      "municipality_type": "市町村",
+      "heading_text": "37205　観音寺市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "37205　観音寺市",
+          "url": "https://www.city.kanonji.kagawa.jp/soshiki/30/566.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.kanonji.kagawa.jp/soshiki/30/566.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "照会したい土地が埋蔵文化財包蔵地にあたるかどうかは、以下の図面等をご準備いただき、窓口、メール、Faxのいずれかの方法でお問い合わせください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "37206",
+      "municipality_name": "さぬき市",
+      "municipality_type": "市町村",
+      "heading_text": "37206　さぬき市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "37206　さぬき市",
+          "url": "https://www.city.sanuki.lg.jp/material/files/group/4/tayori17_2.pdf#page=3"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.sanuki.lg.jp/material/files/group/4/tayori17_2.pdf#page=3",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内・関連資料"
+        },
+        {
+          "kind": "excerpt",
+          "text": "開発事業等で土木工事等を行う場合は、事前に埋蔵文化財の照会が必要です。遺跡の有無の問い合わせは文化振興課にお願いします。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "37207",
+      "municipality_name": "東かがわ市",
+      "municipality_type": "市町村",
+      "heading_text": "37207　東かがわ市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "37207　東かがわ市",
+          "url": "https://www.higashikagawa.jp/soshikikarasagasu/shogaigakushuka/gyomuannai/8/maizo_b/4982.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.higashikagawa.jp/soshikikarasagasu/shogaigakushuka/gyomuannai/8/maizo_b/4982.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "工事等の計画地が、埋蔵文化財包蔵地（遺跡）の範囲に含まれているか、ご確認していただくため、東かがわ市生涯学習課課窓口、Fax、電子メール、オンライン（Logoフォーム）からお問い合わせください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "37208",
+      "municipality_name": "三豊市",
+      "municipality_type": "市町村",
+      "heading_text": "37208　三豊市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "37208　三豊市",
+          "url": "https://www.city.mitoyo.lg.jp/kakuka/kyouikuiinkai/shogai/3_1/12635.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.mitoyo.lg.jp/kakuka/kyouikuiinkai/shogai/3_1/12635.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "・埋蔵文化財包蔵地照会受付フォーム（下記リンクまたはQRコードからお進みください）"
+        }
+      ]
+    },
+    {
+      "municipality_code": "37322",
+      "municipality_name": "土庄町",
+      "municipality_type": "市町村",
+      "heading_text": "37322　土庄町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.tonosho.kagawa.jp/gyosei/soshiki/shogai/1/2543.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "37324",
+      "municipality_name": "小豆島町",
+      "municipality_type": "市町村",
+      "heading_text": "37324　小豆島町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "37324　小豆島町",
+          "url": "https://www.town.shodoshima.lg.jp/gyousei/kakuka/shogaigakushuka/457.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.town.shodoshima.lg.jp/gyousei/kakuka/shogaigakushuka/457.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "埋蔵文化財包蔵地等の位置を示す遺跡地図は、以下の香川県のホームページで公開されておりますが、詳細な場所の照会が必要な際には、生涯学習課までお問合せください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "37341",
+      "municipality_name": "三木町",
+      "municipality_type": "市町村",
+      "heading_text": "37341　三木町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "37341　三木町",
+          "url": "https://www.town.miki.lg.jp/life/dtl.php?hdnKey=7204"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.town.miki.lg.jp/life/dtl.php?hdnKey=7204",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "埋蔵文化財包蔵地の照会について"
+        }
+      ]
+    },
+    {
+      "municipality_code": "37364",
+      "municipality_name": "直島町",
+      "municipality_type": "市町村",
+      "heading_text": "37364　直島町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.naoshima.lg.jp/torikumi/kyoiku/bunkazai.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "37386",
+      "municipality_name": "宇多津町",
+      "municipality_type": "市町村",
+      "heading_text": "37386　宇多津町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.utazu.lg.jp/uploaded/attachment/1601.pdf#page=54",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "37387",
+      "municipality_name": "綾川町",
+      "municipality_type": "市町村",
+      "heading_text": "37387　綾川町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "37387　綾川町",
+          "url": "https://www.town.ayagawa.lg.jp/docs/2017021500011/"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.town.ayagawa.lg.jp/docs/2017021500011/",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "工事等の事業を計画される場合、事業者の皆様には 出来るだけ早い時期 に 事業予定区域内における埋蔵文化財の所在状況について照会をしてください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "37403",
+      "municipality_name": "琴平町",
+      "municipality_type": "市町村",
+      "heading_text": "37403　琴平町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "37403　琴平町",
+          "url": "https://www.town.kotohira.kagawa.jp/soshiki/2/1498.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.town.kotohira.kagawa.jp/soshiki/2/1498.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "埋蔵文化財包蔵地照会申請書 [PDFファイル／45KB]"
+        }
+      ]
+    },
+    {
+      "municipality_code": "37404",
+      "municipality_name": "多度津町",
+      "municipality_type": "市町村",
+      "heading_text": "37404　多度津町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "37404　多度津町",
+          "url": "https://www.town.tadotsu.kagawa.jp/soshikikarasagasu/kyoikuiinkaijimukyokusyougaigakusyuka/shakaikyoiku/2/564.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.town.tadotsu.kagawa.jp/soshikikarasagasu/kyoikuiinkaijimukyokusyougaigakusyuka/shakaikyoiku/2/564.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "埋蔵文化財があるとされる土地の確認、照会は教育委員会で行っておりますので、工事をする際はご連絡ください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "37406",
+      "municipality_name": "まんのう町",
+      "municipality_type": "市町村",
+      "heading_text": "37406　まんのう町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "37406　まんのう町",
+          "url": "https://www.town.manno.lg.jp/page/1544.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.town.manno.lg.jp/page/1544.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "窓口、Fax、メールのいずれかの方法でご申請ください。"
+        }
+      ]
+    }
+  ],
+  "municipality_count": 17
+}

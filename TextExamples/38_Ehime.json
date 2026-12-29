@@ -1,0 +1,514 @@
+{
+  "schema_version": "1.0",
+  "prefecture_code": "38",
+  "prefecture_name": "愛媛県",
+  "region_block": "四国",
+  "source_title": "埋蔵文化財包蔵地照会記載例一覧",
+  "export_date": "2026-12-29",
+  "prefecture_materials": [
+    {
+      "kind": "prefecture_summary",
+      "text": "広域資料（既収集の要約）　関連資料のみ　｜　県の事業と連絡先。市独自図を県全域の公開に算入しない",
+      "links": [
+        {
+          "text": "広域資料（既収集の要約）　関連資料のみ　｜　県の事業と連絡先。市独自図を県全域の公開に算入しない",
+          "url": "https://www.pref.ehime.jp/site/ehimenotakara/138690.html"
+        }
+      ]
+    }
+  ],
+  "section_notes": [],
+  "municipalities": [
+    {
+      "municipality_code": "38201",
+      "municipality_name": "松山市",
+      "municipality_type": "市町村",
+      "heading_text": "38201　松山市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "38201　松山市",
+          "url": "https://www.city.matsuyama.ehime.jp/kurashi/kurashi/jutaku/tatemono/maibun/maibun_tetsuzuki.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.matsuyama.ehime.jp/kurashi/kurashi/jutaku/tatemono/maibun/maibun_tetsuzuki.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "包蔵地図でご確認いただくか、文化財課にお問い合わせください（電子メールでのご照会の際には、位置のわかる小縮尺の地図をお送りください）。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "38202",
+      "municipality_name": "今治市",
+      "municipality_type": "市町村",
+      "heading_text": "38202　今治市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "38202　今治市",
+          "url": "https://www.city.imabari.ehime.jp/bunka/bunkazai/maizou/"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.imabari.ehime.jp/bunka/bunkazai/maizou/",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "現在、農地転用申請（農地等を宅地等に転用して土木工事を行う）が提出された場合には文化振興課でチェックしていますが、地目が既に宅地等となっている場合には、その都度、文化振興課で照会する必要があります。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "38203",
+      "municipality_name": "宇和島市",
+      "municipality_type": "市町村",
+      "heading_text": "38203　宇和島市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "38203　宇和島市",
+          "url": "https://www.city.uwajima.ehime.jp/soshiki/33/maizo.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.uwajima.ehime.jp/soshiki/33/maizo.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：様式等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "届出等の窓口は市教育委員会（文化・スポーツ課文化財保護係）となっていますので、規模の大小にかかわらず土木工事を計画される折には、必ず、その区域が包蔵地内であるかどうか、該当する場合は、円滑に工事が進められるよう事前協議を行い、所定の確認願（ダウンロードファイル〔後略〕"
+        }
+      ]
+    },
+    {
+      "municipality_code": "38204",
+      "municipality_name": "八幡浜市",
+      "municipality_type": "市町村",
+      "heading_text": "38204　八幡浜市（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://cms.city.yawatahama.ehime.jp/gikai/2026112700049/",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "38205",
+      "municipality_name": "新居浜市",
+      "municipality_type": "市町村",
+      "heading_text": "38205　新居浜市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "38205　新居浜市",
+          "url": "https://www.city.niihama.lg.jp/soshiki/bunka/houzouchi.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.niihama.lg.jp/soshiki/bunka/houzouchi.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "なお、メールで照会する場合は、照会を希望する場所が分かるように加筆した地図のPDFを添付し、件名欄を「〖照会〗周知の埋蔵文化財包蔵地」として、本文に「照会を希望するすべての地番」を記載したうえで送信してください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "38206",
+      "municipality_name": "西条市",
+      "municipality_type": "市町村",
+      "heading_text": "38206　西条市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "38206　西条市",
+          "url": "https://www.city.saijo.ehime.jp/uploaded/attachment/43481.pdf#page=1"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.saijo.ehime.jp/uploaded/attachment/43481.pdf#page=1",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：PDF"
+        },
+        {
+          "kind": "excerpt",
+          "text": "土木工事等の開発を予定している場合、計画地が埋蔵文化財包蔵地に該当しているかどうか、西条市教育委員会に事前に問い合わせ（照会）をお願いします。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "38207",
+      "municipality_name": "大洲市",
+      "municipality_type": "市町村",
+      "heading_text": "38207　大洲市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "38207　大洲市",
+          "url": "https://www.city.ozu.ehime.jp/soshiki/bunka/16135.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.ozu.ehime.jp/soshiki/bunka/16135.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "なお、埋蔵文化財包蔵地以外にも、市内には史跡・名勝・天然記念物などの文化財が存在するため、あくまで目安としてご覧いただき、工事等の計画段階で必ず教育委員会までご照会いただきますようお願いします。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "38210",
+      "municipality_name": "伊予市",
+      "municipality_type": "市町村",
+      "heading_text": "38210　伊予市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "38210　伊予市",
+          "url": "https://www.city.iyo.lg.jp/shakaikyouiku/bunkazai/20210101_1.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.iyo.lg.jp/shakaikyouiku/bunkazai/20210101_1.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "事前に照会・確認した結果、土木工事予定場所が、周知の埋蔵文化財包蔵地でなかった場合は、工事を開始していただいて構いません。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "38213",
+      "municipality_name": "四国中央市",
+      "municipality_type": "市町村",
+      "heading_text": "38213　四国中央市（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.city.shikokuchuo.ehime.jp/uploaded/attachment/33099.pdf#page=1",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "38214",
+      "municipality_name": "西予市",
+      "municipality_type": "市町村",
+      "heading_text": "38214　西予市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "38214　西予市",
+          "url": "https://www.city.seiyo.ehime.jp/miryoku/seiyoshibunkazai/maizou/index.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.seiyo.ehime.jp/miryoku/seiyoshibunkazai/maizou/index.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "土木・建築工事等の前にご照会ください！"
+        }
+      ]
+    },
+    {
+      "municipality_code": "38215",
+      "municipality_name": "東温市",
+      "municipality_type": "市町村",
+      "heading_text": "38215　東温市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "38215　東温市",
+          "url": "https://www.city.toon.ehime.jp/soshiki/23/25729.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.toon.ehime.jp/soshiki/23/25729.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "埋蔵文化財は、地下に埋もれているためその所在や範囲、性格等を把握しにくく、保護の対象を特定しにくいという特性があることから、開発事業計画時における周知の埋蔵文化財包蔵地の照会が不可欠となっています。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "38356",
+      "municipality_name": "上島町",
+      "municipality_type": "市町村",
+      "heading_text": "38356　上島町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.kamijima.lg.jp/uploaded/life/25530_98046_misc.pdf#page=6",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "38386",
+      "municipality_name": "久万高原町",
+      "municipality_type": "市町村",
+      "heading_text": "38386　久万高原町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.kumakogen.jp/soshiki/3.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "38401",
+      "municipality_name": "松前町",
+      "municipality_type": "市町村",
+      "heading_text": "38401　松前町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "38401　松前町",
+          "url": "https://www.town.masaki.ehime.jp/soshiki/16/12616.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.town.masaki.ehime.jp/soshiki/16/12616.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "※土木工事等に伴い、開発予定地が埋蔵文化財包蔵地に該当するか否かの照会は、松前町教育委員会社会教育課へお問い合わせください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "38402",
+      "municipality_name": "砥部町",
+      "municipality_type": "市町村",
+      "heading_text": "38402　砥部町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "38402　砥部町",
+          "url": "https://www.town.tobe.ehime.jp/soshikikarasagasu/shakaikyouikuka/bunka/4767.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.town.tobe.ehime.jp/soshikikarasagasu/shakaikyouikuka/bunka/4767.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "工事個所の周辺地図と工事概要や地面などの資料をご準備いただき、砥部町教育委員会社会教育課文化スポーツ係までお問合せください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "38422",
+      "municipality_name": "内子町",
+      "municipality_type": "市町村",
+      "heading_text": "38422　内子町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "38422　内子町",
+          "url": "https://www.town.uchiko.ehime.jp/soshiki/18/138691.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.town.uchiko.ehime.jp/soshiki/18/138691.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：様式等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "様式1_開発工事等に伴う埋蔵文化財包蔵地等の照会 [Wordファイル／22KB]"
+        }
+      ]
+    },
+    {
+      "municipality_code": "38442",
+      "municipality_name": "伊方町",
+      "municipality_type": "市町村",
+      "heading_text": "38442　伊方町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.ikata.ehime.jp/soshiki/10/24452.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "38484",
+      "municipality_name": "松野町",
+      "municipality_type": "市町村",
+      "heading_text": "38484　松野町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "38484　松野町",
+          "url": "https://www.town.matsuno.ehime.jp/uploaded/attachment/1071.pdf#page=9"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.town.matsuno.ehime.jp/uploaded/attachment/1071.pdf#page=9",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：PDF"
+        },
+        {
+          "kind": "excerpt",
+          "text": "埋蔵文化財包蔵地に該当するかどうかの確認は、教育委員会までお問い合わせください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "38488",
+      "municipality_name": "鬼北町",
+      "municipality_type": "市町村",
+      "heading_text": "38488　鬼北町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "38488　鬼北町",
+          "url": "https://www.town.kihoku.ehime.jp/soshiki/syougai/21727.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.town.kihoku.ehime.jp/soshiki/syougai/21727.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "現地確認や調整、事前の試掘調査等に時間を要する場合がありますので、埋蔵文化財包蔵地に該当しているか否かの照会を可能な限り早く、事業計画・立案時に行ってください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "38506",
+      "municipality_name": "愛南町",
+      "municipality_type": "市町村",
+      "heading_text": "38506　愛南町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "38506　愛南町",
+          "url": "https://www.town.ainan.ehime.jp/kurashi/kyoikubunka/rekishibunka/bunkazai/maizobunkazaihozochi.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.town.ainan.ehime.jp/kurashi/kyoikubunka/rekishibunka/bunkazai/maizobunkazaihozochi.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "不明な点がある場合は、愛南町教育委員会生涯学習課において、その土地が周知の埋蔵文化財包蔵地であるかどうかの確認ができますので、まずはご連絡ください。"
+        }
+      ]
+    }
+  ],
+  "municipality_count": 20
+}

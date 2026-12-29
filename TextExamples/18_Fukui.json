@@ -1,0 +1,472 @@
+{
+  "schema_version": "1.0",
+  "prefecture_code": "18",
+  "prefecture_name": "福井県",
+  "region_block": "北陸",
+  "source_title": "埋蔵文化財包蔵地照会記載例一覧",
+  "export_date": "2026-12-29",
+  "prefecture_materials": [
+    {
+      "kind": "prefecture_summary",
+      "text": "広域資料（既収集の要約）　県Web図　｜　福井の文化財に遺跡地図の入口",
+      "links": [
+        {
+          "text": "広域資料（既収集の要約）　県Web図　｜　福井の文化財に遺跡地図の入口",
+          "url": "https://bunkazai.pref.fukui.lg.jp/buried_map"
+        }
+      ]
+    }
+  ],
+  "section_notes": [],
+  "municipalities": [
+    {
+      "municipality_code": "18201",
+      "municipality_name": "福井市",
+      "municipality_type": "市町村",
+      "heading_text": "18201　福井市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "18201　福井市",
+          "url": "https://www.city.fukui.lg.jp/kankou/bunka/bunkazai/p018696.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.fukui.lg.jp/kankou/bunka/bunkazai/p018696.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "開発予定地が埋蔵文化財包蔵地に該当するかどうかの照会については、確認したい場所を示した地図を持参のうえ、文化財文化財保護センターにお越しいただくか、確認したい場所を示した地図をファックスで文化財保護課まで送信してください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "18202",
+      "municipality_name": "敦賀市",
+      "municipality_type": "市町村",
+      "heading_text": "18202　敦賀市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "18202　敦賀市",
+          "url": "https://www.city.tsuruga.lg.jp/page/4236.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.tsuruga.lg.jp/page/4236.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "開発予定地が包蔵地に該当するかどうかの照会については、市役所3階 文化交流部 文化・交流推進課へお越しいただくか、確認したい場所を示した地図をファックスまたはメールで文化・交流推進課まで送信してください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "18204",
+      "municipality_name": "小浜市",
+      "municipality_type": "市町村",
+      "heading_text": "18204　小浜市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "18204　小浜市",
+          "url": "https://www1.city.obama.fukui.jp/kanko-bunka/rekishi-bunka/bunkazai/4848.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www1.city.obama.fukui.jp/kanko-bunka/rekishi-bunka/bunkazai/4848.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "小浜市の埋蔵文化財包蔵地は、下記の「福井県埋蔵文化財遺跡地図」（福井県ホームページ）からご確認いただけます。是非ご活用ください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "18205",
+      "municipality_name": "大野市",
+      "municipality_type": "市町村",
+      "heading_text": "18205　大野市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "18205　大野市",
+          "url": "https://www.city.ono.fukui.jp/kosodate/bunka-rekishi/hogo/maizou.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.ono.fukui.jp/kosodate/bunka-rekishi/hogo/maizou.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "大野市内の開発予定地が埋蔵文化財包蔵地に該当しているかどうかの照会は、大野市教育委員会事務局生涯学習・文化財保護課（文化財保護グループ）で受け付けています。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "18206",
+      "municipality_name": "勝山市",
+      "municipality_type": "市町村",
+      "heading_text": "18206　勝山市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "18206　勝山市",
+          "url": "https://www.city.katsuyama.fukui.jp/soshiki/10/1568.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.katsuyama.fukui.jp/soshiki/10/1568.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：様式等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "担当課に「埋蔵文化財の有無及びその取り扱いについて(照会)」の様式が用意してあります。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "18207",
+      "municipality_name": "鯖江市",
+      "municipality_type": "市町村",
+      "heading_text": "18207　鯖江市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "18207　鯖江市",
+          "url": "https://www3.city.sabae.fukui.jp/kosodate_kyoiku/manabenoyakata/bunkazai/Maizoubunkazai.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www3.city.sabae.fukui.jp/kosodate_kyoiku/manabenoyakata/bunkazai/Maizoubunkazai.html",
+        "additional_check_url": null,
+        "source_status": "検索抄録・要照合"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等　〔検索抄録〕"
+        },
+        {
+          "kind": "excerpt",
+          "text": "工事範囲の分かる地図をご用意の上、文化課へ直接お越しいただくかファックスもしくは下記の照会フォームにて、ご照会ください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "18208",
+      "municipality_name": "あわら市",
+      "municipality_type": "市町村",
+      "heading_text": "18208　あわら市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "18208　あわら市",
+          "url": "https://www.city.awara.lg.jp/mokuteki/education/education0401/p000222.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.awara.lg.jp/mokuteki/education/education0401/p000222.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "市内で開発行為などを計画される場合には、まず、その場所が包蔵地に含まれているかどうかを確認するため、下記のあわら市郷土歴史資料館（金津本陣IKOSSA2階）までお問い合わせください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "18209",
+      "municipality_name": "越前市",
+      "municipality_type": "市町村",
+      "heading_text": "18209　越前市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "18209　越前市",
+          "url": "https://www.city.echizen.lg.jp/office/090/030/maibuntebiki.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.echizen.lg.jp/office/090/030/maibuntebiki.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "1．埋蔵文化財包蔵地の照会"
+        }
+      ]
+    },
+    {
+      "municipality_code": "18210",
+      "municipality_name": "坂井市",
+      "municipality_type": "市町村",
+      "heading_text": "18210　坂井市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "18210　坂井市",
+          "url": "https://www.city.fukui-sakai.lg.jp/bunka/kanko-bunka/bunka/bunkazai/documents/maizou_tebikiver2.pdf#page=3"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.fukui-sakai.lg.jp/bunka/kanko-bunka/bunka/bunkazai/documents/maizou_tebikiver2.pdf#page=3",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：PDF"
+        },
+        {
+          "kind": "excerpt",
+          "text": "周知の埋蔵文化財包蔵地で工事等を計画された際は、必ず当課までご相談ください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "18322",
+      "municipality_name": "永平寺町",
+      "municipality_type": "市町村",
+      "heading_text": "18322　永平寺町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "18322　永平寺町",
+          "url": "https://www.town.eiheiji.lg.jp/200/228/232/p010686.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.town.eiheiji.lg.jp/200/228/232/p010686.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "開発予定地が埋蔵文化財包蔵地に該当するかどうかの照会については、確認したい場所を示した地図をファックスまたはメールで町教育委員会生涯学習課まで送信してください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "18382",
+      "municipality_name": "池田町",
+      "municipality_type": "市町村",
+      "heading_text": "18382　池田町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://town.ikeda.fukui.jp/dept/000007/index.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "18404",
+      "municipality_name": "南越前町",
+      "municipality_type": "市町村",
+      "heading_text": "18404　南越前町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "18404　南越前町",
+          "url": "https://www.town.minamiechizen.lg.jp/kurasi/103/128/p001158.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.town.minamiechizen.lg.jp/kurasi/103/128/p001158.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：様式等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "埋蔵文化財の有無の確認について（照会）〖様式1〗（ＰＤＦ形式 54キロバイト）"
+        }
+      ]
+    },
+    {
+      "municipality_code": "18423",
+      "municipality_name": "越前町",
+      "municipality_type": "市町村",
+      "heading_text": "18423　越前町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "18423　越前町",
+          "url": "https://www.town.echizen.fukui.jp/kurashi/08/02/p007042.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.town.echizen.fukui.jp/kurashi/08/02/p007042.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "越前町内の開発予定地が、埋蔵文化財包蔵地の範囲かどうかの照会については、工事範囲のわかる地図をご持参の上、織田文化歴史館へお越しいただくか、同地図をファックスでお送りください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "18442",
+      "municipality_name": "美浜町",
+      "municipality_type": "市町村",
+      "heading_text": "18442　美浜町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "18442　美浜町",
+          "url": "https://www.town.fukui-mihama.lg.jp/soshiki/13/656.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.town.fukui-mihama.lg.jp/soshiki/13/656.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "申請地が分布地区内の場合は建築確認申請を提出する前に文化財保護法の許可を受けてください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "18481",
+      "municipality_name": "高浜町",
+      "municipality_type": "市町村",
+      "heading_text": "18481　高浜町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "18481　高浜町",
+          "url": "https://www.town.takahama.fukui.jp/kouhou/vol440.pdf#page=20"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.town.takahama.fukui.jp/kouhou/vol440.pdf#page=20",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：PDF"
+        },
+        {
+          "kind": "excerpt",
+          "text": "工事の際は、必ず事前に包蔵地該当の有無や手続きについて、郷土資料館までお問い合わせください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "18483",
+      "municipality_name": "おおい町",
+      "municipality_type": "市町村",
+      "heading_text": "18483　おおい町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.ohi.fukui.jp/1002/8145/8146/p10018.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "18501",
+      "municipality_name": "若狭町",
+      "municipality_type": "市町村",
+      "heading_text": "18501　若狭町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "18501　若狭町",
+          "url": "https://www.town.fukui-wakasa.lg.jp/material/files/group/3/3_31495972.pdf#page=3"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.town.fukui-wakasa.lg.jp/material/files/group/3/3_31495972.pdf#page=3",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：PDF"
+        },
+        {
+          "kind": "excerpt",
+          "text": "「福井県遺跡地図」は若狭町役場（上中庁舎）歴史文化課・縄文博物館・三方庁舎建設水道課（コピー）に常備しているので、遺跡の場所を確認できます。"
+        }
+      ]
+    }
+  ],
+  "municipality_count": 17
+}

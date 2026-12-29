@@ -1,0 +1,430 @@
+{
+  "schema_version": "1.0",
+  "prefecture_code": "44",
+  "prefecture_name": "大分県",
+  "region_block": "九州",
+  "source_title": "埋蔵文化財包蔵地照会記載例一覧",
+  "export_date": "2026-12-29",
+  "prefecture_materials": [
+    {
+      "kind": "prefecture_summary",
+      "text": "広域資料（既収集の要約）　県図・市町村図　｜　県遺跡地図等の参照と県・市町村への照会",
+      "links": [
+        {
+          "text": "広域資料（既収集の要約）　県図・市町村図　｜　県遺跡地図等の参照と県・市町村への照会",
+          "url": "https://www.pref.oita.jp/site/kyoiku/2002343.html"
+        }
+      ]
+    }
+  ],
+  "section_notes": [],
+  "municipalities": [
+    {
+      "municipality_code": "44201",
+      "municipality_name": "大分市",
+      "municipality_type": "市町村",
+      "heading_text": "44201　大分市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "44201　大分市",
+          "url": "https://www.city.oita.oita.jp/o204/shigotosangyo/kenchiku/bunkazai.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.oita.oita.jp/o204/shigotosangyo/kenchiku/bunkazai.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：様式等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "「周知の埋蔵文化財包蔵地」は、調査等によって変更が生じることがありますので、照会するようにしてください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "44202",
+      "municipality_name": "別府市",
+      "municipality_type": "市町村",
+      "heading_text": "44202　別府市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "44202　別府市",
+          "url": "https://www.city.beppu.oita.jp/doc/gakusyuu/bunkazai/houzouti_map.pdf#page=1"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.beppu.oita.jp/doc/gakusyuu/bunkazai/houzouti_map.pdf#page=1",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：PDF"
+        },
+        {
+          "kind": "excerpt",
+          "text": "※周知遺跡内で土木工事を行う場合は、事前に文化財保護法に基づく届け出が義務付けられていますが、分布図上では判りにくい場合や、範囲の変更もありますので、周知遺跡内またはその周辺で土木工事を行う場合は、社会教育課にご相談ください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "44203",
+      "municipality_name": "中津市",
+      "municipality_type": "市町村",
+      "heading_text": "44203　中津市（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.city-nakatsu.jp/doc/2017020800037/",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "44204",
+      "municipality_name": "日田市",
+      "municipality_type": "市町村",
+      "heading_text": "44204　日田市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "44204　日田市",
+          "url": "https://www.city.hita.oita.jp/soshiki/29/1945.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.hita.oita.jp/soshiki/29/1945.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "工事計画等を立案する際は、包蔵地の範囲に該当するかどうかや今後の手続等が必要かどうかを判断するため、市の文化財課までお問い合わせください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "44205",
+      "municipality_name": "佐伯市",
+      "municipality_type": "市町村",
+      "heading_text": "44205　佐伯市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "44205　佐伯市",
+          "url": "https://www.city.saiki.oita.jp/kiji0033502/index.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.saiki.oita.jp/kiji0033502/index.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "工事等予定地が埋蔵文化財包蔵地に該当するか照会してください"
+        }
+      ]
+    },
+    {
+      "municipality_code": "44206",
+      "municipality_name": "臼杵市",
+      "municipality_type": "市町村",
+      "heading_text": "44206　臼杵市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "44206　臼杵市",
+          "url": "https://www.city.usuki.oita.jp/docs/2016122000017/"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.usuki.oita.jp/docs/2016122000017/",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "工事を計画されましたら、早い段階で臼杵市教育委員会文化・文化財課へご相談ください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "44207",
+      "municipality_name": "津久見市",
+      "municipality_type": "市町村",
+      "heading_text": "44207　津久見市（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.city.tsukumi.oita.jp/soshiki/25/",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "44208",
+      "municipality_name": "竹田市",
+      "municipality_type": "市町村",
+      "heading_text": "44208　竹田市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "44208　竹田市",
+          "url": "https://www.city.taketa.oita.jp/bunka_rekishi_kanko/bunkazai/4359.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.taketa.oita.jp/bunka_rekishi_kanko/bunkazai/4359.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "「大分県遺跡地図」（大分県教育委員会、2018）で確認できますが、竹田市教育委員会まちづくり文化財課にお問い合わせください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "44209",
+      "municipality_name": "豊後高田市",
+      "municipality_type": "市町村",
+      "heading_text": "44209　豊後高田市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "44209　豊後高田市",
+          "url": "https://www.city.bungotakada.oita.jp/uploaded/attachment/4189.pdf#page=1"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.bungotakada.oita.jp/uploaded/attachment/4189.pdf#page=1",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：PDF"
+        },
+        {
+          "kind": "excerpt",
+          "text": "1. 上部中央の「土木工事などの計画」から、遺跡の所在の有無について照会する。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "44210",
+      "municipality_name": "杵築市",
+      "municipality_type": "市町村",
+      "heading_text": "44210　杵築市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "44210　杵築市",
+          "url": "https://www.city.kitsuki.lg.jp/soshiki/7/bunka/maizoubunkazai/7117.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.kitsuki.lg.jp/soshiki/7/bunka/maizoubunkazai/7117.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "周知の埋蔵文化財包蔵地の照会について"
+        }
+      ]
+    },
+    {
+      "municipality_code": "44211",
+      "municipality_name": "宇佐市",
+      "municipality_type": "市町村",
+      "heading_text": "44211　宇佐市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "44211　宇佐市",
+          "url": "https://www.city.usa.oita.jp/sougo/bunka_sports_shogai/bunka_rekishi/4/5592.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.usa.oita.jp/sougo/bunka_sports_shogai/bunka_rekishi/4/5592.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "開発予定地が遺跡のある地域かどうかの確認は、宇佐市教育委員会社会教育課文化財係にある大分県遺跡地図で調べることができます。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "44212",
+      "municipality_name": "豊後大野市",
+      "municipality_type": "市町村",
+      "heading_text": "44212　豊後大野市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "44212　豊後大野市",
+          "url": "https://www.bungo-ohno.jp/docs/2024070200052/"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.bungo-ohno.jp/docs/2024070200052/",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "メールでの照会※該当場所の地図(縮尺1/25000相当及び1/2500相当)を埋蔵文化財届出記入例[PDF:1.06MB] に記載のアドレスへお送りください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "44213",
+      "municipality_name": "由布市",
+      "municipality_type": "市町村",
+      "heading_text": "44213　由布市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "44213　由布市",
+          "url": "https://www.city.yufu.oita.jp/wp-content/uploads/2014/02/%E5%9C%9F%E6%9C%A8%E5%B7%A5%E4%BA%8B%E3%81%AB%E3%81%8B%E3%81%8B%E3%82%8B%E5%9F%8B%E8%94%B5%E6%96%87%E5%8C%96%E8%B2%A1%E5%8F%96%E6%89%B1%E3%81%AE%E6%B5%81%E3%82%8C.pdf#page=1"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.yufu.oita.jp/wp-content/uploads/2014/02/%E5%9C%9F%E6%9C%A8%E5%B7%A5%E4%BA%8B%E3%81%AB%E3%81%8B%E3%81%8B%E3%82%8B%E5%9F%8B%E8%94%B5%E6%96%87%E5%8C%96%E8%B2%A1%E5%8F%96%E6%89%B1%E3%81%AE%E6%B5%81%E3%82%8C.pdf#page=1",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：PDF"
+        },
+        {
+          "kind": "excerpt",
+          "text": "土地を掘削して半恒久的な工作物を設置する場合は、当該地に遺跡が埋蔵されているかどうか、市教育委員会に問い合わせをお願いします。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "44214",
+      "municipality_name": "国東市",
+      "municipality_type": "市町村",
+      "heading_text": "44214　国東市（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.city.kunisaki.oita.jp/soshiki/3.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "44322",
+      "municipality_name": "姫島村",
+      "municipality_type": "市町村",
+      "heading_text": "44322　姫島村（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.himeshima.jp/about/shakai-kyouikuka/",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "44341",
+      "municipality_name": "日出町",
+      "municipality_type": "市町村",
+      "heading_text": "44341　日出町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.hiji.lg.jp/kosodate_kyoiku/kyoiku/kyoikuiinkai/3392.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "44461",
+      "municipality_name": "九重町",
+      "municipality_type": "市町村",
+      "heading_text": "44461　九重町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.kokonoe.oita.jp/docs/2024062000035",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "44462",
+      "municipality_name": "玖珠町",
+      "municipality_type": "市町村",
+      "heading_text": "44462　玖珠町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.kusu.oita.jp/soshiki/kyoikuseisakuka/1/3/2700.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    }
+  ],
+  "municipality_count": 18
+}

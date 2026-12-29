@@ -1,0 +1,654 @@
+{
+  "schema_version": "1.0",
+  "prefecture_code": "30",
+  "prefecture_name": "和歌山県",
+  "region_block": "近畿",
+  "source_title": "埋蔵文化財包蔵地照会記載例一覧",
+  "export_date": "2026-12-29",
+  "prefecture_materials": [
+    {
+      "kind": "prefecture_summary",
+      "text": "広域資料（既収集の要約）　県Web図　｜　地図で位置・範囲を確認。不明時の問合せ先も案内",
+      "links": [
+        {
+          "text": "広域資料（既収集の要約）　県Web図　｜　地図で位置・範囲を確認。不明時の問合せ先も案内",
+          "url": "https://www.pref.wakayama.lg.jp/prefg/500700/maizou/houzouchi.html"
+        }
+      ]
+    }
+  ],
+  "section_notes": [],
+  "municipalities": [
+    {
+      "municipality_code": "30201",
+      "municipality_name": "和歌山市",
+      "municipality_type": "市町村",
+      "heading_text": "30201　和歌山市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "30201　和歌山市",
+          "url": "https://www.city.wakayama.wakayama.jp/jigyou/tosikeikakuseibikaihatu/1010309.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.wakayama.wakayama.jp/jigyou/tosikeikakuseibikaihatu/1010309.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "開発等により土木工事を計画される場合は、埋蔵文化財包蔵地の状況を和歌山市埋蔵文化財包蔵地所在地図（以下、「遺跡分布地図」という）で確認して下さい。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "30202",
+      "municipality_name": "海南市",
+      "municipality_type": "市町村",
+      "heading_text": "30202　海南市（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.city.kainan.lg.jp/kakubusho/kyoikuiinkai/shogaigakusyuka/index.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "30203",
+      "municipality_name": "橋本市",
+      "municipality_type": "市町村",
+      "heading_text": "30203　橋本市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "30203　橋本市",
+          "url": "https://www.city.hashimoto.lg.jp/guide/kyoikuiinkai/syougaku/bunka/11140.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.hashimoto.lg.jp/guide/kyoikuiinkai/syougaku/bunka/11140.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "橋本市内で土木工事等を計画する際には、事前に計画地が「周知の埋蔵文化財包蔵地」（いわゆる「遺跡」）の範囲内かどうかをご確認ください！"
+        }
+      ]
+    },
+    {
+      "municipality_code": "30204",
+      "municipality_name": "有田市",
+      "municipality_type": "市町村",
+      "heading_text": "30204　有田市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "30204　有田市",
+          "url": "https://www.city.arida.lg.jp/kurashi/sportsbunka/bunka/1000911/1000912.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.arida.lg.jp/kurashi/sportsbunka/bunka/1000911/1000912.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "もし、工事実施中に埋蔵文化財が出土した場合は、直ちに工事を一時中止していただき、必ず下記連絡先にご連絡をお願いいたします。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "30205",
+      "municipality_name": "御坊市",
+      "municipality_type": "市町村",
+      "heading_text": "30205　御坊市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "30205　御坊市",
+          "url": "https://www.city.gobo.lg.jp/kanko/bunkarekisi/bunka/1382924386417.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.gobo.lg.jp/kanko/bunkarekisi/bunka/1382924386417.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "下記（和歌山県埋蔵文化財包蔵地所在地図）をクリックし、和歌山県地理情報システム内の和歌山県埋蔵文化財包蔵地所在地図で確認してください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "30206",
+      "municipality_name": "田辺市",
+      "municipality_type": "市町村",
+      "heading_text": "30206　田辺市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "30206　田辺市",
+          "url": "https://www.city.tanabe.lg.jp/soshiki/kyoikuiinkai/6/3/1847.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.tanabe.lg.jp/soshiki/kyoikuiinkai/6/3/1847.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "市内で建築・土木工事を計画する際には、事前に計画地が遺跡の範囲内かどうかをご確認ください"
+        }
+      ]
+    },
+    {
+      "municipality_code": "30207",
+      "municipality_name": "新宮市",
+      "municipality_type": "市町村",
+      "heading_text": "30207　新宮市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "30207　新宮市",
+          "url": "https://www.city.shingu.lg.jp/info/531"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.shingu.lg.jp/info/531",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "※大規模開発に伴う確認調査の実施には、予算確保や調査実施に時間を要しますので、開発計画の早い段階でご相談ください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "30208",
+      "municipality_name": "紀の川市",
+      "municipality_type": "市町村",
+      "heading_text": "30208　紀の川市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "30208　紀の川市",
+          "url": "https://www.city.kinokawa.lg.jp/044/2017-0629-1924-58.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.kinokawa.lg.jp/044/2017-0629-1924-58.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "なお、開発事業等を円滑におこなうためにも、照会や手続きはできるだけ早い時期にお願いします。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "30209",
+      "municipality_name": "岩出市",
+      "municipality_type": "市町村",
+      "heading_text": "30209　岩出市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "30209　岩出市",
+          "url": "https://www.city.iwade.lg.jp/soshiki/20/2471.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.iwade.lg.jp/soshiki/20/2471.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "なお、土木工事が該当する地域にあたるかどうかの確認は、窓口までお問い合わせください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "30304",
+      "municipality_name": "紀美野町",
+      "municipality_type": "市町村",
+      "heading_text": "30304　紀美野町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "30304　紀美野町",
+          "url": "https://www.town.kimino.wakayama.jp/sagasu/kyoikuka/bunkazai/225.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.town.kimino.wakayama.jp/sagasu/kyoikuka/bunkazai/225.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "土地の開発や宅地造成、住宅建築等を行う場合は事前に埋蔵文化財包蔵地に含まれるか確認する必要があります。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "30341",
+      "municipality_name": "かつらぎ町",
+      "municipality_type": "市町村",
+      "heading_text": "30341　かつらぎ町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "30341　かつらぎ町",
+          "url": "https://www.town.katsuragi.wakayama.jp/050/070/030/20170331113936.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.town.katsuragi.wakayama.jp/050/070/030/20170331113936.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "建設予定地が埋蔵文化財包蔵地であるかないかを確認するためには、建設予定地の場所がわかる地図を持参のうえ、かつらぎ町教育委員会生涯学習課までお越しください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "30343",
+      "municipality_name": "九度山町",
+      "municipality_type": "市町村",
+      "heading_text": "30343　九度山町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.kudoyama.lg.jp/kyouiku/files/r7kyoikuiinkaihyouka.pdf#page=35",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "30344",
+      "municipality_name": "高野町",
+      "municipality_type": "市町村",
+      "heading_text": "30344　高野町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.koya.wakayama.jp/town/section/582.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "30361",
+      "municipality_name": "湯浅町",
+      "municipality_type": "市町村",
+      "heading_text": "30361　湯浅町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.yuasa.wakayama.jp/soshiki/11/3011.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "30362",
+      "municipality_name": "広川町",
+      "municipality_type": "市町村",
+      "heading_text": "30362　広川町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.hirogawa.wakayama.jp/kyouiku/rekishibunka/pdf/rekisitekihuutiijikoujoukeikaku_R6.3s.pdf#page=159",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "30366",
+      "municipality_name": "有田川町",
+      "municipality_type": "市町村",
+      "heading_text": "30366　有田川町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "30366　有田川町",
+          "url": "https://www.town.aridagawa.lg.jp/top/sinseisho/kennsetu/sonota/3669.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.town.aridagawa.lg.jp/top/sinseisho/kennsetu/sonota/3669.html",
+        "additional_check_url": null,
+        "source_status": "検索抄録・要照合"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等　〔検索抄録〕"
+        },
+        {
+          "kind": "excerpt",
+          "text": "以上の手続きに必要な関係書類および埋蔵文化財包蔵地の範囲は、町教育委員会社会教育課で把握しており、迅速に届出の必要性を判断できるようにしておりますので、町内で土木工事等の各種開発を実施する際は、事前に町教育委員会までご照会ください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "30381",
+      "municipality_name": "美浜町",
+      "municipality_type": "市町村",
+      "heading_text": "30381　美浜町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "30381　美浜町",
+          "url": "https://www.town.wakayama-mihama.lg.jp/kosodate/05/03/files/maizoubunnkazaitetuzuki.pdf#page=1"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.town.wakayama-mihama.lg.jp/kosodate/05/03/files/maizoubunnkazaitetuzuki.pdf#page=1",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：PDF"
+        },
+        {
+          "kind": "excerpt",
+          "text": "工事等を円滑に行うためにも、事前の相談、照会はできるだけ早い時期にお願いします。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "30382",
+      "municipality_name": "日高町",
+      "municipality_type": "市町村",
+      "heading_text": "30382　日高町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": null,
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "30383",
+      "municipality_name": "由良町",
+      "municipality_type": "市町村",
+      "heading_text": "30383　由良町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.yura.lg.jp/tyousei/07/2014011600164.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "30390",
+      "municipality_name": "印南町",
+      "municipality_type": "市町村",
+      "heading_text": "30390　印南町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.wakayama-inami.lg.jp/cmsfiles/contents/0000000/181/2025inamichou_kyouikukeikaku.pdf#page=24",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "30391",
+      "municipality_name": "みなべ町",
+      "municipality_type": "市町村",
+      "heading_text": "30391　みなべ町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.minabe.lg.jp/kosodate/08/2013092000016.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "30392",
+      "municipality_name": "日高川町",
+      "municipality_type": "市町村",
+      "heading_text": "30392　日高川町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "30392　日高川町",
+          "url": "https://www.town.hidakagawa.lg.jp/kyouiku/kyoikuiinkai/history/files/221005s.pdf#page=1"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.town.hidakagawa.lg.jp/kyouiku/kyoikuiinkai/history/files/221005s.pdf#page=1",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：PDF"
+        },
+        {
+          "kind": "excerpt",
+          "text": "埋蔵文化財包蔵地所在地図』にて確認してください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "30401",
+      "municipality_name": "白浜町",
+      "municipality_type": "市町村",
+      "heading_text": "30401　白浜町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "30401　白浜町",
+          "url": "https://www.town.shirahama.wakayama.jp/soshiki/kyoiku/shogaigakushu/gyomu/1585101958844.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.town.shirahama.wakayama.jp/soshiki/kyoiku/shogaigakushu/gyomu/1585101958844.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "指導事項が通知され、適切な対応が終わるまでは、工事に着手できませんので、計画策定の早い段階で白浜町教育委員会までご相談ください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "30404",
+      "municipality_name": "上富田町",
+      "municipality_type": "市町村",
+      "heading_text": "30404　上富田町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "30404　上富田町",
+          "url": "https://www.town.kamitonda.lg.jp/material/files/group/2/2019kouhou8.pdf#page=13"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.town.kamitonda.lg.jp/material/files/group/2/2019kouhou8.pdf#page=13",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：PDF"
+        },
+        {
+          "kind": "excerpt",
+          "text": "埋蔵文化財包蔵地に該当するのか、微妙な位置にある場合には、県に問い合わせて確認しますので、すぐには返答できない場合もあります。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "30406",
+      "municipality_name": "すさみ町",
+      "municipality_type": "市町村",
+      "heading_text": "30406　すさみ町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://town.susami.lg.jp/kyoikubunka/01/01/index.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "30421",
+      "municipality_name": "那智勝浦町",
+      "municipality_type": "市町村",
+      "heading_text": "30421　那智勝浦町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.nachikatsuura.wakayama.jp/info/406",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "30422",
+      "municipality_name": "太地町",
+      "municipality_type": "市町村",
+      "heading_text": "30422　太地町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.taiji.lg.jp/bousai/files/bousaikeikaku.pdf#page=84",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "30424",
+      "municipality_name": "古座川町",
+      "municipality_type": "市町村",
+      "heading_text": "30424　古座川町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.kozagawa.lg.jp/osirase/kozagawa_minwa.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "30427",
+      "municipality_name": "北山村",
+      "municipality_type": "市町村",
+      "heading_text": "30427　北山村（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.vill.kitayama.wakayama.jp/about/sosikizu.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "30428",
+      "municipality_name": "串本町",
+      "municipality_type": "市町村",
+      "heading_text": "30428　串本町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.kushimoto.wakayama.jp/gyosei/yakuba/kyouiku.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    }
+  ],
+  "municipality_count": 30
+}

@@ -1,0 +1,938 @@
+{
+  "schema_version": "1.0",
+  "prefecture_code": "47",
+  "prefecture_name": "沖縄県",
+  "region_block": "沖縄",
+  "source_title": "埋蔵文化財包蔵地照会記載例一覧",
+  "export_date": "2026-12-29",
+  "prefecture_materials": [
+    {
+      "kind": "prefecture_summary",
+      "text": "広域資料（既収集の要約）　県Web図　｜　開発時は事前に各市町村教委へ照会",
+      "links": [
+        {
+          "text": "広域資料（既収集の要約）　県Web図　｜　開発時は事前に各市町村教委へ照会",
+          "url": "https://gis.pref.okinawa.jp/pref-okinawa/Agreement?IsPost=False&MapId=6&RequestPage=%2Fpref-okinawa%2FMAP%3FAPI%3D1%26ffid%3D468-34%26fid%3D468-34%26gprj%3D3%26itr%3D1%26lid%3D34%26mid%3D6%26mps%3D2500%26mpx%3D127.7636246%26mpy%3D26.310534895%26mtl%3D34%26mtp%3Dpfm%26siz%3D1226%252C2233%26uid%3D468"
+        }
+      ]
+    }
+  ],
+  "section_notes": [],
+  "municipalities": [
+    {
+      "municipality_code": "47201",
+      "municipality_name": "那覇市",
+      "municipality_type": "市町村",
+      "heading_text": "47201　那覇市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "47201　那覇市",
+          "url": "https://www.city.naha.okinawa.jp/kankou-bunka/bunkazai/1003533/1003524.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.naha.okinawa.jp/kankou-bunka/bunkazai/1003533/1003524.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "那覇市内において建築、土木工事などを計画している場合（不動産調査も含む）は、所在地に関わらず、その計画地が周知の埋蔵文化財包蔵地やその隣接地に該当するかどうか、また、工事に先立つ手続きが必要かどうかを文化財課へご確認ください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "47205",
+      "municipality_name": "宜野湾市",
+      "municipality_type": "市町村",
+      "heading_text": "47205　宜野湾市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "47205　宜野湾市",
+          "url": "https://www.city.ginowan.lg.jp/soshiki/kyoiku/1/6/shinseisyo_download/6332.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.ginowan.lg.jp/soshiki/kyoiku/1/6/shinseisyo_download/6332.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "宜野湾市において建築・土木工事等を行う場合は、所在地に関わらず工事着工の4ヵ月前までに埋蔵文化財・史跡などの有無を照会してください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "47207",
+      "municipality_name": "石垣市",
+      "municipality_type": "市町村",
+      "heading_text": "47207　石垣市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "47207　石垣市",
+          "url": "https://www.city.ishigaki.okinawa.jp/material/files/group/41/bunnkazai_nagare.pdf#page=1"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.ishigaki.okinawa.jp/material/files/group/41/bunnkazai_nagare.pdf#page=1",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：PDF"
+        },
+        {
+          "kind": "excerpt",
+          "text": "埋蔵文化財照会の流れ"
+        }
+      ]
+    },
+    {
+      "municipality_code": "47208",
+      "municipality_name": "浦添市",
+      "municipality_type": "市町村",
+      "heading_text": "47208　浦添市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "47208　浦添市",
+          "url": "https://cms.city.urasoe.lg.jp/faq/60d5e4d62e3e5c06b9528572/"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://cms.city.urasoe.lg.jp/faq/60d5e4d62e3e5c06b9528572/",
+        "additional_check_url": null,
+        "source_status": "関連記載・要照合"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：会議・計画・実績等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "市内の埋蔵文化財所在地については、図書館や文化課にある「浦添市文化財悉皆調査報告書」(平成２年３月刊行)でしることができますが、詳細については文化課へお問合せください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "47209",
+      "municipality_name": "名護市",
+      "municipality_type": "市町村",
+      "heading_text": "47209　名護市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "47209　名護市",
+          "url": "https://www.city.nago.okinawa.jp/articles/2023011600012/"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.nago.okinawa.jp/articles/2023011600012/",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "埋蔵文化財等の有無照会・事前の建築確認申請などはメールもしくは、ＦＡＸでも受付ております。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "47210",
+      "municipality_name": "糸満市",
+      "municipality_type": "市町村",
+      "heading_text": "47210　糸満市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "47210　糸満市",
+          "url": "https://www.city.itoman.lg.jp/soshiki/31/1310.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.itoman.lg.jp/soshiki/31/1310.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "住宅建設や土地造成、大規模開発など土木工事の計画がある、遺骨収集作業を行う、土地の売買を行う時などは、予定地が埋蔵文化財包蔵地に該当しているか、事前に教育委員会生涯学習課文化振興係まで照会をお願いします。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "47211",
+      "municipality_name": "沖縄市",
+      "municipality_type": "市町村",
+      "heading_text": "47211　沖縄市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "47211　沖縄市",
+          "url": "https://www.city.okinawa.okinawa.jp/k063/download/p000149.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.okinawa.okinawa.jp/k063/download/p000149.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：様式等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "市内の開発等における埋蔵文化財の有無の照会依頼書および回答書"
+        }
+      ]
+    },
+    {
+      "municipality_code": "47212",
+      "municipality_name": "豊見城市",
+      "municipality_type": "市町村",
+      "heading_text": "47212　豊見城市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "47212　豊見城市",
+          "url": "https://www.city.tomigusuku.lg.jp/soshiki/8/1035/gyomuannai/3/2/375.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.tomigusuku.lg.jp/soshiki/8/1035/gyomuannai/3/2/375.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "「埋蔵文化財包蔵地確認依頼書」が照会された土地が周知の埋蔵文化財包蔵地に該当する場合、事前の試掘調査等を要する場合があります。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "47213",
+      "municipality_name": "うるま市",
+      "municipality_type": "市町村",
+      "heading_text": "47213　うるま市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "47213　うるま市",
+          "url": "https://www.city.uruma.lg.jp/bunka/1329.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.uruma.lg.jp/bunka/1329.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "埋蔵文化財包蔵地等確認依頼書"
+        }
+      ]
+    },
+    {
+      "municipality_code": "47214",
+      "municipality_name": "宮古島市",
+      "municipality_type": "市町村",
+      "heading_text": "47214　宮古島市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "47214　宮古島市",
+          "url": "https://www.city.miyakojima.lg.jp/gyosei/gikai/files/oeuihg.pdf#page=349"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.miyakojima.lg.jp/gyosei/gikai/files/oeuihg.pdf#page=349",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：PDF"
+        },
+        {
+          "kind": "excerpt",
+          "text": "これについては、文化財保護法に基づく土地取引や開発に伴う事前照会に対して教育委員会より遺跡等の存在を指摘しております。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "47215",
+      "municipality_name": "南城市",
+      "municipality_type": "市町村",
+      "heading_text": "47215　南城市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "47215　南城市",
+          "url": "https://www.city.nanjo.okinawa.jp/kanko_bunka/bunka/news/1579091394/"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.nanjo.okinawa.jp/kanko_bunka/bunka/news/1579091394/",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "手続きとしましては、文化課窓口へ下の書類に必要事項をご記入頂き、位置図と平面図（無い場合にはご相談下さい）を添えてご提出頂きます。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "47301",
+      "municipality_name": "国頭村",
+      "municipality_type": "市町村",
+      "heading_text": "47301　国頭村（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.vill.kunigami.okinawa.jp/education/",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "47302",
+      "municipality_name": "大宜味村",
+      "municipality_type": "市町村",
+      "heading_text": "47302　大宜味村",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "47302　大宜味村",
+          "url": "https://www.vill.ogimi.okinawa.jp/material/files/group/1/flowchart.pdf#page=1"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.vill.ogimi.okinawa.jp/material/files/group/1/flowchart.pdf#page=1",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：PDF"
+        },
+        {
+          "kind": "excerpt",
+          "text": "- 埋蔵文化財の有無について文書にて照会"
+        }
+      ]
+    },
+    {
+      "municipality_code": "47303",
+      "municipality_name": "東村",
+      "municipality_type": "市町村",
+      "heading_text": "47303　東村（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.vill.higashi.okinawa.jp/soshikikarasagasu/kyoikuiinkai/index.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "47306",
+      "municipality_name": "今帰仁村",
+      "municipality_type": "市町村",
+      "heading_text": "47306　今帰仁村（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.nakijin.jp/pagtop/topics/4829.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "47308",
+      "municipality_name": "本部町",
+      "municipality_type": "市町村",
+      "heading_text": "47308　本部町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.motobu.okinawa.jp/doc/2023103100062/file_contents/reiwa5-3.pdf#page=14",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "47311",
+      "municipality_name": "恩納村",
+      "municipality_type": "市町村",
+      "heading_text": "47311　恩納村",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "47311　恩納村",
+          "url": "https://www.vill.onna.okinawa.jp/living/eco/1484716785/koujitodoke/"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.vill.onna.okinawa.jp/living/eco/1484716785/koujitodoke/",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "○埋蔵文化財の有無…恩納村博物館へ照会し、回答書を添付すること。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "47313",
+      "municipality_name": "宜野座村",
+      "municipality_type": "市町村",
+      "heading_text": "47313　宜野座村",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "47313　宜野座村",
+          "url": "https://www.vill.ginoza.okinawa.jp/kanko-bunka-sports/rekishi-bunkazai/826.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.vill.ginoza.okinawa.jp/kanko-bunka-sports/rekishi-bunkazai/826.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "埋蔵文化財の照会に対する回答は文書で送付いたします。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "47314",
+      "municipality_name": "金武町",
+      "municipality_type": "市町村",
+      "heading_text": "47314　金武町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "47314　金武町",
+          "url": "https://www.town.kin.okinawa.jp/soshiki/shakaikyoikuka/gyomuannai/2/1/617.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.town.kin.okinawa.jp/soshiki/shakaikyoikuka/gyomuannai/2/1/617.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内・関連資料"
+        },
+        {
+          "kind": "excerpt",
+          "text": "金武町域内で土木工事や恒久的な盛土・埋立てを行う場合は、工事の場所にかかわらず、その土地の埋蔵文化財の有無について金武町教育委員会に照会してください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "47315",
+      "municipality_name": "伊江村",
+      "municipality_type": "市町村",
+      "heading_text": "47315　伊江村",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "47315　伊江村",
+          "url": "https://www.iejima.org/document/2021082500026/"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.iejima.org/document/2021082500026/",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内・関連資料"
+        },
+        {
+          "kind": "excerpt",
+          "text": "上記の確認の他、周知の埋蔵文化財包蔵地で建築、土木工事などの目的で掘削等を行う場合、文化財保護法第93条又は第94条に基づく手続き等が必要となりますので、事前にご相談ください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "47324",
+      "municipality_name": "読谷村",
+      "municipality_type": "市町村",
+      "heading_text": "47324　読谷村（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.vill.yomitan.okinawa.jp/material/files/group/20/R3_kyouikuyouran.pdf#page=24",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "47325",
+      "municipality_name": "嘉手納町",
+      "municipality_type": "市町村",
+      "heading_text": "47325　嘉手納町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "47325　嘉手納町",
+          "url": "https://www.town.kadena.okinawa.jp/facility/15bec163bf1a4fc9f50bd271a2b163406cddb78f.pdf#page=1"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.town.kadena.okinawa.jp/facility/15bec163bf1a4fc9f50bd271a2b163406cddb78f.pdf#page=1",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：PDF"
+        },
+        {
+          "kind": "excerpt",
+          "text": "町内において、建物の建設、土砂採取など開発計画に伴い土木工事を行う方は、所在地に関わらず、なるべく早い時期に包蔵地内かどうか町史文化財係までご確認下さい。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "47326",
+      "municipality_name": "北谷町",
+      "municipality_type": "市町村",
+      "heading_text": "47326　北谷町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "47326　北谷町",
+          "url": "https://www.chatan.jp/haisai/rekishi/bunkazai/bunkazainomu.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.chatan.jp/haisai/rekishi/bunkazai/bunkazainomu.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "土地を所有している方が、自分の土地に自宅やアパート、マンションなどの建物を建てる等の土木工事を実施する前に、埋蔵文化財包蔵の有無について照会をします。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "47327",
+      "municipality_name": "北中城村",
+      "municipality_type": "市町村",
+      "heading_text": "47327　北中城村",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "47327　北中城村",
+          "url": "https://www.vill.kitanakagusuku.lg.jp/material/files/group/39/toriatukai.pdf#page=1"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.vill.kitanakagusuku.lg.jp/material/files/group/39/toriatukai.pdf#page=1",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：PDF"
+        },
+        {
+          "kind": "excerpt",
+          "text": "文化財の所在の有無について（照会）※1"
+        }
+      ]
+    },
+    {
+      "municipality_code": "47328",
+      "municipality_name": "中城村",
+      "municipality_type": "市町村",
+      "heading_text": "47328　中城村",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "47328　中城村",
+          "url": "https://www.vill.nakagusuku.okinawa.jp/kanko/bunkazai/shoukai/"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.vill.nakagusuku.okinawa.jp/kanko/bunkazai/shoukai/",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "中城村内において建築・土木工事を行う場合は、なるべく早い時期に周知の埋蔵文化財の範囲かどうかを生涯学習課へご確認ください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "47329",
+      "municipality_name": "西原町",
+      "municipality_type": "市町村",
+      "heading_text": "47329　西原町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "47329　西原町",
+          "url": "https://www.town.nishihara.okinawa.jp/soshiki/18/1638.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.town.nishihara.okinawa.jp/soshiki/18/1638.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "1. 申請書「文化財（埋蔵文化財を含む）の有無について（照会）」"
+        }
+      ]
+    },
+    {
+      "municipality_code": "47348",
+      "municipality_name": "与那原町",
+      "municipality_type": "市町村",
+      "heading_text": "47348　与那原町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "47348　与那原町",
+          "url": "https://www.town.yonabaru.okinawa.jp/soshiki/17/845.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.town.yonabaru.okinawa.jp/soshiki/17/845.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "文化財の有無の照会／申請用紙 _記入例と提出方法（docx）"
+        }
+      ]
+    },
+    {
+      "municipality_code": "47350",
+      "municipality_name": "南風原町",
+      "municipality_type": "市町村",
+      "heading_text": "47350　南風原町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.haebaru.lg.jp/soshiki/7.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "47353",
+      "municipality_name": "渡嘉敷村",
+      "municipality_type": "市町村",
+      "heading_text": "47353　渡嘉敷村（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.vill.tokashiki.okinawa.jp/soshiki/sitekanri/1/40.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "47354",
+      "municipality_name": "座間味村",
+      "municipality_type": "市町村",
+      "heading_text": "47354　座間味村（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.vill.zamami.okinawa.jp/info/31bc1ff463acb66b30d3f94be191be2bd360e1a2.pdf#page=12",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "47355",
+      "municipality_name": "粟国村",
+      "municipality_type": "市町村",
+      "heading_text": "47355　粟国村（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.vill.aguni.okinawa.jp/soshiki/kyouiku/index.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "47356",
+      "municipality_name": "渡名喜村",
+      "municipality_type": "市町村",
+      "heading_text": "47356　渡名喜村（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.vill.tonaki.okinawa.jp/UserFiles/File/soumu/R6_%E5%85%B1%E5%90%8C%E8%A9%A6%E9%A8%93/%E3%80%90%E6%8E%B2%E8%BC%89%E3%80%91R7.4%E6%9C%88%E6%8E%A1%E7%94%A8_%E6%B8%A1%E5%90%8D%E5%96%9C%E6%9D%91%E5%9C%B0%E5%9F%9F%E3%81%8A%E3%81%93%E3%81%97%E5%8D%94%E5%8A%9B%E9%9A%8A%E5%93%A1%E5%8B%9F%E9%9B%86%E8%A6%81%E9%A0%85.pdf#page=4",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "47357",
+      "municipality_name": "南大東村",
+      "municipality_type": "市町村",
+      "heading_text": "47357　南大東村（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.vill.minamidaito.okinawa.jp/soshiki/2.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "47358",
+      "municipality_name": "北大東村",
+      "municipality_type": "市町村",
+      "heading_text": "47358　北大東村（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://vill.kitadaito.okinawa.jp/soshiki/",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "47359",
+      "municipality_name": "伊平屋村",
+      "municipality_type": "市町村",
+      "heading_text": "47359　伊平屋村（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.vill.iheya.okinawa.jp/soshiki/7.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "47360",
+      "municipality_name": "伊是名村",
+      "municipality_type": "市町村",
+      "heading_text": "47360　伊是名村（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.vill.izena.okinawa.jp/sp/soshiki/kyouiku/",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "47361",
+      "municipality_name": "久米島町",
+      "municipality_type": "市町村",
+      "heading_text": "47361　久米島町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.kumejima.okinawa.jp/docs/2024102100046/file_contents/25-1.pdf#page=4",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "47362",
+      "municipality_name": "八重瀬町",
+      "municipality_type": "市町村",
+      "heading_text": "47362　八重瀬町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "47362　八重瀬町",
+          "url": "https://www.town.yaese.lg.jp/docs/2014032000226/"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.town.yaese.lg.jp/docs/2014032000226/",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "また、農地転用申請や建築確認申請等が提出された際にも、「埋蔵文化財包蔵地」に該当するかの確認を行っていますが、開発行為の計画策定段階から協議を行っていただくことで、埋蔵文化財の保護と開発行為の調整が円滑に進みますので、早期段階での照会をお願いします。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "47375",
+      "municipality_name": "多良間村",
+      "municipality_type": "市町村",
+      "heading_text": "47375　多良間村（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.vill.tarama.okinawa.jp/common/uploads/76579e17792220f6bcf0067feaf4abea.pdf#page=1",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "47381",
+      "municipality_name": "竹富町",
+      "municipality_type": "市町村",
+      "heading_text": "47381　竹富町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.taketomi.lg.jp/administration/shisetsu/",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "47382",
+      "municipality_name": "与那国町",
+      "municipality_type": "市町村",
+      "heading_text": "47382　与那国町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "47382　与那国町",
+          "url": "https://www.town.yonaguni.okinawa.jp/docs/2023082200012/"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.town.yonaguni.okinawa.jp/docs/2023082200012/",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "〔前略〕置や遺跡の種類を把握するために調査が必要となります.そのため、与那国町内で、土木工事等の開発行為を行う場合は、埋蔵文化財等の有無を確認する手続きを行ってください。"
+        },
+        {
+          "kind": "excerpt",
+          "text": ""
+        }
+      ]
+    }
+  ],
+  "municipality_count": 41
+}

@@ -1,0 +1,430 @@
+{
+  "schema_version": "1.0",
+  "prefecture_code": "32",
+  "prefecture_name": "島根県",
+  "region_block": "中国",
+  "source_title": "埋蔵文化財包蔵地照会記載例一覧",
+  "export_date": "2026-12-29",
+  "prefecture_materials": [
+    {
+      "kind": "prefecture_summary",
+      "text": "広域資料（既収集の要約）　県Web図　｜　開発予定地の自治体へ必ず確認。大学DBと県の案内を区別",
+      "links": [
+        {
+          "text": "広域資料（既収集の要約）　県Web図　｜　開発予定地の自治体へ必ず確認。大学DBと県の案内を区別",
+          "url": "https://www.pref.shimane.lg.jp/life/bunka/bunkazai/shimane/maizoubunnkazainohogo/"
+        }
+      ]
+    }
+  ],
+  "section_notes": [],
+  "municipalities": [
+    {
+      "municipality_code": "32201",
+      "municipality_name": "松江市",
+      "municipality_type": "市町村",
+      "heading_text": "32201　松江市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "32201　松江市",
+          "url": "https://www.city.matsue.lg.jp/kanko_bunka_sports/rekishi_bunkazai/4/4/9823.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.matsue.lg.jp/kanko_bunka_sports/rekishi_bunkazai/4/4/9823.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "「2．埋蔵文化財の有無の照会」の結果、「未調査地」と回答があった場合、「埋蔵文化財の分布・試掘・確認調査依頼書」をご提出ください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "32202",
+      "municipality_name": "浜田市",
+      "municipality_type": "市町村",
+      "heading_text": "32202　浜田市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "32202　浜田市",
+          "url": "https://www.city.hamada.shimane.jp/www/contents/1001000002507/index.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.hamada.shimane.jp/www/contents/1001000002507/index.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "遺跡の詳細は浜田市教育委員会にお問い合わせください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "32203",
+      "municipality_name": "出雲市",
+      "municipality_type": "市町村",
+      "heading_text": "32203　出雲市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "32203　出雲市",
+          "url": "https://www.city.izumo.shimane.jp/www/contents/1635489532524/index.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.izumo.shimane.jp/www/contents/1635489532524/index.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "不動産取引や土木工事を計画される際、お調べの土地が周知の埋蔵文化財包蔵地等に該当しているか確認したい場合は、「周知の埋蔵文化財包蔵地等確認依頼書（兼回答書）」に必要事項（様式太枠内）を記入し、依頼場所のわかる地図を添付のうえ、下記の方法で文化財課へ照会してください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "32204",
+      "municipality_name": "益田市",
+      "municipality_type": "市町村",
+      "heading_text": "32204　益田市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "32204　益田市",
+          "url": "https://www.city.masuda.lg.jp/konnatokiha/jigyoshamuke/kaihatsu_toshikeikaku_kenchiku/1/5424.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.masuda.lg.jp/konnatokiha/jigyoshamuke/kaihatsu_toshikeikaku_kenchiku/1/5424.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "益田市内で土木（農業関連を含む）・建築（住宅の建築・増改築・解体を含む）工事等を行う時は、事業者はその計画段階で計画地内の遺跡（埋蔵文化財）の有無を益田市教育委員会に確認をお願いします。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "32205",
+      "municipality_name": "大田市",
+      "municipality_type": "市町村",
+      "heading_text": "32205　大田市（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.city.oda.lg.jp/ohda_city/city_organization/20/61/15708/",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "32206",
+      "municipality_name": "安来市",
+      "municipality_type": "市町村",
+      "heading_text": "32206　安来市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "32206　安来市",
+          "url": "https://www.city.yasugi.shimane.jp/kurashi/bunka/bunkazai/maibun.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.yasugi.shimane.jp/kurashi/bunka/bunkazai/maibun.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "開発事業区域内での埋蔵文化財の取り扱いについては、文化課までお問い合わせください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "32207",
+      "municipality_name": "江津市",
+      "municipality_type": "市町村",
+      "heading_text": "32207　江津市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "32207　江津市",
+          "url": "https://www.city.gotsu.lg.jp/soshiki/29/12029.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.gotsu.lg.jp/soshiki/29/12029.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "不動産鑑定や開発事業などの事前調査による、江津市内にある遺跡（周知の埋蔵文化財包蔵地）の照会は申請が必要になります。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "32209",
+      "municipality_name": "雲南市",
+      "municipality_type": "市町村",
+      "heading_text": "32209　雲南市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "32209　雲南市",
+          "url": "https://www.city.unnan.shimane.jp/unnan/kankou/shisetsu/riyou03.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.unnan.shimane.jp/unnan/kankou/shisetsu/riyou03.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内・関連資料"
+        },
+        {
+          "kind": "excerpt",
+          "text": "文化財関係（埋蔵文化財の有無の確認に関する様式など）"
+        }
+      ]
+    },
+    {
+      "municipality_code": "32343",
+      "municipality_name": "奥出雲町",
+      "municipality_type": "市町村",
+      "heading_text": "32343　奥出雲町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "32343　奥出雲町",
+          "url": "https://www.town.okuizumo.shimane.jp/kosodate-kyoiku/kyoiku/bunkazai/1001000000761.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.town.okuizumo.shimane.jp/kosodate-kyoiku/kyoiku/bunkazai/1001000000761.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "ただし、正確な遺跡の有無は必ず奥出雲町教育委員会までお問い合わせください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "32386",
+      "municipality_name": "飯南町",
+      "municipality_type": "市町村",
+      "heading_text": "32386　飯南町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.iinan.jp/soshiki/2.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "32441",
+      "municipality_name": "川本町",
+      "municipality_type": "市町村",
+      "heading_text": "32441　川本町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.shimane-kawamoto.lg.jp/gyosei/town_administration/board_education/kawamototyoukyouikuiinnmeibo",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "32448",
+      "municipality_name": "美郷町",
+      "municipality_type": "市町村",
+      "heading_text": "32448　美郷町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://gov.town.shimane-misato.lg.jp/kurasi/kyoiku/1019/1020",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "32449",
+      "municipality_name": "邑南町",
+      "municipality_type": "市町村",
+      "heading_text": "32449　邑南町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "32449　邑南町",
+          "url": "https://www.town.ohnan.lg.jp/uploaded/attachment/4949.pdf#page=7"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.town.ohnan.lg.jp/uploaded/attachment/4949.pdf#page=7",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：PDF"
+        },
+        {
+          "kind": "excerpt",
+          "text": "② 周知の遺跡が存在しない場合でも、造成工事、土石採取等に着手する前に、遺跡有無の確認調査を行う必要があるので留意すること。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "32501",
+      "municipality_name": "津和野町",
+      "municipality_type": "市町村",
+      "heading_text": "32501　津和野町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.tsuwano.lg.jp/kosodate_kyoiku/gakkokyoiku/kankyozukuri/4561.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "32505",
+      "municipality_name": "吉賀町",
+      "municipality_type": "市町村",
+      "heading_text": "32505　吉賀町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.yoshika.lg.jp/about/gyousei/kyouikuiinkai.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "32525",
+      "municipality_name": "海士町",
+      "municipality_type": "市町村",
+      "heading_text": "32525　海士町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.ama.shimane.jp/torikumi-shisetsu/torikumi/kyoui",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "32526",
+      "municipality_name": "西ノ島町",
+      "municipality_type": "市町村",
+      "heading_text": "32526　西ノ島町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.nishinoshima.shimane.jp/houdou/1422",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "32527",
+      "municipality_name": "知夫村",
+      "municipality_type": "市町村",
+      "heading_text": "32527　知夫村（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.vill.chibu.lg.jp/gyosei/organization/soshiki/org-kyoiku/",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "32528",
+      "municipality_name": "隠岐の島町",
+      "municipality_type": "市町村",
+      "heading_text": "32528　隠岐の島町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "32528　隠岐の島町",
+          "url": "https://www.town.okinoshima.shimane.jp/soshiki/shakaikyoiku/gyomu/15/1/1007.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.town.okinoshima.shimane.jp/soshiki/shakaikyoiku/gyomu/15/1/1007.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "文化財保護法では、すでに所在が判明している埋蔵文化財包蔵地において土木工事などの開発事業を行う場合には、教育委員会に事前の照会や届出等を行うよう求めています。"
+        }
+      ]
+    }
+  ],
+  "municipality_count": 19
+}

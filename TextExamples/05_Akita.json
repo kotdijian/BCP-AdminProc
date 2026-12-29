@@ -1,0 +1,528 @@
+{
+  "schema_version": "1.0",
+  "prefecture_code": "05",
+  "prefecture_name": "秋田県",
+  "region_block": "東北",
+  "source_title": "埋蔵文化財包蔵地照会記載例一覧",
+  "export_date": "2026-12-29",
+  "prefecture_materials": [
+    {
+      "kind": "prefecture_summary",
+      "text": "広域資料（既収集の要約）　県Web図　｜　包蔵地・指定文化財を地図・文字・写真で公開。照会範囲は未確定",
+      "links": [
+        {
+          "text": "広域資料（既収集の要約）　県Web図　｜　包蔵地・指定文化財を地図・文字・写真で公開。照会範囲は未確定",
+          "url": "https://common3.pref.akita.lg.jp/heritage-map/guide/index.html"
+        }
+      ]
+    }
+  ],
+  "section_notes": [],
+  "municipalities": [
+    {
+      "municipality_code": "05201",
+      "municipality_name": "秋田市",
+      "municipality_type": "市町村",
+      "heading_text": "05201　秋田市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "05201　秋田市",
+          "url": "https://www.city.akita.lg.jp/kurashi/rekishi-bunka/1011795/1010789/1002240.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.akita.lg.jp/kurashi/rekishi-bunka/1011795/1010789/1002240.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "秋田市では、開発行為を行う事業者が都市計画課で建築確認申請や開発許可の事前協議を行うとき、事業計画地が「周知の遺跡」である場合には、文化振興課に照会されることになっています。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "05202",
+      "municipality_name": "能代市",
+      "municipality_type": "市町村",
+      "heading_text": "05202　能代市（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.city.noshiro.lg.jp/up/files/www/res/rekishi/hakkutsu-chosa/%E8%B5%A4%E3%83%8F%E3%82%B21%E9%81%BA%E8%B7%A1%E9%81%BA%E6%A7%8B%E7%AF%87%E7%AC%AC20%E9%9B%86%E3%80%80.pdf#page=16",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "05203",
+      "municipality_name": "横手市",
+      "municipality_type": "市町村",
+      "heading_text": "05203　横手市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "05203　横手市",
+          "url": "https://www.city.yokote.lg.jp/_res/projects/default_project/_page_/001/002/997/kaihatu_tebiki.pdf#page=169"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.yokote.lg.jp/_res/projects/default_project/_page_/001/002/997/kaihatu_tebiki.pdf#page=169",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：PDF"
+        },
+        {
+          "kind": "excerpt",
+          "text": "よって、開発予定地が遺跡内にあった場合は、文化財保護課まで連絡して下さい。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "05204",
+      "municipality_name": "大館市",
+      "municipality_type": "市町村",
+      "heading_text": "05204　大館市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "05204　大館市",
+          "url": "https://www.city.odate.lg.jp/museum/culmap/houzouchi/p4883"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.odate.lg.jp/museum/culmap/houzouchi/p4883",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "市内で建築や土木工事を計画する場合は、その土地が埋蔵文化財包蔵地（遺跡）に該当するかどうかを確認する必要がありますので、歴史文化課埋蔵文化財係へお問い合わせください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "05206",
+      "municipality_name": "男鹿市",
+      "municipality_type": "市町村",
+      "heading_text": "05206　男鹿市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "05206　男鹿市",
+          "url": "https://www.city.oga.akita.jp/soshik/bunkasportska/bunkazai/1529.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.oga.akita.jp/soshik/bunkasportska/bunkazai/1529.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "工事予定地が「周知の遺跡」の場合や、「周知の遺跡」の範囲外であっても、遺跡の存在が予測される場合、事業予定面積が1,000平方メートルを超える場合には、事前の試掘調査を実施し、遺跡の有無を判断した上で、対応をご相談させていただくことになります。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "05207",
+      "municipality_name": "湯沢市",
+      "municipality_type": "市町村",
+      "heading_text": "05207　湯沢市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "05207　湯沢市",
+          "url": "https://www.city-yuzawa.jp/site/bunkazai/4650.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city-yuzawa.jp/site/bunkazai/4650.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "湯沢市内で、土地の開発事業計画（建築、土木工事、砂利（山土）採取等）がある場合、事前に市文化財保護室へ、周知の埋蔵文化財包蔵地（遺跡）内に該当しているかお問い合わせください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "05209",
+      "municipality_name": "鹿角市",
+      "municipality_type": "市町村",
+      "heading_text": "05209　鹿角市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "05209　鹿角市",
+          "url": "https://www.city.kazuno.lg.jp/material/files/group/1/R4-971-0301-zenpe-ji.pdf#page=7"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.kazuno.lg.jp/material/files/group/1/R4-971-0301-zenpe-ji.pdf#page=7",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：PDF"
+        },
+        {
+          "kind": "excerpt",
+          "text": "本市の遺跡地図情報は、大湯ストーンサークル館や生涯学習課窓口のほか、「秋田県遺跡地図情報（http://common3.pref.akita.lg.jp/heritage-map）」で確認できます。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "05210",
+      "municipality_name": "由利本荘市",
+      "municipality_type": "市町村",
+      "heading_text": "05210　由利本荘市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "05210　由利本荘市",
+          "url": "https://www.city.yurihonjo.lg.jp/1000006/1001998/1001999/1004075.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.yurihonjo.lg.jp/1000006/1001998/1001999/1004075.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：例規・要綱等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "遺跡、文化財等（教育委員会生涯学習課へ照会） 参考：秋田県遺跡地図情報（秋田県教育庁）"
+        }
+      ]
+    },
+    {
+      "municipality_code": "05211",
+      "municipality_name": "潟上市",
+      "municipality_type": "市町村",
+      "heading_text": "05211　潟上市（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.city.katagami.lg.jp/soshiki/kyoikuiinkai_kyoiku/bunkasport/shakaikyoiku/index.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "05212",
+      "municipality_name": "大仙市",
+      "municipality_type": "市町村",
+      "heading_text": "05212　大仙市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "05212　大仙市",
+          "url": "https://www.city.daisen.lg.jp/archive/contents-4814"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.daisen.lg.jp/archive/contents-4814",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "土地の開発事業計画（宅地造成、耕地整理、砂利採取など土地の形状に変更を及ぼす行為）が持ちあがったら、開発する土地が「周知の埋蔵文化財包蔵地（周知の遺跡）」に該当するかどうか、文化財課に照会をお願いします。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "05213",
+      "municipality_name": "北秋田市",
+      "municipality_type": "市町村",
+      "heading_text": "05213　北秋田市（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": null,
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "05214",
+      "municipality_name": "にかほ市",
+      "municipality_type": "市町村",
+      "heading_text": "05214　にかほ市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "05214　にかほ市",
+          "url": "https://www.city.nikaho.akita.jp/soshikikarasagasu/bunkazaihogoka/gyomuannai/2/1/6141.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.nikaho.akita.jp/soshikikarasagasu/bunkazaihogoka/gyomuannai/2/1/6141.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "市内で土木工事を計画する際には、事前に遺跡等の有無や手続きについて、文化財保護課にお問い合わせください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "05215",
+      "municipality_name": "仙北市",
+      "municipality_type": "市町村",
+      "heading_text": "05215　仙北市（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.city.semboku.akita.jp/government/yakuba/kyoiku07.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "05303",
+      "municipality_name": "小坂町",
+      "municipality_type": "市町村",
+      "heading_text": "05303　小坂町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.kosaka.akita.jp/section/reiki_int/reiki_honbun/c311RG00000194.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "05327",
+      "municipality_name": "上小阿仁村",
+      "municipality_type": "市町村",
+      "heading_text": "05327　上小阿仁村（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.vill.kamikoani.akita.jp/info/79",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "05346",
+      "municipality_name": "藤里町",
+      "municipality_type": "市町村",
+      "heading_text": "05346　藤里町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.fujisato.akita.jp/bunka/c135/bunkasonota/211",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "05348",
+      "municipality_name": "三種町",
+      "municipality_type": "市町村",
+      "heading_text": "05348　三種町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "05348　三種町",
+          "url": "https://www.town.mitane.akita.jp/soshikikarasagasu/kyoikuiinkaijimukyoku/2/3064.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.town.mitane.akita.jp/soshikikarasagasu/kyoikuiinkaijimukyoku/2/3064.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "開発事業を計画される場合、可能な限り早い時期に開発事業予定区域内における埋蔵文化財等の所在状況やその他の取扱いについて、三種町教育委員会に対して照会・確認を行ってください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "05349",
+      "municipality_name": "八峰町",
+      "municipality_type": "市町村",
+      "heading_text": "05349　八峰町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.happo.lg.jp/uploads/public/archive_0000000552_00/012_2014-06-10-11.pdf#page=1",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "05361",
+      "municipality_name": "五城目町",
+      "municipality_type": "市町村",
+      "heading_text": "05361　五城目町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.gojome.akita.jp/town/sosikiannai/kyouikuiinkai/syogaigakusyuuka/",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "05363",
+      "municipality_name": "八郎潟町",
+      "municipality_type": "市町村",
+      "heading_text": "05363　八郎潟町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.hachirogata.akita.jp/reiki_int/reiki_honbun/c328RG00000356.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "05366",
+      "municipality_name": "井川町",
+      "municipality_type": "市町村",
+      "heading_text": "05366　井川町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.ikawa.akita.jp/soshiki/5.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "05368",
+      "municipality_name": "大潟村",
+      "municipality_type": "市町村",
+      "heading_text": "05368　大潟村（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.vill.ogata.akita.jp/uploads/workspace/news_0000004352_00/user_67/R6%E5%B9%B4%E5%BA%A6%E5%A4%A7%E6%BD%9F%E6%9D%91%E3%81%AE%E6%95%99%E8%82%B2.pdf#page=64",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "05434",
+      "municipality_name": "美郷町",
+      "municipality_type": "市町村",
+      "heading_text": "05434　美郷町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "05434　美郷町",
+          "url": "https://www.town.misato.akita.jp/uploads/public/archive_0000000948_00/202504_24-25koho.pdf#page=2"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.town.misato.akita.jp/uploads/public/archive_0000000948_00/202504_24-25koho.pdf#page=2",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：PDF"
+        },
+        {
+          "kind": "excerpt",
+          "text": "なお、土地が遺跡にかかっているかどうかについては、秋田県が運営するホームページ「秋田県遺跡地図情報」でご確認ください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "05463",
+      "municipality_name": "羽後町",
+      "municipality_type": "市町村",
+      "heading_text": "05463　羽後町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.ugo.lg.jp/administration/detail.html?id=138",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "05464",
+      "municipality_name": "東成瀬村",
+      "municipality_type": "市町村",
+      "heading_text": "05464　東成瀬村（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://vill.higashinaruse.lg.jp/section/",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    }
+  ],
+  "municipality_count": 25
+}

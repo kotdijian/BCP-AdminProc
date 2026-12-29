@@ -1,0 +1,514 @@
+{
+  "schema_version": "1.0",
+  "prefecture_code": "36",
+  "prefecture_name": "徳島県",
+  "region_block": "四国",
+  "source_title": "埋蔵文化財包蔵地照会記載例一覧",
+  "export_date": "2026-12-29",
+  "prefecture_materials": [
+    {
+      "kind": "prefecture_summary",
+      "text": "広域資料（既収集の要約）　県・市町村窓口　｜　包蔵地内の工事は市町村又は県へ",
+      "links": [
+        {
+          "text": "広域資料（既収集の要約）　県・市町村窓口　｜　包蔵地内の工事は市町村又は県へ",
+          "url": "https://www.pref.tokushima.lg.jp/ippannokata/kyoiku/bunka/2006013000035/"
+        }
+      ]
+    }
+  ],
+  "section_notes": [],
+  "municipalities": [
+    {
+      "municipality_code": "36201",
+      "municipality_name": "徳島市",
+      "municipality_type": "市町村",
+      "heading_text": "36201　徳島市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "36201　徳島市",
+          "url": "https://www.city.tokushima.tokushima.jp/smph/faq/funka_sports/maizou.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.tokushima.tokushima.jp/smph/faq/funka_sports/maizou.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "届出は所定の様式に必要事項を記入し、工事関係図面等の添付が必要ですので、事前にお問い合わせください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "36202",
+      "municipality_name": "鳴門市",
+      "municipality_type": "市町村",
+      "heading_text": "36202　鳴門市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "36202　鳴門市",
+          "url": "https://www.city.naruto.lg.jp/docs/2025122600035/"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.naruto.lg.jp/docs/2025122600035/",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "なお、包蔵地の有無について来庁者自身で判断がつきかねる場合、Fax、メール等による問い合わせ、その他疑問等ある場合は従来通り職員が個別に対応いたします。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "36203",
+      "municipality_name": "小松島市",
+      "municipality_type": "市町村",
+      "heading_text": "36203　小松島市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "36203　小松島市",
+          "url": "https://www.city.komatsushima.lg.jp/fs/5/7/6/1/1/0/_/sesaku52-58_R6.9.pdf#page=274"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.komatsushima.lg.jp/fs/5/7/6/1/1/0/_/sesaku52-58_R6.9.pdf#page=274",
+        "additional_check_url": null,
+        "source_status": "関連記載・要照合"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：会議・計画・実績等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "埋蔵文化財包蔵地照会件数（民間）（件）"
+        }
+      ]
+    },
+    {
+      "municipality_code": "36204",
+      "municipality_name": "阿南市",
+      "municipality_type": "市町村",
+      "heading_text": "36204　阿南市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "36204　阿南市",
+          "url": "https://www.city.anan.tokushima.jp/docs/2017122000014/"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.anan.tokushima.jp/docs/2017122000014/",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "２ FAX（メール）の場合 → 埋蔵文化財の包蔵地所在照会書に開発予定地の地図を添付し、文化振興課までお送り下さい。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "36205",
+      "municipality_name": "吉野川市",
+      "municipality_type": "市町村",
+      "heading_text": "36205　吉野川市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "36205　吉野川市",
+          "url": "https://www.city.yoshinogawa.lg.jp/docs/2026021900059/file_contents/all.pdf#page=11"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.yoshinogawa.lg.jp/docs/2026021900059/file_contents/all.pdf#page=11",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：PDF"
+        },
+        {
+          "kind": "excerpt",
+          "text": "埋蔵文化財包蔵地や美郷地区で工事を計画する際は問い合わせください"
+        }
+      ]
+    },
+    {
+      "municipality_code": "36206",
+      "municipality_name": "阿波市",
+      "municipality_type": "市町村",
+      "heading_text": "36206　阿波市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "36206　阿波市",
+          "url": "https://www.city.awa.lg.jp/docs/2023020800014/file_contents/2023020800014_docs_2023020800014_file_contents_34-shakaifukushi.pdf#page=33"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.awa.lg.jp/docs/2023020800014/file_contents/2023020800014_docs_2023020800014_file_contents_34-shakaifukushi.pdf#page=33",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内・関連資料"
+        },
+        {
+          "kind": "excerpt",
+          "text": "財包蔵地照会数"
+        }
+      ]
+    },
+    {
+      "municipality_code": "36207",
+      "municipality_name": "美馬市",
+      "municipality_type": "市町村",
+      "heading_text": "36207　美馬市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "36207　美馬市",
+          "url": "https://www.city.mima.lg.jp/gyosei/docs/457638.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.mima.lg.jp/gyosei/docs/457638.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "事前にお問い合わせください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "36208",
+      "municipality_name": "三好市",
+      "municipality_type": "市町村",
+      "heading_text": "36208　三好市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "36208　三好市",
+          "url": "https://www.miyoshi.i-tokushima.jp/education/docs/2020063000074.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.miyoshi.i-tokushima.jp/education/docs/2020063000074.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "開発予定地が埋蔵文化財包蔵地であるかどうかの確認は、次の方法により三好市教育委員会で対応していますので、いずれかの方法で、事前にお問い合わせください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "36301",
+      "municipality_name": "勝浦町",
+      "municipality_type": "市町村",
+      "heading_text": "36301　勝浦町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.katsuura.lg.jp/inquiry-kyoiku/12/",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "36302",
+      "municipality_name": "上勝町",
+      "municipality_type": "市町村",
+      "heading_text": "36302　上勝町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.kamikatsu.jp/soshiki/",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "36321",
+      "municipality_name": "佐那河内村",
+      "municipality_type": "市町村",
+      "heading_text": "36321　佐那河内村（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.vill.sanagochi.lg.jp/contact.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "36341",
+      "municipality_name": "石井町",
+      "municipality_type": "市町村",
+      "heading_text": "36341　石井町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "36341　石井町",
+          "url": "https://www.town.ishii.lg.jp/docs/2022030800014/"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.town.ishii.lg.jp/docs/2022030800014/",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "埋蔵文化財包蔵地に該当しているかどうかは石井町教育委員会社会教育課で確認できますので、事前にお問い合わせください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "36342",
+      "municipality_name": "神山町",
+      "municipality_type": "市町村",
+      "heading_text": "36342　神山町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.kamiyama.lg.jp/docs/2025070800204/",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "36368",
+      "municipality_name": "那賀町",
+      "municipality_type": "市町村",
+      "heading_text": "36368　那賀町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.tokushima-naka.lg.jp/soshiki/1012/oshirase/3795.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "36383",
+      "municipality_name": "牟岐町",
+      "municipality_type": "市町村",
+      "heading_text": "36383　牟岐町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.tokushima-mugi.lg.jp/doc/2024122600076/",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "36387",
+      "municipality_name": "美波町",
+      "municipality_type": "市町村",
+      "heading_text": "36387　美波町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.minami.lg.jp/docs/6395265.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "36388",
+      "municipality_name": "海陽町",
+      "municipality_type": "市町村",
+      "heading_text": "36388　海陽町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.kaiyo.lg.jp/soshiki/",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "36401",
+      "municipality_name": "松茂町",
+      "municipality_type": "市町村",
+      "heading_text": "36401　松茂町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "36401　松茂町",
+          "url": "https://www.town.matsushige.tokushima.jp/docs/2023041400019/"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.town.matsushige.tokushima.jp/docs/2023041400019/",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "事前に埋蔵文化財包蔵地に該当するか松茂町歴史民俗資料館・人形浄瑠璃芝居資料館までお問い合わせください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "36402",
+      "municipality_name": "北島町",
+      "municipality_type": "市町村",
+      "heading_text": "36402　北島町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.kitajima.lg.jp/reiki/reiki_honbun/o025RG00000342.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "36403",
+      "municipality_name": "藍住町",
+      "municipality_type": "市町村",
+      "heading_text": "36403　藍住町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.aizumi.lg.jp/docs/2024072200012/file_contents/tiikikeikaku.pdf#page=85",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "36404",
+      "municipality_name": "板野町",
+      "municipality_type": "市町村",
+      "heading_text": "36404　板野町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.itano.tokushima.jp/add/add.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "36405",
+      "municipality_name": "上板町",
+      "municipality_type": "市町村",
+      "heading_text": "36405　上板町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.kamiita.ed.jp/%E7%B5%84%E7%B9%94%E6%A6%82%E8%A6%81",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "36468",
+      "municipality_name": "つるぎ町",
+      "municipality_type": "市町村",
+      "heading_text": "36468　つるぎ町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.tokushima-tsurugi.lg.jp/reiki_int/reiki_honbun/r097RG00000136.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "36489",
+      "municipality_name": "東みよし町",
+      "municipality_type": "市町村",
+      "heading_text": "36489　東みよし町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "36489　東みよし町",
+          "url": "https://www.town.higashimiyoshi.lg.jp/fs/1/6/2/7/7/1/_/koho-201812.pdf#page=19"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.town.higashimiyoshi.lg.jp/fs/1/6/2/7/7/1/_/koho-201812.pdf#page=19",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：PDF"
+        },
+        {
+          "kind": "excerpt",
+          "text": "まず、住宅の建設等を行う際は、事前に「埋蔵文化財包蔵地」に該当するかしないかを町教育委員会にお問い合わせください。"
+        }
+      ]
+    }
+  ],
+  "municipality_count": 24
+}

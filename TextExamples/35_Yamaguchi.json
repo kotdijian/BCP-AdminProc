@@ -1,0 +1,458 @@
+{
+  "schema_version": "1.0",
+  "prefecture_code": "35",
+  "prefecture_name": "山口県",
+  "region_block": "中国",
+  "source_title": "埋蔵文化財包蔵地照会記載例一覧",
+  "export_date": "2026-12-29",
+  "prefecture_materials": [
+    {
+      "kind": "prefecture_summary",
+      "text": "広域資料（既収集の要約）　県オープンデータ　｜　最新情報は各市町に確認",
+      "links": [
+        {
+          "text": "広域資料（既収集の要約）　県オープンデータ　｜　最新情報は各市町に確認",
+          "url": "https://yamaguchi-opendata.jp/ckan/dataset/iseki-test"
+        }
+      ]
+    }
+  ],
+  "section_notes": [],
+  "municipalities": [
+    {
+      "municipality_code": "35201",
+      "municipality_name": "下関市",
+      "municipality_type": "市町村",
+      "heading_text": "35201　下関市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "35201　下関市",
+          "url": "https://www.city.shimonoseki.lg.jp/uploaded/attachment/88673.pdf#page=7"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.shimonoseki.lg.jp/uploaded/attachment/88673.pdf#page=7",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：PDF"
+        },
+        {
+          "kind": "excerpt",
+          "text": "※周知の埋蔵文化財包蔵地の分布照会や法令上の手続等については、事前にご相談ください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "35202",
+      "municipality_name": "宇部市",
+      "municipality_type": "市町村",
+      "heading_text": "35202　宇部市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "35202　宇部市",
+          "url": "https://www.city.ube.yamaguchi.jp/shisei/shiyakusho/soshiki/1009301/1009309.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.ube.yamaguchi.jp/shisei/shiyakusho/soshiki/1009301/1009309.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "※埋蔵文化財包蔵地に関するお問い合わせの際は、照会地の地図・住所などの情報をメールもしくはファクスでお送りください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "35203",
+      "municipality_name": "山口市",
+      "municipality_type": "市町村",
+      "heading_text": "35203　山口市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "35203　山口市",
+          "url": "https://www.city.yamaguchi.lg.jp/soshiki/110/7092.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.yamaguchi.lg.jp/soshiki/110/7092.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "遺跡の範囲照会から工事までの流れは下記のとおりです。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "35204",
+      "municipality_name": "萩市",
+      "municipality_type": "市町村",
+      "heading_text": "35204　萩市（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.city.hagi.lg.jp/soshiki/18/",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "35206",
+      "municipality_name": "防府市",
+      "municipality_type": "市町村",
+      "heading_text": "35206　防府市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "35206　防府市",
+          "url": "https://www.city.hofu.yamaguchi.jp/soshiki/40/bunnkazai-umu-yousiki.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.hofu.yamaguchi.jp/soshiki/40/bunnkazai-umu-yousiki.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：様式等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "で、地図と地番を記入して任意の様式でご照会ください。Faxまたはメールで回答いたします。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "35207",
+      "municipality_name": "下松市",
+      "municipality_type": "市町村",
+      "heading_text": "35207　下松市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "35207　下松市",
+          "url": "https://www.city.kudamatsu.lg.jp/gakusyuu/kyouiku/syakyou/maizoubunkazai.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.kudamatsu.lg.jp/gakusyuu/kyouiku/syakyou/maizoubunkazai.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "埋蔵文化財の確認から、工事実施までの手続きはフローチャートをご覧ください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "35208",
+      "municipality_name": "岩国市",
+      "municipality_type": "市町村",
+      "heading_text": "35208　岩国市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "35208　岩国市",
+          "url": "https://www.city.iwakuni.lg.jp/soshiki/55/3013.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.iwakuni.lg.jp/soshiki/55/3013.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "事前に「周知の埋蔵文化財包蔵地等確認依頼書」で、周知の埋蔵文化財包蔵地の範囲外とされた場所でも、これまでに確認されていない遺跡（未周知遺跡）が所在する可能性があります。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "35210",
+      "municipality_name": "光市",
+      "municipality_type": "市町村",
+      "heading_text": "35210　光市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "35210　光市",
+          "url": "https://www.city.hikari.lg.jp/jigyosha/doro/12617.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.hikari.lg.jp/jigyosha/doro/12617.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "埋蔵文化財包蔵地に関する照会"
+        }
+      ]
+    },
+    {
+      "municipality_code": "35211",
+      "municipality_name": "長門市",
+      "municipality_type": "市町村",
+      "heading_text": "35211　長門市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "35211　長門市",
+          "url": "https://www.city.nagato.yamaguchi.jp/hazardmap/map.html?lay=saigai_10"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.nagato.yamaguchi.jp/hazardmap/map.html?lay=saigai_10",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "4. ※埋蔵文化財包蔵地一覧表についてはこちらでご確認ください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "35212",
+      "municipality_name": "柳井市",
+      "municipality_type": "市町村",
+      "heading_text": "35212　柳井市（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.city-yanai.jp/uploaded/attachment/38045.pdf#page=1",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "35213",
+      "municipality_name": "美祢市",
+      "municipality_type": "市町村",
+      "heading_text": "35213　美祢市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "35213　美祢市",
+          "url": "https://www2.city.mine.lg.jp/soshiki/kyoiku/hogoka/bunkazai/information_bunkazai/2297.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www2.city.mine.lg.jp/soshiki/kyoiku/hogoka/bunkazai/information_bunkazai/2297.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "美祢市域でそのような計画があり、周知の埋蔵文化財包蔵地の範囲内であるか知りたい方は、文化財保護課へ照会してください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "35215",
+      "municipality_name": "周南市",
+      "municipality_type": "市町村",
+      "heading_text": "35215　周南市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "35215　周南市",
+          "url": "https://www.city.shunan.lg.jp/uploaded/attachment/107075.pdf#page=1"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.shunan.lg.jp/uploaded/attachment/107075.pdf#page=1",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：PDF"
+        },
+        {
+          "kind": "excerpt",
+          "text": "今後の分布調査などによって範囲の変更、新たな遺跡の発見等の可能性もございますので、今後の再開発等の際には、必ず再度照会されますよう、お願いいたします。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "35216",
+      "municipality_name": "山陽小野田市",
+      "municipality_type": "市町村",
+      "heading_text": "35216　山陽小野田市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "35216　山陽小野田市",
+          "url": "https://www.city.sanyo-onoda.lg.jp/site/bunkazai/maizoubunnkazai.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.sanyo-onoda.lg.jp/site/bunkazai/maizoubunnkazai.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "※埋蔵文化財包蔵地は、研究・発見等により急に増減する可能性があることから、混乱を避けるため地図の掲載を行っておりません。上記方法で、事前に照会してください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "35305",
+      "municipality_name": "周防大島町",
+      "municipality_type": "市町村",
+      "heading_text": "35305　周防大島町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.suo-oshima.lg.jp/uploaded/attachment/13390.pdf#page=15",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "35321",
+      "municipality_name": "和木町",
+      "municipality_type": "市町村",
+      "heading_text": "35321　和木町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.waki.lg.jp/soshiki/8/index-2.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "35341",
+      "municipality_name": "上関町",
+      "municipality_type": "市町村",
+      "heading_text": "35341　上関町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.kaminoseki.lg.jp/wp-content/uploads/2026/03/74b62d84056a580b8a753e29bc5c503b.pdf#page=1",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "35343",
+      "municipality_name": "田布施町",
+      "municipality_type": "市町村",
+      "heading_text": "35343　田布施町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "35343　田布施町",
+          "url": "https://www.town.tabuse.lg.jp/uploaded/attachment/2216.pdf#page=1"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.town.tabuse.lg.jp/uploaded/attachment/2216.pdf#page=1",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：PDF"
+        },
+        {
+          "kind": "excerpt",
+          "text": "包蔵地かどうか確認を希望する土地の地番をメールでご連絡ください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "35344",
+      "municipality_name": "平生町",
+      "municipality_type": "市町村",
+      "heading_text": "35344　平生町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.hirao.lg.jp/material/files/group/12/2204.pdf#page=9",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "35502",
+      "municipality_name": "阿武町",
+      "municipality_type": "市町村",
+      "heading_text": "35502　阿武町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.abu.lg.jp/wp/wp-content/uploads/2023/11/e5a718c168fdc5b4c28e7ee60af2a43f.pdf#page=9",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    }
+  ],
+  "municipality_count": 19
+}

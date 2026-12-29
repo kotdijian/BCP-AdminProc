@@ -1,0 +1,416 @@
+{
+  "schema_version": "1.0",
+  "prefecture_code": "31",
+  "prefecture_name": "鳥取県",
+  "region_block": "中国",
+  "source_title": "埋蔵文化財包蔵地照会記載例一覧",
+  "export_date": "2026-12-29",
+  "prefecture_materials": [
+    {
+      "kind": "prefecture_summary",
+      "text": "広域資料（既収集の要約）　県Web図・試用版　｜　とっとりWebマップで遺跡位置を公開",
+      "links": [
+        {
+          "text": "広域資料（既収集の要約）　県Web図・試用版　｜　とっとりWebマップで遺跡位置を公開",
+          "url": "https://www.pref.tottori.lg.jp/322088.htm"
+        }
+      ]
+    }
+  ],
+  "section_notes": [],
+  "municipalities": [
+    {
+      "municipality_code": "31201",
+      "municipality_name": "鳥取市",
+      "municipality_type": "市町村",
+      "heading_text": "31201　鳥取市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "31201　鳥取市",
+          "url": "https://www.city.tottori.lg.jp/page/6250.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.tottori.lg.jp/page/6250.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "開発事業を計画される場合は、事業者は可能な限り早い時期に開発事業予定地における史跡・埋蔵文化財等の文化財の所在やその他の取り扱いについて、電子申請、下記の〖様式第1号 〗により鳥取市教育委員会文化財課に対して照会・確認してください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "31202",
+      "municipality_name": "米子市",
+      "municipality_type": "市町村",
+      "heading_text": "31202　米子市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "31202　米子市",
+          "url": "https://www.city.yonago.lg.jp/45508.htm"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.yonago.lg.jp/45508.htm",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "不動産取引や開発事業を計画される際、予定地が周知の埋蔵文化財包蔵地に含まれるかどうかを確認したい場合は「埋蔵文化財包蔵地照会書」に必要事項を記入し、依頼場所のわかる地図を添付の上、下記の方法で文化振興課へ照会してください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "31203",
+      "municipality_name": "倉吉市",
+      "municipality_type": "市町村",
+      "heading_text": "31203　倉吉市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "31203　倉吉市",
+          "url": "https://www.city.kurayoshi.lg.jp/secure/4360/R6.4%E6%94%B9%E8%A8%82%E3%80%91%E3%80%80%E5%9F%8B%E8%94%B5%E6%96%87%E5%8C%96%E8%B2%A1%E4%BF%9D%E8%AD%B7%E3%81%AE%E6%89%8B%E5%BC%95%E3%81%8D.pdf#page=10"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.kurayoshi.lg.jp/secure/4360/R6.4%E6%94%B9%E8%A8%82%E3%80%91%E3%80%80%E5%9F%8B%E8%94%B5%E6%96%87%E5%8C%96%E8%B2%A1%E4%BF%9D%E8%AD%B7%E3%81%AE%E6%89%8B%E5%BC%95%E3%81%8D.pdf#page=10",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：PDF"
+        },
+        {
+          "kind": "excerpt",
+          "text": "（1）埋蔵文化財包蔵地の照会（遺跡地図による確認）"
+        }
+      ]
+    },
+    {
+      "municipality_code": "31204",
+      "municipality_name": "境港市",
+      "municipality_type": "市町村",
+      "heading_text": "31204　境港市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "31204　境港市",
+          "url": "https://www.city.sakaiminato.lg.jp/index.php?fontcolor=white&view=113504"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.sakaiminato.lg.jp/index.php?fontcolor=white&view=113504",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "そのため、境港市内で建築・土木工事等の開発行為を行う場合は、計画策定段階のなるべく早い時期に、開発予定地が周知の埋蔵文化財包蔵地の範囲内なのかどうかを生涯学習課に確認してください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "31302",
+      "municipality_name": "岩美町",
+      "municipality_type": "市町村",
+      "heading_text": "31302　岩美町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.iwami.gr.jp/item/9954.htm",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "31325",
+      "municipality_name": "若桜町",
+      "municipality_type": "市町村",
+      "heading_text": "31325　若桜町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.wakasa.tottori.jp/soshikikarasagasu/kyoikuiinkai/1/599.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "31328",
+      "municipality_name": "智頭町",
+      "municipality_type": "市町村",
+      "heading_text": "31328　智頭町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "31328　智頭町",
+          "url": "https://www1.town.chizu.tottori.jp/chizu/kyouiku/27/5/2/"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www1.town.chizu.tottori.jp/chizu/kyouiku/27/5/2/",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "○智頭町内の「周知の埋蔵文化財包蔵地」については、智頭町教育委員会で遺跡地図の供覧ができますので、お問い合わせください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "31329",
+      "municipality_name": "八頭町",
+      "municipality_type": "市町村",
+      "heading_text": "31329　八頭町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "31329　八頭町",
+          "url": "https://www.town.yazu.tottori.jp/soshiki/28/1084.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.town.yazu.tottori.jp/soshiki/28/1084.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内・関連資料"
+        },
+        {
+          "kind": "excerpt",
+          "text": "埋蔵文化財の発掘調査や、町指定文化財の保護等を行います。埋蔵文化財包蔵地の範囲内で建築、土木工事等を行う場合には、文化財保護法に基づく手続きが必要になります。工事概要の分かる資料を添えてご相談ください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "31364",
+      "municipality_name": "三朝町",
+      "municipality_type": "市町村",
+      "heading_text": "31364　三朝町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.misasa.tottori.jp/315/319/446/1292/729/5837.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "31370",
+      "municipality_name": "湯梨浜町",
+      "municipality_type": "市町村",
+      "heading_text": "31370　湯梨浜町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.yurihama.jp/soshiki/20/",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "31371",
+      "municipality_name": "琴浦町",
+      "municipality_type": "市町村",
+      "heading_text": "31371　琴浦町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "31371　琴浦町",
+          "url": "https://www.town.kotoura.tottori.jp/docs/2024012500028/files/12gatuteireikaisiryou.pdf#page=11"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.town.kotoura.tottori.jp/docs/2024012500028/files/12gatuteireikaisiryou.pdf#page=11",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：PDF"
+        },
+        {
+          "kind": "excerpt",
+          "text": "土地を開発する際は埋蔵文化財の確認をお願いします！！｜鳥取県琴浦町"
+        }
+      ]
+    },
+    {
+      "municipality_code": "31372",
+      "municipality_name": "北栄町",
+      "municipality_type": "市町村",
+      "heading_text": "31372　北栄町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.e-hokuei.net/soshiki/3.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "31384",
+      "municipality_name": "日吉津村",
+      "municipality_type": "市町村",
+      "heading_text": "31384　日吉津村（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.hiezu.jp/%E5%90%84%E8%AA%B2%E4%B8%80%E8%A6%A7/%E6%95%99%E8%82%B2%E5%A7%94%E5%93%A1%E4%BC%9A%E4%BA%8B%E5%8B%99%E5%B1%80/",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "31386",
+      "municipality_name": "大山町",
+      "municipality_type": "市町村",
+      "heading_text": "31386　大山町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.daisen.jp/10/25/7/",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "31389",
+      "municipality_name": "南部町",
+      "municipality_type": "市町村",
+      "heading_text": "31389　南部町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "31389　南部町",
+          "url": "https://www.town.nanbu.tottori.jp/admin/nougyouiinkai/11/4/"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.town.nanbu.tottori.jp/admin/nougyouiinkai/11/4/",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：様式等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "※周知の埋蔵文化財包蔵地（遺跡）の意見書（同意書）等は、南部町教育委員会事務局に照会し、該当または関わりがある場合に請求して添付してください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "31390",
+      "municipality_name": "伯耆町",
+      "municipality_type": "市町村",
+      "heading_text": "31390　伯耆町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.houki-town.jp/new1/10/20/",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "31401",
+      "municipality_name": "日南町",
+      "municipality_type": "市町村",
+      "heading_text": "31401　日南町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "31401　日南町",
+          "url": "https://www.town.nichinan.lg.jp/soshikikarasagasu/kyoikuka/bunkazai/380.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.town.nichinan.lg.jp/soshikikarasagasu/kyoikuka/bunkazai/380.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "[参考書式] 開発事業の計画に伴う埋蔵文化財有無の確認依頼書"
+        }
+      ]
+    },
+    {
+      "municipality_code": "31402",
+      "municipality_name": "日野町",
+      "municipality_type": "市町村",
+      "heading_text": "31402　日野町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.hino.tottori.jp/2429.htm",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "31403",
+      "municipality_name": "江府町",
+      "municipality_type": "市町村",
+      "heading_text": "31403　江府町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town-kofu.jp/reiki/reiki_honbun/m039RG00000224.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    }
+  ],
+  "municipality_count": 19
+}

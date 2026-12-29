@@ -1,0 +1,668 @@
+{
+  "schema_version": "1.0",
+  "prefecture_code": "06",
+  "prefecture_name": "山形県",
+  "region_block": "東北",
+  "source_title": "埋蔵文化財包蔵地照会記載例一覧",
+  "export_date": "2026-12-29",
+  "prefecture_materials": [
+    {
+      "kind": "prefecture_summary",
+      "text": "広域資料（既収集の要約）　県Web図　｜　山形の宝マップ等参照後に県・市町村へ照会",
+      "links": [
+        {
+          "text": "広域資料（既収集の要約）　県Web図　｜　山形の宝マップ等参照後に県・市町村へ照会",
+          "url": "https://www.pref.yamagata.jp/020077/bunkyo/bunka/bunkazai/bunkazainewstop/maibun_procedure/maibun_faq.html"
+        }
+      ]
+    }
+  ],
+  "section_notes": [],
+  "municipalities": [
+    {
+      "municipality_code": "06201",
+      "municipality_name": "山形市",
+      "municipality_type": "市町村",
+      "heading_text": "06201　山形市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "06201　山形市",
+          "url": "https://www.city.yamagata-yamagata.lg.jp/_res/projects/default_project/_page_/001/005/868/maibuntoriatukai3.pdf#page=1"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.yamagata-yamagata.lg.jp/_res/projects/default_project/_page_/001/005/868/maibuntoriatukai3.pdf#page=1",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：PDF"
+        },
+        {
+          "kind": "excerpt",
+          "text": "市内において下記のとおり土木工事等を予定していますので、当該事業地内における埋蔵文化財包蔵地の有無について照会します。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "06202",
+      "municipality_name": "米沢市",
+      "municipality_type": "市町村",
+      "heading_text": "06202　米沢市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "06202　米沢市",
+          "url": "https://www.city.yonezawa.yamagata.jp/material/files/group/35/bunkazainenpo35.pdf#page=8"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.yonezawa.yamagata.jp/material/files/group/35/bunkazainenpo35.pdf#page=8",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：PDF"
+        },
+        {
+          "kind": "excerpt",
+          "text": "・開発事業に伴う事前協議及び埋蔵文化財包蔵地における確認調査、分布調査"
+        }
+      ]
+    },
+    {
+      "municipality_code": "06203",
+      "municipality_name": "鶴岡市",
+      "municipality_type": "市町村",
+      "heading_text": "06203　鶴岡市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "06203　鶴岡市",
+          "url": "https://www.city.tsuruoka.yamagata.jp/bunka/rekishi/maibun_HP.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.tsuruoka.yamagata.jp/bunka/rekishi/maibun_HP.html",
+        "additional_check_url": null,
+        "source_status": "検索抄録・要照合"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等　〔検索抄録〕"
+        },
+        {
+          "kind": "excerpt",
+          "text": "山形県遺跡地図（山形県HP内「山形の宝マップ」）（外部サイト）で確認し、市教育委員会社会教育課へお問い合わせください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "06204",
+      "municipality_name": "酒田市",
+      "municipality_type": "市町村",
+      "heading_text": "06204　酒田市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "06204　酒田市",
+          "url": "https://www.city.sakata.lg.jp/bunka/bunkazai/minzokugeino/shakyoubunkazai1712.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.sakata.lg.jp/bunka/bunkazai/minzokugeino/shakyoubunkazai1712.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "山形県遺跡地図（山形県HP内）（外部サイト）で確認するか、市文化政策課へお問い合わせください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "06205",
+      "municipality_name": "新庄市",
+      "municipality_type": "市町村",
+      "heading_text": "06205　新庄市（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.city.shinjo.yamagata.jp/k001/020/010/030/120/99EG2025ShiteikanriShiryo/12HozonKatsuyoKeikaku.pdf#page=57",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "06206",
+      "municipality_name": "寒河江市",
+      "municipality_type": "市町村",
+      "heading_text": "06206　寒河江市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "06206　寒河江市",
+          "url": "https://www.city.sagae.yamagata.jp/shigikai/gijiroku/gijiroku2003/g-2003.files/12.pdf#page=76"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.sagae.yamagata.jp/shigikai/gijiroku/gijiroku2003/g-2003.files/12.pdf#page=76",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内・関連資料"
+        },
+        {
+          "kind": "excerpt",
+          "text": "本市では埋蔵文化財分布図を開発と関係する各課に配付し、建築確認や農地転用及び公共事業の計画策定に際し、事前に"
+        }
+      ]
+    },
+    {
+      "municipality_code": "06207",
+      "municipality_name": "上山市",
+      "municipality_type": "市町村",
+      "heading_text": "06207　上山市（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.city.kaminoyama.yamagata.jp/soshiki/2.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "06208",
+      "municipality_name": "村山市",
+      "municipality_type": "市町村",
+      "heading_text": "06208　村山市（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.city.murayama.lg.jp/kurashi/gakko/kyoikuiinkai/kyouikuiinnkaigi.files/R7houkokusyo.pdf#page=61",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "06209",
+      "municipality_name": "長井市",
+      "municipality_type": "市町村",
+      "heading_text": "06209　長井市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "06209　長井市",
+          "url": "https://www.city.nagai.yamagata.jp/shigoto_sangyo/boshu_shinsei_todokede/10989.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.nagai.yamagata.jp/shigoto_sangyo/boshu_shinsei_todokede/10989.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "地面を掘削する工事(例：住宅建設など)を行う際は、観光文化交流課に埋蔵文化財の有無を確認したうえで実施してください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "06210",
+      "municipality_name": "天童市",
+      "municipality_type": "市町村",
+      "heading_text": "06210　天童市（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.city.tendo.yamagata.jp/lifeinfo/kyouiku/nisinuma567.pdf#page=6",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "06211",
+      "municipality_name": "東根市",
+      "municipality_type": "市町村",
+      "heading_text": "06211　東根市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "06211　東根市",
+          "url": "https://www.city.higashine.yamagata.jp/section_list/section021/612"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.higashine.yamagata.jp/section_list/section021/612",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "開発行為・土木工事等を計画している方は、あらかじめ当該場所が周知の埋蔵文化財包蔵地（遺跡）に該当するかを確認してください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "06212",
+      "municipality_name": "尾花沢市",
+      "municipality_type": "市町村",
+      "heading_text": "06212　尾花沢市（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.city.obanazawa.yamagata.jp/files/original/20220721120827118e0985f9d.pdf#page=1",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "06213",
+      "municipality_name": "南陽市",
+      "municipality_type": "市町村",
+      "heading_text": "06213　南陽市（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.gakushubunka.jp/yugakukan/group/group0379/",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "06301",
+      "municipality_name": "山辺町",
+      "municipality_type": "市町村",
+      "heading_text": "06301　山辺町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.yamanobe.yamagata.jp/uploaded/attachment/8870.pdf#page=8",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "06302",
+      "municipality_name": "中山町",
+      "municipality_type": "市町村",
+      "heading_text": "06302　中山町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.nakayama.yamagata.jp/soshiki/somu_kouho/shomukouhou/SectionList/368.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "06321",
+      "municipality_name": "河北町",
+      "municipality_type": "市町村",
+      "heading_text": "06321　河北町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "06321　河北町",
+          "url": "https://www.town.kahoku.yamagata.jp/soshiki/shogai/syougaigakusyu/991.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.town.kahoku.yamagata.jp/soshiki/shogai/syougaigakusyu/991.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "埋蔵文化財包蔵地の範囲は、「山形県遺跡地図（山形県ホームページ内）」で参照することができますが、 詳細な範囲については生涯学習課窓口にご照会されますようお願いいたします。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "06322",
+      "municipality_name": "西川町",
+      "municipality_type": "市町村",
+      "heading_text": "06322　西川町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.nishikawa.yamagata.jp/soshiki/6.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "06323",
+      "municipality_name": "朝日町",
+      "municipality_type": "市町村",
+      "heading_text": "06323　朝日町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "06323　朝日町",
+          "url": "https://www.town.asahi.yamagata.jp/portal/soshikinogoannai/kyoikubunkaka/shogaigakushugakari/4_1/7630.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.town.asahi.yamagata.jp/portal/soshikinogoannai/kyoikubunkaka/shogaigakushugakari/4_1/7630.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "ただし、書類の精査に時間を要する場合がございますので遺跡の範囲内での工事が決定した場合、なるべく早くご相談ください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "06324",
+      "municipality_name": "大江町",
+      "municipality_type": "市町村",
+      "heading_text": "06324　大江町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.oe.yamagata.jp/files/original/20210604120819433293cf942.pdf#page=6",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "06341",
+      "municipality_name": "大石田町",
+      "municipality_type": "市町村",
+      "heading_text": "06341　大石田町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.oishida.yamagata.jp/life/gakushuusports/sports/syougai2026030514211.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "06361",
+      "municipality_name": "金山町",
+      "municipality_type": "市町村",
+      "heading_text": "06361　金山町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.kaneyama.yamagata.jp/section/reiki_int/reiki_honbun/c422RG00000212.html?id=j11_k6",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "06362",
+      "municipality_name": "最上町",
+      "municipality_type": "市町村",
+      "heading_text": "06362　最上町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://town.mogami.lg.jp/child/09life-study/01life-study.php",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "06363",
+      "municipality_name": "舟形町",
+      "municipality_type": "市町村",
+      "heading_text": "06363　舟形町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.funagata.yamagata.jp/megami/900/040/20210904112844.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "06364",
+      "municipality_name": "真室川町",
+      "municipality_type": "市町村",
+      "heading_text": "06364　真室川町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.mamurogawa.yamagata.jp/material/files/group/9/kouhou04_45770234.pdf#page=4",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "06365",
+      "municipality_name": "大蔵村",
+      "municipality_type": "市町村",
+      "heading_text": "06365　大蔵村（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.vill.ohkura.yamagata.jp/kosodate_kyoiku/kyoikuiinkai/index.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "06366",
+      "municipality_name": "鮭川村",
+      "municipality_type": "市町村",
+      "heading_text": "06366　鮭川村（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.vill.sakegawa.yamagata.jp/topics/1440",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "06367",
+      "municipality_name": "戸沢村",
+      "municipality_type": "市町村",
+      "heading_text": "06367　戸沢村（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.vill.tozawa.yamagata.jp/wp/wp-content/uploads/2021/09/94a18e79797f350dbaa6e13ef10285f8.pdf#page=2",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "06381",
+      "municipality_name": "高畠町",
+      "municipality_type": "市町村",
+      "heading_text": "06381　高畠町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.takahata.yamagata.jp/soshiki/1.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "06382",
+      "municipality_name": "川西町",
+      "municipality_type": "市町村",
+      "heading_text": "06382　川西町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.kawanishi.yamagata.jp/kyoiku/kyoikuiinkai/kyouikuiinnmeibo.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "06401",
+      "municipality_name": "小国町",
+      "municipality_type": "市町村",
+      "heading_text": "06401　小国町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.oguni.yamagata.jp/soshiki/soumu/2494.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "06402",
+      "municipality_name": "白鷹町",
+      "municipality_type": "市町村",
+      "heading_text": "06402　白鷹町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.shirataka.lg.jp/1249.htm",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "06403",
+      "municipality_name": "飯豊町",
+      "municipality_type": "市町村",
+      "heading_text": "06403　飯豊町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.iide.yamagata.jp/007/R03_kyouikujimu_hyouka.pdf#page=24",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "06426",
+      "municipality_name": "三川町",
+      "municipality_type": "市町村",
+      "heading_text": "06426　三川町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.mikawa.yamagata.jp/mikawa/soshikikikou.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "06428",
+      "municipality_name": "庄内町",
+      "municipality_type": "市町村",
+      "heading_text": "06428　庄内町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "06428　庄内町",
+          "url": "https://www.town.shonai.lg.jp/kurashi/bunka/bunkazai/houzouti.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.town.shonai.lg.jp/kurashi/bunka/bunkazai/houzouti.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "ただし、約1千平方メートル以上の大規模な開発を計画している場合は、包蔵地の有無に関わらず社会教育課にご照会ください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "06461",
+      "municipality_name": "遊佐町",
+      "municipality_type": "市町村",
+      "heading_text": "06461　遊佐町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "06461　遊佐町",
+          "url": "https://www.town.yuza.yamagata.jp/genre/maizo/m-protection-ability"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.town.yuza.yamagata.jp/genre/maizo/m-protection-ability",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "町内で土木・建築工事を計画されている方は、事業予定地が「周知の埋蔵文化財包蔵地」に該当するかどうかを、『山形の宝マップ（旧山形県遺跡地図）』（外部サイト）でご確認いただくか、文化係に照会してください。"
+        }
+      ]
+    }
+  ],
+  "municipality_count": 35
+}

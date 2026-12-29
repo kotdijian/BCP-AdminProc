@@ -1,0 +1,374 @@
+{
+  "schema_version": "1.0",
+  "prefecture_code": "16",
+  "prefecture_name": "富山県",
+  "region_block": "北陸",
+  "source_title": "埋蔵文化財包蔵地照会記載例一覧",
+  "export_date": "2026-12-29",
+  "prefecture_materials": [
+    {
+      "kind": "prefecture_summary",
+      "text": "広域資料（既収集の要約）　県Web図　｜　GISの埋蔵文化財タブを案内",
+      "links": [
+        {
+          "text": "広域資料（既収集の要約）　県Web図　｜　GISの埋蔵文化財タブを案内",
+          "url": "https://www.pref.toyama.jp/3009/miryokukankou/bunka/bunkazai/kj00001541.html"
+        }
+      ]
+    }
+  ],
+  "section_notes": [],
+  "municipalities": [
+    {
+      "municipality_code": "16201",
+      "municipality_name": "富山市",
+      "municipality_type": "市町村",
+      "heading_text": "16201　富山市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "16201　富山市",
+          "url": "https://www.city.toyama.lg.jp/faq/1008448/1009930/1009152.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.toyama.lg.jp/faq/1008448/1009930/1009152.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "照会される土地の場所を示した住宅地図などを準備いただき、窓口へお越しになるか、埋蔵文化財センターへファクス（076－465－5032）、またはメール（maizoubunka-01@city.toyama.lg.jp）で照会してください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "16202",
+      "municipality_name": "高岡市",
+      "municipality_type": "市町村",
+      "heading_text": "16202　高岡市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "16202　高岡市",
+          "url": "https://www.city.takaoka.toyama.jp/material/files/group/62/maizoubunkazaihogonotebiki.pdf#page=4"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.takaoka.toyama.jp/material/files/group/62/maizoubunkazaihogonotebiki.pdf#page=4",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：PDF"
+        },
+        {
+          "kind": "excerpt",
+          "text": "市教育委員会文化財課で、工事予定地が周知の埋蔵文化財包蔵地に該当するかどうかを照会・確認ください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "16204",
+      "municipality_name": "魚津市",
+      "municipality_type": "市町村",
+      "heading_text": "16204　魚津市（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.city.uozu.toyama.jp/attach/EDIT/082/082607.pdf#page=25",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "16205",
+      "municipality_name": "氷見市",
+      "municipality_type": "市町村",
+      "heading_text": "16205　氷見市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "16205　氷見市",
+          "url": "https://www.city.himi.toyama.jp/gyosei/kurashi/sumai/3/5515.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.himi.toyama.jp/gyosei/kurashi/sumai/3/5515.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "氷見市内の土地で、宅地造成、建築、その他土木工事を計画されるときは、事前に埋蔵文化財包蔵地に該当するかどうかを氷見市立博物館に確認してください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "16206",
+      "municipality_name": "滑川市",
+      "municipality_type": "市町村",
+      "heading_text": "16206　滑川市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "16206　滑川市",
+          "url": "https://www.city.namerikawa.toyama.jp/soshiki/22/download/1308.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.namerikawa.toyama.jp/soshiki/22/download/1308.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "埋蔵文化財の所在確認依頼書"
+        }
+      ]
+    },
+    {
+      "municipality_code": "16207",
+      "municipality_name": "黒部市",
+      "municipality_type": "市町村",
+      "heading_text": "16207　黒部市（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.city.kurobe.toyama.jp/attach/EDIT/049/049053.pdf#page=1",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "16208",
+      "municipality_name": "砺波市",
+      "municipality_type": "市町村",
+      "heading_text": "16208　砺波市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "16208　砺波市",
+          "url": "https://www.city.tonami.lg.jp/wp-content/uploads/doc_2-33.pdf#page=1"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.tonami.lg.jp/wp-content/uploads/doc_2-33.pdf#page=1",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：PDF"
+        },
+        {
+          "kind": "excerpt",
+          "text": "このような予期しない発見による工事の停滞を未然に防ぐため、包蔵地外であっても、試掘調査を実施する場合がありますので、ご相談ください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "16209",
+      "municipality_name": "小矢部市",
+      "municipality_type": "市町村",
+      "heading_text": "16209　小矢部市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "16209　小矢部市",
+          "url": "https://www.city.oyabe.toyama.jp/sangyobusiness/1002947/1002949.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.oyabe.toyama.jp/sangyobusiness/1002947/1002949.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "開発事業を計画される際には、その計画地が遺跡の範囲内にあたっていないかをご確認の上、範囲内に位置する場合には所定の手続きを取っていただきますようお願いします。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "16210",
+      "municipality_name": "南砺市",
+      "municipality_type": "市町村",
+      "heading_text": "16210　南砺市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "16210　南砺市",
+          "url": "https://www.city.nanto.toyama.jp/soshiki/shogaigakushubunkashinko/bunka_sekaiisan/5/1/1364.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.nanto.toyama.jp/soshiki/shogaigakushubunkashinko/bunka_sekaiisan/5/1/1364.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "開発行為を行う場合、埋蔵文化財包蔵地（遺跡）の範囲内かどうかを事前にご確認ください！"
+        }
+      ]
+    },
+    {
+      "municipality_code": "16211",
+      "municipality_name": "射水市",
+      "municipality_type": "市町村",
+      "heading_text": "16211　射水市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "16211　射水市",
+          "url": "https://www.city.imizu.toyama.jp/guide/svGuideDtl.aspx?servno=26788"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.imizu.toyama.jp/guide/svGuideDtl.aspx?servno=26788",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "土木工事・建築工事を予定している土地が「周知の埋蔵文化財包蔵地」の範囲内であるか、生涯学習・スポーツ課にお問い合せください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "16321",
+      "municipality_name": "舟橋村",
+      "municipality_type": "市町村",
+      "heading_text": "16321　舟橋村（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.vill.funahashi.toyama.jp/i/topics_detail.php?id=106423",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "16322",
+      "municipality_name": "上市町",
+      "municipality_type": "市町村",
+      "heading_text": "16322　上市町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "16322　上市町",
+          "url": "https://www.town.kamiichi.toyama.jp/page/16954.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.town.kamiichi.toyama.jp/page/16954.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "埋蔵文化財の照会について"
+        }
+      ]
+    },
+    {
+      "municipality_code": "16323",
+      "municipality_name": "立山町",
+      "municipality_type": "市町村",
+      "heading_text": "16323　立山町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "16323　立山町",
+          "url": "https://www.town.tateyama.toyama.jp/soshikikarasagasu/kensetsuka/kenchikujutakukakari/1/5/8316.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.town.tateyama.toyama.jp/soshikikarasagasu/kensetsuka/kenchikujutakukakari/1/5/8316.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "敷地が埋蔵文化財包蔵地にあたるか確認ください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "16342",
+      "municipality_name": "入善町",
+      "municipality_type": "市町村",
+      "heading_text": "16342　入善町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.nyuzen.toyama.jp/gyosei/chosei/yakuba/2/2642.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "16343",
+      "municipality_name": "朝日町",
+      "municipality_type": "市町村",
+      "heading_text": "16343　朝日町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.asahi.toyama.jp/soshiki/kyoiku/index.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    }
+  ],
+  "municipality_count": 15
+}

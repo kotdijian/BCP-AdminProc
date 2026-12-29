@@ -1,0 +1,682 @@
+{
+  "schema_version": "1.0",
+  "prefecture_code": "15",
+  "prefecture_name": "新潟県",
+  "region_block": "北陸",
+  "source_title": "埋蔵文化財包蔵地照会記載例一覧",
+  "export_date": "2026-12-29",
+  "prefecture_materials": [
+    {
+      "kind": "prefecture_summary",
+      "text": "広域資料（既収集の要約）　県Web図　｜　遺跡地図等参照後に市町村へ照会",
+      "links": [
+        {
+          "text": "広域資料（既収集の要約）　県Web図　｜　遺跡地図等参照後に市町村へ照会",
+          "url": "https://www.pref.niigata.lg.jp/sec/bunka/maizoubunnkazai-qa.html"
+        }
+      ]
+    }
+  ],
+  "section_notes": [],
+  "municipalities": [
+    {
+      "municipality_code": "15100",
+      "municipality_name": "新潟市",
+      "municipality_type": "政令指定市",
+      "heading_text": "15100　新潟市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "15100　新潟市",
+          "url": "https://www.city.niigata.lg.jp/kanko/bunka/rekishi/maizobunka/kaihatsu/kaihatsu01.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.niigata.lg.jp/kanko/bunka/rekishi/maizobunka/kaihatsu/kaihatsu01.html",
+        "additional_check_url": "https://www.city.niigata.lg.jp/kanko/bunka/rekishi/maizobunka/kaihatsu/kaihatsu01.html",
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "この表の内容や最新の情報、遺跡の正確な位置・範囲、また各種開発事業等に伴う事前協議については、歴史文化課埋蔵文化財担当にお問い合わせください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "15202",
+      "municipality_name": "長岡市",
+      "municipality_type": "市町村",
+      "heading_text": "15202　長岡市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "15202　長岡市",
+          "url": "https://www.museum.city.nagaoka.niigata.jp/suppliers/"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.museum.city.nagaoka.niigata.jp/suppliers/",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "埋蔵文化財包蔵地の照会用紙"
+        }
+      ]
+    },
+    {
+      "municipality_code": "15204",
+      "municipality_name": "三条市",
+      "municipality_type": "市町村",
+      "heading_text": "15204　三条市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "15204　三条市",
+          "url": "https://www.city.sanjo.niigata.jp/material/files/group/27/r1tenkenhyoukahoukokusyo.pdf#page=28"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.sanjo.niigata.jp/material/files/group/27/r1tenkenhyoukahoukokusyo.pdf#page=28",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：PDF"
+        },
+        {
+          "kind": "excerpt",
+          "text": "また、開発事業計画策定段階から埋蔵文化財保護について事前照会する仕組みについては、新たに新潟県ホームページで公開される遺跡地図の情報なども含めて今後も周知徹底を図る。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "15205",
+      "municipality_name": "柏崎市",
+      "municipality_type": "市町村",
+      "heading_text": "15205　柏崎市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "15205　柏崎市",
+          "url": "https://www.city.kashiwazaki.lg.jp/kurashi_tetsuzuki/sumai_seikatsu/kenchiku_kaihatsu/4/45961.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.kashiwazaki.lg.jp/kurashi_tetsuzuki/sumai_seikatsu/kenchiku_kaihatsu/4/45961.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "「住宅や工場、店舗などを建築したい」「宅地を造成したい」など、柏崎市内の土地で建築・土木工事などを予定している場合は、周知の埋蔵文化財包蔵地に該当するかを博物館埋蔵文化財係に確認してください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "15206",
+      "municipality_name": "新発田市",
+      "municipality_type": "市町村",
+      "heading_text": "15206　新発田市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "15206　新発田市",
+          "url": "https://www.city.shibata.lg.jp/kurashi/bunka/bunkazai/maizo/1018348.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.shibata.lg.jp/kurashi/bunka/bunkazai/maizo/1018348.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "開発行為の立案・計画や土地鑑定・売買の際には、事業地内に遺跡（＝周知の埋蔵文化財包蔵地）が含まれていないか、文化行政課 埋蔵文化財係までご照会ください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "15208",
+      "municipality_name": "小千谷市",
+      "municipality_type": "市町村",
+      "heading_text": "15208　小千谷市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "15208　小千谷市",
+          "url": "https://www.city.ojiya.niigata.jp/site/shisetsu/isekichizuichiranhyou.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.ojiya.niigata.jp/site/shisetsu/isekichizuichiranhyou.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "開発行為の立案・計画や土地鑑定・売買などにあたっては、事業地内に遺跡（周知の埋蔵文化財包蔵地）が含まれていないか、事前にご照会ください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "15209",
+      "municipality_name": "加茂市",
+      "municipality_type": "市町村",
+      "heading_text": "15209　加茂市（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.city.kamo.niigata.jp/fs/1/5/4/0/3/6/_/r5%20kaigiroku2023%283%29re.pdf#page=2",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "15210",
+      "municipality_name": "十日町市",
+      "municipality_type": "市町村",
+      "heading_text": "15210　十日町市（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.city.tokamachi.lg.jp/material/files/group/3/r5-gijiroku.pdf#page=1",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "15211",
+      "municipality_name": "見附市",
+      "municipality_type": "市町村",
+      "heading_text": "15211　見附市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "15211　見附市",
+          "url": "https://www.city.mitsuke.niigata.jp/soshiki/4/36262.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.mitsuke.niigata.jp/soshiki/4/36262.html",
+        "additional_check_url": null,
+        "source_status": "関連記載・要照合"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：会議・計画・実績等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "開発・土木工事業等の計画・立案される場合や鑑定評価等の土地の調査等を実施する際は、当該地が遺跡・埋蔵文化財包蔵地に該当するか事前確認および照会をしてください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "15212",
+      "municipality_name": "村上市",
+      "municipality_type": "市町村",
+      "heading_text": "15212　村上市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "15212　村上市",
+          "url": "https://www.city.murakami.lg.jp/soshiki/80/iseki-kaihatsu.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.murakami.lg.jp/soshiki/80/iseki-kaihatsu.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "開発行為の立案・計画や土地鑑定・売買などにあたっては、事業地内に遺跡（＝周知の埋蔵文化財包蔵地）が含まれていないか、事前に生涯学習課文化行政推進室までご照会ください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "15213",
+      "municipality_name": "燕市",
+      "municipality_type": "市町村",
+      "heading_text": "15213　燕市（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.city.tsubame.niigata.jp/material/files/group/29/100789921.pdf#page=3",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "15216",
+      "municipality_name": "糸魚川市",
+      "municipality_type": "市町村",
+      "heading_text": "15216　糸魚川市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "15216　糸魚川市",
+          "url": "https://www.city.itoigawa.lg.jp/page/2147.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.itoigawa.lg.jp/page/2147.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "埋蔵文化財包蔵地照会 [Wordファイル／14KB]"
+        }
+      ]
+    },
+    {
+      "municipality_code": "15217",
+      "municipality_name": "妙高市",
+      "municipality_type": "市町村",
+      "heading_text": "15217　妙高市（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.city.myoko.niigata.jp/fs/2/5/6/7/3/3/_/%E4%BB%A4%E5%92%8C%EF%BC%96%E5%B9%B4%E5%BA%A6%E7%AC%AC%EF%BC%91%E5%9B%9E%E7%A4%BE%E4%BC%9A%E6%95%99%E8%82%B2%E5%A7%94%E5%93%A1%E4%BC%9A%E4%BC%9A%E8%AD%B0_%E8%B3%87%E6%96%99%EF%BC%88%E5%85%AC%E9%96%8B%E3%81%AF%E3%80%81%E4%BB%A4%E5%92%8C8%E5%B9%B43%E6%9C%8831%E6%97%A5%E3%81%BE%E3%81%A7%EF%BC%89.pdf#page=5",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "15218",
+      "municipality_name": "五泉市",
+      "municipality_type": "市町村",
+      "heading_text": "15218　五泉市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "15218　五泉市",
+          "url": "https://www.city.gosen.lg.jp/material/files/group/15/gosensimaizoubunkazaisyoukaiyousi.pdf#page=1"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.gosen.lg.jp/material/files/group/15/gosensimaizoubunkazaisyoukaiyousi.pdf#page=1",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：PDF"
+        },
+        {
+          "kind": "excerpt",
+          "text": "※太枠内のみ記入し、照会地の位置を示す案内図（住宅地図など）を添付して下さい。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "15222",
+      "municipality_name": "上越市",
+      "municipality_type": "市町村",
+      "heading_text": "15222　上越市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "15222　上越市",
+          "url": "https://www.city.joetsu.niigata.jp/soshiki/bunkagyousei/iseki-tetsuduki.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.joetsu.niigata.jp/soshiki/bunkagyousei/iseki-tetsuduki.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "埋蔵文化財包蔵地照会用紙 [PDFファイル／148KB]、埋蔵文化財包蔵地照会用紙 [Wordファイル／16KB]"
+        }
+      ]
+    },
+    {
+      "municipality_code": "15223",
+      "municipality_name": "阿賀野市",
+      "municipality_type": "市町村",
+      "heading_text": "15223　阿賀野市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "15223　阿賀野市",
+          "url": "https://www.city.agano.niigata.jp/kanko_bunka_sports/rekishi_bunkazai/bunkazai/4361.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.agano.niigata.jp/kanko_bunka_sports/rekishi_bunkazai/bunkazai/4361.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "住宅建築・土木工事等の予定地が埋蔵文化財包蔵地の範囲内かどうかは、住宅地図等の工事等予定地を示すものをご用意のうえ、阿賀野市民生部生涯学習課文化行政係（笹神支所庁舎内）の窓口で確認してください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "15224",
+      "municipality_name": "佐渡市",
+      "municipality_type": "市町村",
+      "heading_text": "15224　佐渡市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "15224　佐渡市",
+          "url": "https://www.city.sado.niigata.jp/site/bunkazai/5278.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.sado.niigata.jp/site/bunkazai/5278.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "詳しくは、佐渡市 埋蔵文化財整理事務所または市役所 観光文化スポーツ部 世界遺産課 文化財係へお問い合わせください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "15225",
+      "municipality_name": "魚沼市",
+      "municipality_type": "市町村",
+      "heading_text": "15225　魚沼市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "15225　魚沼市",
+          "url": "https://www.city.uonuma.lg.jp/page/109034.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.uonuma.lg.jp/page/109034.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "目黒邸ほか文化財関連施設、有形・無形文化財、天然記念物、埋蔵文化財（包蔵地照会含む）など、"
+        }
+      ]
+    },
+    {
+      "municipality_code": "15226",
+      "municipality_name": "南魚沼市",
+      "municipality_type": "市町村",
+      "heading_text": "15226　南魚沼市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "15226　南魚沼市",
+          "url": "https://www.city.minamiuonuma.niigata.jp/docs/906.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.minamiuonuma.niigata.jp/docs/906.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "添付書類として、照会する土地の場所や範囲を明示した地図（住宅地図や地形図など）などをご準備ください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "15227",
+      "municipality_name": "胎内市",
+      "municipality_type": "市町村",
+      "heading_text": "15227　胎内市（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.city.tainai.niigata.jp/sangyo/syuugakuryokou.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "15307",
+      "municipality_name": "聖籠町",
+      "municipality_type": "市町村",
+      "heading_text": "15307　聖籠町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "15307　聖籠町",
+          "url": "https://www.town.seiro.niigata.jp/material/files/group/18/syakyou202503.pdf#page=4"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.town.seiro.niigata.jp/material/files/group/18/syakyou202503.pdf#page=4",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：PDF"
+        },
+        {
+          "kind": "excerpt",
+          "text": "皆さんの計画地に遺跡が埋蔵されているかもしれません！早めの照会や協議をお願いします。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "15342",
+      "municipality_name": "弥彦村",
+      "municipality_type": "市町村",
+      "heading_text": "15342　弥彦村（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.vill.yahiko.niigata.jp/organization/detail.html?id=15",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "15361",
+      "municipality_name": "田上町",
+      "municipality_type": "市町村",
+      "heading_text": "15361　田上町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.tagami.niigata.jp/docs/8628.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "15385",
+      "municipality_name": "阿賀町",
+      "municipality_type": "市町村",
+      "heading_text": "15385　阿賀町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.aga.niigata.jp/agamachi_soshiki/shakai_kyoiku/index.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "15405",
+      "municipality_name": "出雲崎町",
+      "municipality_type": "市町村",
+      "heading_text": "15405　出雲崎町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.izumozaki.niigata.jp/_files/00081375/0311kaigiroku.pdf#page=20",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "15461",
+      "municipality_name": "湯沢町",
+      "municipality_type": "市町村",
+      "heading_text": "15461　湯沢町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.yuzawa.lg.jp/material/files/group/14/syougaigakusyuupurann.pdf#page=51",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "15482",
+      "municipality_name": "津南町",
+      "municipality_type": "市町村",
+      "heading_text": "15482　津南町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "15482　津南町",
+          "url": "https://www.town.tsunan.niigata.jp/uploaded/life/24534_100207_misc.pdf#page=24"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.town.tsunan.niigata.jp/uploaded/life/24534_100207_misc.pdf#page=24",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：広報等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "工事を行う場合は、遺跡地図から工事用地における遺跡の有無を検討する必"
+        }
+      ]
+    },
+    {
+      "municipality_code": "15504",
+      "municipality_name": "刈羽村",
+      "municipality_type": "市町村",
+      "heading_text": "15504　刈羽村（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.vill.kariwa.niigata.jp/www/section/detail.jsp?id=249",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "15581",
+      "municipality_name": "関川村",
+      "municipality_type": "市町村",
+      "heading_text": "15581　関川村（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.vill.sekikawa.niigata.jp/life/d90fc4300a4a/index.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "15586",
+      "municipality_name": "粟島浦村",
+      "municipality_type": "市町村",
+      "heading_text": "15586　粟島浦村（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.vill.awashimaura.lg.jp/wp-content/uploads/2025/07/cc03588ae63cb6759e2977b166efe285.pdf#page=8",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    }
+  ],
+  "municipality_count": 30
+}

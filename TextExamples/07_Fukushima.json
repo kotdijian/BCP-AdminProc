@@ -1,0 +1,1228 @@
+{
+  "schema_version": "1.0",
+  "prefecture_code": "07",
+  "prefecture_name": "福島県",
+  "region_block": "東北",
+  "source_title": "埋蔵文化財包蔵地照会記載例一覧",
+  "export_date": "2026-12-29",
+  "prefecture_materials": [
+    {
+      "kind": "prefecture_summary",
+      "text": "広域資料（既収集の要約）　閲覧方針　｜　常時閲覧できる状態での管理を規定。県全域の現行Web図は未確認",
+      "links": [
+        {
+          "text": "広域資料（既収集の要約）　閲覧方針　｜　常時閲覧できる状態での管理を規定。県全域の現行Web図は未確認",
+          "url": "https://wwwcms.pref.fukushima.jp/uploaded/attachment/640529.pdf#page=3"
+        }
+      ]
+    }
+  ],
+  "section_notes": [],
+  "municipalities": [
+    {
+      "municipality_code": "07201",
+      "municipality_name": "福島市",
+      "municipality_type": "市町村",
+      "heading_text": "07201　福島市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "07201　福島市",
+          "url": "https://www.city.fukushima.fukushima.jp/soshiki/7/1032/2/3/17107.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.fukushima.fukushima.jp/soshiki/7/1032/2/3/17107.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "試掘費用は福島市が負担しますが、試掘調査着手まで時間を要しますので、埋蔵文化財包蔵地に該当することを確認した際には速やかに文化振興課にご相談ください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "07202",
+      "municipality_name": "会津若松市",
+      "municipality_type": "市町村",
+      "heading_text": "07202　会津若松市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "07202　会津若松市",
+          "url": "https://bsdi.city.aizuwakamatsu.lg.jp/docs/2025042200025/"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://bsdi.city.aizuwakamatsu.lg.jp/docs/2025042200025/",
+        "additional_check_url": null,
+        "source_status": "検索抄録・要照合"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等　〔検索抄録〕"
+        },
+        {
+          "kind": "excerpt",
+          "text": "会津若松市内の埋蔵文化財包蔵地が会津若松市公開用GISで確認できるようになりました。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "07203",
+      "municipality_name": "郡山市",
+      "municipality_type": "市町村",
+      "heading_text": "07203　郡山市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "07203　郡山市",
+          "url": "https://www.city.koriyama.lg.jp/soshiki/43/6980.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.koriyama.lg.jp/soshiki/43/6980.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "工事内容に応じて事前の試掘確認調査等が必要となる場合がありますので、なるべく早い時期に文化振興課までご相談ください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "07204",
+      "municipality_name": "いわき市",
+      "municipality_type": "市町村",
+      "heading_text": "07204　いわき市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "07204　いわき市",
+          "url": "https://www.city.iwaki.lg.jp/www/contents/1587086199837/index.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.iwaki.lg.jp/www/contents/1587086199837/index.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "埋蔵文化財包蔵地の確認申請は、専用フォーム、窓口来庁(文化振興課)、FAX、郵送で実施できますのでお問い合わせください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "07205",
+      "municipality_name": "白河市",
+      "municipality_type": "市町村",
+      "heading_text": "07205　白河市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "07205　白河市",
+          "url": "https://www.city.shirakawa.fukushima.jp/page/page009023.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.shirakawa.fukushima.jp/page/page009023.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "史跡の管理、埋蔵文化財包蔵地照会対応、"
+        }
+      ]
+    },
+    {
+      "municipality_code": "07207",
+      "municipality_name": "須賀川市",
+      "municipality_type": "市町村",
+      "heading_text": "07207　須賀川市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "07207　須賀川市",
+          "url": "https://www.city.sukagawa.fukushima.jp/_res/projects/default_project/_page_/001/004/115/kaihatujizen2410.pdf#page=2"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.sukagawa.fukushima.jp/_res/projects/default_project/_page_/001/004/115/kaihatujizen2410.pdf#page=2",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内・関連資料"
+        },
+        {
+          "kind": "excerpt",
+          "text": "文化振興課 | 埋蔵文化財の有無 | 【須賀川市都市計画課作成様式 R6.10】 有 無 | |"
+        }
+      ]
+    },
+    {
+      "municipality_code": "07208",
+      "municipality_name": "喜多方市",
+      "municipality_type": "市町村",
+      "heading_text": "07208　喜多方市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "07208　喜多方市",
+          "url": "https://www.city.kitakata.fukushima.jp/soshiki/bunka/24434.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.kitakata.fukushima.jp/soshiki/bunka/24434.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "埋蔵文化財包蔵地内で土木工事を予定している場合は、お早めに協議してください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "07209",
+      "municipality_name": "相馬市",
+      "municipality_type": "市町村",
+      "heading_text": "07209　相馬市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "07209　相馬市",
+          "url": "https://www.city.soma.fukushima.jp/material/files/group/34/h250801-danti.pdf#page=2"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.soma.fukushima.jp/material/files/group/34/h250801-danti.pdf#page=2",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：PDF"
+        },
+        {
+          "kind": "excerpt",
+          "text": "埋蔵文化財がないことが確認でき次第、造成工事に着手します。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "07210",
+      "municipality_name": "二本松市",
+      "municipality_type": "市町村",
+      "heading_text": "07210　二本松市（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.city.nihonmatsu.lg.jp/section.php",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "07211",
+      "municipality_name": "田村市",
+      "municipality_type": "市町村",
+      "heading_text": "07211　田村市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "07211　田村市",
+          "url": "https://www.city.tamura.lg.jp/soshiki/30/maizo-bunkazai.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.tamura.lg.jp/soshiki/30/maizo-bunkazai.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "〔前略〕跡として地図に登録されていない場合でも、未だ発見されていない遺跡である可能性もあります。開発行為を行う場合は、生涯学習課窓口またはFAX・メールでお問い合わせください。なお照会には現地の位置がわかる地図を必ず添付してください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "07212",
+      "municipality_name": "南相馬市",
+      "municipality_type": "市町村",
+      "heading_text": "07212　南相馬市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "07212　南相馬市",
+          "url": "https://www.city.minamisoma.lg.jp/tourist/tourist_attractions/historic/culturalproperty/6860.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.minamisoma.lg.jp/tourist/tourist_attractions/historic/culturalproperty/6860.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "住宅の新築や改築、開発工事をする場合は、事前に埋蔵文化財の有無について確認を受けてください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "07213",
+      "municipality_name": "伊達市",
+      "municipality_type": "市町村",
+      "heading_text": "07213　伊達市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "07213　伊達市",
+          "url": "https://www.city.fukushima-date.lg.jp/soshiki/87/26097.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.fukushima-date.lg.jp/soshiki/87/26097.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "事前に開発予定地が遺跡の範囲内かどうかを確認してください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "07214",
+      "municipality_name": "本宮市",
+      "municipality_type": "市町村",
+      "heading_text": "07214　本宮市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "07214　本宮市",
+          "url": "https://www.city.motomiya.lg.jp/soshiki/52/rekimin-maibun.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.motomiya.lg.jp/soshiki/52/rekimin-maibun.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "お問合せいただいた場所が、埋蔵文化財包蔵地に該当している場合、市教育委員会と協議の上、試掘調査 をおこないます。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "07301",
+      "municipality_name": "桑折町",
+      "municipality_type": "市町村",
+      "heading_text": "07301　桑折町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.koori.fukushima.jp/soshiki/9/",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "07303",
+      "municipality_name": "国見町",
+      "municipality_type": "市町村",
+      "heading_text": "07303　国見町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.kunimi.fukushima.jp/soshiki/1.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "07308",
+      "municipality_name": "川俣町",
+      "municipality_type": "市町村",
+      "heading_text": "07308　川俣町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.kawamata.lg.jp/soshiki/9/",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "07322",
+      "municipality_name": "大玉村",
+      "municipality_type": "市町村",
+      "heading_text": "07322　大玉村（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.vill.otama.fukushima.jp/gyousei_jouhou/gaiyou/jigyou/kyoui_shougaigakusyu/",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "07342",
+      "municipality_name": "鏡石町",
+      "municipality_type": "市町村",
+      "heading_text": "07342　鏡石町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.kagamiishi.fukushima.jp/kurashi/files/2025/01/21/e7b8b578e7364d898c7713f62c5404b6_1.pdf#page=95",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "07344",
+      "municipality_name": "天栄村",
+      "municipality_type": "市町村",
+      "heading_text": "07344　天栄村（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.vill.tenei.fukushima.jp/soshiki/8/",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "07362",
+      "municipality_name": "下郷町",
+      "municipality_type": "市町村",
+      "heading_text": "07362　下郷町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.shimogo.fukushima.jp/organization/kyouiku/2/186.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "07364",
+      "municipality_name": "檜枝岐村",
+      "municipality_type": "市町村",
+      "heading_text": "07364　檜枝岐村（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.vill.hinoemata.lg.jp/kyoiku/",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "07367",
+      "municipality_name": "只見町",
+      "municipality_type": "市町村",
+      "heading_text": "07367　只見町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://esdcenter.jp/kyoten_tadamikyoi/",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "07368",
+      "municipality_name": "南会津町",
+      "municipality_type": "市町村",
+      "heading_text": "07368　南会津町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.minamiaizu.lg.jp/material/files/group/3/2021-04.pdf#page=6",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "07402",
+      "municipality_name": "北塩原村",
+      "municipality_type": "市町村",
+      "heading_text": "07402　北塩原村",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "07402　北塩原村",
+          "url": "https://www.vill.kitashiobara.fukushima.jp/soshiki/kyoikuiinkai/10347.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.vill.kitashiobara.fukushima.jp/soshiki/kyoikuiinkai/10347.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "※照会用紙の下半分「埋蔵文化財包蔵地照会に対する回答書」は担当課で記入いたしますので、無記入にて送付してください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "07405",
+      "municipality_name": "西会津町",
+      "municipality_type": "市町村",
+      "heading_text": "07405　西会津町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.nishiaizu.fukushima.jp/soshiki/1-2.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "07407",
+      "municipality_name": "磐梯町",
+      "municipality_type": "市町村",
+      "heading_text": "07407　磐梯町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.bandai.fukushima.jp/uploaded/attachment/1585.pdf#page=177",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "07408",
+      "municipality_name": "猪苗代町",
+      "municipality_type": "市町村",
+      "heading_text": "07408　猪苗代町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "07408　猪苗代町",
+          "url": "https://www.town.inawashiro.fukushima.jp/soshiki/13/1505.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.town.inawashiro.fukushima.jp/soshiki/13/1505.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "土木工事等の開発行為を検討されている場合には、初めにその場所が「周知の埋蔵文財包蔵地」内かどうかを、町教育委員会生涯学習課図書歴史情報館係へ必ず照会してください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "07421",
+      "municipality_name": "会津坂下町",
+      "municipality_type": "市町村",
+      "heading_text": "07421　会津坂下町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "07421　会津坂下町",
+          "url": "https://www.town.aizubange.fukushima.jp/soshiki/30/11700.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.town.aizubange.fukushima.jp/soshiki/30/11700.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "土木工事等の開発行為を検討されている場合は、初めにその場所が周知の埋蔵文化財包蔵地内かどうかを、町教育委員会へ必ず照会してください（遺跡分布図のみで判断せず、必ず照会してください）。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "07422",
+      "municipality_name": "湯川村",
+      "municipality_type": "市町村",
+      "heading_text": "07422　湯川村（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.vill.yugawa.fukushima.jp/soshiki/1.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "07423",
+      "municipality_name": "柳津町",
+      "municipality_type": "市町村",
+      "heading_text": "07423　柳津町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.yanaizu.fukushima.jp/soshiki/",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "07444",
+      "municipality_name": "三島町",
+      "municipality_type": "市町村",
+      "heading_text": "07444　三島町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.mishima.fukushima.jp/uploaded/attachment/3900.pdf#page=2",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "07445",
+      "municipality_name": "金山町",
+      "municipality_type": "市町村",
+      "heading_text": "07445　金山町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.kaneyama.fukushima.jp/soshiki/",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "07446",
+      "municipality_name": "昭和村",
+      "municipality_type": "市町村",
+      "heading_text": "07446　昭和村（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.vill.showa.fukushima.jp/uploads/2024/05/20240508.pdf#page=3",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "07447",
+      "municipality_name": "会津美里町",
+      "municipality_type": "市町村",
+      "heading_text": "07447　会津美里町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "07447　会津美里町",
+          "url": "https://www.town.aizumisato.fukushima.jp/soshiki/1007/6/3/7505.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.town.aizumisato.fukushima.jp/soshiki/1007/6/3/7505.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "埋蔵文化財包蔵地の照会について［報告］(Wordファイル:15.1KB)及び土地の場所が分かる地図（例:住宅地図や字切図等の写し）を窓口に持参し、確認を依頼して下さい。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "07461",
+      "municipality_name": "西郷村",
+      "municipality_type": "市町村",
+      "heading_text": "07461　西郷村",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "07461　西郷村",
+          "url": "https://www.vill.nishigo.fukushima.jp/soshiki/bunkasportska/rekishi_bunkazai/590.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.vill.nishigo.fukushima.jp/soshiki/bunkasportska/rekishi_bunkazai/590.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "また、農耕や土地開発などをする場合に埋蔵文化財包蔵地に該当するかどうかは、文化スポーツ課までおたずねください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "07464",
+      "municipality_name": "泉崎村",
+      "municipality_type": "市町村",
+      "heading_text": "07464　泉崎村（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.vill.izumizaki.fukushima.jp/kyoiku-bunka-sports/kyoikuiinkai/page000607.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "07465",
+      "municipality_name": "中島村",
+      "municipality_type": "市町村",
+      "heading_text": "07465　中島村（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.vill-nakajima.jp/page/page000045.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "07466",
+      "municipality_name": "矢吹町",
+      "municipality_type": "市町村",
+      "heading_text": "07466　矢吹町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "07466　矢吹町",
+          "url": "https://www.town.yabuki.fukushima.jp/page/page011446.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.town.yabuki.fukushima.jp/page/page011446.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "「矢吹町埋蔵文化財包蔵地照会依頼書」及び住宅地図と地番を明記したものをお送りください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "07481",
+      "municipality_name": "棚倉町",
+      "municipality_type": "市町村",
+      "heading_text": "07481　棚倉町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "07481　棚倉町",
+          "url": "https://www.town.tanagura.fukushima.jp/jumin/bunkazai/page002057.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.town.tanagura.fukushima.jp/jumin/bunkazai/page002057.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "埋蔵文化財包蔵地（遺跡）内で土木工事を行うときは、事前に文化財保護法に基づく手続きが必要となりますので、町教育委員会にご相談の上、下記リンク先よりダウンロードください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "07482",
+      "municipality_name": "矢祭町",
+      "municipality_type": "市町村",
+      "heading_text": "07482　矢祭町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.yamatsuri.fukushima.jp/sp/page/page000027.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "07483",
+      "municipality_name": "塙町",
+      "municipality_type": "市町村",
+      "heading_text": "07483　塙町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.hanawa.fukushima.jp/section.php?code=16",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "07484",
+      "municipality_name": "鮫川村",
+      "municipality_type": "市町村",
+      "heading_text": "07484　鮫川村（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.vill.samegawa.fukushima.jp/file/webook/pdf/r01/781.pdf#page=4",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "07501",
+      "municipality_name": "石川町",
+      "municipality_type": "市町村",
+      "heading_text": "07501　石川町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "07501　石川町",
+          "url": "https://www.town.ishikawa.fukushima.jp/info/upfolders/201907/%E7%9F%B3%E5%B7%9D%E7%94%BA%E6%AD%B4%E5%8F%B2%E6%96%87%E5%8C%96%E5%9F%BA%E6%9C%AC%E6%A7%8B%E6%83%B3%EF%BC%88%E6%9C%AC%E6%96%87%EF%BC%89.pdf#page=42"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.town.ishikawa.fukushima.jp/info/upfolders/201907/%E7%9F%B3%E5%B7%9D%E7%94%BA%E6%AD%B4%E5%8F%B2%E6%96%87%E5%8C%96%E5%9F%BA%E6%9C%AC%E6%A7%8B%E6%83%B3%EF%BC%88%E6%9C%AC%E6%96%87%EF%BC%89.pdf#page=42",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内・関連資料"
+        },
+        {
+          "kind": "excerpt",
+          "text": "埋蔵文化財包蔵地については、全て遺跡台帳で管理されており、随時更新作業を行っている。開発行為による照会があった場合は、台帳に照らし合わせ、埋蔵文化財の有無を確認し、包蔵地に該当する場合は、その工事内容により必要に応じて立会調査や試掘調査を実施している。開発行為によって現〔後略〕"
+        }
+      ]
+    },
+    {
+      "municipality_code": "07502",
+      "municipality_name": "玉川村",
+      "municipality_type": "市町村",
+      "heading_text": "07502　玉川村（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.vill.tamakawa.fukushima.jp/reiki_int/reiki_honbun/c569RG00000370.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "07503",
+      "municipality_name": "平田村",
+      "municipality_type": "市町村",
+      "heading_text": "07503　平田村（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.vill.hirata.fukushima.jp/soshiki/7/",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "07504",
+      "municipality_name": "浅川町",
+      "municipality_type": "市町村",
+      "heading_text": "07504　浅川町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "07504　浅川町",
+          "url": "https://www.town.asakawa.fukushima.jp/education/bunka/001830.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.town.asakawa.fukushima.jp/education/bunka/001830.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "照会の結果、計画地が埋蔵文化財包蔵地に該当する場合、文化財保護法に基づいて届出等を行う必要があります。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "07505",
+      "municipality_name": "古殿町",
+      "municipality_type": "市町村",
+      "heading_text": "07505　古殿町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.furudono.fukushima.jp/machinoshoukai/sosikizu/",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "07521",
+      "municipality_name": "三春町",
+      "municipality_type": "市町村",
+      "heading_text": "07521　三春町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "07521　三春町",
+          "url": "https://www.town.miharu.fukushima.jp/uploaded/life/21699_60928_misc.pdf#page=41"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.town.miharu.fukushima.jp/uploaded/life/21699_60928_misc.pdf#page=41",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：PDF"
+        },
+        {
+          "kind": "excerpt",
+          "text": "埋蔵文化財包蔵地確認業務 通年 工事や土地取引に際して、77件98地点の照会に回答（このうち4箇所が遺跡、4箇所が隣接地に該当し、現況を確認し計画変更等を経て、2箇所で試掘調査を実施）"
+        }
+      ]
+    },
+    {
+      "municipality_code": "07522",
+      "municipality_name": "小野町",
+      "municipality_type": "市町村",
+      "heading_text": "07522　小野町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.ono.fukushima.jp/soshiki/11/",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "07541",
+      "municipality_name": "広野町",
+      "municipality_type": "市町村",
+      "heading_text": "07541　広野町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "07541　広野町",
+          "url": "https://www.town.hirono.fukushima.jp/business/jigyousha/1002682.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.town.hirono.fukushima.jp/business/jigyousha/1002682.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "土木工事等の事業を計画される場合、事業者は出来るだけ早い時期に事業予定区域内における埋蔵文化財等（史跡などを含む）の所在状況について、広野町教育委員会にて〖埋蔵文化財の包蔵地所在照会書〗〖埋蔵文化財事前確認協議書〗により照会してください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "07542",
+      "municipality_name": "楢葉町",
+      "municipality_type": "市町村",
+      "heading_text": "07542　楢葉町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "07542　楢葉町",
+          "url": "https://www.town.naraha.lg.jp/Files/2021/1-1%E5%9C%9F%E6%9C%A8%E5%B7%A5%E4%BA%8B%E7%AD%89%E3%81%AE%E5%AE%9F%E6%96%BD%E3%81%AB%E4%BF%82%E3%82%8B%E5%9F%8B%E8%94%B5%E6%96%87%E5%8C%96%E8%B2%A1%E3%81%AE%E5%8F%96%E6%89%B1%E3%81%84%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6.pdf#page=1"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.town.naraha.lg.jp/Files/2021/1-1%E5%9C%9F%E6%9C%A8%E5%B7%A5%E4%BA%8B%E7%AD%89%E3%81%AE%E5%AE%9F%E6%96%BD%E3%81%AB%E4%BF%82%E3%82%8B%E5%9F%8B%E8%94%B5%E6%96%87%E5%8C%96%E8%B2%A1%E3%81%AE%E5%8F%96%E6%89%B1%E3%81%84%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6.pdf#page=1",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：PDF"
+        },
+        {
+          "kind": "excerpt",
+          "text": "開発行為の計画地が遺跡にあたるかどうかの照会は教育総務課文化財係窓口で受け付けます。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "07543",
+      "municipality_name": "富岡町",
+      "municipality_type": "市町村",
+      "heading_text": "07543　富岡町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "07543　富岡町",
+          "url": "https://www.tomioka-town.jp/uploaded/attachment/1097.pdf#page=11"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.tomioka-town.jp/uploaded/attachment/1097.pdf#page=11",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：広報等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "工事を行う際の埋蔵文化財包蔵地照会に関する受付は、「とみおかアーカイブ・ミュージアム」で行"
+        }
+      ]
+    },
+    {
+      "municipality_code": "07544",
+      "municipality_name": "川内村",
+      "municipality_type": "市町村",
+      "heading_text": "07544　川内村（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.kawauchimura.jp/kurashi/news/page001542.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "07545",
+      "municipality_name": "大熊町",
+      "municipality_type": "市町村",
+      "heading_text": "07545　大熊町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "07545　大熊町",
+          "url": "https://www.town.okuma.fukushima.jp/soshiki/shogaigakushu/20102.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.town.okuma.fukushima.jp/soshiki/shogaigakushu/20102.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "工事着手前に確認を行いたい場合は、〇2．埋蔵文化財包蔵地（遺跡）照会表 をご提出ください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "07546",
+      "municipality_name": "双葉町",
+      "municipality_type": "市町村",
+      "heading_text": "07546　双葉町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.fukushima-futaba.lg.jp/item/4002.htm",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "07547",
+      "municipality_name": "浪江町",
+      "municipality_type": "市町村",
+      "heading_text": "07547　浪江町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.namie.fukushima.jp/soshiki/1.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "07548",
+      "municipality_name": "葛尾村",
+      "municipality_type": "市町村",
+      "heading_text": "07548　葛尾村",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "07548　葛尾村",
+          "url": "https://www.katsurao.org/soshiki/14/maizou220725.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.katsurao.org/soshiki/14/maizou220725.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "村内で開発行為等を行う際の予定地が、埋蔵文化財包蔵地、史跡名勝・天然記念物の地内やその周辺地に該当する場合、確認申請を行い担当課と協議を行う必要があります。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "07561",
+      "municipality_name": "新地町",
+      "municipality_type": "市町村",
+      "heading_text": "07561　新地町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.shinchi-town.jp/uploaded/attachment/6538.pdf#page=1",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "07564",
+      "municipality_name": "飯舘村",
+      "municipality_type": "市町村",
+      "heading_text": "07564　飯舘村（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.vill.iitate.fukushima.jp/soshiki/3.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    }
+  ],
+  "municipality_count": 59
+}

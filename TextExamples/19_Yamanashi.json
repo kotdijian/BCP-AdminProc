@@ -1,0 +1,784 @@
+{
+  "schema_version": "1.0",
+  "prefecture_code": "19",
+  "prefecture_name": "山梨県",
+  "region_block": "関東",
+  "source_title": "埋蔵文化財包蔵地照会記載例一覧",
+  "export_date": "2026-12-29",
+  "prefecture_materials": [],
+  "section_notes": [],
+  "municipalities": [
+    {
+      "municipality_code": "19201",
+      "municipality_name": "甲府市",
+      "municipality_type": "市町村",
+      "heading_text": "19201　甲府市",
+      "heading_status": null,
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.city.kofu.lg.jp/k096/p002995.html",
+        "additional_check_url": null,
+        "source_status": "本文"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "遺跡（埋蔵文化財包蔵地）における土木工事等の取り扱いについて／甲府市",
+          "links": [
+            {
+              "text": "遺跡（埋蔵文化財包蔵地）における土木工事等の取り扱いについて／甲府市",
+              "url": "https://www.city.kofu.lg.jp/k096/p002995.html"
+            }
+          ]
+        },
+        {
+          "kind": "excerpt",
+          "text": "開発予定地が遺跡（埋蔵文化財包蔵地）に該当するかの照会をしてください。〔略〕照会は、歴史文化財課の（1）窓口、または（2）FAXで行っています。〔略〕開発予定地が遺跡内であるかについては必ず、歴史文化財課までお問い合わせください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "19202",
+      "municipality_name": "富士吉田市",
+      "municipality_type": "市町村",
+      "heading_text": "19202　富士吉田市",
+      "heading_status": null,
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.city.fujiyoshida.yamanashi.jp/page/1175.html",
+        "additional_check_url": null,
+        "source_status": "本文"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "土木工事及び不動産鑑定等にかかる埋蔵文化財の照会について - 富士吉田市公式ホームページ（歴史文化課）",
+          "links": [
+            {
+              "text": "土木工事及び不動産鑑定等にかかる埋蔵文化財の照会について - 富士吉田市公式ホームページ（歴史文化課）",
+              "url": "https://www.city.fujiyoshida.yamanashi.jp/page/1175.html"
+            }
+          ]
+        },
+        {
+          "kind": "excerpt",
+          "text": "富士吉田市の埋蔵文化財の照会については、市教育委員会にて以下のとおり行っておりますので早めにご照会をお願いします。〔略〕照会様式は、ホームページ下部に掲載しております。〔略〕住宅地図等の位置がわかるものを添付し、歴史文化課に提出してください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "19204",
+      "municipality_name": "都留市",
+      "municipality_type": "市町村",
+      "heading_text": "19204　都留市",
+      "heading_status": null,
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.city.tsuru.yamanashi.jp/jigyoshamuke/12009.html",
+        "additional_check_url": null,
+        "source_status": "本文"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "都留市内で建築・土木工事等を計画されている方へ／都留市",
+          "links": [
+            {
+              "text": "都留市内で建築・土木工事等を計画されている方へ／都留市",
+              "url": "https://www.city.tsuru.yamanashi.jp/jigyoshamuke/12009.html"
+            }
+          ]
+        },
+        {
+          "kind": "excerpt",
+          "text": "工事予定地が対象エリアに含まれているかを確認するため、以下の手順で事前照会を行ってください。〔略〕[都留市・埋蔵文化財に関する事前照会用フォーム]より申請してください。〔略〕照会いただいた内容を確認後、都留市教育委員会よりメールにて回答いたします。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "19205",
+      "municipality_name": "山梨市",
+      "municipality_type": "市町村",
+      "heading_text": "19205　山梨市",
+      "heading_status": null,
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.city.yamanashi.yamanashi.jp/soshiki/25/1721.html",
+        "additional_check_url": null,
+        "source_status": "本文"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "埋蔵文化財包蔵地における土木工事等の取扱いについて - 山梨市公式ホームページ",
+          "links": [
+            {
+              "text": "埋蔵文化財包蔵地における土木工事等の取扱いについて - 山梨市公式ホームページ",
+              "url": "https://www.city.yamanashi.yamanashi.jp/soshiki/25/1721.html"
+            }
+          ]
+        },
+        {
+          "kind": "excerpt",
+          "text": "まず開発予定地が「周知の埋蔵文化財包蔵地」かどうかの照会をしてください。〔略〕事業計画段階のなるべく早い時期に確認をお願いします。〔略〕※ホームページ上で閲覧できる遺跡分布図は確認の目安としていただくためのものであるため、開発予定地が遺跡かどうかについては必ず生涯学習課文化財担当へ照会してください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "19206",
+      "municipality_name": "大月市",
+      "municipality_type": "市町村",
+      "heading_text": "19206　大月市",
+      "heading_status": null,
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.city.otsuki.yamanashi.jp/bunka/shisetsu/maizoubunkazai.html",
+        "additional_check_url": null,
+        "source_status": "本文"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "埋蔵文化財包蔵地内における土木工事等の実施について",
+          "links": [
+            {
+              "text": "埋蔵文化財包蔵地内における土木工事等の実施について",
+              "url": "https://www.city.otsuki.yamanashi.jp/bunka/shisetsu/maizoubunkazai.html"
+            }
+          ]
+        },
+        {
+          "kind": "excerpt",
+          "text": "照会については、大月市郷土資料館窓口・電話・FAX・メールで確認することができます。〔略〕電話での問合せの場合、位置確認のため、予定地の地図をFAXにて送付してください。〔略〕また、メールでのお問い合わせの場合、地図や図面データを添付し、メールの件名に「埋蔵文化財包蔵地事前照会」と記載してください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "19207",
+      "municipality_name": "韮崎市",
+      "municipality_type": "市町村",
+      "heading_text": "19207　韮崎市",
+      "heading_status": null,
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.city.nirasaki.lg.jp/soshikiichiran/kyoikuka/bunkazaitanto/1_1/1334.html",
+        "additional_check_url": null,
+        "source_status": "本文"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "建設・造成行為等を計画されている方はお問い合わせください(埋蔵文化財)／韮崎市",
+          "links": [
+            {
+              "text": "建設・造成行為等を計画されている方はお問い合わせください(埋蔵文化財)／韮崎市",
+              "url": "https://www.city.nirasaki.lg.jp/soshikiichiran/kyoikuka/bunkazaitanto/1_1/1334.html"
+            }
+          ]
+        },
+        {
+          "kind": "excerpt",
+          "text": "建設・造成行為等を計画されている方はお問い合わせください(埋蔵文化財) 建設・造成行為等の計画を立てた場合や土地を改変する予定がある場合には、韮崎市教育委員会へ「埋蔵文化財有無の確認について（照会）」（PDF・エクセル）を提出して「周知の埋蔵文化財包蔵地」であるかの確認をしてください（着工予定日の遅くとも60日前までに）。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "19208",
+      "municipality_name": "南アルプス市",
+      "municipality_type": "市町村",
+      "heading_text": "19208　南アルプス市",
+      "heading_status": null,
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.city.minami-alps.yamanashi.jp/docs/1562.html",
+        "additional_check_url": null,
+        "source_status": "本文"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "文化財課からのお知らせ・届け出・文化財年報 - 山梨県 南アルプス市 -人がつどい 次世代につなぐ 活力あふれるまち-",
+          "links": [
+            {
+              "text": "文化財課からのお知らせ・届け出・文化財年報 - 山梨県 南アルプス市 -人がつどい 次世代につなぐ 活力あふれるまち-",
+              "url": "https://www.city.minami-alps.yamanashi.jp/docs/1562.html"
+            }
+          ]
+        },
+        {
+          "kind": "excerpt",
+          "text": "市内各地にある埋蔵文化財（遺跡）や、その周辺で工事を行う場合には、文化財保護法により着工の60日前までに届出が義務付けられていますので、必ず事前にお問い合わせください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "19209",
+      "municipality_name": "北杜市",
+      "municipality_type": "市町村",
+      "heading_text": "19209　北杜市",
+      "heading_status": null,
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.city.hokuto.lg.jp/docs/1582.html",
+        "additional_check_url": null,
+        "source_status": "検索抄録・要原本照合"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "埋蔵文化財の照会について（お願い） - 山梨県北杜市公式サイト",
+          "links": [
+            {
+              "text": "埋蔵文化財の照会について（お願い） - 山梨県北杜市公式サイト",
+              "url": "https://www.city.hokuto.lg.jp/docs/1582.html"
+            }
+          ]
+        },
+        {
+          "kind": "excerpt",
+          "text": "〔検索抄録〕みなさまが土木工事を計画・実施する場合は、事前に北杜市埋蔵文化財センターにご照会ください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "19210",
+      "municipality_name": "甲斐市",
+      "municipality_type": "市町村",
+      "heading_text": "19210　甲斐市",
+      "heading_status": null,
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.city.kai.yamanashi.jp/page/4892.html",
+        "additional_check_url": null,
+        "source_status": "本文"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "埋蔵文化財包蔵地（遺跡）の確認と届出について - 甲斐市公式ウェブサイト（生涯学習文化課）",
+          "links": [
+            {
+              "text": "埋蔵文化財包蔵地（遺跡）の確認と届出について - 甲斐市公式ウェブサイト（生涯学習文化課）",
+              "url": "https://www.city.kai.yamanashi.jp/page/4892.html"
+            }
+          ]
+        },
+        {
+          "kind": "excerpt",
+          "text": "甲斐市内で工事等により土地の現状変更を行う場合、工事予定地が周知の埋蔵文化財包蔵地(遺跡)の範囲内であるか確認が必要となりますので、お早めに生涯学習文化課窓口かファックスによりご照会ください。その際には、工事予定地が分かる地図のご提示をお願いします。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "19211",
+      "municipality_name": "笛吹市",
+      "municipality_type": "市町村",
+      "heading_text": "19211　笛吹市",
+      "heading_status": null,
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.city.fuefuki.yamanashi.jp/bunkazai/sports/bunka/bunkazai/bunkazaikanke.html",
+        "additional_check_url": null,
+        "source_status": "本文"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "笛吹市／埋蔵文化財関係",
+          "links": [
+            {
+              "text": "笛吹市／埋蔵文化財関係",
+              "url": "https://www.city.fuefuki.yamanashi.jp/bunkazai/sports/bunka/bunkazai/bunkazaikanke.html"
+            }
+          ]
+        },
+        {
+          "kind": "excerpt",
+          "text": "事業の企画、策定段階から教育委員会と埋蔵文化財の事前協議を行って頂ければ、後の調整がスムーズに進行します。お早めにご照会ください。 電話での照会の場合は、受付後に、開発地の所在の分かる地図に住所、問い合わせ先の住所・氏名・電話番号を明記の上、市教育委員会文化財課までFAXしていただきます。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "19212",
+      "municipality_name": "上野原市",
+      "municipality_type": "市町村",
+      "heading_text": "19212　上野原市",
+      "heading_status": null,
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.city.uenohara.yamanashi.jp/site/kyoiku/1345.html",
+        "additional_check_url": null,
+        "source_status": "本文"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "埋蔵文化財の照会について - 上野原市教育委員会 - 上野原市公式ホームページ（社会教育課）",
+          "links": [
+            {
+              "text": "埋蔵文化財の照会について - 上野原市教育委員会 - 上野原市公式ホームページ（社会教育課）",
+              "url": "https://www.city.uenohara.yamanashi.jp/site/kyoiku/1345.html"
+            }
+          ]
+        },
+        {
+          "kind": "excerpt",
+          "text": "上野原市内で土木工事等を計画される場合は、その場所が遺跡（埋蔵文化財包蔵地）に該当するかどうか、社会教育課に照会してください。照会は窓口（市もみじホール1階）や電話、Fax等で受け付けていますが、次の点にご注意ください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "19213",
+      "municipality_name": "甲州市",
+      "municipality_type": "市町村",
+      "heading_text": "19213　甲州市",
+      "heading_status": null,
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.city.koshu.yamanashi.jp/docs/2020111800045/",
+        "additional_check_url": null,
+        "source_status": "本文"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "埋蔵文化財包蔵地の照会・届出について | 甲州市",
+          "links": [
+            {
+              "text": "埋蔵文化財包蔵地の照会・届出について | 甲州市",
+              "url": "https://www.city.koshu.yamanashi.jp/docs/2020111800045/"
+            }
+          ]
+        },
+        {
+          "kind": "excerpt",
+          "text": "甲州市内には埋蔵文化財包蔵地が約３７０か所存在しております。開発行為等が計画される場合には、その場所が包蔵地に含まれているかどうか、生涯学習課文化財担当まで照会をお願いします。甲州市役所（２階）生涯学習課文化担当窓口・電話・FAX等で照会を受け付けております。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "19214",
+      "municipality_name": "中央市",
+      "municipality_type": "市町村",
+      "heading_text": "19214　中央市",
+      "heading_status": null,
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.city.chuo.yamanashi.jp/soshiki/shougai_kyouiku/shakai_kyouiku/bunkazai/siteibunkazai_1/6210.html",
+        "additional_check_url": null,
+        "source_status": "本文"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "中央市で建築・土木工事を計画されている方へ／山梨県中央市公式ホームページ",
+          "links": [
+            {
+              "text": "中央市で建築・土木工事を計画されている方へ／山梨県中央市公式ホームページ",
+              "url": "https://www.city.chuo.yamanashi.jp/soshiki/shougai_kyouiku/shakai_kyouiku/bunkazai/siteibunkazai_1/6210.html"
+            }
+          ]
+        },
+        {
+          "kind": "excerpt",
+          "text": "建設工事や土木工事を行う場合、その土地に遺跡が存在するか否かの確認が必要となります。遺跡が存在すると文化財保護法に基づいた届出や、取扱いについての協議が必要となりますので、工事の計画がありましたら早めに教育委員会生涯教育課社会教育担当までお問い合わせください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "19346",
+      "municipality_name": "市川三郷町",
+      "municipality_type": "市町村",
+      "heading_text": "19346　市川三郷町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.ichikawamisato.yamanashi.jp/40administration/16information/",
+        "additional_check_url": null,
+        "source_status": "照会文未確認・関連資料"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "各課の主な業務内容｜行政情報｜市川三郷町",
+          "links": [
+            {
+              "text": "各課の主な業務内容｜行政情報｜市川三郷町",
+              "url": "https://www.town.ichikawamisato.yamanashi.jp/40administration/16information/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "municipality_code": "19364",
+      "municipality_name": "早川町",
+      "municipality_type": "市町村",
+      "heading_text": "19364　早川町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.hayakawa.yamanashi.jp/town/organization/education.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認・関連資料"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "教育委員会 | 早川町役場",
+          "links": [
+            {
+              "text": "教育委員会 | 早川町役場",
+              "url": "https://www.town.hayakawa.yamanashi.jp/town/organization/education.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "municipality_code": "19365",
+      "municipality_name": "身延町",
+      "municipality_type": "市町村",
+      "heading_text": "19365　身延町",
+      "heading_status": null,
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.minobu.lg.jp/uploaded/attachment/4110.pdf#page=50",
+        "additional_check_url": null,
+        "source_status": "本文"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "教育委員会の事務の管理及び執行の状況",
+          "links": [
+            {
+              "text": "教育委員会の事務の管理及び執行の状況",
+              "url": "https://www.town.minobu.lg.jp/uploaded/attachment/4110.pdf#page=50"
+            }
+          ]
+        },
+        {
+          "kind": "excerpt",
+          "text": "埋蔵文化財保護事業は、各種開発計画を事前に把握することが重要である。開発計画 の円滑な進捗と遺跡の保護措置とが適切な状況で調整できるように、県教育委員会や県 及び町開発部局との連携と情報共有を行うことができた。 令和6 年度は、包蔵地有無照会件数は62 件で、県への届出・通知及び試掘・立会調"
+        }
+      ]
+    },
+    {
+      "municipality_code": "19366",
+      "municipality_name": "南部町",
+      "municipality_type": "市町村",
+      "heading_text": "19366　南部町",
+      "heading_status": null,
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.nanbu.yamanashi.jp/kakuka/syougai/maibun.html",
+        "additional_check_url": null,
+        "source_status": "本文"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "埋蔵文化財包蔵地について｜各課｜山梨県南部町ホームページ",
+          "links": [
+            {
+              "text": "埋蔵文化財包蔵地について｜各課｜山梨県南部町ホームページ",
+              "url": "https://www.town.nanbu.yamanashi.jp/kakuka/syougai/maibun.html"
+            }
+          ]
+        },
+        {
+          "kind": "excerpt",
+          "text": "事業箇所の埋蔵文化財包蔵地該当の有無については教育委員会生涯学習課までご確認下さい。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "19368",
+      "municipality_name": "富士川町",
+      "municipality_type": "市町村",
+      "heading_text": "19368　富士川町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.fujikawa.yamanashi.jp/reiki/reiki_int/reiki_honbun/r388RG00000393.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認・関連資料"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "富士川町土地開発事業の適正化に関する条例施行規則",
+          "links": [
+            {
+              "text": "富士川町土地開発事業の適正化に関する条例施行規則",
+              "url": "https://www.town.fujikawa.yamanashi.jp/reiki/reiki_int/reiki_honbun/r388RG00000393.html"
+            }
+          ]
+        },
+        {
+          "kind": "excerpt",
+          "text": "〔関連記載〕(7) 埋蔵文化財又は保護文化財の調査"
+        }
+      ]
+    },
+    {
+      "municipality_code": "19384",
+      "municipality_name": "昭和町",
+      "municipality_type": "市町村",
+      "heading_text": "19384　昭和町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.showa.yamanashi.jp/uploaded/attachment/4714.pdf#page=19",
+        "additional_check_url": null,
+        "source_status": "照会文未確認・関連資料"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "昭和町　図13　町内の埋蔵文化財",
+          "links": [
+            {
+              "text": "昭和町　図13　町内の埋蔵文化財",
+              "url": "https://www.town.showa.yamanashi.jp/uploaded/attachment/4714.pdf#page=19"
+            }
+          ]
+        },
+        {
+          "kind": "excerpt",
+          "text": "〔関連記載〕図13－昭和町内 埋蔵文化財（遺跡）"
+        }
+      ]
+    },
+    {
+      "municipality_code": "19422",
+      "municipality_name": "道志村",
+      "municipality_type": "市町村",
+      "heading_text": "19422　道志村",
+      "heading_status": null,
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www1.g-reiki.net/doshi/reiki_honbun/e655RG00000282.html",
+        "additional_check_url": null,
+        "source_status": "検索抄録・要原本照合"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "道志村開発行為指導要綱",
+          "links": [
+            {
+              "text": "道志村開発行為指導要綱",
+              "url": "https://www1.g-reiki.net/doshi/reiki_honbun/e655RG00000282.html"
+            }
+          ]
+        },
+        {
+          "kind": "excerpt",
+          "text": "〔検索抄録〕第12条 事業者は、開発区域内の文化財の有無を事前に確認し、文化財があるときは、その取扱いについて、文化財保護法(昭和25年法律第214号)に定める所定の手続のほか、道志村教育委員会と協議の上、その指示に従うものとする。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "19423",
+      "municipality_name": "西桂町",
+      "municipality_type": "市町村",
+      "heading_text": "19423　西桂町",
+      "heading_status": null,
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://education.town.nishikatsura.yamanashi.jp/info/26",
+        "additional_check_url": null,
+        "source_status": "本文"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "- 西桂町教育委員会 - - 西桂町教育委員会 - 埋蔵文化財関係の法的手続きについて",
+          "links": [
+            {
+              "text": "- 西桂町教育委員会 - - 西桂町教育委員会 - 埋蔵文化財関係の法的手続きについて",
+              "url": "https://education.town.nishikatsura.yamanashi.jp/info/26"
+            }
+          ]
+        },
+        {
+          "kind": "excerpt",
+          "text": "開発予定地が、西桂町の埋蔵文化財包蔵地であるか確認のため、西桂町教育委員会へ事前に電話連絡及び、該当する地図をＦＡＸにて送付をお願いします。〔略〕埋蔵文化財包蔵地に該当する場合がありますので、早めのご連絡をいただき確認のご協力をお願いします。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "19424",
+      "municipality_name": "忍野村",
+      "municipality_type": "市町村",
+      "heading_text": "19424　忍野村",
+      "heading_status": null,
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.vill.oshino.lg.jp/page/1156.html",
+        "additional_check_url": null,
+        "source_status": "本文"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "埋蔵文化財の保護(「発掘等に関する届出」)について - 忍野村（教育委員会）",
+          "links": [
+            {
+              "text": "埋蔵文化財の保護(「発掘等に関する届出」)について - 忍野村（教育委員会）",
+              "url": "https://www.vill.oshino.lg.jp/page/1156.html"
+            }
+          ]
+        },
+        {
+          "kind": "excerpt",
+          "text": "項目4「遺跡の種類、員数および名称並びに現状」については事前に忍野村教育委員会にお問い合わせください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "19425",
+      "municipality_name": "山中湖村",
+      "municipality_type": "市町村",
+      "heading_text": "19425　山中湖村",
+      "heading_status": null,
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.vill.yamanakako.lg.jp/info/1026",
+        "additional_check_url": null,
+        "source_status": "本文"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "山中湖村役場 山中湖村役場埋蔵文化財包蔵地",
+          "links": [
+            {
+              "text": "山中湖村役場 山中湖村役場埋蔵文化財包蔵地",
+              "url": "https://www.vill.yamanakako.lg.jp/info/1026"
+            }
+          ]
+        },
+        {
+          "kind": "excerpt",
+          "text": "山中湖村内の埋蔵文化財包蔵地については、別添の地図（赤で囲ってある箇所）をご確認ください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "19429",
+      "municipality_name": "鳴沢村",
+      "municipality_type": "市町村",
+      "heading_text": "19429　鳴沢村",
+      "heading_status": null,
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.vill.narusawa.yamanashi.jp/gyosei/soshikikarasagasu/kyoikuiinkai/bunkazai/4/1586.html",
+        "additional_check_url": null,
+        "source_status": "本文"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "埋蔵文化財包蔵地における土木工事等の取扱いについて／山梨県鳴沢村公式ホームページ",
+          "links": [
+            {
+              "text": "埋蔵文化財包蔵地における土木工事等の取扱いについて／山梨県鳴沢村公式ホームページ",
+              "url": "https://www.vill.narusawa.yamanashi.jp/gyosei/soshikikarasagasu/kyoikuiinkai/bunkazai/4/1586.html"
+            }
+          ]
+        },
+        {
+          "kind": "excerpt",
+          "text": "開発予定地が「周知の埋蔵文化財包蔵地」かどうかの照会をしてください。〔略〕事業計画段階のなるべく早い時期に確認をお願いします。〔略〕※ホームページ上で閲覧できる埋蔵文化財包蔵地図は確認の目安としていただくためのものであるため、開発予定地が遺跡かどうかについては必ず教育委員会社会教育担当へ照会してください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "19430",
+      "municipality_name": "富士河口湖町",
+      "municipality_type": "市町村",
+      "heading_text": "19430　富士河口湖町",
+      "heading_status": null,
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.fujikawaguchiko.lg.jp/upload/file/soumu/hisho/2024_gaido/22_shougaigakushuu_bunkashinkou.pdf#page=2",
+        "additional_check_url": null,
+        "source_status": "本文"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "# 富士河口湖町（Fujikawaguchiko town）",
+          "links": [
+            {
+              "text": "# 富士河口湖町（Fujikawaguchiko town）",
+              "url": "https://www.town.fujikawaguchiko.lg.jp/upload/file/soumu/hisho/2024_gaido/22_shougaigakushuu_bunkashinkou.pdf#page=2"
+            }
+          ]
+        },
+        {
+          "kind": "excerpt",
+          "text": "住宅、店舗、宿泊施設などの建設の事前に、土地に係わる文化財（埋蔵文化財・史跡名勝天然記念物等）の所在について照会します。文化財に該当がある場合は、手続きの方法等についてご案内します。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "19442",
+      "municipality_name": "小菅村",
+      "municipality_type": "市町村",
+      "heading_text": "19442　小菅村",
+      "heading_status": null,
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.vill.kosuge.yamanashi.jp/living/kyoiku/20260316093940.html",
+        "additional_check_url": null,
+        "source_status": "本文"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "小菅村ホームページ",
+          "links": [
+            {
+              "text": "小菅村ホームページ",
+              "url": "https://www.vill.kosuge.yamanashi.jp/living/kyoiku/20260316093940.html"
+            }
+          ]
+        },
+        {
+          "kind": "excerpt",
+          "text": "小菅村内で建築・土木工事等の計画がある場合は、埋蔵文化財を保護する観点から、工事を計画されている場所が埋蔵文化財包蔵地に該当するかを確認していただく必要があります。〔略〕埋蔵文化財包蔵地は追加・変更されることがありますので、工事の際には、必ずその都度、メール、FAX、または窓口にて照会を行うようお願いいたします。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "19443",
+      "municipality_name": "丹波山村",
+      "municipality_type": "市町村",
+      "heading_text": "19443　丹波山村（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.vill.tabayama.yamanashi.jp/gyousei/soshiki.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認・関連資料"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "行政組織図",
+          "links": [
+            {
+              "text": "行政組織図",
+              "url": "https://www.vill.tabayama.yamanashi.jp/gyousei/soshiki.html"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "municipality_count": 27
+}

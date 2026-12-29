@@ -1,0 +1,514 @@
+{
+  "schema_version": "1.0",
+  "prefecture_code": "42",
+  "prefecture_name": "長崎県",
+  "region_block": "九州",
+  "source_title": "埋蔵文化財包蔵地照会記載例一覧",
+  "export_date": "2026-12-29",
+  "prefecture_materials": [
+    {
+      "kind": "prefecture_summary",
+      "text": "広域資料（既収集の要約）　県Web図　｜　一時休止の告知でシステムを確認。現在の稼働状況は別途確認",
+      "links": [
+        {
+          "text": "広域資料（既収集の要約）　県Web図　｜　一時休止の告知でシステムを確認。現在の稼働状況は別途確認",
+          "url": "https://www.pref.nagasaki.jp/doc/56759.html"
+        }
+      ]
+    }
+  ],
+  "section_notes": [],
+  "municipalities": [
+    {
+      "municipality_code": "42201",
+      "municipality_name": "長崎市",
+      "municipality_type": "市町村",
+      "heading_text": "42201　長崎市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "42201　長崎市",
+          "url": "https://www.city.nagasaki.lg.jp/page/3593.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.nagasaki.lg.jp/page/3593.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "長崎市内の埋蔵文化財包蔵地の確認にあたっては、まずは「長崎市内遺跡存否一覧表（町名別）」から、照会対象の町周辺に遺跡があるかどうかご確認ください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "42202",
+      "municipality_name": "佐世保市",
+      "municipality_type": "市町村",
+      "heading_text": "42202　佐世保市（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.city.sasebo.lg.jp/shise/soshiki/gyoumu_renrakusaki/kyouikuiinkai.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "42203",
+      "municipality_name": "島原市",
+      "municipality_type": "市町村",
+      "heading_text": "42203　島原市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "42203　島原市",
+          "url": "https://www.city.shimabara.lg.jp/hpkiji/pub/detail.aspx?c_id=3&id=6018"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.shimabara.lg.jp/hpkiji/pub/detail.aspx?c_id=3&id=6018",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "※確認の際は、「（島原市）埋蔵文化財存否照会記録表」に調べたい場所の地図の添付をお願いします。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "42204",
+      "municipality_name": "諫早市",
+      "municipality_type": "市町村",
+      "heading_text": "42204　諫早市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "42204　諫早市",
+          "url": "https://www.city.isahaya.nagasaki.jp/uploaded/attachment/28846.pdf#page=59"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.isahaya.nagasaki.jp/uploaded/attachment/28846.pdf#page=59",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：PDF"
+        },
+        {
+          "kind": "excerpt",
+          "text": "| 34 | 周知の埋蔵文化財包蔵地照会事業 | ○ | | | | R7～次期計画期間 |"
+        }
+      ]
+    },
+    {
+      "municipality_code": "42205",
+      "municipality_name": "大村市",
+      "municipality_type": "市町村",
+      "heading_text": "42205　大村市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "42205　大村市",
+          "url": "https://www.city.omura.nagasaki.jp/bunka/kyoiku/bunka/maizo.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.omura.nagasaki.jp/bunka/kyoiku/bunka/maizo.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "該当確認書に必要事項を記入し、周辺地図を添付して文化振興課まで直接お越しいただくか、ファクスでお問い合わせください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "42207",
+      "municipality_name": "平戸市",
+      "municipality_type": "市町村",
+      "heading_text": "42207　平戸市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "42207　平戸市",
+          "url": "https://www.city.hirado.nagasaki.jp/kurashi/life/process/dl/bunka/bu01.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.hirado.nagasaki.jp/kurashi/life/process/dl/bunka/bu01.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "遺跡の範囲は、調査などによって変更が生じることがありますので、その都度照会するようにしてください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "42208",
+      "municipality_name": "松浦市",
+      "municipality_type": "市町村",
+      "heading_text": "42208　松浦市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "42208　松浦市",
+          "url": "https://www.city-matsuura.jp/top/kanko_bunka/rekishi_bunka/bunkazai/1802.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city-matsuura.jp/top/kanko_bunka/rekishi_bunka/bunkazai/1802.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "(注意)周知の埋蔵文化財包蔵地の範囲については、下記まで問合せ下さい。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "42209",
+      "municipality_name": "対馬市",
+      "municipality_type": "市町村",
+      "heading_text": "42209　対馬市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "42209　対馬市",
+          "url": "https://www.city.tsushima.nagasaki.jp/material/files/group/42/R7youran.pdf#page=53"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.tsushima.nagasaki.jp/material/files/group/42/R7youran.pdf#page=53",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：PDF"
+        },
+        {
+          "kind": "excerpt",
+          "text": "| | その他 | 埋蔵文化財包蔵地照会・回答・確認 | 随時 |"
+        }
+      ]
+    },
+    {
+      "municipality_code": "42210",
+      "municipality_name": "壱岐市",
+      "municipality_type": "市町村",
+      "heading_text": "42210　壱岐市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "42210　壱岐市",
+          "url": "https://www.city.iki.nagasaki.jp/soshiki/bunkasportssinkou/bunkazai/10271.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.iki.nagasaki.jp/soshiki/bunkasportssinkou/bunkazai/10271.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "（注意）メールで依頼される場合はメールアドレス「iki-bunkazai@city.iki.lg.jp」宛てに送信していただき、件名を「遺跡範囲照会依頼」としてください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "42211",
+      "municipality_name": "五島市",
+      "municipality_type": "市町村",
+      "heading_text": "42211　五島市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "42211　五島市",
+          "url": "https://www.city.goto.nagasaki.jp/s009/030/030/010/010/20190310162212.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.goto.nagasaki.jp/s009/030/030/010/010/20190310162212.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "開発を計画する段階で、その土地が「周知の埋蔵文化財包蔵地」などに該当するか、五島市文化観光課へ照会してください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "42212",
+      "municipality_name": "西海市",
+      "municipality_type": "市町村",
+      "heading_text": "42212　西海市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "42212　西海市",
+          "url": "https://www.city.saikai.nagasaki.jp/soshiki/shakai_kyoiku/1/6616.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.saikai.nagasaki.jp/soshiki/shakai_kyoiku/1/6616.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "教育委員会社会教育課に下記様式「埋蔵文化財照会用紙」または「電子申請フォーム」に必要事項を記入のうえ所在地が分かる地図（できれば施工範囲と掘削箇所がわかるもの）と一緒にご提出ください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "42213",
+      "municipality_name": "雲仙市",
+      "municipality_type": "市町村",
+      "heading_text": "42213　雲仙市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "42213　雲仙市",
+          "url": "https://www.city.unzen.nagasaki.jp/kiji0031039/index.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.unzen.nagasaki.jp/kiji0031039/index.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "工事や開発事業を計画される場合は、事前に、遺跡の有無や範囲を教育委員会に確認してください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "42214",
+      "municipality_name": "南島原市",
+      "municipality_type": "市町村",
+      "heading_text": "42214　南島原市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "42214　南島原市",
+          "url": "https://www.city.minamishimabara.lg.jp/kiji0034729/index.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.minamishimabara.lg.jp/kiji0034729/index.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "また市内の埋蔵文化財の照会事業を実施しておりますので、詳しくは文化財課へお問い合わせください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "42307",
+      "municipality_name": "長与町",
+      "municipality_type": "市町村",
+      "heading_text": "42307　長与町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "42307　長与町",
+          "url": "https://webtown.nagayo.jp/kiji0034211/index.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://webtown.nagayo.jp/kiji0034211/index.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "工事や開発事業を計画される場合は、事前に遺跡の有無や範囲を教育委員会（下記窓口）に確認してください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "42308",
+      "municipality_name": "時津町",
+      "municipality_type": "市町村",
+      "heading_text": "42308　時津町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.togitsu.nagasaki.jp/material/files/group/21/kaigiroku20230802.pdf#page=6",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "42321",
+      "municipality_name": "東彼杵町",
+      "municipality_type": "市町村",
+      "heading_text": "42321　東彼杵町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.higashisonogi.lg.jp/soshiki/somuka/1/273.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "42322",
+      "municipality_name": "川棚町",
+      "municipality_type": "市町村",
+      "heading_text": "42322　川棚町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.kawatana.jp/",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "42323",
+      "municipality_name": "波佐見町",
+      "municipality_type": "市町村",
+      "heading_text": "42323　波佐見町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.hasami.lg.jp/list00018.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "42383",
+      "municipality_name": "小値賀町",
+      "municipality_type": "市町村",
+      "heading_text": "42383　小値賀町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.ojika.lg.jp/soshiki/kyouikuiinkai/2/1570.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "42391",
+      "municipality_name": "佐々町",
+      "municipality_type": "市町村",
+      "heading_text": "42391　佐々町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.sazacho-nagasaki.jp/gikai/kiji0036115/3_6115_9723_up_8sox87bz.pdf#page=51",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "42411",
+      "municipality_name": "新上五島町",
+      "municipality_type": "市町村",
+      "heading_text": "42411　新上五島町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "42411　新上五島町",
+          "url": "https://official.shinkamigoto.net/goto_business_full.php?eid=07669&r=3&wcid=k00006"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://official.shinkamigoto.net/goto_business_full.php?eid=07669&r=3&wcid=k00006",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "お手数をおかけしますが、町内の遺跡に関する最新情報は生涯学習課文化財班へお問い合わせください。"
+        }
+      ]
+    }
+  ],
+  "municipality_count": 21
+}

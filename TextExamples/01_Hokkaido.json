@@ -1,0 +1,3272 @@
+{
+  "schema_version": "1.0",
+  "prefecture_code": "01",
+  "prefecture_name": "北海道",
+  "region_block": "北海道",
+  "source_title": "埋蔵文化財包蔵地照会記載例一覧",
+  "export_date": "2026-12-29",
+  "prefecture_materials": [
+    {
+      "kind": "prefecture_summary",
+      "text": "広域資料（既収集の要約）　道Web図　｜　境界は照会。包蔵地と隣接地の工事は必ず連絡",
+      "links": [
+        {
+          "text": "広域資料（既収集の要約）　道Web図　｜　境界は照会。包蔵地と隣接地の工事は必ず連絡",
+          "url": "https://www.dokyoi.pref.hokkaido.lg.jp/hk/bnh/kitanoisekiannai.html"
+        }
+      ]
+    }
+  ],
+  "section_notes": [],
+  "municipalities": [
+    {
+      "municipality_code": "01100",
+      "municipality_name": "札幌市",
+      "municipality_type": "政令指定市",
+      "heading_text": "01100　札幌市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "01100　札幌市",
+          "url": "https://www.city.sapporo.jp/kankobunka/maibun/toriatukai/houzouti.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.sapporo.jp/kankobunka/maibun/toriatukai/houzouti.html",
+        "additional_check_url": "https://www.city.sapporo.jp/kankobunka/maibun/toriatukai/houzouti.html",
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "札幌市内の埋蔵文化財包蔵地は、『札幌市埋蔵文化財包蔵地分布図』（縮尺10,000分の1）でご確認ください。〔略〕必ず調査される方ご自身の目で確認するようお願いします。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "01202",
+      "municipality_name": "函館市",
+      "municipality_type": "市町村",
+      "heading_text": "01202　函館市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "01202　函館市",
+          "url": "https://www.city.hakodate.hokkaido.jp/docs/2017052900033/"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.hakodate.hokkaido.jp/docs/2017052900033/",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "埋蔵文化財包蔵地の有無の照会"
+        }
+      ]
+    },
+    {
+      "municipality_code": "01203",
+      "municipality_name": "小樽市",
+      "municipality_type": "市町村",
+      "heading_text": "01203　小樽市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "01203　小樽市",
+          "url": "https://www.city.otaru.lg.jp/docs/2020110900487/file_contents/R7otarusinokyoiku.pdf#page=42"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.otaru.lg.jp/docs/2020110900487/file_contents/R7otarusinokyoiku.pdf#page=42",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：PDF"
+        },
+        {
+          "kind": "excerpt",
+          "text": "| 文化財保存・活用事業 | 開発行為に係る埋蔵文化財包蔵地事前協議の範囲確認調査を行い、適切な保護・保存を行う。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "01204",
+      "municipality_name": "旭川市",
+      "municipality_type": "市町村",
+      "heading_text": "01204　旭川市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "01204　旭川市",
+          "url": "https://www.city.asahikawa.hokkaido.jp/kurashi/401/406/zoseikaihatu/p007792_d/fil/kai-03-03.pdf#page=23"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.asahikawa.hokkaido.jp/kurashi/401/406/zoseikaihatu/p007792_d/fil/kai-03-03.pdf#page=23",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：PDF"
+        },
+        {
+          "kind": "excerpt",
+          "text": "1 開発予定区域は、遺跡・文化財等に関し事前に十分調査し、特に埋蔵文化財等の多い地域では、できるだけ宅地造成を避けるものとする。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "01205",
+      "municipality_name": "室蘭市",
+      "municipality_type": "市町村",
+      "heading_text": "01205　室蘭市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "01205　室蘭市",
+          "url": "https://www.city.muroran.lg.jp/culture/?content=805"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.muroran.lg.jp/culture/?content=805",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "包蔵地に該当しているか、また事前協議が必要とされるかの確認などについては、お気軽にお問い合わせください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "01206",
+      "municipality_name": "釧路市",
+      "municipality_type": "市町村",
+      "heading_text": "01206　釧路市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "01206　釧路市",
+          "url": "https://www.city.kushiro.lg.jp/museum/bunkazai/1005708/1002737/1002738.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.kushiro.lg.jp/museum/bunkazai/1005708/1002737/1002738.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "〔前略〕、周知の埋蔵文化財包蔵地が所在する場合または周知の埋蔵文化財包蔵地が同一地形面又は、付近に所在する場合には「埋蔵文化財の保護のための事前協議書」により、保護措置の取り扱いの経過を明らかにしておくことにしています。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "01207",
+      "municipality_name": "帯広市",
+      "municipality_type": "市町村",
+      "heading_text": "01207　帯広市（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.city.obihiro.hokkaido.jp/_res/projects/default_project/_page_/001/003/427/r7.4syakyo.pdf#page=1",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "01208",
+      "municipality_name": "北見市",
+      "municipality_type": "市町村",
+      "heading_text": "01208　北見市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "01208　北見市",
+          "url": "https://www.city.kitami.lg.jp/administration/town/detail.php?content=13465"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.kitami.lg.jp/administration/town/detail.php?content=13465",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "開発行為等に伴う埋蔵文化財包蔵地の有無について照会を希望される方は、下記の内容及び図面をご用意の上、申請フォームよりお問い合わせをお願いいたします。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "01209",
+      "municipality_name": "夕張市",
+      "municipality_type": "市町村",
+      "heading_text": "01209　夕張市（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.city.yubari.lg.jp/soshiki/4.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "01210",
+      "municipality_name": "岩見沢市",
+      "municipality_type": "市町村",
+      "heading_text": "01210　岩見沢市（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.city.iwamizawa.hokkaido.jp/material/files/group/46/R7Allpages.pdf#page=8",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "01211",
+      "municipality_name": "網走市",
+      "municipality_type": "市町村",
+      "heading_text": "01211　網走市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "01211　網走市",
+          "url": "https://www.city.abashiri.hokkaido.jp/soshiki/31/13468.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.abashiri.hokkaido.jp/soshiki/31/13468.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "埋蔵文化財の包蔵地の照会につきましては、必要事項を記載のうえ、下記メールへお送りください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "01212",
+      "municipality_name": "留萌市",
+      "municipality_type": "市町村",
+      "heading_text": "01212　留萌市（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.e-rumoi.jp/gakkoukyouiku/gak_00001.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "01213",
+      "municipality_name": "苫小牧市",
+      "municipality_type": "市町村",
+      "heading_text": "01213　苫小牧市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "01213　苫小牧市",
+          "url": "https://www.city.tomakomai.hokkaido.jp/files/00018100/00018194/20160614150727.pdf#page=8"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.tomakomai.hokkaido.jp/files/00018100/00018194/20160614150727.pdf#page=8",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：PDF"
+        },
+        {
+          "kind": "excerpt",
+          "text": "〔前略〕がある、隣接する、所在する可能性がある場合及び総工事面積が1ha以上の場合⇒開発事業等の計画策定時に包蔵地の有無等を苫小牧市美術博物館に照会の上、必要に応じ北海道教育委員会との協議が必要。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "01214",
+      "municipality_name": "稚内市",
+      "municipality_type": "市町村",
+      "heading_text": "01214　稚内市（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.city.wakkanai.hokkaido.jp/group/group_46.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "01215",
+      "municipality_name": "美唄市",
+      "municipality_type": "市町村",
+      "heading_text": "01215　美唄市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "01215　美唄市",
+          "url": "https://www.city.bibai.hokkaido.jp/soshiki/23/22057.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.bibai.hokkaido.jp/soshiki/23/22057.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "１．このページの問い合わせ欄にある「メールでの問い合わせはこちら」をクリックして埋蔵文化財包蔵地の照会をしたい旨を連絡ください。この際に事業者様あてのメールアドレスを記載してください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "01216",
+      "municipality_name": "芦別市",
+      "municipality_type": "市町村",
+      "heading_text": "01216　芦別市（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.city.ashibetsu.hokkaido.jp/docs/9158.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "01217",
+      "municipality_name": "江別市",
+      "municipality_type": "市町村",
+      "heading_text": "01217　江別市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "01217　江別市",
+          "url": "https://www.city.ebetsu.hokkaido.jp/site/kyouiku/45304.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.ebetsu.hokkaido.jp/site/kyouiku/45304.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "埋蔵文化財包蔵地の有無についての照会を希望される方は、下記１～５の内容を記載した書面と６の内容がわかる図面を江別市郷土資料館文化財係あてに、FAXまたはメールでお送りください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "01218",
+      "municipality_name": "赤平市",
+      "municipality_type": "市町村",
+      "heading_text": "01218　赤平市（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.city.akabira.hokkaido.jp/docs/2013012300073.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "01219",
+      "municipality_name": "紋別市",
+      "municipality_type": "市町村",
+      "heading_text": "01219　紋別市（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": null,
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "01220",
+      "municipality_name": "士別市",
+      "municipality_type": "市町村",
+      "heading_text": "01220　士別市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "01220　士別市",
+          "url": "https://www.city.shibetsu.lg.jp/soshikikarasagasu/shakaikyoikuka/shakaikyoikukakari/984.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.shibetsu.lg.jp/soshikikarasagasu/shakaikyoikuka/shakaikyoikukakari/984.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "建設・土木工事等の計画をしている場合、その事業計画地における埋蔵文化財の有無及びその取り扱いに関する照会をお願いしております。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "01221",
+      "municipality_name": "名寄市",
+      "municipality_type": "市町村",
+      "heading_text": "01221　名寄市（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.hokkai.or.jp/nayoro/",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "01222",
+      "municipality_name": "三笠市",
+      "municipality_type": "市町村",
+      "heading_text": "01222　三笠市（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.city.mikasa.hokkaido.jp/education/detail_sp/00001534.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "01223",
+      "municipality_name": "根室市",
+      "municipality_type": "市町村",
+      "heading_text": "01223　根室市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "01223　根室市",
+          "url": "https://www.city.nemuro.hokkaido.jp/lifeinfo/kakuka/kyoikuiinkai/shakaikyoiku/gyomuannnai/4251.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.nemuro.hokkaido.jp/lifeinfo/kakuka/kyoikuiinkai/shakaikyoiku/gyomuannnai/4251.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "北海道教育委員会では、埋蔵文化財の保護と開発事業等との調整を円滑に行うため、土木工事や住宅建築などの開発行為に先だち、事業地内における埋蔵文化財の有無を確認する目的で、埋蔵文化財保護のための事前協議をされるようお願いしています。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "01224",
+      "municipality_name": "千歳市",
+      "municipality_type": "市町村",
+      "heading_text": "01224　千歳市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "01224　千歳市",
+          "url": "https://www.city.chitose.lg.jp/c40/1002692/1002693/1002694/1003824.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.chitose.lg.jp/c40/1002692/1002693/1002694/1003824.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "！土地が埋蔵文化財保護の対象になるかどうかの照会は、必ず埋蔵文化財センターまでお問い合わせください！"
+        }
+      ]
+    },
+    {
+      "municipality_code": "01225",
+      "municipality_name": "滝川市",
+      "municipality_type": "市町村",
+      "heading_text": "01225　滝川市（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.city.takikawa.lg.jp/soshiki/13.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "01226",
+      "municipality_name": "砂川市",
+      "municipality_type": "市町村",
+      "heading_text": "01226　砂川市（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.city.sunagawa.hokkaido.jp/seikatsu_kurashi/bunka/bunkazaihogoseido.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "01227",
+      "municipality_name": "歌志内市",
+      "municipality_type": "市町村",
+      "heading_text": "01227　歌志内市（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.city.utashinai.hokkaido.jp/hotnews/group/",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "01228",
+      "municipality_name": "深川市",
+      "municipality_type": "市町村",
+      "heading_text": "01228　深川市（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.city.fukagawa.lg.jp/cms/section/gakuspo/index.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "01229",
+      "municipality_name": "富良野市",
+      "municipality_type": "市町村",
+      "heading_text": "01229　富良野市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "01229　富良野市",
+          "url": "https://www.city.furano.hokkaido.jp/life/docs/801991.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.furano.hokkaido.jp/life/docs/801991.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "住宅や商業・宿泊施設、工場、空港などの建設工事や道路や宅地造成、農地整備などの土木工事を行う際には、埋蔵文化財保護のための事前協議が必要になる場合がありますので、市内で開発計画を立てる際には、埋蔵文化財の有無を本市教育委員会生涯学習センターまでお問い合せください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "01230",
+      "municipality_name": "登別市",
+      "municipality_type": "市町村",
+      "heading_text": "01230　登別市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "01230　登別市",
+          "url": "https://www.city.noboribetsu.lg.jp/docs/maizoubunkazai/"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.noboribetsu.lg.jp/docs/maizoubunkazai/",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "市内で、建築（個人住宅の建築・改築含む）や擁壁・盛土・切土などの土木工事（農業関係も含む）や開発事業を行う場合、埋蔵文化財の有無とその取扱いについて、事前に、事業者の方に協議していただくようお願いしています。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "01231",
+      "municipality_name": "恵庭市",
+      "municipality_type": "市町村",
+      "heading_text": "01231　恵庭市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "01231　恵庭市",
+          "url": "https://www.city.eniwa.hokkaido.jp/material/files/group/52/2.pdf#page=1"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.eniwa.hokkaido.jp/material/files/group/52/2.pdf#page=1",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：PDF"
+        },
+        {
+          "kind": "excerpt",
+          "text": "土木工事等の計画が次に該当する場合は埋蔵文化財保護のための事前協議が必要となります。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "01233",
+      "municipality_name": "伊達市",
+      "municipality_type": "市町村",
+      "heading_text": "01233　伊達市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "01233　伊達市",
+          "url": "https://www.city.date.hokkaido.jp/funkawan/detail_sp/00003310.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.date.hokkaido.jp/funkawan/detail_sp/00003310.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "そのため、遺跡の範囲内だけではなく、遺跡の周辺で土木工事をしたり住宅を建てる方は、工事を始める前に伊達市教育委員会を通じて北海道教育委員会に「埋蔵文化財保護のための事前協議書」を提出しなければなりません。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "01234",
+      "municipality_name": "北広島市",
+      "municipality_type": "市町村",
+      "heading_text": "01234　北広島市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "01234　北広島市",
+          "url": "https://www.city.kitahiroshima.hokkaido.jp/hotnews/detail/00132030.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.kitahiroshima.hokkaido.jp/hotnews/detail/00132030.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "エコミュージアムセンター | エコミュージアムセンター知新の駅及び史跡旧島松駅逓所の管理、エコミュージアム事業の運営、郷土の文化、埋蔵文化財の調査、文化財の保護及び保存 | お問い合わせ"
+        }
+      ]
+    },
+    {
+      "municipality_code": "01235",
+      "municipality_name": "石狩市",
+      "municipality_type": "市町村",
+      "heading_text": "01235　石狩市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "01235　石狩市",
+          "url": "https://www.city.ishikari.hokkaido.jp/_res/projects/default_project/_page_/001/003/873/1003873_036.pdf#page=5"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.ishikari.hokkaido.jp/_res/projects/default_project/_page_/001/003/873/1003873_036.pdf#page=5",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：PDF"
+        },
+        {
+          "kind": "excerpt",
+          "text": "法律上、重要事項ということで、その土地に埋蔵文化財の登録があるかどうか確認して明らかにしなければならないということで、問い合わせがあります。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "01236",
+      "municipality_name": "北斗市",
+      "municipality_type": "市町村",
+      "heading_text": "01236　北斗市（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.city.hokuto.hokkaido.jp/fs/2/3/0/4/9/3/_/HOKUTO2026-02-4C.pdf#page=6",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "01303",
+      "municipality_name": "当別町",
+      "municipality_type": "市町村",
+      "heading_text": "01303　当別町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.tobetsu.hokkaido.jp/uploaded/attachment/27846.pdf#page=65",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "01304",
+      "municipality_name": "新篠津村",
+      "municipality_type": "市町村",
+      "heading_text": "01304　新篠津村（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.vill.shinshinotsu.hokkaido.jp/hotnews/files/00001600/00001617/20230127171138.pdf#page=49",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "01331",
+      "municipality_name": "松前町",
+      "municipality_type": "市町村",
+      "heading_text": "01331　松前町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "01331　松前町",
+          "url": "https://www.town.matsumae.hokkaido.jp/bunkazai/detail/00001510.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.town.matsumae.hokkaido.jp/bunkazai/detail/00001510.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "A 埋蔵文化財保護のための事前協議（北海道教育委員会）をご確認のうえ、埋蔵文化財保護のための事前協議書をご提出ください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "01332",
+      "municipality_name": "福島町",
+      "municipality_type": "市町村",
+      "heading_text": "01332　福島町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.fukushima.hokkaido.jp/wp-content/uploads/2024/07/b4bc92f7adfaef30c774ee3a35149d76.pdf#page=1",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "01333",
+      "municipality_name": "知内町",
+      "municipality_type": "市町村",
+      "heading_text": "01333　知内町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "01333　知内町",
+          "url": "https://www.town.shiriuchi.hokkaido.jp/files/00000800/00000803/20220705101221.pdf#page=5"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.town.shiriuchi.hokkaido.jp/files/00000800/00000803/20220705101221.pdf#page=5",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：PDF"
+        },
+        {
+          "kind": "excerpt",
+          "text": "また、事業地内に包蔵地がある、隣接する、所在する可能性がある場合、総工事面積が１ha以上の場合には、開発事業等の計画策定時に包蔵地の有無等を地元教育委員会に照会の上、必要に応じ北海道教育委員会に協議すること。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "01334",
+      "municipality_name": "木古内町",
+      "municipality_type": "市町村",
+      "heading_text": "01334　木古内町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.kikonai.hokkaido.jp/kurashi/kyoiku/websiteopen.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "01337",
+      "municipality_name": "七飯町",
+      "municipality_type": "市町村",
+      "heading_text": "01337　七飯町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "01337　七飯町",
+          "url": "https://town.nanae.hokkaido.jp/education/detail/00017545.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://town.nanae.hokkaido.jp/education/detail/00017545.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "事業予定地が「周知の埋蔵文化財包蔵地」に該当するかどうかは、七飯町教育委員会 生涯教育課 文化財係（423-bunka-z@town.nanae.hokkaido.jp）までお問合せください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "01343",
+      "municipality_name": "鹿部町",
+      "municipality_type": "市町村",
+      "heading_text": "01343　鹿部町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.shikabe.lg.jp/choseijoho/shikabechonogaiyo/1190.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "01345",
+      "municipality_name": "森町",
+      "municipality_type": "市町村",
+      "heading_text": "01345　森町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.hokkaido-mori.lg.jp/material/files/group/21/washinokiplan.pdf#page=18",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "01346",
+      "municipality_name": "八雲町",
+      "municipality_type": "市町村",
+      "heading_text": "01346　八雲町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.yakumo.lg.jp/soshiki/2.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "01347",
+      "municipality_name": "長万部町",
+      "municipality_type": "市町村",
+      "heading_text": "01347　長万部町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.oshamambe.lg.jp/uploaded/attachment/2792.pdf#page=11",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "01361",
+      "municipality_name": "江差町",
+      "municipality_type": "市町村",
+      "heading_text": "01361　江差町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.hokkaido-esashi.jp/modules/lifeinfo/content0654.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "01362",
+      "municipality_name": "上ノ国町",
+      "municipality_type": "市町村",
+      "heading_text": "01362　上ノ国町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "01362　上ノ国町",
+          "url": "https://www.town.kaminokuni.lg.jp/hotnews/detail/00002725.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.town.kaminokuni.lg.jp/hotnews/detail/00002725.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "ご確認の上、開発行為を行う土地の周辺に埋蔵文化財包蔵地がある場合は、確認のため上ノ国町教育委員会社会教育グループまでご連絡ください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "01363",
+      "municipality_name": "厚沢部町",
+      "municipality_type": "市町村",
+      "heading_text": "01363　厚沢部町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.assabu.lg.jp/uploaded/attachment/3029.pdf#page=11",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "01364",
+      "municipality_name": "乙部町",
+      "municipality_type": "市町村",
+      "heading_text": "01364　乙部町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.otobe.lg.jp/section/kyoui/index.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "01367",
+      "municipality_name": "奥尻町",
+      "municipality_type": "市町村",
+      "heading_text": "01367　奥尻町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "01367　奥尻町",
+          "url": "https://www.town.okushiri.lg.jp/hotnews/detail/00008967.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.town.okushiri.lg.jp/hotnews/detail/00008967.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "第9条 「事業者は、事業計画区域内における埋蔵文化財の有無の確認のため、あらかじめ教育委員会と協議しなければならない。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "01370",
+      "municipality_name": "今金町",
+      "municipality_type": "市町村",
+      "heading_text": "01370　今金町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "01370　今金町",
+          "url": "https://www.town.imakane.lg.jp/gyousei/all%202020-9.pdf#page=14"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.town.imakane.lg.jp/gyousei/all%202020-9.pdf#page=14",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：PDF"
+        },
+        {
+          "kind": "excerpt",
+          "text": "工事予定地が遺跡かどうかを確認したい場合、まず今金町教育委員会へお問い合わせください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "01371",
+      "municipality_name": "せたな町",
+      "municipality_type": "市町村",
+      "heading_text": "01371　せたな町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.setana.lg.jp/facility/shisetsu/post_164.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "01391",
+      "municipality_name": "島牧村",
+      "municipality_type": "市町村",
+      "heading_text": "01391　島牧村（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.vill.shimamaki.lg.jp/common/img/content/content_20250929_143159.pdf#page=8",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "01392",
+      "municipality_name": "寿都町",
+      "municipality_type": "市町村",
+      "heading_text": "01392　寿都町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": null,
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "01393",
+      "municipality_name": "黒松内町",
+      "municipality_type": "市町村",
+      "heading_text": "01393　黒松内町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://kuromatsunaiedu.jimdofree.com/",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "01394",
+      "municipality_name": "蘭越町",
+      "municipality_type": "市町村",
+      "heading_text": "01394　蘭越町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "01394　蘭越町",
+          "url": "https://www.town.rankoshi.hokkaido.jp/common/img/content/content_20240613_173319.pdf#page=11"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.town.rankoshi.hokkaido.jp/common/img/content/content_20240613_173319.pdf#page=11",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：PDF"
+        },
+        {
+          "kind": "excerpt",
+          "text": "(6) (既存の建物を解体撤去後)新たに建物を建築する場合等は、建築基準法、都市計画法、文化財保護法及び町の条例等により、指導がなされる場合や開発負担金等が必要となる場合がありますので、関係機関にご確認ください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "01395",
+      "municipality_name": "ニセコ町",
+      "municipality_type": "市町村",
+      "heading_text": "01395　ニセコ町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "01395　ニセコ町",
+          "url": "https://www.town.niseko.lg.jp/kurashi/seikatsu/sumai/kenchiku/"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.town.niseko.lg.jp/kurashi/seikatsu/sumai/kenchiku/",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "計画敷地への埋蔵文化財の有無等も含め、事前に担当課までお問合せをお願いします。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "01396",
+      "municipality_name": "真狩村",
+      "municipality_type": "市町村",
+      "heading_text": "01396　真狩村（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.vill.makkari.lg.jp/kurashi/kosodate_kyoiku/kyouiku/",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "01397",
+      "municipality_name": "留寿都村",
+      "municipality_type": "市町村",
+      "heading_text": "01397　留寿都村（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.vill.rusutsu.lg.jp/hotnews/group/38.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "01398",
+      "municipality_name": "喜茂別町",
+      "municipality_type": "市町村",
+      "heading_text": "01398　喜茂別町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.kimobetsu.hokkaido.jp/common/img/content/content_20220304_163959.pdf#page=59",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "01399",
+      "municipality_name": "京極町",
+      "municipality_type": "市町村",
+      "heading_text": "01399　京極町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town-kyogoku.jp/soshiki/6.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "01400",
+      "municipality_name": "倶知安町",
+      "municipality_type": "市町村",
+      "heading_text": "01400　倶知安町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "01400　倶知安町",
+          "url": "https://www.town.kutchan.hokkaido.jp/file/contents/2833/29448/toyooka.pdf#page=7"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.town.kutchan.hokkaido.jp/file/contents/2833/29448/toyooka.pdf#page=7",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：PDF"
+        },
+        {
+          "kind": "excerpt",
+          "text": "また、事業地内に包蔵地がある、隣接する、所在する可能性がある場合、総工事面積が1ha以上の場合は、開発事業等の計画策定時に包蔵地の有無等を地元教育委員会に照会の上、必要に応じ北海道教育委員会に協議すること。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "01401",
+      "municipality_name": "共和町",
+      "municipality_type": "市町村",
+      "heading_text": "01401　共和町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.kyowa.hokkaido.jp/organization/detail.html?id=38",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "01402",
+      "municipality_name": "岩内町",
+      "municipality_type": "市町村",
+      "heading_text": "01402　岩内町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.iwanai.hokkaido.jp/wp-content/uploads/2024/07/d150d57e43134d2b3e189d00a700fc71.pdf#page=89",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "01403",
+      "municipality_name": "泊村",
+      "municipality_type": "市町村",
+      "heading_text": "01403　泊村（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.vill.tomari.hokkaido.jp/fs/4/7/2/3/_/WEB_2021_10.pdf#page=3",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "01404",
+      "municipality_name": "神恵内村",
+      "municipality_type": "市町村",
+      "heading_text": "01404　神恵内村（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.vill.kamoenai.hokkaido.jp/reiki_int/reiki_honbun/a079RG00000196.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "01405",
+      "municipality_name": "積丹町",
+      "municipality_type": "市町村",
+      "heading_text": "01405　積丹町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.shakotan.lg.jp/uploads/photos1/1238.pdf#page=2",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "01406",
+      "municipality_name": "古平町",
+      "municipality_type": "市町村",
+      "heading_text": "01406　古平町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.furubira.lg.jp/info/detail.php?id=529",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "01407",
+      "municipality_name": "仁木町",
+      "municipality_type": "市町村",
+      "heading_text": "01407　仁木町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "01407　仁木町",
+          "url": "https://www.town.niki.hokkaido.jp/mobile/section/kyoikuiinkai/irv9760000000ks8-att/immd6j0000005pmi.pdf#page=44"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.town.niki.hokkaido.jp/mobile/section/kyoikuiinkai/irv9760000000ks8-att/immd6j0000005pmi.pdf#page=44",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：PDF"
+        },
+        {
+          "kind": "excerpt",
+          "text": "また、公共事業などに係る埋蔵文化財包蔵地所在確認調査も行っています。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "01408",
+      "municipality_name": "余市町",
+      "municipality_type": "市町村",
+      "heading_text": "01408　余市町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.yoichi.hokkaido.jp/reikishu/reiki_honbun/a083RG00000152.html?id=j8_k2",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "01409",
+      "municipality_name": "赤井川村",
+      "municipality_type": "市町村",
+      "heading_text": "01409　赤井川村（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.akaigawa.com/profile/index3.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "01423",
+      "municipality_name": "南幌町",
+      "municipality_type": "市町村",
+      "heading_text": "01423　南幌町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.nanporo.hokkaido.jp/files/2022/03/%E7%A4%BE%E4%BC%9A%E6%95%99%E8%82%B2%E4%B8%AD%E6%9C%9F%E6%8E%A8%E9%80%B2%E8%A8%88%E7%94%BB%E5%AE%8C%E6%88%90%E7%89%88.pdf#page=39",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "01424",
+      "municipality_name": "奈井江町",
+      "municipality_type": "市町村",
+      "heading_text": "01424　奈井江町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.naie.hokkaido.jp/shisetsu/gyosei/iinkai/",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "01425",
+      "municipality_name": "上砂川町",
+      "municipality_type": "市町村",
+      "heading_text": "01425　上砂川町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://town.kamisunagawa.hokkaido.jp/kosodate_kyoiku/gakko/2654.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "01427",
+      "municipality_name": "由仁町",
+      "municipality_type": "市町村",
+      "heading_text": "01427　由仁町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.yuni.lg.jp/wp-content/uploads/2026/04/%E7%94%B1%E4%BB%81%E7%94%BA%E5%9C%B0%E5%9F%9F%E9%98%B2%E7%81%BD%E8%A8%88%E7%94%BB.pdf#page=13",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "01428",
+      "municipality_name": "長沼町",
+      "municipality_type": "市町村",
+      "heading_text": "01428　長沼町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.maoi-net.jp/gyosei/kohyo_data/fuzokukikan_kaigi/bunkazaihogo.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "01429",
+      "municipality_name": "栗山町",
+      "municipality_type": "市町村",
+      "heading_text": "01429　栗山町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.kuriyama.hokkaido.jp/site/news/22940.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "01430",
+      "municipality_name": "月形町",
+      "municipality_type": "市町村",
+      "heading_text": "01430　月形町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.tsukigata.hokkaido.jp/soshiki/4-2.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "01431",
+      "municipality_name": "浦臼町",
+      "municipality_type": "市町村",
+      "heading_text": "01431　浦臼町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.urausu.hokkaido.jp/kurashi/gyosei/kyoiku/kyouiku.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "01432",
+      "municipality_name": "新十津川町",
+      "municipality_type": "市町村",
+      "heading_text": "01432　新十津川町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.shintotsukawa.lg.jp/hotnews/files/00001100/00001181/20250410113409.pdf#page=56",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "01433",
+      "municipality_name": "妹背牛町",
+      "municipality_type": "市町村",
+      "heading_text": "01433　妹背牛町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.moseushi.hokkaido.jp/soshiki/2024-0123-1415-58.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "01434",
+      "municipality_name": "秩父別町",
+      "municipality_type": "市町村",
+      "heading_text": "01434　秩父別町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.chippubetsu.hokkaido.jp/common/img/content/content_20250529_150713.pdf#page=5",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "01436",
+      "municipality_name": "雨竜町",
+      "municipality_type": "市町村",
+      "heading_text": "01436　雨竜町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.uryu.hokkaido.jp/docs/lesson-telephone-number.html?cat=%2Fobj%2Fsub1%2F",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "01437",
+      "municipality_name": "北竜町",
+      "municipality_type": "市町村",
+      "heading_text": "01437　北竜町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.hokuryu.hokkaido.jp/kosodate/syougai-gakusyu/",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "01438",
+      "municipality_name": "沼田町",
+      "municipality_type": "市町村",
+      "heading_text": "01438　沼田町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.numata.hokkaido.jp/section/kyouiku/ujj7s30000001dn6.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "01452",
+      "municipality_name": "鷹栖町",
+      "municipality_type": "市町村",
+      "heading_text": "01452　鷹栖町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.takasu.hokkaido.jp/soshiki/20.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "01453",
+      "municipality_name": "東神楽町",
+      "municipality_type": "市町村",
+      "heading_text": "01453　東神楽町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "01453　東神楽町",
+          "url": "https://www.town.higashikagura.lg.jp/reiki_int/reiki_honbun/a104RG00000783.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.town.higashikagura.lg.jp/reiki_int/reiki_honbun/a104RG00000783.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：例規・要綱等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "第23条 教育委員会は、町の区域内において、土木工事その他埋蔵文化財の調査以外の目的で土地の掘削等を行おうとする者から埋蔵文化財に関する照会があった場合は、その取扱いについて回答するものとする。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "01454",
+      "municipality_name": "当麻町",
+      "municipality_type": "市町村",
+      "heading_text": "01454　当麻町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.tohma.hokkaido.jp/contact/11/1067",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "01455",
+      "municipality_name": "比布町",
+      "municipality_type": "市町村",
+      "heading_text": "01455　比布町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.pippu.hokkaido.jp/cms/section/kyouiku/index.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "01456",
+      "municipality_name": "愛別町",
+      "municipality_type": "市町村",
+      "heading_text": "01456　愛別町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.aibetsu.hokkaido.jp/08/01/09",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "01457",
+      "municipality_name": "上川町",
+      "municipality_type": "市町村",
+      "heading_text": "01457　上川町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.hokkaido-kamikawa.lg.jp/section/kyouiku/index.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "01458",
+      "municipality_name": "東川町",
+      "municipality_type": "市町村",
+      "heading_text": "01458　東川町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://higashikawa-town.jp/portal/top/information/1636",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "01459",
+      "municipality_name": "美瑛町",
+      "municipality_type": "市町村",
+      "heading_text": "01459　美瑛町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://town.biei.hokkaido.jp/files/00000200/00000200/20250507103228.pdf#page=7",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "01460",
+      "municipality_name": "上富良野町",
+      "municipality_type": "市町村",
+      "heading_text": "01460　上富良野町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "01460　上富良野町",
+          "url": "https://www.town.kamifurano.hokkaido.jp/contents/02kikaku/0210sinko/mizushigenhozen/suishitsuhozen-higashinakatobu.pdf#page=7"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.town.kamifurano.hokkaido.jp/contents/02kikaku/0210sinko/mizushigenhozen/suishitsuhozen-higashinakatobu.pdf#page=7",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：PDF"
+        },
+        {
+          "kind": "excerpt",
+          "text": "また、事業地内に包蔵地がある、隣接する、所在する可能性がある場合、総工事面積が１ha以上の場合は、開発事業等の計画策定時に包蔵地の有無等を地元教育委員会に照会の上、必要に応じ北海道教育委員会に協議すること。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "01461",
+      "municipality_name": "中富良野町",
+      "municipality_type": "市町村",
+      "heading_text": "01461　中富良野町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "01461　中富良野町",
+          "url": "https://www.town.nakafurano.lg.jp/hotnews/files/00003100/00003135/43.nakafurano%20mizushigen%20shiteikuiki%20tiikibetushishin.pdf#page=16"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.town.nakafurano.lg.jp/hotnews/files/00003100/00003135/43.nakafurano%20mizushigen%20shiteikuiki%20tiikibetushishin.pdf#page=16",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：PDF"
+        },
+        {
+          "kind": "excerpt",
+          "text": "| １ha以上の場合は、開発事業等の計画策定時に包蔵地の有無等を地元教育委員会に照会の上、必要に応じ北海道教育委員会に協議すること。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "01462",
+      "municipality_name": "南富良野町",
+      "municipality_type": "市町村",
+      "heading_text": "01462　南富良野町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.minamifurano.hokkaido.jp/%E5%85%AC%E6%B0%91%E9%A4%A8%E5%9B%B3%E6%9B%B8%E5%AE%A4%E3%81%8B%E3%82%89%E3%81%AE%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B%EF%BC%88%E4%BB%A4%E5%92%8C%EF%BC%98%E5%B9%B4%E5%BA%A6%EF%BC%89/",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "01463",
+      "municipality_name": "占冠村",
+      "municipality_type": "市町村",
+      "heading_text": "01463　占冠村（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.vill.shimukappu.lg.jp/shimukappu/section/kyouiku/index.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "01464",
+      "municipality_name": "和寒町",
+      "municipality_type": "市町村",
+      "heading_text": "01464　和寒町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.wassamu.hokkaido.jp/affairs/general-affairs/parliament-committee-list/cultural-heritage/",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "01465",
+      "municipality_name": "剣淵町",
+      "municipality_type": "市町村",
+      "heading_text": "01465　剣淵町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.kembuchi.hokkaido.jp/about-kembuchi/",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "01468",
+      "municipality_name": "下川町",
+      "municipality_type": "市町村",
+      "heading_text": "01468　下川町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.shimokawa.hokkaido.jp/section/.assets/R1kyouikunogaiyou.pdf#page=11",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "01469",
+      "municipality_name": "美深町",
+      "municipality_type": "市町村",
+      "heading_text": "01469　美深町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.bifuka.hokkaido.jp/cms/section/kyouiku/index.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "01470",
+      "municipality_name": "音威子府村",
+      "municipality_type": "市町村",
+      "heading_text": "01470　音威子府村（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.vill.otoineppu.hokkaido.jp/kakuka/kyouikuiin/oshirase/2026-0423-1115-21.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "01471",
+      "municipality_name": "中川町",
+      "municipality_type": "市町村",
+      "heading_text": "01471　中川町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.nakagawa.hokkaido.jp/section/kyouikuiinkai/index.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "01472",
+      "municipality_name": "幌加内町",
+      "municipality_type": "市町村",
+      "heading_text": "01472　幌加内町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.horokanai.hokkaido.jp/kurashi-tel",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "01481",
+      "municipality_name": "増毛町",
+      "municipality_type": "市町村",
+      "heading_text": "01481　増毛町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.mashike.hokkaido.jp/documents/m_files/1653367662.pdf#page=6",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "01482",
+      "municipality_name": "小平町",
+      "municipality_type": "市町村",
+      "heading_text": "01482　小平町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "01482　小平町",
+          "url": "https://www.town.obira.hokkaido.jp/hotnews/files/00002000/00002018/20160308184328.pdf#page=1"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.town.obira.hokkaido.jp/hotnews/files/00002000/00002018/20160308184328.pdf#page=1",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：PDF"
+        },
+        {
+          "kind": "excerpt",
+          "text": "埋蔵文化財包蔵地等のご照会には、（1）黒枠内に必要事項をご記入の上、（2）照会先の敷地を記した地図、（3）工事の内容等が分かる書類をお持ちになり、下記の窓口に書類持参の上、お問合せください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "01483",
+      "municipality_name": "苫前町",
+      "municipality_type": "市町村",
+      "heading_text": "01483　苫前町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": null,
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "01484",
+      "municipality_name": "羽幌町",
+      "municipality_type": "市町村",
+      "heading_text": "01484　羽幌町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "01484　羽幌町",
+          "url": "https://www.town.haboro.lg.jp/etc/sitemap.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.town.haboro.lg.jp/etc/sitemap.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内・関連資料"
+        },
+        {
+          "kind": "excerpt",
+          "text": "埋蔵文化財保護のための事前協議について"
+        }
+      ]
+    },
+    {
+      "municipality_code": "01485",
+      "municipality_name": "初山別村",
+      "municipality_type": "市町村",
+      "heading_text": "01485　初山別村（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.vill.shosanbetsu.lg.jp/kankoumiryoku/shosanbetsumura/",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "01486",
+      "municipality_name": "遠別町",
+      "municipality_type": "市町村",
+      "heading_text": "01486　遠別町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.embetsu.hokkaido.jp/fs/1/8/5/2/3/_/__6______________.pdf#page=12",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "01487",
+      "municipality_name": "天塩町",
+      "municipality_type": "市町村",
+      "heading_text": "01487　天塩町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.teshiotown.hokkaido.jp/?p=18684",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "01511",
+      "municipality_name": "猿払村",
+      "municipality_type": "市町村",
+      "heading_text": "01511　猿払村（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.vill.sarufutsu.hokkaido.jp/hotnews/files/00004300/00004343/20240228172406.pdf#page=12",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "01512",
+      "municipality_name": "浜頓別町",
+      "municipality_type": "市町村",
+      "heading_text": "01512　浜頓別町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": null,
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "01513",
+      "municipality_name": "中頓別町",
+      "municipality_type": "市町村",
+      "heading_text": "01513　中頓別町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.nakatombetsu.hokkaido.jp/bunya/7551/",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "01514",
+      "municipality_name": "枝幸町",
+      "municipality_type": "市町村",
+      "heading_text": "01514　枝幸町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.esashi.jp/otoiawase/index.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "01516",
+      "municipality_name": "豊富町",
+      "municipality_type": "市町村",
+      "heading_text": "01516　豊富町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.toyotomi.hokkaido.jp/section/gikaijimukyoku/ufvuj5000000101a-att/ufvuj5000000hpr4.pdf#page=12",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "01517",
+      "municipality_name": "礼文町",
+      "municipality_type": "市町村",
+      "heading_text": "01517　礼文町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "01517　礼文町",
+          "url": "https://www.town.rebun.hokkaido.jp/kyoiku/detail/00000532.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.town.rebun.hokkaido.jp/kyoiku/detail/00000532.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "この包蔵地所在図では、おおよその範囲を図示しているのみですので、正確な範囲や過去の調査状況などを確認される場合には、当町教育委員会文化財担当までご照会ください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "01518",
+      "municipality_name": "利尻町",
+      "municipality_type": "市町村",
+      "heading_text": "01518　利尻町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "01518　利尻町",
+          "url": "https://rishiri-town.jp/%E6%95%99%E8%82%B2/%E5%88%A9%E5%B0%BB%E7%94%BA%E5%8D%9A%E7%89%A9%E9%A4%A8/%E5%88%A9%E7%94%A8%E6%A1%88%E5%86%85/"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://rishiri-town.jp/%E6%95%99%E8%82%B2/%E5%88%A9%E5%B0%BB%E7%94%BA%E5%8D%9A%E7%89%A9%E9%A4%A8/%E5%88%A9%E7%94%A8%E6%A1%88%E5%86%85/",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "工事の着工を検討している場合には、以下のページにて手続きの方法や埋蔵文化財包蔵地の位置をご確認いただき、当館までお問い合わせください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "01519",
+      "municipality_name": "利尻富士町",
+      "municipality_type": "市町村",
+      "heading_text": "01519　利尻富士町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "01519　利尻富士町",
+          "url": "https://www.town.rishirifuji.hokkaido.jp/rishirifuji/1243.htm"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.town.rishirifuji.hokkaido.jp/rishirifuji/1243.htm",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "また、工事予定地が、埋蔵文化財包蔵地あるいはその周辺であるかどうかは、利尻富士町教育委員会までお問い合わせください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "01520",
+      "municipality_name": "幌延町",
+      "municipality_type": "市町村",
+      "heading_text": "01520　幌延町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.horonobe.lg.jp/www4/section/edu/le009f0000008clu-att/le009f000001biak.pdf#page=24",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "01543",
+      "municipality_name": "美幌町",
+      "municipality_type": "市町村",
+      "heading_text": "01543　美幌町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.bihoro.hokkaido.jp/site/kosodate/1132.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "01544",
+      "municipality_name": "津別町",
+      "municipality_type": "市町村",
+      "heading_text": "01544　津別町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "01544　津別町",
+          "url": "https://www.town.tsubetsu.hokkaido.jp/kosodate_kyoiku/shakaikyoiku_shogaigakushu/2/1497.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.town.tsubetsu.hokkaido.jp/kosodate_kyoiku/shakaikyoiku_shogaigakushu/2/1497.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "また、包蔵地周辺ではない場合であっても開発事業等の範囲が広い場合は事前協議が必要となります。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "01545",
+      "municipality_name": "斜里町",
+      "municipality_type": "市町村",
+      "heading_text": "01545　斜里町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.shari.hokkaido.jp/soshikikarasagasu/somuka/somukakari/machinososhiki/371.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "01546",
+      "municipality_name": "清里町",
+      "municipality_type": "市町村",
+      "heading_text": "01546　清里町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://town.kiyosato.hokkaido.jp/administration/?content=961",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "01547",
+      "municipality_name": "小清水町",
+      "municipality_type": "市町村",
+      "heading_text": "01547　小清水町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.koshimizu.hokkaido.jp/education/detail/00000538.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "01549",
+      "municipality_name": "訓子府町",
+      "municipality_type": "市町村",
+      "heading_text": "01549　訓子府町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.kunneppu.hokkaido.jp/contact/kyouikuiinnkai.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "01550",
+      "municipality_name": "置戸町",
+      "municipality_type": "市町村",
+      "heading_text": "01550　置戸町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.oketo.hokkaido.jp/kyouiku_bunka/kyoikuiinnkai/",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "01552",
+      "municipality_name": "佐呂間町",
+      "municipality_type": "市町村",
+      "heading_text": "01552　佐呂間町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.saroma.hokkaido.jp/reiki_int/reiki_honbun/a151RG00000233.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "01555",
+      "municipality_name": "遠軽町",
+      "municipality_type": "市町村",
+      "heading_text": "01555　遠軽町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://engaru.jp/health/page.php?id=145",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "01559",
+      "municipality_name": "湧別町",
+      "municipality_type": "市町村",
+      "heading_text": "01559　湧別町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "01559　湧別町",
+          "url": "https://town.yubetsu.lg.jp/administration/culture/detail.html?content=353"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://town.yubetsu.lg.jp/administration/culture/detail.html?content=353",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "工事計画地が埋蔵文化財包蔵地に該当しているか、または事前協議が必要とされる場所であるかを確認したい場合は、ふるさと館JRYまでお問い合わせください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "01560",
+      "municipality_name": "滝上町",
+      "municipality_type": "市町村",
+      "heading_text": "01560　滝上町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.takinoue.hokkaido.jp/kyoikuiinkai/about/introduction/system.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "01561",
+      "municipality_name": "興部町",
+      "municipality_type": "市町村",
+      "heading_text": "01561　興部町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "01561　興部町",
+          "url": "https://www.town.okoppe.lg.jp/cms/section/kikaku/renewable_energy.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.town.okoppe.lg.jp/cms/section/kikaku/renewable_energy.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "鳥獣・希少種・文化財の保護区域等 | 鳥獣保護区の特別保護地区、生息地等保護区、指定文化財、埋蔵文化財包蔵地等について、行為規制や調査・届出等を確認してください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "01562",
+      "municipality_name": "西興部村",
+      "municipality_type": "市町村",
+      "heading_text": "01562　西興部村（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.vill.nishiokoppe.lg.jp/section/kyouiku/i2lndh000000cq93.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "01563",
+      "municipality_name": "雄武町",
+      "municipality_type": "市町村",
+      "heading_text": "01563　雄武町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.oumu.hokkaido.jp/kosodate_kyoiku/kyoikuiinkai/2911.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "01564",
+      "municipality_name": "大空町",
+      "municipality_type": "市町村",
+      "heading_text": "01564　大空町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "01564　大空町",
+          "url": "https://www.town.ozora.hokkaido.jp/section/reiki_int/reiki_honbun/r348RG00000642.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.town.ozora.hokkaido.jp/section/reiki_int/reiki_honbun/r348RG00000642.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：例規・要綱等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "第7条 設置予定者は、あらかじめ埋蔵文化財の有無の確認及び発掘調査等について、大空町教育委員会と協議するものとする。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "01571",
+      "municipality_name": "豊浦町",
+      "municipality_type": "市町村",
+      "heading_text": "01571　豊浦町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.toyoura.hokkaido.jp/hotnews/group_sp/",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "01575",
+      "municipality_name": "壮瞥町",
+      "municipality_type": "市町村",
+      "heading_text": "01575　壮瞥町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.sobetsu.lg.jp/iju/kyo/2025/07/yozora250725.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "01578",
+      "municipality_name": "白老町",
+      "municipality_type": "市町村",
+      "heading_text": "01578　白老町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "01578　白老町",
+          "url": "https://www.town.shiraoi.hokkaido.jp/reiki_int/reiki_honbun/g400RG00000698.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.town.shiraoi.hokkaido.jp/reiki_int/reiki_honbun/g400RG00000698.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：例規・要綱等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "第6条 設置者は、あらかじめ埋蔵文化財の有無の確認及び発掘調査等について、町教育委員会と協議するものとする。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "01581",
+      "municipality_name": "厚真町",
+      "municipality_type": "市町村",
+      "heading_text": "01581　厚真町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "01581　厚真町",
+          "url": "https://www.town.atsuma.lg.jp/site/maibun/index-2.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.town.atsuma.lg.jp/site/maibun/index-2.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "※包蔵地または包蔵地周辺の開発については軽舞遺跡調査整理事務所（電話：0145-28-2733）にご相談下さい。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "01584",
+      "municipality_name": "洞爺湖町",
+      "municipality_type": "市町村",
+      "heading_text": "01584　洞爺湖町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": null,
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "01585",
+      "municipality_name": "安平町",
+      "municipality_type": "市町村",
+      "heading_text": "01585　安平町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.abira.lg.jp/gyosei/soshiki",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "01586",
+      "municipality_name": "むかわ町",
+      "municipality_type": "市町村",
+      "heading_text": "01586　むかわ町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.mukawa.lg.jp/dd.aspx?menuid=1041",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "01601",
+      "municipality_name": "日高町",
+      "municipality_type": "市町村",
+      "heading_text": "01601　日高町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.hidaka.hokkaido.jp/culture/?content=214",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "01602",
+      "municipality_name": "平取町",
+      "municipality_type": "市町村",
+      "heading_text": "01602　平取町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "01602　平取町",
+          "url": "https://www.town.biratori.hokkaido.jp/material/files/group/7/36033741.pdf#page=76"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.town.biratori.hokkaido.jp/material/files/group/7/36033741.pdf#page=76",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：PDF"
+        },
+        {
+          "kind": "excerpt",
+          "text": "| 2 | 保護のための事前協議と確認調査 | 地方自治法及び文化財保護法、平取町文化財保護条例に基づき、開発行為の事前に「埋蔵文化財の保護」を目的とした照会・協議の周知に努めます。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "01604",
+      "municipality_name": "新冠町",
+      "municipality_type": "市町村",
+      "heading_text": "01604　新冠町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.niikappu.jp/shisetsu/",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "01607",
+      "municipality_name": "浦河町",
+      "municipality_type": "市町村",
+      "heading_text": "01607　浦河町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.urakawa.hokkaido.jp/reiki/reiki_honbun/a180RG00000194.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "01608",
+      "municipality_name": "様似町",
+      "municipality_type": "市町村",
+      "heading_text": "01608　様似町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": null,
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "01609",
+      "municipality_name": "えりも町",
+      "municipality_type": "市町村",
+      "heading_text": "01609　えりも町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "01609　えりも町",
+          "url": "https://www.town.erimo.lg.jp/horoizumi/mobile/dp6l350000000ybc-att/dp6l3500000012ty.pdf#page=93"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.town.erimo.lg.jp/horoizumi/mobile/dp6l350000000ybc-att/dp6l3500000012ty.pdf#page=93",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：PDF"
+        },
+        {
+          "kind": "excerpt",
+          "text": "埋蔵文化財包蔵地の保護については、開発事業者からの問い合わせに個別で対応していますが、"
+        }
+      ]
+    },
+    {
+      "municipality_code": "01610",
+      "municipality_name": "新ひだか町",
+      "municipality_type": "市町村",
+      "heading_text": "01610　新ひだか町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "01610　新ひだか町",
+          "url": "https://www.shinhidaka-hokkaido.jp/hotnews/files/00004800/00004856/h30_kyouikugyouseihyouka_jigyouhyouka.pdf#page=56"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.shinhidaka-hokkaido.jp/hotnews/files/00004800/00004856/h30_kyouikugyouseihyouka_jigyouhyouka.pdf#page=56",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内・関連資料"
+        },
+        {
+          "kind": "excerpt",
+          "text": "・埋蔵文化財保護のための事前協議、開発等に伴う事前調査等（随時）"
+        }
+      ]
+    },
+    {
+      "municipality_code": "01631",
+      "municipality_name": "音更町",
+      "municipality_type": "市町村",
+      "heading_text": "01631　音更町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.otofuke.hokkaido.jp/machi/soshiki/busho/syougaigakusyu/syougaigakusyukanosigoto.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "01632",
+      "municipality_name": "士幌町",
+      "municipality_type": "市町村",
+      "heading_text": "01632　士幌町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.shihoro.jp/town/detail.php?content=329",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "01633",
+      "municipality_name": "上士幌町",
+      "municipality_type": "市町村",
+      "heading_text": "01633　上士幌町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.kamishihoro.jp/section",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "01634",
+      "municipality_name": "鹿追町",
+      "municipality_type": "市町村",
+      "heading_text": "01634　鹿追町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.shikaoi.lg.jp/kyouiku/3603/",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "01635",
+      "municipality_name": "新得町",
+      "municipality_type": "市町村",
+      "heading_text": "01635　新得町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.shintoku-town.jp/bunka-sports/bunka/",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "01636",
+      "municipality_name": "清水町",
+      "municipality_type": "市町村",
+      "heading_text": "01636　清水町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.shimizu.hokkaido.jp/gikai/past/kaigiroku/details/2314.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "01637",
+      "municipality_name": "芽室町",
+      "municipality_type": "市町村",
+      "heading_text": "01637　芽室町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.memuro.net/administration/gaiyou/annai/renrakusaki.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "01638",
+      "municipality_name": "中札内村",
+      "municipality_type": "市町村",
+      "heading_text": "01638　中札内村（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.vill.nakasatsunai.hokkaido.jp/kyouiku/iinkai/iinkai/",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "01639",
+      "municipality_name": "更別村",
+      "municipality_type": "市町村",
+      "heading_text": "01639　更別村（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.sarabetsu.jp/gyosei/gyomu/kyoikuiinkai/",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "01641",
+      "municipality_name": "大樹町",
+      "municipality_type": "市町村",
+      "heading_text": "01641　大樹町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.taiki.hokkaido.jp/soshiki/gakkokyoikuka/2/486.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "01642",
+      "municipality_name": "広尾町",
+      "municipality_type": "市町村",
+      "heading_text": "01642　広尾町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.hiroo.lg.jp/reiki_int/reiki_honbun/a194RG00000510.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "01643",
+      "municipality_name": "幕別町",
+      "municipality_type": "市町村",
+      "heading_text": "01643　幕別町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "01643　幕別町",
+          "url": "https://www.town.makubetsu.lg.jp/kyouiku/rekishibunka/shiteibunkazai/1432.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.town.makubetsu.lg.jp/kyouiku/rekishibunka/shiteibunkazai/1432.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "埋蔵文化財包蔵地内で開発事業等を実施する場合は、開発事業者は文化財保護法及び北海道文化財保護条例に基づき、幕別町教育委員会を通して北海道教育委員会に届け出ることとなっていますので、事前に幕別町教育委員会へ相談・協議してください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "01644",
+      "municipality_name": "池田町",
+      "municipality_type": "市町村",
+      "heading_text": "01644　池田町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.hokkaido-ikeda.lg.jp/files/00004000/00004039/%E4%BB%A4%E5%92%8C2%E5%B9%B4%E5%BA%A6%E7%82%B9%E6%A4%9C%E8%A9%95%E4%BE%A1%EF%BC%88%E4%BF%AE%E6%AD%A3%EF%BC%89.pdf#page=41",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "01645",
+      "municipality_name": "豊頃町",
+      "municipality_type": "市町村",
+      "heading_text": "01645　豊頃町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.toyokoro.jp/soshiki/5.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "01646",
+      "municipality_name": "本別町",
+      "municipality_type": "市町村",
+      "heading_text": "01646　本別町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "01646　本別町",
+          "url": "https://www.town.honbetsu.hokkaido.jp/web/life/details/post_20.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.town.honbetsu.hokkaido.jp/web/life/details/post_20.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "土地を改変する開発等をご計画の事業者、工事関係者の皆様には、事前に計画地が埋蔵文化財包蔵地に該当するかご確認いただき、該当しているようならば本別町教育委員会とその取り扱いについて協議していただきますようお願いいたします。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "01647",
+      "municipality_name": "足寄町",
+      "municipality_type": "市町村",
+      "heading_text": "01647　足寄町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.ashoro.hokkaido.jp/kyoiku-iinkai/about/soshiki/2-2/2-2-6.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "01648",
+      "municipality_name": "陸別町",
+      "municipality_type": "市町村",
+      "heading_text": "01648　陸別町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.rikubetsu.jp/kyoiku/kyouikugyousei/bunnkaazaiiinnkai/",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "01649",
+      "municipality_name": "浦幌町",
+      "municipality_type": "市町村",
+      "heading_text": "01649　浦幌町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.urahoro.jp/education/?content=1354",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "01661",
+      "municipality_name": "釧路町",
+      "municipality_type": "市町村",
+      "heading_text": "01661　釧路町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": null,
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "01662",
+      "municipality_name": "厚岸町",
+      "municipality_type": "市町村",
+      "heading_text": "01662　厚岸町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://edu.town.akkeshi.hokkaido.jp/various_investigations/lifelong_learning_division/",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "01663",
+      "municipality_name": "浜中町",
+      "municipality_type": "市町村",
+      "heading_text": "01663　浜中町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.townhamanaka.jp/kakuka/kyouikuiinkaisyougaigakusyuka/syakaikyouiku/index.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "01664",
+      "municipality_name": "標茶町",
+      "municipality_type": "市町村",
+      "heading_text": "01664　標茶町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "01664　標茶町",
+          "url": "https://town.shibecha.hokkaido.jp/gikai/files/R05T2.pdf#page=61"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://town.shibecha.hokkaido.jp/gikai/files/R05T2.pdf#page=61",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内・関連資料"
+        },
+        {
+          "kind": "excerpt",
+          "text": "りますので、北海道教育委員会に対し埋蔵文化財の保護のための事前協議を行っており、"
+        }
+      ]
+    },
+    {
+      "municipality_code": "01665",
+      "municipality_name": "弟子屈町",
+      "municipality_type": "市町村",
+      "heading_text": "01665　弟子屈町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "01665　弟子屈町",
+          "url": "https://www.town.teshikaga.hokkaido.jp/kurashi/kyoiku_bunka_sports/shakaikyoiku_bunka/5/1267.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.town.teshikaga.hokkaido.jp/kurashi/kyoiku_bunka_sports/shakaikyoiku_bunka/5/1267.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内・関連資料"
+        },
+        {
+          "kind": "excerpt",
+          "text": "埋蔵文化財包蔵地または周辺を掘削する場合には、事前協議が必要となる場合があります。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "01667",
+      "municipality_name": "鶴居村",
+      "municipality_type": "市町村",
+      "heading_text": "01667　鶴居村（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.vill.tsurui.lg.jp/kurashi_tetsuzuki/1118.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "01668",
+      "municipality_name": "白糠町",
+      "municipality_type": "市町村",
+      "heading_text": "01668　白糠町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "01668　白糠町",
+          "url": "https://www.town.shiranuka.lg.jp/section/kyoiku/shakai/h8v21a000000ki1w-att/h8v21a000000ki9n.pdf#page=19"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.town.shiranuka.lg.jp/section/kyoiku/shakai/h8v21a000000ki1w-att/h8v21a000000ki9n.pdf#page=19",
+        "additional_check_url": null,
+        "source_status": "関連記載・要照合"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：会議・計画・実績等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "埋蔵文化財保護意識を高める取組とともに、事前協議や確認調査等の対応に努める。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "01691",
+      "municipality_name": "別海町",
+      "municipality_type": "市町村",
+      "heading_text": "01691　別海町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "01691　別海町",
+          "url": "https://www.betsukai.jp/kyoiku/culture/bunkazai/bunkazai_sonota/maizou_zizen/"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.betsukai.jp/kyoiku/culture/bunkazai/bunkazai_sonota/maizou_zizen/",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "このため、工事着手前に埋蔵文化財の有無を確認するため、土木工事を実施する方や住宅を建築する方に、埋蔵文化財保護のための事前協議をされるようお願いしています。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "01692",
+      "municipality_name": "中標津町",
+      "municipality_type": "市町村",
+      "heading_text": "01692　中標津町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.nakashibetsu.jp/kyouiku_iinkai/syakaikyouiku/gakugei/",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "01693",
+      "municipality_name": "標津町",
+      "municipality_type": "市町村",
+      "heading_text": "01693　標津町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.shibetsutown.jp/organization/detail.html?content=22",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "01694",
+      "municipality_name": "羅臼町",
+      "municipality_type": "市町村",
+      "heading_text": "01694　羅臼町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.rausu-town.jp/",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    }
+  ],
+  "municipality_count": 179
+}

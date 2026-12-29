@@ -1,0 +1,710 @@
+{
+  "schema_version": "1.0",
+  "prefecture_code": "26",
+  "prefecture_name": "京都府",
+  "region_block": "近畿",
+  "source_title": "埋蔵文化財包蔵地照会記載例一覧",
+  "export_date": "2026-12-29",
+  "prefecture_materials": [
+    {
+      "kind": "prefecture_summary",
+      "text": "広域資料（既収集の要約）　府Web図　｜　最新・詳細は市町村等へ。相楽東部３町村は広域連合教委",
+      "links": [
+        {
+          "text": "広域資料（既収集の要約）　府Web図　｜　最新・詳細は市町村等へ。相楽東部３町村は広域連合教委",
+          "url": "https://www.kyoto-be.ne.jp/bunkazai/cms/?page_id=1431"
+        }
+      ]
+    }
+  ],
+  "section_notes": [],
+  "municipalities": [
+    {
+      "municipality_code": "26100",
+      "municipality_name": "京都市",
+      "municipality_type": "政令指定市",
+      "heading_text": "26100　京都市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "26100　京都市",
+          "url": "https://www.city.kyoto.lg.jp/bunshi/page/0000353800.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.kyoto.lg.jp/bunshi/page/0000353800.html",
+        "additional_check_url": "https://www.city.kyoto.lg.jp/bunshi/page/0000353800.html",
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "史跡平安宮跡 豊楽院跡近接地について、通常の埋蔵文化財の手続きと異なる場合があるため、土地の売買や建物計画がある場合、事前にご相談ください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "26201",
+      "municipality_name": "福知山市",
+      "municipality_type": "市町村",
+      "heading_text": "26201　福知山市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "26201　福知山市",
+          "url": "https://www.city.fukuchiyama.lg.jp/soshiki/7/82855.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.fukuchiyama.lg.jp/soshiki/7/82855.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "〔前略〕 統合型地図情報システム（GIS）＜外部リンク＞の文化財ページでご覧いただけますが、新たな発見により範囲が変更される場合もありますので、必ず福知山市役所2階の文化・スポーツ振興室に照会していただき、包蔵地に該当するかどうかを確認してください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "26202",
+      "municipality_name": "舞鶴市",
+      "municipality_type": "市町村",
+      "heading_text": "26202　舞鶴市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "26202　舞鶴市",
+          "url": "https://www.city.maizuru.kyoto.jp/kyouiku/0000002959.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.maizuru.kyoto.jp/kyouiku/0000002959.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "開発地や工事場所が包蔵地に該当しているかの照会は、舞鶴市歴史文化まちづくり課(電話0773-66-1063／FAX0773-62-9891)までお問い合わせください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "26203",
+      "municipality_name": "綾部市",
+      "municipality_type": "市町村",
+      "heading_text": "26203　綾部市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "26203　綾部市",
+          "url": "https://www.city.ayabe.lg.jp/0000002178.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.ayabe.lg.jp/0000002178.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "（補足）遺跡範囲内に近接する場合や不明な場合は、必ず社会教育課文化財担当に問い合わせてください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "26204",
+      "municipality_name": "宇治市",
+      "municipality_type": "市町村",
+      "heading_text": "26204　宇治市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "26204　宇治市",
+          "url": "https://www.city.uji.kyoto.jp/site/bunkazai/5739.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.uji.kyoto.jp/site/bunkazai/5739.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "〔前略〕するかを下記の『宇治市遺跡地図（2002年版）』または、京都府・市町村共同 統合型地理情報システム（GIS）＜外部リンク＞の「文化財」で確認してください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "26205",
+      "municipality_name": "宮津市",
+      "municipality_type": "市町村",
+      "heading_text": "26205　宮津市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "26205　宮津市",
+          "url": "https://www.city.miyazu.kyoto.jp/soshiki/17/2220.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.miyazu.kyoto.jp/soshiki/17/2220.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "※開発地や工事場所が包蔵地に該当しているかどうかは、社会教育課文化財保護担当までお問い合わせください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "26206",
+      "municipality_name": "亀岡市",
+      "municipality_type": "市町村",
+      "heading_text": "26206　亀岡市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "26206　亀岡市",
+          "url": "https://www.city.kameoka.kyoto.jp/soshiki/12/74025.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.kameoka.kyoto.jp/soshiki/12/74025.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "※工事予定箇所が埋蔵文化財包蔵地であるかは京都府・市町村共同統合型地理情報システム＜外部リンク＞にてご確認いただけます。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "26207",
+      "municipality_name": "城陽市",
+      "municipality_type": "市町村",
+      "heading_text": "26207　城陽市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "26207　城陽市",
+          "url": "https://www.city.joyo.kyoto.jp/cmsfiles/contents/0000002/2913/kizyunn.pdf#page=27"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.joyo.kyoto.jp/cmsfiles/contents/0000002/2913/kizyunn.pdf#page=27",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：例規・要綱等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "(1) 開発事業を予定する者は、開発予定区域について文化財（特に埋蔵文化財）の有無を府市教育委員会指導のもとに、自己の負担で事前に十分に調査するものとする。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "26208",
+      "municipality_name": "向日市",
+      "municipality_type": "市町村",
+      "heading_text": "26208　向日市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "26208　向日市",
+          "url": "https://www.city.muko.kyoto.jp/uploaded/attachment/11769.pdf#page=20"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.muko.kyoto.jp/uploaded/attachment/11769.pdf#page=20",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：PDF"
+        },
+        {
+          "kind": "excerpt",
+          "text": "- イ 建築確認申請に係る文化財審査 283 件"
+        }
+      ]
+    },
+    {
+      "municipality_code": "26209",
+      "municipality_name": "長岡京市",
+      "municipality_type": "市町村",
+      "heading_text": "26209　長岡京市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "26209　長岡京市",
+          "url": "https://www.city.nagaokakyo.lg.jp/cmsfiles/contents/0000001/1426/koujinotoriatukainituite.pdf#page=1"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.nagaokakyo.lg.jp/cmsfiles/contents/0000001/1426/koujinotoriatukainituite.pdf#page=1",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：PDF"
+        },
+        {
+          "kind": "excerpt",
+          "text": "| 4 遺跡の種類・注意 | ※不明の場合は提出時に窓口でお問い合わせ下さい。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "26210",
+      "municipality_name": "八幡市",
+      "municipality_type": "市町村",
+      "heading_text": "26210　八幡市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "26210　八幡市",
+          "url": "https://www.city.yawata.kyoto.jp/0000001230.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.yawata.kyoto.jp/0000001230.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "（注）大規模な開発や建物建設等を計画される場合は、できる限り事前にご相談ください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "26211",
+      "municipality_name": "京田辺市",
+      "municipality_type": "市町村",
+      "heading_text": "26211　京田辺市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "26211　京田辺市",
+          "url": "https://www.city.kyotanabe.lg.jp/0000014391.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.kyotanabe.lg.jp/0000014391.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：様式等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "京田辺市内において、土木工事を行うときは、その場所が周知の埋蔵文化財包蔵地（遺跡）の範囲かどうか以下の方法で確認してください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "26212",
+      "municipality_name": "京丹後市",
+      "municipality_type": "市町村",
+      "heading_text": "26212　京丹後市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "26212　京丹後市",
+          "url": "https://www.city.kyotango.lg.jp/top/soshiki/kyoikuiinkai/bunkazaihogo/3/9/2909.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.kyotango.lg.jp/top/soshiki/kyoikuiinkai/bunkazaihogo/3/9/2909.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "まずは、教育委員会 文化財保存活用課までお問い合わせください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "26213",
+      "municipality_name": "南丹市",
+      "municipality_type": "市町村",
+      "heading_text": "26213　南丹市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "26213　南丹市",
+          "url": "https://www.city.nantan.kyoto.jp/www/town/126/007/000/index_72883.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.nantan.kyoto.jp/www/town/126/007/000/index_72883.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "住宅地図等に工事予定箇所を図示し、該当の住所および問合せ者の連絡先を明記して、"
+        }
+      ]
+    },
+    {
+      "municipality_code": "26214",
+      "municipality_name": "木津川市",
+      "municipality_type": "市町村",
+      "heading_text": "26214　木津川市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "26214　木津川市",
+          "url": "https://www.city.kizugawa.lg.jp/0000001555.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.kizugawa.lg.jp/0000001555.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "当課に直接お問い合わせいただくか、ホームページで遺跡地図を閲覧することができます。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "26303",
+      "municipality_name": "大山崎町",
+      "municipality_type": "市町村",
+      "heading_text": "26303　大山崎町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "26303　大山崎町",
+          "url": "https://www.town.oyamazaki.kyoto.jp/annai/kyoikuiinkai/bunkageijutsukakari/1624.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.town.oyamazaki.kyoto.jp/annai/kyoikuiinkai/bunkageijutsukakari/1624.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "埋蔵文化財の保護については、下記のファイルをご確認ください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "26322",
+      "municipality_name": "久御山町",
+      "municipality_type": "市町村",
+      "heading_text": "26322　久御山町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "26322　久御山町",
+          "url": "https://www.town.kumiyama.lg.jp/0000004999.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.town.kumiyama.lg.jp/0000004999.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "当課に直接お問い合わせいただくか、ホームページで遺跡地図を閲覧することができます。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "26343",
+      "municipality_name": "井手町",
+      "municipality_type": "市町村",
+      "heading_text": "26343　井手町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "26343　井手町",
+          "url": "https://www.town.ide.kyoto.jp/soshiki/kyouikuiinkai/syakaikyouiku/bunkazai/4585.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.town.ide.kyoto.jp/soshiki/kyouikuiinkai/syakaikyouiku/bunkazai/4585.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "井手町内において、開発事業や住宅建設などのために掘削を伴う工事や切土・盛土などの工事を行うときは、その場所が周知の埋蔵文化財包蔵地（遺跡）の範囲内であるかどうかを確認してください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "26344",
+      "municipality_name": "宇治田原町",
+      "municipality_type": "市町村",
+      "heading_text": "26344　宇治田原町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "26344　宇治田原町",
+          "url": "https://www.town.ujitawara.kyoto.jp/soshiki/shakaikyoikuka/bunka_sports/3/1083.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.town.ujitawara.kyoto.jp/soshiki/shakaikyoikuka/bunka_sports/3/1083.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "次の方法により工事範囲が遺跡に該当するか、確認してください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "26364",
+      "municipality_name": "笠置町",
+      "municipality_type": "市町村",
+      "heading_text": "26364　笠置町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.kasagi.lg.jp/m/",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "26365",
+      "municipality_name": "和束町",
+      "municipality_type": "市町村",
+      "heading_text": "26365　和束町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "26365　和束町",
+          "url": "https://www.town.wazuka.lg.jp/section/reiki/reiki_honbun/k122RG00000412.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.town.wazuka.lg.jp/section/reiki/reiki_honbun/k122RG00000412.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：例規・要綱等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "第31条 事業者は、文化財並びに埋蔵文化財が存在する土地、その周辺において開発行為を行う場合、事前に町教育委員会と協議しなければならない。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "26366",
+      "municipality_name": "精華町",
+      "municipality_type": "市町村",
+      "heading_text": "26366　精華町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "26366　精華町",
+          "url": "https://www.town.seika.kyoto.jp/kakuka/shogai/1/kannkoubunnka/2586.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.town.seika.kyoto.jp/kakuka/shogai/1/kannkoubunnka/2586.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "特に大規模な開発や建物建設の場合は、事前にご相談ください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "26367",
+      "municipality_name": "南山城村",
+      "municipality_type": "市町村",
+      "heading_text": "26367　南山城村",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "26367　南山城村",
+          "url": "https://www.vill.minamiyamashiro.lg.jp/reiki/reiki_honbun/k124RG00000322.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.vill.minamiyamashiro.lg.jp/reiki/reiki_honbun/k124RG00000322.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：例規等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "(10) 埋蔵文化財の所在の有無に関する回答の写し"
+        }
+      ]
+    },
+    {
+      "municipality_code": "26407",
+      "municipality_name": "京丹波町",
+      "municipality_type": "市町村",
+      "heading_text": "26407　京丹波町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.kyotamba.kyoto.jp/kakukakarasagasu/kyoikuiinkai_gakkokyoikuka/gyomuannai/3/3064.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "26463",
+      "municipality_name": "伊根町",
+      "municipality_type": "市町村",
+      "heading_text": "26463　伊根町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.ine.kyoto.jp/soshiki/kyoikuiinkai/2/index.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "26465",
+      "municipality_name": "与謝野町",
+      "municipality_type": "市町村",
+      "heading_text": "26465　与謝野町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "26465　与謝野町",
+          "url": "https://www.town.yosano.lg.jp/culture/art/cultural-property/entry_99/"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.town.yosano.lg.jp/culture/art/cultural-property/entry_99/",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "計画策定段階のなるべく早い時期に、用地が周知の埋蔵文化財包蔵地の範囲内かどうか確認をお願いします。"
+        }
+      ]
+    }
+  ],
+  "municipality_count": 26
+}

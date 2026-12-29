@@ -1,0 +1,906 @@
+{
+  "schema_version": "1.0",
+  "prefecture_code": "04",
+  "prefecture_name": "宮城県",
+  "region_block": "東北",
+  "source_title": "埋蔵文化財包蔵地照会記載例一覧",
+  "export_date": "2026-12-29",
+  "prefecture_materials": [
+    {
+      "kind": "prefecture_summary",
+      "text": "広域資料（既収集の要約）　県Web図　｜　範囲内・周辺での手続要否は必ず照会。手続不要の特例範囲を図示",
+      "links": [
+        {
+          "text": "広域資料（既収集の要約）　県Web図　｜　範囲内・周辺での手続要否は必ず照会。手続不要の特例範囲を図示",
+          "url": "https://www.pref.miyagi.jp/site/maizou/bunkazaimap.html"
+        }
+      ]
+    }
+  ],
+  "section_notes": [],
+  "municipalities": [
+    {
+      "municipality_code": "04100",
+      "municipality_name": "仙台市",
+      "municipality_type": "政令指定市",
+      "heading_text": "04100　仙台市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "04100　仙台市",
+          "url": "https://www.city.sendai.jp/chosachose/kurashi/manabu/kyoiku/inkai/bunkazai/bunkazai/maizo.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.sendai.jp/chosachose/kurashi/manabu/kyoiku/inkai/bunkazai/bunkazai/maizo.html",
+        "additional_check_url": "https://www.city.sendai.jp/chosachose/kurashi/manabu/kyoiku/inkai/bunkazai/bunkazai/maizo.html",
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "遺跡に該当するかどうかは、各区役所や図書館の文化財分布地図で確認するか、文化財課へお問い合わせ下さい。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "04202",
+      "municipality_name": "石巻市",
+      "municipality_type": "市町村",
+      "heading_text": "04202　石巻市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "04202　石巻市",
+          "url": "https://www.city.ishinomaki.lg.jp/cont/20102500/7621/7621.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.ishinomaki.lg.jp/cont/20102500/7621/7621.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "・包蔵地、隣接地も手続き等が必要となりますので、予定地が、遺跡の近くの場合は、相談してください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "04203",
+      "municipality_name": "塩竈市",
+      "municipality_type": "市町村",
+      "heading_text": "04203　塩竈市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "04203　塩竈市",
+          "url": "https://www.city.shiogama.miyagi.jp/uploaded/attachment/3759.pdf#page=1"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.shiogama.miyagi.jp/uploaded/attachment/3759.pdf#page=1",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：PDF"
+        },
+        {
+          "kind": "excerpt",
+          "text": "①宮城県ホームページ「宮城県遺跡地図情報」をご覧いただき確認してください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "04205",
+      "municipality_name": "気仙沼市",
+      "municipality_type": "市町村",
+      "heading_text": "04205　気仙沼市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "04205　気仙沼市",
+          "url": "https://www.kesennuma.miyagi.jp/edu/s166/010/010/010/001/20170121135405.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.kesennuma.miyagi.jp/edu/s166/010/010/010/001/20170121135405.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "「埋蔵文化財包蔵地確認依頼書」に必要事項を記入し、申請地が分かる地図（住宅地図等）をあわせて、市教育委員会窓口にお持ちいただくか、ファックス、メールで照会してください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "04206",
+      "municipality_name": "白石市",
+      "municipality_type": "市町村",
+      "heading_text": "04206　白石市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "04206　白石市",
+          "url": "https://www.city.shiroishi.miyagi.jp/soshiki/30/39090.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.shiroishi.miyagi.jp/soshiki/30/39090.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：様式等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "土地と埋蔵文化財との係わりについての確認願い [Wordファイル／22KB]"
+        }
+      ]
+    },
+    {
+      "municipality_code": "04207",
+      "municipality_name": "名取市",
+      "municipality_type": "市町村",
+      "heading_text": "04207　名取市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "04207　名取市",
+          "url": "https://www.city.natori.miyagi.jp/site/bunkazai/4542.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.natori.miyagi.jp/site/bunkazai/4542.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "遺跡の範囲内と隣接地で住宅建築・土木工事・土地造成工事などの開発を行う場合は、事前の手続きが必要です。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "04208",
+      "municipality_name": "角田市",
+      "municipality_type": "市町村",
+      "heading_text": "04208　角田市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "04208　角田市",
+          "url": "https://www.city.kakuda.lg.jp/soshiki/22/591.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.kakuda.lg.jp/soshiki/22/591.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "埋蔵文化財包蔵地（遺跡）かどうか、生涯学習課文化財保護係（角田市郷土資料館内）で照会してください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "04209",
+      "municipality_name": "多賀城市",
+      "municipality_type": "市町村",
+      "heading_text": "04209　多賀城市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "04209　多賀城市",
+          "url": "https://www.city.tagajo.miyagi.jp/maibun/shiseki/bunkazai/isekihakkutsu/iseki.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.tagajo.miyagi.jp/maibun/shiseki/bunkazai/isekihakkutsu/iseki.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "遺跡の位置や範囲をご覧になりたいときは、次の地図をご利用ください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "04211",
+      "municipality_name": "岩沼市",
+      "municipality_type": "市町村",
+      "heading_text": "04211　岩沼市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "04211　岩沼市",
+          "url": "https://www.city.iwanuma.miyagi.jp/kanko/bunkazai/maibun_process.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.iwanuma.miyagi.jp/kanko/bunkazai/maibun_process.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "なお、FAXは市民図書館と共用のため、必ず遺跡の照会であることを明記してください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "04212",
+      "municipality_name": "登米市",
+      "municipality_type": "市町村",
+      "heading_text": "04212　登米市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "04212　登米市",
+          "url": "https://www.city.tome.miyagi.jp/bunkazai/kurashi/kosodate/kyoikuinkai/shakaikyoiku/maizoubunkazai.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.tome.miyagi.jp/bunkazai/kurashi/kosodate/kyoikuinkai/shakaikyoiku/maizoubunkazai.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "埋蔵文化財包蔵地で、土木工事・建築工事等を行う場合は、教育委員会までご連絡ください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "04213",
+      "municipality_name": "栗原市",
+      "municipality_type": "市町村",
+      "heading_text": "04213　栗原市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "04213　栗原市",
+          "url": "https://www.kuriharacity.jp/w038/010/010/010/160/26198.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.kuriharacity.jp/w038/010/010/010/160/26198.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "遺跡の範囲を確認するには、文化財保護課（ページ下の問い合わせ先）へお問い合わせいただくか、次のリンク先のページから、最新の遺跡地図をご確認ください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "04214",
+      "municipality_name": "東松島市",
+      "municipality_type": "市町村",
+      "heading_text": "04214　東松島市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "04214　東松島市",
+          "url": "https://www.city.higashimatsushima.miyagi.jp/kurashi/manabu-tanoshimu/bunkazai/maizobunkazai.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.higashimatsushima.miyagi.jp/kurashi/manabu-tanoshimu/bunkazai/maizobunkazai.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "遺跡内や遺跡に隣接する土地で工事を行う場合、または遺跡に関わらず広大な範囲で工事を行う場合には、下記問い合わせ先へご相談ください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "04215",
+      "municipality_name": "大崎市",
+      "municipality_type": "市町村",
+      "heading_text": "04215　大崎市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "04215　大崎市",
+          "url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/kyoikuiinkaijimukyoku/bunkazaika/5/3103.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/kyoikuiinkaijimukyoku/bunkazaika/5/3103.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "照会の結果、事業地が遺跡の範囲に該当する場合に「2．工事概要確認」以降の手続きが必要です。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "04216",
+      "municipality_name": "富谷市",
+      "municipality_type": "市町村",
+      "heading_text": "04216　富谷市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "04216　富谷市",
+          "url": "https://www.tomiya-city.miyagi.jp/bunka/rekishi/minzoku/maizou2.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.tomiya-city.miyagi.jp/bunka/rekishi/minzoku/maizou2.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "事業地における遺跡とのかかわりについては、下記生涯学習課（民俗ギャラリー内）に最新の遺跡地図を備えておりますので、お気軽にお問い合わせください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "04301",
+      "municipality_name": "蔵王町",
+      "municipality_type": "市町村",
+      "heading_text": "04301　蔵王町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "04301　蔵王町",
+          "url": "https://www.town.zao.miyagi.jp/news/shinchaku_shougai/shougai_kouzi.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.town.zao.miyagi.jp/news/shinchaku_shougai/shougai_kouzi.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "工事等の計画にあたってはまず予定地が遺跡と関わりのある土地かどうかをご確認いただき、お早めに町教育委員会へご相談ください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "04302",
+      "municipality_name": "七ヶ宿町",
+      "municipality_type": "市町村",
+      "heading_text": "04302　七ヶ宿町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://town.shichikashuku.miyagi.jp/town/admin/upload_images/fc2a8d1989b5dc0ed4c6165fc07a1b5f96f8213c.pdf#page=58",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "04321",
+      "municipality_name": "大河原町",
+      "municipality_type": "市町村",
+      "heading_text": "04321　大河原町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "04321　大河原町",
+          "url": "https://www.town.ogawara.miyagi.jp/1796.htm"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.town.ogawara.miyagi.jp/1796.htm",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "そこで、その場所が遺跡（埋蔵文化財包蔵地）になっていないかどうかを確認するために、あらかじめ大河原町教育委員会生涯学習課にご相談、ご確認ください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "04322",
+      "municipality_name": "村田町",
+      "municipality_type": "市町村",
+      "heading_text": "04322　村田町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "04322　村田町",
+          "url": "https://www.town.murata.miyagi.jp/kosodate/bunkazai/machi_bunkazai/index.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.town.murata.miyagi.jp/kosodate/bunkazai/machi_bunkazai/index.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内・関連資料"
+        },
+        {
+          "kind": "excerpt",
+          "text": "埋蔵文化財地内の開発には届出が必要です。歴史みらい館事務局では、その場所が埋蔵文化財にかかるかの確認も行います。お気軽にご相談下さい。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "04323",
+      "municipality_name": "柴田町",
+      "municipality_type": "市町村",
+      "heading_text": "04323　柴田町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "04323　柴田町",
+          "url": "https://www.town.shibata.miyagi.jp/index.cfm/88%2C26980%2C202%2C418%2Chtml"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.town.shibata.miyagi.jp/index.cfm/88%2C26980%2C202%2C418%2Chtml",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "「家を建て替えるとき」「畑や田んぼなどを宅地とするとき」「上下水道工事で掘るとき」など、その場所が埋蔵文化財になっていないかどうかをしばたの郷土館に確認してください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "04324",
+      "municipality_name": "川崎町",
+      "municipality_type": "市町村",
+      "heading_text": "04324　川崎町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "04324　川崎町",
+          "url": "https://www.town.kawasaki.miyagi.jp/uploaded/attachment/966.pdf#page=7"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.town.kawasaki.miyagi.jp/uploaded/attachment/966.pdf#page=7",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：広報等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "貴重な文化財の保護と継承のためにも、次の開発行為等を計画する場合は、その土地への遺跡の有無について生涯学習課に事前に確認をお願いします。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "04341",
+      "municipality_name": "丸森町",
+      "municipality_type": "市町村",
+      "heading_text": "04341　丸森町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.marumori.miyagi.jp/town/detail.php?content=430",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "04361",
+      "municipality_name": "亘理町",
+      "municipality_type": "市町村",
+      "heading_text": "04361　亘理町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.watari.miyagi.jp/town/detail.php?content=740",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "04362",
+      "municipality_name": "山元町",
+      "municipality_type": "市町村",
+      "heading_text": "04362　山元町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "04362　山元町",
+          "url": "https://www.town.yamamoto.miyagi.jp/soshiki/20/23832.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.town.yamamoto.miyagi.jp/soshiki/20/23832.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "遺跡の範囲外と思われる場合であっても、必ず下記窓口まで照会いただくようお願いいたします。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "04401",
+      "municipality_name": "松島町",
+      "municipality_type": "市町村",
+      "heading_text": "04401　松島町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "04401　松島町",
+          "url": "https://www.town.miyagi-matsushima.lg.jp/page/1396.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.town.miyagi-matsushima.lg.jp/page/1396.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "既知の遺跡が無い場所であっても、大規模開発の場合は工事前に文化財担当者による踏査が必要となることがありますので、事前のご相談をお願いいたします。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "04404",
+      "municipality_name": "七ヶ浜町",
+      "municipality_type": "市町村",
+      "heading_text": "04404　七ヶ浜町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "04404　七ヶ浜町",
+          "url": "https://www.shichigahama.com/benricho/todokede/assets/%E5%9F%8B%E8%94%B5%E6%96%87%E5%8C%96%E8%B2%A1%E5%8C%85%E8%94%B5%E5%9C%B0%E3%83%BB%E7%89%B9%E5%88%A5%E5%90%8D%E5%8B%9D%E6%9D%BE%E5%B3%B6%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B%E7%94%B3%E8%AB%8B%E6%9B%B8%E5%85%BC%E5%9B%9E%E7%AD%94%E6%9B%B8%EF%BC%88R5%E5%B9%B44%E6%9C%88%E4%BB%A5%E9%99%8D%EF%BC%89.pdf#page=1"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.shichigahama.com/benricho/todokede/assets/%E5%9F%8B%E8%94%B5%E6%96%87%E5%8C%96%E8%B2%A1%E5%8C%85%E8%94%B5%E5%9C%B0%E3%83%BB%E7%89%B9%E5%88%A5%E5%90%8D%E5%8B%9D%E6%9D%BE%E5%B3%B6%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B%E7%94%B3%E8%AB%8B%E6%9B%B8%E5%85%BC%E5%9B%9E%E7%AD%94%E6%9B%B8%EF%BC%88R5%E5%B9%B44%E6%9C%88%E4%BB%A5%E9%99%8D%EF%BC%89.pdf#page=1",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：PDF"
+        },
+        {
+          "kind": "excerpt",
+          "text": "下記の場所において開発等の計画がありますので、埋蔵文化財包蔵地及び特別名勝松島に関する手続きの有無等を照会いたします。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "04406",
+      "municipality_name": "利府町",
+      "municipality_type": "市町村",
+      "heading_text": "04406　利府町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "04406　利府町",
+          "url": "https://www.town.rifu.miyagi.jp/gyosei/kurashi_tetsuzuki/todokede_shomei_shinsei/4/4394.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.town.rifu.miyagi.jp/gyosei/kurashi_tetsuzuki/todokede_shomei_shinsei/4/4394.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "遺跡の範囲に入らなくとも隣接している場合は協議が必要になる場合がありますので、その際はご相談ください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "04421",
+      "municipality_name": "大和町",
+      "municipality_type": "市町村",
+      "heading_text": "04421　大和町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "04421　大和町",
+          "url": "https://www.town.taiwa.miyagi.jp/material/files/group/25/9223.pdf#page=1"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.town.taiwa.miyagi.jp/material/files/group/25/9223.pdf#page=1",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：PDF"
+        },
+        {
+          "kind": "excerpt",
+          "text": "１．遺跡照会"
+        }
+      ]
+    },
+    {
+      "municipality_code": "04422",
+      "municipality_name": "大郷町",
+      "municipality_type": "市町村",
+      "heading_text": "04422　大郷町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "04422　大郷町",
+          "url": "https://www.town.miyagi-osato.lg.jp/soshiki/kaiyou/maizoubunkazai.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.town.miyagi-osato.lg.jp/soshiki/kaiyou/maizoubunkazai.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "事業計画地が埋蔵文化財包蔵地に該当しているかどうか、教育委員会に確認を行って下さい。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "04424",
+      "municipality_name": "大衡村",
+      "municipality_type": "市町村",
+      "heading_text": "04424　大衡村",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "04424　大衡村",
+          "url": "https://www.village.ohira.miyagi.jp/material/files/group/12/4266.pdf#page=17"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.village.ohira.miyagi.jp/material/files/group/12/4266.pdf#page=17",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：PDF"
+        },
+        {
+          "kind": "excerpt",
+          "text": "土木工事を行う場合、その予定地内に埋蔵文化財が所在するかどうか、教育委員会にお問い合わせください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "04444",
+      "municipality_name": "色麻町",
+      "municipality_type": "市町村",
+      "heading_text": "04444　色麻町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "04444　色麻町",
+          "url": "https://www.town.shikama.miyagi.jp/soshiki/shakai_kyoiku/8/462.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.town.shikama.miyagi.jp/soshiki/shakai_kyoiku/8/462.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内・関連資料"
+        },
+        {
+          "kind": "excerpt",
+          "text": "色麻町内の遺跡の分布・範囲は、教育委員会生涯学習課（農村環境改善センター内）か、宮城県文化財課ホームページ内の〖宮城県遺跡地図〗でご確認ください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "04445",
+      "municipality_name": "加美町",
+      "municipality_type": "市町村",
+      "heading_text": "04445　加美町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.kami.miyagi.jp/material/files/group/42/r07-k-04-0918.pdf#page=44",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "04501",
+      "municipality_name": "涌谷町",
+      "municipality_type": "市町村",
+      "heading_text": "04501　涌谷町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.wakuya.miyagi.jp/gyose/kakuka/gakushu/index.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "04505",
+      "municipality_name": "美里町",
+      "municipality_type": "市町村",
+      "heading_text": "04505　美里町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "04505　美里町",
+          "url": "https://www.town.misato.miyagi.jp/10shisetu/tosyo/2013-0611-1326-20.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.town.misato.miyagi.jp/10shisetu/tosyo/2013-0611-1326-20.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "開発等の計画立案を行うときに、教育委員会教育総務課文化財係で埋蔵文化財の確認を必ず行ってください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "04581",
+      "municipality_name": "女川町",
+      "municipality_type": "市町村",
+      "heading_text": "04581　女川町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.onagawa.miyagi.jp/pdf/kyoiku/r01_iinkai_hyoka.pdf#page=54",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "04606",
+      "municipality_name": "南三陸町",
+      "municipality_type": "市町村",
+      "heading_text": "04606　南三陸町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.minamisanriku.miyagi.jp/soshiki/1014/12/1/1410.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    }
+  ],
+  "municipality_count": 35
+}

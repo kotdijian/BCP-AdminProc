@@ -1,0 +1,958 @@
+{
+  "schema_version": "1.0",
+  "prefecture_code": "14",
+  "prefecture_name": "神奈川県",
+  "region_block": "関東",
+  "source_title": "埋蔵文化財包蔵地照会記載例一覧",
+  "export_date": "2026-12-29",
+  "prefecture_materials": [],
+  "section_notes": [],
+  "municipalities": [
+    {
+      "municipality_code": "14100",
+      "municipality_name": "横浜市",
+      "municipality_type": "政令指定市",
+      "heading_text": "14100　横浜市",
+      "heading_status": null,
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.city.yokohama.lg.jp/kurashi/kyodo-manabi/bunkazai/maizou.html",
+        "additional_check_url": "https://www.city.yokohama.lg.jp/kurashi/kyodo-manabi/bunkazai/maizou.html",
+        "source_status": "本文"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "埋蔵文化財の確認・手続　横浜市",
+          "links": [
+            {
+              "text": "埋蔵文化財の確認・手続　横浜市",
+              "url": "https://www.city.yokohama.lg.jp/kurashi/kyodo-manabi/bunkazai/maizou.html"
+            }
+          ]
+        },
+        {
+          "kind": "excerpt",
+          "text": "◎埋蔵文化財は、これまで「横浜市文化財地図」（冊子）で確認していただいてましたが、HP上で確認できるようになりました。〔略〕是非ご利用ください。〔略〕⇒横浜市行政地図情報提供システム（外部サイト） 掲載マップ一覧の中から、「文化財ハマＳｉｔｅ」を選択してください。〔略〕ご不明な点は生涯学習文化財課文化財係までお問い合わせください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "14130",
+      "municipality_name": "川崎市",
+      "municipality_type": "政令指定市",
+      "heading_text": "14130　川崎市",
+      "heading_status": null,
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.city.kawasaki.jp/880/page/0000168111.html",
+        "additional_check_url": "https://www.city.kawasaki.jp/880/page/0000033878.html",
+        "source_status": "本文"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "川崎市教育委員会 : 〖重要〗周知の埋蔵文化財包蔵地内において土木工事等を実施する場合",
+          "links": [
+            {
+              "text": "川崎市教育委員会 : 〖重要〗周知の埋蔵文化財包蔵地内において土木工事等を実施する場合",
+              "url": "https://www.city.kawasaki.jp/880/page/0000168111.html"
+            }
+          ]
+        },
+        {
+          "kind": "excerpt",
+          "text": "）や、川崎市都市計画インターネット提供サービス『ガイドマップかわさき外部リンク』等で確認してください。〔略〕また届出・通知の提出前に遺跡現存の有無を確認するため、教育委員会による試掘調査の実施が必要となる場合がありますので、できるだけ早い段階での確認と協議をお願いします。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "14150",
+      "municipality_name": "相模原市",
+      "municipality_type": "政令指定市",
+      "heading_text": "14150　相模原市",
+      "heading_status": null,
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.city.sagamihara.kanagawa.jp/kankou/bunka/1022295/bunkazai/1010287.html",
+        "additional_check_url": "https://www.city.sagamihara.kanagawa.jp/kankou/bunka/1022295/bunkazai/1010287.html",
+        "source_status": "本文"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "埋蔵文化財の保護と開発行為等との調整｜相模原市",
+          "links": [
+            {
+              "text": "埋蔵文化財の保護と開発行為等との調整｜相模原市",
+              "url": "https://www.city.sagamihara.kanagawa.jp/kankou/bunka/1022295/bunkazai/1010287.html"
+            }
+          ]
+        },
+        {
+          "kind": "excerpt",
+          "text": "遺跡分布地図は相模原市教育委員会（以下、「市教育委員会」という）の文化財課の他にwebサイト「さがみはら地図情報」でも閲覧できますが、事業予定地が周知の埋蔵文化財包蔵地に該当するか否かを確認する場合は必ず文化財課にお問い合わせください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "14201",
+      "municipality_name": "横須賀市",
+      "municipality_type": "市町村",
+      "heading_text": "14201　横須賀市",
+      "heading_status": null,
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.city.yokosuka.kanagawa.jp/8120/bunkazai/bunkazai7.html",
+        "additional_check_url": null,
+        "source_status": "本文"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "横須賀市内の埋蔵文化財｜横須賀市",
+          "links": [
+            {
+              "text": "横須賀市内の埋蔵文化財｜横須賀市",
+              "url": "https://www.city.yokosuka.kanagawa.jp/8120/bunkazai/bunkazai7.html"
+            }
+          ]
+        },
+        {
+          "kind": "excerpt",
+          "text": "市内で土木工事等を計画している方は、事業計画地に「周囲の埋蔵文化財包蔵地」が所在しているかどうかご確認ください。〔略〕次の方法で確認できます。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "14203",
+      "municipality_name": "平塚市",
+      "municipality_type": "市町村",
+      "heading_text": "14203　平塚市",
+      "heading_status": null,
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.city.hiratsuka.kanagawa.jp/bunka/page-c_01237.html",
+        "additional_check_url": null,
+        "source_status": "本文"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "埋蔵文化財の取扱い | 平塚市",
+          "links": [
+            {
+              "text": "埋蔵文化財の取扱い | 平塚市",
+              "url": "https://www.city.hiratsuka.kanagawa.jp/bunka/page-c_01237.html"
+            }
+          ]
+        },
+        {
+          "kind": "excerpt",
+          "text": "事業の種類・規模等によらず土木工事等を計画されたときは、その予定地が埋蔵文化財の保護措置が必要な地域なのかどうか、事前に市教育委員会社会教育課に照会していただく必要があります。〔略〕平塚市では、周知の埋蔵文化財包蔵地の縁辺から100mの範囲を、遺跡に隣接する地域「隣接地」として、埋蔵文化財に関する事前協議の対象としております（「平塚市まちづくり条例 第50条 別表第2」「平塚市まちづくり条例施行規則 第55条」参照）。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "14204",
+      "municipality_name": "鎌倉市",
+      "municipality_type": "市町村",
+      "heading_text": "14204　鎌倉市",
+      "heading_status": null,
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.city.kamakura.kanagawa.jp/qa/juutaku/kenchiku/juutaku0106n.html",
+        "additional_check_url": null,
+        "source_status": "本文"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "鎌倉市／埋蔵文化財の取り扱いについて知りたい。",
+          "links": [
+            {
+              "text": "鎌倉市／埋蔵文化財の取り扱いについて知りたい。",
+              "url": "https://www.city.kamakura.kanagawa.jp/qa/juutaku/kenchiku/juutaku0106n.html"
+            }
+          ]
+        },
+        {
+          "kind": "excerpt",
+          "text": "また、計画によっては、事前に発掘調査が必要になる場合がありますので、まずは、計画図面等をお持ちになり、文化財課にご相談ください。〔略〕計画地が史跡に含まれる場合は、お早めに文化財課史跡担当までご相談ください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "14205",
+      "municipality_name": "藤沢市",
+      "municipality_type": "市町村",
+      "heading_text": "14205　藤沢市",
+      "heading_status": null,
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.city.fujisawa.kanagawa.jp/bunkazai/documents/map.html",
+        "additional_check_url": null,
+        "source_status": "本文"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "埋蔵文化財にかかる手続きについて｜藤沢市",
+          "links": [
+            {
+              "text": "埋蔵文化財にかかる手続きについて｜藤沢市",
+              "url": "https://www.city.fujisawa.kanagawa.jp/bunkazai/documents/map.html"
+            }
+          ]
+        },
+        {
+          "kind": "excerpt",
+          "text": "埋蔵文化財包蔵地の範囲については、ふじさわキュンマップ（関連リンク参照）で公開しています。埋蔵文化財包蔵地の範囲は随時変動しておりますので、事業計画のできるだけ早い段階で必ずご確認いただき、包蔵地に該当している場合はお早めにご相談くださいますようお願いいたします。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "14206",
+      "municipality_name": "小田原市",
+      "municipality_type": "市町村",
+      "heading_text": "14206　小田原市",
+      "heading_status": null,
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/maizoubunkazai/maibuntoriatsukai.html",
+        "additional_check_url": null,
+        "source_status": "本文"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "小田原市 | 埋蔵文化財の取り扱いについて",
+          "links": [
+            {
+              "text": "小田原市 | 埋蔵文化財の取り扱いについて",
+              "url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/maizoubunkazai/maibuntoriatsukai.html"
+            }
+          ]
+        },
+        {
+          "kind": "excerpt",
+          "text": "市内で住宅の建築や開発等を計画する前には、事前に文化財課で埋蔵文化財の所在の有無についての照会をお願いします。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "14207",
+      "municipality_name": "茅ヶ崎市",
+      "municipality_type": "市町村",
+      "heading_text": "14207　茅ヶ崎市",
+      "heading_status": null,
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.city.chigasaki.kanagawa.jp/shinseisho/culture/1002155.html",
+        "additional_check_url": null,
+        "source_status": "本文"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "埋蔵文化財発掘の届出書式｜茅ヶ崎市",
+          "links": [
+            {
+              "text": "埋蔵文化財発掘の届出書式｜茅ヶ崎市",
+              "url": "https://www.city.chigasaki.kanagawa.jp/shinseisho/culture/1002155.html"
+            }
+          ]
+        },
+        {
+          "kind": "excerpt",
+          "text": "この遺跡一覧は、文化財保護法第93条に基づく届出に記載の必要な遺跡内容を一覧にしたものです。詳細な遺跡の所在地等につきましては、恐れ入りますが社会教育課までお問い合わせください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "14208",
+      "municipality_name": "逗子市",
+      "municipality_type": "市町村",
+      "heading_text": "14208　逗子市",
+      "heading_status": null,
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.city.zushi.kanagawa.jp/_res/projects/default_project/_page_/001/009/107/20260107001.pdf#page=4",
+        "additional_check_url": null,
+        "source_status": "本文"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "埋蔵文化財の取扱いについては、文化財保護法、神奈川県文化財保護条例",
+          "links": [
+            {
+              "text": "埋蔵文化財の取扱いについては、文化財保護法、神奈川県文化財保護条例",
+              "url": "https://www.city.zushi.kanagawa.jp/_res/projects/default_project/_page_/001/009/107/20260107001.pdf#page=4"
+            }
+          ]
+        },
+        {
+          "kind": "excerpt",
+          "text": "該当有無の照会"
+        }
+      ]
+    },
+    {
+      "municipality_code": "14210",
+      "municipality_name": "三浦市",
+      "municipality_type": "市町村",
+      "heading_text": "14210　三浦市",
+      "heading_status": null,
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.city.miura.kanagawa.jp/material/files/group/17/dumenntuduri.pdf#page=2",
+        "additional_check_url": null,
+        "source_status": "本文"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "埋蔵文化財の所在の有無及びその取り扱いについて（照会）　その２",
+          "links": [
+            {
+              "text": "埋蔵文化財の所在の有無及びその取り扱いについて（照会）　その２",
+              "url": "https://www.city.miura.kanagawa.jp/material/files/group/17/dumenntuduri.pdf#page=2"
+            }
+          ]
+        },
+        {
+          "kind": "excerpt",
+          "text": "埋蔵文化財の所在の有無及びその取り扱いについて（照会） その２ 「埋蔵文化財の所在の有無及びその取り扱いについて（照会）」を「1部」一番上にします。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "14211",
+      "municipality_name": "秦野市",
+      "municipality_type": "市町村",
+      "heading_text": "14211　秦野市",
+      "heading_status": null,
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.city.hadano.kanagawa.jp/soshiki/4/1019/8/5/6/3033.html",
+        "additional_check_url": null,
+        "source_status": "本文"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "周知の埋蔵文化財包蔵地(遺跡地図)／秦野市公式ホームページ",
+          "links": [
+            {
+              "text": "周知の埋蔵文化財包蔵地(遺跡地図)／秦野市公式ホームページ",
+              "url": "https://www.city.hadano.kanagawa.jp/soshiki/4/1019/8/5/6/3033.html"
+            }
+          ]
+        },
+        {
+          "kind": "excerpt",
+          "text": "周知の埋蔵文化財包蔵地及びその隣接地の確認は、ホームページ上で確認できます。〔略〕遺跡地図は不定期に変更されます。〔略〕周知の埋蔵文化財包蔵地に入っているかどうか判断しづらい場合は、〖生涯学習課文化財市史担当〗へお問い合わせください。〔略〕窓口（注釈）若しくはファクスにて、周知の埋蔵文化財包蔵地の照会を行っています。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "14212",
+      "municipality_name": "厚木市",
+      "municipality_type": "市町村",
+      "heading_text": "14212　厚木市",
+      "heading_status": null,
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.city.atsugi.kanagawa.jp/shinseisho/kanko/10852.html",
+        "additional_check_url": null,
+        "source_status": "本文"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "埋蔵文化財の申請手続／厚木市",
+          "links": [
+            {
+              "text": "埋蔵文化財の申請手続／厚木市",
+              "url": "https://www.city.atsugi.kanagawa.jp/shinseisho/kanko/10852.html"
+            }
+          ]
+        },
+        {
+          "kind": "excerpt",
+          "text": "また、ファックス、お問い合わせフォーム、メールでの問合せも可能です。〔略〕メールアドレスはページ下の「埋蔵文化財に関するよくある質問」のファイルを参照ください。〔略〕いずれも、照会したい場所の地図、地番と回答連絡先を明記するようお願いいたします。〔略〕ただし、回答につきましては、お電話でのみ行わせていただきますので御了承ください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "14213",
+      "municipality_name": "大和市",
+      "municipality_type": "市町村",
+      "heading_text": "14213　大和市",
+      "heading_status": null,
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.city.yamato.lg.jp/gyosei/soshik/2017/yokuarushitsumon_kaitoshu/12481.html",
+        "additional_check_url": null,
+        "source_status": "本文"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "埋蔵文化財の取扱について教えてください。／大和市",
+          "links": [
+            {
+              "text": "埋蔵文化財の取扱について教えてください。／大和市",
+              "url": "https://www.city.yamato.lg.jp/gyosei/soshik/2017/yokuarushitsumon_kaitoshu/12481.html"
+            }
+          ]
+        },
+        {
+          "kind": "excerpt",
+          "text": "埋蔵文化財包蔵地に該当するかどうかは、神奈川県で作成した「周知の埋蔵文化財包蔵地」を基に、市内の埋蔵文化財包蔵地を網羅した「遺跡地図」を作成していますので、文化振興課市史・文化財担当の窓口や図書館等でご確認ください。〔略〕「遺跡地図」は毎年変更･増補があるため、文化振興課市史・文化財担当と相談しながら閲覧することをお勧めします。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "14214",
+      "municipality_name": "伊勢原市",
+      "municipality_type": "市町村",
+      "heading_text": "14214　伊勢原市",
+      "heading_status": null,
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.city.isehara.kanagawa.jp/bunkazai/docs/2012100400305/",
+        "additional_check_url": null,
+        "source_status": "本文"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "埋蔵文化財取扱い事務の流れ | 伊勢原市",
+          "links": [
+            {
+              "text": "埋蔵文化財取扱い事務の流れ | 伊勢原市",
+              "url": "https://www.city.isehara.kanagawa.jp/bunkazai/docs/2012100400305/"
+            }
+          ]
+        },
+        {
+          "kind": "excerpt",
+          "text": "市内で土木工事等を計画されている方は、その場所が遺跡分布地図に記載されている「埋蔵文化財包蔵地」（以下、遺跡）の範囲内であるかどうかを照会してください。〔略〕「土木工事等予定地内における埋蔵文化財包蔵地の有無について（照会）」という所定の用紙に、場所・範囲を明示した地図を付けて提出してください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "14215",
+      "municipality_name": "海老名市",
+      "municipality_type": "市町村",
+      "heading_text": "14215　海老名市",
+      "heading_status": null,
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.city.ebina.kanagawa.jp/shisei/profile/tankyusha/maizo/1000710.html",
+        "additional_check_url": null,
+        "source_status": "本文"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "土木工事等を行う際の埋蔵文化財に係る手続きについて｜海老名市公式ウェブサイト",
+          "links": [
+            {
+              "text": "土木工事等を行う際の埋蔵文化財に係る手続きについて｜海老名市公式ウェブサイト",
+              "url": "https://www.city.ebina.kanagawa.jp/shisei/profile/tankyusha/maizo/1000710.html"
+            }
+          ]
+        },
+        {
+          "kind": "excerpt",
+          "text": "まずは、土木工事等の計画地が埋蔵文化財包蔵地内に該当するか、該当しないかを教育総務課文化財係（こどもセンター2階 海老名市中新田377）で確認してください。(1．事前照会等） 工事等の予定地が埋蔵文化包蔵地に近接している場合は、教育総務課文化財係で確認してください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "14216",
+      "municipality_name": "座間市",
+      "municipality_type": "市町村",
+      "heading_text": "14216　座間市",
+      "heading_status": null,
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.city.zama.kanagawa.jp/bunkasports/bunkazai/maizou/1003307.html",
+        "additional_check_url": null,
+        "source_status": "本文"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "埋蔵文化財包蔵地｜座間市ホームページ",
+          "links": [
+            {
+              "text": "埋蔵文化財包蔵地｜座間市ホームページ",
+              "url": "https://www.city.zama.kanagawa.jp/bunkasports/bunkazai/maizou/1003307.html"
+            }
+          ]
+        },
+        {
+          "kind": "excerpt",
+          "text": "1. 「分布地図」および「一覧」は、これまでに知られていない遺跡が新たに発見されたときは変更することがありますので、市内で土木工事や開発行為など掘削工事を行う場合は、必ず担当窓口までご確認ください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "14217",
+      "municipality_name": "南足柄市",
+      "municipality_type": "市町村",
+      "heading_text": "14217　南足柄市",
+      "heading_status": null,
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.city.minamiashigara.kanagawa.jp/kurashi/manabi/bunka/bunkazai_maizou.html",
+        "additional_check_url": null,
+        "source_status": "本文"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "文化財(埋蔵文化財発掘の届出) | 南足柄市",
+          "links": [
+            {
+              "text": "文化財(埋蔵文化財発掘の届出) | 南足柄市",
+              "url": "https://www.city.minamiashigara.kanagawa.jp/kurashi/manabi/bunka/bunkazai_maizou.html"
+            }
+          ]
+        },
+        {
+          "kind": "excerpt",
+          "text": "したがって、土木工事等を行う場合には、事前に南足柄市文化スポーツ課にて埋蔵文化財の所在の有無をご確認ください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "14218",
+      "municipality_name": "綾瀬市",
+      "municipality_type": "市町村",
+      "heading_text": "14218　綾瀬市",
+      "heading_status": null,
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.city.ayase.kanagawa.jp/shigoto_sangyo_machizukuri/sumai_kenchiku/11135.html",
+        "additional_check_url": null,
+        "source_status": "本文"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "周知の埋蔵文化財包蔵地の取扱いについて／綾瀬市",
+          "links": [
+            {
+              "text": "周知の埋蔵文化財包蔵地の取扱いについて／綾瀬市",
+              "url": "https://www.city.ayase.kanagawa.jp/shigoto_sangyo_machizukuri/sumai_kenchiku/11135.html"
+            }
+          ]
+        },
+        {
+          "kind": "excerpt",
+          "text": "綾瀬市内で開発や建築等の土木工事を行う際は、計画予定地が周知の埋蔵文化財包蔵地（遺跡）に該当しているかどうかご確認ください。〔略〕遺跡分布地図は、生涯学習課窓口(市役所事務棟5階)にて閲覧できます。〔略〕また、遺跡分布地図については、PDF版でもご覧いただけます。〔略〕開発や建築等の土木工事を行う際は、必ず生涯学習課にてご確認ください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "14301",
+      "municipality_name": "葉山町",
+      "municipality_type": "市町村",
+      "heading_text": "14301　葉山町",
+      "heading_status": null,
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.hayama.lg.jp/material/files/group/23/68416605.pdf#page=1",
+        "additional_check_url": null,
+        "source_status": "本文"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "土木工事等の実施に関する埋蔵文化財の取扱いについて",
+          "links": [
+            {
+              "text": "土木工事等の実施に関する埋蔵文化財の取扱いについて",
+              "url": "https://www.town.hayama.lg.jp/material/files/group/23/68416605.pdf#page=1"
+            }
+          ]
+        },
+        {
+          "kind": "excerpt",
+          "text": "○ 土木工事等を計画している場所が葉山町遺跡分布地図に記載されている「埋蔵文化財包蔵地（遺跡）」の範囲内であるかどうかを照会してください。〔略〕○ 照会は、照会地の土地所有者でなくとも可能です。〔略〕土地取引、鑑定など、工事計画がなくても照会できます。〔略〕電話での問合せは誤解を招くおそれがありますのでご遠慮ください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "14321",
+      "municipality_name": "寒川町",
+      "municipality_type": "市町村",
+      "heading_text": "14321　寒川町",
+      "heading_status": null,
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.samukawa.kanagawa.jp/soshiki/kyoiku/shogaigakushu/shogaigakushu/info/bunkazai/1361179710625.html",
+        "additional_check_url": null,
+        "source_status": "本文"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "埋蔵文化財の届出、遺跡地図に関するお知らせ／寒川町ホームページ",
+          "links": [
+            {
+              "text": "埋蔵文化財の届出、遺跡地図に関するお知らせ／寒川町ホームページ",
+              "url": "https://www.town.samukawa.kanagawa.jp/soshiki/kyoiku/shogaigakushu/shogaigakushu/info/bunkazai/1361179710625.html"
+            }
+          ]
+        },
+        {
+          "kind": "excerpt",
+          "text": "＊埋蔵文化財包蔵地（遺跡地図）につきましてはweb上からは確認できません。〔略〕担当直接、又は下段連絡先に電話、ファクス、メールフォームでのお問い合わせをお願いします。〔略〕（必ず代理人等の連絡先の明記をお願いします。〔略〕最新の情報を生涯学習課生涯学習担当まで確認するようご注意下さい。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "14341",
+      "municipality_name": "大磯町",
+      "municipality_type": "市町村",
+      "heading_text": "14341　大磯町",
+      "heading_status": null,
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.oiso.kanagawa.jp/bunka_sports/bunka/culture/1449622688730.html",
+        "additional_check_url": null,
+        "source_status": "本文"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "埋蔵文化財の取り扱いについて／大磯町ホームページ",
+          "links": [
+            {
+              "text": "埋蔵文化財の取り扱いについて／大磯町ホームページ",
+              "url": "https://www.town.oiso.kanagawa.jp/bunka_sports/bunka/culture/1449622688730.html"
+            }
+          ]
+        },
+        {
+          "kind": "excerpt",
+          "text": "1 原則、生涯学習課（大磯町立図書館１階事務室：大磯町大磯992）の窓口で周知の埋蔵文化財包蔵地を確認してください。〔略〕送付された地図を文化財担当が埋蔵文化財包蔵地に該当するかどうかを確認し、問い合わせ先へ電話にて回答いたします。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "14342",
+      "municipality_name": "二宮町",
+      "municipality_type": "市町村",
+      "heading_text": "14342　二宮町",
+      "heading_status": null,
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.ninomiya.kanagawa.jp/0000000405.html",
+        "additional_check_url": null,
+        "source_status": "本文"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "埋蔵文化財の届出 | 二宮町",
+          "links": [
+            {
+              "text": "埋蔵文化財の届出 | 二宮町",
+              "url": "https://www.town.ninomiya.kanagawa.jp/0000000405.html"
+            }
+          ]
+        },
+        {
+          "kind": "excerpt",
+          "text": "まず、工事予定地が埋蔵文化財包蔵地内かどうか町へご確認ください。 生涯学習課までご連絡ください。連絡先は以下のとおりです。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "14361",
+      "municipality_name": "中井町",
+      "municipality_type": "市町村",
+      "heading_text": "14361　中井町",
+      "heading_status": null,
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.nakai.kanagawa.jp/soshiki/shogaigakushukashogaigakushuhan/kakushushinsei_boshu/1695.html",
+        "additional_check_url": null,
+        "source_status": "本文"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "埋蔵文化財について（発掘の届出、包蔵地の照会など）／神奈川県中井町役場",
+          "links": [
+            {
+              "text": "埋蔵文化財について（発掘の届出、包蔵地の照会など）／神奈川県中井町役場",
+              "url": "https://www.town.nakai.kanagawa.jp/soshiki/shogaigakushukashogaigakushuhan/kakushushinsei_boshu/1695.html"
+            }
+          ]
+        },
+        {
+          "kind": "excerpt",
+          "text": "・当ホームページ上で公開されている遺跡分布地図は、あくまでも利用者に中井町内の埋蔵文化財包蔵地を閲覧していただき、状況確認の目安としていただくためのものであり、開発等による土木工事に伴い、事業予定地が周知の埋蔵文化財包蔵地に該当するか否かを確認する場合は必ず生涯学習課へお問い合わせください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "14362",
+      "municipality_name": "大井町",
+      "municipality_type": "市町村",
+      "heading_text": "14362　大井町",
+      "heading_status": null,
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.oi.kanagawa.jp/soshiki/16/maizoubunkazai.html",
+        "additional_check_url": null,
+        "source_status": "本文"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "埋蔵文化財について（発掘の届出、包蔵地の照会など） - 神奈川県大井町ホームページ",
+          "links": [
+            {
+              "text": "埋蔵文化財について（発掘の届出、包蔵地の照会など） - 神奈川県大井町ホームページ",
+              "url": "https://www.town.oi.kanagawa.jp/soshiki/16/maizoubunkazai.html"
+            }
+          ]
+        },
+        {
+          "kind": "excerpt",
+          "text": "埋蔵文化財包蔵地に該当するかどうかは、生涯学習課の窓口で確認することができます。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "14363",
+      "municipality_name": "松田町",
+      "municipality_type": "市町村",
+      "heading_text": "14363　松田町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://town.matsuda.kanagawa.jp/soshiki/1-2.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認・関連資料"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "松田町 - 松田町公式ホームページ",
+          "links": [
+            {
+              "text": "松田町 - 松田町公式ホームページ",
+              "url": "https://town.matsuda.kanagawa.jp/soshiki/1-2.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "municipality_code": "14364",
+      "municipality_name": "山北町",
+      "municipality_type": "市町村",
+      "heading_text": "14364　山北町",
+      "heading_status": null,
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.yamakita.kanagawa.jp/cmsfiles/contents/0000005/5784/20220830_syoukai.pdf#page=1",
+        "additional_check_url": null,
+        "source_status": "本文"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "山北町教育委員会 生涯学習課 行",
+          "links": [
+            {
+              "text": "山北町教育委員会 生涯学習課 行",
+              "url": "https://www.town.yamakita.kanagawa.jp/cmsfiles/contents/0000005/5784/20220830_syoukai.pdf#page=1"
+            }
+          ]
+        },
+        {
+          "kind": "excerpt",
+          "text": "埋蔵文化財包蔵地の照会 ※照会対象区域がわかる地図を添付してください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "14366",
+      "municipality_name": "開成町",
+      "municipality_type": "市町村",
+      "heading_text": "14366　開成町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.kaisei.kanagawa.jp/Info/50",
+        "additional_check_url": null,
+        "source_status": "照会文未確認・関連資料"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "- 神奈川県足柄上郡開成町 - - 神奈川県足柄上郡開成町 -開成町教育委員会",
+          "links": [
+            {
+              "text": "- 神奈川県足柄上郡開成町 - - 神奈川県足柄上郡開成町 -開成町教育委員会",
+              "url": "https://www.town.kaisei.kanagawa.jp/Info/50"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "municipality_code": "14382",
+      "municipality_name": "箱根町",
+      "municipality_type": "市町村",
+      "heading_text": "14382　箱根町",
+      "heading_status": null,
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.hakone.kanagawa.jp/www/contents/1100000002254/index.html",
+        "additional_check_url": null,
+        "source_status": "本文"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "埋蔵文化財包蔵地にかかる事務手続きの流れ | 箱根町",
+          "links": [
+            {
+              "text": "埋蔵文化財包蔵地にかかる事務手続きの流れ | 箱根町",
+              "url": "https://www.town.hakone.kanagawa.jp/www/contents/1100000002254/index.html"
+            }
+          ]
+        },
+        {
+          "kind": "excerpt",
+          "text": "※届出にあたっては事前に生涯学習課までご相談ください。 開発箇所が埋蔵文化財包蔵地に該当するか否か照会する（箱根町埋蔵文化財包蔵地一覧）"
+        }
+      ]
+    },
+    {
+      "municipality_code": "14383",
+      "municipality_name": "真鶴町",
+      "municipality_type": "市町村",
+      "heading_text": "14383　真鶴町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.manazuru.kanagawa.jp/material/files/group/28/20230501_kouhou.pdf#page=3",
+        "additional_check_url": null,
+        "source_status": "照会文未確認・関連資料"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "問い合わせ",
+          "links": [
+            {
+              "text": "問い合わせ",
+              "url": "https://www.town.manazuru.kanagawa.jp/material/files/group/28/20230501_kouhou.pdf#page=3"
+            }
+          ]
+        },
+        {
+          "kind": "excerpt",
+          "text": "〔関連記載〕| まちづくり情報 | 埋蔵文化財 |"
+        }
+      ]
+    },
+    {
+      "municipality_code": "14384",
+      "municipality_name": "湯河原町",
+      "municipality_type": "市町村",
+      "heading_text": "14384　湯河原町",
+      "heading_status": null,
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.yugawara.kanagawa.jp/soshiki/24/14208.html",
+        "additional_check_url": null,
+        "source_status": "本文"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "各種申請書 - 四季彩のまち湯河原公式ホームページ",
+          "links": [
+            {
+              "text": "各種申請書 - 四季彩のまち湯河原公式ホームページ",
+              "url": "https://www.town.yugawara.kanagawa.jp/soshiki/24/14208.html"
+            }
+          ]
+        },
+        {
+          "kind": "excerpt",
+          "text": "埋蔵文化財包蔵地域確認申請書"
+        }
+      ]
+    },
+    {
+      "municipality_code": "14401",
+      "municipality_name": "愛川町",
+      "municipality_type": "市町村",
+      "heading_text": "14401　愛川町",
+      "heading_status": null,
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.aikawa.kanagawa.jp/sports_bunka/bunka/bunkazaihogo/15664.html",
+        "additional_check_url": null,
+        "source_status": "本文"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "埋蔵文化財の届出 申請書／愛川町ホームページ",
+          "links": [
+            {
+              "text": "埋蔵文化財の届出 申請書／愛川町ホームページ",
+              "url": "https://www.town.aikawa.kanagawa.jp/sports_bunka/bunka/bunkazaihogo/15664.html"
+            }
+          ]
+        },
+        {
+          "kind": "excerpt",
+          "text": "土木工事等を行う土地が、埋蔵文化財包蔵地の範囲に含まれているかどうかについては、町教育委員会スポーツ・文化振興課に確認してください。〔略〕また、該当する土地が分かる図面（地図）と地番、連絡先等をファクスで送っていただく形での、確認も可能です。〔略〕（電話での問い合わせは、回答致しかねます。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "14402",
+      "municipality_name": "清川村",
+      "municipality_type": "市町村",
+      "heading_text": "14402　清川村（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.kiyokawa.kanagawa.jp/mobile/5/5/1270.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認・関連資料"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "文化財保護",
+          "links": [
+            {
+              "text": "文化財保護",
+              "url": "https://www.town.kiyokawa.kanagawa.jp/mobile/5/5/1270.html"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "municipality_count": 33
+}

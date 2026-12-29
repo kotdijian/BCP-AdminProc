@@ -1,0 +1,584 @@
+{
+  "schema_version": "1.0",
+  "prefecture_code": "45",
+  "prefecture_name": "宮崎県",
+  "region_block": "九州",
+  "source_title": "埋蔵文化財包蔵地照会記載例一覧",
+  "export_date": "2026-12-29",
+  "prefecture_materials": [
+    {
+      "kind": "prefecture_summary",
+      "text": "広域資料（既収集の要約）　届出資料　｜　県の届出案内。一般照会の対象や全県の包蔵地公開は未確認",
+      "links": [
+        {
+          "text": "広域資料（既収集の要約）　届出資料　｜　県の届出案内。一般照会の対象や全県の包蔵地公開は未確認",
+          "url": "https://www.pref.miyazaki.lg.jp/documents/101521/101521_20250813181854-1.pdf#page=2"
+        }
+      ]
+    }
+  ],
+  "section_notes": [],
+  "municipalities": [
+    {
+      "municipality_code": "45201",
+      "municipality_name": "宮崎市",
+      "municipality_type": "市町村",
+      "heading_text": "45201　宮崎市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "45201　宮崎市",
+          "url": "https://www.city.miyazaki.miyazaki.jp/culture/art/2174.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.miyazaki.miyazaki.jp/culture/art/2174.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "また、埋蔵文化財の事務手続き等について、直接文化財課までお越しの際には、なるべく事前のご連絡をお願いします。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "45202",
+      "municipality_name": "都城市",
+      "municipality_type": "市町村",
+      "heading_text": "45202　都城市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "45202　都城市",
+          "url": "https://www.city.miyakonojo.miyazaki.jp/uploaded/attachment/29620.pdf#page=1"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.miyakonojo.miyazaki.jp/uploaded/attachment/29620.pdf#page=1",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：PDF"
+        },
+        {
+          "kind": "excerpt",
+          "text": "当該区域（別添図面）が「周知の埋蔵文化財包蔵地」に該当するかどうかについて照会します。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "45203",
+      "municipality_name": "延岡市",
+      "municipality_type": "市町村",
+      "heading_text": "45203　延岡市（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.city.nobeoka.miyazaki.jp/soshiki/9-2.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "45204",
+      "municipality_name": "日南市",
+      "municipality_type": "市町村",
+      "heading_text": "45204　日南市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "45204　日南市",
+          "url": "https://www.city.nichinan.lg.jp/soshikikarasagasu/shogaigakushuka/2/1/819.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.nichinan.lg.jp/soshikikarasagasu/shogaigakushuka/2/1/819.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "その他 | 事前に、生涯学習課窓口またはファックスにて工事予定地が周知の埋蔵文化財包蔵地に含まれるかご確認ください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "45205",
+      "municipality_name": "小林市",
+      "municipality_type": "市町村",
+      "heading_text": "45205　小林市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "45205　小林市",
+          "url": "https://www.city.kobayashi.lg.jp/soshikikarasagasu/kyoikubushakaikyoikuka/yokuarushitsumon/1384.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.kobayashi.lg.jp/soshikikarasagasu/kyoikubushakaikyoikuka/yokuarushitsumon/1384.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "開発工事や不動産鑑定等に伴う埋蔵文化財包蔵地の確認は、現地の番地や地図等をお持ちの上、社会教育課へお越しください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "45206",
+      "municipality_name": "日向市",
+      "municipality_type": "市町村",
+      "heading_text": "45206　日向市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "45206　日向市",
+          "url": "https://www.hyugacity.jp/sp/display.php?cont=250819105450"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.hyugacity.jp/sp/display.php?cont=250819105450",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "開発対象地が遺跡の範囲内に入っているかどうかの照会ができます。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "45207",
+      "municipality_name": "串間市",
+      "municipality_type": "市町村",
+      "heading_text": "45207　串間市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "45207　串間市",
+          "url": "https://www.city.kushima.lg.jp/main/business/cat3090/post-464.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.kushima.lg.jp/main/business/cat3090/post-464.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "最初に、開発予定地が「埋蔵文化財包蔵地」に該当するかの照会をしてください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "45208",
+      "municipality_name": "西都市",
+      "municipality_type": "市町村",
+      "heading_text": "45208　西都市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "45208　西都市",
+          "url": "https://www.city.saito.lg.jp/kanko_bunka/museum/post_1223.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.saito.lg.jp/kanko_bunka/museum/post_1223.html",
+        "additional_check_url": null,
+        "source_status": "検索抄録・要照合"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等　〔検索抄録〕"
+        },
+        {
+          "kind": "excerpt",
+          "text": "開発予定地が包蔵地内に該当しており、実際に施工するとなった場合は、その工事が埋蔵文化財に影響を及ぼすか確認するため、原則として事前に確認調査を実施することになります。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "45209",
+      "municipality_name": "えびの市",
+      "municipality_type": "市町村",
+      "heading_text": "45209　えびの市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "45209　えびの市",
+          "url": "https://www.city.ebino.lg.jp/soshiki/shakaikyoiku/4/5/4/5312.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.ebino.lg.jp/soshiki/shakaikyoiku/4/5/4/5312.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：様式等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "照会結果により、確認調査または試掘調査に該当する場合、埋蔵文化財調査の実施についての依頼書（様式1）、添付資料として調査依頼者と土地所有者が異なる場合に土地所有者の発掘調査承諾書（様式2）をご提出ください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "45341",
+      "municipality_name": "三股町",
+      "municipality_type": "市町村",
+      "heading_text": "45341　三股町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "45341　三股町",
+          "url": "https://www.town.mimata.lg.jp/contents/226.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.town.mimata.lg.jp/contents/226.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "〔前略〕をまとめたものを『三股町遺跡詳細分布調査報告書』として平成7年（1995）に発行しています。その報告書には「三股町遺跡分布図」と「三股町埋蔵文化財包蔵地地名表」がまとめられており、93ヶ所の遺跡が登録されています。そこに掲載されている遺跡の範囲内で建物の建設や土木工〔後略〕"
+        }
+      ]
+    },
+    {
+      "municipality_code": "45361",
+      "municipality_name": "高原町",
+      "municipality_type": "市町村",
+      "heading_text": "45361　高原町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "45361　高原町",
+          "url": "https://www.town.takaharu.lg.jp/soshiki/14/74506.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.town.takaharu.lg.jp/soshiki/14/74506.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "開発や工事を計画した際には、その場所に遺跡（周知の埋蔵文化財包蔵地）があるかどうかを早めに確認してください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "45382",
+      "municipality_name": "国富町",
+      "municipality_type": "市町村",
+      "heading_text": "45382　国富町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "45382　国富町",
+          "url": "https://www.town.kunitomi.miyazaki.jp/main/welcome/culture/page000244.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.town.kunitomi.miyazaki.jp/main/welcome/culture/page000244.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "開発予定地が包蔵地に該当するかの照会については、以下の『埋蔵文化財の有無照会票』をご活用ください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "45383",
+      "municipality_name": "綾町",
+      "municipality_type": "市町村",
+      "heading_text": "45383　綾町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.aya.miyazaki.jp/soshiki/3.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "45401",
+      "municipality_name": "高鍋町",
+      "municipality_type": "市町村",
+      "heading_text": "45401　高鍋町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.takanabe.lg.jp/material/files/group/16/202410.pdf#page=2",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "45402",
+      "municipality_name": "新富町",
+      "municipality_type": "市町村",
+      "heading_text": "45402　新富町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "45402　新富町",
+          "url": "https://www.town.shintomi.lg.jp/kanko_bunka_sports/rekishi_bunka/2615.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.town.shintomi.lg.jp/kanko_bunka_sports/rekishi_bunka/2615.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "そのため、工事を計画される際は包蔵地の照会とともにお早めにご連絡ください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "45403",
+      "municipality_name": "西米良村",
+      "municipality_type": "市町村",
+      "heading_text": "45403　西米良村（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.vill.nishimera.lg.jp/village/a-00-villagelife/a-06/10001333",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "45404",
+      "municipality_name": "木城町",
+      "municipality_type": "市町村",
+      "heading_text": "45404　木城町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "45404　木城町",
+          "url": "https://www.town.kijo.lg.jp/sosikikarasagasu/kyouikuiinkai_kyouikuka/1_1/2922.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.town.kijo.lg.jp/sosikikarasagasu/kyouikuiinkai_kyouikuka/1_1/2922.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "開発工事等を計画される際は包蔵地の照会と共に、お早めにご相談ください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "45405",
+      "municipality_name": "川南町",
+      "municipality_type": "市町村",
+      "heading_text": "45405　川南町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "45405　川南町",
+          "url": "https://www.town.kawaminami.miyazaki.jp/soshiki/12/1499.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.town.kawaminami.miyazaki.jp/soshiki/12/1499.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "工事や開発を計画されたときは、その予定地に遺跡があるかどうかの確認をお願いします。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "45406",
+      "municipality_name": "都農町",
+      "municipality_type": "市町村",
+      "heading_text": "45406　都農町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.tsuno.lg.jp/reiki/reiki_taikei/r_taikei_07.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "45421",
+      "municipality_name": "門川町",
+      "municipality_type": "市町村",
+      "heading_text": "45421　門川町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.kadogawa.lg.jp/learn/data/0ab206008fbe7ced4cd1cf0f9c32113e_7.pdf#page=1",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "45429",
+      "municipality_name": "諸塚村",
+      "municipality_type": "市町村",
+      "heading_text": "45429　諸塚村（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.vill.morotsuka.miyazaki.jp/soshiki/1009/3/921.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "45430",
+      "municipality_name": "椎葉村",
+      "municipality_type": "市町村",
+      "heading_text": "45430　椎葉村（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.vill.shiiba.miyazaki.jp/education/culture/",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "45431",
+      "municipality_name": "美郷町",
+      "municipality_type": "市町村",
+      "heading_text": "45431　美郷町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.miyazaki-misato.lg.jp/kiji0036/index.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "45441",
+      "municipality_name": "高千穂町",
+      "municipality_type": "市町村",
+      "heading_text": "45441　高千穂町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town-takachiho.jp/top/soshiki/kyoikuiinkai/2/2/kyouiku/index.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "45442",
+      "municipality_name": "日之影町",
+      "municipality_type": "市町村",
+      "heading_text": "45442　日之影町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.hinokage.lg.jp/docs/2016031600018/",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "45443",
+      "municipality_name": "五ヶ瀬町",
+      "municipality_type": "市町村",
+      "heading_text": "45443　五ヶ瀬町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.gokase.miyazaki.jp/kakuka/kyouiku/index.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    }
+  ],
+  "municipality_count": 26
+}

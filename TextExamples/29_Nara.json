@@ -1,0 +1,864 @@
+{
+  "schema_version": "1.0",
+  "prefecture_code": "29",
+  "prefecture_name": "奈良県",
+  "region_block": "近畿",
+  "source_title": "埋蔵文化財包蔵地照会記載例一覧",
+  "export_date": "2026-12-29",
+  "prefecture_materials": [
+    {
+      "kind": "prefecture_summary",
+      "text": "広域資料（既収集の要約）　研究観光用Web図　｜　法手続に用いる情報は市町村の遺跡台帳を閲覧",
+      "links": [
+        {
+          "text": "広域資料（既収集の要約）　研究観光用Web図　｜　法手続に用いる情報は市町村の遺跡台帳を閲覧",
+          "url": "https://www.kashikoken.jp/hakkutu/gis/"
+        }
+      ]
+    }
+  ],
+  "section_notes": [],
+  "municipalities": [
+    {
+      "municipality_code": "29201",
+      "municipality_name": "奈良市",
+      "municipality_type": "市町村",
+      "heading_text": "29201　奈良市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "29201　奈良市",
+          "url": "https://www.city.nara.lg.jp/site/bunkazai/169857.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.nara.lg.jp/site/bunkazai/169857.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "開発事業を計画している場所が埋蔵文化財包蔵地（遺跡）に該当するかどうかを確認する場合は、文化財課の窓口で直接確認いただくか、照会フォーム＜外部リンク＞で申請してください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "29202",
+      "municipality_name": "大和高田市",
+      "municipality_type": "市町村",
+      "heading_text": "29202　大和高田市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "29202　大和高田市",
+          "url": "https://www.city.yamatotakada.nara.jp/material/files/group/54/tetuduki2021.pdf#page=1"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.yamatotakada.nara.jp/material/files/group/54/tetuduki2021.pdf#page=1",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：PDF"
+        },
+        {
+          "kind": "excerpt",
+          "text": "関する留意点については、文化財係にお問い合わせください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "29203",
+      "municipality_name": "大和郡山市",
+      "municipality_type": "市町村",
+      "heading_text": "29203　大和郡山市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "29203　大和郡山市",
+          "url": "https://www.city.yamatokoriyama.lg.jp/soshiki/machidukuri_senryaku/rekishi_bunkazai/bunkazai/16466.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.yamatokoriyama.lg.jp/soshiki/machidukuri_senryaku/rekishi_bunkazai/bunkazai/16466.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "その他 | ・遺跡地図はデジタルマップで確認することができます。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "29204",
+      "municipality_name": "天理市",
+      "municipality_type": "市町村",
+      "heading_text": "29204　天理市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "29204　天理市",
+          "url": "https://www.city.tenri.nara.jp/kurashi/kyouiku/bunkazai/1396951410390.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.tenri.nara.jp/kurashi/kyouiku/bunkazai/1396951410390.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "周知の埋蔵文化財包蔵地（遺跡）内等で工事をおこなう場合に必要な照会や届出等は、"
+        }
+      ]
+    },
+    {
+      "municipality_code": "29205",
+      "municipality_name": "橿原市",
+      "municipality_type": "市町村",
+      "heading_text": "29205　橿原市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "29205　橿原市",
+          "url": "https://www.city.kashihara.nara.jp/soshiki/1058/gyomu/2/3886.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.kashihara.nara.jp/soshiki/1058/gyomu/2/3886.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "埋蔵文化財包蔵地および史跡名勝天然記念物の範囲内外境界付近の土地について、文化財保護法の定める行政手続きが必要であるかを知りたい方は、文化財保存活用課に問い合わせて確認してください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "29206",
+      "municipality_name": "桜井市",
+      "municipality_type": "市町村",
+      "heading_text": "29206　桜井市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "29206　桜井市",
+          "url": "https://www.city.sakurai.lg.jp/sosiki/kyouikuiinkaijimukyoku/bunkazai/prosedures/bunkazai_todoke.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.sakurai.lg.jp/sosiki/kyouikuiinkaijimukyoku/bunkazai/prosedures/bunkazai_todoke.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "埋蔵文化財包蔵地で開発を計画されている方は、なるべくお早めに市教育委員会文化財課へご相談くださいますようお願いします。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "29207",
+      "municipality_name": "五條市",
+      "municipality_type": "市町村",
+      "heading_text": "29207　五條市（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.city.gojo.lg.jp/kankou/event/16232.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "29208",
+      "municipality_name": "御所市",
+      "municipality_type": "市町村",
+      "heading_text": "29208　御所市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "29208　御所市",
+          "url": "https://www.city.gose.nara.jp/0000001338.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.gose.nara.jp/0000001338.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "御所市内の遺跡の所在地に関しては文化財課に詳細な情報がありますので、文化財課まで問い合わせてください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "29209",
+      "municipality_name": "生駒市",
+      "municipality_type": "市町村",
+      "heading_text": "29209　生駒市（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.city.ikoma.lg.jp/cmsfiles/contents/0000000/562/kaigiroku2.pdf#page=1",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "29210",
+      "municipality_name": "香芝市",
+      "municipality_type": "市町村",
+      "heading_text": "29210　香芝市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "29210　香芝市",
+          "url": "https://www.city.kashiba.lg.jp/soshiki/42/7327.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.kashiba.lg.jp/soshiki/42/7327.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "埋蔵文化財の問い合わせ"
+        }
+      ]
+    },
+    {
+      "municipality_code": "29211",
+      "municipality_name": "葛城市",
+      "municipality_type": "市町村",
+      "heading_text": "29211　葛城市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "29211　葛城市",
+          "url": "https://www.city.katsuragi.nara.jp/soshiki/rekishihakubutsukan/2/1290.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.katsuragi.nara.jp/soshiki/rekishihakubutsukan/2/1290.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "土木工事などを行うときは、まずその場所が「埋蔵文化財包蔵地」に該当するか事前に調べる必要がありますので、以下の奈良県ホームページ、もしくは歴史博物館窓口にてお調べください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "29212",
+      "municipality_name": "宇陀市",
+      "municipality_type": "市町村",
+      "heading_text": "29212　宇陀市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "29212　宇陀市",
+          "url": "https://www.city.uda.lg.jp/soshiki/41/1074.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.uda.lg.jp/soshiki/41/1074.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "事前区域が概略決定した段階で、当該区域内における埋蔵文化財の所在状況について市教育委員会へ「埋蔵文化財確認依頼書」により窓口またはFaxで照会してください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "29322",
+      "municipality_name": "山添村",
+      "municipality_type": "市町村",
+      "heading_text": "29322　山添村",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "29322　山添村",
+          "url": "https://www.vill.yamazoe.nara.jp/life/kurashi_guide/gakushu/bunkazai/bunkazai-todokede"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.vill.yamazoe.nara.jp/life/kurashi_guide/gakushu/bunkazai/bunkazai-todokede",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "村内で土木工事等を計画される方は、事前に村教育委員会事務局までご相談ください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "29342",
+      "municipality_name": "平群町",
+      "municipality_type": "市町村",
+      "heading_text": "29342　平群町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.heguri.nara.jp/soshiki/1.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "29343",
+      "municipality_name": "三郷町",
+      "municipality_type": "市町村",
+      "heading_text": "29343　三郷町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.sango.nara.jp/soshiki/2/1576.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "29344",
+      "municipality_name": "斑鳩町",
+      "municipality_type": "市町村",
+      "heading_text": "29344　斑鳩町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "29344　斑鳩町",
+          "url": "https://www.town.ikaruga.nara.jp/0000000145.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.town.ikaruga.nara.jp/0000000145.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "「周知の埋蔵文化財包蔵地」の照会については、地域振興課（斑鳩文化財センター）にお問い合せください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "29345",
+      "municipality_name": "安堵町",
+      "municipality_type": "市町村",
+      "heading_text": "29345　安堵町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "29345　安堵町",
+          "url": "https://www.town.ando.nara.jp/0000003709.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.town.ando.nara.jp/0000003709.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "まず、工事などをされる場所が遺跡の範囲内にあたるかを奈良県遺跡地図（別ウインドウで開く）でご確認ください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "29361",
+      "municipality_name": "川西町",
+      "municipality_type": "市町村",
+      "heading_text": "29361　川西町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.nara-kawanishi.lg.jp/0000004160.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "29362",
+      "municipality_name": "三宅町",
+      "municipality_type": "市町村",
+      "heading_text": "29362　三宅町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.miyake.lg.jp/soshiki/7-2.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "29363",
+      "municipality_name": "田原本町",
+      "municipality_type": "市町村",
+      "heading_text": "29363　田原本町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "29363　田原本町",
+          "url": "https://www.town.tawaramoto.nara.jp/material/files/group/3/2025_17_culture.pdf#page=5"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.town.tawaramoto.nara.jp/material/files/group/3/2025_17_culture.pdf#page=5",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：PDF"
+        },
+        {
+          "kind": "excerpt",
+          "text": "町内で工事を計画された場合は、文化振興課文化財活用係へ周知の遺跡内か否かを照会してください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "29385",
+      "municipality_name": "曽爾村",
+      "municipality_type": "市町村",
+      "heading_text": "29385　曽爾村（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.vill.soni.nara.jp/div/kyoiku/pdf/koukoku/keikakusho.pdf#page=15",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "29386",
+      "municipality_name": "御杖村",
+      "municipality_type": "市町村",
+      "heading_text": "29386　御杖村",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "29386　御杖村",
+          "url": "https://www.vill.mitsue.nara.jp/kurashi/annai/kyoikuiinkai/3/5/3277.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.vill.mitsue.nara.jp/kurashi/annai/kyoikuiinkai/3/5/3277.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内・関連資料"
+        },
+        {
+          "kind": "excerpt",
+          "text": "埋蔵文化財包蔵地確認・遺跡有無確認踏査願"
+        }
+      ]
+    },
+    {
+      "municipality_code": "29401",
+      "municipality_name": "高取町",
+      "municipality_type": "市町村",
+      "heading_text": "29401　高取町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "29401　高取町",
+          "url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2640"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.town.takatori.nara.jp/contents_detail.php?co=kak&frmId=2640",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "計画地が「周知の埋蔵文化財包蔵地」に該当するかどうかを、教育委員会事務局の窓口にてお問い合わせください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "29402",
+      "municipality_name": "明日香村",
+      "municipality_type": "市町村",
+      "heading_text": "29402　明日香村（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.asukamura.jp/inquiry/form_09.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "29424",
+      "municipality_name": "上牧町",
+      "municipality_type": "市町村",
+      "heading_text": "29424　上牧町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.kanmaki.nara.jp/event_news/4303.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "29425",
+      "municipality_name": "王寺町",
+      "municipality_type": "市町村",
+      "heading_text": "29425　王寺町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.oji.nara.jp/kakuka/kyoikuiinkai/syogaigakusyu/index.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "29426",
+      "municipality_name": "広陵町",
+      "municipality_type": "市町村",
+      "heading_text": "29426　広陵町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "29426　広陵町",
+          "url": "https://www.town.koryo.nara.jp/0000001064.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.town.koryo.nara.jp/0000001064.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "町内で工事を計画される場合は、必ず文化財保存活用課（広陵町文化財保存センター）で周知の遺跡の範囲内か否かを照会してください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "29427",
+      "municipality_name": "河合町",
+      "municipality_type": "市町村",
+      "heading_text": "29427　河合町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "29427　河合町",
+          "url": "https://www.town.kawai.nara.jp/kakuka/machizukuri/kankoushinkou/1/912.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.town.kawai.nara.jp/kakuka/machizukuri/kankoushinkou/1/912.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "工事の計画を立てられる際には、工事の内容により工事施工前の発掘調査が必要になることがありますので、工事計画の早い段階で遺跡の有無・手続き方法などについてお問い合わせください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "29441",
+      "municipality_name": "吉野町",
+      "municipality_type": "市町村",
+      "heading_text": "29441　吉野町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "29441　吉野町",
+          "url": "https://www.town.yoshino.nara.jp/soshiki/sangyokanko/rekishi-bunkazai/procedure/64.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.town.yoshino.nara.jp/soshiki/sangyokanko/rekishi-bunkazai/procedure/64.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "工事地が遺跡に入るのかどうかは、奈良県遺跡地図でご確認ください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "29442",
+      "municipality_name": "大淀町",
+      "municipality_type": "市町村",
+      "heading_text": "29442　大淀町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "29442　大淀町",
+          "url": "https://www.town.oyodo.lg.jp/0000000140.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.town.oyodo.lg.jp/0000000140.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "なお、工事をおこなおうとする場所が、「周知の埋蔵文化財包蔵地」にあたるかどうかは、インターネットで公開されている「奈良県遺跡地図Web」で確認できるほか、町教育委員会に「遺跡地図」が置いてありますので、問い合わせてください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "29443",
+      "municipality_name": "下市町",
+      "municipality_type": "市町村",
+      "heading_text": "29443　下市町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.shimoichi.lg.jp/soshiki/2-1-0-0-0_1.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "29444",
+      "municipality_name": "黒滝村",
+      "municipality_type": "市町村",
+      "heading_text": "29444　黒滝村（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.vill.kurotaki.nara.jp/kurasi/lifelong_learning/",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "29446",
+      "municipality_name": "天川村",
+      "municipality_type": "市町村",
+      "heading_text": "29446　天川村（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.vill.tenkawa.nara.jp/office/wp-content/uploads/2017/12/6c040b0ef9eb5be78317dbfa5c77db5b.pdf#page=9",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "29447",
+      "municipality_name": "野迫川村",
+      "municipality_type": "市町村",
+      "heading_text": "29447　野迫川村（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.vill.nosegawa.nara.jp/top/soshiki/soumu/village_government/office_info/168.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "29449",
+      "municipality_name": "十津川村",
+      "municipality_type": "市町村",
+      "heading_text": "29449　十津川村（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.vill.totsukawa.lg.jp/administration/gyousei/pdf/hyoka_r0.pdf#page=7",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "29450",
+      "municipality_name": "下北山村",
+      "municipality_type": "市町村",
+      "heading_text": "29450　下北山村（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.vill.shimokitayama.nara.jp/yakuba/yakuba2-6.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "29451",
+      "municipality_name": "上北山村",
+      "municipality_type": "市町村",
+      "heading_text": "29451　上北山村（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.vill.kamikitayama.nara.jp/kosodate_kyouiku/kyouikuiinnkai/index.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "29452",
+      "municipality_name": "川上村",
+      "municipality_type": "市町村",
+      "heading_text": "29452　川上村",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "29452　川上村",
+          "url": "https://www.vill.kawakami.nara.jp/life/docs/2023022400021/"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.vill.kawakami.nara.jp/life/docs/2023022400021/",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "１．工事計画地が遺跡範囲内にあたるかどうか、「奈良県遺跡地図Web」サイトで確認ください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "29453",
+      "municipality_name": "東吉野村",
+      "municipality_type": "市町村",
+      "heading_text": "29453　東吉野村（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://vill.higashiyoshino.nara.jp/contact/",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    }
+  ],
+  "municipality_count": 39
+}

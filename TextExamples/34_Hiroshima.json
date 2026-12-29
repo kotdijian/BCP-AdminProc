@@ -1,0 +1,584 @@
+{
+  "schema_version": "1.0",
+  "prefecture_code": "34",
+  "prefecture_name": "広島県",
+  "region_block": "中国",
+  "source_title": "埋蔵文化財包蔵地照会記載例一覧",
+  "export_date": "2026-12-29",
+  "prefecture_materials": [
+    {
+      "kind": "prefecture_summary",
+      "text": "広域資料（既収集の要約）　県Web図　｜　未記載地に未確認の可能性。開発計画時は早期に市町又は県へ",
+      "links": [
+        {
+          "text": "広域資料（既収集の要約）　県Web図　｜　未記載地に未確認の可能性。開発計画時は早期に市町又は県へ",
+          "url": "https://www.pref.hiroshima.lg.jp/site/bunkazai/bunkazai-map-map.html"
+        }
+      ]
+    }
+  ],
+  "section_notes": [],
+  "municipalities": [
+    {
+      "municipality_code": "34100",
+      "municipality_name": "広島市",
+      "municipality_type": "政令指定市",
+      "heading_text": "34100　広島市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "34100　広島市",
+          "url": "https://www.city.hiroshima.lg.jp/tourism-culture/history/1021438/1020525.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.hiroshima.lg.jp/tourism-culture/history/1021438/1020525.html",
+        "additional_check_url": "https://www.city.hiroshima.lg.jp/tourism-culture/history/1021438/1020525.html",
+        "source_status": "関連記載・要照合"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：会議・計画・実績等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "不動産取引に伴う重要事項説明や、不動産鑑定評価等に必要となる周知の埋蔵文化財包蔵地の確認については、窓口・ファクス又はEメールにより該当土地を住宅地図等に明記して問い合わせてください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "34202",
+      "municipality_name": "呉市",
+      "municipality_type": "市町村",
+      "heading_text": "34202　呉市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "34202　呉市",
+          "url": "https://www.city.kure.lg.jp/soshiki/106/shisei080605-0100.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.kure.lg.jp/soshiki/106/shisei080605-0100.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "周知の埋蔵文化財包蔵地の確認は，メールまたはFaxにてお問い合わせいただくか，呉地理情報マップ（埋蔵文化財情報）をご参照ください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "34203",
+      "municipality_name": "竹原市",
+      "municipality_type": "市町村",
+      "heading_text": "34203　竹原市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "34203　竹原市",
+          "url": "https://www.city.takehara.lg.jp/soshikikarasagasu/bunkashogaigakushuka/gyomuannai/9/2422.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.takehara.lg.jp/soshikikarasagasu/bunkashogaigakushuka/gyomuannai/9/2422.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "個別に周知の埋蔵文化財包蔵地の確認をされたい場合は、場所を確認できる地図を添付し、メールでお問い合わせください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "34204",
+      "municipality_name": "三原市",
+      "municipality_type": "市町村",
+      "heading_text": "34204　三原市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "34204　三原市",
+          "url": "https://www.city.mihara.hiroshima.jp/site/kyouiku/umukyougi.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.mihara.hiroshima.jp/site/kyouiku/umukyougi.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "３ 不動産調査等により、遺跡の有無を照会したい場合は、調査地の位置図（Google Mapやゼンリン等）をFaxまたはE-mailで送付してください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "34205",
+      "municipality_name": "尾道市",
+      "municipality_type": "市町村",
+      "heading_text": "34205　尾道市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "34205　尾道市",
+          "url": "https://www.city.onomichi.hiroshima.jp/soshiki/7/4014.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.onomichi.hiroshima.jp/soshiki/7/4014.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "開発面積の大小、内容、地区、地勢のいかんを問わず、「文化財等の有無および取扱いについて（協議）」の書式により協議してください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "34207",
+      "municipality_name": "福山市",
+      "municipality_type": "市町村",
+      "heading_text": "34207　福山市（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.city.fukuyama.hiroshima.jp/soumu/reiki_int/reiki_honbun/m308RG00000383.html?id=j9",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "34208",
+      "municipality_name": "府中市",
+      "municipality_type": "市町村",
+      "heading_text": "34208　府中市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "34208　府中市",
+          "url": "https://www.city.fuchu.hiroshima.jp/soshiki/kyoiku_iinkai/kyoikuseisakuka/bingokokufu/902.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.fuchu.hiroshima.jp/soshiki/kyoiku_iinkai/kyoikuseisakuka/bingokokufu/902.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "府中市内で、土木工事（擁壁・盛土・切土など）や建築（個人住宅の建築や改築を含む）を行う際には、遺跡の有無に関わらず事前協議をお願いしています。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "34209",
+      "municipality_name": "三次市",
+      "municipality_type": "市町村",
+      "heading_text": "34209　三次市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "34209　三次市",
+          "url": "https://www.city.miyoshi.hiroshima.jp/soshiki/49/3234.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.miyoshi.hiroshima.jp/soshiki/49/3234.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：様式等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "埋蔵文化財包蔵地等の確認依頼書（兼回答書） [Wordファイル／21KB]の書式により協議してください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "34210",
+      "municipality_name": "庄原市",
+      "municipality_type": "市町村",
+      "heading_text": "34210　庄原市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "34210　庄原市",
+          "url": "https://www.city.shobara.hiroshima.jp/main/files/arche_process.pdf#page=1"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.shobara.hiroshima.jp/main/files/arche_process.pdf#page=1",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：PDF"
+        },
+        {
+          "kind": "excerpt",
+          "text": "埋蔵文化財包蔵地該当の照会"
+        }
+      ]
+    },
+    {
+      "municipality_code": "34211",
+      "municipality_name": "大竹市",
+      "municipality_type": "市町村",
+      "heading_text": "34211　大竹市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "34211　大竹市",
+          "url": "https://www.city.otake.hiroshima.jp/jigyosha/8291.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.otake.hiroshima.jp/jigyosha/8291.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：様式等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "大竹市内の包蔵地を確認する場合は、Eメールで受け付けていますので、確認依頼書（様式1）に該当場所が特定できる地図等を添付して、下記のアドレスにEメールを送信してください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "34212",
+      "municipality_name": "東広島市",
+      "municipality_type": "市町村",
+      "heading_text": "34212　東広島市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "34212　東広島市",
+          "url": "https://www.city.higashihiroshima.lg.jp/soshiki/kyoikuiinkaishogaigakushu/14/riyo/20296.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.higashihiroshima.lg.jp/soshiki/kyoikuiinkaishogaigakushu/14/riyo/20296.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "東広島市内で土木（農業関連を含む）・建築（個人住宅の建築・増改築を含む）工事等の開発を計画している場合には、その計画地における埋蔵文化財（遺跡）の有無及びその取り扱いに関する照会をお願いしています。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "34213",
+      "municipality_name": "廿日市市",
+      "municipality_type": "市町村",
+      "heading_text": "34213　廿日市市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "34213　廿日市市",
+          "url": "https://www.city.hatsukaichi.hiroshima.jp/soshiki/59/12591.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.hatsukaichi.hiroshima.jp/soshiki/59/12591.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "廿日市市内で土木（農業関連を含む）・建築（個人住宅の建築・増改築を含む）工事などの開発を計画している場合には、その計画地における埋蔵文化財（遺跡）の有無およびその取り扱いに関した照会をお願いしています。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "34214",
+      "municipality_name": "安芸高田市",
+      "municipality_type": "市町村",
+      "heading_text": "34214　安芸高田市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "34214　安芸高田市",
+          "url": "https://www.akitakata.jp/photolib/P04119.pdf#page=5"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.akitakata.jp/photolib/P04119.pdf#page=5",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：PDF"
+        },
+        {
+          "kind": "excerpt",
+          "text": "文化財包蔵地の照会については当市教育委員会生涯学習課へお問い合わせください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "34215",
+      "municipality_name": "江田島市",
+      "municipality_type": "市町村",
+      "heading_text": "34215　江田島市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "34215　江田島市",
+          "url": "https://www.city.etajima.hiroshima.jp/cms/articles/show/8885"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.etajima.hiroshima.jp/cms/articles/show/8885",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "江田島市内で店舗や家屋等の建築，森林伐採に伴う作業道の開設，その他工作物の設置など地面の掘削や改変を伴う開発行為を行う場合，埋蔵文化財を保護するため，その計画地内の遺跡の有無について確認する必要があります。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "34302",
+      "municipality_name": "府中町",
+      "municipality_type": "市町村",
+      "heading_text": "34302　府中町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.fuchu.hiroshima.jp/site/education/index-2.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "34304",
+      "municipality_name": "海田町",
+      "municipality_type": "市町村",
+      "heading_text": "34304　海田町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "34304　海田町",
+          "url": "https://www.town.kaita.lg.jp/soshiki/27/1736.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.town.kaita.lg.jp/soshiki/27/1736.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "海田町内で、建築（個人住宅の建築・改築を含む）や土木工事等の開発事業を行う際は、文化財等の有無とその取扱いについて事前に協議してください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "34307",
+      "municipality_name": "熊野町",
+      "municipality_type": "市町村",
+      "heading_text": "34307　熊野町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.kumano.lg.jp/10/1/4828.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "34309",
+      "municipality_name": "坂町",
+      "municipality_type": "市町村",
+      "heading_text": "34309　坂町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "34309　坂町",
+          "url": "https://www.town.saka.lg.jp/2022/09/01/%E6%96%87%E5%8C%96%E8%B2%A1%E7%AD%89%E3%81%AE%E6%9C%89%E7%84%A1%E5%8F%8A%E3%81%B3%E5%8F%96%E6%89%B1%E3%81%84%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6/"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.town.saka.lg.jp/2022/09/01/%E6%96%87%E5%8C%96%E8%B2%A1%E7%AD%89%E3%81%AE%E6%9C%89%E7%84%A1%E5%8F%8A%E3%81%B3%E5%8F%96%E6%89%B1%E3%81%84%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6/",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "坂町内で、建築（個人住宅の建築・改築を含む）や、土木工事等の開発事業を行う際は、文化財等の有無とその取扱いについて事前に協議していただくようお願いをしています。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "34368",
+      "municipality_name": "安芸太田町",
+      "municipality_type": "市町村",
+      "heading_text": "34368　安芸太田町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.akiota.jp/soshiki/9.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "34369",
+      "municipality_name": "北広島町",
+      "municipality_type": "市町村",
+      "heading_text": "34369　北広島町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.kitahiroshima.lg.jp/rw-data/reiki_int/reiki_honbun/u303RG00000409.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "34431",
+      "municipality_name": "大崎上島町",
+      "municipality_type": "市町村",
+      "heading_text": "34431　大崎上島町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.osakikamijima.hiroshima.jp/material/files/group/11/R71031.pdf#page=3",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "34462",
+      "municipality_name": "世羅町",
+      "municipality_type": "市町村",
+      "heading_text": "34462　世羅町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "34462　世羅町",
+          "url": "https://www.town.sera.hiroshima.jp/uploaded/attachment/6751.pdf#page=62"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.town.sera.hiroshima.jp/uploaded/attachment/6751.pdf#page=62",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：PDF"
+        },
+        {
+          "kind": "excerpt",
+          "text": "町内でさまざまな開発行為を行われる際には事前に文化財の協議、埋蔵文化財の協議というものをいただくようになっております。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "34545",
+      "municipality_name": "神石高原町",
+      "municipality_type": "市町村",
+      "heading_text": "34545　神石高原町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "34545　神石高原町",
+          "url": "https://www.jinsekigun.jp/town/formation/kyouiku/07/bunnkazai/"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.jinsekigun.jp/town/formation/kyouiku/07/bunnkazai/",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "また，埋蔵文化財包蔵地の確認については，広島県教育委員会ホームページから「広島県遺跡地図」を参照してください。"
+        }
+      ]
+    }
+  ],
+  "municipality_count": 23
+}

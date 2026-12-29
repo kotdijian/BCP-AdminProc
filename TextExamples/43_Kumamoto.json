@@ -1,0 +1,1018 @@
+{
+  "schema_version": "1.0",
+  "prefecture_code": "43",
+  "prefecture_name": "熊本県",
+  "region_block": "九州",
+  "source_title": "埋蔵文化財包蔵地照会記載例一覧",
+  "export_date": "2026-12-29",
+  "prefecture_materials": [
+    {
+      "kind": "prefecture_summary",
+      "text": "広域資料（既収集の要約）　県Web図・窓口　｜　熊本市域は市サービスを別に利用。県・市町村窓口も可",
+      "links": [
+        {
+          "text": "広域資料（既収集の要約）　県Web図・窓口　｜　熊本市域は市サービスを別に利用。県・市町村窓口も可",
+          "url": "https://www.pref.kumamoto.jp/soshiki/125/90282.html"
+        }
+      ]
+    }
+  ],
+  "section_notes": [],
+  "municipalities": [
+    {
+      "municipality_code": "43100",
+      "municipality_name": "熊本市",
+      "municipality_type": "政令指定市",
+      "heading_text": "43100　熊本市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "43100　熊本市",
+          "url": "https://www.city.kumamoto.jp/kiji0038010/index.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.kumamoto.jp/kiji0038010/index.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "住宅・店舗・アパート・マンション等の建築や宅地造成・宅地や農地切り下げ等開発の計画がありましたら、早めにご相談ください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "43202",
+      "municipality_name": "八代市",
+      "municipality_type": "市町村",
+      "heading_text": "43202　八代市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "43202　八代市",
+          "url": "https://www.city.yatsushiro.lg.jp/ijyu/kiji00316939/3_16939_77002_up_x07usi2h.pdf#page=5"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.yatsushiro.lg.jp/ijyu/kiji00316939/3_16939_77002_up_x07usi2h.pdf#page=5",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：PDF"
+        },
+        {
+          "kind": "excerpt",
+          "text": "「個人住宅、共同住宅、店舗、事務所」などの新築・増改築や「住宅地の造成」など土地の現状を変更するような行為（開発行為）を予定されている方は、その土地が遺跡（「周知の埋蔵文化財包蔵地」といいます）に含まれているか事前に確認しておく必要があります。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "43203",
+      "municipality_name": "人吉市",
+      "municipality_type": "市町村",
+      "heading_text": "43203　人吉市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "43203　人吉市",
+          "url": "https://www.city.hitoyoshi.lg.jp/shisei/kokyoshisetsu/hitoyoshijyo/2421162"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.hitoyoshi.lg.jp/shisei/kokyoshisetsu/hitoyoshijyo/2421162",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "照会地が埋蔵文化財包蔵地の範囲であり、かつ開発を実施される場合は、以下の書類をご提出ください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "43204",
+      "municipality_name": "荒尾市",
+      "municipality_type": "市町村",
+      "heading_text": "43204　荒尾市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "43204　荒尾市",
+          "url": "https://www.city.arao.lg.jp/pdf/dlPq%3D84273_filelib_df42505e11f05f2d62ab3f97f49e2f3b.pdf#page=4"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.arao.lg.jp/pdf/dlPq%3D84273_filelib_df42505e11f05f2d62ab3f97f49e2f3b.pdf#page=4",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内・関連資料"
+        },
+        {
+          "kind": "excerpt",
+          "text": "| 83 | 文化財管理 | 埋蔵文化財の有無確認立ち会い依頼書 | 法人の場合も押印不要 | 文化企画課 |"
+        }
+      ]
+    },
+    {
+      "municipality_code": "43205",
+      "municipality_name": "水俣市",
+      "municipality_type": "市町村",
+      "heading_text": "43205　水俣市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "43205　水俣市",
+          "url": "https://www.city.minamata.lg.jp/kiji0034299/index.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.minamata.lg.jp/kiji0034299/index.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "工事等を行う予定の場所の位置・範囲がわかる地図（地籍図は不可）をお持ちいただき、「熊本県遺跡地図」と照合ください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "43206",
+      "municipality_name": "玉名市",
+      "municipality_type": "市町村",
+      "heading_text": "43206　玉名市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "43206　玉名市",
+          "url": "https://www.city.tamana.lg.jp/dl?q=144492_filelib_3788f83d761f68864cd00523f9d95262.pdf#page=16"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.tamana.lg.jp/dl?q=144492_filelib_3788f83d761f68864cd00523f9d95262.pdf#page=16",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：PDF"
+        },
+        {
+          "kind": "excerpt",
+          "text": "意図 （どのような状態にしたいか）【10】 各課（市）や開発事業者からの事業照会後、踏査・試掘・確認調査を行うことで遺跡の内容を把握し、工事との調整を図る。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "43208",
+      "municipality_name": "山鹿市",
+      "municipality_type": "市町村",
+      "heading_text": "43208　山鹿市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "43208　山鹿市",
+          "url": "https://www.city.yamaga.kumamoto.jp/kiji003150/index.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.yamaga.kumamoto.jp/kiji003150/index.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "０９６８－４３－１２１８ ※「埋蔵文化財照会申請書」と照会する場所の地図を必ず添付してください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "43210",
+      "municipality_name": "菊池市",
+      "municipality_type": "市町村",
+      "heading_text": "43210　菊池市（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.city.kikuchi.lg.jp/dl/34ea9b1373083bbad791605ac4ea8d96.pdf#page=1",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "43211",
+      "municipality_name": "宇土市",
+      "municipality_type": "市町村",
+      "heading_text": "43211　宇土市（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.city.uto.lg.jp/d?q=39aeb5ca2b6cbfacce40b76ce0594236.pdf#page=15",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "43212",
+      "municipality_name": "上天草市",
+      "municipality_type": "市町村",
+      "heading_text": "43212　上天草市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "43212　上天草市",
+          "url": "https://www.city.kamiamakusa.kumamoto.jp/q/aview/408/18012.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.kamiamakusa.kumamoto.jp/q/aview/408/18012.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：様式等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "「埋蔵文化財包蔵地照会依頼書」に必要事項をご記入の上、位置や地番が確認できる資料を添付し、電子メールやFAX、郵送でご送付ください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "43213",
+      "municipality_name": "宇城市",
+      "municipality_type": "市町村",
+      "heading_text": "43213　宇城市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "43213　宇城市",
+          "url": "https://www.city.uki.kumamoto.jp/toppage/shinseisho/dl_bunka/2013848"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.uki.kumamoto.jp/toppage/shinseisho/dl_bunka/2013848",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "計画地が包蔵地であるかを確認するためには、宇城市教育委員会文化スポーツ課で計画地の地図を添えて照会を行ってください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "43214",
+      "municipality_name": "阿蘇市",
+      "municipality_type": "市町村",
+      "heading_text": "43214　阿蘇市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "43214　阿蘇市",
+          "url": "https://www.city.aso.kumamoto.jp/education/cultural-property/cultural_property/"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.aso.kumamoto.jp/education/cultural-property/cultural_property/",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "開発行為を計画する場合は、事前に計画予定地が遺跡の範囲に含まれているかを照会し、その取り扱いについて教育委員会と協議を行ってください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "43215",
+      "municipality_name": "天草市",
+      "municipality_type": "市町村",
+      "heading_text": "43215　天草市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "43215　天草市",
+          "url": "https://www.city.amakusa.kumamoto.jp/kiji0031389/index.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.amakusa.kumamoto.jp/kiji0031389/index.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "建築や工事などの開発行為を行う場合は、その土地が「周知の埋蔵文化財包蔵地」であるかを確認するため、事前に文化課へ相談・照会をお願いします。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "43216",
+      "municipality_name": "合志市",
+      "municipality_type": "市町村",
+      "heading_text": "43216　合志市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "43216　合志市",
+          "url": "https://www.city.koshi.lg.jp/kiji00322881/index.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.koshi.lg.jp/kiji00322881/index.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "遺跡の有無の確認については生涯学習課までお問い合わせください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "43348",
+      "municipality_name": "美里町",
+      "municipality_type": "市町村",
+      "heading_text": "43348　美里町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.kumamoto-misato.lg.jp/material/files/group/12/kaihatukousou.pdf#page=17",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "43364",
+      "municipality_name": "玉東町",
+      "municipality_type": "市町村",
+      "heading_text": "43364　玉東町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "43364　玉東町",
+          "url": "https://www.town.gyokuto.kumamoto.jp/kiji00389/index.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.town.gyokuto.kumamoto.jp/kiji00389/index.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "また、ある地点が遺跡に含まれているか確認したい場合は、現地の地図をFAXか電子メールにて下記まで送付されますと、回答いたします（送られた際には、お電話でご連絡ください）。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "43367",
+      "municipality_name": "南関町",
+      "municipality_type": "市町村",
+      "heading_text": "43367　南関町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "43367　南関町",
+          "url": "https://www.town.nankan.lg.jp/kosodate/bunkazai/3581.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.town.nankan.lg.jp/kosodate/bunkazai/3581.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "開発事業の計画をされる場合は、あらかじめ開発予定地が遺跡の範囲に含まれているかを確認し、町文化財係にご連絡をお願いします。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "43368",
+      "municipality_name": "長洲町",
+      "municipality_type": "市町村",
+      "heading_text": "43368　長洲町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.nagasu.lg.jp/soshiki/gakusyuu/bunkazai/kiji0036566/",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "43369",
+      "municipality_name": "和水町",
+      "municipality_type": "市町村",
+      "heading_text": "43369　和水町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "43369　和水町",
+          "url": "https://www.town.nagomi.lg.jp/soshiki/shakai/kyoikusportsbunka/3_3700/"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.town.nagomi.lg.jp/soshiki/shakai/kyoikusportsbunka/3_3700/",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "(1)開発予定地が遺跡（周知の埋蔵文化財包蔵地）に該当するか問い合わせ（問い合せ先：和水町社会教育課）。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "43403",
+      "municipality_name": "大津町",
+      "municipality_type": "市町村",
+      "heading_text": "43403　大津町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "43403　大津町",
+          "url": "https://www.town.ozu.kumamoto.jp/page/1232.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.town.ozu.kumamoto.jp/page/1232.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "周知の埋蔵文化財包蔵地の照会について"
+        }
+      ]
+    },
+    {
+      "municipality_code": "43404",
+      "municipality_name": "菊陽町",
+      "municipality_type": "市町村",
+      "heading_text": "43404　菊陽町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "43404　菊陽町",
+          "url": "https://www.town.kikuyo.lg.jp/kiji003506/index.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.town.kikuyo.lg.jp/kiji003506/index.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "特に、遺跡地図の範囲を示す線上及び線の周辺に位置する土地の場合は、必ずお問い合わせください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "43423",
+      "municipality_name": "南小国町",
+      "municipality_type": "市町村",
+      "heading_text": "43423　南小国町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.minamioguni.lg.jp/kosodate/kyouiku/kyouiku-iinkai.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "43424",
+      "municipality_name": "小国町",
+      "municipality_type": "市町村",
+      "heading_text": "43424　小国町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.kumamoto-oguni.lg.jp/resource.php?e=b0c6d211451078dd6a94482ab967ebf9118583f31baaa2d73df3e25de9a0a202725cd546bc70882c0215a42f653ea28a#page=5",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "43425",
+      "municipality_name": "産山村",
+      "municipality_type": "市町村",
+      "heading_text": "43425　産山村（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.ubuyama-v.jp/ubuyamamurahomepage/index.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "43428",
+      "municipality_name": "高森町",
+      "municipality_type": "市町村",
+      "heading_text": "43428　高森町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.kumamoto-takamori.lg.jp/site/kyoiku-blog/5996.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "43432",
+      "municipality_name": "西原村",
+      "municipality_type": "市町村",
+      "heading_text": "43432　西原村",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "43432　西原村",
+          "url": "https://www.vill.nishihara.kumamoto.jp/kiji003860/index.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.vill.nishihara.kumamoto.jp/kiji003860/index.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "埋蔵文化財包蔵地の照会は、窓口、ファックス、メールで行うことができます。 照会の際は、遺跡台帳閲覧申請書の記入および照会地の地図等の提示をお願いいたします。 遺跡台帳閲覧申請書は、窓口備え付け又は以下「申請書様式」ダウンロードで入手可能です。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "43433",
+      "municipality_name": "南阿蘇村",
+      "municipality_type": "市町村",
+      "heading_text": "43433　南阿蘇村（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.vill.minamiaso.lg.jp/dynamic/info/pub/detail.aspx?c_id=29&id=111",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "43441",
+      "municipality_name": "御船町",
+      "municipality_type": "市町村",
+      "heading_text": "43441　御船町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "43441　御船町",
+          "url": "https://www.town.mifune.kumamoto.jp/page4501.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.town.mifune.kumamoto.jp/page4501.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "また、本調査が必要な事例もありますので、事前に町教育委員会で工事箇所に遺跡が存在するか照会のうえ協議を行っていただきますようお願いします。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "43442",
+      "municipality_name": "嘉島町",
+      "municipality_type": "市町村",
+      "heading_text": "43442　嘉島町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "43442　嘉島町",
+          "url": "https://www.town.kumamoto-kashima.lg.jp/dl?q=19625_filelib_70f25cc8fd140792ccf9d999f43c0d95.pdf#page=1"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.town.kumamoto-kashima.lg.jp/dl?q=19625_filelib_70f25cc8fd140792ccf9d999f43c0d95.pdf#page=1",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：様式等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "遺跡地図照会票 | | | | --- | --- | --- | --- | --- 太枠内をご記入ください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "43443",
+      "municipality_name": "益城町",
+      "municipality_type": "市町村",
+      "heading_text": "43443　益城町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "43443　益城町",
+          "url": "https://www.town.mashiki.lg.jp/kiji003721/index.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.town.mashiki.lg.jp/kiji003721/index.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "遺跡地図照会受付票の太枠内を記入し、当該地に印やマーカーを引いた地図や地番図を一緒に送信してください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "43444",
+      "municipality_name": "甲佐町",
+      "municipality_type": "市町村",
+      "heading_text": "43444　甲佐町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "43444　甲佐町",
+          "url": "https://www.town.kosa.lg.jp/reiki_int/reiki_honbun/q457RG00000752.html?id=j26"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.town.kosa.lg.jp/reiki_int/reiki_honbun/q457RG00000752.html?id=j26",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：例規・要綱等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "なお、埋蔵文化財包蔵地の周辺において、開発行為を行う場合にも、事前に町教育委員会と協議すること。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "43447",
+      "municipality_name": "山都町",
+      "municipality_type": "市町村",
+      "heading_text": "43447　山都町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "43447　山都町",
+          "url": "https://www.town.kumamoto-yamato.lg.jp/kiji0032563/index.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.town.kumamoto-yamato.lg.jp/kiji0032563/index.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "右写真）遺跡地図の実例（参照：1998『熊本県遺跡地図』浜町） 〖 照会方法 〗（1）窓口で直接確認 工事予定地の地図をご持参のうえ、生涯学習課の窓口までお越し下さい。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "43468",
+      "municipality_name": "氷川町",
+      "municipality_type": "市町村",
+      "heading_text": "43468　氷川町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "43468　氷川町",
+          "url": "https://www.town.hikawa.kumamoto.jp/kiji0034450/index.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.town.hikawa.kumamoto.jp/kiji0034450/index.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "＜遺跡内において土木工事を行うとき＞ 土木工事等を行うときは、その場所が遺跡に含まれるか事前にご確認ください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "43482",
+      "municipality_name": "芦北町",
+      "municipality_type": "市町村",
+      "heading_text": "43482　芦北町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "43482　芦北町",
+          "url": "https://www.town.ashikita.lg.jp/kosodate_kyoiku/rekishi/bunkazai_rekishi/2009452"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.town.ashikita.lg.jp/kosodate_kyoiku/rekishi/bunkazai_rekishi/2009452",
+        "additional_check_url": null,
+        "source_status": "関連記載・要照合"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：会議・計画・実績等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "現在、遺跡や指定文化財となっていなくても、町史や報告書などから確認調査が必要な場合もありますので、開発行為を行う場合は事前に芦北町教育委員会スポーツ・文化振興課へご相談ください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "43484",
+      "municipality_name": "津奈木町",
+      "municipality_type": "市町村",
+      "heading_text": "43484　津奈木町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.tsunagi.lg.jp/page1037.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "43501",
+      "municipality_name": "錦町",
+      "municipality_type": "市町村",
+      "heading_text": "43501　錦町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.kumamoto-nishiki.lg.jp/reiki_menu/reiki_honbun/q470RG00000235.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "43505",
+      "municipality_name": "多良木町",
+      "municipality_type": "市町村",
+      "heading_text": "43505　多良木町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.taragi.lg.jp/gyousei/soshiki/soumu/contactus/53.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "43506",
+      "municipality_name": "湯前町",
+      "municipality_type": "市町村",
+      "heading_text": "43506　湯前町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.yunomae.lg.jp/kiji0032283/3_2283_up_euggtqdj.pdf#page=8",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "43507",
+      "municipality_name": "水上村",
+      "municipality_type": "市町村",
+      "heading_text": "43507　水上村（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.vill.mizukami.lg.jp/dynamic/entry/pub/ansForm.aspx?c_id=23&entry_ins=7&pg=1&rk_id=9&slrg=3&type=ranking",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "43510",
+      "municipality_name": "相良村",
+      "municipality_type": "市町村",
+      "heading_text": "43510　相良村（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.vill.sagara.lg.jp/q/aview/75/466.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "43511",
+      "municipality_name": "五木村",
+      "municipality_type": "市町村",
+      "heading_text": "43511　五木村（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.vill.itsuki.lg.jp/classset002.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "43512",
+      "municipality_name": "山江村",
+      "municipality_type": "市町村",
+      "heading_text": "43512　山江村（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.vill.yamae.lg.jp/kiji0031312/index.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "43513",
+      "municipality_name": "球磨村",
+      "municipality_type": "市町村",
+      "heading_text": "43513　球磨村（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.kumamura.com/list00028.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "43514",
+      "municipality_name": "あさぎり町",
+      "municipality_type": "市町村",
+      "heading_text": "43514　あさぎり町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "43514　あさぎり町",
+          "url": "https://www.town.asagiri.lg.jp/kiji003206/index.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.town.asagiri.lg.jp/kiji003206/index.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "住宅建築等の工事を行う際は、埋蔵文化財包蔵地の確認をお願いします"
+        }
+      ]
+    },
+    {
+      "municipality_code": "43531",
+      "municipality_name": "苓北町",
+      "municipality_type": "市町村",
+      "heading_text": "43531　苓北町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://reihoku-kumamoto.jp/kiji003763/index.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    }
+  ],
+  "municipality_count": 45
+}

@@ -1,0 +1,1788 @@
+{
+  "schema_version": "1.0",
+  "prefecture_code": "20",
+  "prefecture_name": "長野県",
+  "region_block": "関東",
+  "source_title": "埋蔵文化財包蔵地照会記載例一覧",
+  "export_date": "2026-12-29",
+  "prefecture_materials": [
+    {
+      "kind": "prefecture_summary",
+      "text": "広域資料（既収集の要約）　市町村公開方針　｜　県承認後に市町村が地図・一覧を公開。図書館・博物館でも閲覧",
+      "links": [
+        {
+          "text": "広域資料（既収集の要約）　市町村公開方針　｜　県承認後に市町村が地図・一覧を公開。図書館・博物館でも閲覧",
+          "url": "https://www.pref.nagano.lg.jp/bunkashinko/maibun/documents/haakusyu.pdf#page=5"
+        }
+      ]
+    }
+  ],
+  "section_notes": [],
+  "municipalities": [
+    {
+      "municipality_code": "20201",
+      "municipality_name": "長野市",
+      "municipality_type": "市町村",
+      "heading_text": "20201　長野市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "20201　長野市",
+          "url": "https://www.city.nagano.nagano.jp/n151100/contents/p002951.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.nagano.nagano.jp/n151100/contents/p002951.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "遺跡の境界や範囲未確定箇所（赤い菱形のマーク)付近の取り扱いについては長野市埋蔵文化財センターへお問い合わせください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "20202",
+      "municipality_name": "松本市",
+      "municipality_type": "市町村",
+      "heading_text": "20202　松本市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "20202　松本市",
+          "url": "https://www.city.matsumoto.nagano.jp/soshiki/134/3696.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.matsumoto.nagano.jp/soshiki/134/3696.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "遺跡地図を確認しても、事業地が遺跡等の範囲内に該当するかどうか判断に迷う場合は、文化財課にお問い合わせください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "20203",
+      "municipality_name": "上田市",
+      "municipality_type": "市町村",
+      "heading_text": "20203　上田市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "20203　上田市",
+          "url": "https://www.city.ueda.nagano.jp/soshiki/shogaku/1552.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.ueda.nagano.jp/soshiki/shogaku/1552.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "包蔵地の範囲に該当するかの判断が難しい場合は、生涯学習・文化財課までお問い合わせください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "20204",
+      "municipality_name": "岡谷市",
+      "municipality_type": "市町村",
+      "heading_text": "20204　岡谷市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "20204　岡谷市",
+          "url": "https://www.city.okaya.lg.jp/soshikikarasagasu/shogaigakushuka/643/447/5783.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.okaya.lg.jp/soshikikarasagasu/shogaigakushuka/643/447/5783.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "事業主の方は、開発予定地が埋蔵文化財包蔵地に該当するか確認し、該当する場合は、事業計画の段階で早めに岡谷市教育委員会生涯学習課文化財担当（市立岡谷美術考古館内）にご相談下さい。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "20205",
+      "municipality_name": "飯田市",
+      "municipality_type": "市町村",
+      "heading_text": "20205　飯田市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "20205　飯田市",
+          "url": "https://www.city.iida.lg.jp/site/bunkazai/maizou-shinsei004.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.iida.lg.jp/site/bunkazai/maizou-shinsei004.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "土地の掘削及び盛土を伴う土木工事等の開発事業等を計画する場合は、事前に埋蔵文化財包蔵地の範囲に該当するか確認をお願いします。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "20206",
+      "municipality_name": "諏訪市",
+      "municipality_type": "市町村",
+      "heading_text": "20206　諏訪市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "20206　諏訪市",
+          "url": "https://www.city.suwa.lg.jp/site/bunkazai/2144.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.suwa.lg.jp/site/bunkazai/2144.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "開発や工事などを計画または行うところが遺跡の範囲に該当するか照会されたい方は以下の方法よりご照会ください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "20207",
+      "municipality_name": "須坂市",
+      "municipality_type": "市町村",
+      "heading_text": "20207　須坂市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "20207　須坂市",
+          "url": "https://www.city.suzaka.nagano.jp/soshiki/4010/2/1/553.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.suzaka.nagano.jp/soshiki/4010/2/1/553.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "包蔵地縁辺部で開発行為を行う場合は、文化スポーツ課までご相談ください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "20208",
+      "municipality_name": "小諸市",
+      "municipality_type": "市町村",
+      "heading_text": "20208　小諸市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "20208　小諸市",
+          "url": "https://www.city.komoro.lg.jp/official/kurashi_tetsuzuki/todokede_shomei/sonotatodokede_shomeisho/5199.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.komoro.lg.jp/official/kurashi_tetsuzuki/todokede_shomei/sonotatodokede_shomeisho/5199.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "また、下記からでも包蔵地の場所をご確認いただけます。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "20209",
+      "municipality_name": "伊那市",
+      "municipality_type": "市町村",
+      "heading_text": "20209　伊那市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "20209　伊那市",
+          "url": "https://www.inacity.jp/kurashi/shogaigakushu_bunka/shogaigakushu_news/maibuntetuduki.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.inacity.jp/kurashi/shogaigakushu_bunka/shogaigakushu_news/maibuntetuduki.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "土地の掘削や盛土を伴う土木工事等を計画する場合は、事前にその場所が埋蔵文化財包蔵地の範囲に該当するかどうかを確認してください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "20210",
+      "municipality_name": "駒ヶ根市",
+      "municipality_type": "市町村",
+      "heading_text": "20210　駒ヶ根市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "20210　駒ヶ根市",
+          "url": "https://www.city.komagane.nagano.jp/gyosei/kosodate_bunka_sports/bunka_keijyutu/maizoubunkazai/13474.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.komagane.nagano.jp/gyosei/kosodate_bunka_sports/bunka_keijyutu/maizoubunkazai/13474.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "2. 駒ヶ根市埋蔵文化財照会申請（ながの電子申請）にて照会"
+        }
+      ]
+    },
+    {
+      "municipality_code": "20211",
+      "municipality_name": "中野市",
+      "municipality_type": "市町村",
+      "heading_text": "20211　中野市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "20211　中野市",
+          "url": "https://www.city.nakano.nagano.jp/docs/2014011601970/file_contents/nagare2.pdf#page=1"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.nakano.nagano.jp/docs/2014011601970/file_contents/nagare2.pdf#page=1",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：PDF"
+        },
+        {
+          "kind": "excerpt",
+          "text": "※工事予定地が遺跡に該当するか否かを中野市教育委員会へお問い合わせ下さい。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "20212",
+      "municipality_name": "大町市",
+      "municipality_type": "市町村",
+      "heading_text": "20212　大町市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "20212　大町市",
+          "url": "https://www.city.omachi.nagano.jp/shiminkatsudo/manabu/bunkazaicenter/tawb7v98j15f0ezreovy9gvs"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.omachi.nagano.jp/shiminkatsudo/manabu/bunkazaicenter/tawb7v98j15f0ezreovy9gvs",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "なお、埋蔵文化財包蔵地の区域は概ねの位置を示していますので、不明確な場合は文化財センターまでお問い合わせください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "20213",
+      "municipality_name": "飯山市",
+      "municipality_type": "市町村",
+      "heading_text": "20213　飯山市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "20213　飯山市",
+          "url": "https://www.city.iiyama.nagano.jp/soshiki/shimingakusyuusien/bunkazai/isekibunpuzu/maibunhouzouchi"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.iiyama.nagano.jp/soshiki/shimingakusyuusien/bunkazai/isekibunpuzu/maibunhouzouchi",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "土木工事と埋蔵文化財保護との調整が円滑に運ぶよう、お早めにお問い合わせください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "20214",
+      "municipality_name": "茅野市",
+      "municipality_type": "市町村",
+      "heading_text": "20214　茅野市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "20214　茅野市",
+          "url": "https://www.city.chino.lg.jp/site/jomon/1816.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.chino.lg.jp/site/jomon/1816.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "農地転用申請や建築確認申請等が提出された際には、「埋蔵文化財包蔵地」に該当するかの確認を行っていますが、開発行為の計画策定段階から協議を行っていただくことで、埋蔵文化財の保護と開発行為の調整が円滑に進みますので、早期段階での照会をお願いします。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "20215",
+      "municipality_name": "塩尻市",
+      "municipality_type": "市町村",
+      "heading_text": "20215　塩尻市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "20215　塩尻市",
+          "url": "https://www.city.shiojiri.lg.jp/soshiki/78/53888.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.shiojiri.lg.jp/soshiki/78/53888.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "〔前略〕照会をご希望の方は、下に添付してあります「埋蔵文化財包蔵地等照会票」に必要事項を記入し、照会場所の行き違いを防ぐため案内図と一緒に平出博物館へFaxかメールにて提出してください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "20217",
+      "municipality_name": "佐久市",
+      "municipality_type": "市町村",
+      "heading_text": "20217　佐久市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "20217　佐久市",
+          "url": "https://www.city.saku.nagano.jp/bunka/bunkazai/bunkazaijimusyo/maizobunkazai.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.saku.nagano.jp/bunka/bunkazai/bunkazaijimusyo/maizobunkazai.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "埋蔵文化財包蔵地はホームページ内の佐久市遺跡地図（GoogleMap）佐久市遺跡詳細分布図（PDF形式）、または市役所2階エレベーターホール前に備え付けてある地図でご確認いただくか、直接文化財事務所までお問い合わせください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "20218",
+      "municipality_name": "千曲市",
+      "municipality_type": "市町村",
+      "heading_text": "20218　千曲市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "20218　千曲市",
+          "url": "https://www.city.chikuma.lg.jp/soshiki/rekishibunkazaicenter/rekishi_bunkazai/2/1832.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.chikuma.lg.jp/soshiki/rekishibunkazaicenter/rekishi_bunkazai/2/1832.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "建物を建てようとしている土地、または土地を掘削して現状を変更しようとしている場所が遺跡の範囲内にあたるのかどうか、まずお問い合わせ下さい。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "20219",
+      "municipality_name": "東御市",
+      "municipality_type": "市町村",
+      "heading_text": "20219　東御市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "20219　東御市",
+          "url": "https://www.city.tomi.nagano.jp/file/148201.pdf#page=1"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.tomi.nagano.jp/file/148201.pdf#page=1",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：様式等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "埋蔵文化財照会票・協議票"
+        }
+      ]
+    },
+    {
+      "municipality_code": "20220",
+      "municipality_name": "安曇野市",
+      "municipality_type": "市町村",
+      "heading_text": "20220　安曇野市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "20220　安曇野市",
+          "url": "https://www.city.azumino.nagano.jp/site/kyoiku/1455.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.azumino.nagano.jp/site/kyoiku/1455.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "埋蔵文化財包蔵地は新たな遺跡の発見などによって随時更新されますので、工事ごとに「ながの電子申請サービス」又はFaxでご照会をお願いいたします。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "20303",
+      "municipality_name": "小海町",
+      "municipality_type": "市町村",
+      "heading_text": "20303　小海町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.koumi-town.jp/office2/archives/9ddd4e8ef3c926c10960b143f371aaf8ddb36d7e.pdf#page=3",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "20304",
+      "municipality_name": "川上村",
+      "municipality_type": "市町村",
+      "heading_text": "20304　川上村",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "20304　川上村",
+          "url": "https://www.vill.kawakami.nagano.jp/www/contents/1704332257506/index.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.vill.kawakami.nagano.jp/www/contents/1704332257506/index.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "詳しくは、川上村教育委員会へお問い合わせください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "20305",
+      "municipality_name": "南牧村",
+      "municipality_type": "市町村",
+      "heading_text": "20305　南牧村（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.minamimakimura.jp/main/gov/",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "20306",
+      "municipality_name": "南相木村",
+      "municipality_type": "市町村",
+      "heading_text": "20306　南相木村（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.minamiaiki.jp/maiki-cms/datafiles/2022/03/0325621a911845f422804b227adbe1ea.pdf#page=2",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "20307",
+      "municipality_name": "北相木村",
+      "municipality_type": "市町村",
+      "heading_text": "20307　北相木村（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": null,
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "20309",
+      "municipality_name": "佐久穂町",
+      "municipality_type": "市町村",
+      "heading_text": "20309　佐久穂町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "20309　佐久穂町",
+          "url": "https://www.town.sakuho.nagano.jp/shigoto_sangyo/shokogyo/shinsei_todokede/shogaigakushu_7315.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.town.sakuho.nagano.jp/shigoto_sangyo/shokogyo/shinsei_todokede/shogaigakushu_7315.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "土木工事等の予定がある場合、包蔵地に該当するか照会が必要です。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "20321",
+      "municipality_name": "軽井沢町",
+      "municipality_type": "市町村",
+      "heading_text": "20321　軽井沢町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "20321　軽井沢町",
+          "url": "https://www.town.karuizawa.lg.jp/page/1596.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.town.karuizawa.lg.jp/page/1596.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "土木工事等の予定がある場合、包蔵地に該当するか照会が必要です"
+        }
+      ]
+    },
+    {
+      "municipality_code": "20323",
+      "municipality_name": "御代田町",
+      "municipality_type": "市町村",
+      "heading_text": "20323　御代田町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "20323　御代田町",
+          "url": "https://www.town.miyota.nagano.jp/file/149145.pdf#page=36"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.town.miyota.nagano.jp/file/149145.pdf#page=36",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：例規・要綱等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "(５) 埋蔵文化財等文化財の保護については、町教育委員会と協議して処理すること。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "20324",
+      "municipality_name": "立科町",
+      "municipality_type": "市町村",
+      "heading_text": "20324　立科町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.tateshina.nagano.jp/gyoseijoho/yakusho_madoguchi/yakuba_annai/2675.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "20349",
+      "municipality_name": "青木村",
+      "municipality_type": "市町村",
+      "heading_text": "20349　青木村",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "20349　青木村",
+          "url": "https://vill.aoki.nagano.jp/kensetu/kouzitodoke.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://vill.aoki.nagano.jp/kensetu/kouzitodoke.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "※急傾斜地・保安林区域・砂防指定地・地滑り指定区域内・埋蔵文化財区域内等で建築する場合は関係機関と十分協議してください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "20350",
+      "municipality_name": "長和町",
+      "municipality_type": "市町村",
+      "heading_text": "20350　長和町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.nagawa.nagano.jp/material/files/group/2/siryou.pdf#page=37",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "20361",
+      "municipality_name": "下諏訪町",
+      "municipality_type": "市町村",
+      "heading_text": "20361　下諏訪町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "20361　下諏訪町",
+          "url": "https://www.town.shimosuwa.lg.jp/www/contents/1626847935059/simple/2021_8_zentai.pdf#page=17"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.town.shimosuwa.lg.jp/www/contents/1626847935059/simple/2021_8_zentai.pdf#page=17",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：PDF"
+        },
+        {
+          "kind": "excerpt",
+          "text": "町内で工事の計画を立てる際には、計画地が周知の埋蔵文化財包蔵地の範囲に含まれているかどうか、事前の確認をお願いします。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "20362",
+      "municipality_name": "富士見町",
+      "municipality_type": "市町村",
+      "heading_text": "20362　富士見町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "20362　富士見町",
+          "url": "https://www.town.fujimi.lg.jp/uploaded/attachment/31031.pdf#page=2"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.town.fujimi.lg.jp/uploaded/attachment/31031.pdf#page=2",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内・関連資料"
+        },
+        {
+          "kind": "excerpt",
+          "text": "井戸尻考古館に埋蔵文化財の確認をしましたか"
+        }
+      ]
+    },
+    {
+      "municipality_code": "20363",
+      "municipality_name": "原村",
+      "municipality_type": "市町村",
+      "heading_text": "20363　原村",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "20363　原村",
+          "url": "https://www.vill.hara.lg.jp/docs/823.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.vill.hara.lg.jp/docs/823.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "トップ›記事›埋蔵文化財に関連する照会・届出の方法"
+        }
+      ]
+    },
+    {
+      "municipality_code": "20382",
+      "municipality_name": "辰野町",
+      "municipality_type": "市町村",
+      "heading_text": "20382　辰野町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "20382　辰野町",
+          "url": "https://www.town.tatsuno.lg.jp/material/files/group/11/2021-3ippanshitumon.pdf#page=93"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.town.tatsuno.lg.jp/material/files/group/11/2021-3ippanshitumon.pdf#page=93",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：PDF"
+        },
+        {
+          "kind": "excerpt",
+          "text": "その際に問い合わせの地点が埋蔵文化財包蔵地に該当するかを確認し業者に説明を行っております。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "20383",
+      "municipality_name": "箕輪町",
+      "municipality_type": "市町村",
+      "heading_text": "20383　箕輪町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "20383　箕輪町",
+          "url": "https://www.town.minowa.lg.jp/kanko-bunka-sports/minowamachikyodohakubutsukan/4985.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.town.minowa.lg.jp/kanko-bunka-sports/minowamachikyodohakubutsukan/4985.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "〔前略〕確認を行います。ホームページには改定した地図を掲載しておりますので、町内で建設工事等の予定がある方はそちらをご確認ください。また、不明な点等は博物館内事務室までお問い合わせください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "20384",
+      "municipality_name": "飯島町",
+      "municipality_type": "市町村",
+      "heading_text": "20384　飯島町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "20384　飯島町",
+          "url": "https://www.town.iijima.lg.jp/education/?content=471"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.town.iijima.lg.jp/education/?content=471",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "開発計画、工事計画を立てるときには、事業地が埋蔵文化財包蔵地の範囲内であるかどうか等を、飯島町教育委員会事務局へお問い合わせください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "20385",
+      "municipality_name": "南箕輪村",
+      "municipality_type": "市町村",
+      "heading_text": "20385　南箕輪村",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "20385　南箕輪村",
+          "url": "https://www.vill.minamiminowa.lg.jp/soshiki/kyouiku/muranoiseki.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.vill.minamiminowa.lg.jp/soshiki/kyouiku/muranoiseki.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "工事の予定がありましたら、できるだけ早く村教育委員会社会教育係(村民センター内)へご相談ください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "20386",
+      "municipality_name": "中川村",
+      "municipality_type": "市町村",
+      "heading_text": "20386　中川村",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "20386　中川村",
+          "url": "https://www.vill.nakagawa.nagano.jp/site/bunkazai/5075.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.vill.nakagawa.nagano.jp/site/bunkazai/5075.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "事業予定地が周知の埋蔵文化財包蔵地の範囲内かどうかは、中川村教育委員会へ照会してください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "20388",
+      "municipality_name": "宮田村",
+      "municipality_type": "市町村",
+      "heading_text": "20388　宮田村",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "20388　宮田村",
+          "url": "https://www.vill.miyada.nagano.jp/ck/2/files/9316570805a333d47f05ad.pdf#page=1"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.vill.miyada.nagano.jp/ck/2/files/9316570805a333d47f05ad.pdf#page=1",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：PDF"
+        },
+        {
+          "kind": "excerpt",
+          "text": "Bottom-right notice box titled “◆埋蔵文化財包蔵地(遺跡)分布図◆” with heading “宮田村教育委員会からお願い”; it warns that before土木工事 (工場や商店、アパート、住宅などの建設、宅地や農〔後略〕"
+        }
+      ]
+    },
+    {
+      "municipality_code": "20402",
+      "municipality_name": "松川町",
+      "municipality_type": "市町村",
+      "heading_text": "20402　松川町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "20402　松川町",
+          "url": "https://www.town.matsukawa.lg.jp/kurashi_tetsuzuki/bunka_sports/shiseki_bunkazai/7897.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.town.matsukawa.lg.jp/kurashi_tetsuzuki/bunka_sports/shiseki_bunkazai/7897.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "また、農地転用の際にも計画地が遺跡か否かの照会をお願いします。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "20403",
+      "municipality_name": "高森町",
+      "municipality_type": "市町村",
+      "heading_text": "20403　高森町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "20403　高森町",
+          "url": "https://www.town.nagano-takamori.lg.jp/docs/13596.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.town.nagano-takamori.lg.jp/docs/13596.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "工事予定地が遺跡の範囲内であるかどうかは、教育員会事務局で管理する「高森町埋蔵文化財包蔵地図」をもとに判断していますので、電話・ファックスまたは教育委員会事務局窓口でお問い合わせください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "20404",
+      "municipality_name": "阿南町",
+      "municipality_type": "市町村",
+      "heading_text": "20404　阿南町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": null,
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "20407",
+      "municipality_name": "阿智村",
+      "municipality_type": "市町村",
+      "heading_text": "20407　阿智村（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.vill.achi.lg.jp/soshiki/4.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "20409",
+      "municipality_name": "平谷村",
+      "municipality_type": "市町村",
+      "heading_text": "20409　平谷村（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://hiraya-kids-village.jp/",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "20410",
+      "municipality_name": "根羽村",
+      "municipality_type": "市町村",
+      "heading_text": "20410　根羽村（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.nebamura.jp/nebalife/education/",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "20411",
+      "municipality_name": "下條村",
+      "municipality_type": "市町村",
+      "heading_text": "20411　下條村（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.vill-shimojo.jp/gyousei/mura/bunkazai/",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "20412",
+      "municipality_name": "売木村",
+      "municipality_type": "市町村",
+      "heading_text": "20412　売木村（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://sanson.urugi.jp/contact-forum.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "20413",
+      "municipality_name": "天龍村",
+      "municipality_type": "市町村",
+      "heading_text": "20413　天龍村（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.vill-tenryu.jp/contact/",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "20414",
+      "municipality_name": "泰阜村",
+      "municipality_type": "市町村",
+      "heading_text": "20414　泰阜村（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.vill.yasuoka.nagano.jp/docs/308722.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "20415",
+      "municipality_name": "喬木村",
+      "municipality_type": "市町村",
+      "heading_text": "20415　喬木村",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "20415　喬木村",
+          "url": "https://www.vill.takagi.lg.jp/doc/2021072100021/"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.vill.takagi.lg.jp/doc/2021072100021/",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "埋蔵文化財包蔵地に該当している場合は、遺跡一覧表から該当の遺跡番号の名称をご確認ください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "20416",
+      "municipality_name": "豊丘村",
+      "municipality_type": "市町村",
+      "heading_text": "20416　豊丘村（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.vill.nagano-toyooka.lg.jp/11child/05kyouiku/05kyouiku-iin/",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "20417",
+      "municipality_name": "大鹿村",
+      "municipality_type": "市町村",
+      "heading_text": "20417　大鹿村（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.vill.ooshika.nagano.jp/contact-telnumber/",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "20422",
+      "municipality_name": "上松町",
+      "municipality_type": "市町村",
+      "heading_text": "20422　上松町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "20422　上松町",
+          "url": "https://www.town.agematsu.nagano.jp/aboutus/gyosei/keikaku/documents/sinrinseibikeikaku/shinrinnseibikeikakusyo.pdf#page=44"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.town.agematsu.nagano.jp/aboutus/gyosei/keikaku/documents/sinrinseibikeikaku/shinrinnseibikeikakusyo.pdf#page=44",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内・関連資料"
+        },
+        {
+          "kind": "excerpt",
+          "text": "埋蔵文化財包蔵地の位置をあらかじめ示し、森林整備や施設整備を行う場合の目安とし、区域内にかかる場合やかかりそうな場合には事前に協議します。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "20423",
+      "municipality_name": "南木曽町",
+      "municipality_type": "市町村",
+      "heading_text": "20423　南木曽町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "20423　南木曽町",
+          "url": "https://www.town.nagiso.nagano.jp/data/open/cnt/3/20364/6/9.pdf?20251218155605=#page=25"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.town.nagiso.nagano.jp/data/open/cnt/3/20364/6/9.pdf?20251218155605=#page=25",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：PDF"
+        },
+        {
+          "kind": "excerpt",
+          "text": "・工事に伴う埋蔵文化財の問い合わせ確認 （随時）"
+        }
+      ]
+    },
+    {
+      "municipality_code": "20425",
+      "municipality_name": "木祖村",
+      "municipality_type": "市町村",
+      "heading_text": "20425　木祖村（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.vill.kiso.nagano.jp/kosodate_kyoiku/kyoikuiinkai/documents/kyoui/h27kyouitenken.pdf#page=4",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "20429",
+      "municipality_name": "王滝村",
+      "municipality_type": "市町村",
+      "heading_text": "20429　王滝村（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.vill.otaki.nagano.jp/kakuka_osirase/kyoikuiinkai.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "20430",
+      "municipality_name": "大桑村",
+      "municipality_type": "市町村",
+      "heading_text": "20430　大桑村（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.vill.okuwa.lg.jp/sangyo-nyusatsu-business/noringyo/ringyo/documents/shinrinseibikeikaku_kouhyou/shinrinseibikeikaku_R4-R13.pdf#page=53",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "20432",
+      "municipality_name": "木曽町",
+      "municipality_type": "市町村",
+      "heading_text": "20432　木曽町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "20432　木曽町",
+          "url": "https://www.town-kiso.com/manabu/rekishi/100412/102093/"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.town-kiso.com/manabu/rekishi/100412/102093/",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "埋蔵文化財包蔵地の範囲は、下部の埋蔵文化財包蔵地図(PDF）をご覧いただくか、不明な場合は教育委員会生涯学習課へお問い合わせください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "20446",
+      "municipality_name": "麻績村",
+      "municipality_type": "市町村",
+      "heading_text": "20446　麻績村（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.vill.omi.nagano.jp/kurashi/kyoiku/kyoiku326.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "20448",
+      "municipality_name": "生坂村",
+      "municipality_type": "市町村",
+      "heading_text": "20448　生坂村（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.village.ikusaka.nagano.jp/gyousei/soumuka/haifu/250425gyousei.pdf#page=1",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "20450",
+      "municipality_name": "山形村",
+      "municipality_type": "市町村",
+      "heading_text": "20450　山形村",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "20450　山形村",
+          "url": "https://www.vill.yamagata.nagano.jp/docs/2214.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.vill.yamagata.nagano.jp/docs/2214.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "遺跡に該当するか否かは、教育委員会までお問い合わせください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "20451",
+      "municipality_name": "朝日村",
+      "municipality_type": "市町村",
+      "heading_text": "20451　朝日村",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "20451　朝日村",
+          "url": "https://www.vill.asahi.nagano.jp/bunkazai/maizobunkazai/1516.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.vill.asahi.nagano.jp/bunkazai/maizobunkazai/1516.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "文化財包蔵地及びその付近に建物を建てたり、工事を行うなど現状を変更しようとする場合は、事前に朝日村教育委員会に協議してください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "20452",
+      "municipality_name": "筑北村",
+      "municipality_type": "市町村",
+      "heading_text": "20452　筑北村（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.vill.chikuhoku.lg.jp/shisetsu/list/002/",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "20481",
+      "municipality_name": "池田町",
+      "municipality_type": "市町村",
+      "heading_text": "20481　池田町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.ikedamachi.net/0000002838.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "20482",
+      "municipality_name": "松川村",
+      "municipality_type": "市町村",
+      "heading_text": "20482　松川村（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.vill.matsukawa.nagano.jp/organization/detail.html?content=25",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "20485",
+      "municipality_name": "白馬村",
+      "municipality_type": "市町村",
+      "heading_text": "20485　白馬村",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "20485　白馬村",
+          "url": "https://www.vill.hakuba.lg.jp/gyosei/kosodate_kyoiku_sports_bunka/bunka/bunkazai/3396.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.vill.hakuba.lg.jp/gyosei/kosodate_kyoiku_sports_bunka/bunka/bunkazai/3396.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "工事予定地が「周知の埋蔵文化財法包蔵地」に該当するか確認する場合は、照会地の地図や地番を添付して「白馬村教育委員会事務局 生涯学習スポーツ課」へファックスを送るか、電話または窓口にお越しいただきご確認下さい。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "20486",
+      "municipality_name": "小谷村",
+      "municipality_type": "市町村",
+      "heading_text": "20486　小谷村（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.vill.otari.nagano.jp/www/contents/1001000000154/files/20220325.pdf#page=1",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "20521",
+      "municipality_name": "坂城町",
+      "municipality_type": "市町村",
+      "heading_text": "20521　坂城町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "20521　坂城町",
+          "url": "https://www.town.sakaki.nagano.jp/page/1515.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.town.sakaki.nagano.jp/page/1515.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "開発事業の予定地が遺跡（埋蔵文化財包蔵地）であった場合や、不明な点は坂城町文化財センターにご相談ください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "20541",
+      "municipality_name": "小布施町",
+      "municipality_type": "市町村",
+      "heading_text": "20541　小布施町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "20541　小布施町",
+          "url": "https://www.town.obuse.nagano.jp/docs/313602.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.town.obuse.nagano.jp/docs/313602.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "遺跡の境界などの取扱いについては、教育委員会生涯学習課文化・芸術振興係までお問い合わせください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "20543",
+      "municipality_name": "高山村",
+      "municipality_type": "市町村",
+      "heading_text": "20543　高山村",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "20543　高山村",
+          "url": "https://www.vill.takayama.nagano.jp/docs/125.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.vill.takayama.nagano.jp/docs/125.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "遺跡の範囲に該当するかの判断が難しい場合や遺跡の境界付近の取り扱いについては、高山村教育委員会までお問い合わせください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "20561",
+      "municipality_name": "山ノ内町",
+      "municipality_type": "市町村",
+      "heading_text": "20561　山ノ内町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "20561　山ノ内町",
+          "url": "https://www.town.yamanouchi.nagano.jp/kanko_bunka_sports/rekishi_bunkazai/4641.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.town.yamanouchi.nagano.jp/kanko_bunka_sports/rekishi_bunkazai/4641.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "工事予定地が埋蔵文化財包蔵地に該当するかどうか、〖LoGoフォーム・メール・ファックス・電話〗のいずれかの方法によりお問い合わせください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "20562",
+      "municipality_name": "木島平村",
+      "municipality_type": "市町村",
+      "heading_text": "20562　木島平村",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "20562　木島平村",
+          "url": "https://www.vill.kijimadaira.lg.jp/articles/2020033000028/file_contents/R02.pdf#page=37"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.vill.kijimadaira.lg.jp/articles/2020033000028/file_contents/R02.pdf#page=37",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内・関連資料"
+        },
+        {
+          "kind": "excerpt",
+          "text": "木島平村には埋蔵文化財包蔵地が 24 ヶ所あり、遺跡分布図により確認することができます。当該地において森林整備・施設整備を実施する場合は事前に木島平村教育委員会に協議してください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "20563",
+      "municipality_name": "野沢温泉村",
+      "municipality_type": "市町村",
+      "heading_text": "20563　野沢温泉村（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.vill.nozawaonsen.nagano.jp/www/contents/1684829398966/files/R07_04.pdf#page=1",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "20583",
+      "municipality_name": "信濃町",
+      "municipality_type": "市町村",
+      "heading_text": "20583　信濃町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "20583　信濃町",
+          "url": "https://www.town.shinano.lg.jp/docs/751.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.town.shinano.lg.jp/docs/751.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "遺跡内で土木工事を行うときは、事前に信濃町教育委員会と協議してください。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "20588",
+      "municipality_name": "小川村",
+      "municipality_type": "市町村",
+      "heading_text": "20588　小川村（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.vill.ogawa.nagano.jp/docs/6863.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    },
+    {
+      "municipality_code": "20590",
+      "municipality_name": "飯綱町",
+      "municipality_type": "市町村",
+      "heading_text": "20590　飯綱町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "20590　飯綱町",
+          "url": "https://www.town.iizuna.nagano.jp/docs/5459.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.town.iizuna.nagano.jp/docs/5459.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "※農地転用許可申請・建築確認申請などとあわせて必ず埋蔵文化財の確認をお願いします。"
+        }
+      ]
+    },
+    {
+      "municipality_code": "20602",
+      "municipality_name": "栄村",
+      "municipality_type": "市町村",
+      "heading_text": "20602　栄村（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": null,
+        "additional_check_url": null,
+        "source_status": "照会文未確認"
+      },
+      "paragraphs": []
+    }
+  ],
+  "municipality_count": 77
+}
