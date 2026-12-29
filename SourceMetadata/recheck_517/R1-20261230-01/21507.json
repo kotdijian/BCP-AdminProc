@@ -1,0 +1,40 @@
+{
+  "uid": "21507",
+  "municipality": "東白川村",
+  "previous": {
+    "group": "M3",
+    "assignee": "user",
+    "batch_id": "M3-20261230-01",
+    "status": "pending",
+    "outcome": "",
+    "evidence": "SourceMetadata/recheck_517/M3-20261230-01/21507.json",
+    "next_step": "「文化活動」から「文化財保護」を再確認。開発前の照会案内・添付資料を確認。"
+  },
+  "current": {
+    "group": "R1",
+    "assignee": "agent",
+    "batch_id": "R1-20261230-01",
+    "status": "pending",
+    "outcome": "",
+    "evidence": "SourceMetadata/recheck_517/R1-20261230-01/21507.json",
+    "next_step": "年明け以降に復旧状況を確認。復旧後に「文化財保護」から開発前の照会案内・添付資料を再検索。"
+  },
+  "checked_on": "2026-12-30",
+  "evidence_type": "公式サイト検索スニペットとA4のメンテナンス表示",
+  "sources": [
+    {
+      "rank": 1,
+      "title": "東白川村ホームページ メンテナンス中",
+      "url": "https://www.vill.higashishirakawa.gifu.jp/tsunagaru_navi/sumai_search/"
+    },
+    {
+      "rank": 1,
+      "title": "東白川村ホームページ メンテナンス中",
+      "url": "https://www.vill.higashishirakawa.gifu.jp/syoukai/gaiyo/archive/gyouji/january/?p=12"
+    }
+  ],
+  "reason": "村公式サイトがセキュリティ調査・対応で一時停止。復旧見込み未定。年末年始限定かは不明。文化財保護ページ・簡易ページは今回直接取得できず。",
+  "temporary_url": "http://www.50913.ne.jp/higashishirakawa/index.html",
+  "retry_url": "https://www.vill.higashishirakawa.gifu.jp/kurashi/bunka/bunkazai/",
+  "screening": "screening.json"
+}

@@ -1,0 +1,868 @@
+{
+  "input_commit": "94d11cb925fb852ffae979c2e2cb8cd22bf35b64",
+  "batch_id": "R1-20261230-01",
+  "date_jst": "2026-12-30",
+  "time_jst": null,
+  "service": "Web検索・URL確認",
+  "scope": "M3全14件。公式サイトの一時停止を示す告知・スニペットを確認。接続障害だけのもの、別サービス、復旧済みは除外。各2式・上限各5件、移管候補のみ復旧情報も検索。件数は返却結果数。",
+  "records": [
+    {
+      "uid": "01221",
+      "municipality": "名寄市",
+      "reference": "https://www.city.nayoro.lg.jp/",
+      "web_open": "取得不能",
+      "decision": "M3維持",
+      "note": "大学のシステムは別対象",
+      "search": [
+        {
+          "q": "名寄市 公式ホームページ 年末年始 セキュリティ対策 メンテナンス 令和8年12月 閲覧停止",
+          "count": 4,
+          "results": [
+            {
+              "rank": 1,
+              "title": "学習管理システム（Moodle）への不正アクセスについて｜トピックス｜名寄市立大学",
+              "url": "https://www.nayoro.ac.jp/topics/2026/Moodle.html"
+            },
+            {
+              "rank": 2,
+              "title": "北海道名寄市ホームページ",
+              "url": "https://www.hokkai.or.jp/nayoro/"
+            },
+            {
+              "rank": 3,
+              "title": "気象警報等通知システム",
+              "url": "https://m.a-alert.net/c/01221"
+            },
+            {
+              "rank": 4,
+              "title": "行政情報：名寄市：新着情報 | まいぷれ[名寄市・士別市・上川北部]",
+              "url": "https://nayoro.mypl.net/public_info/?dtype=1"
+            }
+          ]
+        },
+        {
+          "q": "site:www.city.nayoro.lg.jp \"ホームページ\" \"メンテナンス\" OR \"一時停止\" OR \"公開停止\" 12月",
+          "count": 1,
+          "results": [
+            {
+              "rank": 1,
+              "title": "６\nきらめくまちビト\n4ページ\n声‐Ｖｏｉｃｅ‐\n5ページ\n出前トークを利用しよう！\n7ページ\n2",
+              "url": "https://www.city.nayoro.lg.jp/mobile/section/hisyokoho/public/prkeql000001ly5f-att/prkeql000001lyej.pdf#page=17"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "uid": "01456",
+      "municipality": "愛別町",
+      "reference": "https://www.town.aibetsu.hokkaido.jp/08/01/09",
+      "web_open": "教育委員会 | 愛別町",
+      "decision": "M3維持",
+      "note": "サイト停止未確認",
+      "search": [
+        {
+          "q": "愛別町 公式ホームページ 年末年始 セキュリティ対策 メンテナンス 令和8年12月 閲覧停止",
+          "count": 5,
+          "results": [
+            {
+              "rank": 1,
+              "title": "直通電話番号のご案内 | 愛別町",
+              "url": "https://www.town.aibetsu.hokkaido.jp/09/1455"
+            },
+            {
+              "rank": 2,
+              "title": "ようこそ! | 愛別町",
+              "url": "https://www.town.aibetsu.hokkaido.jp/"
+            },
+            {
+              "rank": 3,
+              "title": "ようこそ! | 愛別町",
+              "url": "https://www.town.aibetsu.hokkaido.jp/?page=1"
+            },
+            {
+              "rank": 4,
+              "title": "指定管理 | 愛別町",
+              "url": "https://www.town.aibetsu.hokkaido.jp/07/02"
+            },
+            {
+              "rank": 5,
+              "title": "<8D4C95F182A082A282D782C252382E328C8E8D8681694850816A2E696E6464>",
+              "url": "https://www.town.aibetsu.hokkaido.jp/sites/default/files/image/public-relations-paper/pdf/kouhou/%E5%BA%83%E5%A0%B1%E3%81%82%E3%81%84%E3%81%B9%E3%81%A4R8.2%E6%9C%88%E5%8F%B7%EF%BC%88HP%EF%BC%89_compressed.pdf#page=18"
+            }
+          ]
+        },
+        {
+          "q": "site:www.town.aibetsu.hokkaido.jp \"ホームページ\" \"メンテナンス\" OR \"一時停止\" OR \"公開停止\" 12月",
+          "count": 2,
+          "results": [
+            {
+              "rank": 1,
+              "title": "<8D4C95F182A082A282D782C252362E31318C8E8D8681694850816A2E696E6464>",
+              "url": "https://www.town.aibetsu.hokkaido.jp/sites/default/files/image/public-relations-paper/pdf/kouhou/%E5%BA%83%E5%A0%B1%E3%81%82%E3%81%84%E3%81%B9%E3%81%A4R6.11%E6%9C%88%E5%8F%B7%EF%BC%88HP%EF%BC%89_compressed.pdf#page=10"
+            },
+            {
+              "rank": 2,
+              "title": "# 広報 あさひかわ　2022.3　5",
+              "url": "https://www.town.aibetsu.hokkaido.jp/sites/default/files/image/public-relations-paper/pdf/kouhou/%E5%BA%83%E5%A0%B1%E3%81%82%E3%81%84%E3%81%B9%E3%81%A4R4.3%E6%9C%88%E5%8F%B7.pdf#page=5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "uid": "02362",
+      "municipality": "大鰐町",
+      "reference": "https://www.town.owani.lg.jp/sitemap.html",
+      "web_open": "取得不能",
+      "decision": "M3維持",
+      "note": "閉庁案内は対象外",
+      "search": [
+        {
+          "q": "大鰐町 公式ホームページ 年末年始 セキュリティ対策 メンテナンス 令和8年12月 閲覧停止",
+          "count": 5,
+          "results": [
+            {
+              "rank": 1,
+              "title": "年末年始における閉庁期間のお知らせ | 新着情報 | 青森県大鰐町",
+              "url": "https://www.town.owani.lg.jp/news/oshirase/2026-1224-1045-39.html"
+            },
+            {
+              "rank": 2,
+              "title": "新着情報一覧｜青森県大鰐町",
+              "url": "https://www.town.owani.lg.jp/news/index.html"
+            },
+            {
+              "rank": 3,
+              "title": "大鰐町役場のご案内 | サイトについて | 青森県大鰐町",
+              "url": "https://www.town.owani.lg.jp/aboutsite/access.html"
+            },
+            {
+              "rank": 4,
+              "title": "大鰐町役場のご案内 | 町の紹介 | 青森県大鰐町",
+              "url": "https://www.town.owani.lg.jp/aboutowani/goannai.html"
+            },
+            {
+              "rank": 5,
+              "title": "新着情報：お知らせカテゴリ｜青森県大鰐町",
+              "url": "https://www.town.owani.lg.jp/news/oshirase/index.html"
+            }
+          ]
+        },
+        {
+          "q": "site:www.town.owani.lg.jp \"ホームページ\" \"メンテナンス\" OR \"一時停止\" OR \"公開停止\" 12月",
+          "count": 1,
+          "results": [
+            {
+              "rank": 1,
+              "title": "個人住民税の電子申告について | くらしの情報 | 青森県大鰐町",
+              "url": "https://www.town.owani.lg.jp/kurashi/zeikinnenkin/zeikin/juminzei/2025-1212-juumineidensisinnkoku.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "uid": "21507",
+      "municipality": "東白川村",
+      "reference": "https://www.vill.higashishirakawa.gifu.jp/kurashi/bunka/bunkazai/",
+      "web_open": "取得不能",
+      "decision": "R1",
+      "note": "村公式の停止案内。復旧見込み未定",
+      "search": [
+        {
+          "q": "東白川村 公式ホームページ 年末年始 セキュリティ対策 メンテナンス 令和8年12月 閲覧停止",
+          "count": 5,
+          "results": [
+            {
+              "rank": 1,
+              "title": "東白川村ホームページ メンテナンス中",
+              "url": "https://www.vill.higashishirakawa.gifu.jp/tsunagaru_navi/sumai_search/"
+            },
+            {
+              "rank": 2,
+              "title": "役場案内 | 東白川村施設情報 | 概要 | 東白川について | 東白川村役場",
+              "url": "https://www.vill.higashishirakawa.gifu.jp/syoukai/gaiyo/shisetsu/chousha/"
+            },
+            {
+              "rank": 3,
+              "title": "東白川村 | LINE Official Account",
+              "url": "https://page.line.me/702jndoa"
+            },
+            {
+              "rank": 4,
+              "title": "東白川村議会の会議録（議事録）｜公式検索・閲覧案内｜まちの記録",
+              "url": "https://machinokiroku.com/gifu-21507-council-minutes"
+            },
+            {
+              "rank": 5,
+              "title": "ふるさと納税 岐阜県東白川村の自治体紹介｜ふるさと納税サイト「ふるなび」",
+              "url": "https://furunavi.jp/municipal_single.aspx?municipalid=948"
+            }
+          ]
+        },
+        {
+          "q": "site:www.vill.higashishirakawa.gifu.jp \"ホームページ\" \"メンテナンス\" OR \"一時停止\" OR \"公開停止\" 12月",
+          "count": 2,
+          "results": [
+            {
+              "rank": 1,
+              "title": "東白川村ホームページ メンテナンス中",
+              "url": "https://www.vill.higashishirakawa.gifu.jp/syoukai/gaiyo/archive/gyouji/january/?p=12"
+            },
+            {
+              "rank": 2,
+              "title": "2024\n（令和6 年）\n４\n№157\n写真：小学校入学式",
+              "url": "https://www.vill.higashishirakawa.gifu.jp/files/upload/66162bd7-e6c0-4359-b37c-7f49ac100235.pdf#page=5"
+            }
+          ]
+        },
+        {
+          "q": "東白川村 ホームページ 復旧 再開 12月 2026 セキュリティ",
+          "count": 5,
+          "results": [
+            {
+              "rank": 1,
+              "title": "東白川村ホームページ メンテナンス中",
+              "url": "https://www.vill.higashishirakawa.gifu.jp/tsunagaru_navi/sumai_search/"
+            },
+            {
+              "rank": 2,
+              "title": "ログイン | 東白川村役場",
+              "url": "https://www.vill.higashishirakawa.gifu.jp/login/?return_url=%2Fkurashi%2Felementary_school%2Fstate%2Fbacknumber%2F"
+            },
+            {
+              "rank": 3,
+              "title": "おでかけ しらかわ・ひがししらかわ",
+              "url": "https://www.odekake-shirakawa.com/"
+            },
+            {
+              "rank": 4,
+              "title": "みなと森と水ネットワーク会議「uni4m（ユニフォーム）」",
+              "url": "https://www.uni4m.or.jp/public/local_governments/1"
+            },
+            {
+              "rank": 5,
+              "title": "「東白川村過疎地域持続的発展計画(案)」計画期間:令和8年度から令和12年度",
+              "url": "https://www.vill.higashishirakawa.gifu.jp/files/upload/6993ff37-3060-4272-a222-261eac100234.pdf#page=22"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "uid": "23235",
+      "municipality": "弥富市",
+      "reference": "https://www.city.yatomi.lg.jp/shisei/1000594/1000621/1000623.html",
+      "web_open": "生涯学習課｜弥富市公式ホームページ",
+      "decision": "M3維持",
+      "note": "電子申請は別対象",
+      "search": [
+        {
+          "q": "弥富市 公式ホームページ 年末年始 セキュリティ対策 メンテナンス 令和8年12月 閲覧停止",
+          "count": 5,
+          "results": [
+            {
+              "rank": 1,
+              "title": "弥富市公式ホームページ",
+              "url": "https://www.city.yatomi.lg.jp/index.html"
+            },
+            {
+              "rank": 2,
+              "title": "今月の市長の主な予定｜弥富市公式ホームページ",
+              "url": "https://www.city.yatomi.lg.jp/shisei/1000583/1001923.html"
+            },
+            {
+              "rank": 3,
+              "title": "新着更新情報｜弥富市公式ホームページ",
+              "url": "https://www.city.yatomi.lg.jp/about/1001161.html"
+            },
+            {
+              "rank": 4,
+              "title": "弥富市役所からメールが送信できない事象が発生しております｜弥富市公式ホームページ",
+              "url": "https://www.city.yatomi.lg.jp/shisei/1000799/1007849.html"
+            },
+            {
+              "rank": 5,
+              "title": "弥富市役所｜弥富市公式ホームページ",
+              "url": "https://www.city.yatomi.lg.jp/shisetsu/1000902/1000903.html"
+            }
+          ]
+        },
+        {
+          "q": "site:www.city.yatomi.lg.jp \"ホームページ\" \"メンテナンス\" OR \"一時停止\" OR \"公開停止\" 12月",
+          "count": 3,
+          "results": [
+            {
+              "rank": 1,
+              "title": "〖お知らせ〗マイナポータルおよび「ねんきんネット」で行う電子申請について｜弥富市公式ホームページ",
+              "url": "https://www.city.yatomi.lg.jp/kurashi/1000103/1000136/1007847.html"
+            },
+            {
+              "rank": 2,
+              "title": "マイナンバーカード申請サポート実施中！｜弥富市公式ホームページ",
+              "url": "https://www.city.yatomi.lg.jp/kurashi/1000092/1003493/1004846.html"
+            },
+            {
+              "rank": 3,
+              "title": "課税証明書、所得証明書、納税証明書のコンビニ交付サービス｜弥富市公式ホームページ",
+              "url": "https://www.city.yatomi.lg.jp/kurashi/1000156/1006931.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "uid": "23361",
+      "municipality": "大口町",
+      "reference": "https://www.town.oguchi.lg.jp/1106.htm",
+      "web_open": "各課連絡先/大口町",
+      "decision": "M3維持",
+      "note": "マイナポータルは別対象",
+      "search": [
+        {
+          "q": "大口町 公式ホームページ 年末年始 セキュリティ対策 メンテナンス 令和8年12月 閲覧停止",
+          "count": 5,
+          "results": [
+            {
+              "rank": 1,
+              "title": "ホーム/大口町",
+              "url": "https://www.town.oguchi.lg.jp/"
+            },
+            {
+              "rank": 2,
+              "title": "年末年始の業務案内/大口町",
+              "url": "https://www.town.oguchi.lg.jp/4099.htm"
+            },
+            {
+              "rank": 3,
+              "title": "情報セキュリティに関する統一的な窓口の連絡先(PoC)について/大口町",
+              "url": "https://www.town.oguchi.lg.jp/7361.htm"
+            },
+            {
+              "rank": 4,
+              "title": "年末年始の業務案内について/大口町",
+              "url": "https://www.town.oguchi.lg.jp/item/7134.htm"
+            },
+            {
+              "rank": 5,
+              "title": "ホーム/大口町",
+              "url": "https://www.town.oguchi.lg.jp/dd.aspx?moduleid=1023&pfromid=45"
+            }
+          ]
+        },
+        {
+          "q": "site:www.town.oguchi.lg.jp \"ホームページ\" \"メンテナンス\" OR \"一時停止\" OR \"公開停止\" 12月",
+          "count": 3,
+          "results": [
+            {
+              "rank": 1,
+              "title": "大口町ホームページバナー広告募集要項/大口町",
+              "url": "https://www.town.oguchi.lg.jp/2313.htm"
+            },
+            {
+              "rank": 2,
+              "title": "排水設備をつくりましょう/大口町",
+              "url": "https://www.town.oguchi.lg.jp/item/3696.htm"
+            },
+            {
+              "rank": 3,
+              "title": "北地域まちづくり新聞（２）",
+              "url": "https://www.town.oguchi.lg.jp/secure/15392/141_marked.pdf#page=2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "uid": "23425",
+      "municipality": "蟹江町",
+      "reference": "https://www.town.kanie.aichi.jp/soshiki/7.html",
+      "web_open": "教育委員会 - 愛知県蟹江町公式ホームページ",
+      "decision": "M3維持",
+      "note": "閉庁・電子申請は対象外",
+      "search": [
+        {
+          "q": "蟹江町 公式ホームページ 年末年始 セキュリティ対策 メンテナンス 令和8年12月 閲覧停止",
+          "count": 5,
+          "results": [
+            {
+              "rank": 1,
+              "title": "年末年始のお休みのご案内 - 愛知県蟹江町公式ホームページ",
+              "url": "https://www.town.kanie.aichi.jp/soshiki/2/nenmatsunenshi.html"
+            },
+            {
+              "rank": 2,
+              "title": "新着情報 - 愛知県蟹江町公式ホームページ",
+              "url": "https://www.town.kanie.aichi.jp/soshiki/list1-1.html"
+            },
+            {
+              "rank": 3,
+              "title": "蟹江町情報セキュリティポリシー - 愛知県蟹江町公式ホームページ",
+              "url": "https://www.town.kanie.aichi.jp/soshiki/2/security-polcy.html"
+            },
+            {
+              "rank": 4,
+              "title": "愛知県蟹江町公式ホームページ トップページ",
+              "url": "https://www.town.kanie.aichi.jp/"
+            },
+            {
+              "rank": 5,
+              "title": "蟹江町防災情報メール運用会社への不正アクセスによる情報漏洩の可能性について - 愛知県蟹江町公式ホームページ",
+              "url": "https://www.town.kanie.aichi.jp/site/kaniebosaijoho/bosaihuseiakusesu.html"
+            }
+          ]
+        },
+        {
+          "q": "site:www.town.kanie.aichi.jp \"ホームページ\" \"メンテナンス\" OR \"一時停止\" OR \"公開停止\" 12月",
+          "count": 3,
+          "results": [
+            {
+              "rank": 1,
+              "title": "マイナポータルの緊急メンテナンスについて - 愛知県蟹江町公式ホームページ",
+              "url": "https://www.town.kanie.aichi.jp/soshiki/7/mainapotarumentenansu.html"
+            },
+            {
+              "rank": 2,
+              "title": "〖完了のお知らせ〗蟹江町公式ホームページのシステムメンテナンスについて - 愛知県蟹江町公式ホームページ",
+              "url": "https://www.town.kanie.aichi.jp/soshiki/2/maintenance-hajimari.html"
+            },
+            {
+              "rank": 3,
+              "title": "ふるさと納税ポータルサイト「ふるさとチョイス」への不正アクセスの疑いについて - 愛知県蟹江町公式ホームページ",
+              "url": "https://www.town.kanie.aichi.jp/soshiki/4/hurusatonouzeifuseiaccess.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "uid": "23427",
+      "municipality": "飛島村",
+      "reference": "https://www.vill.tobishima.aichi.jp/sonsei/syoukai/1002144/1002164/1002166.html",
+      "web_open": "生涯教育課｜飛島村公式ホームページ",
+      "decision": "M3維持",
+      "note": "10月の別サイト告知・電子申請は対象外",
+      "search": [
+        {
+          "q": "飛島村 公式ホームページ 年末年始 セキュリティ対策 メンテナンス 令和8年12月 閲覧停止",
+          "count": 5,
+          "results": [
+            {
+              "rank": 1,
+              "title": "本ホームページの一時公開停止について",
+              "url": "https://ftp.tobishimamura.jp/topics/detail_291.html"
+            },
+            {
+              "rank": 2,
+              "title": "くらし・手続き｜飛島村公式ホームページ",
+              "url": "https://www.vill.tobishima.aichi.jp/kurashi/"
+            },
+            {
+              "rank": 3,
+              "title": "飛島村情報セキュリティポリシー｜飛島村公式ホームページ",
+              "url": "https://www.vill.tobishima.aichi.jp/sonsei/torikumi/1003147.html"
+            },
+            {
+              "rank": 4,
+              "title": "PHPの脆弱性対応に伴う本ホームページの停止と再開のお知らせ",
+              "url": "https://ftp.tobishimamura.jp/topics/detail_292.html"
+            },
+            {
+              "rank": 5,
+              "title": "広報 No.639\n2026\n活気・魅力・人づくりの村\n月号\n飛島村の花「きく」\n飛島村の木「さくら",
+              "url": "https://www.vill.tobishima.aichi.jp/_res/projects/default_project/_page_/001/003/114/2026_web.pdf#page=2"
+            }
+          ]
+        },
+        {
+          "q": "site:www.vill.tobishima.aichi.jp \"ホームページ\" \"メンテナンス\" OR \"一時停止\" OR \"公開停止\" 12月",
+          "count": 4,
+          "results": [
+            {
+              "rank": 1,
+              "title": "マイナポータルの緊急メンテナンスについて｜飛島村公式ホームページ",
+              "url": "https://www.vill.tobishima.aichi.jp/kurashi/todoke/1001575/1003369.html"
+            },
+            {
+              "rank": 2,
+              "title": "くらし・手続き｜飛島村公式ホームページ",
+              "url": "https://www.vill.tobishima.aichi.jp/kurashi/"
+            },
+            {
+              "rank": 3,
+              "title": "村の魅力・体験・観光｜飛島村公式ホームページ",
+              "url": "https://www.vill.tobishima.aichi.jp/bunkasports/kankou/index.html"
+            },
+            {
+              "rank": 4,
+              "title": "運動広場使用登録申請のご案内｜飛島村公式ホームページ",
+              "url": "https://www.vill.tobishima.aichi.jp/sonsei/shisetsu/1002739/1002740.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "uid": "23441",
+      "municipality": "阿久比町",
+      "reference": "https://www.town.agui.lg.jp/0000005153.html",
+      "web_open": "教育委員会 | 阿久比町",
+      "decision": "M3維持",
+      "note": "10月26日に再開案内。図書検索は別対象",
+      "search": [
+        {
+          "q": "阿久比町 公式ホームページ 年末年始 セキュリティ対策 メンテナンス 令和8年12月 閲覧停止",
+          "count": 5,
+          "results": [
+            {
+              "rank": 1,
+              "title": "セキュリティ対策を目的とした町のサービス一部停止について | 阿久比町",
+              "url": "https://www.town.agui.lg.jp/0000008612.html"
+            },
+            {
+              "rank": 2,
+              "title": "年末年始の施設休業・休館日について | 阿久比町",
+              "url": "https://www.town.agui.lg.jp/0000008634.html"
+            },
+            {
+              "rank": 3,
+              "title": "システムメンテナンスに伴う図書検索等の停止のお知らせ | 阿久比町",
+              "url": "https://www.town.agui.lg.jp/0000006425.html"
+            },
+            {
+              "rank": 4,
+              "title": "電子申請・届出システム | 阿久比町",
+              "url": "https://www.town.agui.lg.jp/0000000443.html"
+            },
+            {
+              "rank": 5,
+              "title": "〖緊急情報〗〖訓練〗阿久比町職員防災訓練にかかるホームページの軽量化 | 阿久比町",
+              "url": "https://www.town.agui.lg.jp/emergencyinfo/0000000125.html"
+            }
+          ]
+        },
+        {
+          "q": "site:www.town.agui.lg.jp \"ホームページ\" \"メンテナンス\" OR \"一時停止\" OR \"公開停止\" 12月",
+          "count": 3,
+          "results": [
+            {
+              "rank": 1,
+              "title": "システムメンテナンスに伴う図書検索等の停止のお知らせ | 阿久比町",
+              "url": "https://www.town.agui.lg.jp/0000006425.html"
+            },
+            {
+              "rank": 2,
+              "title": "セキュリティ対策を目的とした町のサービス一部停止について | 阿久比町",
+              "url": "https://www.town.agui.lg.jp/0000008612.html"
+            },
+            {
+              "rank": 3,
+              "title": "［10月22日更新］保護者用連絡アプリ「コドモン」が使用できない事象について | 阿久比町",
+              "url": "https://www.town.agui.lg.jp/0000008610.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "uid": "23561",
+      "municipality": "設楽町",
+      "reference": "https://www.town.shitara.lg.jp/soshiki/13/",
+      "web_open": "教育委員会 - 設楽町公式ホームページ",
+      "decision": "M3維持",
+      "note": "マイナポータルは別対象",
+      "search": [
+        {
+          "q": "設楽町 公式ホームページ 年末年始 セキュリティ対策 メンテナンス 令和8年12月 閲覧停止",
+          "count": 5,
+          "results": [
+            {
+              "rank": 1,
+              "title": "お問い合わせ - 設楽町公式ホームページ",
+              "url": "https://www.town.shitara.lg.jp/form/detail.php?check=&sec_sec1=9"
+            },
+            {
+              "rank": 2,
+              "title": "ご意見・お問い合わせ - 設楽町公式ホームページ",
+              "url": "https://www.town.shitara.lg.jp/life/4/38/204/"
+            },
+            {
+              "rank": 3,
+              "title": "設楽町公式ホームページ トップページ",
+              "url": "https://www.town.shitara.lg.jp/"
+            },
+            {
+              "rank": 4,
+              "title": "新着更新情報 - 設楽町公式ホームページ",
+              "url": "https://www.town.shitara.lg.jp/soshiki/list1-1.html"
+            },
+            {
+              "rank": 5,
+              "title": "議会日程・議案・議決結果のお知らせ - 設楽町公式ホームページ",
+              "url": "https://www.town.shitara.lg.jp/soshiki/9/6644.html"
+            }
+          ]
+        },
+        {
+          "q": "site:www.town.shitara.lg.jp \"ホームページ\" \"メンテナンス\" OR \"一時停止\" OR \"公開停止\" 12月",
+          "count": 3,
+          "results": [
+            {
+              "rank": 1,
+              "title": "マイナポータルの障害・メンテナンス情報について（令和8年12月19日より） - 設楽町公式ホームページ",
+              "url": "https://www.town.shitara.lg.jp/soshiki/3/9165.html"
+            },
+            {
+              "rank": 2,
+              "title": "新着更新情報 - 設楽町公式ホームページ",
+              "url": "https://www.town.shitara.lg.jp/soshiki/list1-1.html"
+            },
+            {
+              "rank": 3,
+              "title": "達成基準チェックリスト - 設楽町公式ホームページ",
+              "url": "https://www.town.shitara.lg.jp/soshiki/5/3149.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "uid": "36404",
+      "municipality": "板野町",
+      "reference": "https://www.town.itano.tokushima.jp/soshiki/bunka/",
+      "web_open": "取得不能",
+      "decision": "M3維持",
+      "note": "証明書交付・電子申請は別対象",
+      "search": [
+        {
+          "q": "板野町 公式ホームページ 年末年始 セキュリティ対策 メンテナンス 令和8年12月 閲覧停止",
+          "count": 5,
+          "results": [
+            {
+              "rank": 1,
+              "title": "暮らし - 板野町",
+              "url": "https://www.town.itano.lg.jp/life_scene/kurashi/"
+            },
+            {
+              "rank": 2,
+              "title": "板野町 - 徳島県板野郡板野町の公式ホームページです。くらしの手続き、子育て・教育、健康・福祉、防災、観光・イベント、事業者向け情報などをご案内します。町からの最新のお知らせや、移住・引越し",
+              "url": "https://www.town.itano.lg.jp/"
+            },
+            {
+              "rank": 3,
+              "title": "届出・証明 - 板野町",
+              "url": "https://www.town.itano.lg.jp/bunya/kurashi/todoke/"
+            },
+            {
+              "rank": 4,
+              "title": "記事 | 板野町",
+              "url": "https://www.town.itano.tokushima.jp/docs/"
+            },
+            {
+              "rank": 5,
+              "title": "すまい | 板野町",
+              "url": "https://www.town.itano.tokushima.jp/bunya/sumai/"
+            }
+          ]
+        },
+        {
+          "q": "site:www.town.itano.tokushima.jp \"ホームページ\" \"メンテナンス\" OR \"一時停止\" OR \"公開停止\" 12月",
+          "count": 4,
+          "results": [
+            {
+              "rank": 1,
+              "title": "広\n報\nい\nた\nの\n7\n月\n号\nホームページ　http://www.town.itano.tokus",
+              "url": "https://www.town.itano.tokushima.jp/docs/2017040800024/files/sugao_502.pdf#page=7"
+            },
+            {
+              "rank": 2,
+              "title": "広\n報\nい\nた\nの\n5\n月号\nホームページ　http://www.town.itano.tokush",
+              "url": "https://www.town.itano.tokushima.jp/docs/2021020400029/files/sugao_548_2105.pdf#page=13"
+            },
+            {
+              "rank": 3,
+              "title": "いたの　すがお　2018年5月号",
+              "url": "https://www.town.itano.tokushima.jp/docs/2018070300010/files/sugao_512.pdf#page=6"
+            },
+            {
+              "rank": 4,
+              "title": "広\n報\nい\nた\nの\n1\n月\n号\n ホームページ　http://www.town.itano.toku",
+              "url": "https://www.town.itano.tokushima.jp/docs/2020020400015/files/sugao_532_2001.pdf#page=8"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "uid": "39301",
+      "municipality": "東洋町",
+      "reference": "https://www.town.toyo.kochi.jp/contents/t0005.php",
+      "web_open": "取得不能",
+      "decision": "M3維持",
+      "note": "サイト停止未確認",
+      "search": [
+        {
+          "q": "東洋町 公式ホームページ 年末年始 セキュリティ対策 メンテナンス 令和8年12月 閲覧停止",
+          "count": 5,
+          "results": [
+            {
+              "rank": 1,
+              "title": "東洋町ホームページ",
+              "url": "https://www.town.toyo.kochi.jp/"
+            },
+            {
+              "rank": 2,
+              "title": "お問い合せ｜東洋町ホームページ",
+              "url": "https://www.town.toyo.kochi.jp/contact.php?to=suitou%40town.toyo.kochi.jp"
+            },
+            {
+              "rank": 3,
+              "title": "東洋町ホームページ",
+              "url": "https://web.town.toyo.kochi.jp/"
+            },
+            {
+              "rank": 4,
+              "title": "リンク・情報の取り扱いについて｜東洋町ホームページ",
+              "url": "https://town.toyo.kochi.jp/contents/info0150.php"
+            },
+            {
+              "rank": 5,
+              "title": "東洋町情報セキュリティーポリシー｜東洋町ホームページ",
+              "url": "https://www.town.toyo.kochi.jp/contents/info0787.php"
+            }
+          ]
+        },
+        {
+          "q": "site:www.town.toyo.kochi.jp \"ホームページ\" \"メンテナンス\" OR \"一時停止\" OR \"公開停止\" 12月",
+          "count": 0,
+          "results": []
+        }
+      ]
+    },
+    {
+      "uid": "41441",
+      "municipality": "太良町",
+      "reference": "https://www.town.tara.lg.jp/ed_web.html",
+      "web_open": "教育委員会 ｜太良町ホームページ",
+      "decision": "M3維持",
+      "note": "10月23日対応完了の案内",
+      "search": [
+        {
+          "q": "太良町 公式ホームページ 年末年始 セキュリティ対策 メンテナンス 令和8年12月 閲覧停止",
+          "count": 5,
+          "results": [
+            {
+              "rank": 1,
+              "title": "〖重要・お知らせ〗町ホームページおよび公式LINEのセキュリティ対策（PHP脆弱性対応）完了について ｜太良町ホームページ",
+              "url": "https://www.town.tara.lg.jp/chosei/_1017/_7924.html"
+            },
+            {
+              "rank": 2,
+              "title": "注目情報一覧 ｜太良町ホームページ",
+              "url": "https://www.town.tara.lg.jp/kurashi/_6731.html"
+            },
+            {
+              "rank": 3,
+              "title": "太良町役場へのお問い合わせ ｜太良町ホームページ",
+              "url": "https://town.tara.lg.jp/contact.html"
+            },
+            {
+              "rank": 4,
+              "title": "モバイルトップページ ｜太良町ホームページ",
+              "url": "https://www.town.tara.lg.jp/m.html"
+            },
+            {
+              "rank": 5,
+              "title": "注目情報一覧 ｜太良町ホームページ",
+              "url": "https://town.tara.lg.jp/kurashi/_6731.html"
+            }
+          ]
+        },
+        {
+          "q": "site:www.town.tara.lg.jp \"ホームページ\" \"メンテナンス\" OR \"一時停止\" OR \"公開停止\" 12月",
+          "count": 3,
+          "results": [
+            {
+              "rank": 1,
+              "title": "証明書のコンビニ交付サービス ｜太良町ホームページ",
+              "url": "https://www.town.tara.lg.jp/kurashi/_1652/_5300.html"
+            },
+            {
+              "rank": 2,
+              "title": "町民福祉課 ｜太良町ホームページ",
+              "url": "https://www.town.tara.lg.jp/unit/_1837.html"
+            },
+            {
+              "rank": 3,
+              "title": "コンビニ交付サービスの一時停止 ｜太良町ホームページ",
+              "url": "https://www.town.tara.lg.jp/kurashi/_1652/_5300/_6393.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "uid": "43424",
+      "municipality": "小国町",
+      "reference": "https://www.town.kumamoto-oguni.lg.jp/resource.php?e=b0c6d211451078dd6a94482ab967ebf9118583f31baaa2d73df3e25de9a0a202725cd546bc70882c0215a42f653ea28a",
+      "web_open": "平成１３年第６回小国町教育委員会会議録",
+      "decision": "M3維持",
+      "note": "山形県同名町は除外。熊本県小国町の停止未確認",
+      "search": [
+        {
+          "q": "小国町 公式ホームページ 年末年始 セキュリティ対策 メンテナンス 令和8年12月 閲覧停止",
+          "count": 5,
+          "results": [
+            {
+              "rank": 1,
+              "title": "セキュリティ対策に伴う一部サービスの停止について - 小国町ホームページ",
+              "url": "https://www.town.oguni.yamagata.jp/soshiki/soumu/9964.html"
+            },
+            {
+              "rank": 2,
+              "title": "小国町図書室の利用について - 小国町ホームページ",
+              "url": "https://www.town.oguni.yamagata.jp/soshiki/kyouiku/10018.html"
+            },
+            {
+              "rank": 3,
+              "title": "小国町ホームページ トップページ",
+              "url": "https://www.town.oguni.yamagata.jp/"
+            },
+            {
+              "rank": 4,
+              "title": "広報 - 小国町ホームページ",
+              "url": "https://www.town.oguni.yamagata.jp/life/5/23/87/"
+            },
+            {
+              "rank": 5,
+              "title": "小国町\n情報セキュリティポリシー\n令和８年３月改定",
+              "url": "https://www.town.kumamoto-oguni.lg.jp/resource.php?e=cb1daa3f00f8eb9ea508e070eaca1664e3bd130f3d797f88f2a4c8c83bcd57acc492ded289306a2b84e043c845c42d69#page=3"
+            }
+          ]
+        },
+        {
+          "q": "site:www.town.kumamoto-oguni.lg.jp \"ホームページ\" \"メンテナンス\" OR \"一時停止\" OR \"公開停止\" 12月",
+          "count": 3,
+          "results": [
+            {
+              "rank": 1,
+              "title": "マイナンバーカードについて / 小国町",
+              "url": "https://www.town.kumamoto-oguni.lg.jp/gyoseijyoho/gyosei_kakukanojyoho/gyosei_zeimujyuminka/gyosei_zeimujyuminka_kurashi/20245"
+            },
+            {
+              "rank": 2,
+              "title": "202305_電子申告スタートチラシ入湯宿泊税九校0529",
+              "url": "https://www.town.kumamoto-oguni.lg.jp/resource.php?e=8f2979ea28952b4f0320aec2194e0d3a6982abae09d0cf85ed79713791ff83ae4be940e80f8678b1e7bc884649326396#page=2"
+            },
+            {
+              "rank": 3,
+              "title": "コンビニ交付サービスについて / 小国町",
+              "url": "https://www.town.kumamoto-oguni.lg.jp/gyoseijyoho/gyosei_kakukanojyoho/gyosei_zeimujyuminka/gyosei_zeimujyuminka_kurashi/22039"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
