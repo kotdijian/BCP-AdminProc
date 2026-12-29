@@ -7982,6 +7982,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 36404,36404-S0002,prefecture_reference,,,,additional_39,1051,0,,unknown,
 36404,36404-S0003,prefecture_reference_2,,,,additional_39,1051,0,,unknown,
 36404,36404-S0004,article93_evidence,,県公式手続確認・個別例外要照合,2026-12-29,reclassified_municipality,1394,0,,unknown,
+36404,36404-S0005,additional_check,埋蔵文化財包蔵地内における届出について,個別精査・原文収録,2026-12-30,,,1,M3-20261230-03 板野町教育委員会文化の館で事前確認。窓口では予定地の地番と地図を用いる。メール・FAXは地図を添付。様式2-1・2-2は届出用で、照会の必須資料とは読まない。添付本体は未確認。全開発への義務付けは判定保留。,automatic,2026-12-30
 36405,36405-S0001,primary,上板町教育委員会 - 組織・概要,照会文未確認,2026-12-28,additional_39,1052,0,,unknown,
 36405,36405-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,1395,0,,unknown,
 36405,36405-S0002,prefecture_reference,,,,additional_39,1052,0,,unknown,

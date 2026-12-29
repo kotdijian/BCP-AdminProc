@@ -553,16 +553,45 @@
       "municipality_code": "36404",
       "municipality_name": "板野町",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": "2026-12-30",
       "heading_text": "36404　板野町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.town.itano.tokushima.jp/add/add.html",
-        "additional_check_url": null,
-        "source_status": "再検索・未収録"
+        "additional_check_url": "https://www.town.itano.lg.jp/414/",
+        "source_status": "個別精査・原文収録"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "埋蔵文化財包蔵地内における届出について",
+          "links": [
+            {
+              "text": "埋蔵文化財包蔵地内における届出について",
+              "url": "https://www.town.itano.lg.jp/414/"
+            }
+          ]
+        },
+        {
+          "kind": "source_type",
+          "text": "ウェブ資料"
+        },
+        {
+          "kind": "excerpt",
+          "text": "埋蔵文化財包蔵地に該当しているかどうか、板野町教育委員会文化の館で確認できますので、事前にお問い合わせください。",
+          "links": [
+            {
+              "text": "ウェブ資料",
+              "url": "https://www.town.itano.lg.jp/414/"
+            }
+          ]
+        },
+        {
+          "kind": "note",
+          "text": "板野町教育委員会文化の館で事前確認。窓口では予定地の地番と地図を用いる。メール・FAXは地図を添付。様式2-1・2-2は届出用で、照会の必須資料とは読まない。添付本体は未確認。全開発への義務付けは判定保留。"
+        }
+      ]
     },
     {
       "municipality_code": "36405",

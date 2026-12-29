@@ -1,0 +1,65 @@
+{
+  "uid": "36404",
+  "query": "site:town.itano.lg.jp/414/ 埋蔵文化財 事前 照会",
+  "time": "2026-12-30",
+  "service": "Web検索・指定URLの本文確認",
+  "status": "ok",
+  "count": 5,
+  "hits": [
+    {
+      "rank": 1,
+      "title": "あせび温泉から年末年始営業日のお知らせ - 板野町",
+      "url": "https://www.town.itano.lg.jp/2303/",
+      "reason": "指定された該否確認案内とは別ページ"
+    },
+    {
+      "rank": 2,
+      "title": "申請書ダウンロード - 板野町",
+      "url": "https://www.town.itano.lg.jp/shinseisyo_dl/",
+      "reason": "指定された該否確認案内とは別ページ"
+    },
+    {
+      "rank": 3,
+      "title": "板野町 - 徳島県板野郡板野町の公式ホームページです。くらしの手続き、子育て・教育、健康・福祉、防災、観光・イベント、事業者向け情報などをご案内します。町からの最新のお知らせや、移住・引越しに役立つ情報も掲載しています。",
+      "url": "https://www.town.itano.lg.jp/",
+      "reason": "指定された該否確認案内とは別ページ"
+    },
+    {
+      "rank": 4,
+      "title": "町議会 - 板野町",
+      "url": "https://www.town.itano.lg.jp/gikai/",
+      "reason": "指定された該否確認案内とは別ページ"
+    },
+    {
+      "rank": 5,
+      "title": "個人情報の取り扱い・著作権・免責事項について - 板野町",
+      "url": "https://www.town.itano.lg.jp/pi/",
+      "reason": "指定された該否確認案内とは別ページ"
+    }
+  ],
+  "views": [],
+  "prior": {
+    "url": "https://www.town.itano.lg.jp/414/",
+    "status": "ok",
+    "time": "2026-12-30",
+    "method": "ユーザー提示の公式URLをWeb閲覧。行指定の再表示は失敗、URLを再度開き全文を確認。",
+    "format": "text/html",
+    "http_status": null,
+    "hash": null,
+    "redirect": null,
+    "published": "2021-09-03"
+  },
+  "decision": {
+    "rank": -1,
+    "title": "埋蔵文化財包蔵地内における届出について",
+    "quote": "埋蔵文化財包蔵地に該当しているかどうか、板野町教育委員会文化の館で確認できますので、事前にお問い合わせください。",
+    "note": "板野町教育委員会文化の館で事前確認。窓口では予定地の地番と地図を用いる。メール・FAXは地図を添付。様式2-1・2-2は届出用で、照会の必須資料とは読まない。添付本体は未確認。全開発への義務付けは判定保留。"
+  },
+  "previous": {
+    "batch_id": "M3-20261230-02",
+    "status": "pending",
+    "outcome": "",
+    "evidence": "SourceMetadata/recheck_517/M3-20261230-02/36404.json",
+    "next_step": "現行サイトで「埋蔵文化財包蔵地内における届出について」を検索し、届出前の該否確認手順・様式の移転先を確認。"
+  }
+}

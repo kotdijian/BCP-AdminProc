@@ -1,0 +1,12 @@
+{
+  "batch_id": "M3-20261230-03",
+  "base": "fcc8e313a34a59cf9ed080109b00d1f808a2ae27",
+  "group": "M3",
+  "queries": {
+    "36404": "site:town.itano.lg.jp/414/ 埋蔵文化財 事前 照会"
+  },
+  "references": {
+    "36404": "https://www.town.itano.lg.jp/414/"
+  },
+  "scope": "ユーザー指定先の該否確認方法を本文で確認し採否決定。手動確認のため標準のagentバッチとは別に反映。"
+}
