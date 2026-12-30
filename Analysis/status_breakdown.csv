@@ -1,0 +1,13 @@
+population,status,detail,n,denominator,pct
+収集台帳,blocked,unresolved,3,517,0.58
+収集台帳,done,collected,93,517,17.99
+収集台帳,done,no_excerpt,406,517,78.53
+収集台帳,pending,R1,15,517,2.9
+旧抜粋照合,照合完了,別経路一致,2,53,3.77
+旧抜粋照合,照合完了,文言差確認・現行反映,1,53,1.89
+旧抜粋照合,照合完了,本文一致,19,53,35.85
+旧抜粋照合,照合完了,索引本文一致,31,53,58.49
+抜粋の時点,excerpt,context,1,1530,0.07
+抜粋の時点,excerpt,current,1,1530,0.07
+抜粋の時点,excerpt,historical,1,1530,0.07
+抜粋の時点,excerpt,無指定,1527,1530,99.8

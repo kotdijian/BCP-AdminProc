@@ -8,64 +8,24 @@ National Survey on Inquiry Procedures for Areas Known to Have BCP (Buried Cultur
 
 調査の主対象は、事業者に対する**包蔵地該否の個別照会の呼びかけの範囲と文言の強さ**である。あわせて、遺跡情報の提供方法、事業者と行政の判断範囲、照会手段、第93条関係の事務処理権限、文化財担当部局の所属を記録する。
 
-資料収集対象は47都道府県および1,741市区町村。政令指定市20市は市単位とし、行政区を別の自治体として数えない。東京都特別区23区は個別に扱う。
 
-行政体の区分
-- 都道府県
-- 政令指定市
-- 市町村（特別区含む）
+調査単位は都道府県と市区町村。政令指定市は市単位とし、行政区は数えない。東京都特別区は区ごとに扱う。集計では都道府県・政令指定市・特別区・その他の市町村を区別する。
 
 ## 2. リポジトリ構成・データ仕様
 
 ### 2.1 データの正本と構成
 
-本リポジトリを調査データの正本とする。収集・更新・再分類・集計は、GitHub上のデータを起点とし、再現性確保のため使用したコミットSHAを記録する。自治体等の公式ウェブページ・法令・通知は、収録内容を確認するための一次出典として扱い、出典URLを保持する。
+リポジトリの版を固定し、コミットSHAを記録する。公式資料を一次出典として、掲載元URLと版を保持する。
 
-```text
-BCP-AdminProc/
-├── README.md
-├── TextExamples/           # 記載文例（47都道府県別 JSON）
-│   ├── README.md
-│   ├── 01_Hokkaido.json
-│   ├── ...
-│   └── 47_Okinawa.json
-├── scripts/                # 再探索・取得・再生成・検査
-├── SourceMetadata/         # 出典・資料からの観測データ
-│   ├── README.md
-│   ├── sources.csv
-│   ├── source_roles.csv
-│   ├── observations.csv
-│   ├── recheck_517/        # 固定台帳のバッチ計画・UID別の検索、取得、採否記録
-│   ├── recheck_452/        # 未収録自治体の再調査記録
-│   ├── search_queries.csv
-│   ├── search_results.csv
-│   ├── search_review.csv
-│   ├── reference_documents.csv
-│   └── reference_links.csv
-├── AdminMetadata/          # 自治体の行政属性、権限、部局
-│   ├── README.md
-│   └── municipalities.csv
-└── Analysis/               # 分類・判定・集計
-    ├── README.md
-    ├── classification.csv
-    ├── classification_matrix.csv
-    ├── prefecture_agreement.csv
-    ├── designated_city_quadrants.csv
-    ├── classification_summary.csv
-    ├── subclass_strength_summary.csv
-    ├── agreement_summary.csv
-    ├── quadrant_summary.csv
-    ├── sensitivity_analysis.csv
-    └── historical/
-```
-
-| データ群 | 形式・記録単位 | 内容 |
-| --- | --- | --- |
-| [TextExamples](TextExamples/README.md) | JSON・都道府県別47ファイル、1,741市区町村 | 記載例、資料名、資料種別、原文リンク、注記。類型・強度の判定を含まない |
-| [SourceMetadata](SourceMetadata/README.md) | 全国CSV・自治体単位の観測1,788件、出典ID 7,518件（URL登録7,502件）、出典の役割10,024件 | 出典URL、資料名、調査状況、地図・照会手段等の抽出情報、関連法令・通知 |
-| [AdminMetadata](AdminMetadata/README.md) | 全国CSV・1,788自治体 | 自治体属性、第93条事務処理権限、文化財担当部局、確認状況 |
-| [Analysis](Analysis/README.md) | 全国CSV・1,788自治体の判定レコード、判定基準・集計 | 類型・細分・強度・判定根拠、県内一致度等。従来の分類・集計は履歴として分離 |
-
+| 資料 | 役割 |
+|---|---|
+| [TextExamples](TextExamples/README.md) | 都道府県別JSON。原文抜粋と注記を区別する |
+| [SourceMetadata](SourceMetadata/README.md) | 出典、役割、観測、取得履歴 |
+| [AdminMetadata](AdminMetadata/README.md) | 行政属性、権限、担当組織、事務委託と履歴 |
+| [TASKS.csv](TASKS.csv) | 追跡対象の収集状況。完了と原文の有無を分ける |
+| [Audit](Audit/) | 原文照合の根拠と判定履歴 |
+| [scripts](scripts/README.md) | 集計、分類と検証用のコード |
+| [Analysis](Analysis/README.md) | [基礎統計](Analysis/source_status.csv)、[自治体別判定](Analysis/classification.csv)、条件別明細と集計。旧版はhistoricalに保管 |
 
 ### 2.2 UID・結合キー
 
@@ -179,17 +139,17 @@ JSONの自治体コードとCSVの `uid` を対応させる。出典と役割は
 
 資料を発見できない場合は、未確認であることと探索先を記録する。複数資料が競合する場合は、それぞれを保存し、現行性・適用対象・所管を照合する。
 
-### 3.3 PDFの自動取得と手動再確認
 
-1. 入力のコミットを固定し、出典と役割を結合する。主資料（`primary`）のうち、URLが `(?i)\.pdf(?:$|[?#])` に一致し、確認状態が「照会」で始まり「未確認」を含むものを候補とする。同じ版の再確認済み資料は除く。
-2. 公式URLからPDFの取得を試みる。取得が完了しない場合は試行結果を出典役割表に残し、手動取得の対象にする。自治体コード・名称、公式URL、PDFの内容を照合する。公開用の参照先には公式URLを用いる。
-3. 本文をページ単位で抽出し、文字情報の乏しい参照ページや画像主体の資料には日本語OCRを併用する。「埋蔵文化財」「包蔵地」「照会」「事前協議」等の周辺を読み、照会の呼びかけと実績・事例を区別する。図表の転記や判読には、必要に応じて矢印・分岐条件や地図の注記を目視確認する。表紙を含むPDFの先頭を1頁とする。
-4. JSONでは原文と調査者注記を分ける。CSVでは初回の役割明細を保持し、再確認明細に取得方法・取得日・確認日・確認結果・変更内容を記録する。
-5. UID、出典ID、リンク、フラグと変更内容の対応を検査する。資料更新時には分類を変更しない。分類器と入力の版を固定し、未判定分を含む再判定・集計を別途行う。
+### 3.3 ファイルと原文の検証
 
-### 3.4 原文未収録自治体の再探索
+1. 出典の役割、確認状態、取得可否を照合する。URLの拡張子に頼らず応答と実形式を確かめる。転送先と取得日時、可能なら原本ハッシュを保存する。
+2. PDFは表紙を含む通し頁と紙面の頁を区別する。画像主体の箇所はOCR結果を紙面と突合し、表の見出しと図の分岐を記録する。
+3. 初回の本文と取得履歴を保持する。再確認では本文一致、表記差、実質差、判定不能を区別し、別資料で裏付けた場合は同一版の一致と分ける。
+4. 同一事項について資料の発行・更新・施行時期を比較し、新しい側を現状として採用する。差異と新旧の出典を時系列で記録する。取得日を改定日に代用しない。同一資料の欄ごとの相違、組織名と法定権限の違いは別に記録する。
 
-基準版のJSONで原文が空の自治体を特定し、別途確認済みの対象をUIDで除外する。登録URLの直接取得と、公式サイト内・自治体名による横断検索を行う。本文とリンク先を確認し、採録箇所を特定できなければ探索・取得・抽出のどこまで確認できたかを記録する。検索結果と取得試行は区別し、自治体別の集計には [summary.csv](SourceMetadata/recheck_452/summary.csv) を使う。[再実行手順](scripts/README.md) と [検索・取得ログの凡例](SourceMetadata/README.md#未収録自治体の再調査) を参照。原文収録の有無は照会要請の判定に使用しない。
+### 3.4 未収録・保留の管理
+
+対象UIDを固定し、登録URL、掲載元、公式サイト内の関連ページと添付資料を探索する。検索結果、取得、採録を区別する。確認範囲内で採録できなければ理由を残す。未解決は再開条件を記録して保留する。未収録から案内の不存在を推定しない。
 
 ## 4. 照会範囲の分類（A〜D＋U）
 
@@ -254,12 +214,7 @@ A1・A2・B1〜B5は原則として強度1〜3、Cは0、Dは0〜3またはNA、
 5. 関連案内を確認できても、照会の対象や判断主体を確定できなければDとする。
 6. 照会を求める各条件と強度を対応付け、根拠原文・URL・留保を記録する。
 
-判定は `Analysis/classification.csv` に保存し、判定マトリクスは `Analysis/classification_matrix.csv` に示す。古い定義・判定値・集計は `Analysis/historical/` に保存し、新しい判定値と混同しない。
-
-判定例（既収集時点の記載に基づく例であり、利用時に現行ページを再確認すること）：
-
-- [大田区](https://www.city.ota.tokyo.jp/kyouiku/bunkazai/bunkazai_hogo/maizobunkazai/maizoubunkazai.html)：開発予定地について早期の問い合わせを求める一般的な案内 → **A2 × 2**。
-- [狛江市](https://www.komae.ed.jp/index.cfm/12,2036,77,html)：地図による自己確認を案内し、地図のみで判断できない場合には必ず問い合わせるよう求める → **B3 × 3**。
+代表判定は自治体ごとに一つとし、条件別の細分と強度は根拠とともに明細へ保存する。根拠が競合する場合は要確認とする。保留はUに含めず、総数と判定対象数を併記する。過去の判定は入力に使用しない。
 
 ## 5. 関連情報の独立した記録
 
@@ -312,6 +267,14 @@ WebGISによる自己検索とWebフォームによる個別照会を区別す�
 - 都道府県単位で調査、記録、再読確認を行う。自治体コードの重複・欠落、分類と細分の組合せ、強度と原文の対応、根拠資料・確認日の有無を確認する。
 - 更新後は、保存された内容を読み戻して入力ミスや欠落を検査する。未確認の対象は次回確認の対象として保持する。
 
+
+### 再現と検証
+
+1. 同じ版のJSON、対象範囲、除外UID、分類規則を用意し、[実行手順](scripts/README.md)に従って収録状況を集計する。UIDの重複・欠落、台帳との対応を検査する。
+2. 分類には excerpt だけを使い、temporal_status が historical または context の段落を除く。無指定の場合は時点未検証の可能性を残す。調査者注記や古い判定の要約は根拠にしない。
+3. 判定ごとにUID、原文位置、抽出した語句、規則、留保を保存する。原文から引用位置を再抽出し、集計と明細の合計、保留行の空欄、強度と類型の整合性を検査する。
+4. 別の出力先に同一条件で再生成し、ファイルを比較する。規則の修正はテストを追加し、再生成して反映する。手作業で出力だけを上書きしない。
+
 ## 9. 参照すべき公的資料
 
 調査時には次の法令・通知等の現行性と、所在地を管轄する自治体の関連例規を確認する。
@@ -324,21 +287,3 @@ WebGISによる自己検索とWebフォームによる個別照会を区別す�
 - 都道府県・市区町村の文化財保護条例、事務処理特例条例、施行規則、行政組織規則、公式手続案内等。
 
 本READMEは情報収集と分類・判定の手順を示すものであり、個別の案内の法的効力や適法性を判定するものではない。
-
-### 未収録自治体の追跡
-
-[TASKS.csv](TASKS.csv) は追跡開始時のUIDを保持する。[STATUS.md](STATUS.md) に現在の件数と再開地点、[AGENTS.md](AGENTS.md) に状態・結果の凡例を記載する。SourceMetadata/recheck_517/ のバッチ別 plan.json は検索計画、UID別JSONは実施結果。検索・取得・採録は個別に記録する。対象が限定された資料は注記を併読し、未採録から記載の不存在を推定しない。[処理と再生成](scripts/README.md) を参照。
-
-### 2026-12-30　校訂原文と事務委託
-
-[判読表](Audit/20261230/revisit/review79/review79.csv)の edit が維持・保留以外の19件と大阪府6市町を対象にした。TextExamples の revision.history は変更前の自治体JSON、観測行、出典・役割、行政情報を格納したファイル。retrieved_date は初回のまま。現行抜粋は paragraphs の excerpt 順に observations.csv の original_excerpt に改行結合した。reclassification_excerpt は旧工程の記録。修正・追加箇所は source_id と sources.csv を結合し、source_roles.csv の review79_excerpt と delegation_evidence で追跡する。checked_on は照合日。取得日を推定せず、元の調査時刻・資料名は review_ref から [判読資料](Audit/20261230/revisit/review79/) または [再探索記録](Audit/20261230/revisit/) を参照。追加検索の返却順は[補助記録](SourceMetadata/recheck_517/EDIT79-20261230-03/supplementary_queries.json)に保存。検索表示単独で旧版の一致としない。
-
-[委託関係](AdminMetadata/delegations.csv)は委託元 delegator_uid から受託先 receiver_uid への4行。[履歴](AdminMetadata/delegation_history.csv)の uid は対象地、current_office は受託窓口。start_date は委託開始日、transfer_date は受託側の改組日。空欄は未確認。source_ids は空白区切り。[JSON](AdminMetadata/delegations.json)にも同じ2表を収録。府からの権限移譲と区別する。
-
-再生成は基準版 68c9e9fe76cf27a27a0dc4992889cb90b8cc2038 の作業コピーに scripts/apply_review79.py と scripts/review79_edits.json を置き、ルートから python scripts/apply_review79.py を引数 1、2、3 の順で実行する。保存済み判読結果を適用する。検索・補助記録・進捗文書の再生成は含まない。
-
-### 現状の選択と時系列差（CURRENT-20261230）
-
-同じ対象・同じ事項を説明する複数資料では、発行年、更新日、施行日と対象期間を比較して新しい側を現状とする。過去の記載と根拠は[変更履歴](SourceMetadata/recheck_517/CURRENT-20261230/changes.csv)に分離。確認日を改定日に読み替えない。同じ様式内の異なる欄、県と市の発言、担当部局と法定権限は区別する。現状の担当が判明しても、過去の照会要請が継続しているとは限らない。
-
-対象のTextExamplesには temporal_review を付記。旧記録はその history に格納。excerpt の temporal_status が historical（過去）・context（関連資料）の場合は現状の判定から除く。current は今回採用した現状、無指定は既存の抜粋で個別に時点を認定した意味を持たない。[判定準備と検査方法](SourceMetadata/recheck_517/CURRENT-20261230/README.md)を参照。

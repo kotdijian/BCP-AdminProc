@@ -1,6 +1,6 @@
 # AdminMetadata — 自治体・行政属性データ
 
-[ルートREADME](../README.md)の共通仕様に従う。`municipalities.csv` は47都道府県・1,741市区町村の計1,788件、UIDごとに1行。2026-12-29時点の既収集内容をそのまま保持する。自治体名・区分・UIDは[TextExamples](../TextExamples/README.md)の収録自治体と照合した。
+[共通仕様](../README.md)に従い、municipalities.csv はUIDごとに1行とする。[TextExamples](../TextExamples/README.md)と照合する。
 
 | フィールド | 内容 |
 | --- | --- |
@@ -27,3 +27,5 @@
 権限移譲未確認を非移譲と解釈しない。受理・窓口受付・進達・指示決定を区別する。原則の法令だけを確認したレコードは個別の自治体で権限を確定したものではなく、所属欄の機械抽出候補も原典再照合を要する。今回の移行は現行法令・組織の新規調査ではない。
 
 分析上の分類・文言強度は[Analysis](../Analysis/README.md)に保存する。
+
+[委託関係](delegations.csv)は delegator_uid と receiver_uid で結合し、[履歴](delegation_history.csv)で委託開始と受託側の組織改編を区別する。権限移譲と事務委託を混同しない。

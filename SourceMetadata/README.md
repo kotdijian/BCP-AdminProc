@@ -6,16 +6,16 @@
 
 ## ファイル
 
-| ファイル | 単位・件数 | キー |
+| ファイル | 単位 | キー |
 | --- | --- | --- |
-| `sources.csv` | 出典ID 7,518件（URL登録7,502件、廃止16件） | `source_id` |
-| `source_roles.csv` | 出典URLの役割・記録時の属性、10,024件 | `uid`, `source_id`, `source_role`, `legacy_table`, `legacy_row` の組合せ（同一行がある場合は元の記録を保持） |
-| `observations.csv` | 自治体別に収集した地図・手段等、1,788件 | `uid` |
+| `sources.csv` | 出典ID単位。廃止IDはURL空欄 | `source_id` |
+| `source_roles.csv` | 出典URLの役割・記録時の属性 | `uid`, `source_id`, `source_role`, `legacy_table`, `legacy_row` の組合せ（同一行がある場合は元の記録を保持） |
+| `observations.csv` | 自治体別に収集した地図・手段等 | `uid` |
 | `search_queries.csv` | 実行した検索式（0件を含む） | `query_id` |
 | `search_results.csv` | 検索結果の返却順 | `query_id`, `rank` |
 | `search_review.csv` | 再検索の根拠・手動での探索経路 | `uid`, `query_id`, `rank` |
-| `reference_documents.csv` | 法令・通知・都県の関連資料の資料別記録、20件 | `reference_id` |
-| `reference_links.csv` | 上記資料のリンク、28件 | `reference_id`, `link_role` |
+| `reference_documents.csv` | 法令・通知・都県の関連資料の資料別記録 | `reference_id` |
+| `reference_links.csv` | 上記資料のリンク | `reference_id`, `link_role` |
 
 `uid` は5桁の文字列、`source_id` は初期移行時に自治体別に付番したUID-S0001形式。追加時は既存のIDを変更しない。URLを他自治体が参照する場合は自治体別に記録する。1自治体内の同じURLには1つのsource_idを割り当て、複数の役割・確認状況はsource_rolesに分ける。既存URLは元の記載（ページアンカー等を含む）を保持する。
 
@@ -74,7 +74,7 @@ reference_documentsはreference_id、uid（全国資料は空欄）、issuer_or_
 
 ## PDF再確認欄の凡例
 
-観測表の `uid, primary_source_id` と役割表の `uid, source_id` を照合する。現在の主資料は `primary`、市区町村のPDF再確認は `municipality_pdf_recheck` を選ぶ。
+観測表の `uid, primary_source_id` と役割表の `uid, source_id` を照合する。主資料の役割は原則 `primary`、市区町村のPDF再確認は `municipality_pdf_recheck` を選ぶ。
 
 | observations.csv の列 | 内容 |
 | --- | --- |

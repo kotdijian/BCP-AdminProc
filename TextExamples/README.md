@@ -81,4 +81,6 @@ for path in sorted(Path("TextExamples").glob("[0-9][0-9]_*.json")):
 
 ### 未収録自治体への原文追加
 
-既存の主資料があるときは追加確認URL、ないときは主資料URLに採録先を設定する。各 excerpt の links から採録資料を参照する。heading_status は初期の表示、source_catalog.source_status は今回の収録状況。未収録の場合は既存の取得日・段落を保持し、確認日は観測表に記録する。取得経路と未収録理由は [再調査記録](../SourceMetadata/recheck_452/summary.csv) を参照。
+既存の主資料があるときは追加確認URL、ないときは主資料URLに採録先を設定する。各 excerpt の links から採録資料を参照する。heading_status は初期の表示、source_catalog.source_status は収録状況。未収録の場合は既存の取得日・段落を保持し、確認日は観測表に記録する。
+
+更新前の記録は revision.history または temporal_review.history に保存先を示す。抜粋の temporal_status は current（採用した現状）、historical（過去）、context（関連資料）に区別し、後二者を現状の分類から除く。無指定は時系列を個別に確認済みという意味を持たない。
