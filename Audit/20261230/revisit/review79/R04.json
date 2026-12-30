@@ -1,0 +1,579 @@
+{
+ "baseline": "83c5b288e6ac01ab5272ede857659f647d1cd09d",
+ "parent": "1f311a7905f3ca6ef16fc131f7b423fe28696487",
+ "records": [
+  {
+   "uid": "20219",
+   "name": "東御市",
+   "category": "形式差",
+   "reason": "PDF p.1表題の照会の後に余分な「票」。旧抜粋は埋蔵文化財照会票・協議票、画像は埋蔵文化財照会・協議票。表題の転記差。返信欄の係名は別途点検。",
+   "edit": "表題を修正、担当欄を併記",
+   "governance": "同一様式の係名併存・要確認",
+   "segments": [
+    [
+     null
+    ]
+   ],
+   "queries": [
+    {
+     "key": "a31",
+     "q": "site:city.tomi.nagano.jp 東御市 文化財係 照会票 文化スポーツ振興課 返信 文化財",
+     "at": "2026-12-30T13:38:27.341Z",
+     "hits": [
+      {
+       "rank": 1,
+       "title": "東御市（とうみし）|文化・スポーツ振興課|人と自然にやさしい　豊かな暮らしを実感できるまち　とうみ",
+       "url": "https://www.city.tomi.nagano.jp/category/soshikiitiran/101431.html",
+       "ref": "turn839724069search0"
+      },
+      {
+       "rank": 2,
+       "title": "東御市（とうみし）|トキ剥製|人と自然にやさしい　豊かな暮らしを実感できるまち　とうみ",
+       "url": "https://www.city.tomi.nagano.jp/category/tennenkinenbutsu/160382.html",
+       "ref": "turn839724069search1"
+      },
+      {
+       "rank": 3,
+       "title": "東御市（とうみし）|石尊さまの納め刀|人と自然にやさしい　豊かな暮らしを実感できるまち　とうみ",
+       "url": "https://www.city.tomi.nagano.jp/category/minzokubunkazai/160249.html",
+       "ref": "turn839724069search2"
+      },
+      {
+       "rank": 4,
+       "title": "東御市（とうみし）|四ッ京塚|人と自然にやさしい　豊かな暮らしを実感できるまち　とうみ",
+       "url": "https://www.city.tomi.nagano.jp/category/shiseki/160287.html",
+       "ref": "turn839724069search3"
+      },
+      {
+       "rank": 5,
+       "title": "東御市（とうみし）|文書館通信|人と自然にやさしい　豊かな暮らしを実感できるまち　とうみ",
+       "url": "https://www.city.tomi.nagano.jp/category/bunsyokan/185999.html",
+       "ref": "turn839724069search4"
+      },
+      {
+       "rank": 6,
+       "title": "東御市（とうみし）|旧桜井村茶屋本陣|人と自然にやさしい　豊かな暮らしを実感できるまち　とうみ",
+       "url": "https://www.city.tomi.nagano.jp/category/shiseki/160374.html",
+       "ref": "turn839724069search5"
+      }
+     ]
+    },
+    {
+     "key": "b31",
+     "q": "site:city.tomi.nagano.jp \"埋蔵文化財照会\" 協議書 PDF 文化振興係",
+     "at": "2026-12-30T13:40:04.136Z",
+     "hits": [
+      {
+       "rank": 1,
+       "title": "# 埋蔵文化財照会票・協議票",
+       "url": "https://www.city.tomi.nagano.jp/file/148201.pdf#page=1",
+       "ref": "turn676515084search1"
+      },
+      {
+       "rank": 2,
+       "title": "東御市（とうみし）|申請様式等がダウンロードできます|人と自然にやさしい　豊かな暮らしを実感できるまち　とうみ",
+       "url": "https://www.city.tomi.nagano.jp/category/shinseisyo/130576.html",
+       "ref": "turn676515084search0"
+      }
+     ]
+    }
+   ],
+   "documents": [
+    {
+     "id": "a31.1",
+     "url": "https://www.city.tomi.nagano.jp/category/soshikiitiran/101431.html",
+     "title": "東御市（とうみし）|文化・スポーツ振興課|人と自然にやさしい　豊かな暮らしを実感できるまち　とうみ",
+     "at": "2026-12-30T13:38:27.716Z",
+     "format": "text/html",
+     "lines": 174,
+     "ref": "turn679665394view0"
+    },
+    {
+     "id": "b31.1",
+     "url": "https://www.city.tomi.nagano.jp/file/148201.pdf#page=1",
+     "title": "# 埋蔵文化財照会票・協議票",
+     "at": "2026-12-30T13:40:13.024Z",
+     "format": "application/pdf",
+     "lines": 64,
+     "ref": "turn484401011view0",
+     "screenshot": {
+      "at": "2026-12-30T13:40:38.893Z",
+      "page": 1,
+      "ok": true
+     }
+    },
+    {
+     "id": "b31.2",
+     "url": "https://www.city.tomi.nagano.jp/category/shinseisyo/130576.html",
+     "title": "東御市（とうみし）|申請様式等がダウンロードできます|人と自然にやさしい　豊かな暮らしを実感できるまち　とうみ",
+     "at": "2026-12-30T13:40:13.024Z",
+     "format": "text/html",
+     "lines": 318,
+     "ref": "turn699877605view0"
+    }
+   ]
+  },
+  {
+   "uid": "21501",
+   "name": "坂祝町",
+   "category": "判定不能",
+   "reason": "登録先本文を取得できず。周辺資料では元の文言を検証できない。",
+   "edit": "保留",
+   "governance": "積極的根拠なし",
+   "segments": [
+    [
+     null
+    ]
+   ],
+   "queries": [
+    {
+     "key": "a32",
+     "q": "site:town.sakahogi.gifu.jp 坂祝町 \"詳しくは教育委員会にお問い\" 埋蔵文化財",
+     "at": "2026-12-30T13:38:27.341Z",
+     "hits": [
+      {
+       "rank": 1,
+       "title": "坂祝町 周知の埋蔵文化財包蔵地",
+       "url": "https://www.town.sakahogi.gifu.jp/life/home/docs/05_map03.pdf#page=1",
+       "ref": "turn251634639search0"
+      }
+     ]
+    }
+   ],
+   "documents": [
+    {
+     "id": "a32.1",
+     "url": "https://www.town.sakahogi.gifu.jp/life/home/docs/05_map03.pdf#page=1",
+     "title": "坂祝町 周知の埋蔵文化財包蔵地",
+     "at": "2026-12-30T13:38:27.633Z",
+     "format": null,
+     "lines": 0,
+     "ref": "turn887230056view0"
+    }
+   ]
+  },
+  {
+   "uid": "23204",
+   "name": "瀬戸市",
+   "category": "形式差",
+   "reason": "前略。FAX終了と電子申請開始の両日を初回が既に収録。",
+   "edit": "全掘削時の連絡と届出条件を分離追記",
+   "governance": "積極的根拠なし",
+   "segments": [
+    [
+     "D1 L177-L177"
+    ]
+   ],
+   "queries": [
+    {
+     "key": "a33",
+     "q": "site:city.seto.aichi.jp 瀬戸市 文化課 包蔵地 ファックス 令和7年 電子申請",
+     "at": "2026-12-30T13:38:28.075Z",
+     "hits": [
+      {
+       "rank": 1,
+       "title": "文化センター | 瀬戸市",
+       "url": "https://www.city.seto.aichi.jp/docs/2014/08/22/00065/",
+       "ref": "turn425951268search0"
+      },
+      {
+       "rank": 2,
+       "title": "文化課 | 瀬戸市",
+       "url": "https://www.city.seto.aichi.jp/docs/2010/11/10/00022/index.html",
+       "ref": "turn425951268search1"
+      },
+      {
+       "rank": 3,
+       "title": "埋蔵文化財 | 瀬戸市",
+       "url": "https://www.city.seto.aichi.jp/bunya/maizoubunkazai.html",
+       "ref": "turn425951268search2"
+      },
+      {
+       "rank": 4,
+       "title": "課名一覧 | 瀬戸市",
+       "url": "https://www.city.seto.aichi.jp/soshiki/",
+       "ref": "turn425951268search3"
+      },
+      {
+       "rank": 5,
+       "title": "瀬戸蔵施設利用申請 | 瀬戸市オンライン手続き",
+       "url": "https://www.city.seto.aichi.jp/online/kankoka/tetsuzukiapp059.html",
+       "ref": "turn425951268search4"
+      },
+      {
+       "rank": 6,
+       "title": "文化センター | 瀬戸市",
+       "url": "https://www.city.seto.aichi.jp/docs/2014/08/22/00065/index.html",
+       "ref": "turn425951268search5"
+      }
+     ]
+    }
+   ],
+   "documents": [
+    {
+     "id": "a33.2",
+     "url": "https://www.city.seto.aichi.jp/docs/2010/11/10/00022/index.html",
+     "title": "文化課 | 瀬戸市",
+     "at": "2026-12-30T13:38:28.395Z",
+     "format": "text/html",
+     "lines": 248,
+     "ref": "turn299298940view0"
+    },
+    {
+     "id": "a33.3",
+     "url": "https://www.city.seto.aichi.jp/bunya/maizoubunkazai.html",
+     "title": "埋蔵文化財 | 瀬戸市",
+     "at": "2026-12-30T13:38:28.775Z",
+     "format": "text/html",
+     "lines": 312,
+     "ref": "turn886872870view0"
+    }
+   ]
+  },
+  {
+   "uid": "24214",
+   "name": "いなべ市",
+   "category": "判定不能",
+   "reason": "登録先本文を取得できず。周辺資料では元の文言を検証できない。",
+   "edit": "保留",
+   "governance": "積極的根拠なし",
+   "segments": [
+    [
+     null
+    ]
+   ],
+   "queries": [
+    {
+     "key": "a34",
+     "q": "site:city.inabe.mie.jp いなべ市 \"市ホームページ地理情報\" 埋蔵文化財",
+     "at": "2026-12-30T13:38:28.076Z",
+     "hits": [
+      {
+       "rank": 1,
+       "title": "令和6年度事業　教育委員会事務の点検及び評価報告書",
+       "url": "https://www.city.inabe.mie.jp/_res/projects/default_project/_page_/001/001/692/2025tenken.pdf#page=23",
+       "ref": "turn796687869search2"
+      },
+      {
+       "rank": 2,
+       "title": "# いなべ市総合計画実施計画・財政計画（25年度～27年度）",
+       "url": "https://www.city.inabe.mie.jp/_res/projects/default_project/_page_/001/002/256/4778a_5.pdf#page=172",
+       "ref": "turn796687869search3"
+      },
+      {
+       "rank": 3,
+       "title": "令和５年度事業 \n教育委員会の点検及び評価報告書 \n \n \n \n \n \n \n \n令和６年８月 \nいな",
+       "url": "https://www.city.inabe.mie.jp/_res/projects/default_project/_page_/001/001/692/2024tenkentohyouka.pdf#page=22",
+       "ref": "turn796687869search4"
+      },
+      {
+       "rank": 4,
+       "title": "いなべ市総合計画実施計画・財政計画（6年度～8年度）",
+       "url": "https://www.city.inabe.mie.jp/_res/projects/default_project/_page_/001/014/543/r6zimuzigyouhyouka02.pdf#page=159",
+       "ref": "turn796687869search5"
+      },
+      {
+       "rank": 5,
+       "title": "01-2 表紙",
+       "url": "https://www.city.inabe.mie.jp/_res/projects/default_project/_page_/001/014/543/r5jimujigyouhyouka.pdf#page=141",
+       "ref": "turn796687869search6"
+      },
+      {
+       "rank": 6,
+       "title": "1-1-1 三岐鉄道支援事業",
+       "url": "https://www.city.inabe.mie.jp/_res/projects/default_project/_page_/001/004/319/h29jimujigyouhyouka.pdf#page=145",
+       "ref": "turn796687869search7"
+      }
+     ]
+    }
+   ],
+   "documents": [
+    {
+     "id": "a34.1",
+     "url": "https://www.city.inabe.mie.jp/_res/projects/default_project/_page_/001/001/692/2025tenken.pdf#page=23",
+     "title": "令和6年度事業　教育委員会事務の点検及び評価報告書",
+     "at": "2026-12-30T13:38:28.408Z",
+     "format": null,
+     "lines": 0,
+     "ref": "turn174239748view0"
+    }
+   ]
+  },
+  {
+   "uid": "25441",
+   "name": "豊郷町",
+   "category": "判定不能",
+   "reason": "登録先本文を取得できず。周辺資料では元の文言を検証できない。",
+   "edit": "保留",
+   "governance": "積極的根拠なし",
+   "segments": [
+    [
+     null
+    ]
+   ],
+   "queries": [
+    {
+     "key": "a35",
+     "q": "site:town.toyosato.shiga.jp 豊郷町 \"計画地に埋蔵文化財包蔵地が\" 埋蔵文化財",
+     "at": "2026-12-30T13:38:28.077Z",
+     "hits": [
+      {
+       "rank": 1,
+       "title": "埋蔵文化財の取扱いについて | 豊郷町役場へようこそ",
+       "url": "https://town.toyosato.shiga.jp/0000003433.html",
+       "ref": "turn892385783search0"
+      },
+      {
+       "rank": 2,
+       "title": "<4D6963726F736F667420506F776572506F696E74202D2095468DAA8F8094F58F91837083938374838C836283673232",
+       "url": "https://www.town.toyosato.shiga.jp/cmsfiles/contents/0000002/2926/aramasi.pdf#page=11",
+       "ref": "turn892385783search1"
+      }
+     ]
+    }
+   ],
+   "documents": [
+    {
+     "id": "a35.1",
+     "url": "https://town.toyosato.shiga.jp/0000003433.html",
+     "title": "埋蔵文化財の取扱いについて | 豊郷町役場へようこそ",
+     "at": "2026-12-30T13:38:28.428Z",
+     "format": null,
+     "lines": 0,
+     "ref": "turn424838164view0"
+    }
+   ]
+  },
+  {
+   "uid": "26000",
+   "name": "京都府",
+   "category": "判定不能",
+   "reason": "登録先本文を取得できず。周辺資料では元の文言を検証できない。",
+   "edit": "保留",
+   "governance": "積極的根拠なし",
+   "segments": [
+    [
+     null
+    ]
+   ],
+   "queries": [
+    {
+     "key": "a36",
+     "q": "site:kyoto-be.ne.jp 京都府 \"最新の情報及び詳細な範囲は\" 埋蔵文化財",
+     "at": "2026-12-30T13:38:28.077Z",
+     "hits": [
+      {
+       "rank": 1,
+       "title": "京都府内の埋蔵文化財 | 京都府教育委員会 文化財保護課",
+       "url": "https://www.kyoto-be.ne.jp/bunkazai/cms/?page_id=1431",
+       "ref": "turn910443788search0"
+      }
+     ]
+    }
+   ],
+   "documents": [
+    {
+     "id": "a36.1",
+     "url": "https://www.kyoto-be.ne.jp/bunkazai/cms/?page_id=1431",
+     "title": "京都府内の埋蔵文化財 | 京都府教育委員会 文化財保護課",
+     "at": "2026-12-30T13:38:28.445Z",
+     "format": null,
+     "lines": 0,
+     "ref": "turn409846314view0"
+    }
+   ]
+  },
+  {
+   "uid": "27223",
+   "name": "門真市",
+   "category": "形式差",
+   "reason": "前略。確認依頼書を指すことを確認。",
+   "edit": "様式名を補足",
+   "governance": "積極的根拠なし",
+   "segments": [
+    [
+     "D1 L88-L88"
+    ]
+   ],
+   "queries": [
+    {
+     "key": "a37",
+     "q": "site:city.kadoma.osaka.jp 門真市 \"依頼場所のわかる地図を添付\" 埋蔵文化財",
+     "at": "2026-12-30T13:38:29.120Z",
+     "hits": [
+      {
+       "rank": 1,
+       "title": "埋蔵文化財／門真市",
+       "url": "https://www.city.kadoma.osaka.jp/shogaigakushu/shogaigakushu/4895.html",
+       "ref": "turn521075149search0"
+      },
+      {
+       "rank": 2,
+       "title": "埋蔵文化財／門真市",
+       "url": "https://www.city.kadoma.osaka.jp/soshiki/shiminbunkabu/shogaigakushuka/4/3/2/2319.html",
+       "ref": "turn521075149search1"
+      }
+     ]
+    }
+   ],
+   "documents": [
+    {
+     "id": "a37.1",
+     "url": "https://www.city.kadoma.osaka.jp/shogaigakushu/shogaigakushu/4895.html",
+     "title": "埋蔵文化財／門真市",
+     "at": "2026-12-30T13:38:29.475Z",
+     "format": "text/html",
+     "lines": 164,
+     "ref": "turn466890714view0"
+    }
+   ]
+  },
+  {
+   "uid": "28204",
+   "name": "西宮市",
+   "category": "判定不能",
+   "reason": "既存先及び再試行で本文不足。検索表示は判定根拠から除外。",
+   "edit": "保留",
+   "governance": "積極的根拠なし",
+   "segments": [
+    [
+     null
+    ]
+   ],
+   "queries": [
+    {
+     "key": "a38",
+     "q": "site:city.nishinomiya.lg.jp 西宮市 \"ファックスによる照会のとき\" 埋蔵文化財",
+     "at": "2026-12-30T13:38:29.121Z",
+     "hits": [
+      {
+       "rank": 1,
+       "title": "開発事業等における埋蔵文化財の取扱い等について｜西宮市ホームページ",
+       "url": "https://www.city.nishinomiya.lg.jp/jigyoshajoho/kenchiku/toshikeikaku/bunkazaihogo/maizobunka.html",
+       "ref": "turn613354103search0"
+      }
+     ]
+    }
+   ],
+   "documents": [
+    {
+     "id": "a38.1",
+     "url": "https://www.city.nishinomiya.lg.jp/jigyoshajoho/kenchiku/toshikeikaku/bunkazaihogo/maizobunka.html",
+     "title": "開発事業等における埋蔵文化財の取扱い等について｜西宮市ホームページ",
+     "at": "2026-12-30T13:38:29.425Z",
+     "format": null,
+     "lines": 0,
+     "ref": "turn966043970view0"
+    }
+   ]
+  },
+  {
+   "uid": "28210",
+   "name": "加古川市",
+   "category": "形式差",
+   "reason": "前略。前段は添付地図の要件。",
+   "edit": "添付地図の要件を補足",
+   "governance": "積極的根拠なし",
+   "segments": [
+    [
+     "D1 L47-L47"
+    ]
+   ],
+   "queries": [
+    {
+     "key": "a39",
+     "q": "site:city.kakogawa.lg.jp 加古川市 \"又はファクシミリ\" 埋蔵文化財",
+     "at": "2026-12-30T13:38:29.121Z",
+     "hits": [
+      {
+       "rank": 1,
+       "title": "文化財調査研究センターの業務／加古川市",
+       "url": "https://www.city.kakogawa.lg.jp/soshikikarasagasu/kyouiku/kakuka/kyoikushidobu/bunkazai_cyosa/profile/1480133445200.html",
+       "ref": "turn487491159search0"
+      }
+     ]
+    }
+   ],
+   "documents": [
+    {
+     "id": "a39.1",
+     "url": "https://www.city.kakogawa.lg.jp/soshikikarasagasu/kyouiku/kakuka/kyoikushidobu/bunkazai_cyosa/profile/1480133445200.html",
+     "title": "文化財調査研究センターの業務／加古川市",
+     "at": "2026-12-30T13:38:29.425Z",
+     "format": "text/html",
+     "lines": 138,
+     "ref": "turn547245924view0"
+    }
+   ]
+  },
+  {
+   "uid": "28226",
+   "name": "淡路市",
+   "category": "判定不能",
+   "reason": "既存先及び再試行で本文不足。検索表示は判定根拠から除外。",
+   "edit": "保留",
+   "governance": "積極的根拠なし",
+   "segments": [
+    [
+     null
+    ]
+   ],
+   "queries": [
+    {
+     "key": "a40",
+     "q": "site:city.awaji.hyogo.jp 淡路市 \"淡路市教育委員会\" 埋蔵文化財",
+     "at": "2026-12-30T13:38:29.122Z",
+     "hits": [
+      {
+       "rank": 1,
+       "title": "教育委員会　教育部 - 淡路市ホームページ",
+       "url": "https://www.city.awaji.hyogo.jp/soshiki/13.html",
+       "ref": "turn761746214search0"
+      },
+      {
+       "rank": 2,
+       "title": "開発事業に関する埋蔵文化財取扱いの手続きについて - 淡路市ホームページ",
+       "url": "https://www.city.awaji.hyogo.jp/soshiki/shakai/26118.html",
+       "ref": "turn761746214search1"
+      },
+      {
+       "rank": 3,
+       "title": "教育総務課 - 淡路市ホームページ",
+       "url": "https://www.city.awaji.hyogo.jp/soshiki/ksoumu/",
+       "ref": "turn761746214search2"
+      },
+      {
+       "rank": 4,
+       "title": "淡路市教育委員会について - 淡路市ホームページ",
+       "url": "https://www.city.awaji.hyogo.jp/soshiki/ksoumu/kyouikuiin.html",
+       "ref": "turn761746214search3"
+      },
+      {
+       "rank": 5,
+       "title": "教育委員会議事録を公開します。 - 淡路市ホームページ",
+       "url": "https://www.city.awaji.hyogo.jp/soshiki/ksoumu/kyoui-kaigiroku.html",
+       "ref": "turn761746214search4"
+      },
+      {
+       "rank": 6,
+       "title": "五斗長垣内遺跡　復元鍛冶工房建物 - 淡路市ホームページ",
+       "url": "https://www.city.awaji.hyogo.jp/soshiki/shakai/22313.html",
+       "ref": "turn761746214search5"
+      }
+     ]
+    }
+   ],
+   "documents": [
+    {
+     "id": "a40.2",
+     "url": "https://www.city.awaji.hyogo.jp/soshiki/shakai/26118.html",
+     "title": "開発事業に関する埋蔵文化財取扱いの手続きについて - 淡路市ホームページ",
+     "at": "2026-12-30T13:38:29.486Z",
+     "format": null,
+     "lines": 0,
+     "ref": "turn860880747view0"
+    }
+   ]
+  }
+ ]
+}
