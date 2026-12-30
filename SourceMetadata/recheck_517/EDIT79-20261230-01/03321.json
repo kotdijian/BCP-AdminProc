@@ -1,0 +1,208 @@
+{
+  "uid": "03321",
+  "base": "68c9e9fe76cf27a27a0dc4992889cb90b8cc2038",
+  "prior": {
+    "text": {
+      "municipality_code": "03321",
+      "municipality_name": "紫波町",
+      "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
+      "heading_text": "03321　紫波町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "03321　紫波町",
+          "url": "https://www.town.shiwa.iwate.jp/soshiki/5_1/2_4/3519.html/"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.town.shiwa.iwate.jp/soshiki/5_1/2_4/3519.html/",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：様式等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "照会する際は下記様式へ必要事項を記入し、計画位置図（照会地の範囲を明示してください）を添えて、ファックス（019-672-1553）またはメールにより送付してください。"
+        }
+      ]
+    },
+    "observation": {
+      "uid": "03321",
+      "primary_source_id": "03321-S0001",
+      "collected_source_id": "03321-S0001",
+      "additional_check_source_id": "",
+      "primary_title": "紫波町内における埋蔵文化財の取り扱いについて｜文化財｜生涯学習課｜組織から探す｜紫波町役場",
+      "material_type": "様式等",
+      "original_source_status": "本文抽出・暫定",
+      "reclassification_source_status": "本文抽出・暫定",
+      "checked_on": "2026-12-28",
+      "map_availability_observed": "未確認",
+      "online_map_annotation": "未確認",
+      "map_link_type": "",
+      "contact_location_candidate": "—",
+      "online_form": "—",
+      "email": "候補",
+      "fax": "候補",
+      "phone": "候補",
+      "counter": "—",
+      "original_excerpt": "照会する際は下記様式へ必要事項を記入し、計画位置図（照会地の範囲を明示してください）を添えて、ファックス（019-672-1553）またはメールにより送付してください。",
+      "reclassification_excerpt": "照会する際は下記様式へ必要事項を記入し、計画位置図（照会地の範囲を明示してください）を添えて、ファックス（019-672-1553）またはメールにより送付してください。",
+      "map_excerpt": "",
+      "method_excerpt": "照会する際は下記様式へ必要事項を記入し、計画位置図（照会地の範囲を明示してください）を添えて、ファックス（019-672-1553）またはメールにより送付してください。 ／ 照会地点の特定が難しいため、電話のみの照会は受け付けておりません。",
+      "original_caveats": "受付・様式・実績等から全件要請を推定しない",
+      "prefecture_information_provision_reclassified": "",
+      "prefecture_label_original": "岩手県",
+      "legacy_table": "additional_39",
+      "legacy_row": "238",
+      "pdf_checked_on": "",
+      "pdf_pages": "",
+      "pdf_verification_status": "",
+      "pdf_title": "",
+      "pdf_material_type": "",
+      "change_flag": "0",
+      "change_description": ""
+    },
+    "admin": {
+      "uid": "03321",
+      "municipality_name": "紫波町",
+      "municipality_type": "市町村",
+      "prefecture_code": "03",
+      "parent_prefecture_uid": "03000",
+      "article93_1_receiving_authority": "岩手県（原則）",
+      "article93_2_instruction_authority": "岩手県（原則）",
+      "article93_authority_type": "移譲未確認",
+      "article93_delegation_routing_caveats": "別表6の4で受理・指示対象の存在を確認、対象市町村列未確認",
+      "article93_verification_status": "未確認",
+      "heritage_department_affiliation": "未確認",
+      "heritage_department_name": "",
+      "heritage_department_caveats": "所属を明示する現行組織資料未確認",
+      "heritage_department_verification_status": "未確認",
+      "checked_on": "2026-12-29"
+    },
+    "sources": [
+      {
+        "uid": "03321",
+        "source_id": "03321-S0001",
+        "url": "https://www.town.shiwa.iwate.jp/soshiki/5_1/2_4/3519.html/"
+      },
+      {
+        "uid": "03321",
+        "source_id": "03321-S0002",
+        "url": "https://www.town.shiwa.iwate.jp/soshiki/5_1/2_4/7107.html/"
+      },
+      {
+        "uid": "03321",
+        "source_id": "03321-S0003",
+        "url": "https://www.pref.iwate.jp/kyouikubunka/bunka/bunkazai/1006815.html"
+      },
+      {
+        "uid": "03321",
+        "source_id": "03321-S0004",
+        "url": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/006/815/fiow.pdf#page=1"
+      },
+      {
+        "uid": "03321",
+        "source_id": "03321-S0005",
+        "url": "https://www1.g-reiki.net/pref.iwate/reiki_honbun/c101RG00000244.html?id=b1"
+      }
+    ],
+    "roles": [
+      {
+        "uid": "03321",
+        "source_id": "03321-S0001",
+        "source_role": "primary",
+        "source_title": "紫波町内における埋蔵文化財の取り扱いについて｜文化財｜生涯学習課｜組織から探す｜紫波町役場",
+        "verification_status": "本文抽出・暫定",
+        "checked_on": "2026-12-28",
+        "legacy_table": "additional_39",
+        "legacy_row": "238",
+        "change_flag": "0",
+        "change_description": "",
+        "acquisition_method": "unknown",
+        "acquisition_date": ""
+      },
+      {
+        "uid": "03321",
+        "source_id": "03321-S0001",
+        "source_role": "collected_in_reclassification",
+        "source_title": "",
+        "verification_status": "本文抽出・暫定",
+        "checked_on": "",
+        "legacy_table": "reclassified_municipality",
+        "legacy_row": "238",
+        "change_flag": "0",
+        "change_description": "",
+        "acquisition_method": "unknown",
+        "acquisition_date": ""
+      },
+      {
+        "uid": "03321",
+        "source_id": "03321-S0002",
+        "source_role": "related",
+        "source_title": "",
+        "verification_status": "",
+        "checked_on": "",
+        "legacy_table": "additional_39",
+        "legacy_row": "238",
+        "change_flag": "0",
+        "change_description": "",
+        "acquisition_method": "unknown",
+        "acquisition_date": ""
+      },
+      {
+        "uid": "03321",
+        "source_id": "03321-S0003",
+        "source_role": "prefecture_reference",
+        "source_title": "",
+        "verification_status": "",
+        "checked_on": "",
+        "legacy_table": "additional_39",
+        "legacy_row": "238",
+        "change_flag": "0",
+        "change_description": "",
+        "acquisition_method": "unknown",
+        "acquisition_date": ""
+      },
+      {
+        "uid": "03321",
+        "source_id": "03321-S0004",
+        "source_role": "prefecture_reference_2",
+        "source_title": "",
+        "verification_status": "",
+        "checked_on": "",
+        "legacy_table": "additional_39",
+        "legacy_row": "238",
+        "change_flag": "0",
+        "change_description": "",
+        "acquisition_method": "unknown",
+        "acquisition_date": ""
+      },
+      {
+        "uid": "03321",
+        "source_id": "03321-S0005",
+        "source_role": "article93_evidence",
+        "source_title": "",
+        "verification_status": "未確認",
+        "checked_on": "2026-12-29",
+        "legacy_table": "reclassified_municipality",
+        "legacy_row": "238",
+        "change_flag": "0",
+        "change_description": "",
+        "acquisition_method": "unknown",
+        "acquisition_date": ""
+      }
+    ]
+  },
+  "source_id": "03321-S0001",
+  "review_ref": "a1.1",
+  "reason": "電話のみ不可を補足 ",
+  "checked_on": "2026-12-30",
+  "active": [
+    "照会する際は下記様式へ必要事項を記入し、計画位置図（照会地の範囲を明示してください）を添えて、ファックス（019-672-1553）またはメール (syogaigakusyu@town.shiwa.iwate.jp)により送付してください。照会地点の特定が難しいため、電話のみの照会は受け付けておりません。"
+  ]
+}

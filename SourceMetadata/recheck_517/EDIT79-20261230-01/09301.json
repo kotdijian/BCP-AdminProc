@@ -1,0 +1,190 @@
+{
+  "uid": "09301",
+  "base": "68c9e9fe76cf27a27a0dc4992889cb90b8cc2038",
+  "prior": {
+    "text": {
+      "municipality_code": "09301",
+      "municipality_name": "上三川町",
+      "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
+      "heading_text": "09301　上三川町",
+      "heading_status": null,
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://town.kaminokawa.lg.jp/0334/info-0000000932-0.html",
+        "additional_check_url": null,
+        "source_status": "検索抄録・要原本照合"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "埋蔵文化財に関する手続きはこちら | 上三川町公式ホームページ｜ORIGAMIのまち",
+          "links": [
+            {
+              "text": "埋蔵文化財に関する手続きはこちら | 上三川町公式ホームページ｜ORIGAMIのまち",
+              "url": "https://town.kaminokawa.lg.jp/0334/info-0000000932-0.html"
+            }
+          ]
+        },
+        {
+          "kind": "excerpt",
+          "text": "〔検索抄録〕周知の埋蔵文化財包蔵地の場所の確認をするには、『上三川町遺跡分布地図』（上三川町教育委員会／令和3年2月）をご覧ください。"
+        }
+      ]
+    },
+    "observation": {
+      "uid": "09301",
+      "primary_source_id": "09301-S0001",
+      "collected_source_id": "09301-S0001",
+      "additional_check_source_id": "",
+      "primary_title": "埋蔵文化財に関する手続きはこちら | 上三川町公式ホームページ｜ORIGAMIのまち",
+      "material_type": "案内・FAQ等",
+      "original_source_status": "検索抄録・要原本照合",
+      "reclassification_source_status": "検索抄録・要原本照合",
+      "checked_on": "2026-12-28",
+      "map_availability_observed": "地図言及・媒体等要確認",
+      "online_map_annotation": "未確認",
+      "map_link_type": "—",
+      "contact_location_candidate": "町教委",
+      "online_form": "—",
+      "email": "—",
+      "fax": "—",
+      "phone": "—",
+      "counter": "—",
+      "original_excerpt": "周知の埋蔵文化財包蔵地の場所の確認をするには、『上三川町遺跡分布地図』（上三川町教育委員会／令和3年2月）をご覧ください。",
+      "reclassification_excerpt": "周知の埋蔵文化財包蔵地の場所の確認をするには、『上三川町遺跡分布地図』（上三川町教育委員会／令和3年2月）をご覧ください。",
+      "map_excerpt": "",
+      "method_excerpt": "",
+      "original_caveats": "令和3年2月の分布地図を指定",
+      "prefecture_information_provision_reclassified": "",
+      "prefecture_label_original": "栃木県",
+      "legacy_table": "capital_7",
+      "legacy_row": "60",
+      "pdf_checked_on": "",
+      "pdf_pages": "",
+      "pdf_verification_status": "",
+      "pdf_title": "",
+      "pdf_material_type": "",
+      "change_flag": "0",
+      "change_description": ""
+    },
+    "admin": {
+      "uid": "09301",
+      "municipality_name": "上三川町",
+      "municipality_type": "市町村",
+      "prefecture_code": "09",
+      "parent_prefecture_uid": "09000",
+      "article93_1_receiving_authority": "栃木県（原則）",
+      "article93_2_instruction_authority": "栃木県（原則）",
+      "article93_authority_type": "移譲未確認",
+      "article93_delegation_routing_caveats": "施行令5条2項の原則のみ。都道府県の特例・市町村案内による個別確認が必要",
+      "article93_verification_status": "未確認",
+      "heritage_department_affiliation": "教育委員会系",
+      "heritage_department_name": "教育委員会事務局生涯学習課",
+      "heritage_department_caveats": "都道府県等の担当課一覧の明記（掲載時点・組織改編未照合）",
+      "heritage_department_verification_status": "担当課一覧確認",
+      "checked_on": "2026-12-29"
+    },
+    "sources": [
+      {
+        "uid": "09301",
+        "source_id": "09301-S0001",
+        "url": "https://town.kaminokawa.lg.jp/0334/info-0000000932-0.html"
+      },
+      {
+        "uid": "09301",
+        "source_id": "09301-S0002",
+        "url": "https://bunkazai.pref.tochigi.lg.jp/information/502/"
+      },
+      {
+        "uid": "09301",
+        "source_id": "09301-S0003",
+        "url": "https://laws.e-gov.go.jp/law/350CO0000000267/"
+      },
+      {
+        "uid": "09301",
+        "source_id": "09301-S0004",
+        "url": "https://www.pref.tochigi.lg.jp/c10/bunkazaihogo/documents/20260513132343.pdf#page=46"
+      }
+    ],
+    "roles": [
+      {
+        "uid": "09301",
+        "source_id": "09301-S0001",
+        "source_role": "primary",
+        "source_title": "埋蔵文化財に関する手続きはこちら | 上三川町公式ホームページ｜ORIGAMIのまち",
+        "verification_status": "検索抄録・要原本照合",
+        "checked_on": "2026-12-28",
+        "legacy_table": "capital_7",
+        "legacy_row": "60",
+        "change_flag": "0",
+        "change_description": "",
+        "acquisition_method": "unknown",
+        "acquisition_date": ""
+      },
+      {
+        "uid": "09301",
+        "source_id": "09301-S0001",
+        "source_role": "collected_in_reclassification",
+        "source_title": "",
+        "verification_status": "検索抄録・要原本照合",
+        "checked_on": "",
+        "legacy_table": "reclassified_municipality",
+        "legacy_row": "466",
+        "change_flag": "0",
+        "change_description": "",
+        "acquisition_method": "unknown",
+        "acquisition_date": ""
+      },
+      {
+        "uid": "09301",
+        "source_id": "09301-S0002",
+        "source_role": "prefecture_reference",
+        "source_title": "",
+        "verification_status": "",
+        "checked_on": "",
+        "legacy_table": "capital_7",
+        "legacy_row": "60",
+        "change_flag": "0",
+        "change_description": "",
+        "acquisition_method": "unknown",
+        "acquisition_date": ""
+      },
+      {
+        "uid": "09301",
+        "source_id": "09301-S0003",
+        "source_role": "article93_evidence",
+        "source_title": "",
+        "verification_status": "未確認",
+        "checked_on": "2026-12-29",
+        "legacy_table": "reclassified_municipality",
+        "legacy_row": "466",
+        "change_flag": "0",
+        "change_description": "",
+        "acquisition_method": "unknown",
+        "acquisition_date": ""
+      },
+      {
+        "uid": "09301",
+        "source_id": "09301-S0004",
+        "source_role": "department_evidence",
+        "source_title": "",
+        "verification_status": "担当課一覧確認",
+        "checked_on": "2026-12-29",
+        "legacy_table": "reclassified_municipality",
+        "legacy_row": "466",
+        "change_flag": "0",
+        "change_description": "",
+        "acquisition_method": "unknown",
+        "acquisition_date": ""
+      }
+    ]
+  },
+  "source_id": "09301-S0005",
+  "review_ref": "R229-02-09301-D2",
+  "reason": "本文出典を追記 ",
+  "checked_on": "2026-12-30",
+  "active": [
+    "周知の埋蔵文化財包蔵地の場所の確認をするには『上三川町遺跡分布地図』（上三川町教育委員会 令和３年２月）をご覧ください。町生涯学習課文化係窓口（町中央公民館）にあります。"
+  ]
+}

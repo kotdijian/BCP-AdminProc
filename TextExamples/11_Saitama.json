@@ -1736,9 +1736,35 @@
         },
         {
           "kind": "excerpt",
-          "text": "〔関連記載〕2 事業主は、工事施工中埋蔵文化財を発見したときは、直ちに工事を中止して町教育委員会に連絡し、その指示を受けなければならない。"
+          "text": "2 事業主は、工事施工中埋蔵文化財を発見したときは、直ちに工事を中止して町教育委員会に連絡し、その指示を受けなければならない。"
+        },
+        {
+          "kind": "source_title",
+          "text": "小鹿野町廃校施設利活用事業者募集要項（旧両神中学校 校庭）",
+          "source_id": "11365-S0004"
+        },
+        {
+          "kind": "excerpt",
+          "text": "掘削等を伴う土木工事を行う際には、事前に埋蔵文化財の有無について町生涯学習課に照会してください。",
+          "source_id": "11365-S0004",
+          "links": [
+            {
+              "text": "小鹿野町廃校施設利活用事業者募集要項（旧両神中学校 校庭）",
+              "url": "https://www.town.ogano.lg.jp/cms/wp-content/uploads/2025/10/oganomachisiseturikatuyoujigyousyaboshuyoukou.pdf#page=7"
+            }
+          ]
+        },
+        {
+          "kind": "note",
+          "text": "対象限定の補足 2025年10月募集要項p.7、旧両神中学校校庭の案件限定。発見時の一般規定と区別。"
         }
-      ]
+      ],
+      "revision": {
+        "batch": "EDIT79-20261230-01",
+        "checked_on": "2026-12-30",
+        "history": "SourceMetadata/recheck_517/EDIT79-20261230-01/11365.json",
+        "source_id": "11365-S0004"
+      }
     },
     {
       "municipality_code": "11369",

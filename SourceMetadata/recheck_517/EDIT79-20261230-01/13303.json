@@ -1,0 +1,206 @@
+{
+  "uid": "13303",
+  "base": "68c9e9fe76cf27a27a0dc4992889cb90b8cc2038",
+  "prior": {
+    "text": {
+      "municipality_code": "13303",
+      "municipality_name": "瑞穂町",
+      "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
+      "heading_text": "13303　瑞穂町",
+      "heading_status": null,
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.mizuho.tokyo.jp/kyoikuiinkai/culture/001/p002441.html",
+        "additional_check_url": null,
+        "source_status": "本文"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "瑞穂町内の埋蔵文化財包蔵地（遺跡）とその照会",
+          "links": [
+            {
+              "text": "瑞穂町内の埋蔵文化財包蔵地（遺跡）とその照会",
+              "url": "https://www.town.mizuho.tokyo.jp/kyoikuiinkai/culture/001/p002441.html"
+            }
+          ]
+        },
+        {
+          "kind": "excerpt",
+          "text": "土木工事中に遺跡が不時に発見されることがないよう、できる限り早い時期に、瑞穂町郷土資料館 けやき館（外部リンク）で土木工事等の事業地が遺跡に該当するか否かの照会をされますよう、お願いします。"
+        },
+        {
+          "kind": "source_title",
+          "text": "埋蔵文化財の包蔵地に該当しているか調べたいのですが、どうすればいいですか？",
+          "links": [
+            {
+              "text": "埋蔵文化財の包蔵地に該当しているか調べたいのですが、どうすればいいですか？",
+              "url": "https://www.town.mizuho.tokyo.jp/question/005/010/p005461.html"
+            }
+          ]
+        },
+        {
+          "kind": "excerpt",
+          "text": "該当箇所の地図をご用意いただき、郷土資料館の窓口にお越しいただくか、ファクスにて確認することができます。"
+        }
+      ]
+    },
+    "observation": {
+      "uid": "13303",
+      "primary_source_id": "13303-S0001",
+      "collected_source_id": "13303-S0001",
+      "additional_check_source_id": "",
+      "primary_title": "瑞穂町内の埋蔵文化財包蔵地（遺跡）とその照会",
+      "material_type": "",
+      "original_source_status": "本文",
+      "reclassification_source_status": "本文",
+      "checked_on": "2026-12-28",
+      "map_availability_observed": "都GIS",
+      "online_map_annotation": "案内あり",
+      "map_link_type": "",
+      "contact_location_candidate": "けやき館",
+      "online_form": "—",
+      "email": "—",
+      "fax": "○",
+      "phone": "—",
+      "counter": "○",
+      "original_excerpt": "",
+      "reclassification_excerpt": "土木工事中に遺跡が不時に発見されることがないよう、できる限り早い時期に、瑞穂町郷土資料館 けやき館（外部リンク）で土木工事等の事業地が遺跡に該当するか否かの照会をされますよう、お願いします。\n埋蔵文化財の包蔵地に該当しているか調べたいのですが、どうすればいいですか？\n該当箇所の地図をご用意いただき、郷土資料館の窓口にお越しいただくか、ファクスにて確認することができます。",
+      "map_excerpt": "",
+      "method_excerpt": "",
+      "original_caveats": "郵送は発見時の見出し下。照会方法はFAQを採用",
+      "prefecture_information_provision_reclassified": "",
+      "prefecture_label_original": "",
+      "legacy_table": "tokyo",
+      "legacy_row": "51",
+      "pdf_checked_on": "",
+      "pdf_pages": "",
+      "pdf_verification_status": "",
+      "pdf_title": "",
+      "pdf_material_type": "",
+      "change_flag": "0",
+      "change_description": ""
+    },
+    "admin": {
+      "uid": "13303",
+      "municipality_name": "瑞穂町",
+      "municipality_type": "市町村",
+      "prefecture_code": "13",
+      "parent_prefecture_uid": "13000",
+      "article93_1_receiving_authority": "東京都（原則）",
+      "article93_2_instruction_authority": "東京都（原則）",
+      "article93_authority_type": "移譲未確認",
+      "article93_delegation_routing_caveats": "施行令5条2項の原則のみ。都道府県の特例・市町村案内による個別確認が必要",
+      "article93_verification_status": "未確認",
+      "heritage_department_affiliation": "未確認",
+      "heritage_department_name": "",
+      "heritage_department_caveats": "所属を明示する現行組織資料未確認",
+      "heritage_department_verification_status": "未確認",
+      "checked_on": "2026-12-29"
+    },
+    "sources": [
+      {
+        "uid": "13303",
+        "source_id": "13303-S0001",
+        "url": "https://www.town.mizuho.tokyo.jp/kyoikuiinkai/culture/001/p002441.html"
+      },
+      {
+        "uid": "13303",
+        "source_id": "13303-S0002",
+        "url": "https://tokyo-iseki.metro.tokyo.lg.jp/"
+      },
+      {
+        "uid": "13303",
+        "source_id": "13303-S0003",
+        "url": "https://www.town.mizuho.tokyo.jp/question/005/010/p005461.html"
+      },
+      {
+        "uid": "13303",
+        "source_id": "13303-S0004",
+        "url": "https://laws.e-gov.go.jp/law/350CO0000000267/"
+      }
+    ],
+    "roles": [
+      {
+        "uid": "13303",
+        "source_id": "13303-S0001",
+        "source_role": "collected_in_reclassification",
+        "source_title": "",
+        "verification_status": "本文",
+        "checked_on": "",
+        "legacy_table": "reclassified_municipality",
+        "legacy_row": "678",
+        "change_flag": "0",
+        "change_description": "",
+        "acquisition_method": "unknown",
+        "acquisition_date": ""
+      },
+      {
+        "uid": "13303",
+        "source_id": "13303-S0001",
+        "source_role": "primary",
+        "source_title": "瑞穂町内の埋蔵文化財包蔵地（遺跡）とその照会",
+        "verification_status": "本文",
+        "checked_on": "2026-12-28",
+        "legacy_table": "tokyo",
+        "legacy_row": "51",
+        "change_flag": "0",
+        "change_description": "",
+        "acquisition_method": "unknown",
+        "acquisition_date": ""
+      },
+      {
+        "uid": "13303",
+        "source_id": "13303-S0002",
+        "source_role": "map_or_map_entry",
+        "source_title": "",
+        "verification_status": "",
+        "checked_on": "",
+        "legacy_table": "tokyo",
+        "legacy_row": "51",
+        "change_flag": "0",
+        "change_description": "",
+        "acquisition_method": "unknown",
+        "acquisition_date": ""
+      },
+      {
+        "uid": "13303",
+        "source_id": "13303-S0003",
+        "source_role": "related",
+        "source_title": "",
+        "verification_status": "",
+        "checked_on": "",
+        "legacy_table": "tokyo",
+        "legacy_row": "51",
+        "change_flag": "0",
+        "change_description": "",
+        "acquisition_method": "unknown",
+        "acquisition_date": ""
+      },
+      {
+        "uid": "13303",
+        "source_id": "13303-S0004",
+        "source_role": "article93_evidence",
+        "source_title": "",
+        "verification_status": "未確認",
+        "checked_on": "2026-12-29",
+        "legacy_table": "reclassified_municipality",
+        "legacy_row": "678",
+        "change_flag": "0",
+        "change_description": "",
+        "acquisition_method": "unknown",
+        "acquisition_date": ""
+      }
+    ]
+  },
+  "source_id": "13303-S0001",
+  "review_ref": "a22.1",
+  "reason": "郵送対応を追記 町教委案内の照会方法。FAQの列挙は郵送不可を意味しない。",
+  "checked_on": "2026-12-30",
+  "active": [
+    "土木工事中に遺跡が不時に発見されることがないよう、できる限り早い時期に、瑞穂町郷土資料館 けやき館（外部リンク）で土木工事等の事業地が遺跡に該当するか否かの照会をされますよう、お願いします。",
+    "該当箇所の地図をご用意いただき、郷土資料館の窓口にお越しいただくか、ファクスにて確認することができます。",
+    "地図などに照会場所、連絡先を記して郵送、ファクスまたは直接郷土資料館 けやき館へ"
+  ]
+}

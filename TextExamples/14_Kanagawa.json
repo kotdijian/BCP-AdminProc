@@ -952,10 +952,11 @@
         },
         {
           "kind": "excerpt",
-          "text": "町が保有している情報をGISで公開することで、今までは町民や事業者の方が来庁して確認する必要があった情報を、いつでも・どこでもパソコンやスマートフォンで閲覧・検索できます。",
+          "text": "町が保有している情報をGIS上で公開することで、今までは町民や事業者の方が来庁して確認する必要があった情報を、いつでも・どこでもパソコンやスマートフォンで閲覧・検索ができます。",
+          "source_id": "14383-S0001",
           "links": [
             {
-              "text": "PDF 3頁",
+              "text": "広報真鶴 2023年5月号",
               "url": "https://www.town.manazuru.kanagawa.jp/material/files/group/28/20230501_kouhou.pdf#page=3"
             }
           ]
@@ -973,8 +974,18 @@
         {
           "kind": "note",
           "text": "掲載マップ一覧の行を「分類 | 項目」の順に転記。GISの稼働状況は確認対象外。 このPDFでは事業者への包蔵地該否の個別照会要請文を確認できなかった。"
+        },
+        {
+          "kind": "note",
+          "text": "転記修正 "
         }
-      ]
+      ],
+      "revision": {
+        "batch": "EDIT79-20261230-01",
+        "checked_on": "2026-12-30",
+        "history": "SourceMetadata/recheck_517/EDIT79-20261230-01/14383.json",
+        "source_id": "14383-S0001"
+      }
     },
     {
       "municipality_code": "14384",

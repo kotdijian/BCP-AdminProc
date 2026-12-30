@@ -1,0 +1,224 @@
+{
+  "uid": "14383",
+  "base": "68c9e9fe76cf27a27a0dc4992889cb90b8cc2038",
+  "prior": {
+    "text": {
+      "municipality_code": "14383",
+      "municipality_name": "真鶴町",
+      "municipality_type": "市町村",
+      "retrieved_date": "2026-12-29",
+      "heading_text": "14383　真鶴町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.manazuru.kanagawa.jp/material/files/group/28/20230501_kouhou.pdf#page=3",
+        "additional_check_url": null,
+        "source_status": "PDF本文確認・関連記載のみ"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "広報真鶴 令和5年5月号　公開型GIS「幸せをつくる真鶴時間マップ」の運用を開始しました",
+          "links": [
+            {
+              "text": "広報真鶴 令和5年5月号　公開型GIS「幸せをつくる真鶴時間マップ」の運用を開始しました",
+              "url": "https://www.town.manazuru.kanagawa.jp/material/files/group/28/20230501_kouhou.pdf#page=3"
+            }
+          ]
+        },
+        {
+          "kind": "source_type",
+          "text": "広報紙（PDF 3頁）"
+        },
+        {
+          "kind": "excerpt",
+          "text": "町が保有している情報をGISで公開することで、今までは町民や事業者の方が来庁して確認する必要があった情報を、いつでも・どこでもパソコンやスマートフォンで閲覧・検索できます。",
+          "links": [
+            {
+              "text": "PDF 3頁",
+              "url": "https://www.town.manazuru.kanagawa.jp/material/files/group/28/20230501_kouhou.pdf#page=3"
+            }
+          ]
+        },
+        {
+          "kind": "excerpt",
+          "text": "まちづくり情報 | 埋蔵文化財",
+          "links": [
+            {
+              "text": "PDF 3頁",
+              "url": "https://www.town.manazuru.kanagawa.jp/material/files/group/28/20230501_kouhou.pdf#page=3"
+            }
+          ]
+        },
+        {
+          "kind": "note",
+          "text": "掲載マップ一覧の行を「分類 | 項目」の順に転記。GISの稼働状況は確認対象外。 このPDFでは事業者への包蔵地該否の個別照会要請文を確認できなかった。"
+        }
+      ]
+    },
+    "observation": {
+      "uid": "14383",
+      "primary_source_id": "14383-S0001",
+      "collected_source_id": "14383-S0001",
+      "additional_check_source_id": "",
+      "primary_title": "問い合わせ",
+      "material_type": "関連資料",
+      "original_source_status": "照会文未確認・関連資料",
+      "reclassification_source_status": "照会文未確認・関連資料",
+      "checked_on": "2026-12-28",
+      "map_availability_observed": "市町村Web図",
+      "online_map_annotation": "案内あり",
+      "map_link_type": "案内ページ内参照",
+      "contact_location_candidate": "町",
+      "online_form": "—",
+      "email": "—",
+      "fax": "—",
+      "phone": "—",
+      "counter": "—",
+      "original_excerpt": "| まちづくり情報 | 埋蔵文化財 |",
+      "reclassification_excerpt": "| まちづくり情報 | 埋蔵文化財 |",
+      "map_excerpt": "",
+      "method_excerpt": "",
+      "original_caveats": "地図レイヤー一覧のみ",
+      "prefecture_information_provision_reclassified": "",
+      "prefecture_label_original": "神奈川県",
+      "legacy_table": "capital_7",
+      "legacy_row": "252",
+      "pdf_checked_on": "2026-12-29",
+      "pdf_pages": "3",
+      "pdf_verification_status": "PDF本文確認・関連記載のみ",
+      "pdf_title": "広報真鶴 令和5年5月号　公開型GIS「幸せをつくる真鶴時間マップ」の運用を開始しました",
+      "pdf_material_type": "広報紙",
+      "change_flag": "1",
+      "change_description": "見出しを訂正し、公開型GISの閲覧・検索案内と掲載マップ一覧を収録。"
+    },
+    "admin": {
+      "uid": "14383",
+      "municipality_name": "真鶴町",
+      "municipality_type": "市町村",
+      "prefecture_code": "14",
+      "parent_prefecture_uid": "14000",
+      "article93_1_receiving_authority": "神奈川県（原則）",
+      "article93_2_instruction_authority": "神奈川県（原則）",
+      "article93_authority_type": "移譲未確認",
+      "article93_delegation_routing_caveats": "施行令5条2項の原則のみ。都道府県の特例・市町村案内による個別確認が必要",
+      "article93_verification_status": "未確認",
+      "heritage_department_affiliation": "未確認",
+      "heritage_department_name": "",
+      "heritage_department_caveats": "所属を明示する現行組織資料未確認",
+      "heritage_department_verification_status": "未確認",
+      "checked_on": "2026-12-29"
+    },
+    "sources": [
+      {
+        "uid": "14383",
+        "source_id": "14383-S0001",
+        "url": "https://www.town.manazuru.kanagawa.jp/material/files/group/28/20230501_kouhou.pdf#page=3"
+      },
+      {
+        "uid": "14383",
+        "source_id": "14383-S0002",
+        "url": "https://www.pref.kanagawa.jp/div/4029/index.html"
+      },
+      {
+        "uid": "14383",
+        "source_id": "14383-S0003",
+        "url": "https://laws.e-gov.go.jp/law/350CO0000000267/"
+      }
+    ],
+    "roles": [
+      {
+        "uid": "14383",
+        "source_id": "14383-S0001",
+        "source_role": "map_or_map_entry",
+        "source_title": "",
+        "verification_status": "",
+        "checked_on": "",
+        "legacy_table": "capital_7",
+        "legacy_row": "252",
+        "change_flag": "0",
+        "change_description": "",
+        "acquisition_method": "unknown",
+        "acquisition_date": ""
+      },
+      {
+        "uid": "14383",
+        "source_id": "14383-S0001",
+        "source_role": "primary",
+        "source_title": "問い合わせ",
+        "verification_status": "照会文未確認・関連資料",
+        "checked_on": "2026-12-28",
+        "legacy_table": "capital_7",
+        "legacy_row": "252",
+        "change_flag": "0",
+        "change_description": "",
+        "acquisition_method": "unknown",
+        "acquisition_date": ""
+      },
+      {
+        "uid": "14383",
+        "source_id": "14383-S0001",
+        "source_role": "collected_in_reclassification",
+        "source_title": "",
+        "verification_status": "照会文未確認・関連資料",
+        "checked_on": "",
+        "legacy_table": "reclassified_municipality",
+        "legacy_row": "720",
+        "change_flag": "0",
+        "change_description": "",
+        "acquisition_method": "unknown",
+        "acquisition_date": ""
+      },
+      {
+        "uid": "14383",
+        "source_id": "14383-S0002",
+        "source_role": "prefecture_reference",
+        "source_title": "",
+        "verification_status": "",
+        "checked_on": "",
+        "legacy_table": "capital_7",
+        "legacy_row": "252",
+        "change_flag": "0",
+        "change_description": "",
+        "acquisition_method": "unknown",
+        "acquisition_date": ""
+      },
+      {
+        "uid": "14383",
+        "source_id": "14383-S0003",
+        "source_role": "article93_evidence",
+        "source_title": "",
+        "verification_status": "未確認",
+        "checked_on": "2026-12-29",
+        "legacy_table": "reclassified_municipality",
+        "legacy_row": "720",
+        "change_flag": "0",
+        "change_description": "",
+        "acquisition_method": "unknown",
+        "acquisition_date": ""
+      },
+      {
+        "uid": "14383",
+        "source_id": "14383-S0001",
+        "source_role": "municipality_pdf_recheck",
+        "source_title": "広報真鶴 令和5年5月号　公開型GIS「幸せをつくる真鶴時間マップ」の運用を開始しました",
+        "verification_status": "PDF本文確認・関連記載のみ",
+        "checked_on": "2026-12-29",
+        "legacy_table": "",
+        "legacy_row": "",
+        "change_flag": "1",
+        "change_description": "初回は関連記載のみ（GIS掲載項目名）。手動取得した主資料PDFを再確認（PDF 3頁）。見出しを訂正し、公開型GISの閲覧・検索案内と掲載マップ一覧を収録。",
+        "acquisition_method": "manual",
+        "acquisition_date": "2026-12-29"
+      }
+    ]
+  },
+  "source_id": "14383-S0001",
+  "review_ref": "a26.1",
+  "reason": "転記修正 ",
+  "checked_on": "2026-12-30",
+  "active": [
+    "町が保有している情報をGIS上で公開することで、今までは町民や事業者の方が来庁して確認する必要があった情報を、いつでも・どこでもパソコンやスマートフォンで閲覧・検索ができます。",
+    "まちづくり情報 | 埋蔵文化財"
+  ]
+}

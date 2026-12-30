@@ -235,8 +235,45 @@
         {
           "kind": "excerpt",
           "text": "工事等の計画地が周知の埋蔵文化財包蔵地に該当するかどうかは、下記のいずれかの方法でお問い合わせ下さい。原則として、電話での問い合わせはお断りいたしております。"
+        },
+        {
+          "kind": "source_title",
+          "text": "港区の文化財保護 | 港区立郷土歴史館",
+          "source_id": "13103-S0003"
+        },
+        {
+          "kind": "excerpt",
+          "text": "FAX及び来館での照会も承ります。",
+          "source_id": "13103-S0003",
+          "links": [
+            {
+              "text": "港区の文化財保護 | 港区立郷土歴史館",
+              "url": "https://www.minato-rekishi.com/muse/"
+            }
+          ]
+        },
+        {
+          "kind": "excerpt",
+          "text": "現場指導等で担当者が不在の場合があるため、来館をご希望の方は、あらかじめお電話の上（03-6450-2869文化財係）お越しください。",
+          "source_id": "13103-S0003",
+          "links": [
+            {
+              "text": "港区の文化財保護 | 港区立郷土歴史館",
+              "url": "https://www.minato-rekishi.com/muse/"
+            }
+          ]
+        },
+        {
+          "kind": "note",
+          "text": "併用可能な手段を別資料として補足 郷土歴史館の電子申請以外の手段。区FAQとの改訂順・優先度は未確定。"
         }
-      ]
+      ],
+      "revision": {
+        "batch": "EDIT79-20261230-01",
+        "checked_on": "2026-12-30",
+        "history": "SourceMetadata/recheck_517/EDIT79-20261230-01/13103.json",
+        "source_id": "13103-S0003"
+      }
     },
     {
       "municipality_code": "13104",
@@ -2093,8 +2130,34 @@
         {
           "kind": "excerpt",
           "text": "該当箇所の地図をご用意いただき、郷土資料館の窓口にお越しいただくか、ファクスにて確認することができます。"
+        },
+        {
+          "kind": "source_title",
+          "text": "瑞穂町内の埋蔵文化財包蔵地（遺跡）とその照会 | 瑞穂町教育委員会ホームページ",
+          "source_id": "13303-S0001"
+        },
+        {
+          "kind": "excerpt",
+          "text": "地図などに照会場所、連絡先を記して郵送、ファクスまたは直接郷土資料館 けやき館へ",
+          "source_id": "13303-S0001",
+          "links": [
+            {
+              "text": "瑞穂町内の埋蔵文化財包蔵地（遺跡）とその照会 | 瑞穂町教育委員会ホームページ",
+              "url": "https://www.town.mizuho.tokyo.jp/kyoikuiinkai/culture/001/p002441.html"
+            }
+          ]
+        },
+        {
+          "kind": "note",
+          "text": "郵送対応を追記 町教委案内の照会方法。FAQの列挙は郵送不可を意味しない。"
         }
-      ]
+      ],
+      "revision": {
+        "batch": "EDIT79-20261230-01",
+        "checked_on": "2026-12-30",
+        "history": "SourceMetadata/recheck_517/EDIT79-20261230-01/13303.json",
+        "source_id": "13303-S0001"
+      }
     },
     {
       "municipality_code": "13305",

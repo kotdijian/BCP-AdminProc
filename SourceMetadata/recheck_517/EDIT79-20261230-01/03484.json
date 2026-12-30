@@ -1,0 +1,208 @@
+{
+  "uid": "03484",
+  "base": "68c9e9fe76cf27a27a0dc4992889cb90b8cc2038",
+  "prior": {
+    "text": {
+      "municipality_code": "03484",
+      "municipality_name": "田野畑村",
+      "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
+      "heading_text": "03484　田野畑村",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "03484　田野畑村",
+          "url": "https://www.vill.tanohata.iwate.jp/userfile/kouhoutanohata201011.pdf#page=6"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.vill.tanohata.iwate.jp/userfile/kouhoutanohata201011.pdf#page=6",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内・関連資料"
+        },
+        {
+          "kind": "excerpt",
+          "text": "文化財や埋蔵文化財（遺跡）の現状を変更する場合には手続きが必要です。住宅建設や農地造成などの計画がある場合は、着手前に社会教育課に相談してください。無断で文化財の現状を変更すると、工事の一時中断や調査を求められることがあります。"
+        }
+      ]
+    },
+    "observation": {
+      "uid": "03484",
+      "primary_source_id": "03484-S0001",
+      "collected_source_id": "03484-S0001",
+      "additional_check_source_id": "",
+      "primary_title": "田野畑村　関連資料（表題要確認）",
+      "material_type": "案内・関連資料",
+      "original_source_status": "本文抽出・暫定",
+      "reclassification_source_status": "本文抽出・暫定",
+      "checked_on": "2026-12-28",
+      "map_availability_observed": "未確認",
+      "online_map_annotation": "未確認",
+      "map_link_type": "",
+      "contact_location_candidate": "—",
+      "online_form": "—",
+      "email": "—",
+      "fax": "—",
+      "phone": "—",
+      "counter": "—",
+      "original_excerpt": "文化財や埋蔵文化財（遺跡）の現状を変更する場合には手続きが必要です。住宅建設や農地造成などの計画がある場合は、着手前に社会教育課に相談してください。無断で文化財の現状を変更すると、工事の一時中断や調査を求められることがあります。",
+      "reclassification_excerpt": "文化財や埋蔵文化財（遺跡）の現状を変更する場合には手続きが必要です。住宅建設や農地造成などの計画がある場合は、着手前に社会教育課に相談してください。無断で文化財の現状を変更すると、工事の一時中断や調査を求められることがあります。",
+      "map_excerpt": "",
+      "method_excerpt": "",
+      "original_caveats": "該当条件は原資料参照",
+      "prefecture_information_provision_reclassified": "",
+      "prefecture_label_original": "岩手県",
+      "legacy_table": "additional_39",
+      "legacy_row": "247",
+      "pdf_checked_on": "",
+      "pdf_pages": "",
+      "pdf_verification_status": "",
+      "pdf_title": "",
+      "pdf_material_type": "",
+      "change_flag": "0",
+      "change_description": ""
+    },
+    "admin": {
+      "uid": "03484",
+      "municipality_name": "田野畑村",
+      "municipality_type": "市町村",
+      "prefecture_code": "03",
+      "parent_prefecture_uid": "03000",
+      "article93_1_receiving_authority": "岩手県（原則）",
+      "article93_2_instruction_authority": "岩手県（原則）",
+      "article93_authority_type": "移譲未確認",
+      "article93_delegation_routing_caveats": "別表6の4で受理・指示対象の存在を確認、対象市町村列未確認",
+      "article93_verification_status": "未確認",
+      "heritage_department_affiliation": "未確認",
+      "heritage_department_name": "",
+      "heritage_department_caveats": "所属を明示する現行組織資料未確認",
+      "heritage_department_verification_status": "未確認",
+      "checked_on": "2026-12-29"
+    },
+    "sources": [
+      {
+        "uid": "03484",
+        "source_id": "03484-S0001",
+        "url": "https://www.vill.tanohata.iwate.jp/userfile/kouhoutanohata201011.pdf#page=6"
+      },
+      {
+        "uid": "03484",
+        "source_id": "03484-S0002",
+        "url": "https://www.vill.tanohata.iwate.jp/soshiki/kyouiku/gyousei/"
+      },
+      {
+        "uid": "03484",
+        "source_id": "03484-S0003",
+        "url": "https://www.pref.iwate.jp/kyouikubunka/bunka/bunkazai/1006815.html"
+      },
+      {
+        "uid": "03484",
+        "source_id": "03484-S0004",
+        "url": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/006/815/fiow.pdf#page=1"
+      },
+      {
+        "uid": "03484",
+        "source_id": "03484-S0005",
+        "url": "https://www1.g-reiki.net/pref.iwate/reiki_honbun/c101RG00000244.html?id=b1"
+      }
+    ],
+    "roles": [
+      {
+        "uid": "03484",
+        "source_id": "03484-S0001",
+        "source_role": "primary",
+        "source_title": "田野畑村　関連資料（表題要確認）",
+        "verification_status": "本文抽出・暫定",
+        "checked_on": "2026-12-28",
+        "legacy_table": "additional_39",
+        "legacy_row": "247",
+        "change_flag": "0",
+        "change_description": "",
+        "acquisition_method": "unknown",
+        "acquisition_date": ""
+      },
+      {
+        "uid": "03484",
+        "source_id": "03484-S0001",
+        "source_role": "collected_in_reclassification",
+        "source_title": "",
+        "verification_status": "本文抽出・暫定",
+        "checked_on": "",
+        "legacy_table": "reclassified_municipality",
+        "legacy_row": "247",
+        "change_flag": "0",
+        "change_description": "",
+        "acquisition_method": "unknown",
+        "acquisition_date": ""
+      },
+      {
+        "uid": "03484",
+        "source_id": "03484-S0002",
+        "source_role": "related",
+        "source_title": "",
+        "verification_status": "",
+        "checked_on": "",
+        "legacy_table": "additional_39",
+        "legacy_row": "247",
+        "change_flag": "0",
+        "change_description": "",
+        "acquisition_method": "unknown",
+        "acquisition_date": ""
+      },
+      {
+        "uid": "03484",
+        "source_id": "03484-S0003",
+        "source_role": "prefecture_reference",
+        "source_title": "",
+        "verification_status": "",
+        "checked_on": "",
+        "legacy_table": "additional_39",
+        "legacy_row": "247",
+        "change_flag": "0",
+        "change_description": "",
+        "acquisition_method": "unknown",
+        "acquisition_date": ""
+      },
+      {
+        "uid": "03484",
+        "source_id": "03484-S0004",
+        "source_role": "prefecture_reference_2",
+        "source_title": "",
+        "verification_status": "",
+        "checked_on": "",
+        "legacy_table": "additional_39",
+        "legacy_row": "247",
+        "change_flag": "0",
+        "change_description": "",
+        "acquisition_method": "unknown",
+        "acquisition_date": ""
+      },
+      {
+        "uid": "03484",
+        "source_id": "03484-S0005",
+        "source_role": "article93_evidence",
+        "source_title": "",
+        "verification_status": "未確認",
+        "checked_on": "2026-12-29",
+        "legacy_table": "reclassified_municipality",
+        "legacy_row": "247",
+        "change_flag": "0",
+        "change_description": "",
+        "acquisition_method": "unknown",
+        "acquisition_date": ""
+      }
+    ]
+  },
+  "source_id": "03484-S0006",
+  "review_ref": "a51.1",
+  "reason": "無断変更の結果に関する原文修正 PDF p.6 印刷p.10右下。2010年11月の社会教育課記事。現行制度は未判定。",
+  "checked_on": "2026-12-30",
+  "active": [
+    "文化財や埋蔵文化財（遺跡）の現状を変更する場合には手続きが必要です。住宅建設や農地造成などの計画がある場合は、着手前に社会教育課に相談してください。無断で文化財の現状を変更すると、工事の一時中断や罰せられることがあります。"
+  ]
+}

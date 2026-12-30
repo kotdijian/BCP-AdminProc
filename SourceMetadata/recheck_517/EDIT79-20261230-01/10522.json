@@ -1,0 +1,172 @@
+{
+  "uid": "10522",
+  "base": "68c9e9fe76cf27a27a0dc4992889cb90b8cc2038",
+  "prior": {
+    "text": {
+      "municipality_code": "10522",
+      "municipality_name": "明和町",
+      "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
+      "heading_text": "10522　明和町",
+      "heading_status": null,
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www1.g-reiki.net/meiwa/reiki_honbun/e268RG00000467.html",
+        "additional_check_url": null,
+        "source_status": "検索抄録・要原本照合"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "明和町土地開発事業指導要綱",
+          "links": [
+            {
+              "text": "明和町土地開発事業指導要綱",
+              "url": "https://www1.g-reiki.net/meiwa/reiki_honbun/e268RG00000467.html"
+            }
+          ]
+        },
+        {
+          "kind": "excerpt",
+          "text": "〔検索抄録〕文化財の保護 | (1) 所管部署に埋蔵文化財包蔵地の指定の有無について確認を取ること。(2) 開発区域が埋蔵文化財包蔵地である場合、又は、指定区域外であっても工事施工中に文化財等を発見したときは、速やかに工事を中止し、直ちに所管部署に連絡しその指示に従わなければならない。"
+        }
+      ]
+    },
+    "observation": {
+      "uid": "10522",
+      "primary_source_id": "10522-S0001",
+      "collected_source_id": "10522-S0001",
+      "additional_check_source_id": "",
+      "primary_title": "明和町土地開発事業指導要綱",
+      "material_type": "例規・要綱等",
+      "original_source_status": "検索抄録・要原本照合",
+      "reclassification_source_status": "検索抄録・要原本照合",
+      "checked_on": "2026-12-28",
+      "map_availability_observed": "未確認",
+      "online_map_annotation": "未確認",
+      "map_link_type": "—",
+      "contact_location_candidate": "所管部署",
+      "online_form": "—",
+      "email": "—",
+      "fax": "—",
+      "phone": "—",
+      "counter": "—",
+      "original_excerpt": "文化財の保護 | (1) 所管部署に埋蔵文化財包蔵地の指定の有無について確認を取ること。(2) 開発区域が埋蔵文化財包蔵地である場合、又は、指定区域外であっても工事施工中に文化財等を発見したときは、速やかに工事を中止し、直ちに所管部署に連絡しその指示に従わなければならない。",
+      "reclassification_excerpt": "文化財の保護 | (1) 所管部署に埋蔵文化財包蔵地の指定の有無について確認を取ること。(2) 開発区域が埋蔵文化財包蔵地である場合、又は、指定区域外であっても工事施工中に文化財等を発見したときは、速やかに工事を中止し、直ちに所管部署に連絡しその指示に従わなければならない。",
+      "map_excerpt": "",
+      "method_excerpt": "",
+      "original_caveats": "土地開発事業指導要綱のみ",
+      "prefecture_information_provision_reclassified": "",
+      "prefecture_label_original": "群馬県",
+      "legacy_table": "capital_7",
+      "legacy_row": "102",
+      "pdf_checked_on": "",
+      "pdf_pages": "",
+      "pdf_verification_status": "",
+      "pdf_title": "",
+      "pdf_material_type": "",
+      "change_flag": "0",
+      "change_description": ""
+    },
+    "admin": {
+      "uid": "10522",
+      "municipality_name": "明和町",
+      "municipality_type": "市町村",
+      "prefecture_code": "10",
+      "parent_prefecture_uid": "10000",
+      "article93_1_receiving_authority": "群馬県（原則）",
+      "article93_2_instruction_authority": "群馬県（原則）",
+      "article93_authority_type": "県処理・町村",
+      "article93_delegation_routing_caveats": "県発掘調査基準は各市への移譲を特記。町村の個別特例未照合",
+      "article93_verification_status": "県公式資料・町村特例要照合",
+      "heritage_department_affiliation": "未確認",
+      "heritage_department_name": "",
+      "heritage_department_caveats": "所属を明示する現行組織資料未確認",
+      "heritage_department_verification_status": "未確認",
+      "checked_on": "2026-12-29"
+    },
+    "sources": [
+      {
+        "uid": "10522",
+        "source_id": "10522-S0001",
+        "url": "https://www1.g-reiki.net/meiwa/reiki_honbun/e268RG00000467.html"
+      },
+      {
+        "uid": "10522",
+        "source_id": "10522-S0002",
+        "url": "https://www.pref.gunma.jp/page/5194.html"
+      },
+      {
+        "uid": "10522",
+        "source_id": "10522-S0003",
+        "url": "https://www.pref.gunma.jp/uploaded/attachment/694446.pdf"
+      }
+    ],
+    "roles": [
+      {
+        "uid": "10522",
+        "source_id": "10522-S0001",
+        "source_role": "primary",
+        "source_title": "明和町土地開発事業指導要綱",
+        "verification_status": "検索抄録・要原本照合",
+        "checked_on": "2026-12-28",
+        "legacy_table": "capital_7",
+        "legacy_row": "102",
+        "change_flag": "0",
+        "change_description": "",
+        "acquisition_method": "unknown",
+        "acquisition_date": ""
+      },
+      {
+        "uid": "10522",
+        "source_id": "10522-S0001",
+        "source_role": "collected_in_reclassification",
+        "source_title": "",
+        "verification_status": "検索抄録・要原本照合",
+        "checked_on": "",
+        "legacy_table": "reclassified_municipality",
+        "legacy_row": "508",
+        "change_flag": "0",
+        "change_description": "",
+        "acquisition_method": "unknown",
+        "acquisition_date": ""
+      },
+      {
+        "uid": "10522",
+        "source_id": "10522-S0002",
+        "source_role": "prefecture_reference",
+        "source_title": "",
+        "verification_status": "",
+        "checked_on": "",
+        "legacy_table": "capital_7",
+        "legacy_row": "102",
+        "change_flag": "0",
+        "change_description": "",
+        "acquisition_method": "unknown",
+        "acquisition_date": ""
+      },
+      {
+        "uid": "10522",
+        "source_id": "10522-S0003",
+        "source_role": "article93_evidence",
+        "source_title": "",
+        "verification_status": "県公式資料・町村特例要照合",
+        "checked_on": "2026-12-29",
+        "legacy_table": "reclassified_municipality",
+        "legacy_row": "508",
+        "change_flag": "0",
+        "change_description": "",
+        "acquisition_method": "unknown",
+        "acquisition_date": ""
+      }
+    ]
+  },
+  "source_id": "10522-S0004",
+  "review_ref": "R229-02-10522-D3",
+  "reason": "表の担当列を補足 PDF p.6 第7項 担当列は生涯学習課（中央公民館）。施行後の改訂未確認。",
+  "checked_on": "2026-12-30",
+  "active": [
+    "文化財の保護 | (1) 所管部署に埋蔵文化財包蔵地の指定の有無について確認を取ること。(2) 開発区域が埋蔵文化財包蔵地である場合、又は、指定区域外であっても工事施工中に文化財等を発見したときは、速やかに工事を中止し、直ちに所管部署に連絡しその指示に従わなければならない。",
+    "生涯学習課（中央公民館）"
+  ]
+}

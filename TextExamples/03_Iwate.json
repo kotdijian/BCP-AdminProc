@@ -585,9 +585,26 @@
         },
         {
           "kind": "excerpt",
-          "text": "照会する際は下記様式へ必要事項を記入し、計画位置図（照会地の範囲を明示してください）を添えて、ファックス（019-672-1553）またはメールにより送付してください。"
+          "text": "照会する際は下記様式へ必要事項を記入し、計画位置図（照会地の範囲を明示してください）を添えて、ファックス（019-672-1553）またはメール (syogaigakusyu@town.shiwa.iwate.jp)により送付してください。照会地点の特定が難しいため、電話のみの照会は受け付けておりません。",
+          "source_id": "03321-S0001",
+          "links": [
+            {
+              "text": "紫波町内における埋蔵文化財の取り扱いについて｜文化財｜生涯学習課｜組織から探す｜紫波町役場",
+              "url": "https://www.town.shiwa.iwate.jp/soshiki/5_1/2_4/3519.html/"
+            }
+          ]
+        },
+        {
+          "kind": "note",
+          "text": "電話のみ不可を補足 "
         }
-      ]
+      ],
+      "revision": {
+        "batch": "EDIT79-20261230-01",
+        "checked_on": "2026-12-30",
+        "history": "SourceMetadata/recheck_517/EDIT79-20261230-01/03321.json",
+        "source_id": "03321-S0001"
+      }
     },
     {
       "municipality_code": "03322",
@@ -800,18 +817,35 @@
       "source_catalog": {
         "collected_url": "https://www.vill.tanohata.iwate.jp/userfile/kouhoutanohata201011.pdf#page=6",
         "additional_check_url": null,
-        "source_status": "本文抽出・暫定"
+        "source_status": "該当箇所確認"
       },
       "paragraphs": [
         {
           "kind": "source_type",
-          "text": "資料種別：案内・関連資料"
+          "text": "資料種別：PDF"
         },
         {
           "kind": "excerpt",
-          "text": "文化財や埋蔵文化財（遺跡）の現状を変更する場合には手続きが必要です。住宅建設や農地造成などの計画がある場合は、着手前に社会教育課に相談してください。無断で文化財の現状を変更すると、工事の一時中断や調査を求められることがあります。"
+          "text": "文化財や埋蔵文化財（遺跡）の現状を変更する場合には手続きが必要です。住宅建設や農地造成などの計画がある場合は、着手前に社会教育課に相談してください。無断で文化財の現状を変更すると、工事の一時中断や罰せられることがあります。",
+          "source_id": "03484-S0006",
+          "links": [
+            {
+              "text": "広報たのはた 2010年11月号「開発事業の前に相談を」",
+              "url": "https://www.vill.tanohata.iwate.jp/bunya/kouhou/tanohata/pdf/201011kouhou.pdf#page=6"
+            }
+          ]
+        },
+        {
+          "kind": "note",
+          "text": "無断変更の結果に関する原文修正 PDF p.6 印刷p.10右下。2010年11月の社会教育課記事。現行制度は未判定。"
         }
-      ]
+      ],
+      "revision": {
+        "batch": "EDIT79-20261230-01",
+        "checked_on": "2026-12-30",
+        "history": "SourceMetadata/recheck_517/EDIT79-20261230-01/03484.json",
+        "source_id": "03484-S0006"
+      }
     },
     {
       "municipality_code": "03485",

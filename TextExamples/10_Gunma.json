@@ -1040,9 +1040,37 @@
         },
         {
           "kind": "excerpt",
-          "text": "〔検索抄録〕文化財の保護 | (1) 所管部署に埋蔵文化財包蔵地の指定の有無について確認を取ること。(2) 開発区域が埋蔵文化財包蔵地である場合、又は、指定区域外であっても工事施工中に文化財等を発見したときは、速やかに工事を中止し、直ちに所管部署に連絡しその指示に従わなければならない。"
+          "text": "文化財の保護 | (1) 所管部署に埋蔵文化財包蔵地の指定の有無について確認を取ること。(2) 開発区域が埋蔵文化財包蔵地である場合、又は、指定区域外であっても工事施工中に文化財等を発見したときは、速やかに工事を中止し、直ちに所管部署に連絡しその指示に従わなければならない。",
+          "source_id": "10522-S0004",
+          "links": [
+            {
+              "text": "明和町土地開発事業指導要綱",
+              "url": "https://www.town.meiwa.gunma.jp/material/files/group/9/20221221_tochikaihatsusidouyoukou.pdf#page=6"
+            }
+          ]
+        },
+        {
+          "kind": "excerpt",
+          "text": "生涯学習課（中央公民館）",
+          "source_id": "10522-S0004",
+          "links": [
+            {
+              "text": "明和町土地開発事業指導要綱",
+              "url": "https://www.town.meiwa.gunma.jp/material/files/group/9/20221221_tochikaihatsusidouyoukou.pdf#page=6"
+            }
+          ]
+        },
+        {
+          "kind": "note",
+          "text": "表の担当列を補足 PDF p.6 第7項 担当列は生涯学習課（中央公民館）。施行後の改訂未確認。"
         }
-      ]
+      ],
+      "revision": {
+        "batch": "EDIT79-20261230-01",
+        "checked_on": "2026-12-30",
+        "history": "SourceMetadata/recheck_517/EDIT79-20261230-01/10522.json",
+        "source_id": "10522-S0004"
+      }
     },
     {
       "municipality_code": "10523",

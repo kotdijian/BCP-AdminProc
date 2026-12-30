@@ -548,9 +548,26 @@
         },
         {
           "kind": "excerpt",
-          "text": "〔検索抄録〕周知の埋蔵文化財包蔵地の場所の確認をするには、『上三川町遺跡分布地図』（上三川町教育委員会／令和3年2月）をご覧ください。"
+          "text": "周知の埋蔵文化財包蔵地の場所の確認をするには『上三川町遺跡分布地図』（上三川町教育委員会 令和３年２月）をご覧ください。町生涯学習課文化係窓口（町中央公民館）にあります。",
+          "source_id": "09301-S0005",
+          "links": [
+            {
+              "text": "埋蔵文化財の取り扱いについて",
+              "url": "https://www.town.kaminokawa.lg.jp/manage/contents/upload/665833db0fcff.pdf#page=1"
+            }
+          ]
+        },
+        {
+          "kind": "note",
+          "text": "本文出典を追記 "
         }
-      ]
+      ],
+      "revision": {
+        "batch": "EDIT79-20261230-01",
+        "checked_on": "2026-12-30",
+        "history": "SourceMetadata/recheck_517/EDIT79-20261230-01/09301.json",
+        "source_id": "09301-S0005"
+      }
     },
     {
       "municipality_code": "09342",

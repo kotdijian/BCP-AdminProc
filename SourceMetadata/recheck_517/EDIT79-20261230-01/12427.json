@@ -1,0 +1,206 @@
+{
+  "uid": "12427",
+  "base": "68c9e9fe76cf27a27a0dc4992889cb90b8cc2038",
+  "prior": {
+    "text": {
+      "municipality_code": "12427",
+      "municipality_name": "長南町",
+      "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
+      "heading_text": "12427　長南町",
+      "heading_status": null,
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.chonan.chiba.jp/sangyou/kensetsu/22283/",
+        "additional_check_url": null,
+        "source_status": "本文"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "長南町公式ホームページ",
+          "links": [
+            {
+              "text": "長南町公式ホームページ",
+              "url": "https://www.town.chonan.chiba.jp/sangyou/kensetsu/22283/"
+            }
+          ]
+        },
+        {
+          "kind": "excerpt",
+          "text": "下記の方法で長南町教育委員会（教育課生涯学習係）までお問い合わせください。 公文書による回答を希望する場合は、下記の書式により依頼書を1部作成し、長南町教育委員会（教育課生涯学習係）まで提出をお願いします。また、依頼書には下記を必ず添付してください。 ＊利用許諾を必ずご確認ください。"
+        }
+      ]
+    },
+    "observation": {
+      "uid": "12427",
+      "primary_source_id": "12427-S0001",
+      "collected_source_id": "12427-S0001",
+      "additional_check_source_id": "",
+      "primary_title": "長南町公式ホームページ",
+      "material_type": "案内・FAQ等",
+      "original_source_status": "本文",
+      "reclassification_source_status": "本文",
+      "checked_on": "2026-12-28",
+      "map_availability_observed": "県Web図",
+      "online_map_annotation": "案内あり",
+      "map_link_type": "図・入口・分割図等",
+      "contact_location_candidate": "町教委",
+      "online_form": "—",
+      "email": "○",
+      "fax": "○",
+      "phone": "—",
+      "counter": "—",
+      "original_excerpt": "下記の方法で長南町教育委員会（教育課生涯学習係）までお問い合わせください。 公文書による回答を希望する場合は、下記の書式により依頼書を1部作成し、長南町教育委員会（教育課生涯学習係）まで提出をお願いします。また、依頼書には下記を必ず添付してください。 ＊利用許諾を必ずご確認ください。",
+      "reclassification_excerpt": "下記の方法で長南町教育委員会（教育課生涯学習係）までお問い合わせください。 公文書による回答を希望する場合は、下記の書式により依頼書を1部作成し、長南町教育委員会（教育課生涯学習係）まで提出をお願いします。また、依頼書には下記を必ず添付してください。 ＊利用許諾を必ずご確認ください。",
+      "map_excerpt": "",
+      "method_excerpt": "",
+      "original_caveats": "県図併記",
+      "prefecture_information_provision_reclassified": "",
+      "prefecture_label_original": "千葉県",
+      "legacy_table": "capital_7",
+      "legacy_row": "219",
+      "pdf_checked_on": "",
+      "pdf_pages": "",
+      "pdf_verification_status": "",
+      "pdf_title": "",
+      "pdf_material_type": "",
+      "change_flag": "0",
+      "change_description": ""
+    },
+    "admin": {
+      "uid": "12427",
+      "municipality_name": "長南町",
+      "municipality_type": "市町村",
+      "prefecture_code": "12",
+      "parent_prefecture_uid": "12000",
+      "article93_1_receiving_authority": "千葉県（原則）",
+      "article93_2_instruction_authority": "千葉県（原則）",
+      "article93_authority_type": "移譲未確認",
+      "article93_delegation_routing_caveats": "施行令5条2項の原則のみ。都道府県の特例・市町村案内による個別確認が必要",
+      "article93_verification_status": "未確認",
+      "heritage_department_affiliation": "教育委員会系",
+      "heritage_department_name": "教育委員会（詳細部局未確認）",
+      "heritage_department_caveats": "既収集照会案内に当該自治体の教育委員会を記載。現在の組織・法的所管は未確認",
+      "heritage_department_verification_status": "既収集記載・暫定",
+      "checked_on": "2026-12-29"
+    },
+    "sources": [
+      {
+        "uid": "12427",
+        "source_id": "12427-S0001",
+        "url": "https://www.town.chonan.chiba.jp/sangyou/kensetsu/22283/"
+      },
+      {
+        "uid": "12427",
+        "source_id": "12427-S0002",
+        "url": "https://map.pref.chiba.lg.jp/pref-chiba/Portal"
+      },
+      {
+        "uid": "12427",
+        "source_id": "12427-S0003",
+        "url": "https://www.pref.chiba.lg.jp/kyouiku/bunkazai/fukyu/index.html"
+      },
+      {
+        "uid": "12427",
+        "source_id": "12427-S0004",
+        "url": "https://laws.e-gov.go.jp/law/350CO0000000267/"
+      }
+    ],
+    "roles": [
+      {
+        "uid": "12427",
+        "source_id": "12427-S0001",
+        "source_role": "primary",
+        "source_title": "長南町公式ホームページ",
+        "verification_status": "本文",
+        "checked_on": "2026-12-28",
+        "legacy_table": "capital_7",
+        "legacy_row": "219",
+        "change_flag": "0",
+        "change_description": "",
+        "acquisition_method": "unknown",
+        "acquisition_date": ""
+      },
+      {
+        "uid": "12427",
+        "source_id": "12427-S0001",
+        "source_role": "collected_in_reclassification",
+        "source_title": "",
+        "verification_status": "本文",
+        "checked_on": "",
+        "legacy_table": "reclassified_municipality",
+        "legacy_row": "625",
+        "change_flag": "0",
+        "change_description": "",
+        "acquisition_method": "unknown",
+        "acquisition_date": ""
+      },
+      {
+        "uid": "12427",
+        "source_id": "12427-S0001",
+        "source_role": "department_evidence",
+        "source_title": "",
+        "verification_status": "既収集記載・暫定",
+        "checked_on": "2026-12-29",
+        "legacy_table": "reclassified_municipality",
+        "legacy_row": "625",
+        "change_flag": "0",
+        "change_description": "",
+        "acquisition_method": "unknown",
+        "acquisition_date": ""
+      },
+      {
+        "uid": "12427",
+        "source_id": "12427-S0002",
+        "source_role": "map_or_map_entry",
+        "source_title": "",
+        "verification_status": "",
+        "checked_on": "",
+        "legacy_table": "capital_7",
+        "legacy_row": "219",
+        "change_flag": "0",
+        "change_description": "",
+        "acquisition_method": "unknown",
+        "acquisition_date": ""
+      },
+      {
+        "uid": "12427",
+        "source_id": "12427-S0003",
+        "source_role": "prefecture_reference",
+        "source_title": "",
+        "verification_status": "",
+        "checked_on": "",
+        "legacy_table": "capital_7",
+        "legacy_row": "219",
+        "change_flag": "0",
+        "change_description": "",
+        "acquisition_method": "unknown",
+        "acquisition_date": ""
+      },
+      {
+        "uid": "12427",
+        "source_id": "12427-S0004",
+        "source_role": "article93_evidence",
+        "source_title": "",
+        "verification_status": "未確認",
+        "checked_on": "2026-12-29",
+        "legacy_table": "reclassified_municipality",
+        "legacy_row": "625",
+        "change_flag": "0",
+        "change_description": "",
+        "acquisition_method": "unknown",
+        "acquisition_date": ""
+      }
+    ]
+  },
+  "source_id": "12427-S0001",
+  "review_ref": "a10.1",
+  "reason": "段落分離 ",
+  "checked_on": "2026-12-30",
+  "active": [
+    "下記の方法で長南町教育委員会（教育課生涯学習係）までお問い合わせください。",
+    "公文書による回答を希望する場合は、下記の書式により依頼書を1部作成し、長南町教育委員会（教育課生涯学習係）まで提出をお願いします。また、依頼書には下記を必ず添付してください。",
+    "＊利用許諾を必ずご確認ください。"
+  ]
+}

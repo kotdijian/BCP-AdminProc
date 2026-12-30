@@ -1620,9 +1620,48 @@
         },
         {
           "kind": "excerpt",
-          "text": "下記の方法で長南町教育委員会（教育課生涯学習係）までお問い合わせください。 公文書による回答を希望する場合は、下記の書式により依頼書を1部作成し、長南町教育委員会（教育課生涯学習係）まで提出をお願いします。また、依頼書には下記を必ず添付してください。 ＊利用許諾を必ずご確認ください。"
+          "text": "下記の方法で長南町教育委員会（教育課生涯学習係）までお問い合わせください。",
+          "source_id": "12427-S0001",
+          "links": [
+            {
+              "text": "長南町公式ホームページ",
+              "url": "https://www.town.chonan.chiba.jp/sangyou/kensetsu/22283/"
+            }
+          ]
+        },
+        {
+          "kind": "excerpt",
+          "text": "公文書による回答を希望する場合は、下記の書式により依頼書を1部作成し、長南町教育委員会（教育課生涯学習係）まで提出をお願いします。また、依頼書には下記を必ず添付してください。",
+          "source_id": "12427-S0001",
+          "links": [
+            {
+              "text": "長南町公式ホームページ",
+              "url": "https://www.town.chonan.chiba.jp/sangyou/kensetsu/22283/"
+            }
+          ]
+        },
+        {
+          "kind": "excerpt",
+          "text": "＊利用許諾を必ずご確認ください。",
+          "source_id": "12427-S0001",
+          "links": [
+            {
+              "text": "長南町公式ホームページ",
+              "url": "https://www.town.chonan.chiba.jp/sangyou/kensetsu/22283/"
+            }
+          ]
+        },
+        {
+          "kind": "note",
+          "text": "段落分離 "
         }
-      ]
+      ],
+      "revision": {
+        "batch": "EDIT79-20261230-01",
+        "checked_on": "2026-12-30",
+        "history": "SourceMetadata/recheck_517/EDIT79-20261230-01/12427.json",
+        "source_id": "12427-S0001"
+      }
     },
     {
       "municipality_code": "12441",

@@ -1,0 +1,265 @@
+{
+  "uid": "13103",
+  "base": "68c9e9fe76cf27a27a0dc4992889cb90b8cc2038",
+  "prior": {
+    "text": {
+      "municipality_code": "13103",
+      "municipality_name": "港区",
+      "municipality_type": "特別区",
+      "retrieved_date": "2026-12-28",
+      "heading_text": "13103　港区",
+      "heading_status": null,
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.city.minato.tokyo.jp/bunkazai/houzouti.html",
+        "additional_check_url": null,
+        "source_status": "本文"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "港区ホームページ／港区の埋蔵文化財包蔵地について知りたい",
+          "links": [
+            {
+              "text": "港区ホームページ／港区の埋蔵文化財包蔵地について知りたい",
+              "url": "https://www.city.minato.tokyo.jp/bunkazai/houzouti.html"
+            }
+          ]
+        },
+        {
+          "kind": "excerpt",
+          "text": "港区内の土地に対して周知の埋蔵文化財包蔵地(遺跡）であるか否かをお調べになりたい場合には、電子申請(LoGoフォーム）でお問合せください。"
+        },
+        {
+          "kind": "excerpt",
+          "text": "電子申請(LoGoフォーム）での照会ができない場合には、FAXまたは文化財係窓口でお問合せください。"
+        },
+        {
+          "kind": "source_title",
+          "text": "港区の文化財保護",
+          "links": [
+            {
+              "text": "港区の文化財保護",
+              "url": "https://www.minato-rekishi.com/muse/"
+            }
+          ]
+        },
+        {
+          "kind": "excerpt",
+          "text": "建築計画等の対象地が周知の埋蔵文化財包蔵地（遺跡）に該当しているか否かは、電子申請（LoGoフォーム）でお問合せください。"
+        },
+        {
+          "kind": "source_title",
+          "text": "港区埋蔵文化財取扱要綱・問い合わせ方法",
+          "links": [
+            {
+              "text": "港区埋蔵文化財取扱要綱・問い合わせ方法",
+              "url": "https://www.minato-rekishi.com/img/minato_maizoubunkazai_Moji_2026.pdf#page=1"
+            }
+          ]
+        },
+        {
+          "kind": "excerpt",
+          "text": "工事等の計画地が周知の埋蔵文化財包蔵地に該当するかどうかは、下記のいずれかの方法でお問い合わせ下さい。原則として、電話での問い合わせはお断りいたしております。"
+        }
+      ]
+    },
+    "observation": {
+      "uid": "13103",
+      "primary_source_id": "13103-S0001",
+      "collected_source_id": "13103-S0001",
+      "additional_check_source_id": "",
+      "primary_title": "港区ホームページ／港区の埋蔵文化財包蔵地について知りたい",
+      "material_type": "",
+      "original_source_status": "本文",
+      "reclassification_source_status": "本文",
+      "checked_on": "2026-12-28",
+      "map_availability_observed": "PDF・参考",
+      "online_map_annotation": "案内あり",
+      "map_link_type": "",
+      "contact_location_candidate": "白金台・文化財係",
+      "online_form": "○",
+      "email": "—",
+      "fax": "△",
+      "phone": "△",
+      "counter": "△",
+      "original_excerpt": "",
+      "reclassification_excerpt": "港区内の土地に対して周知の埋蔵文化財包蔵地(遺跡）であるか否かをお調べになりたい場合には、電子申請(LoGoフォーム）でお問合せください。\n電子申請(LoGoフォーム）での照会ができない場合には、FAXまたは文化財係窓口でお問合せください。\n港区の文化財保護\n建築計画等の対象地が周知の埋蔵文化財包蔵地（遺跡）に該当しているか否かは、電子申請（LoGoフォーム）でお問合せください。\n港区埋蔵文化財取扱要綱・問い合わせ方法\n工事等の計画地が周知の埋蔵文化財包蔵地に該当するかどうかは、下記のいずれかの方法でお問い合わせ下さい。原則として、電話での問い合わせはお断りいたしております。",
+      "map_excerpt": "",
+      "method_excerpt": "",
+      "original_caveats": "区FAQは電子不可時に代替、歴史館は希望制。来館前に電話",
+      "prefecture_information_provision_reclassified": "",
+      "prefecture_label_original": "",
+      "legacy_table": "tokyo",
+      "legacy_row": "4",
+      "pdf_checked_on": "",
+      "pdf_pages": "",
+      "pdf_verification_status": "",
+      "pdf_title": "",
+      "pdf_material_type": "",
+      "change_flag": "0",
+      "change_description": ""
+    },
+    "admin": {
+      "uid": "13103",
+      "municipality_name": "港区",
+      "municipality_type": "特別区",
+      "prefecture_code": "13",
+      "parent_prefecture_uid": "13000",
+      "article93_1_receiving_authority": "東京都（原則）",
+      "article93_2_instruction_authority": "東京都（原則）",
+      "article93_authority_type": "移譲未確認",
+      "article93_delegation_routing_caveats": "施行令5条2項の原則のみ。都道府県の特例・市町村案内による個別確認が必要",
+      "article93_verification_status": "未確認",
+      "heritage_department_affiliation": "未確認",
+      "heritage_department_name": "",
+      "heritage_department_caveats": "所属を明示する現行組織資料未確認",
+      "heritage_department_verification_status": "未確認",
+      "checked_on": "2026-12-29"
+    },
+    "sources": [
+      {
+        "uid": "13103",
+        "source_id": "13103-S0001",
+        "url": "https://www.city.minato.tokyo.jp/bunkazai/houzouti.html"
+      },
+      {
+        "uid": "13103",
+        "source_id": "13103-S0002",
+        "url": "https://www.minato-rekishi.com/img/minato_maizoubunkazai_Map_2026.pdf"
+      },
+      {
+        "uid": "13103",
+        "source_id": "13103-S0003",
+        "url": "https://www.minato-rekishi.com/muse/"
+      },
+      {
+        "uid": "13103",
+        "source_id": "13103-S0004",
+        "url": "https://www.minato-rekishi.com/img/minato_maizoubunkazai_Moji_2026.pdf#page=1"
+      },
+      {
+        "uid": "13103",
+        "source_id": "13103-S0005",
+        "url": "https://logoform.jp/form/Mt5V/410214"
+      },
+      {
+        "uid": "13103",
+        "source_id": "13103-S0006",
+        "url": "https://laws.e-gov.go.jp/law/350CO0000000267/"
+      }
+    ],
+    "roles": [
+      {
+        "uid": "13103",
+        "source_id": "13103-S0001",
+        "source_role": "collected_in_reclassification",
+        "source_title": "",
+        "verification_status": "本文",
+        "checked_on": "",
+        "legacy_table": "reclassified_municipality",
+        "legacy_row": "631",
+        "change_flag": "0",
+        "change_description": "",
+        "acquisition_method": "unknown",
+        "acquisition_date": ""
+      },
+      {
+        "uid": "13103",
+        "source_id": "13103-S0001",
+        "source_role": "primary",
+        "source_title": "港区ホームページ／港区の埋蔵文化財包蔵地について知りたい",
+        "verification_status": "本文",
+        "checked_on": "2026-12-28",
+        "legacy_table": "tokyo",
+        "legacy_row": "4",
+        "change_flag": "0",
+        "change_description": "",
+        "acquisition_method": "unknown",
+        "acquisition_date": ""
+      },
+      {
+        "uid": "13103",
+        "source_id": "13103-S0002",
+        "source_role": "map_or_map_entry",
+        "source_title": "",
+        "verification_status": "",
+        "checked_on": "",
+        "legacy_table": "tokyo",
+        "legacy_row": "4",
+        "change_flag": "0",
+        "change_description": "",
+        "acquisition_method": "unknown",
+        "acquisition_date": ""
+      },
+      {
+        "uid": "13103",
+        "source_id": "13103-S0003",
+        "source_role": "related",
+        "source_title": "",
+        "verification_status": "",
+        "checked_on": "",
+        "legacy_table": "tokyo",
+        "legacy_row": "4",
+        "change_flag": "0",
+        "change_description": "",
+        "acquisition_method": "unknown",
+        "acquisition_date": ""
+      },
+      {
+        "uid": "13103",
+        "source_id": "13103-S0004",
+        "source_role": "related_2",
+        "source_title": "",
+        "verification_status": "",
+        "checked_on": "",
+        "legacy_table": "tokyo",
+        "legacy_row": "4",
+        "change_flag": "0",
+        "change_description": "",
+        "acquisition_method": "unknown",
+        "acquisition_date": ""
+      },
+      {
+        "uid": "13103",
+        "source_id": "13103-S0005",
+        "source_role": "related_3",
+        "source_title": "",
+        "verification_status": "",
+        "checked_on": "",
+        "legacy_table": "tokyo",
+        "legacy_row": "4",
+        "change_flag": "0",
+        "change_description": "",
+        "acquisition_method": "unknown",
+        "acquisition_date": ""
+      },
+      {
+        "uid": "13103",
+        "source_id": "13103-S0006",
+        "source_role": "article93_evidence",
+        "source_title": "",
+        "verification_status": "未確認",
+        "checked_on": "2026-12-29",
+        "legacy_table": "reclassified_municipality",
+        "legacy_row": "631",
+        "change_flag": "0",
+        "change_description": "",
+        "acquisition_method": "unknown",
+        "acquisition_date": ""
+      }
+    ]
+  },
+  "source_id": "13103-S0003",
+  "review_ref": "13103-S0003",
+  "reason": "併用可能な手段を別資料として補足 郷土歴史館の電子申請以外の手段。区FAQとの改訂順・優先度は未確定。",
+  "checked_on": "2026-12-30",
+  "active": [
+    "港区内の土地に対して周知の埋蔵文化財包蔵地(遺跡）であるか否かをお調べになりたい場合には、電子申請(LoGoフォーム）でお問合せください。",
+    "電子申請(LoGoフォーム）での照会ができない場合には、FAXまたは文化財係窓口でお問合せください。",
+    "建築計画等の対象地が周知の埋蔵文化財包蔵地（遺跡）に該当しているか否かは、電子申請（LoGoフォーム）でお問合せください。",
+    "工事等の計画地が周知の埋蔵文化財包蔵地に該当するかどうかは、下記のいずれかの方法でお問い合わせ下さい。原則として、電話での問い合わせはお断りいたしております。",
+    "FAX及び来館での照会も承ります。",
+    "現場指導等で担当者が不在の場合があるため、来館をご希望の方は、あらかじめお電話の上（03-6450-2869文化財係）お越しください。"
+  ]
+}

@@ -1,0 +1,186 @@
+{
+  "uid": "11365",
+  "base": "68c9e9fe76cf27a27a0dc4992889cb90b8cc2038",
+  "prior": {
+    "text": {
+      "municipality_code": "11365",
+      "municipality_name": "小鹿野町",
+      "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
+      "heading_text": "11365　小鹿野町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.town.ogano.lg.jp/reiki_int/reiki_honbun/r232RG00000915.html",
+        "additional_check_url": null,
+        "source_status": "照会文未確認・関連資料"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "小鹿野町開発行為に関する指導要綱",
+          "links": [
+            {
+              "text": "小鹿野町開発行為に関する指導要綱",
+              "url": "https://www.town.ogano.lg.jp/reiki_int/reiki_honbun/r232RG00000915.html"
+            }
+          ]
+        },
+        {
+          "kind": "excerpt",
+          "text": "〔関連記載〕2 事業主は、工事施工中埋蔵文化財を発見したときは、直ちに工事を中止して町教育委員会に連絡し、その指示を受けなければならない。"
+        }
+      ]
+    },
+    "observation": {
+      "uid": "11365",
+      "primary_source_id": "11365-S0001",
+      "collected_source_id": "11365-S0001",
+      "additional_check_source_id": "",
+      "primary_title": "小鹿野町開発行為に関する指導要綱",
+      "material_type": "例規・要綱等",
+      "original_source_status": "照会文未確認・関連資料",
+      "reclassification_source_status": "照会文未確認・関連資料",
+      "checked_on": "2026-12-28",
+      "map_availability_observed": "未確認",
+      "online_map_annotation": "未確認",
+      "map_link_type": "—",
+      "contact_location_candidate": "町教委",
+      "online_form": "—",
+      "email": "—",
+      "fax": "—",
+      "phone": "—",
+      "counter": "—",
+      "original_excerpt": "2 事業主は、工事施工中埋蔵文化財を発見したときは、直ちに工事を中止して町教育委員会に連絡し、その指示を受けなければならない。",
+      "reclassification_excerpt": "2 事業主は、工事施工中埋蔵文化財を発見したときは、直ちに工事を中止して町教育委員会に連絡し、その指示を受けなければならない。",
+      "map_excerpt": "",
+      "method_excerpt": "",
+      "original_caveats": "開発指導要綱の工事中発見条項",
+      "prefecture_information_provision_reclassified": "",
+      "prefecture_label_original": "埼玉県",
+      "legacy_table": "capital_7",
+      "legacy_row": "160",
+      "pdf_checked_on": "",
+      "pdf_pages": "",
+      "pdf_verification_status": "",
+      "pdf_title": "",
+      "pdf_material_type": "",
+      "change_flag": "0",
+      "change_description": ""
+    },
+    "admin": {
+      "uid": "11365",
+      "municipality_name": "小鹿野町",
+      "municipality_type": "市町村",
+      "prefecture_code": "11",
+      "parent_prefecture_uid": "11000",
+      "article93_1_receiving_authority": "埼玉県（原則）",
+      "article93_2_instruction_authority": "埼玉県（原則）",
+      "article93_authority_type": "移譲未確認",
+      "article93_delegation_routing_caveats": "施行令5条2項の原則のみ。都道府県の特例・市町村案内による個別確認が必要",
+      "article93_verification_status": "未確認",
+      "heritage_department_affiliation": "教育委員会系",
+      "heritage_department_name": "教育委員会（詳細部局未確認）",
+      "heritage_department_caveats": "既収集照会案内に当該自治体の教育委員会を記載。現在の組織・法的所管は未確認",
+      "heritage_department_verification_status": "既収集記載・暫定",
+      "checked_on": "2026-12-29"
+    },
+    "sources": [
+      {
+        "uid": "11365",
+        "source_id": "11365-S0001",
+        "url": "https://www.town.ogano.lg.jp/reiki_int/reiki_honbun/r232RG00000915.html"
+      },
+      {
+        "uid": "11365",
+        "source_id": "11365-S0002",
+        "url": "https://www.pref.saitama.lg.jp/f2216/909-20100109-9.html"
+      },
+      {
+        "uid": "11365",
+        "source_id": "11365-S0003",
+        "url": "https://laws.e-gov.go.jp/law/350CO0000000267/"
+      }
+    ],
+    "roles": [
+      {
+        "uid": "11365",
+        "source_id": "11365-S0001",
+        "source_role": "primary",
+        "source_title": "小鹿野町開発行為に関する指導要綱",
+        "verification_status": "照会文未確認・関連資料",
+        "checked_on": "2026-12-28",
+        "legacy_table": "capital_7",
+        "legacy_row": "160",
+        "change_flag": "0",
+        "change_description": "",
+        "acquisition_method": "unknown",
+        "acquisition_date": ""
+      },
+      {
+        "uid": "11365",
+        "source_id": "11365-S0001",
+        "source_role": "collected_in_reclassification",
+        "source_title": "",
+        "verification_status": "照会文未確認・関連資料",
+        "checked_on": "",
+        "legacy_table": "reclassified_municipality",
+        "legacy_row": "566",
+        "change_flag": "0",
+        "change_description": "",
+        "acquisition_method": "unknown",
+        "acquisition_date": ""
+      },
+      {
+        "uid": "11365",
+        "source_id": "11365-S0001",
+        "source_role": "department_evidence",
+        "source_title": "",
+        "verification_status": "既収集記載・暫定",
+        "checked_on": "2026-12-29",
+        "legacy_table": "reclassified_municipality",
+        "legacy_row": "566",
+        "change_flag": "0",
+        "change_description": "",
+        "acquisition_method": "unknown",
+        "acquisition_date": ""
+      },
+      {
+        "uid": "11365",
+        "source_id": "11365-S0002",
+        "source_role": "prefecture_reference",
+        "source_title": "",
+        "verification_status": "",
+        "checked_on": "",
+        "legacy_table": "capital_7",
+        "legacy_row": "160",
+        "change_flag": "0",
+        "change_description": "",
+        "acquisition_method": "unknown",
+        "acquisition_date": ""
+      },
+      {
+        "uid": "11365",
+        "source_id": "11365-S0003",
+        "source_role": "article93_evidence",
+        "source_title": "",
+        "verification_status": "未確認",
+        "checked_on": "2026-12-29",
+        "legacy_table": "reclassified_municipality",
+        "legacy_row": "566",
+        "change_flag": "0",
+        "change_description": "",
+        "acquisition_method": "unknown",
+        "acquisition_date": ""
+      }
+    ]
+  },
+  "source_id": "11365-S0004",
+  "review_ref": "R229-17-11365-D3",
+  "reason": "対象限定の補足 2025年10月募集要項p.7、旧両神中学校校庭の案件限定。発見時の一般規定と区別。",
+  "checked_on": "2026-12-30",
+  "active": [
+    "2 事業主は、工事施工中埋蔵文化財を発見したときは、直ちに工事を中止して町教育委員会に連絡し、その指示を受けなければならない。",
+    "掘削等を伴う土木工事を行う際には、事前に埋蔵文化財の有無について町生涯学習課に照会してください。"
+  ]
+}
