@@ -9,3 +9,18 @@ collector.mjs は検索サービスを引数で受ける収集処理。uid,p,n,o
 documents の D番号は自治体内の取得順。via は既存先・PDF検索・前後取得又は検索式と順位。既存登録URLに完全一致すれば既存IDを、他は調査用ローカルIDを付与。日時はJSTとUTCを保存。HTTP応答・転送先・原本ハッシュは取得できないためnull。OCRなし。部分本文はサービス返却行が存在する意味で全文検証を示さない。anchorは照合用の短い機械抽出文字列で採録確定文ではない。日付・所管候補も自動抽出のため、判定にはreviewを優先する。locatorは返却行、Pは0始まり。検索抄録と直接取得を区別する。
 
 一致はUnicode NFKC・空白や一部の句読点等を除去した旧抜粋が既存URLの返却部分に含まれること。全抜粋一致でも前後の変更はあり得る。一致未確認は変更確定を意味しない。日付が確認できても掲載・改訂・施行・取得を混同しない。
+
+## 集計・再検証
+
+[調査結果と個別時系列](report.md) ／ [全件](229.csv) ／ [照合残](unmatched.csv) ／ [出典別取得記録](documents.csv)
+
+リポジトリのルートで Python 3.10 以降を使用。
+
+```sh
+python Audit/20261230/revisit/process.py
+python Audit/20261230/revisit/summary.py
+```
+
+前者は初回抜粋・URL・UID・各回CSVを検証。後者はさらにretry.pyで再試行の13件・URL・CSVを点検し、集計3表を再生成。229.csv の match は既存先のみ、all_routes は全経路、total_ 各列は追加照合込み。original_changed=0 は初回データを編集していないという意味。未一致分もreviewとretry_reviewを併読する。初回の抜粋番号は1始まり。documents.csv はリクエスト単位。via の prior_Q は本調査の検索結果を再利用。retry01/02 は本調査で全経路が本文未取得の13件に限り、既存URLの語句検索と追加検索を実施。追加分はUTCをJSON、JSTをdocuments.csvに格納。追加分のD番号は振り直し。
+
+オンライン調査ではcollector.mjsのcollectに行と候補一覧の0始まりの位置、検索・閲覧・語句検索サービスを渡す。戻り値のcaptureとrawText、レビューをcompactに渡して10件の配列にし、process.pyに回番号・親SHA・配列JSONのパスを渡す。retry.mjsは既存レコードをpriorとして再検索する。検索環境と日時により応答が異なるため再調査時は別の保存先を使う。生の返却全文は再配布しない。
