@@ -1,0 +1,17 @@
+{
+  "uid": "01584",
+  "municipality": "洞爺湖町",
+  "batch_id": "M34-20261230-01",
+  "previous_evidence": "SourceMetadata/recheck_517/M3-20261230-05/01584.json",
+  "previous_status_label": "到達不能・未解決",
+  "from": "M3",
+  "to": "R1",
+  "basis": "手動確認報告",
+  "reason": "手動確認でWebサイト停止の報告。復旧時期未確認。",
+  "next_step": "復旧後に再検索。社会教育課文化財係の申請書と土地利用・開発相談へのリンクを確認。",
+  "checked_on": "2026-12-30",
+  "search_executed": false,
+  "fetch_executed": false,
+  "outcome": null,
+  "name_match": "報告の洞爺町を対象台帳の洞爺湖町に対応付け。"
+}
