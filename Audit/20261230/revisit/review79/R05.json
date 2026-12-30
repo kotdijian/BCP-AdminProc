@@ -1,0 +1,459 @@
+{
+ "baseline": "83c5b288e6ac01ab5272ede857659f647d1cd09d",
+ "parent": "aad626bb497e587cb33ca705d9a30082ef40963d",
+ "records": [
+  {
+   "uid": "28382",
+   "name": "播磨町",
+   "category": "判定不能",
+   "reason": "登録先本文を取得できず。周辺資料では元の文言を検証できない。",
+   "edit": "保留",
+   "governance": "積極的根拠なし",
+   "segments": [
+    [
+     null
+    ]
+   ],
+   "queries": [
+    {
+     "key": "a41",
+     "q": "site:town.harima.lg.jp 播磨町 \"建築や土木工事等を行う場所\" 埋蔵文化財",
+     "at": "2026-12-30T13:38:29.916Z",
+     "hits": [
+      {
+       "rank": 1,
+       "title": "播磨町　埋蔵文化財に関する届出について",
+       "url": "https://www.town.harima.lg.jp/kyodoshiryokan/kanko/kyodoshiryokan/todokede.html",
+       "ref": "turn721418954search0"
+      }
+     ]
+    }
+   ],
+   "documents": [
+    {
+     "id": "a41.1",
+     "url": "https://www.town.harima.lg.jp/kyodoshiryokan/kanko/kyodoshiryokan/todokede.html",
+     "title": "播磨町　埋蔵文化財に関する届出について",
+     "at": "2026-12-30T13:38:30.229Z",
+     "format": null,
+     "lines": 0,
+     "ref": "turn359591635view0"
+    }
+   ]
+  },
+  {
+   "uid": "30366",
+   "name": "有田川町",
+   "category": "判定不能",
+   "reason": "登録先本文を取得できず。周辺資料では元の文言を検証できない。",
+   "edit": "保留",
+   "governance": "積極的根拠なし",
+   "segments": [
+    [
+     null
+    ]
+   ],
+   "queries": [
+    {
+     "key": "a42",
+     "q": "site:town.aridagawa.lg.jp 有田川町 \"以上の手続きに必要な関係書\" 埋蔵文化財",
+     "at": "2026-12-30T13:38:29.916Z",
+     "hits": [
+      {
+       "rank": 1,
+       "title": "埋蔵文化財包蔵地内における土木工事の際の手続き／有田川町",
+       "url": "https://www.town.aridagawa.lg.jp/top/sinseisho/kennsetu/sonota/3669.html",
+       "ref": "turn742520501search0"
+      }
+     ]
+    }
+   ],
+   "documents": [
+    {
+     "id": "a42.1",
+     "url": "https://www.town.aridagawa.lg.jp/top/sinseisho/kennsetu/sonota/3669.html",
+     "title": "埋蔵文化財包蔵地内における土木工事の際の手続き／有田川町",
+     "at": "2026-12-30T13:38:30.261Z",
+     "format": null,
+     "lines": 0,
+     "ref": "turn586213681view0"
+    }
+   ]
+  },
+  {
+   "uid": "34210",
+   "name": "庄原市",
+   "category": "判定不能",
+   "reason": "フロー図の語が本文p.1の照会指示に対応。p.2画像は文字欠落、見出しそのものの直接照合は留保。",
+   "edit": "p.1の照会指示を追加",
+   "governance": "積極的根拠なし",
+   "segments": [
+    [
+     null
+    ]
+   ],
+   "queries": [
+    {
+     "key": "a43",
+     "q": "site:city.shobara.hiroshima.jp 庄原市 \"埋蔵文化財包蔵地該当の照会\" 埋蔵文化財",
+     "at": "2026-12-30T13:38:29.917Z",
+     "hits": [
+      {
+       "rank": 1,
+       "title": "土木工事を計画されたら，教育委員会にお問い合わせください！",
+       "url": "https://www.city.shobara.hiroshima.jp/main/files/arche_process.pdf#page=2",
+       "ref": "turn755074844search0"
+      }
+     ]
+    },
+    {
+     "key": "b43",
+     "q": "site:city.shobara.hiroshima.jp \"埋蔵文化財包蔵地該当の照会\"",
+     "at": "2026-12-30T13:40:04.136Z",
+     "hits": [
+      {
+       "rank": 1,
+       "title": "土木工事を計画されたら，教育委員会にお問い合わせください！",
+       "url": "https://www.city.shobara.hiroshima.jp/main/files/arche_process.pdf#page=2",
+       "ref": "turn120937484search0"
+      }
+     ]
+    }
+   ],
+   "documents": [
+    {
+     "id": "a43.1",
+     "url": "https://www.city.shobara.hiroshima.jp/main/files/arche_process.pdf#page=2",
+     "title": "土木工事を計画されたら，教育委員会にお問い合わせください！",
+     "at": "2026-12-30T13:38:30.321Z",
+     "format": "application/pdf",
+     "lines": 54,
+     "ref": "turn402936346view0"
+    },
+    {
+     "id": "b43.1",
+     "url": "https://www.city.shobara.hiroshima.jp/main/files/arche_process.pdf#page=2",
+     "title": "土木工事を計画されたら，教育委員会にお問い合わせください！",
+     "at": "2026-12-30T13:40:13.024Z",
+     "format": "application/pdf",
+     "lines": 54,
+     "ref": "turn562863495view0",
+     "screenshot": {
+      "at": "2026-12-30T13:40:38.246Z",
+      "page": 2,
+      "ok": true
+     }
+    }
+   ]
+  },
+  {
+   "uid": "40130",
+   "name": "福岡市",
+   "category": "形式差",
+   "reason": "中略前後が同一PDF内に同順で存在。",
+   "edit": "維持",
+   "governance": "積極的根拠なし",
+   "segments": [
+    [
+     "D1 L13@P0-L13@P0",
+     "D1 L18@P0-L18@P0"
+    ]
+   ],
+   "queries": [
+    {
+     "key": "a44",
+     "q": "site:bunkazai.city.fukuoka.lg.jp 福岡市 \"で包蔵地分布地図を確認判別\" 埋蔵文化財",
+     "at": "2026-12-30T13:38:29.917Z",
+     "hits": [
+      {
+       "rank": 1,
+       "title": "周知の埋蔵文化財包蔵地の確認方法",
+       "url": "https://bunkazai.city.fukuoka.lg.jp/files/AboutConstructionBlocks/e9b86595-e98f-457e-8aa4-d5d48cf86050/value01/AboutConstructionParagraph10fileja.pdf#page=1",
+       "ref": "turn939232088search0"
+      },
+      {
+       "rank": 2,
+       "title": "周知の埋蔵文化財包蔵地の確認方法",
+       "url": "https://bunkazai.city.fukuoka.lg.jp/files/AboutConstructionBlocks/e9b86595-e98f-457e-8aa4-d5d48cf86050/value01/4c559e20d561c2a47c668055fef27f0f.pdf#page=1",
+       "ref": "turn939232088search1"
+      },
+      {
+       "rank": 3,
+       "title": "～福岡市埋蔵文化財包蔵地での",
+       "url": "https://bunkazai.city.fukuoka.lg.jp/files/AboutConstructionBlocks/4f63b3e1-34cc-4221-8b07-6c863d3f56af/value01/AboutConstructionParagraph49fileja.pdf#page=11",
+       "ref": "turn939232088search2"
+      },
+      {
+       "rank": 4,
+       "title": "PowerPoint プレゼンテーション",
+       "url": "https://bunkazai.city.fukuoka.lg.jp/files/AboutConstructionBlocks/24ecc252-4632-4863-ab91-3e1c8ae9ed2e/value01/AboutConstructionParagraph1fileja.pdf#page=7",
+       "ref": "turn939232088search3"
+      }
+     ]
+    }
+   ],
+   "documents": [
+    {
+     "id": "a44.1",
+     "url": "https://bunkazai.city.fukuoka.lg.jp/files/AboutConstructionBlocks/e9b86595-e98f-457e-8aa4-d5d48cf86050/value01/AboutConstructionParagraph10fileja.pdf#page=1",
+     "title": "周知の埋蔵文化財包蔵地の確認方法",
+     "at": "2026-12-30T13:38:30.197Z",
+     "format": "application/pdf",
+     "lines": 48,
+     "ref": "turn841543756view0"
+    }
+   ]
+  },
+  {
+   "uid": "40601",
+   "name": "香春町",
+   "category": "判定不能",
+   "reason": "登録先本文を取得できず。周辺資料では元の文言を検証できない。",
+   "edit": "保留",
+   "governance": "積極的根拠なし",
+   "segments": [
+    [
+     null
+    ]
+   ],
+   "queries": [
+    {
+     "key": "a45",
+     "q": "site:town.kawara.fukuoka.jp 香春町 \"埋蔵文化財等の照会について\" 埋蔵文化財",
+     "at": "2026-12-30T13:38:30.663Z",
+     "hits": [
+      {
+       "rank": 1,
+       "title": "埋蔵文化財関係様式｜福岡県香春町",
+       "url": "https://town.kawara.fukuoka.jp/s032/030/040/030/20180126104458.html",
+       "ref": "turn644174428search0"
+      }
+     ]
+    }
+   ],
+   "documents": [
+    {
+     "id": "a45.1",
+     "url": "https://town.kawara.fukuoka.jp/s032/030/040/030/20180126104458.html",
+     "title": "埋蔵文化財関係様式｜福岡県香春町",
+     "at": "2026-12-30T13:38:30.986Z",
+     "format": null,
+     "lines": 0,
+     "ref": "turn806365962view0"
+    }
+   ]
+  },
+  {
+   "uid": "47382",
+   "name": "与那国町",
+   "category": "形式差",
+   "reason": "前略。非空抜粋について一致。",
+   "edit": "維持",
+   "governance": "積極的根拠なし",
+   "segments": [
+    [
+     "D1 L78-L78"
+    ]
+   ],
+   "queries": [
+    {
+     "key": "a46",
+     "q": "site:town.yonaguni.okinawa.jp 与那国町 \"置や遺跡の種類を把握するた\" 埋蔵文化財",
+     "at": "2026-12-30T13:38:30.664Z",
+     "hits": []
+    }
+   ],
+   "documents": []
+  },
+  {
+   "uid": "01345",
+   "name": "森町",
+   "category": "判定不能",
+   "reason": "登録先本文を取得できず。周辺資料では元の文言を検証できない。",
+   "edit": "保留",
+   "governance": "積極的根拠なし",
+   "segments": [
+    [
+     null
+    ],
+    [
+     null
+    ],
+    [
+     null
+    ]
+   ],
+   "queries": [
+    {
+     "key": "a47",
+     "q": "site:town.hokkaido-mori.lg.jp 森町 \"森町には現在\" 埋蔵文化財",
+     "at": "2026-12-30T13:38:30.664Z",
+     "hits": [
+      {
+       "rank": 1,
+       "title": "が低く、曇天や霧となる日が続くこともある。７～８月は北太平洋高気圧が北海道へ張り出し、夏型の気圧配置となって暑くなる。しかし、渡島半島が海に囲まれた海洋性気候であることから酷暑となることは少",
+       "url": "https://www.town.hokkaido-mori.lg.jp/material/files/group/21/washinokiplan.pdf#page=16",
+       "ref": "turn877366987search3"
+      },
+      {
+       "rank": 2,
+       "title": "…_…C…W…F…X…gﬂÅ†i’X™¬†j.pwd",
+       "url": "https://www.town.hokkaido-mori.lg.jp/material/files/group/21/mori_digest.pdf#page=13",
+       "ref": "turn877366987search4"
+      },
+      {
+       "rank": 3,
+       "title": "文化財のひろばシリーズ47",
+       "url": "https://www.town.hokkaido-mori.lg.jp/material/files/group/5/kohomorimachi2207HP.pdf#page=32",
+       "ref": "turn877366987search5"
+      },
+      {
+       "rank": 4,
+       "title": "令和５年第２回 \n \n \n \n森\n町\n議\n会\n会\n議\n録 \n \n \n \n６ 月 会 議",
+       "url": "https://www.town.hokkaido-mori.lg.jp/docs/2023092600024/files/2306_1kaigiroku.pdf#page=11",
+       "ref": "turn877366987search6"
+      }
+     ]
+    }
+   ],
+   "documents": [
+    {
+     "id": "a47.3",
+     "url": "https://www.town.hokkaido-mori.lg.jp/material/files/group/5/kohomorimachi2207HP.pdf#page=32",
+     "title": "文化財のひろばシリーズ47",
+     "at": "2026-12-30T13:38:30.986Z",
+     "format": null,
+     "lines": 0,
+     "ref": "turn988483582view0"
+    }
+   ]
+  },
+  {
+   "uid": "01468",
+   "name": "下川町",
+   "category": "形式差",
+   "reason": "b48.1 PDF p.36の地図左上の標題を画像で確認。図中文字の抽出漏れ。",
+   "edit": "維持",
+   "governance": "積極的根拠なし",
+   "segments": [
+    [
+     null
+    ]
+   ],
+   "queries": [
+    {
+     "key": "a48",
+     "q": "site:town.shimokawa.hokkaido.jp 下川町 \"町内遺跡包蔵地地図\" 埋蔵文化財",
+     "at": "2026-12-30T13:38:30.664Z",
+     "hits": [
+      {
+       "rank": 1,
+       "title": "# 町内遺跡包蔵地地図",
+       "url": "https://www.town.shimokawa.hokkaido.jp/section/.assets/R1kyouikunogaiyou.pdf#page=36",
+       "ref": "turn307448510search0"
+      }
+     ]
+    },
+    {
+     "key": "b48",
+     "q": "site:town.shimokawa.hokkaido.jp \"町内遺跡包蔵地地図\"",
+     "at": "2026-12-30T13:40:04.136Z",
+     "hits": [
+      {
+       "rank": 1,
+       "title": "# 町内遺跡包蔵地地図",
+       "url": "https://www.town.shimokawa.hokkaido.jp/section/.assets/R1kyouikunogaiyou.pdf#page=36",
+       "ref": "turn371388316search0"
+      }
+     ]
+    }
+   ],
+   "documents": [
+    {
+     "id": "a48.1",
+     "url": "https://www.town.shimokawa.hokkaido.jp/section/.assets/R1kyouikunogaiyou.pdf#page=36",
+     "title": "# 町内遺跡包蔵地地図",
+     "at": "2026-12-30T13:38:30.958Z",
+     "format": "application/pdf",
+     "lines": 204,
+     "ref": "turn627901120view0"
+    },
+    {
+     "id": "b48.1",
+     "url": "https://www.town.shimokawa.hokkaido.jp/section/.assets/R1kyouikunogaiyou.pdf#page=36",
+     "title": "# 町内遺跡包蔵地地図",
+     "at": "2026-12-30T13:40:13.025Z",
+     "format": "application/pdf",
+     "lines": 204,
+     "ref": "turn590844750view0",
+     "screenshot": {
+      "at": "2026-12-30T13:40:40.857Z",
+      "page": 36,
+      "ok": true
+     }
+    }
+   ]
+  },
+  {
+   "uid": "01585",
+   "name": "安平町",
+   "category": "判定不能",
+   "reason": "登録先本文を取得できず。周辺資料では元の文言を検証できない。",
+   "edit": "保留",
+   "governance": "積極的根拠なし",
+   "segments": [
+    [
+     null
+    ]
+   ],
+   "queries": [
+    {
+     "key": "a49",
+     "q": "site:town.abira.lg.jp 安平町 \"文化財保護法に基づく埋蔵文\" 埋蔵文化財",
+     "at": "2026-12-30T13:38:31.401Z",
+     "hits": []
+    }
+   ],
+   "documents": []
+  },
+  {
+   "uid": "03208",
+   "name": "遠野市",
+   "category": "判定不能",
+   "reason": "既存先及び再試行で本文不足。検索表示は判定根拠から除外。",
+   "edit": "保留",
+   "governance": "積極的根拠なし",
+   "segments": [
+    [
+     null
+    ]
+   ],
+   "queries": [
+    {
+     "key": "a50",
+     "q": "site:city.tono.iwate.jp 遠野市 \"埋蔵文化財包蔵地内での掘削\" 埋蔵文化財",
+     "at": "2026-12-30T13:38:31.401Z",
+     "hits": [
+      {
+       "rank": 1,
+       "title": "遠野市 - 建築確認申請について",
+       "url": "https://www.city.tono.iwate.jp/handlers/printcontent.cfm?ContentID=28043&EntryCode=4359&GroupID=45&ThisPageURL=https%3A%2F%2Fwww.city.tono.iwate.jp%2Findex.cfm%2F45%2C28043%2C249%2C484%2Chtml",
+       "ref": "turn908293295search0"
+      }
+     ]
+    }
+   ],
+   "documents": [
+    {
+     "id": "a50.1",
+     "url": "https://www.city.tono.iwate.jp/handlers/printcontent.cfm?ContentID=28043&EntryCode=4359&GroupID=45&ThisPageURL=https%3A%2F%2Fwww.city.tono.iwate.jp%2Findex.cfm%2F45%2C28043%2C249%2C484%2Chtml",
+     "title": "遠野市 - 建築確認申請について",
+     "at": "2026-12-30T13:38:31.749Z",
+     "format": null,
+     "lines": 0,
+     "ref": "turn397097513view0"
+    }
+   ]
+  }
+ ]
+}
