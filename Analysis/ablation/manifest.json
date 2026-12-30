@@ -1,0 +1,28 @@
+{
+  "baseline": "a854ebdf2d34e321e11311eeeb39f214f4259e03",
+  "bits": {
+    "1": "照会目的",
+    "2": "文脈",
+    "4": "条件",
+    "8": "強度の係り先",
+    "16": "地図"
+  },
+  "endpoint_checks": 1770,
+  "hold": 18,
+  "sha256": {
+    "scripts/evaluate_v31.py": "abd4045104f0e88ba63014864f4449244de40e346f87c0405b03a0ee91ecdc59",
+    "scripts/evaluate_v3.py": "48e08e5cf4fecc00faf3b5b0d264587dad6b478a5497fda8fefceb7a9a76e124",
+    "scripts/classify_text.py": "f1723089eef1bd7bc9eef225844b69a556e8920a6c0411e61d39529e6b761f5b",
+    "scripts/classify_v31.py": "a5dce186a6c1cc52c4bd15235e9980c4eb635a4ad1ce923a4d8843fd4028db61",
+    "scripts/ablation_rules.py": "a86b6a9fb0912845145e42d02b7904ca99d5a18069244ab355ca1004df850c84",
+    "scripts/ablation.py": "1724ea3eb3713b30b6a22aa89a2ab0e81d009a820d52478602517c942547fd57",
+    "Analysis/validation_v31/gold.csv": "f155bcf3faa1b9b3b51e2c8f4a0e4198c89070261b0df5844370c5108a6c9a5e",
+    "Analysis/validation_v3/gold.csv": "0c18cd44986b6f81dea1dc9553131f15254d0d4742344cf23f1ab10127eb8474",
+    "Analysis/manifest.json": "551abb03f44a2427e486577fc8b33d430e4ce83305a360cc4a663f2460bb5ac8",
+    "Analysis/ablation/changes.csv": "5d3568e0992ff8684d82c08d7c1e580221fee58a77ef06052075a4d2bcca746a",
+    "Analysis/ablation/effects.csv": "dbd0343e9bff2543031922326881dc7873f8dc8a23fc686cb4961671c9e51cde",
+    "Analysis/ablation/interactions.csv": "9068b70126da7bf431a522f2273188b438c6eb20ea2b741d721338ea19b57c26",
+    "Analysis/ablation/patterns.csv": "24d3b73e773aa61165afc37a868148ae891764029200b2bb1b7f74680dcb76cd",
+    "Analysis/ablation/scores.csv": "112cee88c510f73b48ea846a09b9a1de15ad0b4a8645855a5769cd219df740a6"
+  }
+}
