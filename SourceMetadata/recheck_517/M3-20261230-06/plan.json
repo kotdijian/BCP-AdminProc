@@ -1,0 +1,25 @@
+{
+  "batch_id": "M3-20261230-06",
+  "input_commit": "00c828be8de8b55c97b0b17e281ccbbdcd567ac8",
+  "date_jst": "2026-12-30",
+  "uids": [
+    "20404",
+    "20602",
+    "30382",
+    "30422",
+    "33586",
+    "41209"
+  ],
+  "scope": "手動確認で資料に到達できずとの報告をUID照合。新規検索・取得を行わず、原因・案内の有無は未判定。",
+  "status_counts": {
+    "done": 484,
+    "pending": 17,
+    "blocked": 16
+  },
+  "outcomes": {
+    "collected": 91,
+    "no_excerpt": 393,
+    "": 17,
+    "unresolved": 16
+  }
+}
