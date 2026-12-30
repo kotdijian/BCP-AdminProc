@@ -1,0 +1,227 @@
+{
+  "uid": "28210",
+  "base": "68c9e9fe76cf27a27a0dc4992889cb90b8cc2038",
+  "prior": {
+    "text": {
+      "municipality_code": "28210",
+      "municipality_name": "加古川市",
+      "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
+      "heading_text": "28210　加古川市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "28210　加古川市",
+          "url": "https://www.city.kakogawa.lg.jp/soshikikarasagasu/kyouiku/kakuka/kyoikushidobu/bunkazai_cyosa/profile/1480133445200.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.kakogawa.lg.jp/soshikikarasagasu/kyouiku/kakuka/kyoikushidobu/bunkazai_cyosa/profile/1480133445200.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "〔前略〕もの）を添えて、電子メール (bunkazai@city.kakogawa.lg.jp)又はファクシミリ（079-423-8975）でお問い合わせください。"
+        }
+      ]
+    },
+    "observation": {
+      "uid": "28210",
+      "primary_source_id": "28210-S0001",
+      "collected_source_id": "28210-S0001",
+      "additional_check_source_id": "",
+      "primary_title": "文化財調査研究センターの業務／加古川市",
+      "material_type": "案内等",
+      "original_source_status": "本文抽出・暫定",
+      "reclassification_source_status": "本文抽出・暫定",
+      "checked_on": "2026-12-28",
+      "map_availability_observed": "未確認",
+      "online_map_annotation": "未確認",
+      "map_link_type": "",
+      "contact_location_candidate": "—",
+      "online_form": "—",
+      "email": "候補",
+      "fax": "候補",
+      "phone": "—",
+      "counter": "—",
+      "original_excerpt": "〔前略〕もの）を添えて、電子メール (bunkazai@city.kakogawa.lg.jp)又はファクシミリ（079-423-8975）でお問い合わせください。",
+      "reclassification_excerpt": "〔前略〕もの）を添えて、電子メール (bunkazai@city.kakogawa.lg.jp)又はファクシミリ（079-423-8975）でお問い合わせください。",
+      "map_excerpt": "",
+      "method_excerpt": "お調べの土地が、周知の埋蔵文化財包蔵地（遺跡）の範囲であることの有無については、土地の範囲を明示した地図（住所を明記したもの）を添えて、電子メール (bunkazai@city.kakogawa.lg.jp)又はファクシミリ（079-423-8975）でお問い合わせください。",
+      "original_caveats": "抜粋の前後と適用条件を参照",
+      "prefecture_information_provision_reclassified": "",
+      "prefecture_label_original": "兵庫県",
+      "legacy_table": "additional_39",
+      "legacy_row": "824",
+      "pdf_checked_on": "",
+      "pdf_pages": "",
+      "pdf_verification_status": "",
+      "pdf_title": "",
+      "pdf_material_type": "",
+      "change_flag": "0",
+      "change_description": ""
+    },
+    "admin": {
+      "uid": "28210",
+      "municipality_name": "加古川市",
+      "municipality_type": "市町村",
+      "prefecture_code": "28",
+      "parent_prefecture_uid": "28000",
+      "article93_1_receiving_authority": "兵庫県（原則）",
+      "article93_2_instruction_authority": "兵庫県（原則）",
+      "article93_authority_type": "移譲未確認",
+      "article93_delegation_routing_caveats": "施行令5条2項の原則のみ。都道府県の特例・市町村案内による個別確認が必要",
+      "article93_verification_status": "未確認",
+      "heritage_department_affiliation": "教育委員会系",
+      "heritage_department_name": "教育委員会の文化財に関係する事務を担当",
+      "heritage_department_caveats": "公式ページから部局階層を機械抽出（原文再照合が必要）",
+      "heritage_department_verification_status": "公式資料・機械抽出暫定",
+      "checked_on": "2026-12-29"
+    },
+    "sources": [
+      {
+        "uid": "28210",
+        "source_id": "28210-S0001",
+        "url": "https://www.city.kakogawa.lg.jp/soshikikarasagasu/kyouiku/kakuka/kyoikushidobu/bunkazai_cyosa/profile/1480133445200.html"
+      },
+      {
+        "uid": "28210",
+        "source_id": "28210-S0002",
+        "url": "https://www.city.kakogawa.lg.jp/soshikikarasagasu/kyouiku/kakuka/kyoikushidobu/bunkazai_cyosa/maizobunkazai/44179.html"
+      },
+      {
+        "uid": "28210",
+        "source_id": "28210-S0003",
+        "url": "https://www2.hyogo-c.ed.jp/hpe/bunka/maizobunkazai"
+      },
+      {
+        "uid": "28210",
+        "source_id": "28210-S0004",
+        "url": "https://www.hyogo-koukohaku.jp/modules/info/index.php?action=PageView&page_id=19"
+      },
+      {
+        "uid": "28210",
+        "source_id": "28210-S0005",
+        "url": "https://laws.e-gov.go.jp/law/350CO0000000267/"
+      },
+      {
+        "uid": "28210",
+        "source_id": "28210-S0006",
+        "url": "https://www.city.kakogawa.lg.jp/soshikikarasagasu/kyouiku/kakuka/kyoikushidobu/bunkazai_cyosa/profile/index.html"
+      }
+    ],
+    "roles": [
+      {
+        "uid": "28210",
+        "source_id": "28210-S0001",
+        "source_role": "primary",
+        "source_title": "文化財調査研究センターの業務／加古川市",
+        "verification_status": "本文抽出・暫定",
+        "checked_on": "2026-12-28",
+        "legacy_table": "additional_39",
+        "legacy_row": "824",
+        "change_flag": "0",
+        "change_description": "",
+        "acquisition_method": "unknown",
+        "acquisition_date": ""
+      },
+      {
+        "uid": "28210",
+        "source_id": "28210-S0001",
+        "source_role": "collected_in_reclassification",
+        "source_title": "",
+        "verification_status": "本文抽出・暫定",
+        "checked_on": "",
+        "legacy_table": "reclassified_municipality",
+        "legacy_row": "1167",
+        "change_flag": "0",
+        "change_description": "",
+        "acquisition_method": "unknown",
+        "acquisition_date": ""
+      },
+      {
+        "uid": "28210",
+        "source_id": "28210-S0002",
+        "source_role": "related",
+        "source_title": "",
+        "verification_status": "",
+        "checked_on": "",
+        "legacy_table": "additional_39",
+        "legacy_row": "824",
+        "change_flag": "0",
+        "change_description": "",
+        "acquisition_method": "unknown",
+        "acquisition_date": ""
+      },
+      {
+        "uid": "28210",
+        "source_id": "28210-S0003",
+        "source_role": "prefecture_reference",
+        "source_title": "",
+        "verification_status": "",
+        "checked_on": "",
+        "legacy_table": "additional_39",
+        "legacy_row": "824",
+        "change_flag": "0",
+        "change_description": "",
+        "acquisition_method": "unknown",
+        "acquisition_date": ""
+      },
+      {
+        "uid": "28210",
+        "source_id": "28210-S0004",
+        "source_role": "prefecture_reference_2",
+        "source_title": "",
+        "verification_status": "",
+        "checked_on": "",
+        "legacy_table": "additional_39",
+        "legacy_row": "824",
+        "change_flag": "0",
+        "change_description": "",
+        "acquisition_method": "unknown",
+        "acquisition_date": ""
+      },
+      {
+        "uid": "28210",
+        "source_id": "28210-S0005",
+        "source_role": "article93_evidence",
+        "source_title": "",
+        "verification_status": "未確認",
+        "checked_on": "2026-12-29",
+        "legacy_table": "reclassified_municipality",
+        "legacy_row": "1167",
+        "change_flag": "0",
+        "change_description": "",
+        "acquisition_method": "unknown",
+        "acquisition_date": ""
+      },
+      {
+        "uid": "28210",
+        "source_id": "28210-S0006",
+        "source_role": "department_evidence",
+        "source_title": "",
+        "verification_status": "公式資料・機械抽出暫定",
+        "checked_on": "2026-12-29",
+        "legacy_table": "reclassified_municipality",
+        "legacy_row": "1167",
+        "change_flag": "0",
+        "change_description": "",
+        "acquisition_method": "unknown",
+        "acquisition_date": ""
+      }
+    ]
+  },
+  "source_id": "28210-S0001",
+  "review_ref": "a39.1",
+  "reason": "添付地図の要件を補足 ",
+  "checked_on": "2026-12-30",
+  "active": [
+    "お調べの土地が、周知の埋蔵文化財包蔵地（遺跡）の範囲であることの有無については、土地の範囲を明示した地図（住所を明記したもの）を添えて、電子メール (bunkazai@city.kakogawa.lg.jp)又はファクシミリ（079-423-8975）でお問い合わせください。折り返し電子メール又はファクシミリで回答します。（文化財調査研究センター窓口や郵便でも対応します。郵便の場合は、回答までに数日の期間を要します。）"
+  ]
+}

@@ -313,8 +313,34 @@
         {
           "kind": "excerpt",
           "text": "遺跡範囲内（埋蔵文化財包蔵地）で、建築や土木工事を実施する場合は、工事着工60日前までに「埋蔵文化財発掘届」を教育委員会を通して大阪府教育委員会教育長に提出しなければなりません。 また、工事内容によっては、事前に発掘調査を実施する場合がありますので、あらかじめ生涯学習課〔後略〕"
+        },
+        {
+          "kind": "source_title",
+          "text": "遺跡範囲内で工事を予定されているみなさんへ／泉大津市",
+          "source_id": "27206-S0005"
+        },
+        {
+          "kind": "excerpt",
+          "text": "宅地造成、建築、その他土木工事を計画されるときは、事前に市役所3階の生涯学習課にお越しください。市の埋蔵文化財担当者が、埋蔵文化財包蔵地に該当するかどうかを遺跡地図などで確認させていただきます。",
+          "source_id": "27206-S0005",
+          "links": [
+            {
+              "text": "遺跡範囲内で工事を予定されているみなさんへ／泉大津市",
+              "url": "https://www.city.izumiotsu.lg.jp/kakuka/kyoikuiinkai/shogaigakushu/bunkazai/bunkazai_isekinaikouji.html"
+            }
+          ]
+        },
+        {
+          "kind": "note",
+          "text": "計画時の確認を別途追加 遺跡範囲内向け案内の計画段階。届出とは別。"
         }
-      ]
+      ],
+      "revision": {
+        "batch": "EDIT79-20261230-02",
+        "checked_on": "2026-12-30",
+        "history": "SourceMetadata/recheck_517/EDIT79-20261230-02/27206.json",
+        "source_id": "27206-S0005"
+      }
     },
     {
       "municipality_code": "27207",
@@ -805,9 +831,26 @@
         },
         {
           "kind": "excerpt",
-          "text": "〔前略〕に必要事項(様式太枠内)を記入し、依頼場所のわかる地図を添付のうえ、かどま歴史ミュージアム受付かファックス(06-6907-8101)で照会してください。"
+          "text": "不動産取引や土木工事を計画される際、「周知の埋蔵文化財包蔵地」に該当しているか確認したい場合は、「周知の埋蔵文化財包蔵地確認依頼書(兼回答書)」に必要事項(様式太枠内)を記入し、依頼場所のわかる地図を添付のうえ、かどま歴史ミュージアム受付かファックス(06-6907-8101)で照会してください。",
+          "source_id": "27223-S0001",
+          "links": [
+            {
+              "text": "埋蔵文化財／門真市",
+              "url": "https://www.city.kadoma.osaka.jp/shogaigakushu/shogaigakushu/4895.html"
+            }
+          ]
+        },
+        {
+          "kind": "note",
+          "text": "様式名を補足 "
         }
-      ]
+      ],
+      "revision": {
+        "batch": "EDIT79-20261230-02",
+        "checked_on": "2026-12-30",
+        "history": "SourceMetadata/recheck_517/EDIT79-20261230-02/27223.json",
+        "source_id": "27223-S0001"
+      }
     },
     {
       "municipality_code": "27224",

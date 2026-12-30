@@ -244,9 +244,59 @@
         },
         {
           "kind": "excerpt",
-          "text": "〔前略〕の確認は令和7年11月30日まではファックス、来庁で受け付けますが、令和7年12月1日からはファックスの対応を廃止し、来庁及びあいち電子申請システムでの受け付けに移行します。いずれにおいても、照会地の場所と範囲が分かるように印を記入した地図をご用意ください。"
+          "text": "市内で掘削を伴う工事を行う際は、必ず事前に瀬戸市文化課までご連絡ください。",
+          "source_id": "23204-S0001",
+          "links": [
+            {
+              "text": "埋蔵文化財 | 瀬戸市",
+              "url": "https://www.city.seto.aichi.jp/bunya/maizoubunkazai.html"
+            }
+          ]
+        },
+        {
+          "kind": "excerpt",
+          "text": "該当の有無は【72†マップあいち†maps.pref.aichi.jp】を参考にして下さい。事業地が埋蔵文化財（マップあいち地図中の青丸と青い網掛け部分）から100m以上離れているなど、埋蔵文化財包蔵地範囲外の場合は、文化財保護法第93・94条に基づく事前の届出は不要です。ただし、土木工事によって新たに埋蔵文化財を発見した場合は、瀬戸市文化課文化財係（TEL：0561-84-1740）までご連絡ください。",
+          "source_id": "23204-S0001",
+          "links": [
+            {
+              "text": "埋蔵文化財 | 瀬戸市",
+              "url": "https://www.city.seto.aichi.jp/bunya/maizoubunkazai.html"
+            }
+          ]
+        },
+        {
+          "kind": "excerpt",
+          "text": "文化財包蔵地である可能性がある場合は、当課までご確認をお願いします。文化財包蔵地の確認は令和7年11月30日まではファックス、来庁で受け付けますが、令和7年12月1日からはファックスの対応を廃止し、来庁及びあいち電子申請システムでの受け付けに移行します。いずれにおいても、照会地の場所と範囲が分かるように印を記入した地図をご用意ください。",
+          "source_id": "23204-S0001",
+          "links": [
+            {
+              "text": "埋蔵文化財 | 瀬戸市",
+              "url": "https://www.city.seto.aichi.jp/bunya/maizoubunkazai.html"
+            }
+          ]
+        },
+        {
+          "kind": "excerpt",
+          "text": "お問い合わせの場所を正確に把握するため、電話での受け付けは行っておりません。",
+          "source_id": "23204-S0001",
+          "links": [
+            {
+              "text": "埋蔵文化財 | 瀬戸市",
+              "url": "https://www.city.seto.aichi.jp/bunya/maizoubunkazai.html"
+            }
+          ]
+        },
+        {
+          "kind": "note",
+          "text": "全掘削時の連絡と届出条件を分離追記 "
         }
-      ]
+      ],
+      "revision": {
+        "batch": "EDIT79-20261230-02",
+        "checked_on": "2026-12-30",
+        "history": "SourceMetadata/recheck_517/EDIT79-20261230-02/23204.json",
+        "source_id": "23204-S0001"
+      }
     },
     {
       "municipality_code": "23205",
@@ -1232,8 +1282,34 @@
         {
           "kind": "excerpt",
           "text": "（保護委員会の活動、講座等、指定文化財の保存・管理、郷土資料館・昔体験館の活動、歴史系問合せ対応及び調査研究、埋蔵文化財の有無照会・問合せ件数と状況）"
+        },
+        {
+          "kind": "source_title",
+          "text": "建築関係の相談窓口／東郷町",
+          "source_id": "23302-S0004"
+        },
+        {
+          "kind": "excerpt",
+          "text": "・埋蔵文化財の所在の有無等 | 東郷町教育部生涯学習課 | 0561-38-6411",
+          "source_id": "23302-S0004",
+          "links": [
+            {
+              "text": "建築関係の相談窓口／東郷町",
+              "url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/toshikeikakuka/gyomuannai/3/3170.html"
+            }
+          ]
+        },
+        {
+          "kind": "note",
+          "text": "所在確認の担当を補足 2026-06-11都市計画課の相談窓口表。旧資料との一致は未確認。"
         }
-      ]
+      ],
+      "revision": {
+        "batch": "EDIT79-20261230-02",
+        "checked_on": "2026-12-30",
+        "history": "SourceMetadata/recheck_517/EDIT79-20261230-02/23302.json",
+        "source_id": "23302-S0004"
+      }
     },
     {
       "municipality_code": "23342",

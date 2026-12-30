@@ -1,0 +1,171 @@
+{
+  "uid": "34210",
+  "base": "68c9e9fe76cf27a27a0dc4992889cb90b8cc2038",
+  "prior": {
+    "text": {
+      "municipality_code": "34210",
+      "municipality_name": "庄原市",
+      "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
+      "heading_text": "34210　庄原市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "34210　庄原市",
+          "url": "https://www.city.shobara.hiroshima.jp/main/files/arche_process.pdf#page=1"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.shobara.hiroshima.jp/main/files/arche_process.pdf#page=1",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：PDF"
+        },
+        {
+          "kind": "excerpt",
+          "text": "埋蔵文化財包蔵地該当の照会"
+        }
+      ]
+    },
+    "observation": {
+      "uid": "34210",
+      "primary_source_id": "34210-S0001",
+      "collected_source_id": "34210-S0001",
+      "additional_check_source_id": "",
+      "primary_title": "土木工事を計画されたら，教育委員会にお問い合わせください！",
+      "material_type": "PDF",
+      "original_source_status": "本文抽出・暫定",
+      "reclassification_source_status": "本文抽出・暫定",
+      "checked_on": "2026-12-28",
+      "map_availability_observed": "未確認",
+      "online_map_annotation": "未確認",
+      "map_link_type": "",
+      "contact_location_candidate": "早めに教育委員会",
+      "online_form": "—",
+      "email": "—",
+      "fax": "—",
+      "phone": "—",
+      "counter": "—",
+      "original_excerpt": "埋蔵文化財包蔵地該当の照会",
+      "reclassification_excerpt": "埋蔵文化財包蔵地該当の照会",
+      "map_excerpt": "",
+      "method_excerpt": "",
+      "original_caveats": "受付・様式・実績等から全件要請を推定しない",
+      "prefecture_information_provision_reclassified": "",
+      "prefecture_label_original": "広島県",
+      "legacy_table": "additional_39",
+      "legacy_row": "997",
+      "pdf_checked_on": "",
+      "pdf_pages": "",
+      "pdf_verification_status": "",
+      "pdf_title": "",
+      "pdf_material_type": "",
+      "change_flag": "0",
+      "change_description": ""
+    },
+    "admin": {
+      "uid": "34210",
+      "municipality_name": "庄原市",
+      "municipality_type": "市町村",
+      "prefecture_code": "34",
+      "parent_prefecture_uid": "34000",
+      "article93_1_receiving_authority": "広島県（原則）",
+      "article93_2_instruction_authority": "広島県（原則）",
+      "article93_authority_type": "移譲未確認",
+      "article93_delegation_routing_caveats": "施行令5条2項の原則のみ。都道府県の特例・市町村案内による個別確認が必要",
+      "article93_verification_status": "未確認",
+      "heritage_department_affiliation": "未確認",
+      "heritage_department_name": "",
+      "heritage_department_caveats": "所属を明示する現行組織資料未確認",
+      "heritage_department_verification_status": "未確認",
+      "checked_on": "2026-12-29"
+    },
+    "sources": [
+      {
+        "uid": "34210",
+        "source_id": "34210-S0001",
+        "url": "https://www.city.shobara.hiroshima.jp/main/files/arche_process.pdf#page=1"
+      },
+      {
+        "uid": "34210",
+        "source_id": "34210-S0002",
+        "url": "https://www.pref.hiroshima.lg.jp/site/bunkazai/bunkazai-map-map.html"
+      },
+      {
+        "uid": "34210",
+        "source_id": "34210-S0003",
+        "url": "https://laws.e-gov.go.jp/law/350CO0000000267/"
+      }
+    ],
+    "roles": [
+      {
+        "uid": "34210",
+        "source_id": "34210-S0001",
+        "source_role": "primary",
+        "source_title": "土木工事を計画されたら，教育委員会にお問い合わせください！",
+        "verification_status": "本文抽出・暫定",
+        "checked_on": "2026-12-28",
+        "legacy_table": "additional_39",
+        "legacy_row": "997",
+        "change_flag": "0",
+        "change_description": "",
+        "acquisition_method": "unknown",
+        "acquisition_date": ""
+      },
+      {
+        "uid": "34210",
+        "source_id": "34210-S0001",
+        "source_role": "collected_in_reclassification",
+        "source_title": "",
+        "verification_status": "本文抽出・暫定",
+        "checked_on": "",
+        "legacy_table": "reclassified_municipality",
+        "legacy_row": "1340",
+        "change_flag": "0",
+        "change_description": "",
+        "acquisition_method": "unknown",
+        "acquisition_date": ""
+      },
+      {
+        "uid": "34210",
+        "source_id": "34210-S0002",
+        "source_role": "prefecture_reference",
+        "source_title": "",
+        "verification_status": "",
+        "checked_on": "",
+        "legacy_table": "additional_39",
+        "legacy_row": "997",
+        "change_flag": "0",
+        "change_description": "",
+        "acquisition_method": "unknown",
+        "acquisition_date": ""
+      },
+      {
+        "uid": "34210",
+        "source_id": "34210-S0003",
+        "source_role": "article93_evidence",
+        "source_title": "",
+        "verification_status": "未確認",
+        "checked_on": "2026-12-29",
+        "legacy_table": "reclassified_municipality",
+        "legacy_row": "1340",
+        "change_flag": "0",
+        "change_description": "",
+        "acquisition_method": "unknown",
+        "acquisition_date": ""
+      }
+    ]
+  },
+  "source_id": "34210-S0004",
+  "review_ref": "a43.1",
+  "reason": "p.1の照会指示を追加 p.1本文。p.2図の照合は保留。",
+  "checked_on": "2026-12-30",
+  "active": [
+    "埋蔵文化財包蔵地該当の照会",
+    "土木工事を計画された場合，まずは計画地が「周知の埋蔵文化財包蔵地」に該当しているかどうか照会いただき，その後所定の手続きを行ってください。"
+  ]
+}

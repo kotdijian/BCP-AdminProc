@@ -375,9 +375,26 @@
         },
         {
           "kind": "excerpt",
-          "text": "〔前略〕もの）を添えて、電子メール (bunkazai@city.kakogawa.lg.jp)又はファクシミリ（079-423-8975）でお問い合わせください。"
+          "text": "お調べの土地が、周知の埋蔵文化財包蔵地（遺跡）の範囲であることの有無については、土地の範囲を明示した地図（住所を明記したもの）を添えて、電子メール (bunkazai@city.kakogawa.lg.jp)又はファクシミリ（079-423-8975）でお問い合わせください。折り返し電子メール又はファクシミリで回答します。（文化財調査研究センター窓口や郵便でも対応します。郵便の場合は、回答までに数日の期間を要します。）",
+          "source_id": "28210-S0001",
+          "links": [
+            {
+              "text": "文化財調査研究センターの業務／加古川市",
+              "url": "https://www.city.kakogawa.lg.jp/soshikikarasagasu/kyouiku/kakuka/kyoikushidobu/bunkazai_cyosa/profile/1480133445200.html"
+            }
+          ]
+        },
+        {
+          "kind": "note",
+          "text": "添付地図の要件を補足 "
         }
-      ]
+      ],
+      "revision": {
+        "batch": "EDIT79-20261230-02",
+        "checked_on": "2026-12-30",
+        "history": "SourceMetadata/recheck_517/EDIT79-20261230-02/28210.json",
+        "source_id": "28210-S0001"
+      }
     },
     {
       "municipality_code": "28212",
@@ -680,9 +697,26 @@
         },
         {
           "kind": "excerpt",
-          "text": "土地の造成や建物の新築・改築など、土地の掘削を伴う工事を行う場所が、埋蔵文化財包蔵地に該当する場合、埋蔵文化財発掘届出が必要です。また、工事内容によっては発掘調査が必要になることもありますので、工事を計画される際には必ず事前に埋蔵文化財包蔵地に該当するかどうかの確認をお〔後略〕"
+          "text": "土地の造成や建物の新築・改築など、土地の掘削を伴う工事を行う場所が、埋蔵文化財包蔵地に該当する場合、埋蔵文化財発掘届出が必要です。また、工事内容によっては発掘調査が必要になることもありますので、工事を計画される際には必ず事前に埋蔵文化財包蔵地に該当するかどうかの確認をお願いします。確認については文化財課までご連絡をお願いします。",
+          "source_id": "28221-S0006",
+          "links": [
+            {
+              "text": "埋蔵文化財包蔵地にかかる手続き／丹波篠山市",
+              "url": "https://www.city.tambasasayama.lg.jp/soshikikarasagasu/shinbunkazai/maizou/12871.html"
+            }
+          ]
+        },
+        {
+          "kind": "note",
+          "text": "末尾の連絡方法を補足 "
         }
-      ]
+      ],
+      "revision": {
+        "batch": "EDIT79-20261230-02",
+        "checked_on": "2026-12-30",
+        "history": "SourceMetadata/recheck_517/EDIT79-20261230-02/28221.json",
+        "source_id": "28221-S0006"
+      }
     },
     {
       "municipality_code": "28222",

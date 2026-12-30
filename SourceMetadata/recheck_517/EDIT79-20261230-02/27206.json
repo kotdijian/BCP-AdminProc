@@ -1,0 +1,190 @@
+{
+  "uid": "27206",
+  "base": "68c9e9fe76cf27a27a0dc4992889cb90b8cc2038",
+  "prior": {
+    "text": {
+      "municipality_code": "27206",
+      "municipality_name": "泉大津市",
+      "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
+      "heading_text": "27206　泉大津市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "27206　泉大津市",
+          "url": "https://www.city.izumiotsu.lg.jp/kakuka/kyoikuiinkai/shogaigakushu/bunkazai/bunkazai_shinainoiseki.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.izumiotsu.lg.jp/kakuka/kyoikuiinkai/shogaigakushu/bunkazai/bunkazai_shinainoiseki.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内・関連資料"
+        },
+        {
+          "kind": "excerpt",
+          "text": "遺跡範囲内（埋蔵文化財包蔵地）で、建築や土木工事を実施する場合は、工事着工60日前までに「埋蔵文化財発掘届」を教育委員会を通して大阪府教育委員会教育長に提出しなければなりません。 また、工事内容によっては、事前に発掘調査を実施する場合がありますので、あらかじめ生涯学習課〔後略〕"
+        }
+      ]
+    },
+    "observation": {
+      "uid": "27206",
+      "primary_source_id": "27206-S0001",
+      "collected_source_id": "27206-S0001",
+      "additional_check_source_id": "",
+      "primary_title": "泉大津市内の遺跡／泉大津市",
+      "material_type": "案内・関連資料",
+      "original_source_status": "本文抽出・暫定",
+      "reclassification_source_status": "本文抽出・暫定",
+      "checked_on": "2026-12-28",
+      "map_availability_observed": "未確認",
+      "online_map_annotation": "未確認",
+      "map_link_type": "",
+      "contact_location_candidate": "—",
+      "online_form": "—",
+      "email": "—",
+      "fax": "—",
+      "phone": "—",
+      "counter": "—",
+      "original_excerpt": "遺跡範囲内（埋蔵文化財包蔵地）で、建築や土木工事を実施する場合は、工事着工60日前までに「埋蔵文化財発掘届」を教育委員会を通して大阪府教育委員会教育長に提出しなければなりません。 また、工事内容によっては、事前に発掘調査を実施する場合がありますので、あらかじめ生涯学習課〔後略〕",
+      "reclassification_excerpt": "遺跡範囲内（埋蔵文化財包蔵地）で、建築や土木工事を実施する場合は、工事着工60日前までに「埋蔵文化財発掘届」を教育委員会を通して大阪府教育委員会教育長に提出しなければなりません。 また、工事内容によっては、事前に発掘調査を実施する場合がありますので、あらかじめ生涯学習課〔後略〕",
+      "map_excerpt": "",
+      "method_excerpt": "",
+      "original_caveats": "該当条件は原資料参照",
+      "prefecture_information_provision_reclassified": "",
+      "prefecture_label_original": "大阪府",
+      "legacy_table": "additional_39",
+      "legacy_row": "777",
+      "pdf_checked_on": "",
+      "pdf_pages": "",
+      "pdf_verification_status": "",
+      "pdf_title": "",
+      "pdf_material_type": "",
+      "change_flag": "0",
+      "change_description": ""
+    },
+    "admin": {
+      "uid": "27206",
+      "municipality_name": "泉大津市",
+      "municipality_type": "市町村",
+      "prefecture_code": "27",
+      "parent_prefecture_uid": "27000",
+      "article93_1_receiving_authority": "泉大津市",
+      "article93_2_instruction_authority": "大阪府",
+      "article93_authority_type": "受理・指示通知のみ",
+      "article93_delegation_routing_caveats": "第2条2～5項：政令指定市以外全市町村に届出受理・指示の通知。指示そのものは移譲されていない",
+      "article93_verification_status": "現行条例確認",
+      "heritage_department_affiliation": "未確認",
+      "heritage_department_name": "",
+      "heritage_department_caveats": "所属を明示する現行組織資料未確認",
+      "heritage_department_verification_status": "未確認",
+      "checked_on": "2026-12-29"
+    },
+    "sources": [
+      {
+        "uid": "27206",
+        "source_id": "27206-S0001",
+        "url": "https://www.city.izumiotsu.lg.jp/kakuka/kyoikuiinkai/shogaigakushu/bunkazai/bunkazai_shinainoiseki.html"
+      },
+      {
+        "uid": "27206",
+        "source_id": "27206-S0002",
+        "url": "https://www.city.izumiotsu.lg.jp/kakuka/kyoikuiinkai/kyoikusomu/1301298350215.html"
+      },
+      {
+        "uid": "27206",
+        "source_id": "27206-S0003",
+        "url": "https://www.pref.osaka.lg.jp/documents/11437/maizou_kijun.pdf#page=2"
+      },
+      {
+        "uid": "27206",
+        "source_id": "27206-S0004",
+        "url": "https://www.pref.osaka.lg.jp/houbun/reiki/reiki_honbun/k201RG00001023.html"
+      }
+    ],
+    "roles": [
+      {
+        "uid": "27206",
+        "source_id": "27206-S0001",
+        "source_role": "primary",
+        "source_title": "泉大津市内の遺跡／泉大津市",
+        "verification_status": "本文抽出・暫定",
+        "checked_on": "2026-12-28",
+        "legacy_table": "additional_39",
+        "legacy_row": "777",
+        "change_flag": "0",
+        "change_description": "",
+        "acquisition_method": "unknown",
+        "acquisition_date": ""
+      },
+      {
+        "uid": "27206",
+        "source_id": "27206-S0001",
+        "source_role": "collected_in_reclassification",
+        "source_title": "",
+        "verification_status": "本文抽出・暫定",
+        "checked_on": "",
+        "legacy_table": "reclassified_municipality",
+        "legacy_row": "1120",
+        "change_flag": "0",
+        "change_description": "",
+        "acquisition_method": "unknown",
+        "acquisition_date": ""
+      },
+      {
+        "uid": "27206",
+        "source_id": "27206-S0002",
+        "source_role": "related",
+        "source_title": "",
+        "verification_status": "",
+        "checked_on": "",
+        "legacy_table": "additional_39",
+        "legacy_row": "777",
+        "change_flag": "0",
+        "change_description": "",
+        "acquisition_method": "unknown",
+        "acquisition_date": ""
+      },
+      {
+        "uid": "27206",
+        "source_id": "27206-S0003",
+        "source_role": "prefecture_reference",
+        "source_title": "",
+        "verification_status": "",
+        "checked_on": "",
+        "legacy_table": "additional_39",
+        "legacy_row": "777",
+        "change_flag": "0",
+        "change_description": "",
+        "acquisition_method": "unknown",
+        "acquisition_date": ""
+      },
+      {
+        "uid": "27206",
+        "source_id": "27206-S0004",
+        "source_role": "article93_evidence",
+        "source_title": "",
+        "verification_status": "現行条例確認",
+        "checked_on": "2026-12-29",
+        "legacy_table": "reclassified_municipality",
+        "legacy_row": "1120",
+        "change_flag": "0",
+        "change_description": "",
+        "acquisition_method": "unknown",
+        "acquisition_date": ""
+      }
+    ]
+  },
+  "source_id": "27206-S0005",
+  "review_ref": "R229-20-27206-D2",
+  "reason": "計画時の確認を別途追加 遺跡範囲内向け案内の計画段階。届出とは別。",
+  "checked_on": "2026-12-30",
+  "active": [
+    "遺跡範囲内（埋蔵文化財包蔵地）で、建築や土木工事を実施する場合は、工事着工60日前までに「埋蔵文化財発掘届」を教育委員会を通して大阪府教育委員会教育長に提出しなければなりません。 また、工事内容によっては、事前に発掘調査を実施する場合がありますので、あらかじめ生涯学習課〔後略〕",
+    "宅地造成、建築、その他土木工事を計画されるときは、事前に市役所3階の生涯学習課にお越しください。市の埋蔵文化財担当者が、埋蔵文化財包蔵地に該当するかどうかを遺跡地図などで確認させていただきます。"
+  ]
+}

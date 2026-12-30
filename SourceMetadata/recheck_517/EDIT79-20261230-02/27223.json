@@ -1,0 +1,203 @@
+{
+  "uid": "27223",
+  "base": "68c9e9fe76cf27a27a0dc4992889cb90b8cc2038",
+  "prior": {
+    "text": {
+      "municipality_code": "27223",
+      "municipality_name": "門真市",
+      "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
+      "heading_text": "27223　門真市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "27223　門真市",
+          "url": "https://www.city.kadoma.osaka.jp/shogaigakushu/shogaigakushu/4895.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.kadoma.osaka.jp/shogaigakushu/shogaigakushu/4895.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "〔前略〕に必要事項(様式太枠内)を記入し、依頼場所のわかる地図を添付のうえ、かどま歴史ミュージアム受付かファックス(06-6907-8101)で照会してください。"
+        }
+      ]
+    },
+    "observation": {
+      "uid": "27223",
+      "primary_source_id": "27223-S0001",
+      "collected_source_id": "27223-S0001",
+      "additional_check_source_id": "",
+      "primary_title": "埋蔵文化財／門真市",
+      "material_type": "案内等",
+      "original_source_status": "本文抽出・暫定",
+      "reclassification_source_status": "本文抽出・暫定",
+      "checked_on": "2026-12-28",
+      "map_availability_observed": "Web図の記載候補",
+      "online_map_annotation": "案内候補",
+      "map_link_type": "",
+      "contact_location_candidate": "—",
+      "online_form": "候補",
+      "email": "候補",
+      "fax": "候補",
+      "phone": "—",
+      "counter": "—",
+      "original_excerpt": "〔前略〕に必要事項(様式太枠内)を記入し、依頼場所のわかる地図を添付のうえ、かどま歴史ミュージアム受付かファックス(06-6907-8101)で照会してください。",
+      "reclassification_excerpt": "〔前略〕に必要事項(様式太枠内)を記入し、依頼場所のわかる地図を添付のうえ、かどま歴史ミュージアム受付かファックス(06-6907-8101)で照会してください。",
+      "map_excerpt": "門真市内の埋蔵文化財包蔵地の確認は、門真市WebGIS地域マップ情報をご覧ください。",
+      "method_excerpt": "メールフォームによるお問い合わせ ／ 不動産取引や土木工事を計画される際、「周知の埋蔵文化財包蔵地」に該当しているか確認したい場合は、「周知の埋蔵文化財包蔵地確認依頼書(兼回答書)」に必要事項(様式太枠内)を記入し、依頼場所のわかる地図を添付のうえ、かどま歴史ミュージアム受付かファックス(06-6907-8101)で照",
+      "original_caveats": "抜粋の前後と適用条件を参照",
+      "prefecture_information_provision_reclassified": "",
+      "prefecture_label_original": "大阪府",
+      "legacy_table": "additional_39",
+      "legacy_row": "794",
+      "pdf_checked_on": "",
+      "pdf_pages": "",
+      "pdf_verification_status": "",
+      "pdf_title": "",
+      "pdf_material_type": "",
+      "change_flag": "0",
+      "change_description": ""
+    },
+    "admin": {
+      "uid": "27223",
+      "municipality_name": "門真市",
+      "municipality_type": "市町村",
+      "prefecture_code": "27",
+      "parent_prefecture_uid": "27000",
+      "article93_1_receiving_authority": "門真市",
+      "article93_2_instruction_authority": "大阪府",
+      "article93_authority_type": "受理・指示通知のみ",
+      "article93_delegation_routing_caveats": "第2条2～5項：政令指定市以外全市町村に届出受理・指示の通知。指示そのものは移譲されていない",
+      "article93_verification_status": "現行条例確認",
+      "heritage_department_affiliation": "未確認",
+      "heritage_department_name": "",
+      "heritage_department_caveats": "所属を明示する現行組織資料未確認",
+      "heritage_department_verification_status": "未確認",
+      "checked_on": "2026-12-29"
+    },
+    "sources": [
+      {
+        "uid": "27223",
+        "source_id": "27223-S0001",
+        "url": "https://www.city.kadoma.osaka.jp/shogaigakushu/shogaigakushu/4895.html"
+      },
+      {
+        "uid": "27223",
+        "source_id": "27223-S0002",
+        "url": "https://www.city.kadoma.osaka.jp/soshiki/shiminbunkabu/shogaigakushuka/4/3/2/2319.html"
+      },
+      {
+        "uid": "27223",
+        "source_id": "27223-S0003",
+        "url": "https://www.pref.osaka.lg.jp/documents/11437/maizou_kijun.pdf#page=2"
+      },
+      {
+        "uid": "27223",
+        "source_id": "27223-S0004",
+        "url": "https://www.pref.osaka.lg.jp/houbun/reiki/reiki_honbun/k201RG00001023.html"
+      }
+    ],
+    "roles": [
+      {
+        "uid": "27223",
+        "source_id": "27223-S0001",
+        "source_role": "map_or_map_entry",
+        "source_title": "",
+        "verification_status": "",
+        "checked_on": "",
+        "legacy_table": "additional_39",
+        "legacy_row": "794",
+        "change_flag": "0",
+        "change_description": "",
+        "acquisition_method": "unknown",
+        "acquisition_date": ""
+      },
+      {
+        "uid": "27223",
+        "source_id": "27223-S0001",
+        "source_role": "primary",
+        "source_title": "埋蔵文化財／門真市",
+        "verification_status": "本文抽出・暫定",
+        "checked_on": "2026-12-28",
+        "legacy_table": "additional_39",
+        "legacy_row": "794",
+        "change_flag": "0",
+        "change_description": "",
+        "acquisition_method": "unknown",
+        "acquisition_date": ""
+      },
+      {
+        "uid": "27223",
+        "source_id": "27223-S0001",
+        "source_role": "collected_in_reclassification",
+        "source_title": "",
+        "verification_status": "本文抽出・暫定",
+        "checked_on": "",
+        "legacy_table": "reclassified_municipality",
+        "legacy_row": "1137",
+        "change_flag": "0",
+        "change_description": "",
+        "acquisition_method": "unknown",
+        "acquisition_date": ""
+      },
+      {
+        "uid": "27223",
+        "source_id": "27223-S0002",
+        "source_role": "related",
+        "source_title": "",
+        "verification_status": "",
+        "checked_on": "",
+        "legacy_table": "additional_39",
+        "legacy_row": "794",
+        "change_flag": "0",
+        "change_description": "",
+        "acquisition_method": "unknown",
+        "acquisition_date": ""
+      },
+      {
+        "uid": "27223",
+        "source_id": "27223-S0003",
+        "source_role": "prefecture_reference",
+        "source_title": "",
+        "verification_status": "",
+        "checked_on": "",
+        "legacy_table": "additional_39",
+        "legacy_row": "794",
+        "change_flag": "0",
+        "change_description": "",
+        "acquisition_method": "unknown",
+        "acquisition_date": ""
+      },
+      {
+        "uid": "27223",
+        "source_id": "27223-S0004",
+        "source_role": "article93_evidence",
+        "source_title": "",
+        "verification_status": "現行条例確認",
+        "checked_on": "2026-12-29",
+        "legacy_table": "reclassified_municipality",
+        "legacy_row": "1137",
+        "change_flag": "0",
+        "change_description": "",
+        "acquisition_method": "unknown",
+        "acquisition_date": ""
+      }
+    ]
+  },
+  "source_id": "27223-S0001",
+  "review_ref": "a37.1",
+  "reason": "様式名を補足 ",
+  "checked_on": "2026-12-30",
+  "active": [
+    "不動産取引や土木工事を計画される際、「周知の埋蔵文化財包蔵地」に該当しているか確認したい場合は、「周知の埋蔵文化財包蔵地確認依頼書(兼回答書)」に必要事項(様式太枠内)を記入し、依頼場所のわかる地図を添付のうえ、かどま歴史ミュージアム受付かファックス(06-6907-8101)で照会してください。"
+  ]
+}

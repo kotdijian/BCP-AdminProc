@@ -1,0 +1,189 @@
+{
+  "uid": "20219",
+  "base": "68c9e9fe76cf27a27a0dc4992889cb90b8cc2038",
+  "prior": {
+    "text": {
+      "municipality_code": "20219",
+      "municipality_name": "東御市",
+      "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
+      "heading_text": "20219　東御市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "20219　東御市",
+          "url": "https://www.city.tomi.nagano.jp/file/148201.pdf#page=1"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.tomi.nagano.jp/file/148201.pdf#page=1",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：様式等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "埋蔵文化財照会票・協議票"
+        }
+      ]
+    },
+    "observation": {
+      "uid": "20219",
+      "primary_source_id": "20219-S0001",
+      "collected_source_id": "20219-S0001",
+      "additional_check_source_id": "",
+      "primary_title": "東御市　様式等（資料名要確認）",
+      "material_type": "様式等",
+      "original_source_status": "本文抽出・暫定",
+      "reclassification_source_status": "本文抽出・暫定",
+      "checked_on": "2026-12-28",
+      "map_availability_observed": "未確認",
+      "online_map_annotation": "未確認",
+      "map_link_type": "",
+      "contact_location_candidate": "ツ振興課",
+      "online_form": "—",
+      "email": "—",
+      "fax": "—",
+      "phone": "—",
+      "counter": "—",
+      "original_excerpt": "埋蔵文化財照会票・協議票",
+      "reclassification_excerpt": "埋蔵文化財照会票・協議票",
+      "map_excerpt": "",
+      "method_excerpt": "",
+      "original_caveats": "受付・様式・実績等から全件要請を推定しない",
+      "prefecture_information_provision_reclassified": "",
+      "prefecture_label_original": "長野県",
+      "legacy_table": "additional_39",
+      "legacy_row": "506",
+      "pdf_checked_on": "",
+      "pdf_pages": "",
+      "pdf_verification_status": "",
+      "pdf_title": "",
+      "pdf_material_type": "",
+      "change_flag": "0",
+      "change_description": ""
+    },
+    "admin": {
+      "uid": "20219",
+      "municipality_name": "東御市",
+      "municipality_type": "市町村",
+      "prefecture_code": "20",
+      "parent_prefecture_uid": "20000",
+      "article93_1_receiving_authority": "長野県（原則）",
+      "article93_2_instruction_authority": "長野県（原則）",
+      "article93_authority_type": "移譲未確認",
+      "article93_delegation_routing_caveats": "2013年4月から長野市に受理・指示を移譲（市の現行様式で確認）",
+      "article93_verification_status": "未確認",
+      "heritage_department_affiliation": "未確認",
+      "heritage_department_name": "",
+      "heritage_department_caveats": "所属を明示する現行組織資料未確認",
+      "heritage_department_verification_status": "未確認",
+      "checked_on": "2026-12-29"
+    },
+    "sources": [
+      {
+        "uid": "20219",
+        "source_id": "20219-S0001",
+        "url": "https://www.city.tomi.nagano.jp/file/148201.pdf#page=1"
+      },
+      {
+        "uid": "20219",
+        "source_id": "20219-S0002",
+        "url": "https://www.city.tomi.nagano.jp/category/shinseisyo/130576.html"
+      },
+      {
+        "uid": "20219",
+        "source_id": "20219-S0003",
+        "url": "https://www.pref.nagano.lg.jp/bunkashinko/maibun/documents/haakusyu.pdf#page=5"
+      },
+      {
+        "uid": "20219",
+        "source_id": "20219-S0004",
+        "url": "https://www.pref.nagano.lg.jp/kyoiku/kyoiku/goannai/kaigiroku/h25/teireikai/documents/956-11_1.pdf"
+      }
+    ],
+    "roles": [
+      {
+        "uid": "20219",
+        "source_id": "20219-S0001",
+        "source_role": "primary",
+        "source_title": "東御市　様式等（資料名要確認）",
+        "verification_status": "本文抽出・暫定",
+        "checked_on": "2026-12-28",
+        "legacy_table": "additional_39",
+        "legacy_row": "506",
+        "change_flag": "0",
+        "change_description": "",
+        "acquisition_method": "unknown",
+        "acquisition_date": ""
+      },
+      {
+        "uid": "20219",
+        "source_id": "20219-S0001",
+        "source_role": "collected_in_reclassification",
+        "source_title": "",
+        "verification_status": "本文抽出・暫定",
+        "checked_on": "",
+        "legacy_table": "reclassified_municipality",
+        "legacy_row": "849",
+        "change_flag": "0",
+        "change_description": "",
+        "acquisition_method": "unknown",
+        "acquisition_date": ""
+      },
+      {
+        "uid": "20219",
+        "source_id": "20219-S0002",
+        "source_role": "related",
+        "source_title": "",
+        "verification_status": "",
+        "checked_on": "",
+        "legacy_table": "additional_39",
+        "legacy_row": "506",
+        "change_flag": "0",
+        "change_description": "",
+        "acquisition_method": "unknown",
+        "acquisition_date": ""
+      },
+      {
+        "uid": "20219",
+        "source_id": "20219-S0003",
+        "source_role": "prefecture_reference",
+        "source_title": "",
+        "verification_status": "",
+        "checked_on": "",
+        "legacy_table": "additional_39",
+        "legacy_row": "506",
+        "change_flag": "0",
+        "change_description": "",
+        "acquisition_method": "unknown",
+        "acquisition_date": ""
+      },
+      {
+        "uid": "20219",
+        "source_id": "20219-S0004",
+        "source_role": "article93_evidence",
+        "source_title": "",
+        "verification_status": "未確認",
+        "checked_on": "2026-12-29",
+        "legacy_table": "reclassified_municipality",
+        "legacy_row": "849",
+        "change_flag": "0",
+        "change_description": "",
+        "acquisition_method": "unknown",
+        "acquisition_date": ""
+      }
+    ]
+  },
+  "source_id": "20219-S0001",
+  "review_ref": "b31.1",
+  "reason": "表題を修正、担当欄を併記 返信欄は教育課文化財係、情報管理欄・連絡先は文化・スポーツ振興課文化振興係。役割分担未確認。",
+  "checked_on": "2026-12-30",
+  "active": [
+    "埋蔵文化財照会・協議票"
+  ]
+}

@@ -1,0 +1,204 @@
+{
+  "uid": "20388",
+  "base": "68c9e9fe76cf27a27a0dc4992889cb90b8cc2038",
+  "prior": {
+    "text": {
+      "municipality_code": "20388",
+      "municipality_name": "宮田村",
+      "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
+      "heading_text": "20388　宮田村",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "20388　宮田村",
+          "url": "https://www.vill.miyada.nagano.jp/ck/2/files/9316570805a333d47f05ad.pdf#page=1"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.vill.miyada.nagano.jp/ck/2/files/9316570805a333d47f05ad.pdf#page=1",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：PDF"
+        },
+        {
+          "kind": "excerpt",
+          "text": "Bottom-right notice box titled “◆埋蔵文化財包蔵地(遺跡)分布図◆” with heading “宮田村教育委員会からお願い”; it warns that before土木工事 (工場や商店、アパート、住宅などの建設、宅地や農〔後略〕"
+        }
+      ]
+    },
+    "observation": {
+      "uid": "20388",
+      "primary_source_id": "20388-S0001",
+      "collected_source_id": "20388-S0001",
+      "additional_check_source_id": "",
+      "primary_title": "Ａ３遺跡分布図完成版（12500分の１）",
+      "material_type": "PDF",
+      "original_source_status": "本文抽出・暫定",
+      "reclassification_source_status": "本文抽出・暫定",
+      "checked_on": "2026-12-28",
+      "map_availability_observed": "未確認",
+      "online_map_annotation": "未確認",
+      "map_link_type": "",
+      "contact_location_candidate": "宮田村教育委員会",
+      "online_form": "—",
+      "email": "—",
+      "fax": "—",
+      "phone": "—",
+      "counter": "—",
+      "original_excerpt": "Bottom-right notice box titled “◆埋蔵文化財包蔵地(遺跡)分布図◆” with heading “宮田村教育委員会からお願い”; it warns that before土木工事 (工場や商店、アパート、住宅などの建設、宅地や農〔後略〕",
+      "reclassification_excerpt": "Bottom-right notice box titled “◆埋蔵文化財包蔵地(遺跡)分布図◆” with heading “宮田村教育委員会からお願い”; it warns that before土木工事 (工場や商店、アパート、住宅などの建設、宅地や農〔後略〕",
+      "map_excerpt": "",
+      "method_excerpt": "",
+      "original_caveats": "受付・様式・実績等から全件要請を推定しない",
+      "prefecture_information_provision_reclassified": "",
+      "prefecture_label_original": "長野県",
+      "legacy_table": "additional_39",
+      "legacy_row": "527",
+      "pdf_checked_on": "",
+      "pdf_pages": "",
+      "pdf_verification_status": "",
+      "pdf_title": "",
+      "pdf_material_type": "",
+      "change_flag": "0",
+      "change_description": ""
+    },
+    "admin": {
+      "uid": "20388",
+      "municipality_name": "宮田村",
+      "municipality_type": "市町村",
+      "prefecture_code": "20",
+      "parent_prefecture_uid": "20000",
+      "article93_1_receiving_authority": "長野県（原則）",
+      "article93_2_instruction_authority": "長野県（原則）",
+      "article93_authority_type": "移譲未確認",
+      "article93_delegation_routing_caveats": "2013年4月から長野市に受理・指示を移譲（市の現行様式で確認）",
+      "article93_verification_status": "未確認",
+      "heritage_department_affiliation": "教育委員会系",
+      "heritage_department_name": "教育委員会（詳細部局未確認）",
+      "heritage_department_caveats": "既収集照会案内に当該自治体の教育委員会を記載。現在の組織・法的所管は未確認",
+      "heritage_department_verification_status": "既収集記載・暫定",
+      "checked_on": "2026-12-29"
+    },
+    "sources": [
+      {
+        "uid": "20388",
+        "source_id": "20388-S0001",
+        "url": "https://www.vill.miyada.nagano.jp/ck/2/files/9316570805a333d47f05ad.pdf#page=1"
+      },
+      {
+        "uid": "20388",
+        "source_id": "20388-S0002",
+        "url": "https://kankou.vill.miyada.nagano.jp/news/982"
+      },
+      {
+        "uid": "20388",
+        "source_id": "20388-S0003",
+        "url": "https://www.pref.nagano.lg.jp/bunkashinko/maibun/documents/haakusyu.pdf#page=5"
+      },
+      {
+        "uid": "20388",
+        "source_id": "20388-S0004",
+        "url": "https://www.pref.nagano.lg.jp/kyoiku/kyoiku/goannai/kaigiroku/h25/teireikai/documents/956-11_1.pdf"
+      }
+    ],
+    "roles": [
+      {
+        "uid": "20388",
+        "source_id": "20388-S0001",
+        "source_role": "primary",
+        "source_title": "Ａ３遺跡分布図完成版（12500分の１）",
+        "verification_status": "本文抽出・暫定",
+        "checked_on": "2026-12-28",
+        "legacy_table": "additional_39",
+        "legacy_row": "527",
+        "change_flag": "0",
+        "change_description": "",
+        "acquisition_method": "unknown",
+        "acquisition_date": ""
+      },
+      {
+        "uid": "20388",
+        "source_id": "20388-S0001",
+        "source_role": "collected_in_reclassification",
+        "source_title": "",
+        "verification_status": "本文抽出・暫定",
+        "checked_on": "",
+        "legacy_table": "reclassified_municipality",
+        "legacy_row": "870",
+        "change_flag": "0",
+        "change_description": "",
+        "acquisition_method": "unknown",
+        "acquisition_date": ""
+      },
+      {
+        "uid": "20388",
+        "source_id": "20388-S0001",
+        "source_role": "department_evidence",
+        "source_title": "",
+        "verification_status": "既収集記載・暫定",
+        "checked_on": "2026-12-29",
+        "legacy_table": "reclassified_municipality",
+        "legacy_row": "870",
+        "change_flag": "0",
+        "change_description": "",
+        "acquisition_method": "unknown",
+        "acquisition_date": ""
+      },
+      {
+        "uid": "20388",
+        "source_id": "20388-S0002",
+        "source_role": "related",
+        "source_title": "",
+        "verification_status": "",
+        "checked_on": "",
+        "legacy_table": "additional_39",
+        "legacy_row": "527",
+        "change_flag": "0",
+        "change_description": "",
+        "acquisition_method": "unknown",
+        "acquisition_date": ""
+      },
+      {
+        "uid": "20388",
+        "source_id": "20388-S0003",
+        "source_role": "prefecture_reference",
+        "source_title": "",
+        "verification_status": "",
+        "checked_on": "",
+        "legacy_table": "additional_39",
+        "legacy_row": "527",
+        "change_flag": "0",
+        "change_description": "",
+        "acquisition_method": "unknown",
+        "acquisition_date": ""
+      },
+      {
+        "uid": "20388",
+        "source_id": "20388-S0004",
+        "source_role": "article93_evidence",
+        "source_title": "",
+        "verification_status": "未確認",
+        "checked_on": "2026-12-29",
+        "legacy_table": "reclassified_municipality",
+        "legacy_row": "870",
+        "change_flag": "0",
+        "change_description": "",
+        "acquisition_method": "unknown",
+        "acquisition_date": ""
+      }
+    ]
+  },
+  "source_id": "20388-S0001",
+  "review_ref": "a69.1",
+  "reason": "原文を追加、英語説明は注記へ 村教委のお願い。図の発行日不詳。該当時の手続。英語説明は履歴に隔離。",
+  "checked_on": "2026-12-30",
+  "active": [
+    "周知の埋蔵文化財包蔵地（遺跡）で土木工事（工場や商店、アパート、住宅などの建設、宅地や農地の造成など）をするときは、あらかじめ市町村教育委員会へ届を提出することが義務づけられています。",
+    "該当する場合は、教育委員会へお問い合わせの上、手続きをしてくださるようお願いします。"
+  ]
+}

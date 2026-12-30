@@ -578,9 +578,26 @@
         },
         {
           "kind": "excerpt",
-          "text": "埋蔵文化財照会票・協議票"
+          "text": "埋蔵文化財照会・協議票",
+          "source_id": "20219-S0001",
+          "links": [
+            {
+              "text": "埋蔵文化財照会・協議票",
+              "url": "https://www.city.tomi.nagano.jp/file/148201.pdf#page=1"
+            }
+          ]
+        },
+        {
+          "kind": "note",
+          "text": "表題を修正、担当欄を併記 返信欄は教育課文化財係、情報管理欄・連絡先は文化・スポーツ振興課文化振興係。役割分担未確認。"
         }
-      ]
+      ],
+      "revision": {
+        "batch": "EDIT79-20261230-02",
+        "checked_on": "2026-12-30",
+        "history": "SourceMetadata/recheck_517/EDIT79-20261230-02/20219.json",
+        "source_id": "20219-S0001"
+      }
     },
     {
       "municipality_code": "20220",
@@ -1201,7 +1218,7 @@
       "source_catalog": {
         "collected_url": "https://www.vill.miyada.nagano.jp/ck/2/files/9316570805a333d47f05ad.pdf#page=1",
         "additional_check_url": null,
-        "source_status": "本文抽出・暫定"
+        "source_status": "該当箇所確認"
       },
       "paragraphs": [
         {
@@ -1210,9 +1227,37 @@
         },
         {
           "kind": "excerpt",
-          "text": "Bottom-right notice box titled “◆埋蔵文化財包蔵地(遺跡)分布図◆” with heading “宮田村教育委員会からお願い”; it warns that before土木工事 (工場や商店、アパート、住宅などの建設、宅地や農〔後略〕"
+          "text": "周知の埋蔵文化財包蔵地（遺跡）で土木工事（工場や商店、アパート、住宅などの建設、宅地や農地の造成など）をするときは、あらかじめ市町村教育委員会へ届を提出することが義務づけられています。",
+          "source_id": "20388-S0001",
+          "links": [
+            {
+              "text": "Ａ３遺跡分布図完成版（12500分の１）",
+              "url": "https://www.vill.miyada.nagano.jp/ck/2/files/9316570805a333d47f05ad.pdf#page=1"
+            }
+          ]
+        },
+        {
+          "kind": "excerpt",
+          "text": "該当する場合は、教育委員会へお問い合わせの上、手続きをしてくださるようお願いします。",
+          "source_id": "20388-S0001",
+          "links": [
+            {
+              "text": "Ａ３遺跡分布図完成版（12500分の１）",
+              "url": "https://www.vill.miyada.nagano.jp/ck/2/files/9316570805a333d47f05ad.pdf#page=1"
+            }
+          ]
+        },
+        {
+          "kind": "note",
+          "text": "原文を追加、英語説明は注記へ 村教委のお願い。図の発行日不詳。該当時の手続。英語説明は履歴に隔離。"
         }
-      ]
+      ],
+      "revision": {
+        "batch": "EDIT79-20261230-02",
+        "checked_on": "2026-12-30",
+        "history": "SourceMetadata/recheck_517/EDIT79-20261230-02/20388.json",
+        "source_id": "20388-S0001"
+      }
     },
     {
       "municipality_code": "20402",

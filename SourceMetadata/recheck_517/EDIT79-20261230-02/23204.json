@@ -1,0 +1,192 @@
+{
+  "uid": "23204",
+  "base": "68c9e9fe76cf27a27a0dc4992889cb90b8cc2038",
+  "prior": {
+    "text": {
+      "municipality_code": "23204",
+      "municipality_name": "瀬戸市",
+      "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
+      "heading_text": "23204　瀬戸市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "23204　瀬戸市",
+          "url": "https://www.city.seto.aichi.jp/bunya/maizoubunkazai.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.seto.aichi.jp/bunya/maizoubunkazai.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "〔前略〕の確認は令和7年11月30日まではファックス、来庁で受け付けますが、令和7年12月1日からはファックスの対応を廃止し、来庁及びあいち電子申請システムでの受け付けに移行します。いずれにおいても、照会地の場所と範囲が分かるように印を記入した地図をご用意ください。"
+        }
+      ]
+    },
+    "observation": {
+      "uid": "23204",
+      "primary_source_id": "23204-S0001",
+      "collected_source_id": "23204-S0001",
+      "additional_check_source_id": "",
+      "primary_title": "埋蔵文化財 | 瀬戸市",
+      "material_type": "案内等",
+      "original_source_status": "本文抽出・暫定",
+      "reclassification_source_status": "本文抽出・暫定",
+      "checked_on": "2026-12-28",
+      "map_availability_observed": "窓口等閲覧の記載",
+      "online_map_annotation": "未確認",
+      "map_link_type": "",
+      "contact_location_candidate": "必ず事前に瀬戸市文化課",
+      "online_form": "要注意",
+      "email": "—",
+      "fax": "要注意",
+      "phone": "要注意",
+      "counter": "要注意",
+      "original_excerpt": "〔前略〕の確認は令和7年11月30日まではファックス、来庁で受け付けますが、令和7年12月1日からはファックスの対応を廃止し、来庁及びあいち電子申請システムでの受け付けに移行します。いずれにおいても、照会地の場所と範囲が分かるように印を記入した地図をご用意ください。",
+      "reclassification_excerpt": "〔前略〕の確認は令和7年11月30日まではファックス、来庁で受け付けますが、令和7年12月1日からはファックスの対応を廃止し、来庁及びあいち電子申請システムでの受け付けに移行します。いずれにおいても、照会地の場所と範囲が分かるように印を記入した地図をご用意ください。",
+      "map_excerpt": "本庁都市計画課や瀬戸市図書館で遺跡地図を閲覧することはできます（有無照会の回答はできません）。",
+      "method_excerpt": "文化財包蔵地の確認は令和7年11月30日まではファックス、来庁で受け付けますが、令和7年12月1日からはファックスの対応を廃止し、来庁及びあいち電子申請システムでの受け付けに移行します。 ／ お問い合わせの場所を正確に把握するため、電話での受け付けは行っておりません。",
+      "original_caveats": "図書館等で閲覧可。照会への回答は別窓口",
+      "prefecture_information_provision_reclassified": "",
+      "prefecture_label_original": "愛知県",
+      "legacy_table": "additional_39",
+      "legacy_row": "647",
+      "pdf_checked_on": "",
+      "pdf_pages": "",
+      "pdf_verification_status": "",
+      "pdf_title": "",
+      "pdf_material_type": "",
+      "change_flag": "0",
+      "change_description": ""
+    },
+    "admin": {
+      "uid": "23204",
+      "municipality_name": "瀬戸市",
+      "municipality_type": "市町村",
+      "prefecture_code": "23",
+      "parent_prefecture_uid": "23000",
+      "article93_1_receiving_authority": "愛知県（原則）",
+      "article93_2_instruction_authority": "愛知県（原則）",
+      "article93_authority_type": "移譲未確認",
+      "article93_delegation_routing_caveats": "施行令5条2項の原則のみ。都道府県の特例・市町村案内による個別確認が必要",
+      "article93_verification_status": "未確認",
+      "heritage_department_affiliation": "未確認",
+      "heritage_department_name": "",
+      "heritage_department_caveats": "所属を明示する現行組織資料未確認",
+      "heritage_department_verification_status": "未確認",
+      "checked_on": "2026-12-29"
+    },
+    "sources": [
+      {
+        "uid": "23204",
+        "source_id": "23204-S0001",
+        "url": "https://www.city.seto.aichi.jp/bunya/maizoubunkazai.html"
+      },
+      {
+        "uid": "23204",
+        "source_id": "23204-S0002",
+        "url": "https://www.city.seto.aichi.jp/docs/2010/11/10/00022/index.html"
+      },
+      {
+        "uid": "23204",
+        "source_id": "23204-S0003",
+        "url": "https://maps.pref.aichi.jp/map/view/map.jsp?mid=20055"
+      },
+      {
+        "uid": "23204",
+        "source_id": "23204-S0004",
+        "url": "https://laws.e-gov.go.jp/law/350CO0000000267/"
+      }
+    ],
+    "roles": [
+      {
+        "uid": "23204",
+        "source_id": "23204-S0001",
+        "source_role": "primary",
+        "source_title": "埋蔵文化財 | 瀬戸市",
+        "verification_status": "本文抽出・暫定",
+        "checked_on": "2026-12-28",
+        "legacy_table": "additional_39",
+        "legacy_row": "647",
+        "change_flag": "0",
+        "change_description": "",
+        "acquisition_method": "unknown",
+        "acquisition_date": ""
+      },
+      {
+        "uid": "23204",
+        "source_id": "23204-S0001",
+        "source_role": "collected_in_reclassification",
+        "source_title": "",
+        "verification_status": "本文抽出・暫定",
+        "checked_on": "",
+        "legacy_table": "reclassified_municipality",
+        "legacy_row": "990",
+        "change_flag": "0",
+        "change_description": "",
+        "acquisition_method": "unknown",
+        "acquisition_date": ""
+      },
+      {
+        "uid": "23204",
+        "source_id": "23204-S0002",
+        "source_role": "related",
+        "source_title": "",
+        "verification_status": "",
+        "checked_on": "",
+        "legacy_table": "additional_39",
+        "legacy_row": "647",
+        "change_flag": "0",
+        "change_description": "",
+        "acquisition_method": "unknown",
+        "acquisition_date": ""
+      },
+      {
+        "uid": "23204",
+        "source_id": "23204-S0003",
+        "source_role": "prefecture_reference",
+        "source_title": "",
+        "verification_status": "",
+        "checked_on": "",
+        "legacy_table": "additional_39",
+        "legacy_row": "647",
+        "change_flag": "0",
+        "change_description": "",
+        "acquisition_method": "unknown",
+        "acquisition_date": ""
+      },
+      {
+        "uid": "23204",
+        "source_id": "23204-S0004",
+        "source_role": "article93_evidence",
+        "source_title": "",
+        "verification_status": "未確認",
+        "checked_on": "2026-12-29",
+        "legacy_table": "reclassified_municipality",
+        "legacy_row": "990",
+        "change_flag": "0",
+        "change_description": "",
+        "acquisition_method": "unknown",
+        "acquisition_date": ""
+      }
+    ]
+  },
+  "source_id": "23204-S0001",
+  "review_ref": "a33.3",
+  "reason": "全掘削時の連絡と届出条件を分離追記 ",
+  "checked_on": "2026-12-30",
+  "active": [
+    "市内で掘削を伴う工事を行う際は、必ず事前に瀬戸市文化課までご連絡ください。",
+    "該当の有無は【72†マップあいち†maps.pref.aichi.jp】を参考にして下さい。事業地が埋蔵文化財（マップあいち地図中の青丸と青い網掛け部分）から100m以上離れているなど、埋蔵文化財包蔵地範囲外の場合は、文化財保護法第93・94条に基づく事前の届出は不要です。ただし、土木工事によって新たに埋蔵文化財を発見した場合は、瀬戸市文化課文化財係（TEL：0561-84-1740）までご連絡ください。",
+    "文化財包蔵地である可能性がある場合は、当課までご確認をお願いします。文化財包蔵地の確認は令和7年11月30日まではファックス、来庁で受け付けますが、令和7年12月1日からはファックスの対応を廃止し、来庁及びあいち電子申請システムでの受け付けに移行します。いずれにおいても、照会地の場所と範囲が分かるように印を記入した地図をご用意ください。",
+    "お問い合わせの場所を正確に把握するため、電話での受け付けは行っておりません。"
+  ]
+}

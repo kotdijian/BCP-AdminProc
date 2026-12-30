@@ -333,8 +333,34 @@
         {
           "kind": "excerpt",
           "text": "埋蔵文化財包蔵地該当の照会"
+        },
+        {
+          "kind": "source_title",
+          "text": "土木工事を計画されたら，教育委員会にお問い合わせください！",
+          "source_id": "34210-S0004"
+        },
+        {
+          "kind": "excerpt",
+          "text": "土木工事を計画された場合，まずは計画地が「周知の埋蔵文化財包蔵地」に該当しているかどうか照会いただき，その後所定の手続きを行ってください。",
+          "source_id": "34210-S0004",
+          "links": [
+            {
+              "text": "土木工事を計画されたら，教育委員会にお問い合わせください！",
+              "url": "https://www.city.shobara.hiroshima.jp/main/files/arche_process.pdf#page=2"
+            }
+          ]
+        },
+        {
+          "kind": "note",
+          "text": "p.1の照会指示を追加 p.1本文。p.2図の照合は保留。"
         }
-      ]
+      ],
+      "revision": {
+        "batch": "EDIT79-20261230-02",
+        "checked_on": "2026-12-30",
+        "history": "SourceMetadata/recheck_517/EDIT79-20261230-02/34210.json",
+        "source_id": "34210-S0004"
+      }
     },
     {
       "municipality_code": "34211",
