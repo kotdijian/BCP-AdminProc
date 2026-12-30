@@ -1,0 +1,190 @@
+{
+  "uid": "27362",
+  "base": "68c9e9fe76cf27a27a0dc4992889cb90b8cc2038",
+  "prior": {
+    "text": {
+      "municipality_code": "27362",
+      "municipality_name": "田尻町",
+      "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
+      "heading_text": "27362　田尻町",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "27362　田尻町",
+          "url": "https://www.town.tajiri.osaka.jp/material/files/group/5/61356928.pdf#page=20"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.town.tajiri.osaka.jp/material/files/group/5/61356928.pdf#page=20",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：PDF"
+        },
+        {
+          "kind": "excerpt",
+          "text": "なお、遺跡の詳しい場所や届出等の手続きについては次の問合せ先までお問い合わせください。"
+        }
+      ]
+    },
+    "observation": {
+      "uid": "27362",
+      "primary_source_id": "27362-S0001",
+      "collected_source_id": "27362-S0001",
+      "additional_check_source_id": "",
+      "primary_title": "11月1日～11月7日は文化財保護強調週間",
+      "material_type": "PDF",
+      "original_source_status": "本文抽出・暫定",
+      "reclassification_source_status": "本文抽出・暫定",
+      "checked_on": "2026-12-28",
+      "map_availability_observed": "図の記載・媒体要確認",
+      "online_map_annotation": "未確認",
+      "map_link_type": "",
+      "contact_location_candidate": "社会教育課",
+      "online_form": "—",
+      "email": "—",
+      "fax": "—",
+      "phone": "—",
+      "counter": "—",
+      "original_excerpt": "なお、遺跡の詳しい場所や届出等の手続きについては次の問合せ先までお問い合わせください。",
+      "reclassification_excerpt": "なお、遺跡の詳しい場所や届出等の手続きについては次の問合せ先までお問い合わせください。",
+      "map_excerpt": "田尻町周辺の遺跡地図",
+      "method_excerpt": "",
+      "original_caveats": "詳細・不明等",
+      "prefecture_information_provision_reclassified": "",
+      "prefecture_label_original": "大阪府",
+      "legacy_table": "additional_39",
+      "legacy_row": "809",
+      "pdf_checked_on": "",
+      "pdf_pages": "",
+      "pdf_verification_status": "",
+      "pdf_title": "",
+      "pdf_material_type": "",
+      "change_flag": "0",
+      "change_description": ""
+    },
+    "admin": {
+      "uid": "27362",
+      "municipality_name": "田尻町",
+      "municipality_type": "市町村",
+      "prefecture_code": "27",
+      "parent_prefecture_uid": "27000",
+      "article93_1_receiving_authority": "田尻町",
+      "article93_2_instruction_authority": "大阪府",
+      "article93_authority_type": "受理・指示通知のみ",
+      "article93_delegation_routing_caveats": "第2条2～5項：政令指定市以外全市町村に届出受理・指示の通知。指示そのものは移譲されていない",
+      "article93_verification_status": "現行条例確認",
+      "heritage_department_affiliation": "未確認",
+      "heritage_department_name": "",
+      "heritage_department_caveats": "所属を明示する現行組織資料未確認",
+      "heritage_department_verification_status": "未確認",
+      "checked_on": "2026-12-29"
+    },
+    "sources": [
+      {
+        "uid": "27362",
+        "source_id": "27362-S0001",
+        "url": "https://www.town.tajiri.osaka.jp/material/files/group/5/61356928.pdf#page=20"
+      },
+      {
+        "uid": "27362",
+        "source_id": "27362-S0002",
+        "url": "https://www.town.tajiri.osaka.jp/material/files/group/17/kaihatusidou2.pdf#page=4"
+      },
+      {
+        "uid": "27362",
+        "source_id": "27362-S0003",
+        "url": "https://www.pref.osaka.lg.jp/documents/11437/maizou_kijun.pdf#page=2"
+      },
+      {
+        "uid": "27362",
+        "source_id": "27362-S0004",
+        "url": "https://www.pref.osaka.lg.jp/houbun/reiki/reiki_honbun/k201RG00001023.html"
+      }
+    ],
+    "roles": [
+      {
+        "uid": "27362",
+        "source_id": "27362-S0001",
+        "source_role": "primary",
+        "source_title": "11月1日～11月7日は文化財保護強調週間",
+        "verification_status": "本文抽出・暫定",
+        "checked_on": "2026-12-28",
+        "legacy_table": "additional_39",
+        "legacy_row": "809",
+        "change_flag": "0",
+        "change_description": "",
+        "acquisition_method": "unknown",
+        "acquisition_date": ""
+      },
+      {
+        "uid": "27362",
+        "source_id": "27362-S0001",
+        "source_role": "collected_in_reclassification",
+        "source_title": "",
+        "verification_status": "本文抽出・暫定",
+        "checked_on": "",
+        "legacy_table": "reclassified_municipality",
+        "legacy_row": "1152",
+        "change_flag": "0",
+        "change_description": "",
+        "acquisition_method": "unknown",
+        "acquisition_date": ""
+      },
+      {
+        "uid": "27362",
+        "source_id": "27362-S0002",
+        "source_role": "related",
+        "source_title": "",
+        "verification_status": "",
+        "checked_on": "",
+        "legacy_table": "additional_39",
+        "legacy_row": "809",
+        "change_flag": "0",
+        "change_description": "",
+        "acquisition_method": "unknown",
+        "acquisition_date": ""
+      },
+      {
+        "uid": "27362",
+        "source_id": "27362-S0003",
+        "source_role": "prefecture_reference",
+        "source_title": "",
+        "verification_status": "",
+        "checked_on": "",
+        "legacy_table": "additional_39",
+        "legacy_row": "809",
+        "change_flag": "0",
+        "change_description": "",
+        "acquisition_method": "unknown",
+        "acquisition_date": ""
+      },
+      {
+        "uid": "27362",
+        "source_id": "27362-S0004",
+        "source_role": "article93_evidence",
+        "source_title": "",
+        "verification_status": "現行条例確認",
+        "checked_on": "2026-12-29",
+        "legacy_table": "reclassified_municipality",
+        "legacy_row": "1152",
+        "change_flag": "0",
+        "change_description": "",
+        "acquisition_method": "unknown",
+        "acquisition_date": ""
+      }
+    ]
+  },
+  "source_id": "27362-S0005",
+  "review_ref": "o18.4//1371",
+  "reason": "2017年の記載に時点を付し2022年以降の町広報を追加。協議条項の扱いと町の個別規約本文は未確定。 2017年の初回資料と2023年11月町広報p.26を区別。 泉佐野市生活産業部文化財課分室。2017年11月町広報は社会教育課。開発指導要綱第11条は包蔵地・周辺の開発時に教育委員会と協議。2022年広報657号は3月31日まで自団体、4月1日から泉佐野市教委分室。2022・2023年11月号も遺跡の場所・届出の問い先を泉佐野市に変更。",
+  "checked_on": "2026-12-30",
+  "active": [
+    "なお、遺跡の詳しい場所や届出等の手続きについては次の問合せ先までお問い合わせください。",
+    "なお、遺跡の詳しい場所や届出等の手続きについては下記までお問合せください。令和４年４月より町内の埋蔵文化財関係の窓口は泉佐野市で実施しています。"
+  ]
+}

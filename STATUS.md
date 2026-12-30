@@ -283,3 +283,7 @@ A4の調査は10件完了。うち4件を手動確認対象に移したため、
 ## M34-20261230-04　手動取得13資料を精査、大口町の事前協議記載例を採録
 
 [処理記録](SourceMetadata/recheck_517/M34-20261230-04/plan.json)　[大口町](SourceMetadata/recheck_517/M34-20261230-04/23361.json)は1自治体1抜粋（23361-S0004）。愛別町・東洋町・美浜町は提供資料の範囲で採録なし。
+
+## 2026-12-30　校訂反映済み
+
+[第1回10件](SourceMetadata/recheck_517/EDIT79-20261230-01/changes.csv)・[第2回9件](SourceMetadata/recheck_517/EDIT79-20261230-02/changes.csv)・[第3回6市町](SourceMetadata/recheck_517/EDIT79-20261230-03/changes.csv)。実質差2、形式差13、判定不能のうち独立した補足4、大阪6。旧版の判定保留は維持。原文抜粋は差引27件増、収録1,364自治体のまま。517件の対象外。分類・手動作業表に変更なし。[委託関係](AdminMetadata/delegations.csv)と[受託部局履歴](AdminMetadata/delegation_history.csv)を追加。田尻町の規約細目・泉南市の規約案と最終条文の同一性は未確認。

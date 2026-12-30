@@ -1,0 +1,206 @@
+{
+  "uid": "27213",
+  "base": "68c9e9fe76cf27a27a0dc4992889cb90b8cc2038",
+  "prior": {
+    "text": {
+      "municipality_code": "27213",
+      "municipality_name": "泉佐野市",
+      "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
+      "heading_text": "27213　泉佐野市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "27213　泉佐野市",
+          "url": "https://www.city.izumisano.lg.jp/kakuka/seikatsu/bunkazai/shinseisyo/bunkazai_todokede.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.izumisano.lg.jp/kakuka/seikatsu/bunkazai/shinseisyo/bunkazai_todokede.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "下記の「埋蔵文化財包蔵地等照会受付表」を印刷し、必要事項を記入の上、工事予定地の位置図（地図）を添えて、文化財課 分室（泉州南埋蔵文化財広域事務所）へファックス送信してください。"
+        }
+      ]
+    },
+    "observation": {
+      "uid": "27213",
+      "primary_source_id": "27213-S0001",
+      "collected_source_id": "27213-S0001",
+      "additional_check_source_id": "",
+      "primary_title": "開発等に伴う埋蔵文化財の届出等について／泉佐野市",
+      "material_type": "案内等",
+      "original_source_status": "本文抽出・暫定",
+      "reclassification_source_status": "本文抽出・暫定",
+      "checked_on": "2026-12-28",
+      "map_availability_observed": "未確認",
+      "online_map_annotation": "未確認",
+      "map_link_type": "",
+      "contact_location_candidate": "文化財課",
+      "online_form": "—",
+      "email": "—",
+      "fax": "△",
+      "phone": "—",
+      "counter": "△",
+      "original_excerpt": "下記の「埋蔵文化財包蔵地等照会受付表」を印刷し、必要事項を記入の上、工事予定地の位置図（地図）を添えて、文化財課 分室（泉州南埋蔵文化財広域事務所）へファックス送信してください。",
+      "reclassification_excerpt": "下記の「埋蔵文化財包蔵地等照会受付表」を印刷し、必要事項を記入の上、工事予定地の位置図（地図）を添えて、文化財課 分室（泉州南埋蔵文化財広域事務所）へファックス送信してください。",
+      "map_excerpt": "",
+      "method_excerpt": "埋蔵文化財包蔵地の確認は、ホームページ及びファックス等で行うことができます。 ／ 3．窓口での確認",
+      "original_caveats": "抜粋の前後と適用条件を参照",
+      "prefecture_information_provision_reclassified": "",
+      "prefecture_label_original": "大阪府",
+      "legacy_table": "additional_39",
+      "legacy_row": "784",
+      "pdf_checked_on": "",
+      "pdf_pages": "",
+      "pdf_verification_status": "",
+      "pdf_title": "",
+      "pdf_material_type": "",
+      "change_flag": "0",
+      "change_description": ""
+    },
+    "admin": {
+      "uid": "27213",
+      "municipality_name": "泉佐野市",
+      "municipality_type": "市町村",
+      "prefecture_code": "27",
+      "parent_prefecture_uid": "27000",
+      "article93_1_receiving_authority": "泉佐野市",
+      "article93_2_instruction_authority": "大阪府",
+      "article93_authority_type": "受理・指示通知のみ",
+      "article93_delegation_routing_caveats": "第2条2～5項：政令指定市以外全市町村に届出受理・指示の通知。指示そのものは移譲されていない",
+      "article93_verification_status": "現行条例確認",
+      "heritage_department_affiliation": "教育委員会系",
+      "heritage_department_name": "教育委員会 文化財保護課",
+      "heritage_department_caveats": "公式ページから部局階層を機械抽出（原文再照合が必要）",
+      "heritage_department_verification_status": "公式資料・機械抽出暫定",
+      "checked_on": "2026-12-29"
+    },
+    "sources": [
+      {
+        "uid": "27213",
+        "source_id": "27213-S0001",
+        "url": "https://www.city.izumisano.lg.jp/kakuka/seikatsu/bunkazai/shinseisyo/bunkazai_todokede.html"
+      },
+      {
+        "uid": "27213",
+        "source_id": "27213-S0002",
+        "url": "https://www.city.izumisano.lg.jp/material/files/group/45/maibun_syoukain.pdf#page=1"
+      },
+      {
+        "uid": "27213",
+        "source_id": "27213-S0003",
+        "url": "https://www.pref.osaka.lg.jp/documents/11437/maizou_kijun.pdf#page=2"
+      },
+      {
+        "uid": "27213",
+        "source_id": "27213-S0004",
+        "url": "https://www.pref.osaka.lg.jp/houbun/reiki/reiki_honbun/k201RG00001023.html"
+      }
+    ],
+    "roles": [
+      {
+        "uid": "27213",
+        "source_id": "27213-S0001",
+        "source_role": "primary",
+        "source_title": "開発等に伴う埋蔵文化財の届出等について／泉佐野市",
+        "verification_status": "本文抽出・暫定",
+        "checked_on": "2026-12-28",
+        "legacy_table": "additional_39",
+        "legacy_row": "784",
+        "change_flag": "0",
+        "change_description": "",
+        "acquisition_method": "unknown",
+        "acquisition_date": ""
+      },
+      {
+        "uid": "27213",
+        "source_id": "27213-S0001",
+        "source_role": "collected_in_reclassification",
+        "source_title": "",
+        "verification_status": "本文抽出・暫定",
+        "checked_on": "",
+        "legacy_table": "reclassified_municipality",
+        "legacy_row": "1127",
+        "change_flag": "0",
+        "change_description": "",
+        "acquisition_method": "unknown",
+        "acquisition_date": ""
+      },
+      {
+        "uid": "27213",
+        "source_id": "27213-S0002",
+        "source_role": "related",
+        "source_title": "",
+        "verification_status": "",
+        "checked_on": "",
+        "legacy_table": "additional_39",
+        "legacy_row": "784",
+        "change_flag": "0",
+        "change_description": "",
+        "acquisition_method": "unknown",
+        "acquisition_date": ""
+      },
+      {
+        "uid": "27213",
+        "source_id": "27213-S0002",
+        "source_role": "department_evidence",
+        "source_title": "",
+        "verification_status": "公式資料・機械抽出暫定",
+        "checked_on": "2026-12-29",
+        "legacy_table": "reclassified_municipality",
+        "legacy_row": "1127",
+        "change_flag": "0",
+        "change_description": "",
+        "acquisition_method": "unknown",
+        "acquisition_date": ""
+      },
+      {
+        "uid": "27213",
+        "source_id": "27213-S0003",
+        "source_role": "prefecture_reference",
+        "source_title": "",
+        "verification_status": "",
+        "checked_on": "",
+        "legacy_table": "additional_39",
+        "legacy_row": "784",
+        "change_flag": "0",
+        "change_description": "",
+        "acquisition_method": "unknown",
+        "acquisition_date": ""
+      },
+      {
+        "uid": "27213",
+        "source_id": "27213-S0004",
+        "source_role": "article93_evidence",
+        "source_title": "",
+        "verification_status": "現行条例確認",
+        "checked_on": "2026-12-29",
+        "legacy_table": "reclassified_municipality",
+        "legacy_row": "1127",
+        "change_flag": "0",
+        "change_description": "",
+        "acquisition_method": "unknown",
+        "acquisition_date": ""
+      }
+    ]
+  },
+  "source_id": "27213-S0001",
+  "review_ref": "o10.1",
+  "reason": "FAXだけの初回にGIS・窓口と市固有の条件を追加。本文に文化財保護課が一部残る。3団体への市要綱の一律適用は留保。 GISと500㎡超の試掘依頼は自市の条件。委託元への適用は未確認。 泉佐野市生活産業部文化財課分室。2021年会議で事務委託方式を説明。2022年4月に泉南市・阪南市・田尻町の3団体から受託。2026年4月1日市長部局へ移管。4月7日更新案内は市GIS・位置図付FAX・来所。市要綱11条は包蔵地外500㎡超で試掘調査依頼書。",
+  "checked_on": "2026-12-30",
+  "active": [
+    "泉佐野市ホームページの『泉佐野市地図情報システム』をご利用下さい。",
+    "下記の「埋蔵文化財包蔵地等照会受付表」を印刷し、必要事項を記入の上、工事予定地の位置図（地図）を添えて、文化財課 分室（泉州南埋蔵文化財広域事務所）へファックス送信してください。",
+    "文化財課 分室（泉州南埋蔵文化財広域事務所）までお越しください。",
+    "2．「周知の埋蔵文化財包蔵地」（遺跡）外の場合\n開発面積（敷地面積）が500平方メートルを超える場合は、「泉佐野市開発指導要綱」第11条に基づき、試掘調査依頼書の提出が必要です（工事着手の60日前までに提出が必要です）。"
+  ]
+}

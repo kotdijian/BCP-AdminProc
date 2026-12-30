@@ -1,0 +1,226 @@
+{
+  "uid": "27202",
+  "base": "68c9e9fe76cf27a27a0dc4992889cb90b8cc2038",
+  "prior": {
+    "text": {
+      "municipality_code": "27202",
+      "municipality_name": "岸和田市",
+      "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
+      "heading_text": "27202　岸和田市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "27202　岸和田市",
+          "url": "https://www.city.kishiwada.lg.jp/page/70-maibun-syoukai.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.kishiwada.lg.jp/page/70-maibun-syoukai.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "内容 | 開発・譲渡・購入・その他に際して、その土地が「周知の埋蔵文化財包蔵地（遺跡）」に入っているかどうか不明な場合に照会ください。"
+        }
+      ]
+    },
+    "observation": {
+      "uid": "27202",
+      "primary_source_id": "27202-S0001",
+      "collected_source_id": "27202-S0001",
+      "additional_check_source_id": "",
+      "primary_title": "「周知の埋蔵文化財包蔵地」等の照会について - 岸和田市公式ウェブサイト（生涯学習部郷土文化課）",
+      "material_type": "案内等",
+      "original_source_status": "本文抽出・暫定",
+      "reclassification_source_status": "本文抽出・暫定",
+      "checked_on": "2026-12-28",
+      "map_availability_observed": "Web図の記載候補",
+      "online_map_annotation": "案内候補",
+      "map_link_type": "",
+      "contact_location_candidate": "岸和田市教育委員会郷土文化課",
+      "online_form": "—",
+      "email": "—",
+      "fax": "候補",
+      "phone": "要注意",
+      "counter": "候補",
+      "original_excerpt": "内容 | 開発・譲渡・購入・その他に際して、その土地が「周知の埋蔵文化財包蔵地（遺跡）」に入っているかどうか不明な場合に照会ください。",
+      "reclassification_excerpt": "内容 | 開発・譲渡・購入・その他に際して、その土地が「周知の埋蔵文化財包蔵地（遺跡）」に入っているかどうか不明な場合に照会ください。",
+      "map_excerpt": "埋蔵文化財の地図情報がインターネットで閲覧できます",
+      "method_excerpt": "埋蔵文化財の遺跡範囲について判断が難しい場合は、こちらで確認させていただきますので、恐れ入りますが直接窓口までお越しいただくか、ファクスでお問合せください。 ／ お電話でのお問い合わせは、不確かな場合があるため対応できませんので、ご了承ください。",
+      "original_caveats": "詳細・不明等",
+      "prefecture_information_provision_reclassified": "",
+      "prefecture_label_original": "大阪府",
+      "legacy_table": "additional_39",
+      "legacy_row": "773",
+      "pdf_checked_on": "",
+      "pdf_pages": "",
+      "pdf_verification_status": "",
+      "pdf_title": "",
+      "pdf_material_type": "",
+      "change_flag": "0",
+      "change_description": ""
+    },
+    "admin": {
+      "uid": "27202",
+      "municipality_name": "岸和田市",
+      "municipality_type": "市町村",
+      "prefecture_code": "27",
+      "parent_prefecture_uid": "27000",
+      "article93_1_receiving_authority": "岸和田市",
+      "article93_2_instruction_authority": "大阪府",
+      "article93_authority_type": "受理・指示通知のみ",
+      "article93_delegation_routing_caveats": "第2条2～5項：政令指定市以外全市町村に届出受理・指示の通知。指示そのものは移譲されていない",
+      "article93_verification_status": "現行条例確認",
+      "heritage_department_affiliation": "教育委員会系",
+      "heritage_department_name": "教育委員会郷土文化課文化財担当",
+      "heritage_department_caveats": "公式ページから部局階層を機械抽出（原文再照合が必要）",
+      "heritage_department_verification_status": "公式資料・機械抽出暫定",
+      "checked_on": "2026-12-29"
+    },
+    "sources": [
+      {
+        "uid": "27202",
+        "source_id": "27202-S0001",
+        "url": "https://www.city.kishiwada.lg.jp/page/70-maibun-syoukai.html"
+      },
+      {
+        "uid": "27202",
+        "source_id": "27202-S0002",
+        "url": "https://www.city.kishiwada.lg.jp/page/70-maibun-todokede.html"
+      },
+      {
+        "uid": "27202",
+        "source_id": "27202-S0003",
+        "url": "https://www.pref.osaka.lg.jp/documents/11437/maizou_kijun.pdf#page=2"
+      },
+      {
+        "uid": "27202",
+        "source_id": "27202-S0004",
+        "url": "https://www.pref.osaka.lg.jp/houbun/reiki/reiki_honbun/k201RG00001023.html"
+      },
+      {
+        "uid": "27202",
+        "source_id": "27202-S0005",
+        "url": "https://www.city.kishiwada.lg.jp/page/matinetto202610.html"
+      }
+    ],
+    "roles": [
+      {
+        "uid": "27202",
+        "source_id": "27202-S0001",
+        "source_role": "map_or_map_entry",
+        "source_title": "",
+        "verification_status": "",
+        "checked_on": "",
+        "legacy_table": "additional_39",
+        "legacy_row": "773",
+        "change_flag": "0",
+        "change_description": "",
+        "acquisition_method": "unknown",
+        "acquisition_date": ""
+      },
+      {
+        "uid": "27202",
+        "source_id": "27202-S0001",
+        "source_role": "primary",
+        "source_title": "「周知の埋蔵文化財包蔵地」等の照会について - 岸和田市公式ウェブサイト（生涯学習部郷土文化課）",
+        "verification_status": "本文抽出・暫定",
+        "checked_on": "2026-12-28",
+        "legacy_table": "additional_39",
+        "legacy_row": "773",
+        "change_flag": "0",
+        "change_description": "",
+        "acquisition_method": "unknown",
+        "acquisition_date": ""
+      },
+      {
+        "uid": "27202",
+        "source_id": "27202-S0001",
+        "source_role": "collected_in_reclassification",
+        "source_title": "",
+        "verification_status": "本文抽出・暫定",
+        "checked_on": "",
+        "legacy_table": "reclassified_municipality",
+        "legacy_row": "1116",
+        "change_flag": "0",
+        "change_description": "",
+        "acquisition_method": "unknown",
+        "acquisition_date": ""
+      },
+      {
+        "uid": "27202",
+        "source_id": "27202-S0002",
+        "source_role": "related",
+        "source_title": "",
+        "verification_status": "",
+        "checked_on": "",
+        "legacy_table": "additional_39",
+        "legacy_row": "773",
+        "change_flag": "0",
+        "change_description": "",
+        "acquisition_method": "unknown",
+        "acquisition_date": ""
+      },
+      {
+        "uid": "27202",
+        "source_id": "27202-S0003",
+        "source_role": "prefecture_reference",
+        "source_title": "",
+        "verification_status": "",
+        "checked_on": "",
+        "legacy_table": "additional_39",
+        "legacy_row": "773",
+        "change_flag": "0",
+        "change_description": "",
+        "acquisition_method": "unknown",
+        "acquisition_date": ""
+      },
+      {
+        "uid": "27202",
+        "source_id": "27202-S0004",
+        "source_role": "article93_evidence",
+        "source_title": "",
+        "verification_status": "現行条例確認",
+        "checked_on": "2026-12-29",
+        "legacy_table": "reclassified_municipality",
+        "legacy_row": "1116",
+        "change_flag": "0",
+        "change_description": "",
+        "acquisition_method": "unknown",
+        "acquisition_date": ""
+      },
+      {
+        "uid": "27202",
+        "source_id": "27202-S0005",
+        "source_role": "department_evidence",
+        "source_title": "",
+        "verification_status": "公式資料・機械抽出暫定",
+        "checked_on": "2026-12-29",
+        "legacy_table": "reclassified_municipality",
+        "legacy_row": "1116",
+        "change_flag": "0",
+        "change_description": "",
+        "acquisition_method": "unknown",
+        "acquisition_date": ""
+      }
+    ]
+  },
+  "source_id": "27202-S0001",
+  "review_ref": "o12.3",
+  "reason": "市別様式と高石市からの受託関係を追加。2019年表示から様式追加日を推定しない。  岸和田市教育委員会生涯学習部郷土文化課。照会案内は2019年2月22日掲載表示。現在のページには岸和田・高石の別様式。判別困難時は窓口又は対象地の地図を添えてFAX。岸和田市の地図の高石市域対応は未確認。",
+  "checked_on": "2026-12-30",
+  "active": [
+    "内容 | 開発・譲渡・購入・その他に際して、その土地が「周知の埋蔵文化財包蔵地（遺跡）」に入っているかどうか不明な場合に照会ください。",
+    "* 埋蔵文化財の遺跡範囲について判断が難しい場合は、こちらで確認させていただきますので、恐れ入りますが直接窓口までお越しいただくか、ファクスでお問合せください。（下記を参照ください）",
+    "埋蔵文化財包蔵地等照会受付票",
+    "岸和田市照会受付票",
+    "高石市照会受付票"
+  ]
+}

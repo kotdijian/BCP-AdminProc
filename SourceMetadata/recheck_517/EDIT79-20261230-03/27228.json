@@ -1,0 +1,209 @@
+{
+  "uid": "27228",
+  "base": "68c9e9fe76cf27a27a0dc4992889cb90b8cc2038",
+  "prior": {
+    "text": {
+      "municipality_code": "27228",
+      "municipality_name": "泉南市",
+      "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
+      "heading_text": "27228　泉南市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "27228　泉南市",
+          "url": "https://www.city.sennan.lg.jp/kakuka/kyouiku/shogaigakushu/shogaigakushusuishin/bunkazaihogo_1/maibunn/1479945733522.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.sennan.lg.jp/kakuka/kyouiku/shogaigakushu/shogaigakushusuishin/bunkazaihogo_1/maibunn/1479945733522.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内等"
+        },
+        {
+          "kind": "excerpt",
+          "text": "最新情報については下記のページ（埋文センターからのお知らせ）をご確認ください。"
+        }
+      ]
+    },
+    "observation": {
+      "uid": "27228",
+      "primary_source_id": "27228-S0001",
+      "collected_source_id": "27228-S0001",
+      "additional_check_source_id": "",
+      "primary_title": "埋蔵文化財センター利用のご案内／泉南市ウェブサイトにようこそ！",
+      "material_type": "案内等",
+      "original_source_status": "本文抽出・暫定",
+      "reclassification_source_status": "本文抽出・暫定",
+      "checked_on": "2026-12-28",
+      "map_availability_observed": "未確認",
+      "online_map_annotation": "未確認",
+      "map_link_type": "",
+      "contact_location_candidate": "泉南市埋蔵文化財センター",
+      "online_form": "—",
+      "email": "—",
+      "fax": "—",
+      "phone": "—",
+      "counter": "—",
+      "original_excerpt": "最新情報については下記のページ（埋文センターからのお知らせ）をご確認ください。",
+      "reclassification_excerpt": "最新情報については下記のページ（埋文センターからのお知らせ）をご確認ください。",
+      "map_excerpt": "",
+      "method_excerpt": "",
+      "original_caveats": "受付・様式・実績等から全件要請を推定しない",
+      "prefecture_information_provision_reclassified": "",
+      "prefecture_label_original": "大阪府",
+      "legacy_table": "additional_39",
+      "legacy_row": "799",
+      "pdf_checked_on": "",
+      "pdf_pages": "",
+      "pdf_verification_status": "",
+      "pdf_title": "",
+      "pdf_material_type": "",
+      "change_flag": "0",
+      "change_description": ""
+    },
+    "admin": {
+      "uid": "27228",
+      "municipality_name": "泉南市",
+      "municipality_type": "市町村",
+      "prefecture_code": "27",
+      "parent_prefecture_uid": "27000",
+      "article93_1_receiving_authority": "泉南市",
+      "article93_2_instruction_authority": "大阪府",
+      "article93_authority_type": "受理・指示通知のみ",
+      "article93_delegation_routing_caveats": "第2条2～5項：政令指定市以外全市町村に届出受理・指示の通知。指示そのものは移譲されていない",
+      "article93_verification_status": "現行条例確認",
+      "heritage_department_affiliation": "教育委員会系",
+      "heritage_department_name": "教育委員会文化財保護課分室",
+      "heritage_department_caveats": "公式ページから部局階層を機械抽出（原文再照合が必要）",
+      "heritage_department_verification_status": "公式資料・機械抽出暫定",
+      "checked_on": "2026-12-29"
+    },
+    "sources": [
+      {
+        "uid": "27228",
+        "source_id": "27228-S0001",
+        "url": "https://www.city.sennan.lg.jp/kakuka/kyouiku/shogaigakushu/shogaigakushusuishin/bunkazaihogo_1/maibunn/1479945733522.html"
+      },
+      {
+        "uid": "27228",
+        "source_id": "27228-S0002",
+        "url": "https://www.city.sennan.lg.jp/kanko/bunka/maizou/center/1458795153236.html"
+      },
+      {
+        "uid": "27228",
+        "source_id": "27228-S0003",
+        "url": "https://www.pref.osaka.lg.jp/documents/11437/maizou_kijun.pdf#page=2"
+      },
+      {
+        "uid": "27228",
+        "source_id": "27228-S0004",
+        "url": "https://www.pref.osaka.lg.jp/houbun/reiki/reiki_honbun/k201RG00001023.html"
+      },
+      {
+        "uid": "27228",
+        "source_id": "27228-S0005",
+        "url": "https://www.city.sennan.lg.jp/kakuka/kyouiku/shogaigakushu/shogaigakushusuishin/bunkazaihogo_1/1639635836299.html"
+      }
+    ],
+    "roles": [
+      {
+        "uid": "27228",
+        "source_id": "27228-S0001",
+        "source_role": "primary",
+        "source_title": "埋蔵文化財センター利用のご案内／泉南市ウェブサイトにようこそ！",
+        "verification_status": "本文抽出・暫定",
+        "checked_on": "2026-12-28",
+        "legacy_table": "additional_39",
+        "legacy_row": "799",
+        "change_flag": "0",
+        "change_description": "",
+        "acquisition_method": "unknown",
+        "acquisition_date": ""
+      },
+      {
+        "uid": "27228",
+        "source_id": "27228-S0001",
+        "source_role": "collected_in_reclassification",
+        "source_title": "",
+        "verification_status": "本文抽出・暫定",
+        "checked_on": "",
+        "legacy_table": "reclassified_municipality",
+        "legacy_row": "1142",
+        "change_flag": "0",
+        "change_description": "",
+        "acquisition_method": "unknown",
+        "acquisition_date": ""
+      },
+      {
+        "uid": "27228",
+        "source_id": "27228-S0002",
+        "source_role": "related",
+        "source_title": "",
+        "verification_status": "",
+        "checked_on": "",
+        "legacy_table": "additional_39",
+        "legacy_row": "799",
+        "change_flag": "0",
+        "change_description": "",
+        "acquisition_method": "unknown",
+        "acquisition_date": ""
+      },
+      {
+        "uid": "27228",
+        "source_id": "27228-S0003",
+        "source_role": "prefecture_reference",
+        "source_title": "",
+        "verification_status": "",
+        "checked_on": "",
+        "legacy_table": "additional_39",
+        "legacy_row": "799",
+        "change_flag": "0",
+        "change_description": "",
+        "acquisition_method": "unknown",
+        "acquisition_date": ""
+      },
+      {
+        "uid": "27228",
+        "source_id": "27228-S0004",
+        "source_role": "article93_evidence",
+        "source_title": "",
+        "verification_status": "現行条例確認",
+        "checked_on": "2026-12-29",
+        "legacy_table": "reclassified_municipality",
+        "legacy_row": "1142",
+        "change_flag": "0",
+        "change_description": "",
+        "acquisition_method": "unknown",
+        "acquisition_date": ""
+      },
+      {
+        "uid": "27228",
+        "source_id": "27228-S0005",
+        "source_role": "department_evidence",
+        "source_title": "",
+        "verification_status": "公式資料・機械抽出暫定",
+        "checked_on": "2026-12-29",
+        "legacy_table": "reclassified_municipality",
+        "legacy_row": "1142",
+        "change_flag": "0",
+        "change_description": "",
+        "acquisition_method": "unknown",
+        "acquisition_date": ""
+      }
+    ]
+  },
+  "source_id": "27228-S0005",
+  "review_ref": "o2.3",
+  "reason": "初回の別ページへの誘導に受託先と改組履歴を追加。旧教育委員会表記の更新確認。  泉佐野市生活産業部文化財課分室。2021年10月市教委会議、12月議会規約案を経て2022年4月受託開始。生涯学習課の現存案内は泉佐野市教育委員会文化財保護課と記載。2026年4月改組後も所在地・分室電話は一致。",
+  "checked_on": "2026-12-30",
+  "active": [
+    "最新情報については下記のページ（埋文センターからのお知らせ）をご確認ください。",
+    "泉南市内における開発行為に伴う埋蔵文化財の取り扱いは、泉佐野市文化財保護課が窓口となっております。"
+  ]
+}

@@ -1,0 +1,200 @@
+{
+  "uid": "27232",
+  "base": "68c9e9fe76cf27a27a0dc4992889cb90b8cc2038",
+  "prior": {
+    "text": {
+      "municipality_code": "27232",
+      "municipality_name": "阪南市",
+      "municipality_type": "市町村",
+      "retrieved_date": "2026-12-29",
+      "heading_text": "27232　阪南市（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.city.hannan.lg.jp/kakuka/syogai/index.html",
+        "additional_check_url": "https://www.city.hannan.lg.jp/kakuka/syogai/syogai_s/5961.html",
+        "source_status": "再検索・原文収録（広域事務の窓口）"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "埋蔵文化財関係の窓口変更について／阪南市",
+          "links": [
+            {
+              "text": "埋蔵文化財関係の窓口変更について／阪南市",
+              "url": "https://www.city.hannan.lg.jp/kakuka/syogai/syogai_s/5961.html"
+            }
+          ]
+        },
+        {
+          "kind": "source_type",
+          "text": "HTML"
+        },
+        {
+          "kind": "excerpt",
+          "text": "令和4(2022)年4月1日から、泉南市・阪南市・田尻町における埋蔵文化財関係の窓口が泉佐野市役所に変更となりました。",
+          "links": [
+            {
+              "text": "広域事務の窓口",
+              "url": "https://www.city.hannan.lg.jp/kakuka/syogai/syogai_s/5961.html"
+            }
+          ]
+        }
+      ]
+    },
+    "observation": {
+      "uid": "27232",
+      "primary_source_id": "27232-S0001",
+      "collected_source_id": "27232-S0001",
+      "additional_check_source_id": "27232-S0004",
+      "primary_title": "教育委員会（生涯学習部）／阪南市",
+      "material_type": "関連資料・探索先",
+      "original_source_status": "照会文未確認",
+      "reclassification_source_status": "照会文未確認",
+      "checked_on": "2026-12-29",
+      "map_availability_observed": "未確認",
+      "online_map_annotation": "未確認",
+      "map_link_type": "",
+      "contact_location_candidate": "—",
+      "online_form": "—",
+      "email": "—",
+      "fax": "—",
+      "phone": "—",
+      "counter": "—",
+      "original_excerpt": "",
+      "reclassification_excerpt": "",
+      "map_excerpt": "",
+      "method_excerpt": "",
+      "original_caveats": "資料未特定は照会不要を意味しない",
+      "prefecture_information_provision_reclassified": "",
+      "prefecture_label_original": "大阪府",
+      "legacy_table": "additional_39",
+      "legacy_row": "803",
+      "pdf_checked_on": "",
+      "pdf_pages": "",
+      "pdf_verification_status": "",
+      "pdf_title": "",
+      "pdf_material_type": "",
+      "change_flag": "1",
+      "change_description": "初回は原文未収録。再検索・原文収録（広域事務の窓口）。検索・取得記録はrecheck_452参照。"
+    },
+    "admin": {
+      "uid": "27232",
+      "municipality_name": "阪南市",
+      "municipality_type": "市町村",
+      "prefecture_code": "27",
+      "parent_prefecture_uid": "27000",
+      "article93_1_receiving_authority": "阪南市",
+      "article93_2_instruction_authority": "大阪府",
+      "article93_authority_type": "受理・指示通知のみ",
+      "article93_delegation_routing_caveats": "第2条2～5項：政令指定市以外全市町村に届出受理・指示の通知。指示そのものは移譲されていない",
+      "article93_verification_status": "現行条例確認",
+      "heritage_department_affiliation": "未確認",
+      "heritage_department_name": "",
+      "heritage_department_caveats": "所属を明示する現行組織資料未確認",
+      "heritage_department_verification_status": "未確認",
+      "checked_on": "2026-12-29"
+    },
+    "sources": [
+      {
+        "uid": "27232",
+        "source_id": "27232-S0001",
+        "url": "https://www.city.hannan.lg.jp/kakuka/syogai/index.html"
+      },
+      {
+        "uid": "27232",
+        "source_id": "27232-S0002",
+        "url": "https://www.pref.osaka.lg.jp/documents/11437/maizou_kijun.pdf#page=2"
+      },
+      {
+        "uid": "27232",
+        "source_id": "27232-S0003",
+        "url": "https://www.pref.osaka.lg.jp/houbun/reiki/reiki_honbun/k201RG00001023.html"
+      },
+      {
+        "uid": "27232",
+        "source_id": "27232-S0004",
+        "url": "https://www.city.hannan.lg.jp/kakuka/syogai/syogai_s/5961.html"
+      }
+    ],
+    "roles": [
+      {
+        "uid": "27232",
+        "source_id": "27232-S0001",
+        "source_role": "primary",
+        "source_title": "教育委員会（生涯学習部）／阪南市",
+        "verification_status": "照会文未確認",
+        "checked_on": "2026-12-28",
+        "legacy_table": "additional_39",
+        "legacy_row": "803",
+        "change_flag": "0",
+        "change_description": "",
+        "acquisition_method": "unknown",
+        "acquisition_date": ""
+      },
+      {
+        "uid": "27232",
+        "source_id": "27232-S0001",
+        "source_role": "collected_in_reclassification",
+        "source_title": "",
+        "verification_status": "照会文未確認",
+        "checked_on": "",
+        "legacy_table": "reclassified_municipality",
+        "legacy_row": "1146",
+        "change_flag": "0",
+        "change_description": "",
+        "acquisition_method": "unknown",
+        "acquisition_date": ""
+      },
+      {
+        "uid": "27232",
+        "source_id": "27232-S0002",
+        "source_role": "prefecture_reference",
+        "source_title": "",
+        "verification_status": "",
+        "checked_on": "",
+        "legacy_table": "additional_39",
+        "legacy_row": "803",
+        "change_flag": "0",
+        "change_description": "",
+        "acquisition_method": "unknown",
+        "acquisition_date": ""
+      },
+      {
+        "uid": "27232",
+        "source_id": "27232-S0003",
+        "source_role": "article93_evidence",
+        "source_title": "",
+        "verification_status": "現行条例確認",
+        "checked_on": "2026-12-29",
+        "legacy_table": "reclassified_municipality",
+        "legacy_row": "1146",
+        "change_flag": "0",
+        "change_description": "",
+        "acquisition_method": "unknown",
+        "acquisition_date": ""
+      },
+      {
+        "uid": "27232",
+        "source_id": "27232-S0004",
+        "source_role": "additional_check",
+        "source_title": "埋蔵文化財関係の窓口変更について／阪南市",
+        "verification_status": "再検索・原文収録（広域事務の窓口）",
+        "checked_on": "2026-12-29",
+        "legacy_table": "",
+        "legacy_row": "",
+        "change_flag": "1",
+        "change_description": "原文未収録から更新。27232_e202eccb462e0845 ",
+        "acquisition_method": "automatic",
+        "acquisition_date": "2026-12-29"
+      }
+    ]
+  },
+  "source_id": "27232-S0004",
+  "review_ref": "o3.2",
+  "reason": "初回の変更日を維持し、規約と現課名を追記。旧課名の点検。  泉佐野市生活産業部文化財課分室。2021年12月22日告示101号第1条は把握・周知・調整を含む調査と遺物整理・報告書作成。刊行後の保管・保存を除く。窓口案内は生活産業部と旧課名の組合せ。分室電話・所在地は一致。",
+  "checked_on": "2026-12-30",
+  "active": [
+    "令和4(2022)年4月1日から、泉南市・阪南市・田尻町における埋蔵文化財関係の窓口が泉佐野市役所に変更となりました。"
+  ]
+}

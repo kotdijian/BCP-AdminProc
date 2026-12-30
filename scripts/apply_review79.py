@@ -88,7 +88,7 @@ for u in uids:
     if u=='10522': texts=[t.removeprefix('〔検索抄録〕'),'生涯学習課（中央公民館）']
     if u in ('08546','11365'):
         old[0]['text']=t.removeprefix('〔関連記載〕')
-    replace=u in '03321 03484 09301 10522 12427 14383 20219 20388 23204 27223 28210 28221'.split()
+    replace=u in '03321 03484 09301 10522 12427 14383 20219 20388 23204 27223 28210 28221 27213 27232'.split()
     assert texts and all(texts)
     ps=[dict(kind='excerpt',text=v,source_id=sid,links=[dict(text=a['title'],url=a['url'])]) for v in texts]
     if replace:
@@ -111,10 +111,14 @@ for u in uids:
         }.get(u,('','',''))
         if u!=target:
             edges.append(dict(delegator_uid=u,receiver_uid=target,start_date=b['start'],scheme='泉州南埋蔵文化財行政広域連携事業' if target=='27213' else '高石市・岸和田市',type='一部委託',scope=scope,exclusions=limit,basis=status,source_ids=' '.join(refs.values())))
-        history.append(dict(uid=u,receiver_uid=target,start_date=b['start'],current_office=b['office'],history=b['history'],caveat=b['action'],source_ids=' '.join(refs.values())))
-        x['delegation']=dict(receiver_uid=target,delegator_uids=[k for k,v in osaka.items() if v['receiver_uid']==target and k!=target] if u==target else [u],role=b['role'],start_date=b['start'],current_office=b['office'],history=b['history'],sources=refs)
+        south=target=='27213'
+        if south:
+            refs['o11.1']=refs.get('o11.1') or register(u,docs['o11.1']['url'],docs['o11.1']['title'],'delegation_evidence','2026-04-01 移管')
+        history.append(dict(previous_receiver_office='泉佐野市教育委員会文化財保護課分室' if south else '',transfer_date='2026-04-01' if south else '',transfer_type='教育委員会から市長部局へ移管・課名変更' if south else '受託後の変更は確認できず',uid=u,receiver_uid=target,start_date=b['start'],current_office=b['office'],history=b['history'],caveat=b['action'],source_ids=' '.join(refs.values())))
+        x['delegation']=dict(receiver_uid=target,delegator_uids=[k for k,v in osaka.items() if v['receiver_uid']==target and k!=target] if u==target else [u],role=b['role'],start_date=b['start'],current_office=b['office'],history=b['history'],office_transfer_date=history[-1]['transfer_date'] or None,previous_receiver_office=history[-1]['previous_receiver_office'] or None,sources=refs)
         reason+=' '+b['office']+'。'+b['history']
-        adm[u]['heritage_department_caveats']+=' ／ '+reason
+        adm[u]['heritage_department_caveats']='旧記録：'+adm[u]['heritage_department_caveats']+' ／ '+reason
+        adm[u]['article93_delegation_routing_caveats']+=' ／ '+b['role']+'。受付窓口 '+b['office']+'（委託範囲はdelegations.csv参照）。'
         if u=='27213':
             adm[u].update(heritage_department_affiliation='市長部局系',heritage_department_name='生活産業部文化財課',heritage_department_verification_status='2026-04-01移管確認')
         if u=='27228':

@@ -328,3 +328,11 @@ WebGISによる自己検索とWebフォームによる個別照会を区別す�
 ### 未収録自治体の追跡
 
 [TASKS.csv](TASKS.csv) は追跡開始時のUIDを保持する。[STATUS.md](STATUS.md) に現在の件数と再開地点、[AGENTS.md](AGENTS.md) に状態・結果の凡例を記載する。SourceMetadata/recheck_517/ のバッチ別 plan.json は検索計画、UID別JSONは実施結果。検索・取得・採録は個別に記録する。対象が限定された資料は注記を併読し、未採録から記載の不存在を推定しない。[処理と再生成](scripts/README.md) を参照。
+
+### 2026-12-30　校訂原文と事務委託
+
+[判読表](Audit/20261230/revisit/review79/review79.csv)の edit が維持・保留以外の19件と大阪府6市町を対象にした。TextExamples の revision.history は変更前の自治体JSON、観測行、出典・役割、行政情報を格納したファイル。retrieved_date は初回のまま。現行抜粋は paragraphs の excerpt 順に observations.csv の original_excerpt に改行結合した。reclassification_excerpt は旧工程の記録。修正・追加箇所は source_id と sources.csv を結合し、source_roles.csv の review79_excerpt と delegation_evidence で追跡する。checked_on は照合日。取得日を推定せず、元の調査時刻・資料名は review_ref から [判読資料](Audit/20261230/revisit/review79/) または [再探索記録](Audit/20261230/revisit/) を参照。追加検索の返却順は[補助記録](SourceMetadata/recheck_517/EDIT79-20261230-03/supplementary_queries.json)に保存。検索表示単独で旧版の一致としない。
+
+[委託関係](AdminMetadata/delegations.csv)は委託元 delegator_uid から受託先 receiver_uid への4行。[履歴](AdminMetadata/delegation_history.csv)の uid は対象地、current_office は受託窓口。start_date は委託開始日、transfer_date は受託側の改組日。空欄は未確認。source_ids は空白区切り。[JSON](AdminMetadata/delegations.json)にも同じ2表を収録。府からの権限移譲と区別する。
+
+再生成は基準版 68c9e9fe76cf27a27a0dc4992889cb90b8cc2038 の作業コピーに scripts/apply_review79.py と scripts/review79_edits.json を置き、ルートから python scripts/apply_review79.py を引数 1、2、3 の順で実行する。保存済み判読結果を適用する。検索・補助記録・進捗文書の再生成は含まない。
