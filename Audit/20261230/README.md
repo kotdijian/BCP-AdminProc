@@ -1,5 +1,7 @@
 # 包蔵地該否照会の出典監査・追加探索　2026-12-30
 
+[追加探索の結果と時系列検証](findings.md) ｜ [24件の比較表](comparison.csv)
+
 入力版 [ef552c7](https://github.com/kotdijian/BCP-AdminProc/commit/ef552c7b206230e9e3d58cd3ff7d1de57d78f667)。元の抜粋・分類・作業台帳は変更しない。入力版のルートでこのディレクトリの audit.py を Python 3.10 以上で実行する。標準ライブラリのみ。出力先はスクリプトの隣。Web再取得を伴わない。
 
 ## 対象と判定

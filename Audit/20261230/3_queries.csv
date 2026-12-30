@@ -1,0 +1,26 @@
+uid,query_id,jst,provider,query,requested,token_budget,returned
+38000,A16,2026-12-30T21:52:39+09:00,Web search,site:pref.ehime.jp 愛媛県 埋蔵文化財 包蔵地 照会,6,3200,6
+38000,B16,2026-12-30T21:52:39+09:00,Web search,"site:pref.ehime.jp 愛媛県 ""埋蔵文化財"" 開発 事前協議 建築 指導要綱 事業者",6,3200,6
+38000,C16,2026-12-30T21:56:07+09:00,Web search,site:pref.ehime.jp 愛媛県 埋蔵文化財 照会 事前確認 市町 教育委員会 遺跡地図,6,3200,6
+24000,A17,2026-12-30T21:52:39+09:00,Web search,site:pref.mie.lg.jp 三重県 埋蔵文化財 包蔵地 照会,6,3200,6
+24000,B17,2026-12-30T21:52:39+09:00,Web search,"site:pref.mie.lg.jp 三重県 ""埋蔵文化財"" 開発 事前協議 建築 指導要綱 事業者",6,3200,6
+24000,C17,2026-12-30T21:56:07+09:00,Web search,site:pref.mie.lg.jp 三重県 埋蔵文化財 手続き 建設事務所 開発許可,6,3200,6
+21210,A18,2026-12-30T21:52:40+09:00,Web search,site:city.ena.lg.jp 恵那市 埋蔵文化財 包蔵地 照会,6,3200,6
+21210,B18,2026-12-30T21:52:40+09:00,Web search,"site:city.ena.lg.jp 恵那市 ""埋蔵文化財"" 開発 事前協議 建築 指導要綱 事業者",6,3200,6
+21210,C18,2026-12-30T21:56:08+09:00,Web search,site:city.ena.lg.jp 恵那市 埋蔵文化財 開発事業 チェックリスト 事前協議 都市計画,6,3200,6
+13215,A19,2026-12-30T21:52:40+09:00,Web search,site:city.kunitachi.tokyo.jp 国立市 埋蔵文化財 包蔵地 照会,6,3200,6
+13215,B19,2026-12-30T21:52:40+09:00,Web search,"site:city.kunitachi.tokyo.jp 国立市 ""埋蔵文化財"" 開発 事前協議 建築 指導要綱 事業者",6,3200,6
+13215,C19,2026-12-30T21:56:08+09:00,Web search,site:city.kunitachi.tokyo.jp 国立市 開発事業 生涯学習課 事前協議 まちづくり条例 埋蔵文化財,6,3200,6
+13215,D19,2026-12-30T21:57:50+09:00,Web search,"site:city.kunitachi.tokyo.jp ""埋蔵文化財包蔵地を照会"" 令和8年6月 事業者向けガイド",6,3200,1
+13401,A20,2026-12-30T21:52:40+09:00,Web search,site:town.hachijo.tokyo.jp 八丈町 埋蔵文化財 包蔵地 照会,6,3200,6
+13401,B20,2026-12-30T21:52:40+09:00,Web search,"site:town.hachijo.tokyo.jp 八丈町 ""埋蔵文化財"" 開発 事前協議 建築 指導要綱 事業者",6,3200,0
+13401,C20,2026-12-30T21:56:08+09:00,Web search,site:town.hachijo.tokyo.jp 八丈町 埋蔵文化財 事前相談 工事 八丈島 教育課,6,3200,6
+20432,A21,2026-12-30T21:52:40+09:00,Web search,site:town-kiso.com 木曽町 埋蔵文化財 包蔵地 照会,6,3200,6
+20432,B21,2026-12-30T21:52:40+09:00,Web search,"site:town-kiso.com 木曽町 ""埋蔵文化財"" 開発 事前協議 建築 指導要綱 事業者",6,3200,5
+20432,C21,2026-12-30T21:56:08+09:00,Web search,site:town-kiso.com 木曽町 開発行為 土地利用 事前協議 埋蔵文化財,6,3200,6
+11000,A22,2026-12-30T21:52:41+09:00,Web search,site:pref.saitama.lg.jp 埼玉県 埋蔵文化財 包蔵地 照会,6,3200,6
+11000,B22,2026-12-30T21:52:41+09:00,Web search,"site:pref.saitama.lg.jp 埼玉県 ""埋蔵文化財"" 開発 事前協議 建築 指導要綱 事業者",6,3200,6
+11000,C22,2026-12-30T21:56:08+09:00,Web search,site:pref.saitama.lg.jp 埼玉県 開発許可の手引 埋蔵文化財 市町村 事前調整,6,3200,6
+14000,A23,2026-12-30T21:52:41+09:00,Web search,site:pref.kanagawa.jp 神奈川県 埋蔵文化財 包蔵地 照会,6,3200,6
+14000,B23,2026-12-30T21:52:41+09:00,Web search,"site:pref.kanagawa.jp 神奈川県 ""埋蔵文化財"" 開発 事前協議 建築 指導要綱 事業者",6,3200,6
+14000,C23,2026-12-30T21:56:08+09:00,Web search,site:pref.kanagawa.jp 神奈川県 埋蔵文化財 照会 土木工事 市町村 文化遺産課,6,3200,6
