@@ -1,0 +1,26 @@
+{
+  "files": {
+    "classify_text.py": "f1723089eef1bd7bc9eef225844b69a556e8920a6c0411e61d39529e6b761f5b",
+    "classify_v3.py": "8a73ee38eb9e3a502b1235eaf7b30d969122a0609ecae924a762b676f956f619",
+    "classification.csv": "d771fd0d52e4e1081100df679838e106b54475e1a22fea048176c2e74824e415",
+    "reading.csv": "6fefb643af647eb9f1c9accc968d36ee02065ae5efb047b0088af79a4f564aff"
+  },
+  "seed": "BCP-20261231-validation-v1",
+  "quota": {
+    "A": 20,
+    "B": 18,
+    "C": 12,
+    "D_numeric": 22,
+    "D_NA": 20,
+    "U": 8
+  },
+  "frame": {
+    "A": 287,
+    "B": 58,
+    "C": 36,
+    "D_numeric": 207,
+    "D_NA": 671,
+    "U": 21
+  },
+  "order_sha256": "3eedf9239f31e91051f56701013c4da528545a45f4b43209f6579b30913efd89"
+}
