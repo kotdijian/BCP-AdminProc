@@ -1,0 +1,1656 @@
+{
+ "batch": "R229-04",
+ "baseline": "89422381c22ae751fcb28f5b575cdf756ea450dd",
+ "parent": "89ec2431d3514f5c2d7ccb64e72c05b9f461a2cc",
+ "provider": "Web search/open/find",
+ "records": [
+  {
+   "uid": "13109",
+   "prefecture": "東京都",
+   "name": "品川区",
+   "action": "再取得候補",
+   "trigger": "検索抄録等の本文照合 | 複数候補等で対応未確定",
+   "original_date": "2026-12-28",
+   "original_refs": "13109-S0001 | 13109-S0002",
+   "paragraph_hashes": [
+    "3dcfefb68962135e31509fabf2e1b745c38432d4f47c1bb2146de04bd4536b5a",
+    "cb1121773e41ce76726da6116c45ac2315ab3d78c2b7ce69a968cf82115a85ed",
+    "698c31b2af0bee2ac64d2eb23e3fe7699306d06f28a54e325867df6d9b946fd6"
+   ],
+   "match": "既存先未取得",
+   "matched": [],
+   "also_matched": [],
+   "queries": [
+    {
+     "q": "site:city.shinagawa.tokyo.jp 東京都 品川区 埋蔵文化財 包蔵地 照会 確認 工事",
+     "at": "2026-12-30T13:13:31.569Z",
+     "hits": [
+      {
+       "key": "Q1.1",
+       "title": "埋蔵文化財包蔵地｜品川区公式ウェブサイト",
+       "url": "https://www.city.shinagawa.tokyo.jp/bunka/bunkazaikanko/1003897/1003898.html",
+       "rank": 1,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.2",
+       "title": "埋蔵文化財包蔵地のFaxによる照会方法｜品川区",
+       "url": "https://www.city.shinagawa.tokyo.jp/PC/sangyo/sangyo-bunkazai/sangyo-bunkazai-maizoubunkazai/hpg000006713.html",
+       "rank": 2,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.3",
+       "title": "教育委員会事務局庶務課｜品川区公式ウェブサイト",
+       "url": "https://www.city.shinagawa.tokyo.jp/contacts/kyoikuiinkai/1004811.html",
+       "rank": 3,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.4",
+       "title": "遺 跡 照 会 カ ー ド",
+       "url": "https://www.city.shinagawa.tokyo.jp/PC/sangyo/sangyo-bunkazai/sangyo-bunkazai-maizoubunkazai/isekishoukaicard.pdf#page=1",
+       "rank": 4,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.5",
+       "title": "埋蔵文化財包蔵地｜品川区公式ウェブサイト",
+       "url": "https://www.city.shinagawa.tokyo.jp/bunka/bunkazaikanko/1003897/index.html",
+       "rank": 5,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.1",
+       "title": "教育委員会事務局庶務課｜品川区公式ウェブサイト",
+       "url": "https://www.city.shinagawa.tokyo.jp/contacts/kyoikuiinkai/1004811.html",
+       "rank": 1,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.2",
+       "title": "埋蔵文化財包蔵地｜品川区公式ウェブサイト",
+       "url": "https://www.city.shinagawa.tokyo.jp/bunka/bunkazaikanko/1003897/1003898.html",
+       "rank": 2,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.3",
+       "title": "建築確認申請前に行っていただく主な手続｜品川区公式ウェブサイト",
+       "url": "https://www.city.shinagawa.tokyo.jp/kankyo/kenchiku/1009596/1004268.html",
+       "rank": 3,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.4",
+       "title": "遺 跡 照 会 カ ー ド",
+       "url": "https://www.city.shinagawa.tokyo.jp/PC/sangyo/sangyo-bunkazai/sangyo-bunkazai-maizoubunkazai/isekishoukaicard.pdf#page=1",
+       "rank": 4,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.5",
+       "title": "# 令和7年度 事務事業評価シート（令和6年度実施事業）",
+       "url": "https://www.city.shinagawa.tokyo.jp/_res/projects/default_project/_page_/001/005/173/20240222105532_47.pdf#page=4",
+       "rank": 5,
+       "topic": true,
+       "official_domain": true
+      }
+     ],
+     "status": "返却",
+     "jst": "2026-12-30T22:13:31+09:00",
+     "returned": 10
+    },
+    {
+     "q": "site:city.shinagawa.tokyo.jp 東京都 品川区 \"埋蔵文化財\" 開発 事前協議 手続き 教育委員会",
+     "at": "2026-12-30T13:13:32.442Z",
+     "hits": [
+      {
+       "key": "Q2.1",
+       "title": "教育委員会事務局庶務課｜品川区公式ウェブサイト",
+       "url": "https://www.city.shinagawa.tokyo.jp/contacts/kyoikuiinkai/1004811.html",
+       "rank": 1,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.2",
+       "title": "埋蔵文化財包蔵地｜品川区公式ウェブサイト",
+       "url": "https://www.city.shinagawa.tokyo.jp/bunka/bunkazaikanko/1003897/1003898.html",
+       "rank": 2,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.3",
+       "title": "建築確認申請前に行っていただく主な手続｜品川区公式ウェブサイト",
+       "url": "https://www.city.shinagawa.tokyo.jp/kankyo/kenchiku/1009596/1004268.html",
+       "rank": 3,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.4",
+       "title": "遺 跡 照 会 カ ー ド",
+       "url": "https://www.city.shinagawa.tokyo.jp/PC/sangyo/sangyo-bunkazai/sangyo-bunkazai-maizoubunkazai/isekishoukaicard.pdf#page=1",
+       "rank": 4,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.5",
+       "title": "# 令和7年度 事務事業評価シート（令和6年度実施事業）",
+       "url": "https://www.city.shinagawa.tokyo.jp/_res/projects/default_project/_page_/001/005/173/20240222105532_47.pdf#page=4",
+       "rank": 5,
+       "topic": true,
+       "official_domain": true
+      }
+     ],
+     "status": "返却",
+     "jst": "2026-12-30T22:13:32+09:00",
+     "returned": 5
+    }
+   ],
+   "documents": [
+    {
+     "k": "D1",
+     "url": "https://www.city.shinagawa.tokyo.jp/PC/sangyo/sangyo-bunkazai/sangyo-bunkazai-maizoubunkazai/hpg000006713.html",
+     "via": "original",
+     "find": "",
+     "lineno": null,
+     "at": "2026-12-30T13:13:31.933Z",
+     "format": "",
+     "title": "",
+     "lines": 0,
+     "hits": [],
+     "status": "取得不能",
+     "anchor": "",
+     "truncated": false,
+     "locator": "",
+     "department_hint": "",
+     "date_hint": "",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false,
+     "jst": "2026-12-30T22:13:31+09:00",
+     "source_id": "13109-S0002"
+    },
+    {
+     "k": "D2",
+     "url": "https://www.city.shinagawa.tokyo.jp/bunka/bunkazaikanko/1003897/1003898.html",
+     "via": "original",
+     "find": "",
+     "lineno": null,
+     "at": "2026-12-30T13:13:32.191Z",
+     "format": "",
+     "title": "",
+     "lines": 0,
+     "hits": [],
+     "status": "取得不能",
+     "anchor": "",
+     "truncated": false,
+     "locator": "",
+     "department_hint": "",
+     "date_hint": "",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false,
+     "jst": "2026-12-30T22:13:32+09:00",
+     "source_id": "13109-S0001"
+    },
+    {
+     "k": "D3",
+     "url": "https://www.city.shinagawa.tokyo.jp/bunka/bunkazaikanko/1003897/index.html",
+     "via": "Q1.5",
+     "find": "",
+     "lineno": null,
+     "at": "2026-12-30T13:13:32.770Z",
+     "format": "",
+     "title": "",
+     "lines": 0,
+     "hits": [],
+     "status": "取得不能",
+     "anchor": "",
+     "truncated": false,
+     "locator": "",
+     "department_hint": "",
+     "date_hint": "",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false,
+     "jst": "2026-12-30T22:13:32+09:00",
+     "source_id": "R229-04-13109-D3"
+    },
+    {
+     "k": "D4",
+     "url": "https://www.city.shinagawa.tokyo.jp/kankyo/kenchiku/1009596/1004268.html",
+     "via": "Q2.3",
+     "find": "",
+     "lineno": null,
+     "at": "2026-12-30T13:13:33.605Z",
+     "format": "text/html",
+     "title": "建築確認申請前に行っていただく主な手続｜品川区公式ウェブサイト",
+     "lines": 247,
+     "hits": [],
+     "status": "部分本文",
+     "anchor": "",
+     "truncated": false,
+     "locator": "",
+     "department_hint": "| 都市計画課",
+     "date_hint": "ページID：1004268 更新日：2026年10月1日",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false,
+     "jst": "2026-12-30T22:13:33+09:00",
+     "source_id": "R229-04-13109-D4"
+    }
+   ],
+   "review": "既存先本文未取得。検索表示だけで変更・廃止は判定せず保留。",
+   "original_changed": false
+  },
+  {
+   "uid": "13110",
+   "prefecture": "東京都",
+   "name": "目黒区",
+   "action": "再取得候補",
+   "trigger": "複数候補等で対応未確定",
+   "original_date": "2026-12-28",
+   "original_refs": "13110-S0001 | 13110-S0003",
+   "paragraph_hashes": [
+    "1cd4b8ffaa89763139ea3943e8cacbc33f188690611c11e33680ce988b7e4cee",
+    "a90da4df2780d3d4e85faaaf5a71ae262ef8fa80bafec132c276aa32215512cf",
+    "a6a834293e161be77b07b0510f5bb24ec75f82fe099ef4eabcb00c66902eca63",
+    "dbd44e98e2d54b3c1d65ff0ccf46f0e55c03d3ed9579929fd2ca035f04908374"
+   ],
+   "match": "全抜粋一致",
+   "matched": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "also_matched": [],
+   "queries": [
+    {
+     "q": "site:city.meguro.tokyo.jp 東京都 目黒区 埋蔵文化財 包蔵地 照会 確認 工事",
+     "at": "2026-12-30T13:13:31.569Z",
+     "hits": [
+      {
+       "key": "Q1.1",
+       "title": "埋蔵文化財保護 | 目黒区",
+       "url": "https://www.city.meguro.tokyo.jp/shougaigakushuu/bunkasports/rekishibunkazai/maizobunkazaihogo.html",
+       "rank": 1,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.2",
+       "title": "# 埋蔵文化財関係手続きの流れ",
+       "url": "https://www.city.meguro.tokyo.jp/documents/2951/maibunnagarekinnsetsuti4.pdf#page=2",
+       "rank": 2,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.3",
+       "title": "# 埋蔵文化財関係手続きの流れ",
+       "url": "https://www.city.meguro.tokyo.jp/documents/2947/maibunnagarehouzouti4.pdf#page=2",
+       "rank": 3,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.4",
+       "title": "# 埋蔵文化財関係手続きの流れ",
+       "url": "https://www.city.meguro.tokyo.jp/documents/2948/maibunnagaredaikibokaihatsuti4.pdf#page=2",
+       "rank": 4,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.5",
+       "title": "埋蔵文化財包蔵地に該当する場合 | 目黒区",
+       "url": "https://www.city.meguro.tokyo.jp/shougaigakushuu/bunkasports/rekishibunkazai/maizohozoti.html",
+       "rank": 5,
+       "topic": true,
+       "official_domain": true
+      }
+     ],
+     "status": "返却",
+     "jst": "2026-12-30T22:13:31+09:00",
+     "returned": 5
+    }
+   ],
+   "documents": [
+    {
+     "k": "D1",
+     "url": "https://www.city.meguro.tokyo.jp/shougaigakushuu/bunkasports/rekishibunkazai/maizobunkazaihogo.html",
+     "via": "original",
+     "find": "",
+     "lineno": null,
+     "at": "2026-12-30T13:13:32.209Z",
+     "format": "text/html",
+     "title": "埋蔵文化財保護 | 目黒区",
+     "lines": 125,
+     "hits": [
+      1,
+      2,
+      3
+     ],
+     "status": "部分本文",
+     "anchor": "目黒区内で建築・土木工事等を計画されているかたで下記に該当する場合は、必ず生涯学習課文化財係埋蔵文化財担当（電話：03-5722-9320）までご連絡ください。",
+     "truncated": false,
+     "locator": "L136",
+     "department_hint": "生涯学習課 文化財係",
+     "date_hint": "更新日：2026年3月30日",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false,
+     "jst": "2026-12-30T22:13:32+09:00",
+     "source_id": "13110-S0001"
+    },
+    {
+     "k": "D2",
+     "url": "https://www.city.meguro.tokyo.jp/shougaigakushuu/kusei/faq/bunkazai-4.html",
+     "via": "original",
+     "find": "",
+     "lineno": null,
+     "at": "2026-12-30T13:13:32.510Z",
+     "format": "text/html",
+     "title": "土地の売買や建築予定などでその場所が周知の埋蔵文化財包蔵地に入っているのかどうかを知りたいのですが、どのようにすればよいのでしょうか | 目黒区",
+     "lines": 101,
+     "hits": [
+      4
+     ],
+     "status": "部分本文",
+     "anchor": "* 建物の建築予定地などが周知の埋蔵文化財包蔵地に該当している場合、どのような手続きが必要になるのですか",
+     "truncated": false,
+     "locator": "",
+     "department_hint": "生涯学習課  文化財係",
+     "date_hint": "更新日：2014年11月17日",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false,
+     "jst": "2026-12-30T22:13:32+09:00",
+     "source_id": "13110-S0003"
+    },
+    {
+     "k": "D3",
+     "url": "https://www.city.meguro.tokyo.jp/shougaigakushuu/bunkasports/rekishibunkazai/maizohozoti.html",
+     "via": "Q1.5",
+     "find": "",
+     "lineno": null,
+     "at": "2026-12-30T13:13:32.827Z",
+     "format": "text/html",
+     "title": "埋蔵文化財包蔵地に該当する場合 | 目黒区",
+     "lines": 154,
+     "hits": [],
+     "status": "部分本文",
+     "anchor": "「埋蔵文化財発掘届」（新規工事着手の届出）を提出していただく前に、照会地の具体的な取り扱いについて埋蔵文化財担当と事前協議をお願いします。",
+     "truncated": false,
+     "locator": "L193",
+     "department_hint": "生涯学習課 文化財係",
+     "date_hint": "更新日：2026年3月30日",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false,
+     "jst": "2026-12-30T22:13:32+09:00",
+     "source_id": "R229-04-13110-D3"
+    }
+   ],
+   "review": "既存抜粋を正規化照合。確認範囲で当該記載の差し替え根拠なし。",
+   "original_changed": false
+  },
+  {
+   "uid": "13112",
+   "prefecture": "東京都",
+   "name": "世田谷区",
+   "action": "再取得候補",
+   "trigger": "複数候補等で対応未確定",
+   "original_date": "2026-12-28",
+   "original_refs": "13112-S0001 | 13112-S0003",
+   "paragraph_hashes": [
+    "8921bc6c238ff1ff140d84b7be355f7f37885a83c9aea254614d4e18ccb71cc9",
+    "a48a6ebb3ebac60d70b943a9b734db91bd90f133e0bb64283985a5fa8e3affd1",
+    "4f5205f828e39e31aad3e0980b05c38bd0ad2aa4d6a1659e8bbd7979aa76e4a2"
+   ],
+   "match": "全抜粋一致",
+   "matched": [
+    1,
+    2,
+    3
+   ],
+   "also_matched": [],
+   "queries": [
+    {
+     "q": "site:city.setagaya.lg.jp 東京都 世田谷区 埋蔵文化財 包蔵地 照会 確認 工事",
+     "at": "2026-12-30T13:13:31.569Z",
+     "hits": [
+      {
+       "key": "Q1.1",
+       "title": "令和７年度 世田谷区次期街づくり情報システム構築業務委託 調達仕様書",
+       "url": "https://www.city.setagaya.lg.jp/documents/22171/shiyousho.pdf#page=51",
+       "rank": 1,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.2",
+       "title": "埋蔵文化財保護のための届出について | 世田谷区公式ホームページ",
+       "url": "https://www.city.setagaya.lg.jp/02059/3484.html",
+       "rank": 2,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.3",
+       "title": "せたがやiMap（世田谷区電子地図情報配信サービス） | 世田谷区公式ホームページ",
+       "url": "https://www.city.setagaya.lg.jp/01000/8486.html",
+       "rank": 3,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.4",
+       "title": "埋蔵文化財に関するよくある質問 | 世田谷区公式ホームページ",
+       "url": "https://www.city.setagaya.lg.jp/02059/3494.html",
+       "rank": 4,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.5",
+       "title": "－ 都市・道路整備及び街づくりに関する窓口案内 －",
+       "url": "https://www.city.setagaya.lg.jp/documents/3917/r7toshiseibiryouikiannnai0401.pdf#page=2",
+       "rank": 5,
+       "topic": true,
+       "official_domain": true
+      }
+     ],
+     "status": "返却",
+     "jst": "2026-12-30T22:13:31+09:00",
+     "returned": 5
+    }
+   ],
+   "documents": [
+    {
+     "k": "D1",
+     "url": "https://www.city.setagaya.lg.jp/02059/3484.html",
+     "via": "original",
+     "find": "",
+     "lineno": null,
+     "at": "2026-12-30T13:13:32.055Z",
+     "format": "text/html",
+     "title": "埋蔵文化財保護のための届出について | 世田谷区公式ホームページ",
+     "lines": 225,
+     "hits": [
+      1,
+      2
+     ],
+     "status": "部分本文",
+     "anchor": "掘削工事（根切工事等）実施の際に専門職員が立会い、遺跡の保存状況（土層堆積状況、土器・石器等の有無）を確認しますので、事前に下記担当へ連絡してください。",
+     "truncated": false,
+     "locator": "L277",
+     "department_hint": "教育政策・生涯学習部 生涯学習課 文化財係",
+     "date_hint": "最終更新日 2026年6月29日",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false,
+     "jst": "2026-12-30T22:13:32+09:00",
+     "source_id": "13112-S0001"
+    },
+    {
+     "k": "D2",
+     "url": "https://www.faq.setagaya-call.jp/faq/show/9941?back=front%2Fcategory%3Ashow&category_id=45&page=1&site_domain=default&sort=sort_access&sort_order=desc",
+     "via": "original",
+     "find": "",
+     "lineno": null,
+     "at": "2026-12-30T13:13:32.397Z",
+     "format": "text/html",
+     "title": "工事予定地が遺跡（埋蔵文化財包蔵地）内の場合、どうしたらよいですか。 | 世田谷区ＦＡＱ（よくある質問と回答）",
+     "lines": 30,
+     "hits": [
+      3
+     ],
+     "status": "部分本文",
+     "anchor": "土木・建築工事などの地面の掘削を行う工事を計画されている方は、計画予定地が、周知の埋蔵文化財包蔵地に該当するかどうかを生涯学習課文化財係へ照会してください。",
+     "truncated": false,
+     "locator": "L24",
+     "department_hint": "＜問い合せ先＞ 生涯学習課　文化財係",
+     "date_hint": "* 公開日時 : 2025/09/16 11:07",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false,
+     "jst": "2026-12-30T22:13:32+09:00",
+     "source_id": "13112-S0003"
+    },
+    {
+     "k": "D3",
+     "url": "https://www.city.setagaya.lg.jp/02059/3494.html",
+     "via": "Q1.4",
+     "find": "",
+     "lineno": null,
+     "at": "2026-12-30T13:13:32.741Z",
+     "format": "text/html",
+     "title": "埋蔵文化財に関するよくある質問 | 世田谷区公式ホームページ",
+     "lines": 202,
+     "hits": [],
+     "status": "部分本文",
+     "anchor": "* （4）試掘調査で遺跡が確認された場合、本発掘調査を実施",
+     "truncated": false,
+     "locator": "L169",
+     "department_hint": "教育政策・生涯学習部 生涯学習課 文化財係",
+     "date_hint": "最終更新日 2023年12月1日",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false,
+     "jst": "2026-12-30T22:13:32+09:00",
+     "source_id": "R229-04-13112-D3"
+    }
+   ],
+   "review": "既存抜粋を正規化照合。確認範囲で当該記載の差し替え根拠なし。",
+   "original_changed": false
+  },
+  {
+   "uid": "13113",
+   "prefecture": "東京都",
+   "name": "渋谷区",
+   "action": "再取得候補",
+   "trigger": "検索抄録等の本文照合",
+   "original_date": "2026-12-28",
+   "original_refs": "13113-S0001",
+   "paragraph_hashes": [
+    "68158fb4b18934eba4a46fa76a1f51b2930bb9eef38d4d7686db47765915ee9a"
+   ],
+   "match": "全抜粋一致",
+   "matched": [
+    1
+   ],
+   "also_matched": [],
+   "queries": [
+    {
+     "q": "site:city.shibuya.tokyo.jp 東京都 渋谷区 埋蔵文化財 包蔵地 照会 確認 工事",
+     "at": "2026-12-30T13:13:31.569Z",
+     "hits": [
+      {
+       "key": "Q1.1",
+       "title": "文化財保護 | 公示価格・文化財保護 | 渋谷区ポータル",
+       "url": "https://www.city.shibuya.tokyo.jp/kankyo/tochi/koji-bunkazai-hogo/bunkazai.html",
+       "rank": 1,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.2",
+       "title": "まちづくり関連 条例等のご案内 お問い合わせ先一覧",
+       "url": "https://files.city.shibuya.tokyo.jp/assets/12995aba8b194961be709ba879857f70/5b3020f1b68a4f008a00807c9f4068ca/toshi_soudan02.pdf#page=4",
+       "rank": 2,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.3",
+       "title": "まちづくり関連 条例等のご案内 お問い合わせ先一覧",
+       "url": "https://files.city.shibuya.tokyo.jp/assets/12995aba8b194961be709ba879857f70/27b95a3eb3284394bc22268e66928531/toshi_soudan02.pdf#page=4",
+       "rank": 3,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.4",
+       "title": "建築計画概要書・記載事項証明などの閲覧・交付について | 手続き・届け出・相談 | 渋谷区ポータル",
+       "url": "https://www.city.shibuya.tokyo.jp/kankyo/kenchiku/kenchiku-tetsuzuki/kenchiku_gaiyosyo.html",
+       "rank": 4,
+       "topic": false,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.5",
+       "title": "建築計画概要のインターネット閲覧（地図情報） | 手続き・届け出・相談 | 渋谷区ポータル",
+       "url": "https://www.city.shibuya.tokyo.jp/kankyo/kenchiku/kenchiku-tetsuzuki/kenchiku_gaiyo.html",
+       "rank": 5,
+       "topic": false,
+       "official_domain": true
+      }
+     ],
+     "status": "返却",
+     "jst": "2026-12-30T22:13:31+09:00",
+     "returned": 5
+    }
+   ],
+   "documents": [
+    {
+     "k": "D1",
+     "url": "https://www.city.shibuya.tokyo.jp/kankyo/tochi/koji-bunkazai-hogo/bunkazai.html",
+     "via": "original",
+     "find": "",
+     "lineno": null,
+     "at": "2026-12-30T13:13:32.275Z",
+     "format": "text/html",
+     "title": "文化財保護 | 公示価格・文化財保護 | 渋谷区ポータル",
+     "lines": 65,
+     "hits": [
+      1
+     ],
+     "status": "部分本文",
+     "anchor": "そのため、工事を行う場合には、事前に周知の遺跡等包蔵地に該当するかの確認を行い、該当する場合は関係書類の届出が必要です。",
+     "truncated": false,
+     "locator": "L39",
+     "department_hint": "* 渋谷区教育委員会",
+     "date_hint": "2023年3月17日",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false,
+     "jst": "2026-12-30T22:13:32+09:00",
+     "source_id": "13113-S0001"
+    },
+    {
+     "k": "D2",
+     "url": "https://files.city.shibuya.tokyo.jp/assets/12995aba8b194961be709ba879857f70/5b3020f1b68a4f008a00807c9f4068ca/toshi_soudan02.pdf#page=4",
+     "via": "Q1.2",
+     "find": "",
+     "lineno": null,
+     "at": "2026-12-30T13:13:32.539Z",
+     "format": "",
+     "title": "",
+     "lines": 0,
+     "hits": [],
+     "status": "取得不能",
+     "anchor": "",
+     "truncated": false,
+     "locator": "",
+     "department_hint": "",
+     "date_hint": "",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false,
+     "jst": "2026-12-30T22:13:32+09:00",
+     "source_id": "R229-04-13113-D2"
+    }
+   ],
+   "review": "既存抜粋を正規化照合。確認範囲で当該記載の差し替え根拠なし。",
+   "original_changed": false
+  },
+  {
+   "uid": "13116",
+   "prefecture": "東京都",
+   "name": "豊島区",
+   "action": "再取得候補",
+   "trigger": "15字未満の抜粋",
+   "original_date": "2026-12-28",
+   "original_refs": "13116-S0001",
+   "paragraph_hashes": [
+    "1bc512d25cd108f2bd1857232e3f2e07475169d8d378d0cd2a2d3b0e4d39c566",
+    "58af5303cb2ca7abd9d3119fafc0115c6c50084e164216237b8a6df58895f3d7",
+    "4e7dea21badcb2df44cc98f5d3bcf527139216958878ddc9a30959fdec01dbe8",
+    "044122a50cc34b39363dbafa15f597bc394a041523ac82d05498758353b3b4c6",
+    "382e75a75357404043395a562f02bc2ee23b41b600e397f4614750d226baacef"
+   ],
+   "match": "全抜粋一致",
+   "matched": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "also_matched": [],
+   "queries": [
+    {
+     "q": "site:city.toshima.lg.jp 東京都 豊島区 埋蔵文化財 包蔵地 照会 確認 工事",
+     "at": "2026-12-30T13:13:31.570Z",
+     "hits": [
+      {
+       "key": "Q1.1",
+       "title": "埋蔵文化財保護の手引き｜豊島区公式ホームページ",
+       "url": "https://www.city.toshima.lg.jp/349/bunka/bunka/bunkazai/kankobutsu/018234.html",
+       "rank": 1,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.2",
+       "title": "2．埋蔵文化財発掘調査",
+       "url": "https://www.city.toshima.lg.jp/documents/33279/toshimanokyouiku2025.pdf#page=196",
+       "rank": 2,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.3",
+       "title": "豊島区の教育 202４ （令和６年度発行）",
+       "url": "https://www.city.toshima.lg.jp/documents/33279/toshimakunokyouiku.pdf#page=142",
+       "rank": 3,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.4",
+       "title": "埋蔵文化財発掘届 チェックリスト",
+       "url": "https://www.city.toshima.lg.jp/documents/14541/checklist.pdf#page=1",
+       "rank": 4,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.5",
+       "title": "報告事項第５号 令和５年第１回定例会 5.1.10 庶 務 課 令和４年度 文化",
+       "url": "https://www.city.toshima.lg.jp/347/documents/documents/20230110_houkokuzikoudai5gou.pdf#page=5",
+       "rank": 5,
+       "topic": true,
+       "official_domain": true
+      }
+     ],
+     "status": "返却",
+     "jst": "2026-12-30T22:13:31+09:00",
+     "returned": 5
+    }
+   ],
+   "documents": [
+    {
+     "k": "D1",
+     "url": "https://www.city.toshima.lg.jp/349/bunka/bunka/bunkazai/1608160932.html",
+     "via": "original",
+     "find": "",
+     "lineno": null,
+     "at": "2026-12-30T13:13:31.906Z",
+     "format": "text/html",
+     "title": "埋蔵文化財発掘届の手続きについて｜豊島区公式ホームページ",
+     "lines": 112,
+     "hits": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "status": "部分本文",
+     "anchor": "遺跡の取り扱いについては区と協議をおこなうことになりますので、事業を予定される事業主のかたは必ず事前に文化事業課管理・文化財グループ（03-3981-1190）にお問い合",
+     "truncated": true,
+     "locator": "L116",
+     "department_hint": "文化事業課管理・文化財グループ",
+     "date_hint": "更新日：2026年5月22日",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false,
+     "jst": "2026-12-30T22:13:31+09:00",
+     "source_id": "13116-S0001"
+    },
+    {
+     "k": "D2",
+     "url": "https://www.city.toshima.lg.jp/349/bunka/bunka/bunkazai/kankobutsu/018234.html",
+     "via": "Q1.1",
+     "find": "",
+     "lineno": null,
+     "at": "2026-12-30T13:13:32.190Z",
+     "format": "text/html",
+     "title": "埋蔵文化財保護の手引き｜豊島区公式ホームページ",
+     "lines": 84,
+     "hits": [],
+     "status": "部分本文",
+     "anchor": "埋蔵文化財保護のために、周知の埋蔵文化財包蔵地で土木・建築工事等を計画される場合には、区教育委員会への事前の相談・照会、発掘届の提出等の手続きが必要となります。",
+     "truncated": false,
+     "locator": "L88",
+     "department_hint": "文化事業課管理・文化財グループ",
+     "date_hint": "更新日：2026年4月13日",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false,
+     "jst": "2026-12-30T22:13:32+09:00",
+     "source_id": "13116-S0003"
+    }
+   ],
+   "review": "既存抜粋を正規化照合。確認範囲で当該記載の差し替え根拠なし。",
+   "original_changed": false
+  },
+  {
+   "uid": "13119",
+   "prefecture": "東京都",
+   "name": "板橋区",
+   "action": "再取得候補",
+   "trigger": "検索抄録等の本文照合 | 複数候補等で対応未確定",
+   "original_date": "2026-12-28",
+   "original_refs": "13119-S0001 | 13119-S0003",
+   "paragraph_hashes": [
+    "a19b7c1a5df3883f6609cea61ff82d120b5a6fc95c8e63d8ef46bfed15cf4351",
+    "91ca926eb1e77bdc95cf01b56772124337889d2be7be70b20c9814afc28cb8bf",
+    "126d46d0ddee6d6d7beb0892fd6fff0f9aebf5fe26c6450fc2f730995924d583"
+   ],
+   "match": "一部一致",
+   "matched": [
+    3
+   ],
+   "also_matched": [
+    1,
+    2
+   ],
+   "queries": [
+    {
+     "q": "site:city.itabashi.tokyo.jp 東京都 板橋区 埋蔵文化財 包蔵地 照会 確認 工事",
+     "at": "2026-12-30T13:13:31.570Z",
+     "hits": [
+      {
+       "key": "Q1.1",
+       "title": "埋蔵文化財｜板橋区公式ホームページ",
+       "url": "https://www.city.itabashi.tokyo.jp/bunka/bunkazi/1004827.html",
+       "rank": 1,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.2",
+       "title": "どこナビいたばし（地図） ガイドページ｜板橋区公式ホームページ",
+       "url": "https://www.city.itabashi.tokyo.jp/kusei/joho/sisetsu/1010234.html?menu=00",
+       "rank": 2,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.3",
+       "title": "都市整備部 建築指導課｜板橋区公式ホームページ",
+       "url": "https://www.city.itabashi.tokyo.jp/kusei/soshiki/toshoseibi/1007024.html",
+       "rank": 3,
+       "topic": false,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.4",
+       "title": "総務部 契約管財課｜板橋区公式ホームページ",
+       "url": "https://www.city.itabashi.tokyo.jp/kusei/soshiki/soumu/1006906.html",
+       "rank": 4,
+       "topic": false,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.5",
+       "title": "土木部 工事設計課｜板橋区公式ホームページ",
+       "url": "https://www.city.itabashi.tokyo.jp/kusei/soshiki/doboku/1007033.html",
+       "rank": 5,
+       "topic": false,
+       "official_domain": true
+      }
+     ],
+     "status": "返却",
+     "jst": "2026-12-30T22:13:31+09:00",
+     "returned": 5
+    }
+   ],
+   "documents": [
+    {
+     "k": "D1",
+     "url": "https://www.city.itabashi.tokyo.jp/bunka/bunkazi/1004827.html",
+     "via": "original",
+     "find": "",
+     "lineno": null,
+     "at": "2026-12-30T13:13:32.270Z",
+     "format": "text/html",
+     "title": "埋蔵文化財｜板橋区公式ホームページ",
+     "lines": 80,
+     "hits": [
+      3
+     ],
+     "status": "部分本文",
+     "anchor": "また、「周知の埋蔵文化財包蔵地」の範囲外においても、「板橋区大規模建築物等指導要綱及び同細則」に該当する建物を建築する場合は、事前に試掘調査を実施する場合がありますので、",
+     "truncated": true,
+     "locator": "L26",
+     "department_hint": "教育委員会事務局 生涯学習課 文化財係",
+     "date_hint": "ページ番号1004827　 更新日 2025年11月26日",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false,
+     "jst": "2026-12-30T22:13:32+09:00",
+     "source_id": "13119-S0003"
+    },
+    {
+     "k": "D2",
+     "url": "https://www.city.itabashi.tokyo.jp/kusei/joho/sisetsu/1010234.html",
+     "via": "original",
+     "find": "",
+     "lineno": null,
+     "at": "2026-12-30T13:13:33.516Z",
+     "format": "",
+     "title": "",
+     "lines": 0,
+     "hits": [],
+     "status": "取得不能",
+     "anchor": "",
+     "truncated": false,
+     "locator": "",
+     "department_hint": "",
+     "date_hint": "",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false,
+     "jst": "2026-12-30T22:13:33+09:00",
+     "source_id": "13119-S0001"
+    },
+    {
+     "k": "D3",
+     "url": "https://www.city.itabashi.tokyo.jp/kusei/joho/sisetsu/1010234.html?menu=00",
+     "via": "Q1.2",
+     "find": "",
+     "lineno": null,
+     "at": "2026-12-30T13:13:33.762Z",
+     "format": "text/html",
+     "title": "どこナビいたばし（地図） ガイドページ｜板橋区公式ホームページ",
+     "lines": 171,
+     "hits": [
+      1,
+      2
+     ],
+     "status": "部分本文",
+     "anchor": "また、包蔵地の確認について、詳細な情報が必要な場合には、区役所窓口（北館6階15番窓口）にお越しいただくか、電話（03-3579-2636）にて生涯学習課文化財係にお問い",
+     "truncated": true,
+     "locator": "L189",
+     "department_hint": "* 教育委員会事務局　生涯学習課",
+     "date_hint": "ページ番号1010234　 更新日 2026年9月9日",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false,
+     "jst": "2026-12-30T22:13:33+09:00",
+     "source_id": "R229-04-13119-D3"
+    }
+   ],
+   "review": "D1生涯学習課2025-11-26の大規模建築該当時の区域外相談、D3地図案内2026-09-09の検索方法を併せて3抜粋一致。地図は例外手続を否定しない。",
+   "original_changed": false
+  },
+  {
+   "uid": "13122",
+   "prefecture": "東京都",
+   "name": "葛飾区",
+   "action": "再取得候補",
+   "trigger": "複数候補等で対応未確定",
+   "original_date": "2026-12-28",
+   "original_refs": "13122-S0001 | 13122-S0003",
+   "paragraph_hashes": [
+    "6fa4d46d990239fe3ec2e5650b06d347c5a15a029bfe9d121759b0afb963fe44",
+    "6460c31fa8e668a867b35ed1e547ddae25adcb9d073a95885aa37c1d9194c44f",
+    "575539ad93cd370b9e7627d286f126d8777ccd68ec3bd8ca9a91521d0b193466",
+    "7b1ffe17e29fe61cc5f7d6e8fa24632b38e82c693f1b249a4f795dcb79ca2d1f"
+   ],
+   "match": "一部一致",
+   "matched": [
+    4
+   ],
+   "also_matched": [
+    1,
+    2,
+    3
+   ],
+   "queries": [
+    {
+     "q": "site:city.katsushika.lg.jp 東京都 葛飾区 埋蔵文化財 包蔵地 照会 確認 工事",
+     "at": "2026-12-30T13:13:31.570Z",
+     "hits": [
+      {
+       "key": "Q1.1",
+       "title": "埋蔵文化財包蔵地検索サービスとは? | 文化財・かつしかの遺跡 | 文化財・かつしかの遺跡 埋蔵文化財包蔵地 | 葛飾区郷土と天文の博物館｜Katsushika City Museum",
+       "url": "https://www.museum.city.katsushika.lg.jp/bunkazai/maibun/about/",
+       "rank": 1,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.2",
+       "title": "土木工事など開発に伴う埋蔵文化財調査について｜葛飾区公式サイト",
+       "url": "https://www2.city.katsushika.lg.jp/tourism/1027563/1002868/1003134.html",
+       "rank": 2,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.3",
+       "title": "記入要領（埋蔵文化財包蔵地）１",
+       "url": "https://www.museum.city.katsushika.lg.jp/bunkazai/maibun/2024/01/12/2401_houzouchi-kinyuyouryou.pdf#page=2",
+       "rank": 3,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.4",
+       "title": "行政指導範囲 | 文化財 埋蔵文化財 | 葛飾区郷土と天文の博物館｜Katsushika City Museum",
+       "url": "https://www.museum.city.katsushika.lg.jp/maibun/tetsuduki-g/",
+       "rank": 4,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.5",
+       "title": "埋蔵文化財包蔵地 | 文化財 埋蔵文化財 | 葛飾区郷土と天文の博物館｜Katsushika City Museum",
+       "url": "https://www.museum.city.katsushika.lg.jp/maibun/tetsuduki-m/",
+       "rank": 5,
+       "topic": true,
+       "official_domain": true
+      }
+     ],
+     "status": "返却",
+     "jst": "2026-12-30T22:13:31+09:00",
+     "returned": 5
+    }
+   ],
+   "documents": [
+    {
+     "k": "D1",
+     "url": "https://www.city.katsushika.lg.jp/tourism/1027563/1002868/1003134.html",
+     "via": "original",
+     "find": "",
+     "lineno": null,
+     "at": "2026-12-30T13:13:31.912Z",
+     "format": "",
+     "title": "",
+     "lines": 0,
+     "hits": [],
+     "status": "取得不能",
+     "anchor": "",
+     "truncated": false,
+     "locator": "",
+     "department_hint": "",
+     "date_hint": "",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false,
+     "jst": "2026-12-30T22:13:31+09:00",
+     "source_id": "13122-S0001"
+    },
+    {
+     "k": "D2",
+     "url": "https://www.museum.city.katsushika.lg.jp/bunkazai/maibun/about/",
+     "via": "original",
+     "find": "",
+     "lineno": null,
+     "at": "2026-12-30T13:13:32.130Z",
+     "format": "text/html",
+     "title": "埋蔵文化財包蔵地検索サービスとは? | 文化財・かつしかの遺跡 | 文化財・かつしかの遺跡 埋蔵文化財包蔵地 | 葛飾区郷土と天文の博物館｜Katsushika City Museum",
+     "lines": 54,
+     "hits": [
+      4
+     ],
+     "status": "部分本文",
+     "anchor": "本サービスは、区内で土木工事等の開発を予定されている方を対象に、工事予定地が「埋蔵文化財包蔵地」及び「行政指導範囲」に該当しているか検索いただけるシステムです。",
+     "truncated": false,
+     "locator": "L48",
+     "department_hint": "",
+     "date_hint": "",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false,
+     "jst": "2026-12-30T22:13:32+09:00",
+     "source_id": "13122-S0003"
+    },
+    {
+     "k": "D3",
+     "url": "https://www2.city.katsushika.lg.jp/tourism/1027563/1002868/1003134.html",
+     "via": "Q1.2",
+     "find": "",
+     "lineno": null,
+     "at": "2026-12-30T13:13:32.384Z",
+     "format": "text/html",
+     "title": "土木工事など開発に伴う埋蔵文化財調査について｜葛飾区公式サイト",
+     "lines": 198,
+     "hits": [
+      1,
+      2,
+      3
+     ],
+     "status": "部分本文",
+     "anchor": "埋蔵文化財包蔵地および行政指導範囲 住所一覧 をご確認いただき、該当する場合は葛飾区郷土と天文の博物館までお問い合わせください。",
+     "truncated": false,
+     "locator": "L200",
+     "department_hint": "教育委員会事務局 生涯学習課 郷土と天文の博物館",
+     "date_hint": "ページ番号1003134 更新日 令和6年1月25日",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false,
+     "jst": "2026-12-30T22:13:32+09:00",
+     "source_id": "R229-04-13122-D3"
+    }
+   ],
+   "review": "D2の検索サービスとD3教育委員会郷土と天文の博物館2024-01-25を合わせ全4抜粋確認。検索と最終確認の区別を維持。",
+   "original_changed": false
+  },
+  {
+   "uid": "13201",
+   "prefecture": "東京都",
+   "name": "八王子市",
+   "action": "再取得候補",
+   "trigger": "検索抄録等の本文照合",
+   "original_date": "2026-12-28",
+   "original_refs": "13201-S0001",
+   "paragraph_hashes": [
+    "c1bdd5235f16176173a54e05ef182b83d88125b665f2d6189b9370fb6636f68d"
+   ],
+   "match": "既存先未取得",
+   "matched": [],
+   "also_matched": [],
+   "queries": [
+    {
+     "q": "site:city.hachioji.tokyo.jp 東京都 八王子市 埋蔵文化財 包蔵地 照会 確認 工事",
+     "at": "2026-12-30T13:13:31.570Z",
+     "hits": [
+      {
+       "key": "Q1.1",
+       "title": "八王子市文化財年報 第18 号 令和6 年度（2024 年度） 八王子市教育委員会",
+       "url": "https://www.city.hachioji.tokyo.jp/kankobunka/003/006/p030914_d/fil/bunkazai_nenpo18.pdf#page=12",
+       "rank": 1,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.2",
+       "title": "文化財課｜八王子市公式ホームページ",
+       "url": "https://www.city.hachioji.tokyo.jp/999/007/p006303.html",
+       "rank": 2,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.3",
+       "title": "八王子市文化財年報 第18 号 令和6 年度（2024 年度） 八王子市教育委員会",
+       "url": "https://www.city.hachioji.tokyo.jp/kankobunka/003/006/p030914_d/fil/bunkazai_nenpo18.pdf#page=13",
+       "rank": 3,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.1",
+       "title": "文化財課｜八王子市公式ホームページ",
+       "url": "https://www.city.hachioji.tokyo.jp/999/007/p006303.html",
+       "rank": 1,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.2",
+       "title": "各課へのお問い合わせ｜八王子市公式ホームページ",
+       "url": "https://www.city.hachioji.tokyo.jp/shisei/001/002/005/003/p020379.html",
+       "rank": 2,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.3",
+       "title": "八王子市文化財年報 第18 号 令和6 年度（2024 年度） 八王子市教育委員会",
+       "url": "https://www.city.hachioji.tokyo.jp/kankobunka/003/006/p030914_d/fil/bunkazai_nenpo18.pdf#page=13",
+       "rank": 3,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.4",
+       "title": "教育委員会所管施設の概要I 教育施設① | 教育センター（埋蔵文化財整理室併設） | 〒193-0832 八王子市散田町二丁目37番1号",
+       "url": "https://www.city.hachioji.tokyo.jp/kurashi/kyoiku/002/011/p027306_d/fil/kyouikushisetsu.pdf#page=1",
+       "rank": 4,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.5",
+       "title": "八王子市文化財年報 第18 号 令和6 年度（2024 年度） 八王子市教育委員会",
+       "url": "https://www.city.hachioji.tokyo.jp/kankobunka/003/006/p030914_d/fil/bunkazai_nenpo18.pdf#page=4",
+       "rank": 5,
+       "topic": true,
+       "official_domain": true
+      }
+     ],
+     "status": "返却",
+     "jst": "2026-12-30T22:13:31+09:00",
+     "returned": 8
+    },
+    {
+     "q": "site:city.hachioji.tokyo.jp 東京都 八王子市 \"埋蔵文化財\" 開発 事前協議 手続き 教育委員会",
+     "at": "2026-12-30T13:13:32.311Z",
+     "hits": [
+      {
+       "key": "Q2.1",
+       "title": "文化財課｜八王子市公式ホームページ",
+       "url": "https://www.city.hachioji.tokyo.jp/999/007/p006303.html",
+       "rank": 1,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.2",
+       "title": "各課へのお問い合わせ｜八王子市公式ホームページ",
+       "url": "https://www.city.hachioji.tokyo.jp/shisei/001/002/005/003/p020379.html",
+       "rank": 2,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.3",
+       "title": "八王子市文化財年報 第18 号 令和6 年度（2024 年度） 八王子市教育委員会",
+       "url": "https://www.city.hachioji.tokyo.jp/kankobunka/003/006/p030914_d/fil/bunkazai_nenpo18.pdf#page=13",
+       "rank": 3,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.4",
+       "title": "教育委員会所管施設の概要I 教育施設① | 教育センター（埋蔵文化財整理室併設） | 〒193-0832 八王子市散田町二丁目37番1号",
+       "url": "https://www.city.hachioji.tokyo.jp/kurashi/kyoiku/002/011/p027306_d/fil/kyouikushisetsu.pdf#page=1",
+       "rank": 4,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.5",
+       "title": "八王子市文化財年報 第18 号 令和6 年度（2024 年度） 八王子市教育委員会",
+       "url": "https://www.city.hachioji.tokyo.jp/kankobunka/003/006/p030914_d/fil/bunkazai_nenpo18.pdf#page=4",
+       "rank": 5,
+       "topic": true,
+       "official_domain": true
+      }
+     ],
+     "status": "返却",
+     "jst": "2026-12-30T22:13:32+09:00",
+     "returned": 5
+    }
+   ],
+   "documents": [
+    {
+     "k": "D1",
+     "url": "https://www.city.hachioji.tokyo.jp/kankobunka/003/004/p005199.html",
+     "via": "original",
+     "find": "",
+     "lineno": null,
+     "at": "2026-12-30T13:13:31.911Z",
+     "format": "",
+     "title": "",
+     "lines": 0,
+     "hits": [],
+     "status": "取得不能",
+     "anchor": "",
+     "truncated": false,
+     "locator": "",
+     "department_hint": "",
+     "date_hint": "",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false,
+     "jst": "2026-12-30T22:13:31+09:00",
+     "source_id": "13201-S0001"
+    },
+    {
+     "k": "D2",
+     "url": "https://www.city.hachioji.tokyo.jp/kankobunka/003/006/p030914_d/fil/bunkazai_nenpo18.pdf#page=12",
+     "via": "Q1.1",
+     "find": "",
+     "lineno": null,
+     "at": "2026-12-30T13:13:32.643Z",
+     "format": "",
+     "title": "",
+     "lines": 0,
+     "hits": [],
+     "status": "取得不能",
+     "anchor": "",
+     "truncated": false,
+     "locator": "",
+     "department_hint": "",
+     "date_hint": "",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false,
+     "jst": "2026-12-30T22:13:32+09:00",
+     "source_id": "R229-04-13201-D2"
+    },
+    {
+     "k": "D3",
+     "url": "https://www.city.hachioji.tokyo.jp/999/007/p006303.html",
+     "via": "Q1.2",
+     "find": "",
+     "lineno": null,
+     "at": "2026-12-30T13:13:32.941Z",
+     "format": "",
+     "title": "",
+     "lines": 0,
+     "hits": [],
+     "status": "取得不能",
+     "anchor": "",
+     "truncated": false,
+     "locator": "",
+     "department_hint": "",
+     "date_hint": "",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false,
+     "jst": "2026-12-30T22:13:32+09:00",
+     "source_id": "R229-04-13201-D3"
+    }
+   ],
+   "review": "既存先本文未取得。検索表示だけで変更・廃止は判定せず保留。",
+   "original_changed": false
+  },
+  {
+   "uid": "13204",
+   "prefecture": "東京都",
+   "name": "三鷹市",
+   "action": "再取得候補",
+   "trigger": "複数候補等で対応未確定",
+   "original_date": "2026-12-28",
+   "original_refs": "13204-S0001 | 13204-S0003",
+   "paragraph_hashes": [
+    "dbd0b256f508d0861a2a2f063c5d35ba5ec1af7e3c8aa1e0dba28a57350a994b",
+    "1cc344fcbcf4980d0e3b4602c6225dfdc9121eb60f36117f1993d226b3dadbaa"
+   ],
+   "match": "全抜粋一致",
+   "matched": [
+    1,
+    2
+   ],
+   "also_matched": [],
+   "queries": [
+    {
+     "q": "site:city.mitaka.lg.jp 東京都 三鷹市 埋蔵文化財 包蔵地 照会 確認 工事",
+     "at": "2026-12-30T13:13:31.570Z",
+     "hits": [
+      {
+       "key": "Q1.1",
+       "title": "三鷹市 ｜埋蔵文化財の指定の範囲",
+       "url": "https://www.city.mitaka.lg.jp/c_faq/062/062483.html",
+       "rank": 1,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.2",
+       "title": "# 建築工事等を行う際の埋蔵文化財に関する手続きについて",
+       "url": "https://www.city.mitaka.lg.jp/c_service/045/attached/attach_45683_1.pdf#page=1",
+       "rank": 2,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.3",
+       "title": "三鷹市 ｜埋蔵文化財包蔵地内での工事に関する届出",
+       "url": "https://www.city.mitaka.lg.jp/c_service/045/045683.html",
+       "rank": 3,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.4",
+       "title": "三鷹市 ｜ご相談における注意事項",
+       "url": "https://www.city.mitaka.lg.jp/c_service/069/069940.html",
+       "rank": 4,
+       "topic": false,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.5",
+       "title": "三鷹市 ｜建築指導課",
+       "url": "https://www.city.mitaka.lg.jp/c_sections/kenchiku/index.html",
+       "rank": 5,
+       "topic": false,
+       "official_domain": true
+      }
+     ],
+     "status": "返却",
+     "jst": "2026-12-30T22:13:31+09:00",
+     "returned": 5
+    }
+   ],
+   "documents": [
+    {
+     "k": "D1",
+     "url": "https://www.city.mitaka.lg.jp/c_faq/062/062483.html",
+     "via": "original",
+     "find": "",
+     "lineno": null,
+     "at": "2026-12-30T13:13:31.924Z",
+     "format": "text/html",
+     "title": "三鷹市 ｜埋蔵文化財の指定の範囲",
+     "lines": 72,
+     "hits": [
+      1
+     ],
+     "status": "部分本文",
+     "anchor": "該当地の住所が下連雀、上連雀、井口、野崎、深大寺のいずれかの場合は、包蔵地には該当しません。",
+     "truncated": false,
+     "locator": "L44",
+     "department_hint": "生涯学習課のページへ",
+     "date_hint": "公開日：2009年12月18日 最終更新日：2017年5月22日",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false,
+     "jst": "2026-12-30T22:13:31+09:00",
+     "source_id": "13204-S0001"
+    },
+    {
+     "k": "D2",
+     "url": "https://www.city.mitaka.lg.jp/c_service/045/045683.html",
+     "via": "original",
+     "find": "",
+     "lineno": null,
+     "at": "2026-12-30T13:13:32.195Z",
+     "format": "text/html",
+     "title": "三鷹市 ｜埋蔵文化財包蔵地内での工事に関する届出",
+     "lines": 110,
+     "hits": [
+      2
+     ],
+     "status": "部分本文",
+     "anchor": "該当する工事が、紙資料での提出かLogoフォームによる申請かを必ずご確認ください。",
+     "truncated": false,
+     "locator": "L42",
+     "department_hint": "生涯学習課のページへ",
+     "date_hint": "公開日：2025年10月14日 最終更新日：2026年12月1日",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false,
+     "jst": "2026-12-30T22:13:32+09:00",
+     "source_id": "13204-S0003"
+    },
+    {
+     "k": "D3",
+     "url": "https://www.city.mitaka.lg.jp/c_service/045/attached/attach_45683_1.pdf#page=1",
+     "via": "Q1.2",
+     "find": "",
+     "lineno": null,
+     "at": "2026-12-30T13:13:32.490Z",
+     "format": "application/pdf",
+     "title": "",
+     "lines": 74,
+     "hits": [],
+     "status": "部分本文",
+     "anchor": "",
+     "truncated": false,
+     "locator": "",
+     "department_hint": "三鷹市スポーツと文化部生涯学習課",
+     "date_hint": "",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false,
+     "jst": "2026-12-30T22:13:32+09:00",
+     "source_id": "R229-04-13204-D3"
+    }
+   ],
+   "review": "既存抜粋を正規化照合。確認範囲で当該記載の差し替え根拠なし。",
+   "original_changed": false
+  },
+  {
+   "uid": "13206",
+   "prefecture": "東京都",
+   "name": "府中市",
+   "action": "再取得候補",
+   "trigger": "複数候補等で対応未確定",
+   "original_date": "2026-12-28",
+   "original_refs": "13206-S0001 | 13206-S0002",
+   "paragraph_hashes": [
+    "96a1d2269a03d9b58f33c9ab636e840b3f4d536eb06ed51665ca6e85523b0bf4",
+    "f2a258f5a162bd0b50c1a8b711f46fc0f1a27286cd6221faba866e1f3e43b08e"
+   ],
+   "match": "全抜粋一致",
+   "matched": [
+    1,
+    2
+   ],
+   "also_matched": [],
+   "queries": [
+    {
+     "q": "site:city.fuchu.tokyo.jp 東京都 府中市 埋蔵文化財 包蔵地 照会 確認 工事",
+     "at": "2026-12-30T13:13:31.570Z",
+     "hits": [
+      {
+       "key": "Q1.1",
+       "title": "埋蔵文化財の調査 東京都府中市ホームページ",
+       "url": "https://www.city.fuchu.tokyo.jp/gyosei/fuchusinogaiyo/bunkazai/chosa.html",
+       "rank": 1,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.2",
+       "title": "埋蔵文化財発掘関係 東京都府中市ホームページ",
+       "url": "https://www.city.fuchu.tokyo.jp/kurashi/shinsesho/kurashi/machi/maizo.html",
+       "rank": 2,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.3",
+       "title": "開発に先立って 東京都府中市ホームページ",
+       "url": "https://www.city.fuchu.tokyo.jp/gyosei/fuchusinogaiyo/bunkazai/kaihatu.html",
+       "rank": 3,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.4",
+       "title": "文化スポーツ部ふるさと文化財課 東京都府中市ホームページ",
+       "url": "https://www.city.fuchu.tokyo.jp/gyosei/soshiki/bunkasports/furusatobunkazai.html",
+       "rank": 4,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.5",
+       "title": "府中市内の埋蔵文化財包蔵地（遺跡）の範囲を教えてください",
+       "url": "https://www.city.fuchu.tokyo.jp/cp_fuchu/faq/bunka/geijutubunnka/faq2.html",
+       "rank": 5,
+       "topic": true,
+       "official_domain": true
+      }
+     ],
+     "status": "返却",
+     "jst": "2026-12-30T22:13:31+09:00",
+     "returned": 5
+    }
+   ],
+   "documents": [
+    {
+     "k": "D1",
+     "url": "https://www.city.fuchu.tokyo.jp/bunka/bunka/maizo/isekimap.html",
+     "via": "original",
+     "find": "",
+     "lineno": null,
+     "at": "2026-12-30T13:13:31.955Z",
+     "format": "text/html",
+     "title": "府中市遺跡地図 東京都府中市ホームページ",
+     "lines": 99,
+     "hits": [
+      2
+     ],
+     "status": "部分本文",
+     "anchor": "",
+     "truncated": false,
+     "locator": "",
+     "department_hint": "このページは文化スポーツ部　ふるさと文化財課が担当しています。",
+     "date_hint": "最終更新日：2019年12月6日",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false,
+     "jst": "2026-12-30T22:13:31+09:00",
+     "source_id": "13206-S0002"
+    },
+    {
+     "k": "D2",
+     "url": "https://www.city.fuchu.tokyo.jp/gyosei/fuchusinogaiyo/bunkazai/kaihatu.html",
+     "via": "original",
+     "find": "",
+     "lineno": null,
+     "at": "2026-12-30T13:13:32.251Z",
+     "format": "text/html",
+     "title": "開発に先立って 東京都府中市ホームページ",
+     "lines": 109,
+     "hits": [
+      1
+     ],
+     "status": "部分本文",
+     "anchor": "（1）工事前の遺跡発掘調査",
+     "truncated": false,
+     "locator": "L121",
+     "department_hint": "* 埋蔵文化財発掘関係",
+     "date_hint": "最終更新日：2026年4月17日",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false,
+     "jst": "2026-12-30T22:13:32+09:00",
+     "source_id": "13206-S0001"
+    },
+    {
+     "k": "D3",
+     "url": "https://www.city.fuchu.tokyo.jp/gyosei/fuchusinogaiyo/bunkazai/chosa.html",
+     "via": "Q1.1",
+     "find": "",
+     "lineno": null,
+     "at": "2026-12-30T13:13:32.595Z",
+     "format": "text/html",
+     "title": "埋蔵文化財の調査 東京都府中市ホームページ",
+     "lines": 90,
+     "hits": [],
+     "status": "部分本文",
+     "anchor": "このようなことから、新たな遺跡の発見もありますので、開発行為等に関わっての埋蔵文化財包蔵地の確認は文化スポーツ部ふるさと文化財課調査係にお問い合わせください。",
+     "truncated": false,
+     "locator": "L101",
+     "department_hint": "* 文化スポーツ部ふるさと文化財課",
+     "date_hint": "最終更新日：2020年7月21日",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false,
+     "jst": "2026-12-30T22:13:32+09:00",
+     "source_id": "R229-04-13206-D3"
+    }
+   ],
+   "review": "ふるさと文化財課の地図配布2019年、開発案内2020年、早期照会案内2026年更新。地図の配布と区域内外の照会が併存。",
+   "original_changed": false
+  }
+ ]
+}
