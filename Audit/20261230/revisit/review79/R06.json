@@ -1,0 +1,490 @@
+{
+ "baseline": "83c5b288e6ac01ab5272ede857659f647d1cd09d",
+ "parent": "98411da967040362dd15e680b218faa3009d88ea",
+ "records": [
+  {
+   "uid": "03484",
+   "name": "田野畑村",
+   "category": "実質差",
+   "reason": "2010年11月村広報紙面p.10（PDF p.6）社会教育課。初回「工事の一時中断や調査を求められる」に対し紙面は「工事の一時中断や罰せられる」。検索表示が相互に異なる。事前相談の部分は一致。",
+   "edit": "無断変更の結果に関する原文修正",
+   "governance": "調査データ側の差",
+   "segments": [
+    [
+     null
+    ]
+   ],
+   "prior_screenshot": {
+    "at": "2026-12-30T13:41:19.975Z",
+    "page": 6,
+    "ok": true
+   },
+   "queries": [
+    {
+     "key": "a51",
+     "q": "site:vill.tanohata.iwate.jp 田野畑村 \"文化財や埋蔵文化財\" 埋蔵文化財",
+     "at": "2026-12-30T13:38:31.401Z",
+     "hits": [
+      {
+       "rank": 1,
+       "title": "<8D4C95F182BD82CC82CD82BD323031305F31315F90EC8CFB2E696E6464>",
+       "url": "https://www.vill.tanohata.iwate.jp/bunya/kouhou/tanohata/pdf/201011kouhou.pdf#page=6",
+       "ref": "turn619253877search0"
+      },
+      {
+       "rank": 2,
+       "title": "<8D4C95F182BD82CC82CD82BD323031305F31315F90EC8CFB2E696E6464>",
+       "url": "https://www.vill.tanohata.iwate.jp/userfile/kouhoutanohata201011.pdf#page=6",
+       "ref": "turn619253877search1"
+      }
+     ]
+    },
+    {
+     "key": "b51",
+     "q": "site:vill.tanohata.iwate.jp \"工事の一時中断\" \"文化財\" 社会教育課 調査",
+     "at": "2026-12-30T13:40:04.136Z",
+     "hits": [
+      {
+       "rank": 1,
+       "title": "<8D4C95F182BD82CC82CD82BD323031305F31315F90EC8CFB2E696E6464>",
+       "url": "https://www.vill.tanohata.iwate.jp/bunya/kouhou/tanohata/pdf/201011kouhou.pdf#page=6",
+       "ref": "turn506159304search0"
+      },
+      {
+       "rank": 2,
+       "title": "<8D4C95F182BD82CC82CD82BD323031305F31315F90EC8CFB2E696E6464>",
+       "url": "https://www.vill.tanohata.iwate.jp/userfile/kouhoutanohata201011.pdf#page=6",
+       "ref": "turn506159304search1"
+      }
+     ]
+    }
+   ],
+   "documents": [
+    {
+     "id": "a51.1",
+     "url": "https://www.vill.tanohata.iwate.jp/bunya/kouhou/tanohata/pdf/201011kouhou.pdf#page=6",
+     "title": "<8D4C95F182BD82CC82CD82BD323031305F31315F90EC8CFB2E696E6464>",
+     "at": "2026-12-30T13:38:31.666Z",
+     "format": "application/pdf",
+     "lines": 348,
+     "ref": "turn303040129view0"
+    },
+    {
+     "id": "b51.1/農地",
+     "url": "https://www.vill.tanohata.iwate.jp/bunya/kouhou/tanohata/pdf/201011kouhou.pdf#page=6",
+     "title": "<8D4C95F182BD82CC82CD82BD323031305F31315F90EC8CFB2E696E6464>",
+     "at": "2026-12-30T13:40:13.023Z",
+     "format": "application/pdf",
+     "lines": 1,
+     "ref": "turn516173892view0",
+     "screenshot": {
+      "at": "2026-12-30T13:40:41.872Z",
+      "page": 6,
+      "ok": false
+     }
+    },
+    {
+     "id": "b51.2/農地",
+     "url": "https://www.vill.tanohata.iwate.jp/userfile/kouhoutanohata201011.pdf#page=6",
+     "title": "<8D4C95F182BD82CC82CD82BD323031305F31315F90EC8CFB2E696E6464>",
+     "at": "2026-12-30T13:40:13.024Z",
+     "format": "application/pdf",
+     "lines": 1,
+     "ref": "turn575755620view0",
+     "screenshot": {
+      "at": "2026-12-30T13:40:29.963Z",
+      "page": 6,
+      "ok": false
+     }
+    }
+   ]
+  },
+  {
+   "uid": "04302",
+   "name": "七ヶ宿町",
+   "category": "判定不能",
+   "reason": "登録先本文を取得できず。周辺資料では元の文言を検証できない。",
+   "edit": "保留",
+   "governance": "積極的根拠なし",
+   "segments": [
+    [
+     null
+    ]
+   ],
+   "queries": [
+    {
+     "key": "a52",
+     "q": "site:town.shichikashuku.miyagi.jp 七ヶ宿町 \"町内には埋蔵文化財は約\" 埋蔵文化財",
+     "at": "2026-12-30T13:38:31.402Z",
+     "hits": [
+      {
+       "rank": 1,
+       "title": "【文化財の保護・整備】",
+       "url": "https://town.shichikashuku.miyagi.jp/town/admin/upload_images/5d011f7443e92b12a6879ca005236534a85c275d.pdf#page=15",
+       "ref": "turn337444119search0"
+      }
+     ]
+    }
+   ],
+   "documents": [
+    {
+     "id": "a52.1",
+     "url": "https://town.shichikashuku.miyagi.jp/town/admin/upload_images/5d011f7443e92b12a6879ca005236534a85c275d.pdf#page=15",
+     "title": "【文化財の保護・整備】",
+     "at": "2026-12-30T13:38:31.769Z",
+     "format": "application/pdf",
+     "lines": 1,
+     "ref": "turn721464333view0"
+    }
+   ]
+  },
+  {
+   "uid": "07207",
+   "name": "須賀川市",
+   "category": "判定不能",
+   "reason": "登録先本文を取得できず。周辺資料では元の文言を検証できない。",
+   "edit": "保留",
+   "governance": "積極的根拠なし",
+   "segments": [
+    [
+     null
+    ]
+   ],
+   "queries": [
+    {
+     "key": "a53",
+     "q": "site:city.sukagawa.fukushima.jp 須賀川市 \"埋蔵文化財の有無\" 埋蔵文化財",
+     "at": "2026-12-30T13:38:32.026Z",
+     "hits": [
+      {
+       "rank": 1,
+       "title": "【須賀川市都市計画課作成様式 R6.10】",
+       "url": "https://www.city.sukagawa.fukushima.jp/_res/projects/default_project/_page_/001/004/115/kaihatujizen2410.pdf#page=2",
+       "ref": "turn735569074search0"
+      }
+     ]
+    }
+   ],
+   "documents": [
+    {
+     "id": "a53.1",
+     "url": "https://www.city.sukagawa.fukushima.jp/_res/projects/default_project/_page_/001/004/115/kaihatujizen2410.pdf#page=2",
+     "title": "【須賀川市都市計画課作成様式 R6.10】",
+     "at": "2026-12-30T13:38:32.386Z",
+     "format": null,
+     "lines": 0,
+     "ref": "turn419537418view0"
+    }
+   ]
+  },
+  {
+   "uid": "07422",
+   "name": "湯川村",
+   "category": "判定不能",
+   "reason": "登録先本文を取得できず。周辺資料では元の文言を検証できない。",
+   "edit": "保留",
+   "governance": "積極的根拠なし",
+   "segments": [
+    [
+     null
+    ]
+   ],
+   "queries": [
+    {
+     "key": "a54",
+     "q": "site:vill.yugawa.fukushima.jp 湯川村 \"埋蔵文化財包蔵地内での開発\" 埋蔵文化財",
+     "at": "2026-12-30T13:38:32.026Z",
+     "hits": [
+      {
+       "rank": 1,
+       "title": "第六次\n湯川村\n振興計画\n（令和8年度～令和17年度）\n会津盆地のど真ん中\n　おいしいお米と",
+       "url": "https://www.vill.yugawa.fukushima.jp/uploaded/attachment/4226.pdf#page=120",
+       "ref": "turn461426675search0"
+      }
+     ]
+    }
+   ],
+   "documents": [
+    {
+     "id": "a54.1",
+     "url": "https://www.vill.yugawa.fukushima.jp/uploaded/attachment/4226.pdf#page=120",
+     "title": "第六次\n湯川村\n振興計画\n（令和8年度～令和17年度）\n会津盆地のど真ん中\n　おいしいお米と",
+     "at": "2026-12-30T13:38:32.341Z",
+     "format": null,
+     "lines": 0,
+     "ref": "turn606843546view0"
+    }
+   ]
+  },
+  {
+   "uid": "07423",
+   "name": "柳津町",
+   "category": "判定不能",
+   "reason": "既存先及び再試行で本文不足。検索表示は判定根拠から除外。",
+   "edit": "保留",
+   "governance": "積極的根拠なし",
+   "segments": [
+    [
+     null
+    ]
+   ],
+   "queries": [
+    {
+     "key": "a55",
+     "q": "site:town.yanaizu.fukushima.jp 柳津町 \"本町における周知の埋蔵文化\" 埋蔵文化財",
+     "at": "2026-12-30T13:38:32.026Z",
+     "hits": [
+      {
+       "rank": 1,
+       "title": "（６）文化財の保存及び活用の普及・啓発に関する方針",
+       "url": "https://www.town.yanaizu.fukushima.jp/docs/2023122600017/file_contents/yanaizurekimachi.pdf#page=99",
+       "ref": "turn527960380search0"
+      },
+      {
+       "rank": 2,
+       "title": "<32343031313096F692C392AC97F082DC82BF955C8E8688C42E6169>",
+       "url": "https://www.town.yanaizu.fukushima.jp/docs/2024031900038/file_contents/yanaizurekimachi.pdf#page=101",
+       "ref": "turn527960380search1"
+      }
+     ]
+    }
+   ],
+   "documents": [
+    {
+     "id": "a55.1",
+     "url": "https://www.town.yanaizu.fukushima.jp/docs/2023122600017/file_contents/yanaizurekimachi.pdf#page=99",
+     "title": "（６）文化財の保存及び活用の普及・啓発に関する方針",
+     "at": "2026-12-30T13:38:32.555Z",
+     "format": null,
+     "lines": 0,
+     "ref": "turn680665764view0"
+    }
+   ]
+  },
+  {
+   "uid": "07501",
+   "name": "石川町",
+   "category": "判定不能",
+   "reason": "登録先本文を取得できず。周辺資料では元の文言を検証できない。",
+   "edit": "保留",
+   "governance": "積極的根拠なし",
+   "segments": [
+    [
+     null
+    ]
+   ],
+   "queries": [
+    {
+     "key": "a56",
+     "q": "site:town.ishikawa.fukushima.jp 石川町 \"埋蔵文化財包蔵地については\" 埋蔵文化財",
+     "at": "2026-12-30T13:38:32.027Z",
+     "hits": [
+      {
+       "rank": 1,
+       "title": "施策に対する厳しい意見もあった。なかでも最も多かったのは、「鉱物のさらなる活用」「鉱物館の建設」等、鉱物をさらに活用すべきとする意見であった。本町が国内外に誇れる鉱物をまちづくりに活かすこと",
+       "url": "https://www.town.ishikawa.fukushima.jp/info/upfolders/201907/%E7%9F%B3%E5%B7%9D%E7%94%BA%E6%AD%B4%E5%8F%B2%E6%96%87%E5%8C%96%E5%9F%BA%E6%9C%AC%E6%A7%8B%E6%83%B3%EF%BC%88%E6%9C%AC%E6%96%87%EF%BC%89.pdf#page=42",
+       "ref": "turn889235097search0"
+      },
+      {
+       "rank": 2,
+       "title": "町民からの文化財に対する調査依頼も増加しているため、対応するための人的体制も整っていない。文化財の調査体制の充実を図ることが今後の課題である。また、これまで町内の研究団体とともに調査を行って",
+       "url": "https://www.town.ishikawa.fukushima.jp/info/upfolders/201907/%E7%9F%B3%E5%B7%9D%E7%94%BA%E6%AD%B4%E5%8F%B2%E6%96%87%E5%8C%96%E5%9F%BA%E6%9C%AC%E6%A7%8B%E6%83%B3%EF%BC%88%E6%9C%AC%E6%96%87%EF%BC%89.pdf#page=43",
+       "ref": "turn889235097search1"
+      }
+     ]
+    }
+   ],
+   "documents": [
+    {
+     "id": "a56.2",
+     "url": "https://www.town.ishikawa.fukushima.jp/info/upfolders/201907/%E7%9F%B3%E5%B7%9D%E7%94%BA%E6%AD%B4%E5%8F%B2%E6%96%87%E5%8C%96%E5%9F%BA%E6%9C%AC%E6%A7%8B%E6%83%B3%EF%BC%88%E6%9C%AC%E6%96%87%EF%BC%89.pdf#page=43",
+     "title": "町民からの文化財に対する調査依頼も増加しているため、対応するための人的体制も整っていない。文化財の調査体制の充実を図ることが今後の課題である。また、これまで町内の研究団体とともに調査を行って",
+     "at": "2026-12-30T13:38:32.442Z",
+     "format": null,
+     "lines": 0,
+     "ref": "turn336543445view0"
+    }
+   ]
+  },
+  {
+   "uid": "08546",
+   "name": "境町",
+   "category": "形式差",
+   "reason": "研究者付記を除去。見出しだけでは照会方法を確定できない。",
+   "edit": "照会様式を別途追加",
+   "governance": "積極的根拠なし",
+   "segments": [
+    [
+     "D1 L65-L65"
+    ]
+   ],
+   "queries": [
+    {
+     "key": "a57",
+     "q": "site:town.ibaraki-sakai.lg.jp 境町 \"開発に伴う埋蔵文化財の保護\" 埋蔵文化財",
+     "at": "2026-12-30T13:38:32.916Z",
+     "hits": [
+      {
+       "rank": 1,
+       "title": "文化財保護関係事業 | 境町公式ホームページ",
+       "url": "https://www.town.ibaraki-sakai.lg.jp/page/page000705.html",
+       "ref": "turn678262941search0"
+      }
+     ]
+    }
+   ],
+   "documents": [
+    {
+     "id": "a57.1",
+     "url": "https://www.town.ibaraki-sakai.lg.jp/page/page000705.html",
+     "title": "文化財保護関係事業 | 境町公式ホームページ",
+     "at": "2026-12-30T13:38:33.293Z",
+     "format": "text/html",
+     "lines": 128,
+     "ref": "turn128948485view0"
+    }
+   ]
+  },
+  {
+   "uid": "11365",
+   "name": "小鹿野町",
+   "category": "形式差",
+   "reason": "研究者付記を除去。工事中発見と特定案件の掘削前照会は別。",
+   "edit": "対象限定の補足",
+   "governance": "積極的根拠なし",
+   "segments": [
+    [
+     "D1 L141-L141"
+    ]
+   ],
+   "queries": [
+    {
+     "key": "a58",
+     "q": "site:town.ogano.lg.jp 小鹿野町 \"工事施工中埋蔵文化財を発見\" 埋蔵文化財",
+     "at": "2026-12-30T13:38:32.916Z",
+     "hits": [
+      {
+       "rank": 1,
+       "title": "小鹿野町開発行為に関する指導要綱",
+       "url": "https://www.town.ogano.lg.jp/reiki_int/reiki_honbun/r232RG00000915.html",
+       "ref": "turn241915985search0"
+      }
+     ]
+    }
+   ],
+   "documents": [
+    {
+     "id": "a58.1",
+     "url": "https://www.town.ogano.lg.jp/reiki_int/reiki_honbun/r232RG00000915.html",
+     "title": "小鹿野町開発行為に関する指導要綱",
+     "at": "2026-12-30T13:38:33.232Z",
+     "format": "text/html",
+     "lines": 380,
+     "ref": "turn518165437view0"
+    }
+   ]
+  },
+  {
+   "uid": "11369",
+   "name": "東秩父村",
+   "category": "形式差",
+   "reason": "研究者付記を除去。発見時の規定。",
+   "edit": "維持",
+   "governance": "積極的根拠なし",
+   "segments": [
+    [
+     "D1 L95-L95"
+    ]
+   ],
+   "queries": [
+    {
+     "key": "a59",
+     "q": "site:vill.higashichichibu.saitama.jp 東秩父村 \"工事施行中に埋蔵文化財を発\" 埋蔵文化財",
+     "at": "2026-12-30T13:38:32.916Z",
+     "hits": [
+      {
+       "rank": 1,
+       "title": "東秩父村開発指導要綱",
+       "url": "https://www.vill.higashichichibu.saitama.jp/reiki/reiki_honbun/e368RG00000343.html",
+       "ref": "turn516142559search0"
+      }
+     ]
+    }
+   ],
+   "documents": [
+    {
+     "id": "a59.1",
+     "url": "https://www.vill.higashichichibu.saitama.jp/reiki/reiki_honbun/e368RG00000343.html",
+     "title": "東秩父村開発指導要綱",
+     "at": "2026-12-30T13:38:33.271Z",
+     "format": "text/html",
+     "lines": 550,
+     "ref": "turn167697233view0"
+    }
+   ]
+  },
+  {
+   "uid": "12000",
+   "name": "千葉県",
+   "category": "判定不能",
+   "reason": "登録先本文を取得できず。周辺資料では元の文言を検証できない。",
+   "edit": "保留",
+   "governance": "積極的根拠なし",
+   "segments": [
+    [
+     null
+    ]
+   ],
+   "queries": [
+    {
+     "key": "a60",
+     "q": "site:pref.chiba.lg.jp 千葉県 埋蔵文化財 \"原則として廃止\" 照会 取扱い",
+     "at": "2026-12-30T13:38:32.917Z",
+     "hits": [
+      {
+       "rank": 1,
+       "title": "指摘等の内容及びその措置の公表(令和5年度普通会計定期監査)／千葉県",
+       "url": "https://www.pref.chiba.lg.jp/kansa/kansaka/sochi/r5-teiki.html",
+       "ref": "turn340043791search0"
+      },
+      {
+       "rank": 2,
+       "title": "チーパス・スマイル｜よくある質問",
+       "url": "https://chi-pass-smile.pref.chiba.lg.jp/web/chipass/WP1901.aspx",
+       "ref": "turn340043791search1"
+      },
+      {
+       "rank": 3,
+       "title": "## 20　国庫補助負担金の見直し",
+       "url": "https://www.pref.chiba.lg.jp/seisaku/kouiki/documents/8aki01.pdf#page=31",
+       "ref": "turn340043791search12"
+      },
+      {
+       "rank": 4,
+       "title": "平　成　１４　年　度\n当 初 予 算 案 の 概 要\n千　　葉　　県",
+       "url": "https://www.pref.chiba.lg.jp/zaisei/yosan-gaiyou/kako/documents/tousho14.pdf#page=6",
+       "ref": "turn340043791search13"
+      },
+      {
+       "rank": 5,
+       "title": "５　手数料（行政機関情報公開法第１６条、独立行政法人等情報公開法第１７条関係）",
+       "url": "https://www.pref.chiba.lg.jp/shinjo/shingikai/jouhou-suishin/kaigi/documents/siryou4-siryou_1.pdf#page=4",
+       "ref": "turn340043791search14"
+      }
+     ]
+    }
+   ],
+   "documents": [
+    {
+     "id": "a60.1",
+     "url": "https://www.pref.chiba.lg.jp/kansa/kansaka/sochi/r5-teiki.html",
+     "title": "指摘等の内容及びその措置の公表(令和5年度普通会計定期監査)／千葉県",
+     "at": "2026-12-30T13:38:33.269Z",
+     "format": "text/html",
+     "lines": 127,
+     "ref": "turn671448950view0"
+    }
+   ]
+  }
+ ]
+}
