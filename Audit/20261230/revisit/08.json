@@ -1,0 +1,1687 @@
+{
+ "batch": "R229-08",
+ "baseline": "89422381c22ae751fcb28f5b575cdf756ea450dd",
+ "parent": "78762530f636eb782b1ee95cfe17c2169e29ae26",
+ "provider": "Web search/open/find",
+ "records": [
+  {
+   "uid": "19422",
+   "prefecture": "山梨県",
+   "name": "道志村",
+   "action": "再取得候補",
+   "trigger": "検索抄録等の本文照合",
+   "original_date": "2026-12-28",
+   "original_refs": "19422-S0001",
+   "paragraph_hashes": [
+    "2171f65936a2b429c4e933a5c0378f89e32372d75170569f22adeca85a6166d5"
+   ],
+   "match": "既存先未取得",
+   "matched": [],
+   "also_matched": [],
+   "queries": [
+    {
+     "q": "site:vill.doshi.lg.jp 山梨県 道志村 埋蔵文化財 包蔵地 照会 確認 工事",
+     "at": "2026-12-30T13:15:35.829Z",
+     "hits": [],
+     "status": "0件",
+     "jst": "2026-12-30T22:15:35+09:00",
+     "returned": 0
+    },
+    {
+     "q": "site:vill.doshi.lg.jp 山梨県 道志村 \"埋蔵文化財\" 開発 事前協議 手続き 教育委員会",
+     "at": "2026-12-30T13:15:36.524Z",
+     "hits": [],
+     "status": "0件",
+     "jst": "2026-12-30T22:15:36+09:00",
+     "returned": 0
+    }
+   ],
+   "documents": [
+    {
+     "k": "D1",
+     "url": "https://www1.g-reiki.net/doshi/reiki_honbun/e655RG00000282.html",
+     "via": "original",
+     "find": "",
+     "lineno": null,
+     "at": "2026-12-30T13:15:36.126Z",
+     "format": "",
+     "title": "",
+     "lines": 0,
+     "hits": [],
+     "status": "取得不能",
+     "anchor": "",
+     "truncated": false,
+     "locator": "",
+     "department_hint": "",
+     "date_hint": "",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false,
+     "jst": "2026-12-30T22:15:36+09:00",
+     "source_id": "19422-S0001"
+    }
+   ],
+   "review": "既存先本文未取得。検索表示だけで変更・廃止は判定せず保留。",
+   "original_changed": false
+  },
+  {
+   "uid": "20219",
+   "prefecture": "長野県",
+   "name": "東御市",
+   "action": "再取得候補",
+   "trigger": "15字未満の抜粋",
+   "original_date": "2026-12-28",
+   "original_refs": "20219-S0001",
+   "paragraph_hashes": [
+    "8f73999b9bc3262541057fd831112f0440dbd52ec304731b36fd621c99bc2468"
+   ],
+   "match": "一致未確認",
+   "matched": [],
+   "also_matched": [],
+   "queries": [
+    {
+     "q": "site:city.tomi.nagano.jp 長野県 東御市 埋蔵文化財 包蔵地 照会 確認 工事",
+     "at": "2026-12-30T13:15:35.829Z",
+     "hits": [
+      {
+       "key": "Q1.1",
+       "title": "# 埋蔵文化財照会票・協議票",
+       "url": "https://www.city.tomi.nagano.jp/file/148201.pdf#page=1",
+       "rank": 1,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.2",
+       "title": "東 御 市 文 化 会 館 天 井 改 修 工 事 2020年10月 東御市 株式会社 シ",
+       "url": "https://www.city.tomi.nagano.jp/file/129182.pdf#page=3",
+       "rank": 2,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.3",
+       "title": "東御市（とうみし）|建設課|人と自然にやさしい 豊かな暮らしを実感できるまち とうみ",
+       "url": "https://www.city.tomi.nagano.jp/category/soshikiitiran/101435.html",
+       "rank": 3,
+       "topic": false,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.4",
+       "title": "東御消防署庁舎改修工事",
+       "url": "https://www.city.tomi.nagano.jp/file/142068.pdf#page=7",
+       "rank": 4,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.5",
+       "title": "東御市（とうみし）|文化・スポーツ振興課|人と自然にやさしい 豊かな暮らしを実感できるまち とうみ",
+       "url": "https://www.city.tomi.nagano.jp/category/soshikiitiran/101431.html",
+       "rank": 5,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.1",
+       "title": "東御市（とうみし）|申請様式等がダウンロードできます|人と自然にやさしい 豊かな暮らしを実感できるまち とうみ",
+       "url": "https://www.city.tomi.nagano.jp/category/shinseisyo/130576.html",
+       "rank": 1,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.2",
+       "title": "東御市環境をよくする条例施行規則（平成16年東御市規則第72号）新旧対照表",
+       "url": "https://www.city.tomi.nagano.jp/file/132898.pdf#page=2",
+       "rank": 2,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.3",
+       "title": "て行うこと。 (6) 史跡、埋蔵文化財等の保護等については、東御市教育委員会と協議すること。 2",
+       "url": "https://www.city.tomi.nagano.jp/file/133004.pdf#page=26",
+       "rank": 3,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.4",
+       "title": "0-1 東御市歴まち計画（表紙・目次）",
+       "url": "https://www.city.tomi.nagano.jp/file/121880.pdf#page=106",
+       "rank": 4,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.5",
+       "title": "0-1 東御市歴まち計画（表紙・目次）",
+       "url": "https://www.city.tomi.nagano.jp/file/121880.pdf#page=108",
+       "rank": 5,
+       "topic": true,
+       "official_domain": true
+      }
+     ],
+     "status": "返却",
+     "jst": "2026-12-30T22:15:35+09:00",
+     "returned": 10
+    },
+    {
+     "q": "site:city.tomi.nagano.jp 長野県 東御市 \"埋蔵文化財\" 開発 事前協議 手続き 教育委員会",
+     "at": "2026-12-30T13:15:36.815Z",
+     "hits": [
+      {
+       "key": "Q2.1",
+       "title": "東御市（とうみし）|申請様式等がダウンロードできます|人と自然にやさしい 豊かな暮らしを実感できるまち とうみ",
+       "url": "https://www.city.tomi.nagano.jp/category/shinseisyo/130576.html",
+       "rank": 1,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.2",
+       "title": "東御市環境をよくする条例施行規則（平成16年東御市規則第72号）新旧対照表",
+       "url": "https://www.city.tomi.nagano.jp/file/132898.pdf#page=2",
+       "rank": 2,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.3",
+       "title": "て行うこと。 (6) 史跡、埋蔵文化財等の保護等については、東御市教育委員会と協議すること。 2",
+       "url": "https://www.city.tomi.nagano.jp/file/133004.pdf#page=26",
+       "rank": 3,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.4",
+       "title": "0-1 東御市歴まち計画（表紙・目次）",
+       "url": "https://www.city.tomi.nagano.jp/file/121880.pdf#page=106",
+       "rank": 4,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.5",
+       "title": "0-1 東御市歴まち計画（表紙・目次）",
+       "url": "https://www.city.tomi.nagano.jp/file/121880.pdf#page=108",
+       "rank": 5,
+       "topic": true,
+       "official_domain": true
+      }
+     ],
+     "status": "返却",
+     "jst": "2026-12-30T22:15:36+09:00",
+     "returned": 5
+    },
+    {
+     "q": "site:city.tomi.nagano.jp 東御市 埋蔵文化財 教育課 文化財係 組織改編 令和",
+     "at": "2026-12-30T13:16:02.263Z",
+     "hits": [
+      {
+       "key": "Q3.1",
+       "title": "0-1 東御市歴まち計画（表紙・目次）",
+       "url": "https://www.city.tomi.nagano.jp/file/121880.pdf#page=108",
+       "rank": 1,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q3.2",
+       "title": "令和３年度第２回 東御市文化財保護審議会 会議録 日 時 令和４年３月23 日（水） 午後1 時53",
+       "url": "https://www.city.tomi.nagano.jp/file/135743.pdf#page=1",
+       "rank": 2,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q3.3",
+       "title": "東御市（とうみし）|文化・スポーツ振興課|人と自然にやさしい 豊かな暮らしを実感できるまち とうみ",
+       "url": "https://www.city.tomi.nagano.jp/category/soshikiitiran/101431.html",
+       "rank": 3,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q3.4",
+       "title": "東御市（とうみし）|トキ剥製|人と自然にやさしい 豊かな暮らしを実感できるまち とうみ",
+       "url": "https://www.city.tomi.nagano.jp/category/tennenkinenbutsu/160382.html",
+       "rank": 4,
+       "topic": true,
+       "official_domain": true
+      }
+     ],
+     "status": "返却",
+     "jst": "2026-12-30T22:16:02+09:00",
+     "returned": 4
+    }
+   ],
+   "documents": [
+    {
+     "k": "D1",
+     "url": "https://www.city.tomi.nagano.jp/file/148201.pdf#page=1",
+     "via": "original",
+     "find": "",
+     "lineno": null,
+     "at": "2026-12-30T13:15:36.202Z",
+     "format": "application/pdf",
+     "title": "",
+     "lines": 63,
+     "hits": [],
+     "status": "部分本文",
+     "anchor": "",
+     "truncated": false,
+     "locator": "",
+     "department_hint": "教育課文化財係記入・返信欄",
+     "date_hint": "",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false,
+     "jst": "2026-12-30T22:15:36+09:00",
+     "source_id": "20219-S0001"
+    },
+    {
+     "k": "D2",
+     "url": "https://www.city.tomi.nagano.jp/file/148201.pdf#page=1",
+     "via": "pdf_find",
+     "find": "埋蔵文化財照会票",
+     "lineno": null,
+     "at": "2026-12-30T13:15:36.417Z",
+     "format": "application/pdf",
+     "title": "",
+     "lines": 0,
+     "hits": [],
+     "status": "本文未確認",
+     "anchor": "",
+     "truncated": false,
+     "locator": "",
+     "department_hint": "",
+     "date_hint": "",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false,
+     "jst": "2026-12-30T22:15:36+09:00",
+     "source_id": "20219-S0001"
+    },
+    {
+     "k": "D3",
+     "url": "https://www.city.tomi.nagano.jp/file/133004.pdf#page=26",
+     "via": "Q2.3",
+     "find": "",
+     "lineno": null,
+     "at": "2026-12-30T13:15:37.168Z",
+     "format": "application/pdf",
+     "title": "",
+     "lines": 251,
+     "hits": [],
+     "status": "部分本文",
+     "anchor": "",
+     "truncated": false,
+     "locator": "",
+     "department_hint": "道路・河川・用水路 農地・山林 文化財 協定所管課 その他 地元区又は自治区",
+     "date_hint": "令和３年 10 月 改訂",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false,
+     "jst": "2026-12-30T22:15:37+09:00",
+     "source_id": "R229-08-20219-D3"
+    },
+    {
+     "k": "D4",
+     "url": "https://www.city.tomi.nagano.jp/category/shinseisyo/130576.html",
+     "via": "Q2.1",
+     "find": "",
+     "lineno": null,
+     "at": "2026-12-30T13:15:37.448Z",
+     "format": "text/html",
+     "title": "東御市（とうみし）|申請様式等がダウンロードできます|人と自然にやさしい 豊かな暮らしを実感できるまち とうみ",
+     "lines": 193,
+     "hits": [],
+     "status": "部分本文",
+     "anchor": "埋蔵文化財照会・協議書(xls 30kb)",
+     "truncated": false,
+     "locator": "L222",
+     "department_hint": "",
+     "date_hint": "更新日：2026年9月14日",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false,
+     "jst": "2026-12-30T22:15:37+09:00",
+     "source_id": "20219-S0002"
+    },
+    {
+     "k": "D5",
+     "url": "https://www.city.tomi.nagano.jp/file/121880.pdf#page=108",
+     "via": "Q3.1",
+     "find": "",
+     "lineno": null,
+     "at": "2026-12-30T13:16:03.069Z",
+     "format": "",
+     "title": "",
+     "lines": 0,
+     "hits": [],
+     "status": "取得不能",
+     "anchor": "",
+     "truncated": false,
+     "locator": "",
+     "department_hint": "",
+     "date_hint": "",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false,
+     "jst": "2026-12-30T22:16:03+09:00",
+     "source_id": "R229-08-20219-D5"
+    },
+    {
+     "k": "D6",
+     "url": "https://www.city.tomi.nagano.jp/file/135743.pdf#page=1",
+     "via": "Q3.2",
+     "find": "",
+     "lineno": null,
+     "at": "2026-12-30T13:16:03.325Z",
+     "format": "application/pdf",
+     "title": "",
+     "lines": 88,
+     "hits": [],
+     "status": "部分本文",
+     "anchor": "",
+     "truncated": false,
+     "locator": "",
+     "department_hint": "文化財専門員 堀田雄二、文化財係主査 小林美和",
+     "date_hint": "令和４年３月 14 日に市民から 28 番観音が転倒していると連絡があり、令和４年３",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false,
+     "jst": "2026-12-30T22:16:03+09:00",
+     "source_id": "R229-08-20219-D6"
+    },
+    {
+     "k": "D7",
+     "url": "https://www.city.tomi.nagano.jp/category/soshikiitiran/101431.html",
+     "via": "Q3.3",
+     "find": "",
+     "lineno": null,
+     "at": "2026-12-30T13:16:03.593Z",
+     "format": "text/html",
+     "title": "東御市（とうみし）|文化・スポーツ振興課|人と自然にやさしい 豊かな暮らしを実感できるまち とうみ",
+     "lines": 139,
+     "hits": [],
+     "status": "部分本文",
+     "anchor": "",
+     "truncated": false,
+     "locator": "",
+     "department_hint": "文化振興係",
+     "date_hint": "更新日：2024年5月30日",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false,
+     "jst": "2026-12-30T22:16:03+09:00",
+     "source_id": "R229-08-20219-D7"
+    }
+   ],
+   "review": "D6令和3年度審議会の事務局は教育課文化財係。D7の2024-05-30更新組織表は文化・スポーツ振興課文化振興係が文化財を担当。D4は2026-09-14更新。D1様式で旧名らしい返信欄と後者の情報管理欄が併存。改編日・現行様式の同一性と役割分担は未確定。",
+   "original_changed": false
+  },
+  {
+   "uid": "20304",
+   "prefecture": "長野県",
+   "name": "川上村",
+   "action": "再取得候補",
+   "trigger": "抜粋単独では対象不明",
+   "original_date": "2026-12-28",
+   "original_refs": "20304-S0001",
+   "paragraph_hashes": [
+    "e34d9695af758927a74321366cbf45efda7e99121b3d8fdfb4fd987e8a2ae012"
+   ],
+   "match": "全抜粋一致",
+   "matched": [
+    1
+   ],
+   "also_matched": [],
+   "queries": [
+    {
+     "q": "site:vill.kawakami.nagano.jp 長野県 川上村 埋蔵文化財 包蔵地 照会 確認 工事",
+     "at": "2026-12-30T13:15:35.829Z",
+     "hits": [
+      {
+       "key": "Q1.1",
+       "title": "埋蔵文化財包蔵地（遺跡）について｜川上村",
+       "url": "https://www.vill.kawakami.nagano.jp/www/contents/1704332257506/index.html",
+       "rank": 1,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.2",
+       "title": "各課のご案内｜川上村",
+       "url": "https://www.vill.kawakami.nagano.jp/www/window/index.html",
+       "rank": 2,
+       "topic": false,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.3",
+       "title": "お問い合わせ｜川上村",
+       "url": "https://www.vill.kawakami.nagano.jp/inquiry1/mailform?ContentsID=1697178519618",
+       "rank": 3,
+       "topic": false,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.4",
+       "title": "文化財｜川上村",
+       "url": "https://www.vill.kawakami.nagano.jp/www/contents/1001000000044/index.html",
+       "rank": 4,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.5",
+       "title": "行政情報｜川上村",
+       "url": "https://www.vill.kawakami.nagano.jp/www/genre/1000100000013/index.html",
+       "rank": 5,
+       "topic": false,
+       "official_domain": true
+      }
+     ],
+     "status": "返却",
+     "jst": "2026-12-30T22:15:35+09:00",
+     "returned": 5
+    }
+   ],
+   "documents": [
+    {
+     "k": "D1",
+     "url": "https://www.vill.kawakami.nagano.jp/www/contents/1704332257506/index.html",
+     "via": "original",
+     "find": "",
+     "lineno": null,
+     "at": "2026-12-30T13:15:36.173Z",
+     "format": "text/html",
+     "title": "埋蔵文化財包蔵地（遺跡）について｜川上村",
+     "lines": 49,
+     "hits": [
+      1
+     ],
+     "status": "部分本文",
+     "anchor": "",
+     "truncated": false,
+     "locator": "",
+     "department_hint": "詳しくは、川上村教育委員会へお問い合わせください。Image: 埋蔵文化財",
+     "date_hint": "最終更新日：2024年1月9日",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false,
+     "jst": "2026-12-30T22:15:36+09:00",
+     "source_id": "20304-S0001"
+    },
+    {
+     "k": "D2",
+     "url": "https://www.vill.kawakami.nagano.jp/www/contents/1001000000044/index.html",
+     "via": "Q1.4",
+     "find": "",
+     "lineno": null,
+     "at": "2026-12-30T13:15:36.432Z",
+     "format": "text/html",
+     "title": "文化財｜川上村",
+     "lines": 53,
+     "hits": [],
+     "status": "部分本文",
+     "anchor": "",
+     "truncated": false,
+     "locator": "",
+     "department_hint": "生涯学習課 社会文化係",
+     "date_hint": "最終更新日：2023年10月23日",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false,
+     "jst": "2026-12-30T22:15:36+09:00",
+     "source_id": "R229-08-20304-D2"
+    }
+   ],
+   "review": "既存抜粋を正規化照合。確認範囲で当該記載の差し替え根拠なし。",
+   "original_changed": false
+  },
+  {
+   "uid": "21215",
+   "prefecture": "岐阜県",
+   "name": "山県市",
+   "action": "再取得候補",
+   "trigger": "15字未満の抜粋",
+   "original_date": "2026-12-29",
+   "original_refs": "21215-S0001",
+   "paragraph_hashes": [
+    "e5a64c4142e12914b3a662fd3274b008c471852a11642606c34f6ab417a5c067",
+    "dca4823cbf48997b9974248c5bfb7b3633210a8fb1bad6e4c0b8f8ee8358d55b",
+    "e051322ddfd4f704f71eaa81d220f26f40b391f33aa1d4e77496728f0ffb45b7",
+    "934a9d25b6fd057632304b9e1fa675dc5dc1d9f066f80a17271ada345c31fd15",
+    "0acba5feacd89ccb14ab42b4299423389a2b90ca72fb87cb259b647ecb344153",
+    "37b35a93c02dfbbec56c002ffdf3b85f675898a35ac565113168f4c86c495aaa"
+   ],
+   "match": "全抜粋一致",
+   "matched": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "also_matched": [
+    5
+   ],
+   "queries": [
+    {
+     "q": "site:city.yamagata.gifu.jp 岐阜県 山県市 埋蔵文化財 包蔵地 照会 確認 工事",
+     "at": "2026-12-30T13:15:35.829Z",
+     "hits": [
+      {
+       "key": "Q1.1",
+       "title": "開発事業(土木工事等)に伴う埋蔵文化財の取り扱いについて - 山県市ホームページ",
+       "url": "https://www.city.yamagata.gifu.jp/soshiki/shogai/24784.html",
+       "rank": 1,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.2",
+       "title": "埋蔵文化財発掘の届出について",
+       "url": "https://www.city.yamagata.gifu.jp/uploaded/attachment/9449.pdf#page=1",
+       "rank": 2,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.3",
+       "title": "建築行為を予定されている人へ - 山県市ホームページ",
+       "url": "https://www.city.yamagata.gifu.jp/soshiki/kensetsu/56860.html",
+       "rank": 3,
+       "topic": false,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.4",
+       "title": "文化財保護 - 山県市ホームページ",
+       "url": "https://www.city.yamagata.gifu.jp/soshiki/shogai/3890.html",
+       "rank": 4,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.5",
+       "title": "文化財調査室へのお問い合わせ - 山県市ホームページ",
+       "url": "https://www.city.yamagata.gifu.jp/form/detail.php?check=&inq=02&lif_id=47123&sec_sec1=19",
+       "rank": 5,
+       "topic": true,
+       "official_domain": true
+      }
+     ],
+     "status": "返却",
+     "jst": "2026-12-30T22:15:35+09:00",
+     "returned": 5
+    }
+   ],
+   "documents": [
+    {
+     "k": "D1",
+     "url": "https://www.city.yamagata.gifu.jp/uploaded/attachment/9449.pdf#page=1",
+     "via": "original",
+     "find": "",
+     "lineno": null,
+     "at": "2026-12-30T13:15:36.220Z",
+     "format": "application/pdf",
+     "title": "埋蔵文化財発掘の届出について",
+     "lines": 53,
+     "hits": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "status": "部分本文",
+     "anchor": "工事前に遺跡の記録保存のため",
+     "truncated": false,
+     "locator": "L39@P0",
+     "department_hint": "生涯学習課 文化財調査室",
+     "date_hint": "令和3年9月",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false,
+     "jst": "2026-12-30T22:15:36+09:00",
+     "source_id": "21215-S0001"
+    },
+    {
+     "k": "D2",
+     "url": "https://www.city.yamagata.gifu.jp/soshiki/shogai/24784.html",
+     "via": "Q1.1",
+     "find": "",
+     "lineno": null,
+     "at": "2026-12-30T13:15:37.823Z",
+     "format": "text/html",
+     "title": "開発事業(土木工事等)に伴う埋蔵文化財の取り扱いについて - 山県市ホームページ",
+     "lines": 78,
+     "hits": [
+      5
+     ],
+     "status": "部分本文",
+     "anchor": "* 周辺に埋蔵文化財遺存の有無などのデータがない場合、土木工事などの予定地で事前の試掘調査をお願いする場合があります（調査費用は市が負担します）。",
+     "truncated": false,
+     "locator": "L70",
+     "department_hint": "山県市教育委員会生涯学習課文化財調査室",
+     "date_hint": "記事ID：0024784 更新日：2026年1月8日更新",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false,
+     "jst": "2026-12-30T22:15:37+09:00",
+     "source_id": "21215-S0002"
+    }
+   ],
+   "review": "既存抜粋を正規化照合。確認範囲で当該記載の差し替え根拠なし。",
+   "original_changed": false
+  },
+  {
+   "uid": "21382",
+   "prefecture": "岐阜県",
+   "name": "輪之内町",
+   "action": "再取得候補",
+   "trigger": "15字未満の抜粋",
+   "original_date": "2026-12-29",
+   "original_refs": "21382-S0001",
+   "paragraph_hashes": [
+    "ddf89a9cca99523c15ff316b3725d2175dafffc64dda06531031544da3fff9d6",
+    "813f06218d9e386e9bb5fda2892d02c4dbf3608ff307ba60d534b7885f5bfe15",
+    "d5450f299fb83b2db492d273062299572038520e4dcfb9dabc55db8a4d64f340",
+    "ed4ec6585b4aad23ab181bb9d1b5d4570887c11ece7432612967f4b127c6119a"
+   ],
+   "match": "全抜粋一致",
+   "matched": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "also_matched": [],
+   "queries": [
+    {
+     "q": "site:town.wanouchi.gifu.jp 岐阜県 輪之内町 埋蔵文化財 包蔵地 照会 確認 工事",
+     "at": "2026-12-30T13:15:35.829Z",
+     "hits": [
+      {
+       "key": "Q1.1",
+       "title": "建設課へのお問い合わせ | 輪之内町（わのうちちょう）",
+       "url": "https://town.wanouchi.gifu.jp/form/form-kensetsu/",
+       "rank": 1,
+       "topic": false,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.2",
+       "title": "総務課へのお問い合わせ | 輪之内町（わのうちちょう）",
+       "url": "https://town.wanouchi.gifu.jp/form/form-soumu/",
+       "rank": 2,
+       "topic": false,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.3",
+       "title": "住民課へのお問い合わせ | 輪之内町（わのうちちょう）",
+       "url": "https://town.wanouchi.gifu.jp/form/form-jyuumin/",
+       "rank": 3,
+       "topic": false,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.4",
+       "title": "ご意見・お問い合わせ | 輪之内町（わのうちちょう）",
+       "url": "https://town.wanouchi.gifu.jp/form/inquiry/",
+       "rank": 4,
+       "topic": false,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.5",
+       "title": "企画財政商工課へのお問い合わせ | 輪之内町（わのうちちょう）",
+       "url": "https://town.wanouchi.gifu.jp/form/form-kikakuzaisei/",
+       "rank": 5,
+       "topic": false,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.1",
+       "title": "輪之内町埋立て等の規制に関する条例 申請フロー図",
+       "url": "https://town.wanouchi.gifu.jp/wp-content/uploads/umetate-shinsei-flow.pdf#page=2",
+       "rank": 1,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.2",
+       "title": "# 今月のつぶやき 晴天に恵まれた十一月二十一日、輪之内町文化財保護審議委員会の史跡めぐりに参加し",
+       "url": "https://town.wanouchi.gifu.jp/wp-content/uploads/2003_12_589.pdf#page=11",
+       "rank": 2,
+       "topic": true,
+       "official_domain": true
+      }
+     ],
+     "status": "返却",
+     "jst": "2026-12-30T22:15:35+09:00",
+     "returned": 7
+    },
+    {
+     "q": "site:town.wanouchi.gifu.jp 岐阜県 輪之内町 \"埋蔵文化財\" 開発 事前協議 手続き 教育委員会",
+     "at": "2026-12-30T13:15:36.453Z",
+     "hits": [
+      {
+       "key": "Q2.1",
+       "title": "輪之内町埋立て等の規制に関する条例 申請フロー図",
+       "url": "https://town.wanouchi.gifu.jp/wp-content/uploads/umetate-shinsei-flow.pdf#page=2",
+       "rank": 1,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.2",
+       "title": "# 今月のつぶやき 晴天に恵まれた十一月二十一日、輪之内町文化財保護審議委員会の史跡めぐりに参加し",
+       "url": "https://town.wanouchi.gifu.jp/wp-content/uploads/2003_12_589.pdf#page=11",
+       "rank": 2,
+       "topic": true,
+       "official_domain": true
+      }
+     ],
+     "status": "返却",
+     "jst": "2026-12-30T22:15:36+09:00",
+     "returned": 2
+    }
+   ],
+   "documents": [
+    {
+     "k": "D1",
+     "url": "https://town.wanouchi.gifu.jp/wp-content/uploads/umetate-shinsei-flow.pdf#page=2",
+     "via": "original",
+     "find": "",
+     "lineno": null,
+     "at": "2026-12-30T13:15:36.181Z",
+     "format": "application/pdf",
+     "title": "",
+     "lines": 80,
+     "hits": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "status": "部分本文",
+     "anchor": "・文化財保護法の埋蔵文化財の有無 等",
+     "truncated": false,
+     "locator": "L62@P1",
+     "department_hint": "",
+     "date_hint": "",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false,
+     "jst": "2026-12-30T22:15:36+09:00",
+     "source_id": "21382-S0001"
+    },
+    {
+     "k": "D2",
+     "url": "https://town.wanouchi.gifu.jp/wp-content/uploads/2003_12_589.pdf#page=11",
+     "via": "Q2.2",
+     "find": "",
+     "lineno": null,
+     "at": "2026-12-30T13:15:36.895Z",
+     "format": "application/pdf",
+     "title": "",
+     "lines": 0,
+     "hits": [],
+     "status": "本文未確認",
+     "anchor": "",
+     "truncated": false,
+     "locator": "",
+     "department_hint": "",
+     "date_hint": "",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false,
+     "jst": "2026-12-30T22:15:36+09:00",
+     "source_id": "R229-08-21382-D2"
+    }
+   ],
+   "review": "埋立ての手続に限定。",
+   "original_changed": false
+  },
+  {
+   "uid": "21501",
+   "prefecture": "岐阜県",
+   "name": "坂祝町",
+   "action": "再取得候補",
+   "trigger": "抜粋単独では対象不明",
+   "original_date": "2026-12-28",
+   "original_refs": "21501-S0001",
+   "paragraph_hashes": [
+    "0b0140b5c3d0d36212d8955b57d656c9970c8a592d5813b68be06c0ddee66503"
+   ],
+   "match": "既存先未取得",
+   "matched": [],
+   "also_matched": [],
+   "queries": [
+    {
+     "q": "site:town.sakahogi.gifu.jp 岐阜県 坂祝町 埋蔵文化財 包蔵地 照会 確認 工事",
+     "at": "2026-12-30T13:15:35.829Z",
+     "hits": [
+      {
+       "key": "Q1.1",
+       "title": "坂祝町役場案内｜岐阜県坂祝町公式ウェブサイト",
+       "url": "https://www.town.sakahogi.gifu.jp/administration/administration03.html",
+       "rank": 1,
+       "topic": false,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.2",
+       "title": "建築確認｜岐阜県坂祝町公式ウェブサイト",
+       "url": "https://www.town.sakahogi.gifu.jp/life/home/home05.html",
+       "rank": 2,
+       "topic": false,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.3",
+       "title": "お問い合わせ｜岐阜県坂祝町公式ウェブサイト",
+       "url": "https://www.town.sakahogi.gifu.jp/inquiry/",
+       "rank": 3,
+       "topic": false,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.4",
+       "title": "坂祝町 周知の埋蔵文化財包蔵地",
+       "url": "https://www.town.sakahogi.gifu.jp/life/home/docs/05_map03.pdf#page=1",
+       "rank": 4,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.5",
+       "title": "各課業務内容｜岐阜県坂祝町公式ウェブサイト",
+       "url": "https://www.town.sakahogi.gifu.jp/administration/administration04.html",
+       "rank": 5,
+       "topic": false,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.1",
+       "title": "坂祝町開発事業整備基準",
+       "url": "https://reiki.town.sakahogi.gifu.jp/reiki_honbun/i361RG00000584.html",
+       "rank": 1,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.2",
+       "title": "建築確認｜岐阜県坂祝町公式ウェブサイト",
+       "url": "https://www.town.sakahogi.gifu.jp/life/home/home05.html",
+       "rank": 2,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.3",
+       "title": "◆用途地域とその形態規制値について・・・坂祝町全域(都市計画区域内 非線引) ◆",
+       "url": "https://www.town.sakahogi.gifu.jp/life/category13/docs/01/01_06.pdf#page=1",
+       "rank": 3,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.4",
+       "title": "坂祝町 周知の埋蔵文化財包蔵地",
+       "url": "https://www.town.sakahogi.gifu.jp/life/home/docs/05_map03.pdf#page=1",
+       "rank": 4,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.5",
+       "title": "Ⅰはじめに",
+       "url": "https://www.town.sakahogi.gifu.jp/life/education/pdf/ayumi/r06.pdf#page=101",
+       "rank": 5,
+       "topic": true,
+       "official_domain": true
+      }
+     ],
+     "status": "返却",
+     "jst": "2026-12-30T22:15:35+09:00",
+     "returned": 10
+    },
+    {
+     "q": "site:town.sakahogi.gifu.jp 岐阜県 坂祝町 \"埋蔵文化財\" 開発 事前協議 手続き 教育委員会",
+     "at": "2026-12-30T13:15:36.895Z",
+     "hits": [
+      {
+       "key": "Q2.1",
+       "title": "坂祝町開発事業整備基準",
+       "url": "https://reiki.town.sakahogi.gifu.jp/reiki_honbun/i361RG00000584.html",
+       "rank": 1,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.2",
+       "title": "建築確認｜岐阜県坂祝町公式ウェブサイト",
+       "url": "https://www.town.sakahogi.gifu.jp/life/home/home05.html",
+       "rank": 2,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.3",
+       "title": "◆用途地域とその形態規制値について・・・坂祝町全域(都市計画区域内 非線引) ◆",
+       "url": "https://www.town.sakahogi.gifu.jp/life/category13/docs/01/01_06.pdf#page=1",
+       "rank": 3,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.4",
+       "title": "坂祝町 周知の埋蔵文化財包蔵地",
+       "url": "https://www.town.sakahogi.gifu.jp/life/home/docs/05_map03.pdf#page=1",
+       "rank": 4,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.5",
+       "title": "Ⅰはじめに",
+       "url": "https://www.town.sakahogi.gifu.jp/life/education/pdf/ayumi/r06.pdf#page=101",
+       "rank": 5,
+       "topic": true,
+       "official_domain": true
+      }
+     ],
+     "status": "返却",
+     "jst": "2026-12-30T22:15:36+09:00",
+     "returned": 5
+    }
+   ],
+   "documents": [
+    {
+     "k": "D1",
+     "url": "https://www.town.sakahogi.gifu.jp/life/home/docs/05_map03.pdf#page=1",
+     "via": "original",
+     "find": "",
+     "lineno": null,
+     "at": "2026-12-30T13:15:36.303Z",
+     "format": "",
+     "title": "",
+     "lines": 0,
+     "hits": [],
+     "status": "取得不能",
+     "anchor": "",
+     "truncated": false,
+     "locator": "",
+     "department_hint": "",
+     "date_hint": "",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false,
+     "jst": "2026-12-30T22:15:36+09:00",
+     "source_id": "21501-S0001"
+    },
+    {
+     "k": "D2",
+     "url": "https://www.town.sakahogi.gifu.jp/life/home/docs/05_map03.pdf#page=1",
+     "via": "pdf_find",
+     "find": "詳しくは教育委員会",
+     "lineno": null,
+     "at": "2026-12-30T13:15:36.545Z",
+     "format": "",
+     "title": "",
+     "lines": 0,
+     "hits": [],
+     "status": "取得不能",
+     "anchor": "",
+     "truncated": false,
+     "locator": "",
+     "department_hint": "",
+     "date_hint": "",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false,
+     "jst": "2026-12-30T22:15:36+09:00",
+     "source_id": "21501-S0001"
+    },
+    {
+     "k": "D3",
+     "url": "https://www.town.sakahogi.gifu.jp/life/home/home05.html",
+     "via": "Q2.2",
+     "find": "",
+     "lineno": null,
+     "at": "2026-12-30T13:15:37.252Z",
+     "format": "",
+     "title": "",
+     "lines": 0,
+     "hits": [],
+     "status": "取得不能",
+     "anchor": "",
+     "truncated": false,
+     "locator": "",
+     "department_hint": "",
+     "date_hint": "",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false,
+     "jst": "2026-12-30T22:15:37+09:00",
+     "source_id": "R229-08-21501-D3"
+    },
+    {
+     "k": "D4",
+     "url": "https://reiki.town.sakahogi.gifu.jp/reiki_honbun/i361RG00000584.html",
+     "via": "Q2.1",
+     "find": "",
+     "lineno": null,
+     "at": "2026-12-30T13:15:42.823Z",
+     "format": "text/html",
+     "title": "坂祝町開発事業整備基準",
+     "lines": 162,
+     "hits": [],
+     "status": "部分本文",
+     "anchor": "第8条　開発区域及びその周辺に文化財があるとき、又は遺跡等の埋蔵文化財包蔵地を開発しようとするときは、事前に教育委員会及び関係機関と協議するものとする。",
+     "truncated": false,
+     "locator": "L52",
+     "department_hint": "",
+     "date_hint": "平成23年4月1日",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false,
+     "jst": "2026-12-30T22:15:42+09:00",
+     "source_id": "21501-S0002"
+    }
+   ],
+   "review": "D4開発事業整備基準（2011-04-01）第8条は区域・周辺に文化財がある場合等に教育委員会及び関係機関と事前協議。旧文との時点差は未確定。",
+   "original_changed": false
+  },
+  {
+   "uid": "21502",
+   "prefecture": "岐阜県",
+   "name": "富加町",
+   "action": "再取得候補",
+   "trigger": "抜粋単独では対象不明",
+   "original_date": "2026-12-28",
+   "original_refs": "21502-S0001",
+   "paragraph_hashes": [
+    "60ec7ef2fbeaf9348f25209942e886efb81cb2fe7b1d4e4e4d4fd5a82a240c5e"
+   ],
+   "match": "全抜粋一致",
+   "matched": [
+    1
+   ],
+   "also_matched": [],
+   "queries": [
+    {
+     "q": "site:town.tomika.gifu.jp 岐阜県 富加町 埋蔵文化財 包蔵地 照会 確認 工事",
+     "at": "2026-12-30T13:15:35.829Z",
+     "hits": [
+      {
+       "key": "Q1.1",
+       "title": "# 「埋蔵文化財の届出」について",
+       "url": "https://www.town.tomika.gifu.jp/fs/8/0/6/0/7/_/__________.pdf#page=1",
+       "rank": 1,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.2",
+       "title": "※「埋蔵文化財発掘の届出について」を提出する際の注意事項",
+       "url": "https://www.town.tomika.gifu.jp/fs/8/0/6/0/9/_/__________.pdf#page=1",
+       "rank": 2,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.3",
+       "title": "申請書ダウンロード - 富加町",
+       "url": "https://www.town.tomika.gifu.jp/docs/8583.html",
+       "rank": 3,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.4",
+       "title": "富加町内遺跡発掘調査報告書 - 富加町",
+       "url": "https://www.town.tomika.gifu.jp/docs/287.html",
+       "rank": 4,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.5",
+       "title": "富加町役場 - 富加町",
+       "url": "https://www.town.tomika.gifu.jp/institution/shisetsu/institution01/",
+       "rank": 5,
+       "topic": false,
+       "official_domain": true
+      }
+     ],
+     "status": "返却",
+     "jst": "2026-12-30T22:15:35+09:00",
+     "returned": 5
+    }
+   ],
+   "documents": [
+    {
+     "k": "D1",
+     "url": "https://www.town.tomika.gifu.jp/fs/8/0/6/0/7/_/__________.pdf#page=1",
+     "via": "original",
+     "find": "",
+     "lineno": null,
+     "at": "2026-12-30T13:15:36.349Z",
+     "format": "application/pdf",
+     "title": "",
+     "lines": 72,
+     "hits": [
+      1
+     ],
+     "status": "部分本文",
+     "anchor": "",
+     "truncated": false,
+     "locator": "",
+     "department_hint": "ためて町教育委員会と",
+     "date_hint": "",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false,
+     "jst": "2026-12-30T22:15:36+09:00",
+     "source_id": "21502-S0001"
+    },
+    {
+     "k": "D2",
+     "url": "https://www.town.tomika.gifu.jp/fs/8/0/6/0/9/_/__________.pdf#page=1",
+     "via": "Q1.2",
+     "find": "",
+     "lineno": null,
+     "at": "2026-12-30T13:15:36.623Z",
+     "format": "application/pdf",
+     "title": "",
+     "lines": 24,
+     "hits": [],
+     "status": "部分本文",
+     "anchor": "",
+     "truncated": false,
+     "locator": "",
+     "department_hint": "・「４．遺跡の種類、名称、現状、時代」は町教育委員会で記入します。",
+     "date_hint": "",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false,
+     "jst": "2026-12-30T22:15:36+09:00",
+     "source_id": "21502-S0002"
+    }
+   ],
+   "review": "既存抜粋を正規化照合。確認範囲で当該記載の差し替え根拠なし。",
+   "original_changed": false
+  },
+  {
+   "uid": "22100",
+   "prefecture": "静岡県",
+   "name": "静岡市",
+   "action": "再取得候補",
+   "trigger": "複数候補等で対応未確定",
+   "original_date": "2026-12-28",
+   "original_refs": "22100-S0001 | 22100-S0004",
+   "paragraph_hashes": [
+    "539b5eb3e565f96ebf101a49a55fafd4d3b8868b5ac5ab5abd6d830775829b20"
+   ],
+   "match": "全抜粋一致",
+   "matched": [
+    1
+   ],
+   "also_matched": [],
+   "queries": [
+    {
+     "q": "site:city.shizuoka.lg.jp 静岡県 静岡市 埋蔵文化財 包蔵地 照会 確認 工事",
+     "at": "2026-12-30T13:15:35.829Z",
+     "hits": [
+      {
+       "key": "Q1.1",
+       "title": "土木工事等にともなう埋蔵文化財に関する届出・手続き：静岡市公式ホームページ",
+       "url": "https://www.city.shizuoka.lg.jp/s6725/s004140.html",
+       "rank": 1,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.2",
+       "title": "「静岡市遺跡地図」「静岡市遺跡地名表」の無料配布：静岡市公式ホームページ",
+       "url": "https://www.city.shizuoka.lg.jp/s6725/s005196.html",
+       "rank": 2,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.3",
+       "title": "静岡市埋蔵文化財センター：静岡市公式ホームページ",
+       "url": "https://www.city.shizuoka.lg.jp/shisetsu/s0001115.html",
+       "rank": 3,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.4",
+       "title": "静岡市報 令和５年３月23日号外別冊",
+       "url": "https://www.city.shizuoka.lg.jp/documents/8310/000972431.pdf#page=184",
+       "rank": 4,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.5",
+       "title": "第72号 静 岡 市 報 令和７年５月１日 ・",
+       "url": "https://www.city.shizuoka.lg.jp/documents/55575/20250501shihoteiki.pdf#page=54",
+       "rank": 5,
+       "topic": true,
+       "official_domain": true
+      }
+     ],
+     "status": "返却",
+     "jst": "2026-12-30T22:15:35+09:00",
+     "returned": 5
+    }
+   ],
+   "documents": [
+    {
+     "k": "D1",
+     "url": "https://www.city.shizuoka.lg.jp/documents/8310/000972431.pdf#page=184",
+     "via": "original",
+     "find": "",
+     "lineno": null,
+     "at": "2026-12-30T13:15:36.326Z",
+     "format": "application/pdf",
+     "title": "",
+     "lines": 217,
+     "hits": [],
+     "status": "部分本文",
+     "anchor": "",
+     "truncated": false,
+     "locator": "",
+     "department_hint": "B-07 建設局 土木部 河川課",
+     "date_hint": "令和４年４月１日から令和５年３月 31 日まで 6",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false,
+     "jst": "2026-12-30T22:15:36+09:00",
+     "source_id": "22100-S0001"
+    },
+    {
+     "k": "D2",
+     "url": "https://www.city.shizuoka.lg.jp/documents/8310/000972431.pdf#page=184",
+     "via": "pdf_find",
+     "find": "下水道建設課の業務",
+     "lineno": null,
+     "at": "2026-12-30T13:15:36.950Z",
+     "format": "application/pdf",
+     "title": "",
+     "lines": 1,
+     "hits": [],
+     "status": "部分本文",
+     "anchor": "",
+     "truncated": false,
+     "locator": "",
+     "department_hint": "② 下水道建設課の業務マニュアルに文化財保護法に関する協議・通知を追加し、関",
+     "date_hint": "",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false,
+     "jst": "2026-12-30T22:15:36+09:00",
+     "source_id": "22100-S0001"
+    },
+    {
+     "k": "D3",
+     "url": "https://www.city.shizuoka.lg.jp/s6725/s004140.html",
+     "via": "original",
+     "find": "",
+     "lineno": null,
+     "at": "2026-12-30T13:15:37.217Z",
+     "format": "text/html",
+     "title": "土木工事等にともなう埋蔵文化財に関する届出・手続き：静岡市公式ホームページ",
+     "lines": 131,
+     "hits": [],
+     "status": "部分本文",
+     "anchor": "埋蔵文化財包蔵地の照会は、歴史文化課窓口でもおこなっていますが、インターネットサービス「しずマップ」の利用をお勧めします。",
+     "truncated": false,
+     "locator": "L81",
+     "department_hint": "観光文化・市民局歴史文化課埋蔵文化財係",
+     "date_hint": "更新日：2025年10月27日",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false,
+     "jst": "2026-12-30T22:15:37+09:00",
+     "source_id": "22100-S0004"
+    },
+    {
+     "k": "D4",
+     "url": "https://www.city.shizuoka.lg.jp/documents/8310/000972431.pdf",
+     "via": "context",
+     "find": null,
+     "lineno": 7321,
+     "at": "2026-12-30T13:15:37.502Z",
+     "format": "application/pdf",
+     "title": "",
+     "lines": 231,
+     "hits": [
+      1
+     ],
+     "status": "部分本文",
+     "anchor": "に、包蔵地内であるか・隣接地であるか確認し、該当する場合は必要な手続（通知）",
+     "truncated": false,
+     "locator": "L7326@P182",
+     "department_hint": "降の埋蔵文化財包蔵地に係る建設事業等の計画について」の照会があり、包蔵地内外",
+     "date_hint": "概要 令和２年度において公共下水道を整備するにあたり、文化財課から「令和３年度以",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false,
+     "jst": "2026-12-30T22:15:37+09:00",
+     "source_id": "R229-08-22100-D4"
+    },
+    {
+     "k": "D5",
+     "url": "https://www.city.shizuoka.lg.jp/s6725/s005196.html",
+     "via": "Q1.2",
+     "find": "",
+     "lineno": null,
+     "at": "2026-12-30T13:15:38.041Z",
+     "format": "text/html",
+     "title": "「静岡市遺跡地図」「静岡市遺跡地名表」の無料配布：静岡市公式ホームページ",
+     "lines": 105,
+     "hits": [],
+     "status": "部分本文",
+     "anchor": "「静岡市遺跡地図」及び「静岡市遺跡地名表」は、文化財課窓口（静岡市役所16階）にて無料で配布しておりますので、包蔵地該当の有無の確認や、各種申請等にぜひご活用ください。",
+     "truncated": false,
+     "locator": "L81",
+     "department_hint": "観光文化・市民局歴史文化課埋蔵文化財係",
+     "date_hint": "更新日：2025年2月7日",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false,
+     "jst": "2026-12-30T22:15:38+09:00",
+     "source_id": "22100-S0002"
+    }
+   ],
+   "review": "静岡市報2023-03-23監査公表14号D4（PDF183–184頁）。下水道建設課が予算調整目的の文化財課照会への報告と無回答で手続不要と解し2020年度2件・2021年度1件の通知未提出。マニュアル追記。D5の地図配布とD3歴史文化課2025-10-27更新のしずマップ・窓口併用は対外案内で別工程。",
+   "original_changed": false
+  },
+  {
+   "uid": "22212",
+   "prefecture": "静岡県",
+   "name": "焼津市",
+   "action": "再取得候補",
+   "trigger": "抜粋単独では対象不明",
+   "original_date": "2026-12-28",
+   "original_refs": "22212-S0001",
+   "paragraph_hashes": [
+    "1d6c6b545d28336805c7570f2437e7b7b95c43f2236436c46134ef0385b1c3ef"
+   ],
+   "match": "全抜粋一致",
+   "matched": [
+    1
+   ],
+   "also_matched": [],
+   "queries": [
+    {
+     "q": "site:city.yaizu.lg.jp 静岡県 焼津市 埋蔵文化財 包蔵地 照会 確認 工事",
+     "at": "2026-12-30T13:15:35.829Z",
+     "hits": [
+      {
+       "key": "Q1.1",
+       "title": "埋蔵文化財包蔵地内における土木工事について｜焼津市",
+       "url": "https://www.city.yaizu.lg.jp/museum/rekimin/hozochi/maizoubunnkazaihouzouti.html",
+       "rank": 1,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.2",
+       "title": "令和8年度版 焼津市建築確認事前チェックリスト（調査内容と調査先一覧）",
+       "url": "https://www.city.yaizu.lg.jp/documents/685/r8kakuninzizen.pdf#page=2",
+       "rank": 2,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.3",
+       "title": "〖焼津中央広場〗埋蔵文化財発掘調査に伴う利用停止について｜焼津市",
+       "url": "https://www.city.yaizu.lg.jp/culture-sports/culture/shisetsu/chuo-hiroba.html",
+       "rank": 3,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.4",
+       "title": "<table> <tr> <td>焼 津 市<br>歴史民俗<br>資料 館<br>年<",
+       "url": "https://www.city.yaizu.lg.jp/documents/11201/no35.pdf#page=17",
+       "rank": 4,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.5",
+       "title": "# 埋蔵文化財発掘の届出書",
+       "url": "https://www.city.yaizu.lg.jp/documents/6184/93maibun_shicho_sanko.pdf#page=1",
+       "rank": 5,
+       "topic": true,
+       "official_domain": true
+      }
+     ],
+     "status": "返却",
+     "jst": "2026-12-30T22:15:35+09:00",
+     "returned": 5
+    }
+   ],
+   "documents": [
+    {
+     "k": "D1",
+     "url": "https://www.city.yaizu.lg.jp/museum/rekimin/hozochi/maizoubunnkazaihouzouti.html",
+     "via": "original",
+     "find": "",
+     "lineno": null,
+     "at": "2026-12-30T13:15:36.170Z",
+     "format": "text/html",
+     "title": "埋蔵文化財包蔵地内における土木工事について｜焼津市",
+     "lines": 106,
+     "hits": [
+      1
+     ],
+     "status": "部分本文",
+     "anchor": "該当しない場合は、連絡不要です。",
+     "truncated": false,
+     "locator": "L80",
+     "department_hint": "* 歴史民俗資料館資料寄贈（寄託）許可申請書",
+     "date_hint": "ページ更新日：2024年3月15日",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false,
+     "jst": "2026-12-30T22:15:36+09:00",
+     "source_id": "22212-S0001"
+    },
+    {
+     "k": "D2",
+     "url": "https://www.city.yaizu.lg.jp/documents/6184/93maibun_shicho_sanko.pdf#page=1",
+     "via": "Q1.5",
+     "find": "",
+     "lineno": null,
+     "at": "2026-12-30T13:15:36.455Z",
+     "format": "application/pdf",
+     "title": "",
+     "lines": 21,
+     "hits": [],
+     "status": "部分本文",
+     "anchor": "",
+     "truncated": false,
+     "locator": "",
+     "department_hint": "",
+     "date_hint": "令和 年 月 日",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false,
+     "jst": "2026-12-30T22:15:36+09:00",
+     "source_id": "R229-08-22212-D2"
+    }
+   ],
+   "review": "既存抜粋を正規化照合。確認範囲で当該記載の差し替え根拠なし。",
+   "original_changed": false
+  },
+  {
+   "uid": "22461",
+   "prefecture": "静岡県",
+   "name": "森町",
+   "action": "再取得候補",
+   "trigger": "抜粋単独では対象不明",
+   "original_date": "2026-12-28",
+   "original_refs": "22461-S0001",
+   "paragraph_hashes": [
+    "513ac7f0a838045980dd378225631da1119a089ce3f7233986c4383438abbb51"
+   ],
+   "match": "全抜粋一致",
+   "matched": [
+    1
+   ],
+   "also_matched": [],
+   "queries": [
+    {
+     "q": "site:town.morimachi.shizuoka.jp 静岡県 森町 埋蔵文化財 包蔵地 照会 確認 工事",
+     "at": "2026-12-30T13:15:35.829Z",
+     "hits": [
+      {
+       "key": "Q1.1",
+       "title": "埋蔵文化財照会の流れ",
+       "url": "https://www.town.morimachi.shizuoka.jp/material/files/group/15/maizobunkazai.pdf#page=1",
+       "rank": 1,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.2",
+       "title": "埋蔵文化財の取り扱いについて／静岡県森町",
+       "url": "https://www.town.morimachi.shizuoka.jp/gyosei/machinososhiki/shakaikyoikuka/bunkashinkogakari/1/5598.html",
+       "rank": 2,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.3",
+       "title": "Taro-P.0～4 表紙・概要",
+       "url": "https://www.town.morimachi.shizuoka.jp/material/files/group/9/youkoushiryou.pdf#page=49",
+       "rank": 3,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.4",
+       "title": "令和 年 月 日",
+       "url": "https://www.town.morimachi.shizuoka.jp/material/files/group/15/iraisyopdf.pdf#page=1",
+       "rank": 4,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.5",
+       "title": "文化財保護法 静岡県文化財保護条例 森町文化財保護条例 古墳・城跡等の遺跡、庭園・海浜等の",
+       "url": "https://www.town.morimachi.shizuoka.jp/material/files/group/6/mori-guideline2.pdf#page=19",
+       "rank": 5,
+       "topic": true,
+       "official_domain": true
+      }
+     ],
+     "status": "返却",
+     "jst": "2026-12-30T22:15:35+09:00",
+     "returned": 5
+    }
+   ],
+   "documents": [
+    {
+     "k": "D1",
+     "url": "https://www.town.morimachi.shizuoka.jp/gyosei/machinososhiki/shakaikyoikuka/bunkashinkogakari/1/5598.html",
+     "via": "original",
+     "find": "",
+     "lineno": null,
+     "at": "2026-12-30T13:15:36.171Z",
+     "format": "text/html",
+     "title": "埋蔵文化財の取り扱いについて／静岡県森町",
+     "lines": 88,
+     "hits": [
+      1
+     ],
+     "status": "部分本文",
+     "anchor": "森町内での開発が計画されたら開発の大小に関係なく、その土地に埋蔵文化財が包蔵されているかの有無を確認したうえで、必要な手続きを行ってください。",
+     "truncated": false,
+     "locator": "L65",
+     "department_hint": "* 社会教育課",
+     "date_hint": "更新日：2025年10月09日",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false,
+     "jst": "2026-12-30T22:15:36+09:00",
+     "source_id": "22461-S0001"
+    },
+    {
+     "k": "D2",
+     "url": "https://www.town.morimachi.shizuoka.jp/material/files/group/15/maizobunkazai.pdf#page=1",
+     "via": "Q1.1",
+     "find": "",
+     "lineno": null,
+     "at": "2026-12-30T13:15:36.433Z",
+     "format": "application/pdf",
+     "title": "",
+     "lines": 33,
+     "hits": [],
+     "status": "部分本文",
+     "anchor": "該当しない（包蔵地範囲外）",
+     "truncated": false,
+     "locator": "L9@P0",
+     "department_hint": "社会教育課文化振興係にご連",
+     "date_hint": "",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false,
+     "jst": "2026-12-30T22:15:36+09:00",
+     "source_id": "22461-S0002"
+    }
+   ],
+   "review": "申請方法と照会結果区分を区別。",
+   "original_changed": false
+  }
+ ]
+}
