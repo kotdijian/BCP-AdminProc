@@ -5728,6 +5728,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 23361,23361-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,1026,0,,unknown,
 23361,23361-S0002,prefecture_reference,,,,additional_39,683,0,,unknown,
 23361,23361-S0003,article93_evidence,,未確認,2026-12-29,reclassified_municipality,1026,0,,unknown,
+23361,23361-S0004,additional_check,打合せ記録（記載例）,個別精査・原文収録,2026-12-30,,,1,M34-20261230-04 許認可申請前の事前協議で、歴史民俗資料館を埋蔵文化財確認の担当先として示す記載例。対象は要綱第3・4条による。全工事への一律の照会義務は推定しない。手動取得日不明。,manual,
 23362,23362-S0001,map_or_map_entry,,,,additional_39,684,0,,unknown,
 23362,23362-S0001,primary,埋蔵文化財｜扶桑町公式ホームページ,本文抽出・暫定,2026-12-28,additional_39,684,0,,unknown,
 23362,23362-S0001,collected_in_reclassification,,本文抽出・暫定,,reclassified_municipality,1027,0,,unknown,

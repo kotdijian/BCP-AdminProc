@@ -1,0 +1,36 @@
+{
+  "uid": "39301",
+  "municipality": "東洋町",
+  "batch_id": "M34-20261230-04",
+  "previous_evidence": "SourceMetadata/recheck_517/M4-20261230-03/39301.json",
+  "previous_status_label": null,
+  "from": "M4",
+  "to": "M4",
+  "basis": "手動取得資料",
+  "reason": "令和8年度教育行政基本方針及び総合計画には埋蔵文化財の保護・意識醸成の方針。開発前の照会手順は確認できず。",
+  "next_step": "新資料を得た場合に再確認。",
+  "checked_on": "2026-12-30",
+  "search_executed": false,
+  "fetch_executed": false,
+  "outcome": "no_excerpt",
+  "files": [
+    {
+      "bytes": 17493622,
+      "sha256": "99303414dab1eec5a55393bd5e6267414a1f55d05f9c81e18ff57b04d892675d",
+      "format": "pdf",
+      "pages": 108,
+      "name": "39301_東洋町2.pdf"
+    },
+    {
+      "bytes": 472576,
+      "sha256": "2d87bc8a9d0ff246d5a56c4b0ac81fa1236da2ad7ae7024be5a038d6406d1a27",
+      "format": "doc",
+      "pages": null,
+      "name": "39301_東洋町1.doc"
+    }
+  ],
+  "acquisition_method": "manual",
+  "acquisition_date": null,
+  "review": "PDF全頁のテキスト、DOCのWordDocument本文、DOCX本文・表のうち該当する形式を抽出。埋蔵、文化財、遺跡、包蔵、資料館等と前後の規定・様式を照合。",
+  "ocr": false
+}

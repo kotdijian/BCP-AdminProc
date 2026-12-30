@@ -1268,16 +1268,45 @@
       "municipality_code": "23361",
       "municipality_name": "大口町",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": null,
       "heading_text": "23361　大口町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.town.oguchi.lg.jp/1106.htm",
-        "additional_check_url": null,
-        "source_status": "再検索・未収録（直接取得失敗・採録可能な代替本文未確保）"
+        "additional_check_url": "https://www.town.oguchi.lg.jp/secure/3757/utiawase_rei.docx",
+        "source_status": "個別精査・原文収録"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "宅地開発等に関する指導要綱に基づく事前協議　打合せ記録（記載例）",
+          "links": [
+            {
+              "text": "掲載元",
+              "url": "https://www.town.oguchi.lg.jp/2425.htm"
+            }
+          ]
+        },
+        {
+          "kind": "source_type",
+          "text": "Word（手動取得）"
+        },
+        {
+          "kind": "excerpt",
+          "text": "管轄行政課等　歴史民俗資料館（月・火　定休日）\n大口町健康文化センター３階 0587-94-0055\n協　議　内　容\n・埋蔵文化財確認",
+          "links": [
+            {
+              "text": "記載例",
+              "url": "https://www.town.oguchi.lg.jp/secure/3757/utiawase_rei.docx"
+            }
+          ]
+        },
+        {
+          "kind": "note",
+          "text": "許認可申請前の事前協議で、歴史民俗資料館を埋蔵文化財確認の担当先として示す記載例。対象は要綱第3・4条による。全工事への一律の照会義務は推定しない。 表の該当セルを抜粋。要綱第3～5条により、宅地開発（自己居住用を除く）・土地整備は1,000㎡以上、戸建住宅は6戸以上、中高層建築物は地上高10m以上（一戸建専用住宅を除く）、共同住宅等は8世帯以上など。生産緑地地区・町長指定・隣接地の合算等の規定、国・地方公共団体・公社・公団の適用除外あり。手動取得日不明。2026-12-30確認。"
+        }
+      ]
     },
     {
       "municipality_code": "23362",

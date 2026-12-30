@@ -1,0 +1,82 @@
+{
+  "uid": "23361",
+  "municipality": "大口町",
+  "batch_id": "M34-20261230-04",
+  "previous_evidence": "SourceMetadata/recheck_517/M4-20261230-02/23361.json",
+  "previous_status_label": null,
+  "from": "M4",
+  "to": "M4",
+  "basis": "手動取得資料",
+  "reason": "宅地開発等の事前協議に用いる打合せ記録の記載例に、歴史民俗資料館での埋蔵文化財確認を明記。",
+  "next_step": "適用範囲を保って後日判定",
+  "checked_on": "2026-12-30",
+  "search_executed": false,
+  "fetch_executed": true,
+  "outcome": "collected",
+  "files": [
+    {
+      "bytes": 37127,
+      "sha256": "7487d5ed3481e084b3766e9feea8a376c6c68f316b3cbf40c7220ef28b462be3",
+      "format": "docx",
+      "pages": null,
+      "name": "23361_大口町7.docx"
+    },
+    {
+      "bytes": 33280,
+      "sha256": "6d07e15bb2a11e4eabeeb7419057fe49a79239353185f801f418d007d80f2878",
+      "format": "doc",
+      "pages": null,
+      "name": "23361_大口町6.doc"
+    },
+    {
+      "bytes": 40960,
+      "sha256": "fd34e13ac1b11ad58cbf0fb9c7100dd281403669b5cd4288b5135dc4945ad3a9",
+      "format": "doc",
+      "pages": null,
+      "name": "23361_大口町5.doc"
+    },
+    {
+      "bytes": 85264,
+      "sha256": "3e2afc11fb52eeb16ef4b4ea64ee81c4e7d01a9c8203836624b76677d6590b9d",
+      "format": "pdf",
+      "pages": 6,
+      "name": "23361_大口町4.pdf"
+    },
+    {
+      "bytes": 193124,
+      "sha256": "509c00068702480533ec9c080a865951c59ae2cb894bb52b7b4dc50bdbbc7aad",
+      "format": "pdf",
+      "pages": 12,
+      "name": "23361_大口町3.pdf"
+    },
+    {
+      "bytes": 93535,
+      "sha256": "6af62c31be266cbdce73b6dfa61e9ad757169341d9c31917edc111c87ec3d10d",
+      "format": "pdf",
+      "pages": 3,
+      "name": "23361_大口町2.pdf"
+    },
+    {
+      "bytes": 196685,
+      "sha256": "c324488c9a09a4e061a99f39af161c3f9cf6f37a7c3c409b1c337bf478622eca",
+      "format": "pdf",
+      "pages": 13,
+      "name": "23361_大口町1.pdf"
+    }
+  ],
+  "acquisition_method": "manual",
+  "acquisition_date": null,
+  "review": "PDF全頁のテキスト、DOCのWordDocument本文、DOCX本文・表のうち該当する形式を抽出。埋蔵、文化財、遺跡、包蔵、資料館等と前後の規定・様式を照合。",
+  "ocr": false,
+  "source_id": "23361-S0004",
+  "url": "https://www.town.oguchi.lg.jp/secure/3757/utiawase_rei.docx",
+  "title": "打合せ記録（記載例）",
+  "parent_url": "https://www.town.oguchi.lg.jp/2425.htm",
+  "parent_title": "宅地開発等に関する指導要綱に基づく事前協議",
+  "method": "Web openで掲載元HTML確認。Web clickで記載例及び空欄様式の直接取得不可。記載例本文は提供ファイルから確認。",
+  "blank_form_url": "https://www.town.oguchi.lg.jp/secure/3757/utiawasekiroku.doc",
+  "http_status": null,
+  "redirect": null,
+  "note": "許認可申請前の事前協議で、歴史民俗資料館を埋蔵文化財確認の担当先として示す記載例。対象は要綱第3・4条による。全工事への一律の照会義務は推定しない。",
+  "original_retrieved_date": "2026-12-28"
+}

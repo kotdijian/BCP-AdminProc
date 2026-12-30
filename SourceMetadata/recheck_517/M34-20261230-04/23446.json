@@ -1,0 +1,36 @@
+{
+  "uid": "23446",
+  "municipality": "美浜町",
+  "batch_id": "M34-20261230-04",
+  "previous_evidence": "SourceMetadata/recheck_517/M4-20261230-02/23446.json",
+  "previous_status_label": null,
+  "from": "M4",
+  "to": "M4",
+  "basis": "手動取得資料",
+  "reason": "宅地開発等指導要綱の文化財保全は努力規定。協議書等の様式にも埋蔵文化財の確認欄を確認できず。",
+  "next_step": "新資料を得た場合に再確認。",
+  "checked_on": "2026-12-30",
+  "search_executed": false,
+  "fetch_executed": false,
+  "outcome": "no_excerpt",
+  "files": [
+    {
+      "bytes": 92672,
+      "sha256": "dcedc150978477ece5564b63f6b1eee3ab687e71fa9bb23f250b7955eeb9d0d0",
+      "format": "doc",
+      "pages": null,
+      "name": "23446_美浜町2.doc"
+    },
+    {
+      "bytes": 191216,
+      "sha256": "edf84b28e34deeee14f927078a60982a50159f8f28151302a7850b3a68a30f62",
+      "format": "pdf",
+      "pages": 5,
+      "name": "23446_美浜町1.pdf"
+    }
+  ],
+  "acquisition_method": "manual",
+  "acquisition_date": null,
+  "review": "PDF全頁のテキスト、DOCのWordDocument本文、DOCX本文・表のうち該当する形式を抽出。埋蔵、文化財、遺跡、包蔵、資料館等と前後の規定・様式を照合。",
+  "ocr": false
+}

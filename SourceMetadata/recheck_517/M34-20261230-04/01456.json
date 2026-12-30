@@ -1,0 +1,36 @@
+{
+  "uid": "01456",
+  "municipality": "愛別町",
+  "batch_id": "M34-20261230-04",
+  "previous_evidence": "SourceMetadata/recheck_517/M4-20261230-01/01456.json",
+  "previous_status_label": null,
+  "from": "M4",
+  "to": "M4",
+  "basis": "手動取得資料",
+  "reason": "建築工事届・用途分類表に埋蔵文化財の事前照会欄を確認できず。",
+  "next_step": "新資料を得た場合に再確認。",
+  "checked_on": "2026-12-30",
+  "search_executed": false,
+  "fetch_executed": false,
+  "outcome": "no_excerpt",
+  "files": [
+    {
+      "bytes": 437138,
+      "sha256": "d7adcb117fdadda0596353fda50e580788018499af5dc866ae861be09d832b57",
+      "format": "pdf",
+      "pages": 8,
+      "name": "01456_愛別町2.pdf"
+    },
+    {
+      "bytes": 144230,
+      "sha256": "effe55ed3579d0fc2ab97117ceaee23c2ed1351891514c71627572c681c6749f",
+      "format": "pdf",
+      "pages": 1,
+      "name": "01456_愛別町1.pdf"
+    }
+  ],
+  "acquisition_method": "manual",
+  "acquisition_date": null,
+  "review": "PDF全頁のテキスト、DOCのWordDocument本文、DOCX本文・表のうち該当する形式を抽出。埋蔵、文化財、遺跡、包蔵、資料館等と前後の規定・様式を照合。",
+  "ocr": false
+}
