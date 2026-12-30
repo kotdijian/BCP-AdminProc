@@ -1,0 +1,14 @@
+{
+  "uid": "01608",
+  "municipality": "様似町",
+  "batch_id": "M3-20261230-05",
+  "previous_evidence": "SourceMetadata/recheck_517/M4-20261230-01/01608.json",
+  "checked_on": "2026-12-30",
+  "group": "M3",
+  "candidate_url": "https://www.samani.jp/",
+  "reason": "手動確認で資料に到達できず。原因不明。案内の有無は未判定。",
+  "next_step": "別の掲載経路・資料が得られた場合に再開。",
+  "outcome": "unresolved",
+  "search_executed": false,
+  "fetch_executed": false
+}
