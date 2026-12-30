@@ -1,0 +1,31 @@
+{
+  "files": {
+    "scripts/classify_text.py": "f1723089eef1bd7bc9eef225844b69a556e8920a6c0411e61d39529e6b761f5b",
+    "scripts/classify_scope.py": "891440b39d5a73a3d48decc016c0da777cc9bee9c47c8808d80f7a62b914e194",
+    "Analysis/classification.csv": "d771fd0d52e4e1081100df679838e106b54475e1a22fea048176c2e74824e415",
+    "Analysis/validation/reading.csv": "6fefb643af647eb9f1c9accc968d36ee02065ae5efb047b0088af79a4f564aff",
+    "Analysis/validation_v3/gold.csv": "0c18cd44986b6f81dea1dc9553131f15254d0d4742344cf23f1ab10127eb8474",
+    "Analysis/validation_v31/gold.csv": "f155bcf3faa1b9b3b51e2c8f4a0e4198c89070261b0df5844370c5108a6c9a5e",
+    "scripts/evaluate_scope.py": "1fa8d1726da292acac4cd2462b077b7cac6dbb9b9ce2e72447d091d5e966aa98"
+  },
+  "seed": "BCP-20261231-scope-v1",
+  "quota": {
+    "changed": 27,
+    "A": 25,
+    "B": 14,
+    "C": 8,
+    "D_numeric": 12,
+    "D_NA": 10,
+    "U": 4
+  },
+  "frame": {
+    "changed": 27,
+    "A": 231,
+    "B": 19,
+    "C": 12,
+    "D_numeric": 155,
+    "D_NA": 629,
+    "U": 7
+  },
+  "order_sha256": "641ce0d0b5f373b90b7ab9b34c5e18f7492a9509ba13770e9b21aeec0079cc09"
+}
