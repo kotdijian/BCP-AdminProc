@@ -1,0 +1,708 @@
+{
+ "baseline": "83c5b288e6ac01ab5272ede857659f647d1cd09d",
+ "parent": "ec6b0b181843993c033e086fb8b8aa165bbe9551",
+ "records": [
+  {
+   "uid": "23302",
+   "name": "東郷町",
+   "category": "判定不能",
+   "reason": "登録先本文を取得できず。周辺資料では元の文言を検証できない。",
+   "edit": "所在確認の担当を補足",
+   "governance": "積極的根拠なし",
+   "segments": [
+    [
+     null
+    ]
+   ],
+   "queries": [
+    {
+     "key": "a71",
+     "q": "site:town.aichi-togo.lg.jp 東郷町 \"保護委員会の活動\" 埋蔵文化財",
+     "at": "2026-12-30T13:38:35.226Z",
+     "hits": [
+      {
+       "rank": 1,
+       "title": "令 和 ６ 年 度 \n \n \n \n東 郷 の 教 育",
+       "url": "https://www.town.aichi-togo.lg.jp/material/files/group/25/r6togonokyoiku.pdf#page=50",
+       "ref": "turn454285541search3"
+      },
+      {
+       "rank": 2,
+       "title": "令 和 ３ 年 度 \n \n \n \n東 郷 の 教 育",
+       "url": "https://www.town.aichi-togo.lg.jp/material/files/group/25/r3togonokyoiku.pdf#page=49",
+       "ref": "turn454285541search4"
+      },
+      {
+       "rank": 3,
+       "title": "令 和 ４ 年 度 \n \n \n \n東 郷 の 教 育",
+       "url": "https://www.town.aichi-togo.lg.jp/material/files/group/25/R4togonokiyouiku.pdf#page=47",
+       "ref": "turn454285541search5"
+      },
+      {
+       "rank": 4,
+       "title": "令 和 ２ 年 度 \n \n \n \n東 郷 の 教 育",
+       "url": "https://www.town.aichi-togo.lg.jp/material/files/group/25/r2togonokyoiku.pdf#page=44",
+       "ref": "turn454285541search6"
+      },
+      {
+       "rank": 5,
+       "title": "令 和 ５ 年 度 \n \n \n \n東 郷 の 教 育",
+       "url": "https://www.town.aichi-togo.lg.jp/material/files/group/25/r5togonokyoiku.pdf#page=48",
+       "ref": "turn454285541search7"
+      },
+      {
+       "rank": 6,
+       "title": "令 和 元 年 度 \n \n \n \n東 郷 の 教 育",
+       "url": "https://www.town.aichi-togo.lg.jp/material/files/group/25/r1togonokyouiku.pdf#page=53",
+       "ref": "turn454285541search8"
+      }
+     ]
+    }
+   ],
+   "documents": [
+    {
+     "id": "a71.1",
+     "url": "https://www.town.aichi-togo.lg.jp/material/files/group/25/r6togonokyoiku.pdf#page=50",
+     "title": "令 和 ６ 年 度 \n \n \n \n東 郷 の 教 育",
+     "at": "2026-12-30T13:38:35.515Z",
+     "format": "application/pdf",
+     "lines": 339,
+     "ref": "turn824650363view0"
+    }
+   ]
+  },
+  {
+   "uid": "27140",
+   "name": "堺市",
+   "category": "判定不能",
+   "reason": "登録先本文を取得できず。周辺資料では元の文言を検証できない。",
+   "edit": "保留",
+   "governance": "積極的根拠なし",
+   "segments": [
+    [
+     null
+    ],
+    [
+     null
+    ]
+   ],
+   "queries": [
+    {
+     "key": "a72",
+     "q": "site:city.sakai.lg.jp 堺市 \"文化財保護法\" 埋蔵文化財",
+     "at": "2026-12-30T13:38:35.227Z",
+     "hits": [
+      {
+       "rank": 1,
+       "title": "ご存知ですか？堺の文化財　堺市",
+       "url": "https://www.city.sakai.lg.jp/kanko/rekishi/bunkazai/bunkazai/gozonji.html",
+       "ref": "turn479875922search0"
+      },
+      {
+       "rank": 2,
+       "title": "堺市内指定文化財一覧表　堺市",
+       "url": "https://www.city.sakai.lg.jp/kanko/rekishi/bunkazai/bunkazai/ichiran.html",
+       "ref": "turn479875922search1"
+      },
+      {
+       "rank": 3,
+       "title": "令和　　年　　月　　日",
+       "url": "https://www.city.sakai.lg.jp/benri/download/download_kigyo/mokuteki/bunkazai/bunkazai/chosairai.files/kenrihouki_1210.pdf#page=1",
+       "ref": "turn479875922search12"
+      },
+      {
+       "rank": 4,
+       "title": "文化財保護法第93条 「埋蔵文化財発掘の届出」 について　堺市",
+       "url": "https://www.city.sakai.lg.jp/benri/download/download_kigyo/mokuteki/bunkazai/bunkazai/maizobunka.html",
+       "ref": "turn479875922search2"
+      },
+      {
+       "rank": 5,
+       "title": "進捗評価シート（様式1-4）",
+       "url": "https://www.city.sakai.lg.jp/kanko/rekishi/bunkazai/bunkazai/rekimachi/gijiroku_haifu/rekimachi_gijiroku_r3.files/shinkoukanri_r3.pdf#page=21",
+       "ref": "turn479875922search13"
+      },
+      {
+       "rank": 6,
+       "title": "(4) 関連法規制\n\n史跡百舌鳥古墳群は、文化財保護法、国有財産法、都市公園法、都市計画法、景観法な",
+       "url": "https://www.city.sakai.lg.jp/kanko/rekishi/bunkazai/bunkazai/mozu_shiseki_iinkai/mozu_shiseki_iinkai_shiryou/mozuiinkai_r5.files/keikakuanR5-3.pdf#page=18",
+       "ref": "turn479875922search14"
+      }
+     ]
+    }
+   ],
+   "documents": [
+    {
+     "id": "a72.1",
+     "url": "https://www.city.sakai.lg.jp/kanko/rekishi/bunkazai/bunkazai/gozonji.html",
+     "title": "ご存知ですか？堺の文化財　堺市",
+     "at": "2026-12-30T13:38:35.584Z",
+     "format": "text/html",
+     "lines": 121,
+     "ref": "turn271210974view0"
+    }
+   ]
+  },
+  {
+   "uid": "27206",
+   "name": "泉大津市",
+   "category": "形式差",
+   "reason": "後略。計画時の来庁案内は別資料で補足。",
+   "edit": "計画時の確認を別途追加",
+   "governance": "積極的根拠なし",
+   "segments": [
+    [
+     "D1 L65-L65"
+    ]
+   ],
+   "queries": [
+    {
+     "key": "a73",
+     "q": "site:city.izumiotsu.lg.jp 泉大津市 \"埋蔵文化財包蔵地\" 埋蔵文化財",
+     "at": "2026-12-30T13:38:35.943Z",
+     "hits": [
+      {
+       "rank": 1,
+       "title": "泉大津市内の遺跡／泉大津市",
+       "url": "https://www.city.izumiotsu.lg.jp/kakuka/kyoikuiinkai/shogaigakushu/bunkazai/bunkazai_shinainoiseki.html",
+       "ref": "turn743430662search0"
+      },
+      {
+       "rank": 2,
+       "title": "遺跡範囲内で工事を予定されているみなさんへ／泉大津市",
+       "url": "https://www.city.izumiotsu.lg.jp/kakuka/kyoikuiinkai/shogaigakushu/bunkazai/bunkazai_isekinaikouji.html",
+       "ref": "turn743430662search1"
+      },
+      {
+       "rank": 3,
+       "title": "# 泉大津市内指定文化財等一覧",
+       "url": "https://www.city.izumiotsu.lg.jp/material/files/group/39/sansaku.pdf#page=8",
+       "ref": "turn743430662search3"
+      },
+      {
+       "rank": 4,
+       "title": "表2-7　埋蔵文化財包蔵地一覧",
+       "url": "https://www.city.izumiotsu.lg.jp/material/files/group/39/hozonkatuyoukeikaku-1.pdf#page=34",
+       "ref": "turn743430662search4"
+      },
+      {
+       "rank": 5,
+       "title": "2 市の文化財\n\n一覧表のとおり、和泉市には118件、泉大津市には56件所在している。また、泉大津市",
+       "url": "https://www.city.izumiotsu.lg.jp/material/files/group/39/hozonkatuyoukeikaku-1.pdf#page=28",
+       "ref": "turn743430662search5"
+      },
+      {
+       "rank": 6,
+       "title": "-",
+       "url": "https://www.city.izumiotsu.lg.jp/material/files/group/22/youkyusuijyun_seibi.pdf#page=9",
+       "ref": "turn743430662search6"
+      }
+     ]
+    }
+   ],
+   "documents": [
+    {
+     "id": "a73.1",
+     "url": "https://www.city.izumiotsu.lg.jp/kakuka/kyoikuiinkai/shogaigakushu/bunkazai/bunkazai_shinainoiseki.html",
+     "title": "泉大津市内の遺跡／泉大津市",
+     "at": "2026-12-30T13:38:36.363Z",
+     "format": "text/html",
+     "lines": 141,
+     "ref": "turn194856538view0"
+    }
+   ]
+  },
+  {
+   "uid": "28221",
+   "name": "丹波篠山市",
+   "category": "形式差",
+   "reason": "後略。同一ページで一致。地域文化課名の残る別冊は別途点検。",
+   "edit": "末尾の連絡方法を補足",
+   "governance": "旧課名資料の残存・要確認",
+   "segments": [
+    [
+     "D1 L42-L42"
+    ]
+   ],
+   "queries": [
+    {
+     "key": "a74",
+     "q": "site:city.tambasasayama.lg.jp 丹波篠山市 文化財課 埋蔵文化財 窓口 手続き 申請 新様式",
+     "at": "2026-12-30T13:38:35.944Z",
+     "hits": [
+      {
+       "rank": 1,
+       "title": "埋蔵文化財包蔵地にかかる手続き／丹波篠山市",
+       "url": "https://www.city.tambasasayama.lg.jp/soshikikarasagasu/shinbunkazai/maizou/12871.html",
+       "ref": "turn967314344search0"
+      },
+      {
+       "rank": 2,
+       "title": "窓口／丹波篠山市",
+       "url": "https://www.city.tambasasayama.lg.jp/kurashi_tetsuzuki/todokede_toroku_shomei/madoguchi/index.html",
+       "ref": "turn967314344search1"
+      },
+      {
+       "rank": 3,
+       "title": "Taro11-現状変更・埋蔵文化財の手",
+       "url": "https://www.city.tambasasayama.lg.jp/material/files/group/36/maizoubunkazainotetuduki.pdf#page=1",
+       "ref": "turn967314344search12"
+      },
+      {
+       "rank": 4,
+       "title": "丹波篠山に関する古文書、古写真などの歴史資料を探しています／丹波篠山市",
+       "url": "https://www.city.tambasasayama.lg.jp/soshikikarasagasu/chuotoshokan/gyoseijoho/1/14855.html",
+       "ref": "turn967314344search2"
+      },
+      {
+       "rank": 5,
+       "title": "# 丹波篠山市役所本庁舎・第２庁舎 2025",
+       "url": "https://www.city.tambasasayama.lg.jp/material/files/group/165/r0705sosikizu.pdf#page=1",
+       "ref": "turn967314344search13"
+      },
+      {
+       "rank": 6,
+       "title": "社会教育・文化財課公式インスタグラムをはじめました！／丹波篠山市",
+       "url": "https://www.city.tambasasayama.lg.jp/soshikikarasagasu/bunkazaika/26438.html",
+       "ref": "turn967314344search3"
+      }
+     ]
+    },
+    {
+     "key": "b74",
+     "q": "site:city.tambasasayama.lg.jp 令和8年 組織図 文化財課 文化財係 電話 丹波篠山市",
+     "at": "2026-12-30T13:40:04.136Z",
+     "hits": [
+      {
+       "rank": 1,
+       "title": "〖募集期間延長〗令和8年度地域の歴史文化を活かしたまちづくり事業助成金／丹波篠山市",
+       "url": "https://www.city.tambasasayama.lg.jp/soshikikarasagasu/shinbunkazai/joseikin/23608.html",
+       "ref": "turn583251137search0"
+      },
+      {
+       "rank": 2,
+       "title": "文化財課学芸員アウトリーチ事業「丹波焼マスターが語る 窯処語り( Kamanjyo-Gatari)」／丹波篠山市",
+       "url": "https://www.city.tambasasayama.lg.jp/event_info/30688.html",
+       "ref": "turn583251137search1"
+      },
+      {
+       "rank": 3,
+       "title": "各課電話番号一覧\n令和８年４月１日現在\n丹波篠山市役所本庁舎・第２庁舎\n各課配置図（令和８年４月１日",
+       "url": "https://www.city.tambasasayama.lg.jp/material/files/group/165/r0805sosikizukikouzu.pdf#page=2",
+       "ref": "turn583251137search12"
+      },
+      {
+       "rank": 4,
+       "title": "〖募集は終了しました〗令和8年度 地域伝統文化振興支援事業の募集／丹波篠山市",
+       "url": "https://www.city.tambasasayama.lg.jp/soshikikarasagasu/shinbunkazai/joseikin/24023.html",
+       "ref": "turn583251137search2"
+      },
+      {
+       "rank": 5,
+       "title": "各課電話番号一覧\n令和８年４月１日現在\n丹波篠山市役所本庁舎・第２庁舎\n各課配置図（令和８年４月１日",
+       "url": "https://www.city.tambasasayama.lg.jp/material/files/group/165/r0805sosikizukikouzu.pdf#page=1",
+       "ref": "turn583251137search13"
+      },
+      {
+       "rank": 6,
+       "title": "# 丹波篠山市役所本庁舎・第２庁舎 2025",
+       "url": "https://www.city.tambasasayama.lg.jp/material/files/group/165/r0705sosikizu.pdf#page=1",
+       "ref": "turn583251137search14"
+      }
+     ]
+    }
+   ],
+   "documents": [
+    {
+     "id": "a74.1",
+     "url": "https://www.city.tambasasayama.lg.jp/soshikikarasagasu/shinbunkazai/maizou/12871.html",
+     "title": "埋蔵文化財包蔵地にかかる手続き／丹波篠山市",
+     "at": "2026-12-30T13:38:36.267Z",
+     "format": "text/html",
+     "lines": 99,
+     "ref": "turn821598393view0"
+    },
+    {
+     "id": "a74.3",
+     "url": "https://www.city.tambasasayama.lg.jp/material/files/group/36/maizoubunkazainotetuduki.pdf#page=1",
+     "title": "Taro11-現状変更・埋蔵文化財の手",
+     "at": "2026-12-30T13:38:36.547Z",
+     "format": "application/pdf",
+     "lines": 222,
+     "ref": "turn508888835view0"
+    },
+    {
+     "id": "a74.6",
+     "url": "https://www.city.tambasasayama.lg.jp/soshikikarasagasu/bunkazaika/26438.html",
+     "title": "社会教育・文化財課公式インスタグラムをはじめました！／丹波篠山市",
+     "at": "2026-12-30T13:38:36.839Z",
+     "format": "text/html",
+     "lines": 87,
+     "ref": "turn682278937view0"
+    },
+    {
+     "id": "b74.3",
+     "url": "https://www.city.tambasasayama.lg.jp/material/files/group/165/r0805sosikizukikouzu.pdf#page=2",
+     "title": "各課電話番号一覧\n令和８年４月１日現在\n丹波篠山市役所本庁舎・第２庁舎\n各課配置図（令和８年４月１日",
+     "at": "2026-12-30T13:40:13.024Z",
+     "format": "application/pdf",
+     "lines": 448,
+     "ref": "turn525082788view0"
+    },
+    {
+     "id": "b74.5",
+     "url": "https://www.city.tambasasayama.lg.jp/material/files/group/165/r0805sosikizukikouzu.pdf#page=1",
+     "title": "各課電話番号一覧\n令和８年４月１日現在\n丹波篠山市役所本庁舎・第２庁舎\n各課配置図（令和８年４月１日",
+     "at": "2026-12-30T13:40:13.024Z",
+     "format": "application/pdf",
+     "lines": 448,
+     "ref": "turn705615679view0"
+    }
+   ]
+  },
+  {
+   "uid": "30424",
+   "name": "古座川町",
+   "category": "判定不能",
+   "reason": "登録先本文を取得できず。周辺資料では元の文言を検証できない。",
+   "edit": "保留",
+   "governance": "積極的根拠なし",
+   "segments": [
+    [
+     null
+    ]
+   ],
+   "queries": [
+    {
+     "key": "a75",
+     "q": "site:town.kozagawa.lg.jp 古座川町 \"埋蔵文化財を包蔵する土地と\" 埋蔵文化財",
+     "at": "2026-12-30T13:38:35.944Z",
+     "hits": [
+      {
+       "rank": 1,
+       "title": "（９）指定文化財の現状変更",
+       "url": "https://www.town.kozagawa.lg.jp/pdf/kurasi/taiyoukou_sechisetumeitebiki.pdf#page=12",
+       "ref": "turn492014767search0"
+      }
+     ]
+    }
+   ],
+   "documents": [
+    {
+     "id": "a75.1",
+     "url": "https://www.town.kozagawa.lg.jp/pdf/kurasi/taiyoukou_sechisetumeitebiki.pdf#page=12",
+     "title": "（９）指定文化財の現状変更",
+     "at": "2026-12-30T13:38:36.323Z",
+     "format": null,
+     "lines": 0,
+     "ref": "turn753266111view0"
+    }
+   ]
+  },
+  {
+   "uid": "37206",
+   "name": "さぬき市",
+   "category": "判定不能",
+   "reason": "審議会や文化財一般の担当が生涯学習課であっても該否照会担当の変更までは証明できない。",
+   "edit": "保留",
+   "governance": "現在の照会担当未確認",
+   "segments": [
+    [
+     null
+    ]
+   ],
+   "queries": [
+    {
+     "key": "a76",
+     "q": "site:city.sanuki.lg.jp さぬき市 生涯学習課 文化振興課 組織改編 文化財 事務分掌",
+     "at": "2026-12-30T13:38:35.944Z",
+     "hits": [
+      {
+       "rank": 1,
+       "title": "さぬき市教育委員会事務局組織規則",
+       "url": "https://www.city.sanuki.lg.jp/section/reiki_int/reiki_honbun/o111RG00000143.html?id=j4",
+       "ref": "turn158526338search0"
+      },
+      {
+       "rank": 2,
+       "title": "文化財保護審議会／香川県 さぬき市 | 市役所のサイト。市の概要、暮らし・行政関連情報。",
+       "url": "https://www.city.sanuki.lg.jp/soshiki/shogaigakushu/gyomu/8/1/3/1/682.html",
+       "ref": "turn158526338search1"
+      },
+      {
+       "rank": 3,
+       "title": "委員名簿(さぬき市文化財保護審議会)／香川県 さぬき市 | 市役所のサイト。市の概要、暮らし・行政関連情報。",
+       "url": "https://www.city.sanuki.lg.jp/soshiki/shogaigakushu/gyomu/8/1/3/1/1686.html",
+       "ref": "turn158526338search2"
+      },
+      {
+       "rank": 4,
+       "title": "生涯学習課／香川県 さぬき市 | 市役所のサイト。市の概要、暮らし・行政関連情報。",
+       "url": "https://www.city.sanuki.lg.jp/soshiki/shogaigakushu/gyomu/1046.html",
+       "ref": "turn158526338search3"
+      },
+      {
+       "rank": 5,
+       "title": "文化財情報／香川県 さぬき市 | 市役所のサイト。市の概要、暮らし・行政関連情報。",
+       "url": "https://www.city.sanuki.lg.jp/soshiki/shogaigakushu/gyomu/11/1/2217.html",
+       "ref": "turn158526338search4"
+      },
+      {
+       "rank": 6,
+       "title": "さぬき市教育委員会事務局組織規則",
+       "url": "https://www.city.sanuki.lg.jp/section/reiki_int/reiki_honbun/o111RG00000143.html",
+       "ref": "turn158526338search5"
+      }
+     ]
+    },
+    {
+     "key": "b76",
+     "q": "site:city.sanuki.lg.jp \"埋蔵文化財\" \"生涯学習課\" 開発 照会",
+     "at": "2026-12-30T13:40:04.136Z",
+     "hits": [
+      {
+       "rank": 1,
+       "title": "担当課\n教育総務課\n第２次さぬき市総合計画中期基本計画実施計画／事務事業評価調書\n事業名寒川第２庁舎",
+       "url": "https://www.city.sanuki.lg.jp/material/files/group/7/r603_2sougoukeikaku_education.pdf#page=77",
+       "ref": "turn610600072search0"
+      },
+      {
+       "rank": 2,
+       "title": "<table id=\"e1\">",
+       "url": "https://www.city.sanuki.lg.jp/material/files/group/4/r80401_gyosei_mokuroku-00.pdf#page=9",
+       "ref": "turn610600072search1"
+      },
+      {
+       "rank": 3,
+       "title": "<table id=\"e1\">",
+       "url": "https://www.city.sanuki.lg.jp/material/files/group/4/r80401_gyosei_mokuroku-00.pdf#page=112",
+       "ref": "turn610600072search2"
+      },
+      {
+       "rank": 4,
+       "title": "<table id=\"e1\">",
+       "url": "https://www.city.sanuki.lg.jp/material/files/group/4/r70401_gyosei_mokuroku-08.pdf#page=15",
+       "ref": "turn610600072search3"
+      },
+      {
+       "rank": 5,
+       "title": "資料番号 1 | グループ 旧津田町 | 分類番号 津－01－002 | 所管部署等 危機管理課 | 資料名 昭和５１年９月 激災台風１７号集中豪雨 忘れじの標 防災復興報 告記録 昭和５４",
+       "url": "https://www.city.sanuki.lg.jp/material/files/group/4/r70401_gyosei_mokuroku-00.pdf#page=113",
+       "ref": "turn610600072search4"
+      },
+      {
+       "rank": 6,
+       "title": "<table id=\"e1\">",
+       "url": "https://www.city.sanuki.lg.jp/material/files/group/4/r80401_gyosei_mokuroku-05.pdf#page=10",
+       "ref": "turn610600072search5"
+      }
+     ]
+    }
+   ],
+   "documents": [
+    {
+     "id": "a76.2",
+     "url": "https://www.city.sanuki.lg.jp/soshiki/shogaigakushu/gyomu/8/1/3/1/682.html",
+     "title": "文化財保護審議会／香川県 さぬき市 | 市役所のサイト。市の概要、暮らし・行政関連情報。",
+     "at": "2026-12-30T13:38:36.323Z",
+     "format": "text/html",
+     "lines": 220,
+     "ref": "turn953755652view0"
+    },
+    {
+     "id": "a76.3",
+     "url": "https://www.city.sanuki.lg.jp/soshiki/shogaigakushu/gyomu/8/1/3/1/1686.html",
+     "title": "委員名簿(さぬき市文化財保護審議会)／香川県 さぬき市 | 市役所のサイト。市の概要、暮らし・行政関連情報。",
+     "at": "2026-12-30T13:38:36.630Z",
+     "format": "text/html",
+     "lines": 200,
+     "ref": "turn286487681view0"
+    },
+    {
+     "id": "a76.5",
+     "url": "https://www.city.sanuki.lg.jp/soshiki/shogaigakushu/gyomu/11/1/2217.html",
+     "title": "文化財情報／香川県 さぬき市 | 市役所のサイト。市の概要、暮らし・行政関連情報。",
+     "at": "2026-12-30T13:38:37.876Z",
+     "format": "text/html",
+     "lines": 186,
+     "ref": "turn456849340view0"
+    },
+    {
+     "id": "b76.1/埋蔵文化財",
+     "url": "https://www.city.sanuki.lg.jp/material/files/group/7/r603_2sougoukeikaku_education.pdf#page=77",
+     "title": "担当課\n教育総務課\n第２次さぬき市総合計画中期基本計画実施計画／事務事業評価調書\n事業名寒川第２庁舎",
+     "at": "2026-12-30T13:40:13.025Z",
+     "format": "application/pdf",
+     "lines": 2,
+     "ref": "turn943662096view0"
+    },
+    {
+     "id": "b76.2/埋蔵文化財",
+     "url": "https://www.city.sanuki.lg.jp/material/files/group/4/r80401_gyosei_mokuroku-00.pdf#page=9",
+     "title": "<table id=\"e1\">",
+     "at": "2026-12-30T13:40:13.025Z",
+     "format": null,
+     "lines": 0,
+     "ref": "turn651203938view0"
+    }
+   ]
+  },
+  {
+   "uid": "44214",
+   "name": "国東市",
+   "category": "判定不能",
+   "reason": "登録先本文を取得できず。周辺資料では元の文言を検証できない。",
+   "edit": "保留",
+   "governance": "積極的根拠なし",
+   "segments": [
+    [
+     null
+    ]
+   ],
+   "queries": [
+    {
+     "key": "a77",
+     "q": "site:city.kunisaki.oita.jp 国東市 \"文化財保護法\" 埋蔵文化財",
+     "at": "2026-12-30T13:38:38.173Z",
+     "hits": [
+      {
+       "rank": 1,
+       "title": "国　東　市\n景　観\n計　画癒やされ、やすらぐ　心のふるさとの景観づくり平成31年3月\n国東市",
+       "url": "https://www.city.kunisaki.oita.jp/uploaded/attachment/12340.pdf#page=46",
+       "ref": "turn650647064search1"
+      },
+      {
+       "rank": 2,
+       "title": "# 特集2　私たちの宝",
+       "url": "https://www.city.kunisaki.oita.jp/uploaded/attachment/29265.pdf#page=3",
+       "ref": "turn650647064search2"
+      },
+      {
+       "rank": 3,
+       "title": "（３）指定説明\n\n平成30年10月15日付け文部科学省告示第190号により、「文殊耶馬」は国の名勝に",
+       "url": "https://www.city.kunisaki.oita.jp/uploaded/attachment/24788.pdf#page=13",
+       "ref": "turn650647064search3"
+      },
+      {
+       "rank": 4,
+       "title": "『国東市文化財保存活用地域計画』作成事業について - 大分県国東市ホームページ｜1300年前から続く、仏の里くにさき",
+       "url": "https://www.city.kunisaki.oita.jp/soshiki/bunkazai/bunkazathiikikeikaku20260227.html",
+       "ref": "turn650647064search0"
+      },
+      {
+       "rank": 5,
+       "title": "令和８年第１回国東市議会定例会 提出議案",
+       "url": "https://www.city.kunisaki.oita.jp/uploaded/attachment/29711.pdf#page=45",
+       "ref": "turn650647064search4"
+      },
+      {
+       "rank": 6,
+       "title": "# 7．管理・運営計画",
+       "url": "https://www.city.kunisaki.oita.jp/uploaded/attachment/24788.pdf#page=64",
+       "ref": "turn650647064search5"
+      }
+     ]
+    }
+   ],
+   "documents": [
+    {
+     "id": "a77.4",
+     "url": "https://www.city.kunisaki.oita.jp/soshiki/bunkazai/bunkazathiikikeikaku20260227.html",
+     "title": "『国東市文化財保存活用地域計画』作成事業について - 大分県国東市ホームページ｜1300年前から続く、仏の里くにさき",
+     "at": "2026-12-30T13:38:38.503Z",
+     "format": "text/html",
+     "lines": 208,
+     "ref": "turn119574246view0"
+    }
+   ]
+  },
+  {
+   "uid": "45431",
+   "name": "美郷町",
+   "category": "判定不能",
+   "reason": "登録先本文を取得できず。周辺資料では元の文言を検証できない。",
+   "edit": "保留",
+   "governance": "積極的根拠なし",
+   "segments": [
+    [
+     null
+    ]
+   ],
+   "queries": [
+    {
+     "key": "a78",
+     "q": "site:town.miyazaki-misato.lg.jp 美郷町 \"周知の埋蔵文化財包蔵地にお\" 埋蔵文化財",
+     "at": "2026-12-30T13:38:38.173Z",
+     "hits": []
+    }
+   ],
+   "documents": []
+  },
+  {
+   "uid": "47324",
+   "name": "読谷村",
+   "category": "判定不能",
+   "reason": "登録先本文を取得できず。周辺資料では元の文言を検証できない。",
+   "edit": "保留",
+   "governance": "積極的根拠なし",
+   "segments": [
+    [
+     null
+    ],
+    [
+     null
+    ]
+   ],
+   "queries": [
+    {
+     "key": "a79",
+     "q": "site:vill.yomitan.okinawa.jp 読谷村 \"開発に伴う発掘調査\" 埋蔵文化財",
+     "at": "2026-12-30T13:38:38.174Z",
+     "hits": [
+      {
+       "rank": 1,
+       "title": "②　年報\n\n4)　資料収集活動  \n収集資料数（令和6年3月末）\n\n1．歴史民俗関連資料　（点）",
+       "url": "https://www.vill.yomitan.okinawa.jp/material/files/group/51/kyouikuyouran.pdf#page=174",
+       "ref": "turn456959296search0"
+      },
+      {
+       "rank": 2,
+       "title": "3) 調査・研究・出版物等の発刊",
+       "url": "https://www.vill.yomitan.okinawa.jp/material/files/group/20/R4_kyouikuyouran.pdf#page=171",
+       "ref": "turn456959296search1"
+      },
+      {
+       "rank": 3,
+       "title": "基本施策  \n2）ちむ清らさあるひとの学び育ち  \n（夢を育み生涯輝けるひとづくり）\n\n施策の方針",
+       "url": "https://www.vill.yomitan.okinawa.jp/material/files/group/47/gyouseikonndankaihoukokusyo.pdf#page=35",
+       "ref": "turn456959296search2"
+      },
+      {
+       "rank": 4,
+       "title": "4　文化財保護事業\n\n文化財は我が国（村）の歴史、文化等を正しく理解するためには欠くことのできないも",
+       "url": "https://www.vill.yomitan.okinawa.jp/material/files/group/51/R5youran.pdf#page=173",
+       "ref": "turn456959296search3"
+      },
+      {
+       "rank": 5,
+       "title": "1p",
+       "url": "https://www.vill.yomitan.okinawa.jp/material/files/group/20/R3_kyouikuyouran.pdf#page=149",
+       "ref": "turn456959296search4"
+      }
+     ]
+    }
+   ],
+   "documents": [
+    {
+     "id": "a79.4",
+     "url": "https://www.vill.yomitan.okinawa.jp/material/files/group/51/R5youran.pdf#page=173",
+     "title": "4　文化財保護事業\n\n文化財は我が国（村）の歴史、文化等を正しく理解するためには欠くことのできないも",
+     "at": "2026-12-30T13:38:38.491Z",
+     "format": null,
+     "lines": 0,
+     "ref": "turn166541114view0"
+    }
+   ]
+  }
+ ]
+}
