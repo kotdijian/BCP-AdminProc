@@ -1,0 +1,33 @@
+uid,query_id,jst,provider,query,requested,token_budget,returned
+04361,A8,2026-12-30T21:52:36+09:00,Web search,site:town.watari.miyagi.jp 亘理町 埋蔵文化財 包蔵地 照会,6,3200,6
+04361,B8,2026-12-30T21:52:36+09:00,Web search,"site:town.watari.miyagi.jp 亘理町 ""埋蔵文化財"" 開発 事前協議 建築 指導要綱 事業者",6,3200,6
+04361,C8,2026-12-30T21:56:06+09:00,Web search,site:town.watari.miyagi.jp 亘理町 埋蔵文化財 照会 亘理町 郷土資料館 遺跡地図,6,3200,6
+01578,A9,2026-12-30T21:52:36+09:00,Web search,site:town.shiraoi.hokkaido.jp 白老町 埋蔵文化財 包蔵地 照会,6,3200,6
+01578,B9,2026-12-30T21:52:36+09:00,Web search,"site:town.shiraoi.hokkaido.jp 白老町 ""埋蔵文化財"" 開発 事前協議 建築 指導要綱 事業者",6,3200,6
+01578,C9,2026-12-30T21:56:07+09:00,Web search,site:town.shiraoi.hokkaido.jp 白老町 土地取引 埋蔵文化財の有無 事前 確認 住宅,6,3200,6
+01578,D9,2026-12-30T21:57:49+09:00,Web search,site:town.shiraoi.hokkaido.jp 埋蔵文化財 問い合わせ 陣屋資料館 事前協議 窓口,6,3200,6
+01578,E9,2026-12-30T21:58:14+09:00,Web search,site:town.shiraoi.hokkaido.jp 白老町 教育課 文化財係 生涯学習課 組織改編 令和 4月,6,3200,6
+01578,F9,2026-12-30T21:58:14+09:00,Web search,site:town.shiraoi.hokkaido.jp 白老町教育委員会 事務局 組織規則 文化財係 教育課 施行,6,3200,6
+01578,G9,2026-12-30T21:58:14+09:00,Web search,"site:town.shiraoi.hokkaido.jp ""生涯学習課"" ""教育課"" 機構改革 組織変更 白老町 令和",6,3200,6
+01578,H9,2026-12-30T21:58:28+09:00,Web search,"site:town.shiraoi.hokkaido.jp ""教育課"" ""令和７年４月１日"" 教育部 機構 改正 学校教育課 生涯学習課 統合",6,3200,1
+01000,A10,2026-12-30T21:52:37+09:00,Web search,site:pref.hokkaido.lg.jp 北海道 埋蔵文化財 包蔵地 照会,6,3200,6
+01000,B10,2026-12-30T21:52:37+09:00,Web search,"site:pref.hokkaido.lg.jp 北海道 ""埋蔵文化財"" 開発 事前協議 建築 指導要綱 事業者",6,3200,6
+01000,C10,2026-12-30T21:56:07+09:00,Web search,北海道 開発許可の手引 埋蔵文化財 事前協議 site:pref.hokkaido.lg.jp,6,3200,6
+01000,D10,2026-12-30T21:57:49+09:00,Web search,site:dokyoi.pref.hokkaido.lg.jp 埋蔵文化財 事前協議 対象 範囲 包蔵地以外 取扱い,6,3200,6
+05000,A11,2026-12-30T21:52:37+09:00,Web search,site:pref.akita.lg.jp 秋田県 埋蔵文化財 包蔵地 照会,6,3200,6
+05000,B11,2026-12-30T21:52:37+09:00,Web search,"site:pref.akita.lg.jp 秋田県 ""埋蔵文化財"" 開発 事前協議 建築 指導要綱 事業者",6,3200,6
+05000,C11,2026-12-30T21:56:07+09:00,Web search,site:pref.akita.lg.jp 秋田県 遺跡地図 工事前 市町村 確認 埋蔵文化財,6,3200,6
+36207,A12,2026-12-30T21:52:37+09:00,Web search,site:city.mima.lg.jp 美馬市 埋蔵文化財 包蔵地 照会,6,3200,6
+36207,B12,2026-12-30T21:52:37+09:00,Web search,"site:city.mima.lg.jp 美馬市 ""埋蔵文化財"" 開発 事前協議 建築 指導要綱 事業者",6,3200,5
+36207,C12,2026-12-30T21:56:07+09:00,Web search,site:city.mima.lg.jp 美馬市 宅地開発 事前協議 埋蔵文化財 まちづくり,6,3200,6
+28206,A13,2026-12-30T21:52:37+09:00,Web search,site:city.ashiya.lg.jp 芦屋市 埋蔵文化財 包蔵地 照会,6,3200,6
+28206,B13,2026-12-30T21:52:37+09:00,Web search,"site:city.ashiya.lg.jp 芦屋市 ""埋蔵文化財"" 開発 事前協議 建築 指導要綱 事業者",6,3200,6
+28206,C13,2026-12-30T21:56:07+09:00,Web search,site:city.ashiya.lg.jp 芦屋市 埋蔵文化財 確認 事前協議 窓口 まちづくり課,6,3200,6
+28206,D13,2026-12-30T21:57:50+09:00,Web search,"site:city.ashiya.lg.jp ""埋蔵文化財"" 窓口 ファクス 照会 地図 変更",6,3200,6
+26367,A14,2026-12-30T21:52:38+09:00,Web search,site:vill.minamiyamashiro.lg.jp 南山城村 埋蔵文化財 包蔵地 照会,6,3200,6
+26367,B14,2026-12-30T21:52:38+09:00,Web search,"site:vill.minamiyamashiro.lg.jp 南山城村 ""埋蔵文化財"" 開発 事前協議 建築 指導要綱 事業者",6,3200,4
+26367,C14,2026-12-30T21:56:07+09:00,Web search,site:vill.minamiyamashiro.lg.jp 南山城村 教育委員会 埋蔵文化財 工事 届出,6,3200,6
+24341,A15,2026-12-30T21:52:38+09:00,Web search,site:town.komono.mie.jp 菰野町 埋蔵文化財 包蔵地 照会,6,3200,6
+24341,B15,2026-12-30T21:52:38+09:00,Web search,"site:town.komono.mie.jp 菰野町 ""埋蔵文化財"" 開発 事前協議 建築 指導要綱 事業者",6,3200,6
+24341,C15,2026-12-30T21:56:07+09:00,Web search,site:town.komono.mie.jp 菰野町 開発行為 事前協議 埋蔵文化財 事業者 町長,6,3200,6
+24341,D15,2026-12-30T21:57:50+09:00,Web search,"site:town.komono.mie.jp ""埋蔵文化財"" 工事 地図 照会 届出 事前協議 都市整備",6,3200,6
