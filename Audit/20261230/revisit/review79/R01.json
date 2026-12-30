@@ -1,0 +1,473 @@
+{
+ "baseline": "83c5b288e6ac01ab5272ede857659f647d1cd09d",
+ "parent": "83c5b288e6ac01ab5272ede857659f647d1cd09d",
+ "records": [
+  {
+   "uid": "03321",
+   "name": "紫波町",
+   "category": "形式差",
+   "reason": "メールアドレスの省略。D1 L115で照会方法と添付内容は同じ。電話のみ不可を併記推奨。",
+   "edit": "電話のみ不可を補足",
+   "governance": "積極的根拠なし",
+   "segments": [
+    [
+     null
+    ]
+   ],
+   "queries": [
+    {
+     "key": "a1",
+     "q": "site:town.shiwa.iwate.jp 紫波町 \"照会する際は下記様式へ必要\" 埋蔵文化財",
+     "at": "2026-12-30T13:38:21.032Z",
+     "hits": [
+      {
+       "rank": 1,
+       "title": "紫波町内における埋蔵文化財の取り扱いについて｜文化財｜生涯学習課｜組織から探す｜紫波町役場",
+       "url": "https://www.town.shiwa.iwate.jp/soshiki/5_1/2_4/3519.html/",
+       "ref": "turn376146348search0"
+      }
+     ]
+    }
+   ],
+   "documents": [
+    {
+     "id": "a1.1",
+     "url": "https://www.town.shiwa.iwate.jp/soshiki/5_1/2_4/3519.html/",
+     "title": "紫波町内における埋蔵文化財の取り扱いについて｜文化財｜生涯学習課｜組織から探す｜紫波町役場",
+     "at": "2026-12-30T13:38:21.321Z",
+     "format": "text/html",
+     "lines": 195,
+     "ref": "turn604618940view0"
+    }
+   ]
+  },
+  {
+   "uid": "04421",
+   "name": "大和町",
+   "category": "判定不能",
+   "reason": "登録先本文を取得できず。周辺資料では元の文言を検証できない。",
+   "edit": "保留",
+   "governance": "積極的根拠なし",
+   "segments": [
+    [
+     null
+    ]
+   ],
+   "queries": [
+    {
+     "key": "a2",
+     "q": "site:town.taiwa.miyagi.jp 大和町 \"埋蔵文化財\" 埋蔵文化財",
+     "at": "2026-12-30T13:38:21.034Z",
+     "hits": [
+      {
+       "rank": 1,
+       "title": "文化財保護／大和町",
+       "url": "https://www.town.taiwa.miyagi.jp/kanko_event/taiwa_kankojohosito/miru/4/1956.html",
+       "ref": "turn478768951search0"
+      },
+      {
+       "rank": 2,
+       "title": "2024\n　公民館・まほろばホール\n生涯学習課（担当）\n7 None | | | --- | ---",
+       "url": "https://www.town.taiwa.miyagi.jp/material/files/group/25/20240701.pdf#page=2",
+       "ref": "turn478768951search8"
+      },
+      {
+       "rank": 3,
+       "title": "令和8年度生涯学習課パートタイム会計年度任用職員募集情報／大和町",
+       "url": "https://www.town.taiwa.miyagi.jp/soshiki/shogaigakushu/bunkazai/4473.html",
+       "ref": "turn478768951search1"
+      },
+      {
+       "rank": 4,
+       "title": "Microsoft Word - ä„8t¦'„:Y²Ôáˆ˜¯fÒ²•SÜ©áßÆ.docx",
+       "url": "https://www.town.taiwa.miyagi.jp/material/files/group/25/R8bosyuuyoukou.pdf#page=1",
+       "ref": "turn478768951search9"
+      },
+      {
+       "rank": 5,
+       "title": "平成２６年第２回大和町議会定例会会議録",
+       "url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/557.pdf#page=55",
+       "ref": "turn478768951search10"
+      },
+      {
+       "rank": 6,
+       "title": "大和町予算特別委員会　２２・３・９",
+       "url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/2444.pdf#page=19",
+       "ref": "turn478768951search11"
+      }
+     ]
+    }
+   ],
+   "documents": [
+    {
+     "id": "a2.1",
+     "url": "https://www.town.taiwa.miyagi.jp/kanko_event/taiwa_kankojohosito/miru/4/1956.html",
+     "title": "文化財保護／大和町",
+     "at": "2026-12-30T13:38:21.426Z",
+     "format": "text/html",
+     "lines": 89,
+     "ref": "turn158331194view0"
+    }
+   ]
+  },
+  {
+   "uid": "06203",
+   "name": "鶴岡市",
+   "category": "判定不能",
+   "reason": "既存先及び再試行で本文不足。検索表示は判定根拠から除外。",
+   "edit": "保留",
+   "governance": "積極的根拠なし",
+   "segments": [
+    [
+     null
+    ]
+   ],
+   "queries": [
+    {
+     "key": "a3",
+     "q": "site:city.tsuruoka.yamagata.jp 鶴岡市 \"山形県遺跡地図\" 埋蔵文化財",
+     "at": "2026-12-30T13:38:21.034Z",
+     "hits": [
+      {
+       "rank": 1,
+       "title": "埋蔵文化財に関する手続きについて 鶴岡市",
+       "url": "https://www.city.tsuruoka.yamagata.jp/bunka/rekishi/maibun_HP.html",
+       "ref": "turn622262819search0"
+      },
+      {
+       "rank": 2,
+       "title": "物　件　調　書（物件番号：川代山-07）",
+       "url": "https://www.city.tsuruoka.yamagata.jp/shisei/shiyakusyo/zaisan/fudosan-baikyaku/kobushigaoka.files/butukentyoushoR7.7.pdf#page=2",
+       "ref": "turn622262819search1"
+      },
+      {
+       "rank": 3,
+       "title": "物　件　調　書（物件番号：鼠ヶ関-02）",
+       "url": "https://www.city.tsuruoka.yamagata.jp/shisei/shiyakusyo/zaisan/fudosan-baikyaku/atkikaku20160929.files/100-17.pdf#page=1",
+       "ref": "turn622262819search2"
+      }
+     ]
+    }
+   ],
+   "documents": [
+    {
+     "id": "a3.1",
+     "url": "https://www.city.tsuruoka.yamagata.jp/bunka/rekishi/maibun_HP.html",
+     "title": "埋蔵文化財に関する手続きについて 鶴岡市",
+     "at": "2026-12-30T13:38:21.374Z",
+     "format": null,
+     "lines": 0,
+     "ref": "turn858712636view0"
+    }
+   ]
+  },
+  {
+   "uid": "07202",
+   "name": "会津若松市",
+   "category": "判定不能",
+   "reason": "既存先及び再試行で本文不足。検索表示は判定根拠から除外。",
+   "edit": "保留",
+   "governance": "積極的根拠なし",
+   "segments": [
+    [
+     null
+    ]
+   ],
+   "queries": [
+    {
+     "key": "a4",
+     "q": "site:city.aizuwakamatsu.lg.jp 会津若松市 \"会津若松市内の埋蔵文化財包\" 埋蔵文化財",
+     "at": "2026-12-30T13:38:21.034Z",
+     "hits": []
+    }
+   ],
+   "documents": []
+  },
+  {
+   "uid": "08236",
+   "name": "小美玉市",
+   "category": "判定不能",
+   "reason": "登録先本文を取得できず。周辺資料では元の文言を検証できない。",
+   "edit": "保留",
+   "governance": "積極的根拠なし",
+   "segments": [
+    [
+     null
+    ]
+   ],
+   "queries": [
+    {
+     "key": "a5",
+     "q": "site:city.omitama.lg.jp 小美玉市 \"市内で土木工事\" 埋蔵文化財",
+     "at": "2026-12-30T13:38:22.307Z",
+     "hits": [
+      {
+       "rank": 1,
+       "title": "土木工事に伴う埋蔵文化財の照会について | 小美玉市公式ホームページ",
+       "url": "https://city.omitama.lg.jp/0968/info-0000011636-0.html",
+       "ref": "turn972841342search0"
+      },
+      {
+       "rank": 2,
+       "title": "土木工事に伴う埋蔵文化財の照会について | 小美玉市公式ホームページ",
+       "url": "https://minole.city.omitama.lg.jp/0968/info-0000011636-0.html",
+       "ref": "turn972841342search1"
+      },
+      {
+       "rank": 3,
+       "title": "土木工事に伴う埋蔵文化財の照会について | 小美玉市公式ホームページ",
+       "url": "https://lib.city.omitama.lg.jp/0968/info-0000011636-0.html",
+       "ref": "turn972841342search2"
+      }
+     ]
+    }
+   ],
+   "documents": [
+    {
+     "id": "a5.1",
+     "url": "https://city.omitama.lg.jp/0968/info-0000011636-0.html",
+     "title": "土木工事に伴う埋蔵文化財の照会について | 小美玉市公式ホームページ",
+     "at": "2026-12-30T13:38:22.672Z",
+     "format": null,
+     "lines": 0,
+     "ref": "turn739913808view0"
+    }
+   ]
+  },
+  {
+   "uid": "09301",
+   "name": "上三川町",
+   "category": "形式差",
+   "reason": "検索抄録の標識を除きD2に同文。出典を補強。",
+   "edit": "本文出典を追記",
+   "governance": "積極的根拠なし",
+   "segments": [
+    [
+     "D2 L14@P0-L16@P0"
+    ]
+   ],
+   "queries": [
+    {
+     "key": "a6",
+     "q": "site:town.kaminokawa.lg.jp 上三川町 \"周知の埋蔵文化財包蔵地の場\" 埋蔵文化財",
+     "at": "2026-12-30T13:38:22.308Z",
+     "hits": []
+    }
+   ],
+   "documents": []
+  },
+  {
+   "uid": "10522",
+   "name": "明和町",
+   "category": "形式差",
+   "reason": "D3 p.6 L164–169。右列の生涯学習課（中央公民館）が本文の行間に混入。左列と設計基準欄を復元すると一致。",
+   "edit": "表の担当列を補足",
+   "governance": "積極的根拠なし",
+   "segments": [
+    [
+     null
+    ]
+   ],
+   "queries": [
+    {
+     "key": "a7",
+     "q": "site:town.meiwa.gunma.jp 明和町 \"文化財の保護\" 埋蔵文化財",
+     "at": "2026-12-30T13:38:22.308Z",
+     "hits": [
+      {
+       "rank": 1,
+       "title": "明和町地域防災計画 \n【震災対策計画】",
+       "url": "https://www.town.meiwa.gunma.jp/material/files/group/2/30R5shinsai.pdf#page=4",
+       "ref": "turn763750626search0"
+      },
+      {
+       "rank": 2,
+       "title": "令和５年度 \n \n教育委員会点検・評価報告書 \n（令和４年度会計）",
+       "url": "https://www.town.meiwa.gunma.jp/material/files/group/12/R5_eng.pdf#page=17",
+       "ref": "turn763750626search1"
+      },
+      {
+       "rank": 3,
+       "title": "untitled",
+       "url": "https://www.town.meiwa.gunma.jp/material/files/group/5/dai3zikannkyokihonnkeikaku.pdf#page=28",
+       "ref": "turn763750626search2"
+      },
+      {
+       "rank": 4,
+       "title": "<table id=\"e1\">",
+       "url": "https://www.town.meiwa.gunma.jp/material/files/group/9/20221221_tochikaihatsusidouyoukou.pdf#page=6",
+       "ref": "turn763750626search3"
+      }
+     ]
+    }
+   ],
+   "documents": [
+    {
+     "id": "a7.1",
+     "url": "https://www.town.meiwa.gunma.jp/material/files/group/2/30R5shinsai.pdf#page=4",
+     "title": "明和町地域防災計画 \n【震災対策計画】",
+     "at": "2026-12-30T13:38:22.696Z",
+     "format": "application/pdf",
+     "lines": 217,
+     "ref": "turn153012560view0"
+    }
+   ]
+  },
+  {
+   "uid": "11100",
+   "name": "さいたま市",
+   "category": "形式差",
+   "reason": "中略の両側を同一ページで順に確認。",
+   "edit": "維持",
+   "governance": "積極的根拠なし",
+   "segments": [
+    [
+     "D2 L136-L136",
+     "D2 L140-L140"
+    ]
+   ],
+   "queries": [
+    {
+     "key": "a8",
+     "q": "site:city.saitama.lg.jp さいたま市 \"埋蔵文化財包蔵地内かどうか\" 埋蔵文化財",
+     "at": "2026-12-30T13:38:22.309Z",
+     "hits": [
+      {
+       "rank": 1,
+       "title": "さいたま市／埋蔵文化財に関する手続き",
+       "url": "https://www.city.saitama.lg.jp/004/005/006/005/p001993.html",
+       "ref": "turn239969953search0"
+      }
+     ]
+    }
+   ],
+   "documents": [
+    {
+     "id": "a8.1",
+     "url": "https://www.city.saitama.lg.jp/004/005/006/005/p001993.html",
+     "title": "さいたま市／埋蔵文化財に関する手続き",
+     "at": "2026-12-30T13:38:22.636Z",
+     "format": "text/html",
+     "lines": 221,
+     "ref": "turn128023252view0"
+    }
+   ]
+  },
+  {
+   "uid": "11217",
+   "name": "鴻巣市",
+   "category": "形式差",
+   "reason": "中略前後の3断片が順に一致。",
+   "edit": "維持",
+   "governance": "積極的根拠なし",
+   "segments": [
+    [
+     "D1 L74-L74",
+     "D1 L76-L76",
+     "D1 L81-L81"
+    ]
+   ],
+   "queries": [
+    {
+     "key": "a9",
+     "q": "site:city.kounosu.saitama.jp 鴻巣市 \"不明な点等がございましたら\" 埋蔵文化財",
+     "at": "2026-12-30T13:38:23.005Z",
+     "hits": [
+      {
+       "rank": 1,
+       "title": "埋蔵文化財包蔵地について - 教育委員会 - 鴻巣市公式ホームページ（生涯学習課）",
+       "url": "https://www.city.kounosu.saitama.jp/site/konosu-education/2368.html",
+       "ref": "turn341108408search0"
+      },
+      {
+       "rank": 2,
+       "title": "土砂等のたい積（埋立て、盛土）には許可が必要です - 鴻巣市公式ホームページ（環境課）",
+       "url": "https://www.city.kounosu.saitama.jp/page/32086.html",
+       "ref": "turn341108408search1"
+      },
+      {
+       "rank": 3,
+       "title": "リモート デスクトップ リダイレクト印刷ドキュメント",
+       "url": "https://www.city.kounosu.saitama.jp/uploaded/attachment/8187.pdf#page=59",
+       "ref": "turn341108408search4"
+      },
+      {
+       "rank": 4,
+       "title": "リモート デスクトップ リダイレクト印刷ドキュメント",
+       "url": "https://www.city.kounosu.saitama.jp/uploaded/attachment/8187.pdf#page=54",
+       "ref": "turn341108408search5"
+      },
+      {
+       "rank": 5,
+       "title": "# 保育施設入所に関するQ&A・令和8年9月入所受け入れ可能状況",
+       "url": "https://www.city.kounosu.saitama.jp/uploaded/attachment/29197.pdf#page=2",
+       "ref": "turn341108408search6"
+      },
+      {
+       "rank": 6,
+       "title": "保育コンシェルジュ便り ：。 鴻巣市役所保育課発行 ２０２５年度 第１号 None | 鴻巣市役所保育 |",
+       "url": "https://www.city.kounosu.saitama.jp/uploaded/attachment/22264.pdf#page=1",
+       "ref": "turn341108408search7"
+      }
+     ]
+    }
+   ],
+   "documents": [
+    {
+     "id": "a9.1",
+     "url": "https://www.city.kounosu.saitama.jp/site/konosu-education/2368.html",
+     "title": "埋蔵文化財包蔵地について - 教育委員会 - 鴻巣市公式ホームページ（生涯学習課）",
+     "at": "2026-12-30T13:38:23.434Z",
+     "format": "text/html",
+     "lines": 271,
+     "ref": "turn211713190view0"
+    }
+   ]
+  },
+  {
+   "uid": "12427",
+   "name": "長南町",
+   "category": "形式差",
+   "reason": "D1 L53・62・87の段落を連結したもの。段落境界を戻し、利用許諾の対象を分離。",
+   "edit": "段落分離",
+   "governance": "積極的根拠なし",
+   "segments": [
+    [
+     null
+    ]
+   ],
+   "queries": [
+    {
+     "key": "a10",
+     "q": "site:town.chonan.chiba.jp 長南町 \"下記の方法で長南町教育委員\" 埋蔵文化財",
+     "at": "2026-12-30T13:38:23.006Z",
+     "hits": [
+      {
+       "rank": 1,
+       "title": "長南町公式ホームページ",
+       "url": "https://www.town.chonan.chiba.jp/sangyou/kensetsu/22283/",
+       "ref": "turn516770382search0"
+      },
+      {
+       "rank": 2,
+       "title": "（５）募集等のスケジュール",
+       "url": "https://www.town.chonan.chiba.jp/wp-content/uploads/2022/12/cf6f860f81b67d4920785242466e0165.pdf#page=4",
+       "ref": "turn516770382search1"
+      }
+     ]
+    }
+   ],
+   "documents": [
+    {
+     "id": "a10.1",
+     "url": "https://www.town.chonan.chiba.jp/sangyou/kensetsu/22283/",
+     "title": "長南町公式ホームページ",
+     "at": "2026-12-30T13:38:23.321Z",
+     "format": "text/html",
+     "lines": 149,
+     "ref": "turn153435616view0"
+    }
+   ]
+  }
+ ]
+}
