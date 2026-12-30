@@ -1,0 +1,611 @@
+{
+ "baseline": "83c5b288e6ac01ab5272ede857659f647d1cd09d",
+ "parent": "eff0b756ecf6feea818a99124806f593524ccbba",
+ "records": [
+  {
+   "uid": "13228",
+   "name": "あきる野市",
+   "category": "判定不能",
+   "reason": "登録先本文を取得できず。周辺資料では元の文言を検証できない。",
+   "edit": "保留",
+   "governance": "積極的根拠なし",
+   "segments": [
+    [
+     null
+    ],
+    [
+     null
+    ],
+    [
+     null
+    ],
+    [
+     null
+    ],
+    [
+     null
+    ]
+   ],
+   "queries": [
+    {
+     "key": "a21",
+     "q": "site:city.akiruno.tokyo.jp あきる野市 \"住宅地図などの案内図をご用\" 埋蔵文化財",
+     "at": "2026-12-30T13:38:25.514Z",
+     "hits": [
+      {
+       "rank": 1,
+       "title": "埋蔵文化財発掘の届出について | あきる野市",
+       "url": "https://www.city.akiruno.tokyo.jp/0000000385.html",
+       "ref": "turn773430158search0"
+      }
+     ]
+    }
+   ],
+   "documents": [
+    {
+     "id": "a21.1",
+     "url": "https://www.city.akiruno.tokyo.jp/0000000385.html",
+     "title": "埋蔵文化財発掘の届出について | あきる野市",
+     "at": "2026-12-30T13:38:25.805Z",
+     "format": null,
+     "lines": 0,
+     "ref": "turn745482739view0"
+    }
+   ]
+  },
+  {
+   "uid": "13303",
+   "name": "瑞穂町",
+   "category": "判定不能",
+   "reason": "D1に郵送の明記あり。第2抜粋はFAQ検索表示のみで再確認。郵送の可否を否定する文は未確認。",
+   "edit": "郵送対応を追記",
+   "governance": "積極的根拠なし",
+   "segments": [
+    [
+     "D1 L91-L91"
+    ],
+    [
+     null
+    ]
+   ],
+   "queries": [
+    {
+     "key": "a22",
+     "q": "site:town.mizuho.tokyo.jp 瑞穂町 埋蔵文化財 郷土資料館 照会 郵送",
+     "at": "2026-12-30T13:38:25.514Z",
+     "hits": [
+      {
+       "rank": 1,
+       "title": "瑞穂町内の埋蔵文化財包蔵地（遺跡）とその照会 | 瑞穂町教育委員会ホームページ",
+       "url": "https://www.town.mizuho.tokyo.jp/kyoikuiinkai/culture/001/p002441.html",
+       "ref": "turn758804692search0"
+      },
+      {
+       "rank": 2,
+       "title": "埋蔵文化財の包蔵地に該当しているか調べたいのですが、どうすればいいですか？ | 瑞穂町ホームページ",
+       "url": "https://www.town.mizuho.tokyo.jp/question/005/010/p005461.html",
+       "ref": "turn758804692search1"
+      },
+      {
+       "rank": 3,
+       "title": "# 周知の埋蔵文化財包蔵地の取り扱いについて",
+       "url": "https://www.town.mizuho.tokyo.jp/kyoikuiinkai/culture/001/p002441_d/fil/shutinomaizoubuttu.pdf#page=1",
+       "ref": "turn758804692search12"
+      },
+      {
+       "rank": 4,
+       "title": "広報みずほ0607.eps",
+       "url": "https://www.town.mizuho.tokyo.jp/tyosei/015/001/p001596_d/fil/06_09_6.pdf#page=1",
+       "ref": "turn758804692search13"
+      },
+      {
+       "rank": 5,
+       "title": "組織 | 瑞穂町ホームページ",
+       "url": "https://www.town.mizuho.tokyo.jp/shozoku.html",
+       "ref": "turn758804692search2"
+      },
+      {
+       "rank": 6,
+       "title": "## 届出先\n\n瑞穂町郷土資料館「けやき館」\n\n〒190-1202　東京都西多摩郡瑞穂町大字駒形富士",
+       "url": "https://www.town.mizuho.tokyo.jp/kyoikuiinkai/culture/001/p002441_d/fil/shutinomaizoubuttu.pdf#page=2",
+       "ref": "turn758804692search14"
+      }
+     ]
+    },
+    {
+     "key": "b22",
+     "q": "site:town.mizuho.tokyo.jp \"ファクス\" 埋蔵文化財 照会 郵送",
+     "at": "2026-12-30T13:40:04.135Z",
+     "hits": [
+      {
+       "rank": 1,
+       "title": "埋蔵文化財の包蔵地に該当しているか調べたいのですが、どうすればいいですか？ | 瑞穂町ホームページ",
+       "url": "https://www.town.mizuho.tokyo.jp/question/005/010/p005461.html",
+       "ref": "turn144574054search0"
+      },
+      {
+       "rank": 2,
+       "title": "瑞穂町内の埋蔵文化財包蔵地（遺跡）とその照会 | 瑞穂町教育委員会ホームページ",
+       "url": "https://www.town.mizuho.tokyo.jp/kyoikuiinkai/culture/001/p002441.html",
+       "ref": "turn144574054search1"
+      },
+      {
+       "rank": 3,
+       "title": "組織 | 瑞穂町ホームページ",
+       "url": "https://www.town.mizuho.tokyo.jp/shozoku.html",
+       "ref": "turn144574054search2"
+      },
+      {
+       "rank": 4,
+       "title": "広報みずほ0607.eps",
+       "url": "https://www.town.mizuho.tokyo.jp/tyosei/015/001/p001596_d/fil/06_09_6.pdf#page=1",
+       "ref": "turn144574054search12"
+      },
+      {
+       "rank": 5,
+       "title": "郷土資料館の開館時間と休館日を教えてください。 | 瑞穂町ホームページ",
+       "url": "https://www.town.mizuho.tokyo.jp/question/005/010/p005459.html",
+       "ref": "turn144574054search3"
+      },
+      {
+       "rank": 6,
+       "title": "自然体験教室 自然とあそぼ 野鳥のオーナメント作り | 瑞穂町教育委員会ホームページ",
+       "url": "https://www.town.mizuho.tokyo.jp/kyoikuiinkai/culture/002/p011977.html",
+       "ref": "turn144574054search4"
+      }
+     ]
+    }
+   ],
+   "documents": [
+    {
+     "id": "a22.1",
+     "url": "https://www.town.mizuho.tokyo.jp/kyoikuiinkai/culture/001/p002441.html",
+     "title": "瑞穂町内の埋蔵文化財包蔵地（遺跡）とその照会 | 瑞穂町教育委員会ホームページ",
+     "at": "2026-12-30T13:38:25.948Z",
+     "format": null,
+     "lines": 0,
+     "ref": "turn104772926view0"
+    },
+    {
+     "id": "a22.2",
+     "url": "https://www.town.mizuho.tokyo.jp/question/005/010/p005461.html",
+     "title": "埋蔵文化財の包蔵地に該当しているか調べたいのですが、どうすればいいですか？ | 瑞穂町ホームページ",
+     "at": "2026-12-30T13:38:26.195Z",
+     "format": null,
+     "lines": 0,
+     "ref": "turn729655120view0"
+    },
+    {
+     "id": "a22.3",
+     "url": "https://www.town.mizuho.tokyo.jp/kyoikuiinkai/culture/001/p002441_d/fil/shutinomaizoubuttu.pdf#page=1",
+     "title": "# 周知の埋蔵文化財包蔵地の取り扱いについて",
+     "at": "2026-12-30T13:38:26.439Z",
+     "format": null,
+     "lines": 0,
+     "ref": "turn365859290view0"
+    },
+    {
+     "id": "b22.1",
+     "url": "https://www.town.mizuho.tokyo.jp/question/005/010/p005461.html",
+     "title": "埋蔵文化財の包蔵地に該当しているか調べたいのですが、どうすればいいですか？ | 瑞穂町ホームページ",
+     "at": "2026-12-30T13:40:13.025Z",
+     "format": null,
+     "lines": 0,
+     "ref": "turn651431845view0"
+    },
+    {
+     "id": "b22.2",
+     "url": "https://www.town.mizuho.tokyo.jp/kyoikuiinkai/culture/001/p002441.html",
+     "title": "瑞穂町内の埋蔵文化財包蔵地（遺跡）とその照会 | 瑞穂町教育委員会ホームページ",
+     "at": "2026-12-30T13:40:13.025Z",
+     "format": null,
+     "lines": 0,
+     "ref": "turn679373211view0"
+    }
+   ]
+  },
+  {
+   "uid": "13361",
+   "name": "大島町",
+   "category": "判定不能",
+   "reason": "登録先本文を取得できず。周辺資料では元の文言を検証できない。",
+   "edit": "保留",
+   "governance": "積極的根拠なし",
+   "segments": [
+    [
+     null
+    ],
+    [
+     null
+    ]
+   ],
+   "queries": [
+    {
+     "key": "a23",
+     "q": "site:town.oshima.tokyo.jp 大島町 \"地域によっては\" 埋蔵文化財",
+     "at": "2026-12-30T13:38:25.515Z",
+     "hits": [
+      {
+       "rank": 1,
+       "title": "宅地開発等並びに中高層建築物の建設に関する指導要綱",
+       "url": "https://www.town.oshima.tokyo.jp/reiki_int/reiki_honbun/g156RG00000441.html",
+       "ref": "turn699058290search0"
+      },
+      {
+       "rank": 2,
+       "title": "りキレイじゃない時がある。町でボランティアの日をつくって、地域ごとに各団体等に呼びかけて清掃活動等行うのはどうか。地域によっては花を植えたりとか、コミュニケーションの形成の場にもなるし、それ",
+       "url": "https://www.town.oshima.tokyo.jp/uploaded/attachment/2227.pdf#page=5",
+       "ref": "turn699058290search1"
+      },
+      {
+       "rank": 3,
+       "title": "# こんな時はどこに相談したらいいの？",
+       "url": "https://www.town.oshima.tokyo.jp/uploaded/attachment/898.pdf#page=10",
+       "ref": "turn699058290search2"
+      }
+     ]
+    }
+   ],
+   "documents": [
+    {
+     "id": "a23.1",
+     "url": "https://www.town.oshima.tokyo.jp/reiki_int/reiki_honbun/g156RG00000441.html",
+     "title": "宅地開発等並びに中高層建築物の建設に関する指導要綱",
+     "at": "2026-12-30T13:38:25.934Z",
+     "format": null,
+     "lines": 0,
+     "ref": "turn334280780view0"
+    }
+   ]
+  },
+  {
+   "uid": "13381",
+   "name": "三宅村",
+   "category": "判定不能",
+   "reason": "登録先本文を取得できず。周辺資料では元の文言を検証できない。",
+   "edit": "保留",
+   "governance": "積極的根拠なし",
+   "segments": [
+    [
+     null
+    ],
+    [
+     null
+    ]
+   ],
+   "queries": [
+    {
+     "key": "a24",
+     "q": "site:vill.miyake.tokyo.jp 三宅村 \"埋蔵文化財については\" 埋蔵文化財",
+     "at": "2026-12-30T13:38:25.515Z",
+     "hits": [
+      {
+       "rank": 1,
+       "title": "三宅村土地開発指導要綱",
+       "url": "https://www.vill.miyake.tokyo.jp/gyousei/reiki/reiki_honbun/g160RG00000295.html",
+       "ref": "turn849955807search0"
+      }
+     ]
+    }
+   ],
+   "documents": [
+    {
+     "id": "a24.1",
+     "url": "https://www.vill.miyake.tokyo.jp/gyousei/reiki/reiki_honbun/g160RG00000295.html",
+     "title": "三宅村土地開発指導要綱",
+     "at": "2026-12-30T13:38:25.805Z",
+     "format": null,
+     "lines": 0,
+     "ref": "turn163952319view0"
+    }
+   ]
+  },
+  {
+   "uid": "14130",
+   "name": "川崎市",
+   "category": "形式差",
+   "reason": "外部リンク表示と中略。両断片が同一行で一致。",
+   "edit": "維持",
+   "governance": "積極的根拠なし",
+   "segments": [
+    [
+     "D2 L241-L241",
+     "D2 L241-L241"
+    ]
+   ],
+   "queries": [
+    {
+     "key": "a25",
+     "q": "site:city.kawasaki.jp 川崎市 \"川崎市都市計画インターネッ\" 埋蔵文化財",
+     "at": "2026-12-30T13:38:26.668Z",
+     "hits": [
+      {
+       "rank": 1,
+       "title": "川崎市教育委員会 : 照会の仕方",
+       "url": "https://www.city.kawasaki.jp/880/page/0000033878.html",
+       "ref": "turn288459683search0"
+      },
+      {
+       "rank": 2,
+       "title": "川崎市 : 川崎市都市計画情報インターネット提供サービス",
+       "url": "https://www.city.kawasaki.jp/500/page/0000002354.html",
+       "ref": "turn288459683search1"
+      },
+      {
+       "rank": 3,
+       "title": "川崎市 : 用途地域等の都市計画情報をインターネットで知りたい。",
+       "url": "https://www.city.kawasaki.jp/templates/faq/500/0000011517.html",
+       "ref": "turn288459683search2"
+      },
+      {
+       "rank": 4,
+       "title": "川崎市 : 都市計画総括図",
+       "url": "https://www.city.kawasaki.jp/500/page/0000008535.html",
+       "ref": "turn288459683search3"
+      },
+      {
+       "rank": 5,
+       "title": "令和５年度第２回川崎市社会教育委員会議 定例会",
+       "url": "https://www.city.kawasaki.jp/880/cmsfiles/contents/0000144/144105/R5-2shiryo.pdf#page=11",
+       "ref": "turn288459683search12"
+      },
+      {
+       "rank": 6,
+       "title": "# 5　既成市街地の属性情報・境界線の見方",
+       "url": "https://www.city.kawasaki.jp/templates/faq/cmsfiles/contents/0000011/11812/kakuninhouhou.pdf#page=2",
+       "ref": "turn288459683search13"
+      }
+     ]
+    }
+   ],
+   "documents": [
+    {
+     "id": "a25.1",
+     "url": "https://www.city.kawasaki.jp/880/page/0000033878.html",
+     "title": "川崎市教育委員会 : 照会の仕方",
+     "at": "2026-12-30T13:38:26.988Z",
+     "format": "text/html",
+     "lines": 347,
+     "ref": "turn871477295view0"
+    }
+   ]
+  },
+  {
+   "uid": "14383",
+   "name": "真鶴町",
+   "category": "形式差",
+   "reason": "2023年5月広報p.3画像の「GIS上」「検索ができます」に対する「上」「が」の転記漏れ。掲載表のまちづくり情報に埋蔵文化財あり。意味は同一。",
+   "edit": "転記修正",
+   "governance": "積極的根拠なし",
+   "segments": [
+    [
+     null
+    ],
+    [
+     null
+    ]
+   ],
+   "prior_screenshot": {
+    "at": "2026-12-30T13:41:24.441Z",
+    "page": 3,
+    "ok": true
+   },
+   "queries": [
+    {
+     "key": "a26",
+     "q": "site:town.manazuru.kanagawa.jp 真鶴町 \"町が保有している情報を\" 埋蔵文化財",
+     "at": "2026-12-30T13:38:26.668Z",
+     "hits": [
+      {
+       "rank": 1,
+       "title": "# トピックス\n\n## 公開型GIS「幸せをつくる真鶴時間マップ」の運用を開始しました\n\n問い合わせ",
+       "url": "https://www.town.manazuru.kanagawa.jp/material/files/group/28/20230501_kouhou.pdf#page=3",
+       "ref": "turn367458531search0"
+      }
+     ]
+    },
+    {
+     "key": "b26",
+     "q": "site:town.manazuru.kanagawa.jp GIS \"埋蔵文化財\" 情報 公開 真鶴町",
+     "at": "2026-12-30T13:40:04.136Z",
+     "hits": [
+      {
+       "rank": 1,
+       "title": "# トピックス\n\n## 公開型GIS「幸せをつくる真鶴時間マップ」の運用を開始しました\n\n問い合わせ",
+       "url": "https://www.town.manazuru.kanagawa.jp/material/files/group/28/20230501_kouhou.pdf#page=3",
+       "ref": "turn907133999search0"
+      },
+      {
+       "rank": 2,
+       "title": "（3）\n\n## 文化財保護の歩み\n\n近年、社会の変化は、私たちの生活にさまざまな影響を及ぼしています",
+       "url": "https://www.town.manazuru.kanagawa.jp/material/files/group/36/bunkazai1.pdf#page=3",
+       "ref": "turn907133999search1"
+      },
+      {
+       "rank": 3,
+       "title": "¶m.î\u000f0î³üÉ.xls",
+       "url": "https://www.town.manazuru.kanagawa.jp/material/files/group/30/syumoku.pdf#page=8",
+       "ref": "turn907133999search2"
+      }
+     ]
+    }
+   ],
+   "documents": [
+    {
+     "id": "a26.1",
+     "url": "https://www.town.manazuru.kanagawa.jp/material/files/group/28/20230501_kouhou.pdf#page=3",
+     "title": "# トピックス\n\n## 公開型GIS「幸せをつくる真鶴時間マップ」の運用を開始しました\n\n問い合わせ",
+     "at": "2026-12-30T13:38:26.992Z",
+     "format": "application/pdf",
+     "lines": 375,
+     "ref": "turn579991552view0"
+    },
+    {
+     "id": "b26.1",
+     "url": "https://www.town.manazuru.kanagawa.jp/material/files/group/28/20230501_kouhou.pdf#page=3",
+     "title": "# トピックス\n\n## 公開型GIS「幸せをつくる真鶴時間マップ」の運用を開始しました\n\n問い合わせ",
+     "at": "2026-12-30T13:40:13.025Z",
+     "format": "application/pdf",
+     "lines": 375,
+     "ref": "turn723743619view0",
+     "screenshot": {
+      "at": "2026-12-30T13:40:41.670Z",
+      "page": 3,
+      "ok": false
+     }
+    }
+   ]
+  },
+  {
+   "uid": "17000",
+   "name": "石川県",
+   "category": "判定不能",
+   "reason": "登録先本文を取得できず。周辺資料では元の文言を検証できない。",
+   "edit": "保留",
+   "governance": "積極的根拠なし",
+   "segments": [
+    [
+     null
+    ]
+   ],
+   "queries": [
+    {
+     "key": "a27",
+     "q": "site:bunkazainavi.pref.ishikawa.lg.jp 石川県 \"サービスです\" 埋蔵文化財",
+     "at": "2026-12-30T13:38:26.668Z",
+     "hits": [
+      {
+       "rank": 1,
+       "title": "いしかわ文化財ナビ 利用規約",
+       "url": "https://www.bunkazainavi.pref.ishikawa.lg.jp/detail",
+       "ref": "turn190646409search0"
+      },
+      {
+       "rank": 2,
+       "title": "いしかわ文化財ナビ トップページ",
+       "url": "https://www.bunkazainavi.pref.ishikawa.lg.jp/",
+       "ref": "turn190646409search1"
+      },
+      {
+       "rank": 3,
+       "title": "いしかわ文化財ナビ 検索結果",
+       "url": "https://www.bunkazainavi.pref.ishikawa.lg.jp/result",
+       "ref": "turn190646409search2"
+      }
+     ]
+    }
+   ],
+   "documents": [
+    {
+     "id": "a27.1",
+     "url": "https://www.bunkazainavi.pref.ishikawa.lg.jp/detail",
+     "title": "いしかわ文化財ナビ 利用規約",
+     "at": "2026-12-30T13:38:27.013Z",
+     "format": null,
+     "lines": 0,
+     "ref": "turn507735456view0"
+    }
+   ]
+  },
+  {
+   "uid": "18207",
+   "name": "鯖江市",
+   "category": "判定不能",
+   "reason": "登録先本文を取得できず。周辺資料では元の文言を検証できない。",
+   "edit": "保留",
+   "governance": "積極的根拠なし",
+   "segments": [
+    [
+     null
+    ]
+   ],
+   "queries": [
+    {
+     "key": "a28",
+     "q": "site:city.sabae.fukui.jp 鯖江市 \"工事範囲の分かる地図をご用\" 埋蔵文化財",
+     "at": "2026-12-30T13:38:26.669Z",
+     "hits": [
+      {
+       "rank": 1,
+       "title": "埋蔵文化財関係の手続き – めがねのまちさばえ 鯖江市",
+       "url": "https://www3.city.sabae.fukui.jp/kosodate_kyoiku/manabenoyakata/bunkazai/Maizoubunkazai.html",
+       "ref": "turn929613072search0"
+      }
+     ]
+    }
+   ],
+   "documents": [
+    {
+     "id": "a28.1",
+     "url": "https://www3.city.sabae.fukui.jp/kosodate_kyoiku/manabenoyakata/bunkazai/Maizoubunkazai.html",
+     "title": "埋蔵文化財関係の手続き – めがねのまちさばえ 鯖江市",
+     "at": "2026-12-30T13:38:27.019Z",
+     "format": null,
+     "lines": 0,
+     "ref": "turn207936334view0"
+    }
+   ]
+  },
+  {
+   "uid": "19209",
+   "name": "北杜市",
+   "category": "判定不能",
+   "reason": "既存先及び再試行で本文不足。検索表示は判定根拠から除外。",
+   "edit": "保留",
+   "governance": "積極的根拠なし",
+   "segments": [
+    [
+     null
+    ]
+   ],
+   "queries": [
+    {
+     "key": "a29",
+     "q": "site:city.hokuto.lg.jp 北杜市 \"みなさまが土木工事を計画\" 埋蔵文化財",
+     "at": "2026-12-30T13:38:27.340Z",
+     "hits": [
+      {
+       "rank": 1,
+       "title": "埋蔵文化財の照会について（お願い） - 山梨県北杜市公式サイト",
+       "url": "https://www.city.hokuto.lg.jp/docs/1582.html",
+       "ref": "turn273879090search0"
+      }
+     ]
+    }
+   ],
+   "documents": [
+    {
+     "id": "a29.1",
+     "url": "https://www.city.hokuto.lg.jp/docs/1582.html",
+     "title": "埋蔵文化財の照会について（お願い） - 山梨県北杜市公式サイト",
+     "at": "2026-12-30T13:38:27.638Z",
+     "format": null,
+     "lines": 0,
+     "ref": "turn406144954view0"
+    }
+   ]
+  },
+  {
+   "uid": "19422",
+   "name": "道志村",
+   "category": "判定不能",
+   "reason": "既存先及び再試行で本文不足。検索表示は判定根拠から除外。",
+   "edit": "保留",
+   "governance": "積極的根拠なし",
+   "segments": [
+    [
+     null
+    ]
+   ],
+   "queries": [
+    {
+     "key": "a30",
+     "q": "site:vill.doshi.lg.jp 道志村 \"開発区域内の文化財の有無を\" 埋蔵文化財",
+     "at": "2026-12-30T13:38:27.340Z",
+     "hits": []
+    }
+   ],
+   "documents": []
+  }
+ ]
+}
