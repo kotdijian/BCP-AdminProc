@@ -2,7 +2,7 @@
 import csv,json,statistics as stats
 from collections import Counter
 from pathlib import Path
-from classify_text import inputs
+from classify_text import inputs,HOLD
 def read(p):
     with open(p,encoding='utf-8-sig',newline='') as f:return list(csv.DictReader(f))
 def write(p,rows):
@@ -21,6 +21,7 @@ def dataset():
     tasks=read('TASKS.csv')
     assert len(tasks)==len({r['uid'] for r in tasks}) and set(meta)==set(items)
     hold={r['uid']:r['group'] for r in tasks if r['status']!='done'}
+    assert hold==HOLD, '台帳と保留UIDが不一致'
     n={u:sum(t['kind']=='excerpt' and bool(t['text'].strip()) for t in ps) for u,ps in items.items()}
     assert {u for u in items if not n[u]}=={r['uid'] for r in tasks if r['outcome']!='collected'}
     return items,hashes,meta,hold,n

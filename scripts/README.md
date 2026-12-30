@@ -1,6 +1,6 @@
 # 資料の収集・集計・再分類
 
-Python 3.11の標準ライブラリで集計・分類を実行する。リポジトリのルートから、空の作業ディレクトリを出力先として指定する。
+Python 3.11以降の標準ライブラリで集計・分類を実行する。リポジトリのルートから、空の作業ディレクトリを出力先として指定する。
 
 ```sh
 git rev-parse HEAD
@@ -9,7 +9,10 @@ python scripts/test_classify_text.py
 python scripts/classify_text.py TextExamples --output run1
 python scripts/classify_text.py TextExamples --output run2
 diff -qr run1 run2
+python scripts/verify_classification.py
 ```
+
+最後の検証コマンドはリポジトリの Analysis を対象に、入力・出力のハッシュ、UID、件数、明細の引用位置、保留の除外を検査する。再生成した出力を更新するときは、従前の判定・集計を保存してから、生成したファイルを Analysis に配置して検証する。
 
 収録状況の集計は TextExamples、TASKS.csv、旧抜粋の照合台帳を読み、Analysis の source_status.csv、source_status_by_prefecture.csv、status_breakdown.csv を再生成する。分類は TextExamples と classify_text.py のみを使用する。対象外UIDはコードの HOLD に固定し、台帳更新時は両者を照合する。出力先を省略すると入力検査だけを行う。結果ファイルの定義は [Analysis](../Analysis/README.md) を参照。
 

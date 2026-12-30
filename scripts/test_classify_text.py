@@ -18,4 +18,20 @@ class TestRules(unittest.TestCase):
         self.assertEqual(a,testrow(s))
         self.assertEqual([(x['code'],x['strength']) for x in a['details']],[('A2',1),('B2',3)])
         self.assertTrue(all(s[x['start']:x['end']]==x['evidence'] for x in a['details']))
+    def test_false_positives(self):
+        for text,expected in [
+            ('開発する土地が遺跡の範囲内であるかどうかを教育委員会へお問い合わせください','A2'),
+            ('工事中に遺物が出土した場合は必ず連絡してください','D'),
+            ('地図を添付の上、メールまたは窓口で照会してください','D'),
+            ('工事前の事前協議が必要な場合がありますので、開発前にご相談ください','A2'),
+            ('事業地が包蔵地に該当する場合には届出が必要です','D')]:
+            with self.subTest(text=text):
+                self.assertEqual(testrow(text)['details'][0]['code'],expected)
+        self.assertEqual(testrow('協議が必要ですので、工事前にお問い合わせください')['strength'],2)
+    def test_exclusions(self):
+        from classify_text import HOLD
+        for u in HOLD:
+            self.assertEqual(classify(u,[])['group'],'')
+            self.assertEqual(classify(u,[])['strength'],'')
+        self.assertEqual(classify('01234',[])['group'],'U')
 if __name__=='__main__':unittest.main()

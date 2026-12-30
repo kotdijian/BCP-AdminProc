@@ -1,57 +1,29 @@
-# Analysis — 判定・分析データ
+# 集計表と再分類データ
 
-[ルートREADME](../README.md)の分類定義・判定手順に従う。資料本文は[TextExamples](../TextExamples/README.md)、出典・観測情報は[SourceMetadata](../SourceMetadata/README.md)、行政属性は[AdminMetadata](../AdminMetadata/README.md)を正本とし、UIDまたはsource_idで参照する。分析結果は資料データとは独立して更新する。
+[収録統計](source_status.csv) ｜ [全国の類型](classification_summary.csv) ｜ [代表類型と強度](class_strength_summary.csv) ｜ [自治体別判定](classification.csv) ｜ [判定根拠](classification_details.csv) ｜ [実行方法](../scripts/README.md)
 
-## ファイル構成
+## 収録状態の集計
 
-| ファイル | データの単位・件数 |
-| --- | --- |
-| classification.csv | 1,788自治体ごとの代表判定、旧分類・留保を含む |
-| classification_matrix.csv | 細分×強度の判定例、10細分 |
-| prefecture_agreement.csv | 県内一致度H・県市町村一致度P、47都道府県 |
-| designated_city_quadrants.csv | 政令指定市の四象限、20市 |
-| classification_summary.csv | 既存の類型別集計、6区分 |
-| subclass_strength_summary.csv | 既存の細分×代表強度集計、10細分 |
-| agreement_summary.csv | H・Pの高／非高／保留、2行 |
-| quadrant_summary.csv | 政令指定市の観測値／条件つき評価、2行 |
-| sensitivity_analysis.csv | 閾値別の既存感度分析、4行 |
-| historical/ | 初期分類の詳細・地域別集計・旧資料の解釈／設計・旧集計の残余セルと式 |
+- source_status.csv は全国、都道府県、市区町村計、政令指定市、特別区、その他の市町村（市町村行）の集計。市区町村計は下位3行の小計。source_status_by_prefecture.csv は都道府県自身を除く域内の市区町村。
+- collected は非空の原文抜粋がある自治体。coverage_pct は総数に対する百分率。uncollected は no_excerpt（確認範囲で採録なし）と held（未解決）の合計。eligible は総数から held を除いた分類対象。過去資料と関連資料も収録数には含める。
+- single、multiple は抜粋が1件、複数件の自治体数。mean、median、minimum、maximum、population_sd は収録自治体当たりの抜粋数の平均、中央値、最小、最大、母標準偏差。
+- status_breakdown.csv は追跡台帳、旧抜粋の照合、抜粋の時点を別母集団で集計。母数が異なる行を合算しない。
 
-2026-12-28時点の分類集計は、市区町村1,732件（島嶼部9町村を除外）を対象とする。2026-12-29に資料行9件を追加したが、類型・強度は未判定であり、既存集計を再計算していない。都道府県47件は別の分析対象。政令指定市の扱い、欠測、判読条件による評価保留は元の集計値を保持する。新規分析や仮説検証は今回行っていない。
+## 判定の読み方
 
-## classification.csv
+[分類定義](../README.md)に基づく規則判定。原文を人が全件判定した正解データではない。原文にない前後関係や省略された要請の対象は復元しない。特に短い見出し、断片、表、否定、手続案内と照会の併記では判定が変わり得る。
 
-| フィールド | 内容 |
-| --- | --- |
-| uid, analysis_id | 自治体UID、代表判定ID（UID-A0001）。将来の条件別判定を追加する場合は別IDを付す |
-| class, subclass | 新大分類A〜D+U、新細分（複合細分表記を保持）。島嶼部9町村の未判定は空欄 |
-| wording_strength | 0〜3またはNA（判定不能）。追加9町村の未判定は空欄 |
-| subclass_strength_label | 既存の細分×代表強度ラベル。都道府県では元記録にないため空欄 |
-| rationale_caveats, classification_process | 判定根拠・留保、判定工程または都道府県の判定区分 |
-| legacy_class, legacy_strength, legacy_summary | 旧定義による判定・要旨。新定義のB/C、強度0等と混同しない |
-| collected_source_id, additional_check_source_id | SourceMetadataのsource_idへの参照 |
-| legacy_table, legacy_row | 移行時の表識別子・行位置 |
+| status | 意味 |
+|---|---|
+| hold | 収集保留。類型・強度は空欄。分母から除く |
+| no_excerpt | 採録なし。U、強度NA。照会不要とは解釈しない |
+| auto | 機械判定。規則上の留保に該当しない |
+| review | 機械判定に留保あり。類型別集計には含む。reason と明細を確認する |
 
-Uは必要な資料を確認できていないという分類であり、分類未実施とは区別する。NAは照会文言の強さを評価できない状態であって、0（選択・情報提供）とは異なる。複数条件の個別強度は再検証が必要。
-
-## 比較・集計ファイル
-
-- prefecture_agreement.csv：uid（都道府県）、prefecture_name、prefecture_class・prefecture_strength（県の細分・代表強度）、n_total_excluding_designated_cities（指定市除外分母）、n_a〜n_u（件数）、n_interpretable（A〜Cの判読数）、coverage_rate（判読率）、modal_class・modal_share_h（最頻類型・県内最頻比率H）、pair_agreement（ペア一致度）、within_h_observed・within_h_evaluation（県内一致度の観測判定・評価）、n_agree_with_prefecture・agreement_p（県との一致数・率P）、p_lower / p_upper、prefecture_municipality_observed・prefecture_municipality_evaluation（県市町村一致観測判定・評価）、n_designated_cities、prefecture_designated_city_agreement、quadrant_observed / quadrant_evaluation、h_lower / h_upper、class_and_strength_agreement、caveats。比率は0〜1の既存値。
-- designated_city_quadrants.csv：UID（政令指定市）とprefecture_uid、都道府県名・指定市名、city_class・city_strength、prefecture_class・prefecture_strength、prefecture_municipality_agreement_p、municipality_coverage_rate、prefecture_municipality_observed・prefecture_municipality_evaluation、prefecture_city_agreement、quadrant_observed・quadrant_evaluation、prefecture_modal_class、city_modal_class_agreement、rationale_and_source（根拠・追加確認URLの元記録）。
-- classification_matrix.csv：subclass、definition、strength_3〜strength_0、strength_na。判定用の模式例であり件数ではない。
-- 各summary.csvは既存の対応する集計ブロックを長方形のCSVへ分離したもの。scope / metric / subclass（対象）、definition（集計定義）、各n_*（件数）、coverage_rate、caveats、strength_*（強度別件数）等。sensitivity_analysis.csvのthresholdは高判定の閾値（0〜1）、h_* / p_*は評価件数。
-
-## historical/
-
-| ファイル | 内容 |
-| --- | --- |
-| legacy_classification_details.csv | 自治体別旧分類、旧強度、要請・事業者／行政の判断範囲、要旨、留保 |
-| national_prefecture_comparison.csv | 旧47都道府県比較の集計部分と全体・地域集計行（UID空欄） |
-| tokyo_summary.csv, capital_7_summary.csv | 初期の東京都・首都圏7県集計 |
-| legal_and_policy_notes.csv, legal_note_links.csv | 法令・県方針の解釈、評価、調査設計と関連リンク。資料の出典レコードはSourceMetadata/reference_documents.csv |
-| mixed_table_cells.csv | 複数の表が混在していた旧集計・判定方法・調査注記の値を legacy_table、legacy_row、legacy_column、value で保存。独立したCSVにした集計ブロックの原配置も一部重複保持 |
-| formulas.csv | 旧集計表の970式を履歴として保存。旧セル参照を含む実行用でない記録。先頭の等号を外した式文字列（legacy_formula_expression） |
-
-旧定義と新定義は異なる。履歴の集計結果を現在の分類の件数と混用しない。旧レイアウトの書式は移行せず、セルの値・式の文字列を台帳として保持する。資料への内部参照は本リポジトリ内の参照に置き換えた。
-
-判定表・集計は将来の再調査・再計算に備えて独立にバージョン管理し、使用した資料コミットと判定基準を記録する。
+- classification.csv は1自治体1行。class は代表類型、subclass は代表類型内の細分、wording_strength は代表強度。observed_strengths は代表類型内の数値強度を縦棒で列挙。複数強度がある場合、代表値はNAとし明細を保持する。強度0は選択、NAは単一の強度を割り当てられないことを示す。
+- classification_details.csv は判定に用いた文と細分の組。uidでJSONを特定し、paragraph（1始まり。資料名や注記を含めた段落配列）、start、end（0始まり、終端を含まない）を使って原文を復元できる。source_id と url は段落に明示された場合のみ出力。自動分類に使える文がない場合、明細は生じない。
+- 開発一般の要請と特定条件の併記はAを主とし、Bを明細に残す。Bと地図利用が併存すればBを優先する。一般要請と自己確認の明示的な選択が競合した場合はDで留保する。地図を閲覧できることだけでは要請を取り消さない。C・Dと、収録があるUは全件を確認対象にする。
+- classification_summary.csv と classification_by_prefecture.csv は代表類型の集計。class_strength_summary.csv は代表類型×代表強度で各自治体を1回だけ数える。
+- subclass_strength_summary.csv はA・Bの細分と強度の各組に同じ自治体を1回ずつ計上。C・D・Uは代表判定を集計する。複数条件のため細分別の合計は自治体数と一致しない。classification_matrix.csv は判定例。
+- manifest.json は入力JSON・コード・出力CSVのSHA-256、Unicode版、保留UIDを記録する。分類の入力は TextExamples とコード内の対象外リスト。旧判定、行政属性、観測表による補完は行わない。
+- [旧版](historical/pre_reclassification/) の一致度、四象限、感度分析は旧判定に基づく。現行の再分類結果に結合しない。
