@@ -1,0 +1,8 @@
+axis,n,equal,unequal,agreement_pct,kappa,weight
+class,1362,937,425,68.796,0.495637,nominal
+sub_union,625,265,360,42.4,0.19567,nominal
+sub_both,349,265,84,75.931,0.46736,nominal
+sub_same_class,294,265,29,90.136,0.738225,nominal
+strength,1362,964,398,70.778,0.556262,nominal
+numeric_both,601,550,51,91.514,0.791139,linear
+all,1362,765,597,56.167,0.448302,nominal

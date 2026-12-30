@@ -35,3 +35,5 @@
 [5項目のアブレーション分析](ablation/README.md)で改修項目別の寄与と相互作用を確認できる。
 
 [一般条件と限定条件の優先規則の検証](validation_scope/README.md)に、現行版との比較と新規標本の参照判定を収録する。
+
+[PythonとLLMの全国比較](llm_comparison/README.md)に一致度、分類間のクロス表、研究者用標本の抽出設計を収録する。
