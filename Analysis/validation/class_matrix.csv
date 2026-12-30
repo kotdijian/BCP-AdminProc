@@ -1,0 +1,11 @@
+scope,axis,old,new_A,new_B,new_C,new_D,new_U
+paired,class,A,252,8,0,201,7
+paired,class,B,24,54,6,81,2
+paired,class,C,6,2,33,46,0
+paired,class,D,9,1,3,430,9
+paired,class,U,10,2,1,165,409
+fixed,class,A,249,8,0,187,1
+fixed,class,B,22,52,6,74,0
+fixed,class,C,6,2,33,41,0
+fixed,class,D,6,0,3,409,6
+fixed,class,U,0,0,0,3,1

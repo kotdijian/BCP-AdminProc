@@ -27,3 +27,5 @@
 - subclass_strength_summary.csv はA・Bの細分と強度の各組に同じ自治体を1回ずつ計上。C・D・Uは代表判定を集計する。複数条件のため細分別の合計は自治体数と一致しない。classification_matrix.csv は判定例。
 - manifest.json は入力JSON・コード・出力CSVのSHA-256、Unicode版、保留UIDを記録する。分類の入力は TextExamples とコード内の対象外リスト。旧判定、行政属性、観測表による補完は行わない。
 - [旧版](historical/pre_reclassification/) の一致度、四象限、感度分析は旧判定に基づく。現行の再分類結果に結合しない。
+
+[前回分類との比較検証](validation/README.md)には、同じ原文での一致度・類型遷移と、旧入力での再実行結果を収録する。
