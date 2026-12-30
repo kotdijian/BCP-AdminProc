@@ -59,3 +59,5 @@ python scripts/test_llm_comparison.py
 ```sh
 python scripts/review_llm.py /tmp/bcp-review /tmp/researcher.csv
 ```
+
+[協力者15名の担当割り当てと登録手順](assignment.md)
