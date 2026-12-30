@@ -1,0 +1,1102 @@
+{
+ "parent": "fa9c609f6edb4c6330fd0b733e2b6e5af178793b",
+ "records": [
+  {
+   "uid": "06203",
+   "name": "鶴岡市",
+   "queries": [
+    {
+     "q": "site:city.tsuruoka.yamagata.jp 鶴岡市 \"埋蔵文化財\" 遺跡 地図 文化財保護課 事前照会 手続き",
+     "at": "2026-12-30T13:27:48.813Z",
+     "hits": [
+      {
+       "key": "Q1.1",
+       "title": "埋蔵文化財に関する手続きについて 鶴岡市",
+       "url": "https://www.city.tsuruoka.yamagata.jp/bunka/rekishi/maibun_HP.html",
+       "rank": 1,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.2",
+       "title": "令和６年度進行管理・評価シート",
+       "url": "https://www.city.tsuruoka.yamagata.jp/seibi/rekishitekifuti/rekisikeikakunintei.files/R6_sinntyokuhyouka.pdf#page=17",
+       "rank": 2,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.3",
+       "title": "第６章 保存（保存管理）",
+       "url": "https://www.city.tsuruoka.yamagata.jp/bunka/rekishi/matsugaoka_plan.files/chapter6.7.8.9.10.11.12.pdf#page=74",
+       "rank": 3,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.4",
+       "title": "鶴岡市歴史的風致維持向上計画 目次",
+       "url": "https://www.city.tsuruoka.yamagata.jp/seibi/rekishitekifuti/rekisikeikakunintei.files/rekimachi202003.pdf#page=207",
+       "rank": 4,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.5",
+       "title": "第６章 保存（保存管理）",
+       "url": "https://www.city.tsuruoka.yamagata.jp/bunka/rekishi/matsugaoka_plan.files/chapter6.7.8.9.10.11.12.pdf#page=76",
+       "rank": 5,
+       "topic": true,
+       "official_domain": true
+      }
+     ],
+     "status": "返却"
+    }
+   ],
+   "documents": [
+    {
+     "k": "D1",
+     "url": "https://www.city.tsuruoka.yamagata.jp/bunka/rekishi/maibun_HP.html",
+     "via": "retry_find",
+     "find": "埋蔵文化財",
+     "lineno": null,
+     "at": "2026-12-30T13:27:49.135Z",
+     "format": "",
+     "title": "",
+     "lines": 0,
+     "hits": [],
+     "status": "取得不能",
+     "anchor": "",
+     "truncated": false,
+     "locator": "",
+     "department_hint": "",
+     "date_hint": "",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false
+    }
+   ],
+   "review": "追加経路でも照会に関する直接の根拠を確認できず。現行性は保留。"
+  },
+  {
+   "uid": "07202",
+   "name": "会津若松市",
+   "queries": [
+    {
+     "q": "site:city.aizuwakamatsu.lg.jp 会津若松市 \"埋蔵文化財\" 遺跡 地図 文化財保護課 事前照会 手続き",
+     "at": "2026-12-30T13:27:48.814Z",
+     "hits": [
+      {
+       "key": "Q1.1",
+       "title": "会津若松市内の埋蔵文化財包蔵地がウェブサイトで確認できるようになりました！ | 会津若松市",
+       "url": "https://bsdi.city.aizuwakamatsu.lg.jp/docs/2025042200025/",
+       "rank": 1,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.2",
+       "title": "文化財に関する申請書式 | 会津若松市",
+       "url": "https://www.city.aizuwakamatsu.lg.jp/docs/2013020400031/",
+       "rank": 2,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.3",
+       "title": "（5）本事業用地及び周辺道路等整備に係る特有の条件",
+       "url": "https://www.city.aizuwakamatsu.lg.jp/docs/2023102000028/file_contents/suijun.pdf#page=18",
+       "rank": 3,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.4",
+       "title": "政策分野5 生涯学習 <table id=\"e1\"> <tr><th>施策番号</th><th>①",
+       "url": "https://www.city.aizuwakamatsu.lg.jp/docs/2013032800041/file_contents/reiwa7actionplan_2in1.pdf#page=5",
+       "rank": 4,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.5",
+       "title": "# 発掘調査～地下に眠る遺跡の記録～",
+       "url": "https://www.city.aizuwakamatsu.lg.jp/docs/2015100200029/file_contents/dayori32.pdf#page=3",
+       "rank": 5,
+       "topic": true,
+       "official_domain": true
+      }
+     ],
+     "status": "返却"
+    }
+   ],
+   "documents": [
+    {
+     "k": "D1",
+     "url": "https://bsdi.city.aizuwakamatsu.lg.jp/docs/2025042200025/",
+     "via": "retry_find",
+     "find": "埋蔵文化財",
+     "lineno": null,
+     "at": "2026-12-30T13:27:49.180Z",
+     "format": "",
+     "title": "",
+     "lines": 0,
+     "hits": [],
+     "status": "取得不能",
+     "anchor": "",
+     "truncated": false,
+     "locator": "",
+     "department_hint": "",
+     "date_hint": "",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false
+    },
+    {
+     "k": "D2",
+     "url": "https://www.city.aizuwakamatsu.lg.jp/docs/2013020400031/",
+     "via": "Q1.2",
+     "find": "",
+     "lineno": null,
+     "at": "2026-12-30T13:27:49.409Z",
+     "format": "",
+     "title": "",
+     "lines": 0,
+     "hits": [],
+     "status": "取得不能",
+     "anchor": "",
+     "truncated": false,
+     "locator": "",
+     "department_hint": "",
+     "date_hint": "",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false
+    },
+    {
+     "k": "D3",
+     "url": "https://www.city.aizuwakamatsu.lg.jp/docs/2015100200029/file_contents/dayori32.pdf#page=3",
+     "via": "Q1.5",
+     "find": "",
+     "lineno": null,
+     "at": "2026-12-30T13:27:49.738Z",
+     "format": "",
+     "title": "",
+     "lines": 0,
+     "hits": [],
+     "status": "取得不能",
+     "anchor": "",
+     "truncated": false,
+     "locator": "",
+     "department_hint": "",
+     "date_hint": "",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false
+    }
+   ],
+   "review": "追加経路でも照会に関する直接の根拠を確認できず。現行性は保留。"
+  },
+  {
+   "uid": "13201",
+   "name": "八王子市",
+   "queries": [
+    {
+     "q": "site:city.hachioji.tokyo.jp 八王子市 \"埋蔵文化財\" 遺跡 地図 文化財保護課 事前照会 手続き",
+     "at": "2026-12-30T13:27:48.815Z",
+     "hits": [
+      {
+       "key": "Q1.1",
+       "title": "埋蔵文化財のお問合せ｜八王子市公式ホームページ",
+       "url": "https://www.city.hachioji.tokyo.jp/kankobunka/003/004/p005199.html",
+       "rank": 1,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.2",
+       "title": "文化財課｜八王子市公式ホームページ",
+       "url": "https://www.city.hachioji.tokyo.jp/999/007/p006303.html",
+       "rank": 2,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.3",
+       "title": "# Ⅲ 文化財研究報告",
+       "url": "https://www.city.hachioji.tokyo.jp/kankobunka/003/006/p030914_d/fil/bunkazai_nenpo14.pdf#page=49",
+       "rank": 3,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.4",
+       "title": "八王子市文化財年報 第18 号 令和6 年度（2024 年度） 八王子市教育委員会",
+       "url": "https://www.city.hachioji.tokyo.jp/kankobunka/003/006/p030914_d/fil/bunkazai_nenpo18.pdf#page=12",
+       "rank": 4,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.5",
+       "title": "お問い合わせ｜八王子市公式ホームページ",
+       "url": "https://www.city.hachioji.tokyo.jp/inquiry/mailform320400_000054.html?PAGE_NO=7266",
+       "rank": 5,
+       "topic": true,
+       "official_domain": true
+      }
+     ],
+     "status": "返却"
+    }
+   ],
+   "documents": [
+    {
+     "k": "D1",
+     "url": "https://www.city.hachioji.tokyo.jp/kankobunka/003/004/p005199.html",
+     "via": "retry_find",
+     "find": "埋蔵文化財",
+     "lineno": null,
+     "at": "2026-12-30T13:27:49.168Z",
+     "format": "",
+     "title": "",
+     "lines": 0,
+     "hits": [],
+     "status": "取得不能",
+     "anchor": "",
+     "truncated": false,
+     "locator": "",
+     "department_hint": "",
+     "date_hint": "",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false
+    },
+    {
+     "k": "D2",
+     "url": "https://www.city.hachioji.tokyo.jp/kankobunka/003/006/p030914_d/fil/bunkazai_nenpo14.pdf#page=49",
+     "via": "Q1.3",
+     "find": "",
+     "lineno": null,
+     "at": "2026-12-30T13:27:49.420Z",
+     "format": "application/pdf",
+     "title": "",
+     "lines": 263,
+     "hits": [],
+     "status": "部分本文",
+     "anchor": "",
+     "truncated": false,
+     "locator": "",
+     "department_hint": "令和元年度文化財課事業について",
+     "date_hint": "１ 組織（令和 2 年（2020 年）3 月 31 日現在）",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false
+    },
+    {
+     "k": "D3",
+     "url": "https://www.city.hachioji.tokyo.jp/kurashi/kyoiku/002/011/p027306_d/fil/kyouikushisetsu.pdf#page=1",
+     "via": "prior_Q2.4",
+     "find": "",
+     "lineno": null,
+     "at": "2026-12-30T13:27:49.803Z",
+     "format": "application/pdf",
+     "title": "Ⅲ 個別施策の評価",
+     "lines": 378,
+     "hits": [],
+     "status": "部分本文",
+     "anchor": "",
+     "truncated": false,
+     "locator": "",
+     "department_hint": "教育委員会所管施設の概要",
+     "date_hint": "平成28年4月1日現在",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false
+    },
+    {
+     "k": "D4",
+     "url": "https://www.city.hachioji.tokyo.jp/kurashi/kyoiku/002/011/p027306_d/fil/kyouikushisetsu.pdf#page=1",
+     "via": "prior_Q2.4",
+     "find": "",
+     "lineno": null,
+     "at": "2026-12-30T13:27:50.079Z",
+     "format": "application/pdf",
+     "title": "Ⅲ 個別施策の評価",
+     "lines": 378,
+     "hits": [],
+     "status": "部分本文",
+     "anchor": "",
+     "truncated": false,
+     "locator": "",
+     "department_hint": "教育委員会所管施設の概要",
+     "date_hint": "平成28年4月1日現在",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false
+    }
+   ],
+   "review": "市教委資料・年報等の部分取得。計画段階の窓口確認の現行性を裏付ける本文は未確認。"
+  },
+  {
+   "uid": "13211",
+   "name": "小平市",
+   "queries": [
+    {
+     "q": "site:city.kodaira.lg.jp 小平市 \"埋蔵文化財\" 遺跡 地図 文化財保護課 事前照会 手続き",
+     "at": "2026-12-30T13:27:50.346Z",
+     "hits": [
+      {
+       "key": "Q1.1",
+       "title": "埋蔵文化財包蔵地の照会について｜東京都小平市公式ホームページ",
+       "url": "https://www.city.kodaira.lg.jp/kurashi/083/083577.html",
+       "rank": 1,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.2",
+       "title": "各課の紹介｜東京都小平市公式ホームページ",
+       "url": "https://www.city.kodaira.lg.jp/kurashi/070/070007.html",
+       "rank": 2,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.3",
+       "title": "各課の紹介｜東京都小平市公式ホームページ",
+       "url": "https://www.city.kodaira.lg.jp/sections/",
+       "rank": 3,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.4",
+       "title": "こだいら地図情報システムのご紹介｜東京都小平市公式ホームページ",
+       "url": "https://www.city.kodaira.lg.jp/kurashi/126/126589.html",
+       "rank": 4,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.5",
+       "title": "国史跡鈴木遺跡保存活用計画",
+       "url": "https://www.city.kodaira.lg.jp/kurashi/files/105526/105526/att_0000001.pdf#page=34",
+       "rank": 5,
+       "topic": true,
+       "official_domain": true
+      }
+     ],
+     "status": "返却"
+    }
+   ],
+   "documents": [
+    {
+     "k": "D1",
+     "url": "https://www.city.kodaira.lg.jp/kurashi/083/083577.html",
+     "via": "retry_find",
+     "find": "埋蔵文化財",
+     "lineno": null,
+     "at": "2026-12-30T13:27:50.720Z",
+     "format": "",
+     "title": "",
+     "lines": 0,
+     "hits": [],
+     "status": "取得不能",
+     "anchor": "",
+     "truncated": false,
+     "locator": "",
+     "department_hint": "",
+     "date_hint": "",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false
+    },
+    {
+     "k": "D2",
+     "url": "https://www.city.kodaira.tokyo.jp/faq/083/083611.html",
+     "via": "retry_find",
+     "find": "埋蔵文化財",
+     "lineno": null,
+     "at": "2026-12-30T13:27:51.056Z",
+     "format": "",
+     "title": "",
+     "lines": 0,
+     "hits": [],
+     "status": "取得不能",
+     "anchor": "",
+     "truncated": false,
+     "locator": "",
+     "department_hint": "",
+     "date_hint": "",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false
+    },
+    {
+     "k": "D3",
+     "url": "https://www.city.kodaira.lg.jp/kurashi/files/105526/105526/att_0000001.pdf#page=34",
+     "via": "Q1.5",
+     "find": "",
+     "lineno": null,
+     "at": "2026-12-30T13:27:51.339Z",
+     "format": "",
+     "title": "",
+     "lines": 0,
+     "hits": [],
+     "status": "取得不能",
+     "anchor": "",
+     "truncated": false,
+     "locator": "",
+     "department_hint": "",
+     "date_hint": "",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false
+    }
+   ],
+   "review": "追加経路でも照会に関する直接の根拠を確認できず。現行性は保留。"
+  },
+  {
+   "uid": "13224",
+   "name": "多摩市",
+   "queries": [
+    {
+     "q": "site:city.tama.lg.jp 多摩市 \"埋蔵文化財\" 遺跡 地図 文化財保護課 事前照会 手続き",
+     "at": "2026-12-30T13:27:50.347Z",
+     "hits": [
+      {
+       "key": "Q1.1",
+       "title": "埋蔵文化財｜多摩市公式ホームページ",
+       "url": "https://www.city.tama.lg.jp/shisei/gyouseiiinkai/kyouiku/1010752/1017408.html",
+       "rank": 1,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.2",
+       "title": "埋蔵文化財｜多摩市公式ホームページ",
+       "url": "https://www.city.tama.lg.jp/kenkofukushi/1008238/1008143/1004084.html",
+       "rank": 2,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.3",
+       "title": "④埋蔵文化財包蔵地について",
+       "url": "https://www.city.tama.lg.jp/_res/projects/default_project/_page_/001/017/262/tokubetuiinkaihoukokusyo.pdf#page=83",
+       "rank": 3,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.4",
+       "title": "## ④埋蔵文化財包蔵地について",
+       "url": "https://www.city.tama.lg.jp/_res/projects/default_project/_page_/001/016/102/kihonkeikaku2.pdf#page=39",
+       "rank": 4,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.5",
+       "title": "地域のミュージアム｜多摩市公式ホームページ",
+       "url": "https://www.city.tama.lg.jp/kurashi/machi/tamacenter/1012187/index.html",
+       "rank": 5,
+       "topic": true,
+       "official_domain": true
+      }
+     ],
+     "status": "返却"
+    }
+   ],
+   "documents": [
+    {
+     "k": "D1",
+     "url": "https://www.city.tama.lg.jp/shisei/gyouseiiinkai/kyouiku/1010752/1017408.html",
+     "via": "retry_find",
+     "find": "埋蔵文化財",
+     "lineno": null,
+     "at": "2026-12-30T13:27:50.783Z",
+     "format": "",
+     "title": "",
+     "lines": 0,
+     "hits": [],
+     "status": "取得不能",
+     "anchor": "",
+     "truncated": false,
+     "locator": "",
+     "department_hint": "",
+     "date_hint": "",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false
+    },
+    {
+     "k": "D2",
+     "url": "https://www.city.tama.lg.jp/kenkofukushi/1008238/1008143/1004084.html",
+     "via": "Q1.2",
+     "find": "",
+     "lineno": null,
+     "at": "2026-12-30T13:27:51.039Z",
+     "format": "text/html",
+     "title": "埋蔵文化財｜多摩市公式ホームページ",
+     "lines": 91,
+     "hits": [
+      1
+     ],
+     "status": "部分本文",
+     "anchor": "* 〖埋蔵文化財発掘届〗電子申請お問い合わせフォーム（外部リンク）†logoform.jp",
+     "truncated": false,
+     "locator": "",
+     "department_hint": "教育振興課 文化財係",
+     "date_hint": "ページ番号1004084　 更新日 2026年12月18日",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false
+    },
+    {
+     "k": "D3",
+     "url": "https://www.city.tama.lg.jp/_res/projects/default_project/_page_/001/016/102/kihonkeikaku2.pdf#page=39",
+     "via": "Q1.4",
+     "find": "",
+     "lineno": null,
+     "at": "2026-12-30T13:27:52.693Z",
+     "format": "",
+     "title": "",
+     "lines": 0,
+     "hits": [],
+     "status": "取得不能",
+     "anchor": "",
+     "truncated": false,
+     "locator": "",
+     "department_hint": "",
+     "date_hint": "",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false
+    }
+   ],
+   "review": "D2教育振興課文化財係2026-12-18更新。市GIS公開に伴うLoGo照会終了の旧文一致。発掘届の電子申請フォームは別用途。"
+  },
+  {
+   "uid": "19209",
+   "name": "北杜市",
+   "queries": [
+    {
+     "q": "site:city.hokuto.lg.jp 北杜市 \"埋蔵文化財\" 遺跡 地図 文化財保護課 事前照会 手続き",
+     "at": "2026-12-30T13:27:50.348Z",
+     "hits": [
+      {
+       "key": "Q1.1",
+       "title": "埋蔵文化財（書式ダウンロード） - 山梨県北杜市公式サイト",
+       "url": "https://www.city.hokuto.lg.jp/docs/1234.html",
+       "rank": 1,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.2",
+       "title": "埋蔵文化財の照会について（お願い） - 山梨県北杜市公式サイト",
+       "url": "https://www.city.hokuto.lg.jp/docs/1582.html",
+       "rank": 2,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.3",
+       "title": "教育委員会 学術課 - 山梨県北杜市公式サイト",
+       "url": "https://www.city.hokuto.lg.jp/life/soshiki/dep/kyouiku/gakujyutu/",
+       "rank": 3,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.4",
+       "title": "教育委員会 学術課 - 山梨県北杜市公式サイト",
+       "url": "https://www.city.hokuto.lg.jp/life/soshiki/dep/kyouiku/gakujyutu/index.p4.html",
+       "rank": 4,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.5",
+       "title": "都市計画・用途地域・建築制限等のご案内 - 山梨県北杜市公式サイト",
+       "url": "https://www.city.hokuto.lg.jp/docs/1028.html",
+       "rank": 5,
+       "topic": true,
+       "official_domain": true
+      }
+     ],
+     "status": "返却"
+    }
+   ],
+   "documents": [
+    {
+     "k": "D1",
+     "url": "https://www.city.hokuto.lg.jp/docs/1582.html",
+     "via": "retry_find",
+     "find": "埋蔵文化財",
+     "lineno": null,
+     "at": "2026-12-30T13:27:50.774Z",
+     "format": "",
+     "title": "",
+     "lines": 0,
+     "hits": [],
+     "status": "取得不能",
+     "anchor": "",
+     "truncated": false,
+     "locator": "",
+     "department_hint": "",
+     "date_hint": "",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false
+    }
+   ],
+   "review": "追加経路でも照会に関する直接の根拠を確認できず。現行性は保留。"
+  },
+  {
+   "uid": "19422",
+   "name": "道志村",
+   "queries": [
+    {
+     "q": "site:vill.doshi.lg.jp 道志村 \"埋蔵文化財\" 遺跡 地図 文化財保護課 事前照会 手続き",
+     "at": "2026-12-30T13:27:52.979Z",
+     "hits": [],
+     "status": "0件"
+    }
+   ],
+   "documents": [
+    {
+     "k": "D1",
+     "url": "https://www1.g-reiki.net/doshi/reiki_honbun/e655RG00000282.html",
+     "via": "retry_find",
+     "find": "埋蔵文化財",
+     "lineno": null,
+     "at": "2026-12-30T13:27:53.297Z",
+     "format": "",
+     "title": "",
+     "lines": 0,
+     "hits": [],
+     "status": "取得不能",
+     "anchor": "",
+     "truncated": false,
+     "locator": "",
+     "department_hint": "",
+     "date_hint": "",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false
+    }
+   ],
+   "review": "追加経路でも照会に関する直接の根拠を確認できず。現行性は保留。"
+  },
+  {
+   "uid": "28204",
+   "name": "西宮市",
+   "queries": [
+    {
+     "q": "site:city.nishinomiya.lg.jp 西宮市 \"埋蔵文化財\" 遺跡 地図 文化財保護課 事前照会 手続き",
+     "at": "2026-12-30T13:27:52.979Z",
+     "hits": [
+      {
+       "key": "Q1.1",
+       "title": "開発事業等における埋蔵文化財の取扱い等について｜西宮市ホームページ",
+       "url": "https://www.city.nishinomiya.lg.jp/jigyoshajoho/kenchiku/toshikeikaku/bunkazaihogo/maizobunka.html",
+       "rank": 1,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.2",
+       "title": "文化財の保護｜西宮市ホームページ",
+       "url": "https://www.city.nishinomiya.lg.jp/bunka/rekishitobunkazai/bunkazai/hogo_katsuyou/bunkazai-hogo.html",
+       "rank": 2,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.3",
+       "title": "西宮市立郷土資料館の販売図書一覧｜西宮市ホームページ",
+       "url": "https://www.city.nishinomiya.lg.jp/bunka/rekishitobunkazai/ritsukyodoshiryokan/kyodo-kankobutsu/kyodo-hanbai.html",
+       "rank": 3,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.4",
+       "title": "要綱集（文化財課）｜西宮市ホームページ",
+       "url": "https://www.city.nishinomiya.lg.jp/shisei/jorei/yoko/sangyobunka/bunkazai_yokoshu.html",
+       "rank": 4,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.5",
+       "title": "西宮市文化財資料｜西宮市ホームページ",
+       "url": "https://www.city.nishinomiya.lg.jp/bunka/rekishitobunkazai/bunkazai/kankoubutsu/bunkazaishiryo.html",
+       "rank": 5,
+       "topic": true,
+       "official_domain": true
+      }
+     ],
+     "status": "返却"
+    }
+   ],
+   "documents": [
+    {
+     "k": "D1",
+     "url": "https://www.city.nishinomiya.lg.jp/jigyoshajoho/kenchiku/toshikeikaku/bunkazaihogo/maizobunka.html",
+     "via": "retry_find",
+     "find": "埋蔵文化財",
+     "lineno": null,
+     "at": "2026-12-30T13:27:53.280Z",
+     "format": "",
+     "title": "",
+     "lines": 0,
+     "hits": [],
+     "status": "取得不能",
+     "anchor": "",
+     "truncated": false,
+     "locator": "",
+     "department_hint": "",
+     "date_hint": "",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false
+    },
+    {
+     "k": "D2",
+     "url": "https://www.city.nishinomiya.lg.jp/shisei/jorei/yoko/sangyobunka/bunkazai_yokoshu.html",
+     "via": "Q1.4",
+     "find": "",
+     "lineno": null,
+     "at": "2026-12-30T13:27:53.552Z",
+     "format": "",
+     "title": "",
+     "lines": 0,
+     "hits": [],
+     "status": "取得不能",
+     "anchor": "",
+     "truncated": false,
+     "locator": "",
+     "department_hint": "",
+     "date_hint": "",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false
+    },
+    {
+     "k": "D3",
+     "url": "https://www.city.nishinomiya.lg.jp/bunka/rekishitobunkazai/bunkazai/kankoubutsu/bunkazaishiryo.html",
+     "via": "Q1.5",
+     "find": "",
+     "lineno": null,
+     "at": "2026-12-30T13:27:53.802Z",
+     "format": "",
+     "title": "",
+     "lines": 0,
+     "hits": [],
+     "status": "取得不能",
+     "anchor": "",
+     "truncated": false,
+     "locator": "",
+     "department_hint": "",
+     "date_hint": "",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false
+    }
+   ],
+   "review": "追加経路でも照会に関する直接の根拠を確認できず。現行性は保留。"
+  },
+  {
+   "uid": "28226",
+   "name": "淡路市",
+   "queries": [
+    {
+     "q": "site:city.awaji.hyogo.jp 淡路市 \"埋蔵文化財\" 遺跡 地図 文化財保護課 事前照会 手続き",
+     "at": "2026-12-30T13:27:52.980Z",
+     "hits": [
+      {
+       "key": "Q1.1",
+       "title": "開発事業に関する埋蔵文化財取扱いの手続きについて - 淡路市ホームページ",
+       "url": "https://www.city.awaji.hyogo.jp/soshiki/shakai/26118.html",
+       "rank": 1,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.2",
+       "title": "社会教育課 - 淡路市ホームページ",
+       "url": "https://www.city.awaji.hyogo.jp/soshiki/shakai/",
+       "rank": 2,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.3",
+       "title": "教育委員会 教育部 - 淡路市ホームページ",
+       "url": "https://www.city.awaji.hyogo.jp/soshiki/13.html",
+       "rank": 3,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.4",
+       "title": "# 開札結果表 **入札に付した事項** 淡教埋第27号 令和５年度 柳沢東地区遺跡埋蔵文化",
+       "url": "https://www.city.awaji.hyogo.jp/uploaded/attachment/37092.pdf#page=11",
+       "rank": 4,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.5",
+       "title": "áfY,3÷_b‰-Pœh?lh(?_20250425.xlsx",
+       "url": "https://www.city.awaji.hyogo.jp/uploaded/attachment/42138.pdf#page=15",
+       "rank": 5,
+       "topic": true,
+       "official_domain": true
+      }
+     ],
+     "status": "返却"
+    }
+   ],
+   "documents": [
+    {
+     "k": "D1",
+     "url": "https://www.city.awaji.hyogo.jp/soshiki/shakai/26118.html",
+     "via": "retry_find",
+     "find": "埋蔵文化財",
+     "lineno": null,
+     "at": "2026-12-30T13:27:53.669Z",
+     "format": "",
+     "title": "",
+     "lines": 0,
+     "hits": [],
+     "status": "取得不能",
+     "anchor": "",
+     "truncated": false,
+     "locator": "",
+     "department_hint": "",
+     "date_hint": "",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false
+    },
+    {
+     "k": "D2",
+     "url": "https://www.city.awaji.hyogo.jp/uploaded/attachment/37092.pdf#page=11",
+     "via": "Q1.4",
+     "find": "",
+     "lineno": null,
+     "at": "2026-12-30T13:27:53.958Z",
+     "format": "",
+     "title": "",
+     "lines": 0,
+     "hits": [],
+     "status": "取得不能",
+     "anchor": "",
+     "truncated": false,
+     "locator": "",
+     "department_hint": "",
+     "date_hint": "",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false
+    }
+   ],
+   "review": "追加経路でも照会に関する直接の根拠を確認できず。現行性は保留。"
+  },
+  {
+   "uid": "45208",
+   "name": "西都市",
+   "queries": [
+    {
+     "q": "site:city.saito.lg.jp 西都市 \"埋蔵文化財\" 遺跡 地図 文化財保護課 事前照会 手続き",
+     "at": "2026-12-30T13:27:59.520Z",
+     "hits": [
+      {
+       "key": "Q1.1",
+       "title": "西都市内埋蔵文化財包蔵地照会申請書",
+       "url": "https://www.city.saito.lg.jp/saito_houzouchishoukai.pdf#page=1",
+       "rank": 1,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.2",
+       "title": "西都市内埋蔵文化財包蔵地照会申請書",
+       "url": "https://www.city.saito.lg.jp/saito_houzouchishoukai.pdf#page=2",
+       "rank": 2,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.3",
+       "title": "〖埋蔵文化財〗開発・土木工事等に伴う埋蔵文化財の行政手続きについて | 西都市",
+       "url": "https://www.city.saito.lg.jp/organization/shakai-kyouiku-ka/post_1223",
+       "rank": 3,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.4",
+       "title": "西都市における埋蔵文化財事務手続きの流れ",
+       "url": "https://www.city.saito.lg.jp/maibunjimu_flow.pdf#page=1",
+       "rank": 4,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.5",
+       "title": "試掘・確認調査承諾書 下記所有地にかかる埋蔵文化財の試掘・確認調査を承諾します。 令和 年 月 日",
+       "url": "https://www.city.saito.lg.jp/shikutsukakunin-shodakusho.pdf#page=1",
+       "rank": 5,
+       "topic": true,
+       "official_domain": true
+      }
+     ],
+     "status": "返却"
+    }
+   ],
+   "documents": [
+    {
+     "k": "D1",
+     "url": "https://www.city.saito.lg.jp/kanko_bunka/museum/post_1223.html",
+     "via": "retry_find",
+     "find": "埋蔵文化財",
+     "lineno": null,
+     "at": "2026-12-30T13:27:59.915Z",
+     "format": "",
+     "title": "",
+     "lines": 0,
+     "hits": [],
+     "status": "取得不能",
+     "anchor": "",
+     "truncated": false,
+     "locator": "",
+     "department_hint": "",
+     "date_hint": "",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false
+    },
+    {
+     "k": "D2",
+     "url": "https://www.city.saito.lg.jp/organization/shakai-kyouiku-ka/post_1223",
+     "via": "Q1.3",
+     "find": "",
+     "lineno": null,
+     "at": "2026-12-30T13:28:00.190Z",
+     "format": "text/html",
+     "title": "〖埋蔵文化財〗開発・土木工事等に伴う埋蔵文化財の行政手続きについて | 西都市",
+     "lines": 66,
+     "hits": [
+      1
+     ],
+     "status": "部分本文",
+     "anchor": "開発予定地が包蔵地に該当するかどうかを照会される際は、その予定地の位置図(住宅地図等、縮尺率２千分の１程度)を必ず添えて申請してください。",
+     "truncated": false,
+     "locator": "L19",
+     "department_hint": "社会教育課",
+     "date_hint": "",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false
+    },
+    {
+     "k": "D3",
+     "url": "https://www.city.saito.lg.jp/maibunjimu_flow.pdf#page=1",
+     "via": "Q1.4",
+     "find": "",
+     "lineno": null,
+     "at": "2026-12-30T13:28:01.309Z",
+     "format": "",
+     "title": "",
+     "lines": 0,
+     "hits": [],
+     "status": "取得不能",
+     "anchor": "",
+     "truncated": false,
+     "locator": "",
+     "department_hint": "",
+     "date_hint": "",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false
+    },
+    {
+     "k": "D4",
+     "url": "https://www.city.saito.lg.jp/kanko_bunka/bunkazai/post_1223.html",
+     "via": "prior_Q1.4",
+     "find": "",
+     "lineno": null,
+     "at": "2026-12-30T13:28:02.184Z",
+     "format": "text/html",
+     "title": "〖埋蔵文化財〗開発・土木工事等に伴う埋蔵文化財の行政手続きについて | 宮崎県西都市",
+     "lines": 172,
+     "hits": [
+      1
+     ],
+     "status": "部分本文",
+     "anchor": "開発予定地が包蔵地に該当するかどうかを照会される際は、その 予定地の位置図(住宅地図等、縮尺率２千分の１程度)を必ず添えて申請してください。",
+     "truncated": false,
+     "locator": "L141",
+     "department_hint": "社会教育課",
+     "date_hint": "更新日：2024年08月22日",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false
+    },
+    {
+     "k": "D5",
+     "url": "https://www.city.saito.lg.jp/kanko_bunka/bunkazai/post_1223.html",
+     "via": "prior_Q2.1",
+     "find": "",
+     "lineno": null,
+     "at": "2026-12-30T13:28:03.202Z",
+     "format": "",
+     "title": "",
+     "lines": 0,
+     "hits": [],
+     "status": "取得不能",
+     "anchor": "",
+     "truncated": false,
+     "locator": "",
+     "department_hint": "",
+     "date_hint": "",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false
+    }
+   ],
+   "review": "社会教育課D2とD4（2024-08-22更新）で旧文一致。施工時の確認調査に先立ち、該否照会は約1/2000位置図必須、持参・郵送・FAX等。"
+  }
+ ]
+}
