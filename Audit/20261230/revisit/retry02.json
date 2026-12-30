@@ -1,0 +1,218 @@
+{
+ "parent": "e3208d6f3a27d4b0192c51a3092bfcb5d8adfcab",
+ "records": [
+  {
+   "uid": "03208",
+   "name": "遠野市",
+   "queries": [
+    {
+     "q": "site:city.tono.iwate.jp 遠野市 \"埋蔵文化財\" 遺跡 地図 文化財保護課 事前照会 手続き",
+     "at": "2026-12-30T13:28:43.577Z",
+     "hits": [
+      {
+       "key": "Q1.1",
+       "title": "文化財・遠野遺産 - 遠野市",
+       "url": "https://www.city.tono.iwate.jp/index.cfm/48%2C0%2C303%2Chtml",
+       "rank": 1,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.2",
+       "title": "遠野市 - 建築確認申請について",
+       "url": "https://www.city.tono.iwate.jp/handlers/printcontent.cfm?ContentID=28043&EntryCode=4359&GroupID=45&ThisPageURL=https%3A%2F%2Fwww.city.tono.iwate.jp%2Findex.cfm%2F45%2C28043%2C249%2C484%2Chtml",
+       "rank": 2,
+       "topic": true,
+       "official_domain": true
+      }
+     ],
+     "status": "返却"
+    }
+   ],
+   "documents": [
+    {
+     "k": "D1",
+     "url": "https://www.city.tono.iwate.jp/index.cfm/45%2C28043%2C249%2C484%2Chtml",
+     "via": "retry_find",
+     "find": "埋蔵文化財",
+     "lineno": null,
+     "at": "2026-12-30T13:28:43.907Z",
+     "format": "",
+     "title": "",
+     "lines": 0,
+     "hits": [],
+     "status": "取得不能",
+     "anchor": "",
+     "truncated": false,
+     "locator": "",
+     "department_hint": "",
+     "date_hint": "",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false
+    },
+    {
+     "k": "D2",
+     "url": "https://www.city.tono.iwate.jp/index.cfm/48%2C0%2C303%2Chtml",
+     "via": "Q1.1",
+     "find": "",
+     "lineno": null,
+     "at": "2026-12-30T13:28:44.189Z",
+     "format": "",
+     "title": "",
+     "lines": 0,
+     "hits": [],
+     "status": "取得不能",
+     "anchor": "",
+     "truncated": false,
+     "locator": "",
+     "department_hint": "",
+     "date_hint": "",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false
+    }
+   ],
+   "review": "追加経路でも照会に関する直接の根拠を確認できず。現行性は保留。"
+  },
+  {
+   "uid": "07423",
+   "name": "柳津町",
+   "queries": [
+    {
+     "q": "site:town.yanaizu.fukushima.jp 柳津町 \"埋蔵文化財\" 遺跡 地図 文化財保護課 事前照会 手続き",
+     "at": "2026-12-30T13:28:43.578Z",
+     "hits": [
+      {
+       "key": "Q1.1",
+       "title": "（６）文化財の保存及び活用の普及・啓発に関する方針",
+       "url": "https://www.town.yanaizu.fukushima.jp/docs/2023122600017/file_contents/yanaizurekimachi.pdf#page=99",
+       "rank": 1,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.2",
+       "title": "<32343031313096F692C392AC97F082DC82BF955C8E8688C42E6169>",
+       "url": "https://www.town.yanaizu.fukushima.jp/docs/2024031900038/file_contents/yanaizurekimachi.pdf#page=101",
+       "rank": 2,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.3",
+       "title": "（７）埋蔵文化財の取扱いに関する具体的な計画",
+       "url": "https://www.town.yanaizu.fukushima.jp/docs/2023122600017/file_contents/yanaizurekimachi.pdf#page=104",
+       "rank": 3,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.4",
+       "title": "<32343031313096F692C392AC97F082DC82BF955C8E8688C42E6169>",
+       "url": "https://www.town.yanaizu.fukushima.jp/docs/2024031900038/file_contents/yanaizurekimachi.pdf#page=106",
+       "rank": 4,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.5",
+       "title": "（５）文化財の防災に関する具体的な計画",
+       "url": "https://www.town.yanaizu.fukushima.jp/docs/2023122600017/file_contents/yanaizurekimachi.pdf#page=5",
+       "rank": 5,
+       "topic": true,
+       "official_domain": true
+      }
+     ],
+     "status": "返却"
+    }
+   ],
+   "documents": [
+    {
+     "k": "D1",
+     "url": "https://www.town.yanaizu.fukushima.jp/docs/2023122600017/file_contents/yanaizurekimachi.pdf#page=99",
+     "via": "retry_find",
+     "find": "埋蔵文化財",
+     "lineno": null,
+     "at": "2026-12-30T13:28:43.886Z",
+     "format": "",
+     "title": "",
+     "lines": 0,
+     "hits": [],
+     "status": "取得不能",
+     "anchor": "",
+     "truncated": false,
+     "locator": "",
+     "department_hint": "",
+     "date_hint": "",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false
+    }
+   ],
+   "review": "追加経路でも照会に関する直接の根拠を確認できず。現行性は保留。"
+  },
+  {
+   "uid": "13401",
+   "name": "八丈町",
+   "queries": [
+    {
+     "q": "site:town.hachijo.tokyo.jp 八丈町 \"埋蔵文化財\" 遺跡 地図 文化財保護課 事前照会 手続き",
+     "at": "2026-12-30T13:28:43.578Z",
+     "hits": [],
+     "status": "0件"
+    }
+   ],
+   "documents": [
+    {
+     "k": "D1",
+     "url": "https://www.town.hachijo.tokyo.jp/articles/oshirase-20260901-02/",
+     "via": "retry_find",
+     "find": "埋蔵文化財",
+     "lineno": null,
+     "at": "2026-12-30T13:28:43.882Z",
+     "format": "",
+     "title": "",
+     "lines": 0,
+     "hits": [],
+     "status": "取得不能",
+     "anchor": "",
+     "truncated": false,
+     "locator": "",
+     "department_hint": "",
+     "date_hint": "",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false
+    },
+    {
+     "k": "D2",
+     "url": "https://www.town.hachijo.tokyo.jp/reiki_int/reiki_honbun/g162RG00000229.html",
+     "via": "retry_find",
+     "find": "埋蔵文化財",
+     "lineno": null,
+     "at": "2026-12-30T13:28:44.151Z",
+     "format": "",
+     "title": "",
+     "lines": 0,
+     "hits": [],
+     "status": "取得不能",
+     "anchor": "",
+     "truncated": false,
+     "locator": "",
+     "department_hint": "",
+     "date_hint": "",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false
+    }
+   ],
+   "review": "追加経路でも照会に関する直接の根拠を確認できず。現行性は保留。"
+  }
+ ]
+}
