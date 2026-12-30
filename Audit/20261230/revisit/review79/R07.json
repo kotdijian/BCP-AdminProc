@@ -1,0 +1,505 @@
+{
+ "baseline": "83c5b288e6ac01ab5272ede857659f647d1cd09d",
+ "parent": "e9dbbd9af8c514dca28fa314ac10423b95cbcac6",
+ "records": [
+  {
+   "uid": "13362",
+   "name": "利島村",
+   "category": "判定不能",
+   "reason": "部分本文のみで全条件を照合できない。",
+   "edit": "保留",
+   "governance": "積極的根拠なし",
+   "segments": [
+    [
+     null
+    ]
+   ],
+   "queries": [
+    {
+     "key": "a61",
+     "q": "site:toshimamura.org 利島村 \"文化財の保護\" 埋蔵文化財",
+     "at": "2026-12-30T13:38:33.592Z",
+     "hits": [
+      {
+       "rank": 1,
+       "title": "R6_利島村教育委員会_組織体制と業務内容",
+       "url": "https://www.toshimamura.org/fs/2/6/2/1/8/3/_/R6___________________.pdf#page=1",
+       "ref": "turn299997374search0"
+      },
+      {
+       "rank": 2,
+       "title": "令和3 年3 月20 日差替",
+       "url": "https://toshimamura.org/fs/9/3/4/3/5/_/r03_1st_gian_ver2.pdf#page=23",
+       "ref": "turn299997374search1"
+      },
+      {
+       "rank": 3,
+       "title": "令和２年度  \n教育に関する事務の管理及び執行の状況の点検及び評価の実施  \n利島村教育委員会\n\n※",
+       "url": "https://toshimamura.org/fs/9/3/4/4/0/_/r03_1st_gian.pdf#page=23",
+       "ref": "turn299997374search2"
+      },
+      {
+       "rank": 4,
+       "title": "1",
+       "url": "https://www.toshimamura.org/fs/2/2/5/5/2/3/_/____________________.pdf#page=28",
+       "ref": "turn299997374search3"
+      }
+     ]
+    }
+   ],
+   "documents": [
+    {
+     "id": "a61.1",
+     "url": "https://www.toshimamura.org/fs/2/6/2/1/8/3/_/R6___________________.pdf#page=1",
+     "title": "R6_利島村教育委員会_組織体制と業務内容",
+     "at": "2026-12-30T13:38:33.974Z",
+     "format": null,
+     "lines": 0,
+     "ref": "turn739153684view0"
+    }
+   ]
+  },
+  {
+   "uid": "13363",
+   "name": "新島村",
+   "category": "判定不能",
+   "reason": "登録先本文を取得できず。周辺資料では元の文言を検証できない。",
+   "edit": "保留",
+   "governance": "積極的根拠なし",
+   "segments": [
+    [
+     null
+    ]
+   ],
+   "queries": [
+    {
+     "key": "a62",
+     "q": "site:niijima.com 新島村 \"文化財保護に関すること\" 埋蔵文化財",
+     "at": "2026-12-30T13:38:33.592Z",
+     "hits": [
+      {
+       "rank": 1,
+       "title": "体制・仕事内容｜組織・業務案内｜東京都新島村",
+       "url": "https://niijima.com/soshiki/kyouikuiinkai/taisei-shigotonaiyou.html",
+       "ref": "turn441852333search0"
+      },
+      {
+       "rank": 2,
+       "title": "新島村教育委員会処務規程",
+       "url": "https://www.niijima.com/reiki_int/reiki_honbun/g158RG00000169.html",
+       "ref": "turn441852333search1"
+      }
+     ]
+    }
+   ],
+   "documents": [
+    {
+     "id": "a62.1",
+     "url": "https://niijima.com/soshiki/kyouikuiinkai/taisei-shigotonaiyou.html",
+     "title": "体制・仕事内容｜組織・業務案内｜東京都新島村",
+     "at": "2026-12-30T13:38:33.936Z",
+     "format": null,
+     "lines": 0,
+     "ref": "turn586896260view0"
+    }
+   ]
+  },
+  {
+   "uid": "13364",
+   "name": "神津島村",
+   "category": "形式差",
+   "reason": "a63.1 p.5で同じ分掌文。別資料のため旧版自体は未照合。",
+   "edit": "維持",
+   "governance": "積極的根拠なし",
+   "segments": [
+    [
+     "a63.1 L80@P4-L80@P4"
+    ]
+   ],
+   "queries": [
+    {
+     "key": "a63",
+     "q": "site:vill.kouzushima.tokyo.jp 神津島村 \"文化財保護に関すること\" 埋蔵文化財",
+     "at": "2026-12-30T13:38:33.592Z",
+     "hits": [
+      {
+       "rank": 1,
+       "title": "# 2．組織及び主な職務権限",
+       "url": "https://www.vill.kouzushima.tokyo.jp/images/2023/03/20210315-tenken.pdf#page=5",
+       "ref": "turn432178897search1"
+      },
+      {
+       "rank": 2,
+       "title": "神津島村教育委員会処務規程",
+       "url": "https://www.vill.kouzushima.tokyo.jp/reiki/reiki_honbun/g159RG00000146.html",
+       "ref": "turn432178897search0"
+      }
+     ]
+    }
+   ],
+   "documents": [
+    {
+     "id": "a63.1",
+     "url": "https://www.vill.kouzushima.tokyo.jp/images/2023/03/20210315-tenken.pdf#page=5",
+     "title": "# 2．組織及び主な職務権限",
+     "at": "2026-12-30T13:38:33.894Z",
+     "format": "application/pdf",
+     "lines": 284,
+     "ref": "turn864819153view0"
+    }
+   ]
+  },
+  {
+   "uid": "13382",
+   "name": "御蔵島村",
+   "category": "判定不能",
+   "reason": "部分本文のみで全条件を照合できない。",
+   "edit": "保留",
+   "governance": "積極的根拠なし",
+   "segments": [
+    [
+     null
+    ]
+   ],
+   "queries": [
+    {
+     "key": "a64",
+     "q": "site:vill.mikurasima.tokyo.jp 御蔵島村 \"教育委員会の諮問に応じて\" 埋蔵文化財",
+     "at": "2026-12-30T13:38:33.593Z",
+     "hits": [
+      {
+       "rank": 1,
+       "title": "御蔵島村文化財保護審議会条例",
+       "url": "https://www.vill.mikurasima.tokyo.jp/data/reiki_int/reiki_honbun/g161RG00000116.html",
+       "ref": "turn234490137search0"
+      },
+      {
+       "rank": 2,
+       "title": "御蔵島村史編さん検討委員会条例",
+       "url": "https://www.vill.mikurasima.tokyo.jp/data/reiki_int/reiki_honbun/g161RG00000103.html",
+       "ref": "turn234490137search1"
+      }
+     ]
+    }
+   ],
+   "documents": [
+    {
+     "id": "a64.1",
+     "url": "https://www.vill.mikurasima.tokyo.jp/data/reiki_int/reiki_honbun/g161RG00000116.html",
+     "title": "御蔵島村文化財保護審議会条例",
+     "at": "2026-12-30T13:38:33.956Z",
+     "format": null,
+     "lines": 0,
+     "ref": "turn984297697view0"
+    }
+   ]
+  },
+  {
+   "uid": "13401",
+   "name": "八丈町",
+   "category": "判定不能",
+   "reason": "既存先及び再試行で本文不足。検索表示は判定根拠から除外。",
+   "edit": "保留",
+   "governance": "積極的根拠なし",
+   "segments": [
+    [
+     null
+    ]
+   ],
+   "queries": [
+    {
+     "key": "a65",
+     "q": "site:town.hachijo.tokyo.jp 八丈町 \"八丈町教育委員会では\" 埋蔵文化財",
+     "at": "2026-12-30T13:38:34.331Z",
+     "hits": [
+      {
+       "rank": 1,
+       "title": "八丈町文化財保護条例",
+       "url": "https://www.town.hachijo.tokyo.jp/reiki_int/reiki_honbun/g162RG00000229.html",
+       "ref": "turn591441537search0"
+      },
+      {
+       "rank": 2,
+       "title": "平成28年第三回定例会",
+       "url": "https://www.town.hachijo.tokyo.jp/kakuka/gikai/pdf/kaigiroku/2016/20160301.pdf#page=15",
+       "ref": "turn591441537search12"
+      },
+      {
+       "rank": 3,
+       "title": "????? 1 (Page 1)",
+       "url": "https://www.town.hachijo.tokyo.jp/kakuka/kyouiku/hachijo_hogen/H251101.pdf#page=8",
+       "ref": "turn591441537search13"
+      },
+      {
+       "rank": 4,
+       "title": "広報\nNo.602\n2011\n10 月\nはちじょう\nはちじょう\n各地域の人口・世帯数\n | 8,16",
+       "url": "https://www.town.hachijo.tokyo.jp/publication/pr/hachijo1110.pdf#page=12",
+       "ref": "turn591441537search14"
+      },
+      {
+       "rank": 5,
+       "title": "広報\nNo.701\n2020\n1月\nはちじょう\n※外国人含む\n町の人口（令和元年12月1 日現在）",
+       "url": "https://www.town.hachijo.tokyo.jp/publication/pr/hachijo2001.pdf#page=26",
+       "ref": "turn591441537search15"
+      },
+      {
+       "rank": 6,
+       "title": "東京文化財ウィーク２０２６　企画事業 – 八丈町公式サイト",
+       "url": "https://www.town.hachijo.tokyo.jp/articles/oshirase-20260901-02/",
+       "ref": "turn591441537search1"
+      }
+     ]
+    }
+   ],
+   "documents": [
+    {
+     "id": "a65.1",
+     "url": "https://www.town.hachijo.tokyo.jp/reiki_int/reiki_honbun/g162RG00000229.html",
+     "title": "八丈町文化財保護条例",
+     "at": "2026-12-30T13:38:34.803Z",
+     "format": null,
+     "lines": 0,
+     "ref": "turn163239577view0"
+    }
+   ]
+  },
+  {
+   "uid": "13402",
+   "name": "青ヶ島村",
+   "category": "判定不能",
+   "reason": "登録先本文を取得できず。周辺資料では元の文言を検証できない。",
+   "edit": "保留",
+   "governance": "積極的根拠なし",
+   "segments": [
+    [
+     null
+    ]
+   ],
+   "queries": [
+    {
+     "key": "a66",
+     "q": "site:vill.aogashima.tokyo.jp 青ヶ島村 \"文化財デジタル化資料送信サ\" 埋蔵文化財",
+     "at": "2026-12-30T13:38:34.332Z",
+     "hits": []
+    }
+   ],
+   "documents": []
+  },
+  {
+   "uid": "16204",
+   "name": "魚津市",
+   "category": "形式差",
+   "reason": "a67.1 p.4に同文。別PDFでの再確認。一般的な該否照会案内ではない。",
+   "edit": "維持",
+   "governance": "積極的根拠なし",
+   "segments": [
+    [
+     "a67.1 L139@P3-L141@P3"
+    ]
+   ],
+   "queries": [
+    {
+     "key": "a67",
+     "q": "site:city.uozu.toyama.jp 魚津市 \"遺跡保護の観点から\" 埋蔵文化財",
+     "at": "2026-12-30T13:38:34.332Z",
+     "hits": [
+      {
+       "rank": 1,
+       "title": "別添",
+       "url": "https://www.city.uozu.toyama.jp/attach/EDIT/082/082335.pdf#page=4",
+       "ref": "turn367622788search0"
+      }
+     ]
+    }
+   ],
+   "documents": [
+    {
+     "id": "a67.1",
+     "url": "https://www.city.uozu.toyama.jp/attach/EDIT/082/082335.pdf#page=4",
+     "title": "別添",
+     "at": "2026-12-30T13:38:34.686Z",
+     "format": "application/pdf",
+     "lines": 152,
+     "ref": "turn593704873view0"
+    }
+   ]
+  },
+  {
+   "uid": "19368",
+   "name": "富士川町",
+   "category": "形式差",
+   "reason": "研究者付記を除去。条項の同文確認。",
+   "edit": "維持",
+   "governance": "積極的根拠なし",
+   "segments": [
+    [
+     "D1 L49-L49"
+    ]
+   ],
+   "queries": [
+    {
+     "key": "a68",
+     "q": "site:town.fujikawa.yamanashi.jp 富士川町 \"埋蔵文化財又は保護文化財の\" 埋蔵文化財",
+     "at": "2026-12-30T13:38:34.332Z",
+     "hits": [
+      {
+       "rank": 1,
+       "title": "<4D6963726F736F667420576F7264202D2030325F95788E6D90EC92AC9379926E8A4A94AD8E968BC682CC934B90B389",
+       "url": "https://www.town.fujikawa.yamanashi.jp/docs/2023080800207/file_contents/02_kaihatsu_regulations_kisoku.pdf#page=2",
+       "ref": "turn873630338search1"
+      },
+      {
+       "rank": 2,
+       "title": "富士川町土地開発事業の適正化に関する条例施行規則",
+       "url": "https://www.town.fujikawa.yamanashi.jp/reiki/reiki_int/reiki_honbun/r388RG00000393.html",
+       "ref": "turn873630338search0"
+      }
+     ]
+    }
+   ],
+   "documents": [
+    {
+     "id": "a68.2",
+     "url": "https://www.town.fujikawa.yamanashi.jp/reiki/reiki_int/reiki_honbun/r388RG00000393.html",
+     "title": "富士川町土地開発事業の適正化に関する条例施行規則",
+     "at": "2026-12-30T13:38:34.767Z",
+     "format": "text/html",
+     "lines": 516,
+     "ref": "turn987867095view0"
+    }
+   ]
+  },
+  {
+   "uid": "20388",
+   "name": "宮田村",
+   "category": "実質差",
+   "reason": "英語の図面説明が初回の原文欄に混入し、該当時の問い合わせ要請が欠落。村教委の原文を追加する必要あり。",
+   "edit": "原文を追加、英語説明は注記へ",
+   "governance": "調査データ側の差",
+   "segments": [
+    [
+     null
+    ]
+   ],
+   "queries": [
+    {
+     "key": "a69",
+     "q": "site:vill.miyada.nagano.jp 宮田村 \"埋蔵文化財包蔵地\" 埋蔵文化財",
+     "at": "2026-12-30T13:38:35.225Z",
+     "hits": [
+      {
+       "rank": 1,
+       "title": "Ａ３遺跡分布図完成版（12500分の１）",
+       "url": "https://www.vill.miyada.nagano.jp/ck/2/files/9316570805a333d47f05ad.pdf#page=1",
+       "ref": "turn655840967search0"
+      },
+      {
+       "rank": 2,
+       "title": "宮田村森林整備計画 変更計画書",
+       "url": "https://www.vill.miyada.nagano.jp/ck/2/files/%E5%AE%AE%E7%94%B0%E6%9D%91%E6%A3%AE%E6%9E%97%E6%95%B4%E5%82%99%E8%A8%88%E7%94%BB%E3%80%80%E5%A4%89%E6%9B%B4%E8%A8%88%E7%94%BB%E6%9B%B8%282%29.pdf#page=43",
+       "ref": "turn655840967search1"
+      },
+      {
+       "rank": 3,
+       "title": "市町村森林整備計画の作成例（案１）－修正版－",
+       "url": "https://www.vill.miyada.nagano.jp/old/file/129/12946_001.pdf#page=29",
+       "ref": "turn655840967search2"
+      },
+      {
+       "rank": 4,
+       "title": "宮田村森林整備計画計画期間　　自　平成３０年４月　１日",
+       "url": "https://www.vill.miyada.nagano.jp/ck/2/files/9014592575ad019d28795e.pdf#page=41",
+       "ref": "turn655840967search3"
+      },
+      {
+       "rank": 5,
+       "title": "# 【事務事業・決算共通シート】（H28）様式1",
+       "url": "https://www.vill.miyada.nagano.jp/old/file/126/12676_018.pdf#page=11",
+       "ref": "turn655840967search4"
+      },
+      {
+       "rank": 6,
+       "title": "事務事業 決算共通",
+       "url": "https://www.vill.miyada.nagano.jp/old/file/117/11741_019.pdf#page=11",
+       "ref": "turn655840967search5"
+      }
+     ]
+    }
+   ],
+   "documents": [
+    {
+     "id": "a69.1",
+     "url": "https://www.vill.miyada.nagano.jp/ck/2/files/9316570805a333d47f05ad.pdf#page=1",
+     "title": "Ａ３遺跡分布図完成版（12500分の１）",
+     "at": "2026-12-30T13:38:35.535Z",
+     "format": "application/pdf",
+     "lines": 101,
+     "ref": "turn203566400view0"
+    }
+   ]
+  },
+  {
+   "uid": "22304",
+   "name": "南伊豆町",
+   "category": "判定不能",
+   "reason": "登録先本文を取得できず。周辺資料では元の文言を検証できない。",
+   "edit": "保留",
+   "governance": "積極的根拠なし",
+   "segments": [
+    [
+     null
+    ]
+   ],
+   "queries": [
+    {
+     "key": "a70",
+     "q": "site:town.minamiizu.shizuoka.jp 南伊豆町 \"埋蔵文化財包蔵地\" 埋蔵文化財",
+     "at": "2026-12-30T13:38:35.226Z",
+     "hits": [
+      {
+       "rank": 1,
+       "title": "平成１５年第●会青空市議会定例会会議録目次",
+       "url": "https://www.town.minamiizu.shizuoka.jp/docs/2021122800055/file_contents/H19-T12.pdf#page=25",
+       "ref": "turn113431287search0"
+      },
+      {
+       "rank": 2,
+       "title": "平成１９年３月南伊豆町議会定例会会議録目次",
+       "url": "https://www.town.minamiizu.shizuoka.jp/docs/2021122800055/file_contents/H19-T03.pdf#page=97",
+       "ref": "turn113431287search1"
+      },
+      {
+       "rank": 3,
+       "title": "# 巻末資料\n\n## 名勝伊豆西南海岸に係る法規制と規制内容\n\n<table id=\"e1\">\n<t",
+       "url": "https://www.town.minamiizu.shizuoka.jp/docs/2013030800357/file_contents/hozonkeikaku.pdf#page=118",
+       "ref": "turn113431287search2"
+      },
+      {
+       "rank": 4,
+       "title": "平成28年９月定例会",
+       "url": "https://www.town.minamiizu.shizuoka.jp/docs/2021122800062/file_contents/H28-T09.pdf#page=35",
+       "ref": "turn113431287search3"
+      },
+      {
+       "rank": 5,
+       "title": "# 南伊豆町のあゆみ\n\n## 年次・できごと\n\n<table id=\"e1\">\n<tr>\n<th>年",
+       "url": "https://www.town.minamiizu.shizuoka.jp/docs/2016022600034/file_contents/H25_Book.pdf#page=58",
+       "ref": "turn113431287search4"
+      }
+     ]
+    }
+   ],
+   "documents": [
+    {
+     "id": "a70.1",
+     "url": "https://www.town.minamiizu.shizuoka.jp/docs/2021122800055/file_contents/H19-T12.pdf#page=25",
+     "title": "平成１５年第●会青空市議会定例会会議録目次",
+     "at": "2026-12-30T13:38:35.596Z",
+     "format": "application/pdf",
+     "lines": 220,
+     "ref": "turn200201247view0"
+    }
+   ]
+  }
+ ]
+}
