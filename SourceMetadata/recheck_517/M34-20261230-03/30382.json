@@ -1,0 +1,16 @@
+{
+  "uid": "30382",
+  "municipality": "日高町",
+  "batch_id": "M34-20261230-03",
+  "previous_evidence": "SourceMetadata/recheck_517/M3-20261230-06/30382.json",
+  "previous_status_label": "到達不能・未解決",
+  "from": "M3",
+  "to": "R1",
+  "basis": "手動確認報告",
+  "reason": "手動確認でWebサイト停止の報告。復旧時期未確認。",
+  "next_step": "復旧後に再検索。和歌山県日高町の教育委員会の文化財担当ページが開くか確認し、宅地開発前の相談票を確認。",
+  "checked_on": "2026-12-30",
+  "search_executed": false,
+  "fetch_executed": false,
+  "outcome": null
+}

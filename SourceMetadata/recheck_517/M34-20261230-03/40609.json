@@ -1,0 +1,16 @@
+{
+  "uid": "40609",
+  "municipality": "赤村",
+  "batch_id": "M34-20261230-03",
+  "previous_evidence": "SourceMetadata/recheck_517/M4-20261230-03/40609.json",
+  "previous_status_label": null,
+  "from": "M4",
+  "to": "M4",
+  "basis": "手動確認報告",
+  "reason": "サイト内検索でアクセス拒否。サイト全体の停止は未確認。",
+  "next_step": "検索機能の復旧時または別の公開経路で再確認。",
+  "checked_on": "2026-12-30",
+  "search_executed": false,
+  "fetch_executed": false,
+  "outcome": "unresolved"
+}
