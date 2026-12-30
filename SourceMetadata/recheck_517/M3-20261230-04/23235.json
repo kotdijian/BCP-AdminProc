@@ -1,0 +1,41 @@
+{
+  "uid": "23235",
+  "municipality": "弥富市",
+  "batch_id": "M3-20261230-04",
+  "previous_evidence": "SourceMetadata/recheck_517/M3-20261230-02/23235.json",
+  "checked_on": "2026-12-30",
+  "group": "M3",
+  "candidate_url": "https://www.city.yatomi.lg.jp/shisei/1000749/1006127/1000762.html",
+  "reason": "市指導要綱は文化財保全の努力規定。該否照会の記載は確認できず。ファイル名の23234・弥富町は本文の弥富市と公式掲載名・容量から23235に照合。別紙「事前協議書等様式」は未取得。",
+  "next_step": "新資料を得た場合に再確認",
+  "outcome": "no_excerpt",
+  "search_executed": false,
+  "fetch_executed": true,
+  "files": [
+    {
+      "bytes": 90112,
+      "sha256": "f53c4be887450d9d5de254fff2bfaa740aa295296b3bbac6f08c6943ecb691d2",
+      "format": "doc",
+      "pages": null,
+      "name": "23234_弥富町.doc",
+      "acquisition_method": "manual",
+      "acquisition_date": null,
+      "ocr": false
+    }
+  ],
+  "review": "Word本文（WordDocument）",
+  "official_page": {
+    "url": "https://www.city.yatomi.lg.jp/shisei/1000749/1006127/1000762.html",
+    "method": "Web open",
+    "http_status": null,
+    "redirect": null,
+    "result": "HTML掲載名を照合"
+  },
+  "failed_links": [
+    {
+      "url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/000/762/yousikiR3.doc",
+      "result": "Web click取得不能",
+      "http_status": null
+    }
+  ]
+}

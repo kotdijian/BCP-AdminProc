@@ -1,0 +1,35 @@
+{
+  "uid": "02362",
+  "municipality": "大鰐町",
+  "batch_id": "M3-20261230-04",
+  "previous_evidence": "SourceMetadata/recheck_517/M3-20261230-02/02362.json",
+  "checked_on": "2026-12-30",
+  "group": "M3",
+  "candidate_url": "https://www.town.owani.lg.jp/kurashi/sumai/toshikeikaku/kaihatsukyoka/about.html",
+  "reason": "第2条・第5条第1項（PDF 1頁）。町内で許可を要する開発に限定。許可申請前に町教育委員会と埋蔵文化財の有無を協議。周知の包蔵地への該当性という表現はない。附則の施行月日が空欄で現行性未確定。",
+  "next_step": "適用範囲・施行時点に留意し後日判定",
+  "outcome": "collected",
+  "search_executed": true,
+  "fetch_executed": true,
+  "files": [
+    {
+      "bytes": 591696,
+      "sha256": "5f0cbb9c6d4bb6dc65630a90bf27b51cdfa987b8f9c691a9e542354f5f496f9e",
+      "format": "pdf",
+      "pages": 16,
+      "name": "02362_大鰐町.pdf",
+      "acquisition_method": "manual",
+      "acquisition_date": null,
+      "ocr": false
+    }
+  ],
+  "review": "PDF全16頁のテキスト。第2条・第5条第1項は1頁。空白・改行を整理。",
+  "official_page": {
+    "url": "https://www.town.owani.lg.jp/kurashi/sumai/toshikeikaku/kaihatsukyoka/about.html",
+    "method": "Web open",
+    "http_status": null,
+    "redirect": null,
+    "result": "直接閲覧不可。検索表示のみ"
+  },
+  "source_id": "02362-S0004"
+}

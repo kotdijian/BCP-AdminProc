@@ -1,0 +1,38 @@
+{
+  "batch_id": "M3-20261230-04",
+  "input_commit": "7a8a6411523d3b349a00b93bdc767d1a3b9382fc",
+  "date_jst": "2026-12-30",
+  "uids": [
+    "02362",
+    "23235",
+    "23441",
+    "23561",
+    "43424"
+  ],
+  "scope": "手動提供12ファイルの本文・様式と公式掲載ページを照合。開発前の埋蔵文化財の有無の確認方法を採録。確認範囲で終了。",
+  "status_counts": {
+    "done": 484,
+    "pending": 33
+  },
+  "outcomes": {
+    "collected": 91,
+    "no_excerpt": 393,
+    "": 33
+  },
+  "search": {
+    "service": "Web search",
+    "date_jst": "2026-12-30",
+    "time": null,
+    "query": "site:town.owani.lg.jp \"大鰐町開発行為指導要綱\" filetype:pdf",
+    "returned": 1,
+    "results": [
+      {
+        "rank": 1,
+        "title": "大鰐町開発許可制度 | くらしの情報 | 青森県大鰐町",
+        "url": "https://www.town.owani.lg.jp/kurashi/sumai/toshikeikaku/kaihatsukyoka/about.html",
+        "decision": "公式検索表示の標題と578KBが一致。掲載元を登録。直接閲覧2回失敗。PDF直URLは未確認。"
+      }
+    ],
+    "unique_files": 9
+  }
+}

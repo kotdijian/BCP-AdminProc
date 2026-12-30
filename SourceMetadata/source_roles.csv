@@ -1115,6 +1115,7 @@ uid,source_id,source_role,source_title,verification_status,checked_on,legacy_tab
 02362,02362-S0001,collected_in_reclassification,,照会文未確認,,reclassified_municipality,199,0,,unknown,
 02362,02362-S0002,prefecture_reference,,,,additional_39,199,0,,unknown,
 02362,02362-S0003,article93_evidence,,未確認,2026-12-29,reclassified_municipality,199,0,,unknown,
+02362,02362-S0004,additional_check,大鰐町開発行為指導要綱,個別精査・原文収録,2026-12-30,,,1,M3-20261230-04 第2条・第5条第1項（PDF 1頁）。町内で許可を要する開発に限定。許可申請前に町教育委員会と埋蔵文化財の有無を協議。周知の包蔵地への該当性という表現はない。附則の施行月日が空欄で現行性未確定。手動取得日不明。掲載元URLを登録。,manual,
 02367,02367-S0001,prefecture_reference,,,,additional_39,200,0,,unknown,
 02367,02367-S0002,article93_evidence,,未確認,2026-12-29,reclassified_municipality,200,0,,unknown,
 02381,02381-S0001,primary,教育長および教育委員｜板柳町,照会文未確認,2026-12-28,additional_39,201,0,,unknown,

@@ -1,0 +1,54 @@
+{
+  "uid": "23561",
+  "municipality": "設楽町",
+  "batch_id": "M3-20261230-04",
+  "previous_evidence": "SourceMetadata/recheck_517/M3-20261230-02/23561.json",
+  "checked_on": "2026-12-30",
+  "group": "M3",
+  "candidate_url": "https://www.town.shitara.lg.jp/soshiki/5/1172.html",
+  "reason": "土地開発行為指導要綱、様式第1、計画概要の2シートを確認。土地利用規制・自然環境保全計画等の一般欄のみで該否照会の具体的記載は確認できず。",
+  "next_step": "新資料を得た場合に再確認",
+  "outcome": "no_excerpt",
+  "search_executed": false,
+  "fetch_executed": true,
+  "files": [
+    {
+      "bytes": 214641,
+      "sha256": "ca7e6db5fbfa9719e849d4ca557434d1c17513f0f88f742497887ccdc2cd9f72",
+      "format": "pdf",
+      "pages": 11,
+      "name": "23561_設楽町1.pdf",
+      "acquisition_method": "manual",
+      "acquisition_date": null,
+      "ocr": false
+    },
+    {
+      "bytes": 27648,
+      "sha256": "1c7a8006f52006cb1d12438cbf8c7b3c44b7815de1246041415e01920dbaa818",
+      "format": "doc",
+      "pages": null,
+      "name": "23561_設楽町2.doc",
+      "acquisition_method": "manual",
+      "acquisition_date": null,
+      "ocr": false
+    },
+    {
+      "bytes": 38400,
+      "sha256": "3475c4e88a53368e543a88e3a71d8e688777fc7027a0507b8579e5095fd5c7c1",
+      "format": "xls",
+      "pages": null,
+      "name": "23561_設楽町3.xls",
+      "acquisition_method": "manual",
+      "acquisition_date": null,
+      "ocr": false
+    }
+  ],
+  "review": "PDF全11頁（5～9頁は画像を目視）・Word本文・Excel両シート",
+  "official_page": {
+    "url": "https://www.town.shitara.lg.jp/soshiki/5/1172.html",
+    "method": "Web open",
+    "http_status": null,
+    "redirect": null,
+    "result": "HTML掲載名を照合"
+  }
+}

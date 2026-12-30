@@ -581,16 +581,45 @@
       "municipality_code": "02362",
       "municipality_name": "大鰐町",
       "municipality_type": "市町村",
-      "retrieved_date": "2026-12-28",
+      "retrieved_date": null,
       "heading_text": "02362　大鰐町（照会文未確認）",
       "heading_status": "照会文未確認",
       "heading_links": [],
       "source_catalog": {
         "collected_url": "https://www.town.owani.lg.jp/gyousei/education/nizikai.html",
-        "additional_check_url": null,
-        "source_status": "再検索・未収録"
+        "additional_check_url": "https://www.town.owani.lg.jp/kurashi/sumai/toshikeikaku/kaihatsukyoka/about.html",
+        "source_status": "個別精査・原文収録"
       },
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "大鰐町開発行為指導要綱",
+          "links": [
+            {
+              "text": "大鰐町開発行為指導要綱",
+              "url": "https://www.town.owani.lg.jp/kurashi/sumai/toshikeikaku/kaihatsukyoka/about.html"
+            }
+          ]
+        },
+        {
+          "kind": "source_type",
+          "text": "PDF（手動取得）"
+        },
+        {
+          "kind": "excerpt",
+          "text": "第2条 この要綱は、大鰐町の行政区域内において、許可を要する開発行為に適用する。\n（埋蔵文化財）\n第5条 事業者は、開発区域内における土器、陶磁器、石器等の埋蔵文化財の有無について、許可申請の前に町教育委員会と協議するものとする。",
+          "links": [
+            {
+              "text": "掲載元",
+              "url": "https://www.town.owani.lg.jp/kurashi/sumai/toshikeikaku/kaihatsukyoka/about.html"
+            }
+          ]
+        },
+        {
+          "kind": "note",
+          "text": "第2条・第5条第1項（PDF 1頁）。町内で許可を要する開発に限定。許可申請前に町教育委員会と埋蔵文化財の有無を協議。周知の包蔵地への該当性という表現はない。附則の施行月日が空欄で現行性未確定。 手動取得日不明。2026-12-30確認。初回記録のretrieved_dateは2026-12-28。 第2条と第5条第1項を抜粋し、第3条～第4条の2を省略。"
+        }
+      ]
     },
     {
       "municipality_code": "02367",

@@ -1,0 +1,44 @@
+{
+  "uid": "23441",
+  "municipality": "阿久比町",
+  "batch_id": "M3-20261230-04",
+  "previous_evidence": "SourceMetadata/recheck_517/M3-20261230-02/23441.json",
+  "checked_on": "2026-12-30",
+  "group": "M3",
+  "candidate_url": "https://www.town.agui.lg.jp/0000007561.html",
+  "reason": "宅地開発等指導要綱第8条は歴史的文化遺産の存する地区周辺での事前協議及び工事中の発見時対応。各種様式を含め、予定地の埋蔵文化財の有無を調べる手順・該否照会欄は確認できず。",
+  "next_step": "新資料を得た場合に再確認",
+  "outcome": "no_excerpt",
+  "search_executed": false,
+  "fetch_executed": true,
+  "files": [
+    {
+      "bytes": 330139,
+      "sha256": "c062490b863614610272883d80c82a916f7da031e802feb9ba54e26522143328",
+      "format": "pdf",
+      "pages": 17,
+      "name": "23441阿久比町1.pdf",
+      "acquisition_method": "manual",
+      "acquisition_date": null,
+      "ocr": false
+    },
+    {
+      "bytes": 37259,
+      "sha256": "b9a7e3be8966572b97c7371381ea65bda0cecaf6e9393b2f9ab2ab5bb4acb8be",
+      "format": "docx",
+      "pages": null,
+      "name": "23441_ 阿久比町2.docx",
+      "acquisition_method": "manual",
+      "acquisition_date": null,
+      "ocr": false
+    }
+  ],
+  "review": "PDF全17頁のテキストとWord本文・表",
+  "official_page": {
+    "url": "https://www.town.agui.lg.jp/0000007561.html",
+    "method": "Web open",
+    "http_status": null,
+    "redirect": null,
+    "result": "HTML掲載名を照合"
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "uid": "43424",
+  "municipality": "小国町",
+  "batch_id": "M3-20261230-04",
+  "previous_evidence": "SourceMetadata/recheck_517/M3-20261230-02/43424.json",
+  "checked_on": "2026-12-30",
+  "group": "M3",
+  "candidate_url": "https://www.town.kumamoto-oguni.lg.jp/gyoseijyoho/gyosei_machizukurijyorei/20219",
+  "reason": "5ファイルは事前協議書3点と事前届け出書2点。各組内で同一。場所・面積等のみで該否照会欄を確認できず。別の事業計画書は未取得。",
+  "next_step": "新資料を得た場合に再確認",
+  "outcome": "no_excerpt",
+  "search_executed": false,
+  "fetch_executed": true,
+  "files": [
+    {
+      "bytes": 18944,
+      "sha256": "00b0d12f1f4ee6c47c58bc905d58be404629e4dee980f819035d076d97f4d95d",
+      "format": "doc",
+      "pages": null,
+      "name": "43424_小国町1.doc",
+      "acquisition_method": "manual",
+      "acquisition_date": null,
+      "ocr": false
+    },
+    {
+      "bytes": 18944,
+      "sha256": "00b0d12f1f4ee6c47c58bc905d58be404629e4dee980f819035d076d97f4d95d",
+      "format": "doc",
+      "pages": null,
+      "name": "43424_小国町2.doc",
+      "acquisition_method": "manual",
+      "acquisition_date": null,
+      "ocr": false
+    },
+    {
+      "bytes": 18944,
+      "sha256": "00b0d12f1f4ee6c47c58bc905d58be404629e4dee980f819035d076d97f4d95d",
+      "format": "doc",
+      "pages": null,
+      "name": "43424_小国町3.doc",
+      "acquisition_method": "manual",
+      "acquisition_date": null,
+      "ocr": false
+    },
+    {
+      "bytes": 18944,
+      "sha256": "53323bdda7478d251c43dd07e42db6040dca876e336d8976b404b764c692439c",
+      "format": "doc",
+      "pages": null,
+      "name": "43424_小国町4.doc",
+      "acquisition_method": "manual",
+      "acquisition_date": null,
+      "ocr": false
+    },
+    {
+      "bytes": 18944,
+      "sha256": "53323bdda7478d251c43dd07e42db6040dca876e336d8976b404b764c692439c",
+      "format": "doc",
+      "pages": null,
+      "name": "43424_小国町5.doc",
+      "acquisition_method": "manual",
+      "acquisition_date": null,
+      "ocr": false
+    }
+  ],
+  "review": "Word本文とSHA256照合",
+  "official_page": {
+    "url": "https://www.town.kumamoto-oguni.lg.jp/gyoseijyoho/gyosei_machizukurijyorei/20219",
+    "method": "Web open",
+    "http_status": null,
+    "redirect": null,
+    "result": "HTML掲載名を照合"
+  },
+  "failed_links": [
+    {
+      "url": "https://www.town.kumamoto-oguni.lg.jp/resource.php?e=c408d7f746e98ad3f7807105bebfc28dee410df4b39d0b9b457912b1320414c1df9152453881bb6a5c004191ebe0327f",
+      "result": "Web click取得不能",
+      "http_status": null
+    },
+    {
+      "url": "https://www.town.kumamoto-oguni.lg.jp/resource.php?e=df6127c69993cfd2d6f92ab37b5ab607918ced0f364ba0b829b0b0ee98a713eda77c80baceeced90fe03630c6f1b34ca",
+      "result": "Web click取得不能",
+      "http_status": null
+    },
+    {
+      "url": "https://www.town.kumamoto-oguni.lg.jp/resource.php?e=fe1848231a191ecc3fe7820cf7ca56781556a568ae55c9c0d13b7613b04b5f4a7c4729c87734f0b83c1b40305961ca61",
+      "result": "Web click取得不能",
+      "http_status": null
+    }
+  ]
+}
