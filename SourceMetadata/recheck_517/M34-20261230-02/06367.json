@@ -1,0 +1,16 @@
+{
+  "uid": "06367",
+  "municipality": "戸沢村",
+  "batch_id": "M34-20261230-02",
+  "previous_evidence": "SourceMetadata/recheck_517/M4-20261230-02/06367.json",
+  "previous_status_label": null,
+  "from": "M4",
+  "to": "M4",
+  "basis": "手動確認報告",
+  "reason": "開発・文化財とも該当する書式を確認できず。",
+  "next_step": "新資料を得た場合に再確認。",
+  "checked_on": "2026-12-30",
+  "search_executed": false,
+  "fetch_executed": false,
+  "outcome": "no_excerpt"
+}

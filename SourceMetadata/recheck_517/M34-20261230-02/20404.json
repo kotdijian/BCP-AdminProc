@@ -1,0 +1,16 @@
+{
+  "uid": "20404",
+  "municipality": "阿南町",
+  "batch_id": "M34-20261230-02",
+  "previous_evidence": "SourceMetadata/recheck_517/M3-20261230-06/20404.json",
+  "previous_status_label": "到達不能・未解決",
+  "from": "M3",
+  "to": "R1",
+  "basis": "手動確認報告",
+  "reason": "手動確認でWebサイト停止の報告。復旧時期未確認。",
+  "next_step": "復旧後に再検索。教育委員会社会教育係と建設担当の申請一覧を開く。停止画面なら日付・URLを記録。",
+  "checked_on": "2026-12-30",
+  "search_executed": false,
+  "fetch_executed": false,
+  "outcome": null
+}
