@@ -1,0 +1,2442 @@
+{
+ "batch": "R229-16",
+ "baseline": "89422381c22ae751fcb28f5b575cdf756ea450dd",
+ "parent": "6c2b9857132f708e35be2c1de4b787bba79a061c",
+ "provider": "Web search/open/find",
+ "records": [
+  {
+   "uid": "04302",
+   "prefecture": "宮城県",
+   "name": "七ヶ宿町",
+   "action": "再探索候補",
+   "trigger": "確認行為等の語なし",
+   "original_date": "2026-12-29",
+   "original_refs": "04302-S0001",
+   "paragraph_hashes": [
+    "6f3b585fd9e7bd30e05db7a1998b28c621af9dc3ff31b036513f9ff6e1989010"
+   ],
+   "match": "既存先未取得",
+   "matched": [],
+   "also_matched": [],
+   "queries": [
+    {
+     "q": "site:town.shichikashuku.miyagi.jp 宮城県 七ヶ宿町 埋蔵文化財 包蔵地 照会 確認 工事",
+     "at": "2026-12-30T13:20:33.284Z",
+     "hits": [
+      {
+       "key": "Q1.1",
+       "title": "組織案内 | 宮城県七ヶ宿町WEBサイト",
+       "url": "https://www.town.shichikashuku.miyagi.jp/town/office.html",
+       "rank": 1,
+       "topic": false,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.2",
+       "title": "ことしの暮らし 町の家計簿 令和6 年4 月 七ヶ宿町",
+       "url": "https://town.shichikashuku.miyagi.jp/town/finance/upload_images/a1403661e4207881a357e68544ee21d68dd370ea.pdf#page=18",
+       "rank": 2,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.3",
+       "title": "## クローズアップ # 温故知新。過去の歴史や文化財は地域づくりのキーワード 私は、現在、町文化",
+       "url": "https://town.shichikashuku.miyagi.jp/town/gikai/upload_images/8b8dd1489a0174c9ffa31ca4aeba05957bfbaa9c.pdf#page=1",
+       "rank": 3,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.4",
+       "title": "ことしの暮らし 町の家計簿 七ヶ宿フォトコンテスト最優秀作品 『紅蓮に祈る』 齋藤洋春さん 令和5",
+       "url": "https://town.shichikashuku.miyagi.jp/town/finance/upload_images/bcea3e5a507487cd4fa59b551a8dad0dd448ef96.pdf#page=17",
+       "rank": 4,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.5",
+       "title": "公共施設 | 宮城県七ヶ宿町WEBサイト",
+       "url": "https://www.town.shichikashuku.miyagi.jp/life/shisetsu.html",
+       "rank": 5,
+       "topic": false,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.1",
+       "title": "ことしの暮らし 町の家計簿 令和6 年4 月 七ヶ宿町",
+       "url": "https://town.shichikashuku.miyagi.jp/town/finance/upload_images/a1403661e4207881a357e68544ee21d68dd370ea.pdf#page=18",
+       "rank": 1,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.2",
+       "title": "ことしの暮らし 町の家計簿 七ヶ宿フォトコンテスト最優秀作品 『紅蓮に祈る』 齋藤洋春さん 令和5",
+       "url": "https://town.shichikashuku.miyagi.jp/town/finance/upload_images/bcea3e5a507487cd4fa59b551a8dad0dd448ef96.pdf#page=17",
+       "rank": 2,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.3",
+       "title": "# 芸術文化活動の振興",
+       "url": "https://town.shichikashuku.miyagi.jp/town/finance/upload_images/bc46b102d49c6980ae438ffaae5a42bb4003a1c8.pdf#page=22",
+       "rank": 3,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.4",
+       "title": "七ヶ宿町学校施設新築基本構想",
+       "url": "https://town.shichikashuku.miyagi.jp/town/plan/upload_images/%E4%B8%83%E3%83%B6%E5%AE%BF%E7%94%BA%E5%AD%A6%E6%A0%A1%E6%96%BD%E8%A8%AD%E6%96%B0%E7%AF%89%E5%9F%BA%E6%9C%AC%E6%A7%8B%E6%83%B3.pdf#page=35",
+       "rank": 4,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.5",
+       "title": "## クローズアップ # 温故知新。過去の歴史や文化財は地域づくりのキーワード 私は、現在、町文化",
+       "url": "https://town.shichikashuku.miyagi.jp/town/gikai/upload_images/8b8dd1489a0174c9ffa31ca4aeba05957bfbaa9c.pdf#page=1",
+       "rank": 5,
+       "topic": true,
+       "official_domain": true
+      }
+     ],
+     "status": "返却",
+     "jst": "2026-12-30T22:20:33+09:00",
+     "returned": 10
+    },
+    {
+     "q": "site:town.shichikashuku.miyagi.jp 宮城県 七ヶ宿町 \"埋蔵文化財\" 開発 事前協議 手続き 教育委員会",
+     "at": "2026-12-30T13:20:34.246Z",
+     "hits": [
+      {
+       "key": "Q2.1",
+       "title": "ことしの暮らし 町の家計簿 令和6 年4 月 七ヶ宿町",
+       "url": "https://town.shichikashuku.miyagi.jp/town/finance/upload_images/a1403661e4207881a357e68544ee21d68dd370ea.pdf#page=18",
+       "rank": 1,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.2",
+       "title": "ことしの暮らし 町の家計簿 七ヶ宿フォトコンテスト最優秀作品 『紅蓮に祈る』 齋藤洋春さん 令和5",
+       "url": "https://town.shichikashuku.miyagi.jp/town/finance/upload_images/bcea3e5a507487cd4fa59b551a8dad0dd448ef96.pdf#page=17",
+       "rank": 2,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.3",
+       "title": "# 芸術文化活動の振興",
+       "url": "https://town.shichikashuku.miyagi.jp/town/finance/upload_images/bc46b102d49c6980ae438ffaae5a42bb4003a1c8.pdf#page=22",
+       "rank": 3,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.4",
+       "title": "七ヶ宿町学校施設新築基本構想",
+       "url": "https://town.shichikashuku.miyagi.jp/town/plan/upload_images/%E4%B8%83%E3%83%B6%E5%AE%BF%E7%94%BA%E5%AD%A6%E6%A0%A1%E6%96%BD%E8%A8%AD%E6%96%B0%E7%AF%89%E5%9F%BA%E6%9C%AC%E6%A7%8B%E6%83%B3.pdf#page=35",
+       "rank": 4,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.5",
+       "title": "## クローズアップ # 温故知新。過去の歴史や文化財は地域づくりのキーワード 私は、現在、町文化",
+       "url": "https://town.shichikashuku.miyagi.jp/town/gikai/upload_images/8b8dd1489a0174c9ffa31ca4aeba05957bfbaa9c.pdf#page=1",
+       "rank": 5,
+       "topic": true,
+       "official_domain": true
+      }
+     ],
+     "status": "返却",
+     "jst": "2026-12-30T22:20:34+09:00",
+     "returned": 5
+    }
+   ],
+   "documents": [
+    {
+     "k": "D1",
+     "url": "https://town.shichikashuku.miyagi.jp/town/admin/upload_images/fc2a8d1989b5dc0ed4c6165fc07a1b5f96f8213c.pdf#page=15",
+     "via": "original",
+     "find": "",
+     "lineno": null,
+     "at": "2026-12-30T13:20:33.742Z",
+     "format": "",
+     "title": "",
+     "lines": 0,
+     "hits": [],
+     "status": "取得不能",
+     "anchor": "",
+     "truncated": false,
+     "locator": "",
+     "department_hint": "",
+     "date_hint": "",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false,
+     "jst": "2026-12-30T22:20:33+09:00",
+     "source_id": "R229-16-04302-D1"
+    },
+    {
+     "k": "D2",
+     "url": "https://town.shichikashuku.miyagi.jp/town/admin/upload_images/fc2a8d1989b5dc0ed4c6165fc07a1b5f96f8213c.pdf#page=15",
+     "via": "pdf_find",
+     "find": "町内には埋蔵文化財",
+     "lineno": null,
+     "at": "2026-12-30T13:20:33.981Z",
+     "format": "",
+     "title": "",
+     "lines": 0,
+     "hits": [],
+     "status": "取得不能",
+     "anchor": "",
+     "truncated": false,
+     "locator": "",
+     "department_hint": "",
+     "date_hint": "",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false,
+     "jst": "2026-12-30T22:20:33+09:00",
+     "source_id": "R229-16-04302-D2"
+    },
+    {
+     "k": "D3",
+     "url": "https://town.shichikashuku.miyagi.jp/town/gikai/upload_images/8b8dd1489a0174c9ffa31ca4aeba05957bfbaa9c.pdf#page=1",
+     "via": "Q1.3",
+     "find": "",
+     "lineno": null,
+     "at": "2026-12-30T13:20:34.607Z",
+     "format": "application/pdf",
+     "title": "",
+     "lines": 63,
+     "hits": [],
+     "status": "部分本文",
+     "anchor": "",
+     "truncated": false,
+     "locator": "",
+     "department_hint": "",
+     "date_hint": "次回の議会は令和６年３月５日から 18 日の会期で、第１回定例会を開催予定です。",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false,
+     "jst": "2026-12-30T22:20:34+09:00",
+     "source_id": "R229-16-04302-D3"
+    },
+    {
+     "k": "D4",
+     "url": "https://town.shichikashuku.miyagi.jp/town/finance/upload_images/a1403661e4207881a357e68544ee21d68dd370ea.pdf#page=18",
+     "via": "Q1.2",
+     "find": "",
+     "lineno": null,
+     "at": "2026-12-30T13:20:34.939Z",
+     "format": "application/pdf",
+     "title": "",
+     "lines": 264,
+     "hits": [],
+     "status": "部分本文",
+     "anchor": "",
+     "truncated": false,
+     "locator": "",
+     "department_hint": "",
+     "date_hint": "令和 6 年 4 月",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false,
+     "jst": "2026-12-30T22:20:34+09:00",
+     "source_id": "R229-16-04302-D4"
+    }
+   ],
+   "review": "町の組織・事業情報から照会方法までは確認できず。",
+   "original_changed": false
+  },
+  {
+   "uid": "04322",
+   "prefecture": "宮城県",
+   "name": "村田町",
+   "action": "再探索候補",
+   "trigger": "関連資料・照会未確認表示",
+   "original_date": "2026-12-28",
+   "original_refs": "04322-S0001",
+   "paragraph_hashes": [
+    "c41bc8a81f4395961c8fc04e8f9b35cb3c935e3fb9b07f8138b5c773396a7cd1"
+   ],
+   "match": "全抜粋一致",
+   "matched": [
+    1
+   ],
+   "also_matched": [],
+   "queries": [
+    {
+     "q": "site:town.murata.miyagi.jp 宮城県 村田町 埋蔵文化財 包蔵地 照会 確認 工事",
+     "at": "2026-12-30T13:20:33.284Z",
+     "hits": [
+      {
+       "key": "Q1.1",
+       "title": "宮城県村田町 | 子育て・教育｜町の文化財",
+       "url": "https://www.town.murata.miyagi.jp/kosodate/bunkazai/machi_bunkazai/index.html",
+       "rank": 1,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.2",
+       "title": "宮城県村田町 | 各課連絡先",
+       "url": "https://www.town.murata.miyagi.jp/contact.html",
+       "rank": 2,
+       "topic": false,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.3",
+       "title": "企画財政課へのお問い合わせ | 宮城県村田町",
+       "url": "https://www.town.murata.miyagi.jp/news/192-2",
+       "rank": 3,
+       "topic": false,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.4",
+       "title": "村田町個別施設計画 （案） 令和3 年 月 村 田 町",
+       "url": "https://www.town.murata.miyagi.jp/cyosei/seisaku/cyokisougou/file/11.pdf#page=18",
+       "rank": 4,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.5",
+       "title": "宮城県村田町 | 暮らし・手続き",
+       "url": "https://www.town.murata.miyagi.jp/kurashi/suidou/shitei_kojiten/index.html",
+       "rank": 5,
+       "topic": false,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.1",
+       "title": "宮城県村田町 | 子育て・教育｜町の文化財",
+       "url": "https://www.town.murata.miyagi.jp/kosodate/bunkazai/machi_bunkazai/index.html",
+       "rank": 1,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.2",
+       "title": "むらたまち議会だより90.indd",
+       "url": "https://www.town.murata.miyagi.jp/cyosei/gikai/gikai_dayori/file/90.pdf#page=21",
+       "rank": 2,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.3",
+       "title": "宮城県村田町 | 子育て・教育｜企画展のお知らせ",
+       "url": "https://www.town.murata.miyagi.jp/kosodate/miraikan/kikakuten_oshirase/index.html",
+       "rank": 3,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.4",
+       "title": "77号-p01.eps",
+       "url": "https://www.town.murata.miyagi.jp/cyosei/gikai/gikai_dayori/file/77.pdf#page=10",
+       "rank": 4,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.5",
+       "title": "村田町文化財保護条例施行規則",
+       "url": "https://www.town.murata.miyagi.jp/cyosei/on-line/reiki_int/reiki_honbun/c215RG00000250.html",
+       "rank": 5,
+       "topic": true,
+       "official_domain": true
+      }
+     ],
+     "status": "返却",
+     "jst": "2026-12-30T22:20:33+09:00",
+     "returned": 10
+    },
+    {
+     "q": "site:town.murata.miyagi.jp 宮城県 村田町 \"埋蔵文化財\" 開発 事前協議 手続き 教育委員会",
+     "at": "2026-12-30T13:20:33.912Z",
+     "hits": [
+      {
+       "key": "Q2.1",
+       "title": "宮城県村田町 | 子育て・教育｜町の文化財",
+       "url": "https://www.town.murata.miyagi.jp/kosodate/bunkazai/machi_bunkazai/index.html",
+       "rank": 1,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.2",
+       "title": "むらたまち議会だより90.indd",
+       "url": "https://www.town.murata.miyagi.jp/cyosei/gikai/gikai_dayori/file/90.pdf#page=21",
+       "rank": 2,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.3",
+       "title": "宮城県村田町 | 子育て・教育｜企画展のお知らせ",
+       "url": "https://www.town.murata.miyagi.jp/kosodate/miraikan/kikakuten_oshirase/index.html",
+       "rank": 3,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.4",
+       "title": "77号-p01.eps",
+       "url": "https://www.town.murata.miyagi.jp/cyosei/gikai/gikai_dayori/file/77.pdf#page=10",
+       "rank": 4,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.5",
+       "title": "村田町文化財保護条例施行規則",
+       "url": "https://www.town.murata.miyagi.jp/cyosei/on-line/reiki_int/reiki_honbun/c215RG00000250.html",
+       "rank": 5,
+       "topic": true,
+       "official_domain": true
+      }
+     ],
+     "status": "返却",
+     "jst": "2026-12-30T22:20:33+09:00",
+     "returned": 5
+    }
+   ],
+   "documents": [
+    {
+     "k": "D1",
+     "url": "https://www.town.murata.miyagi.jp/kosodate/bunkazai/machi_bunkazai/index.html",
+     "via": "original",
+     "find": "",
+     "lineno": null,
+     "at": "2026-12-30T13:20:33.633Z",
+     "format": "text/html",
+     "title": "宮城県村田町 | 子育て・教育｜町の文化財",
+     "lines": 130,
+     "hits": [
+      1
+     ],
+     "status": "部分本文",
+     "anchor": "## 埋蔵文化財の確認調査・工事立会い",
+     "truncated": false,
+     "locator": "L131",
+     "department_hint": "Image: 村田町歴史みらい館",
+     "date_hint": "更新日:2025年9月8日",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false,
+     "jst": "2026-12-30T22:20:33+09:00",
+     "source_id": "04322-S0001"
+    },
+    {
+     "k": "D2",
+     "url": "https://www.town.murata.miyagi.jp/cyosei/on-line/reiki_int/reiki_honbun/c215RG00000250.html",
+     "via": "Q2.5",
+     "find": "",
+     "lineno": null,
+     "at": "2026-12-30T13:20:34.259Z",
+     "format": "text/html",
+     "title": "村田町文化財保護条例施行規則",
+     "lines": 121,
+     "hits": [],
+     "status": "部分本文",
+     "anchor": "",
+     "truncated": false,
+     "locator": "",
+     "department_hint": "第18条　条例第18条前段の規定により教育委員会規則で定める届出を要する事由は、次の各号に掲げる事由とする。",
+     "date_hint": "平成元年3月31日",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false,
+     "jst": "2026-12-30T22:20:34+09:00",
+     "source_id": "R229-16-04322-D2"
+    },
+    {
+     "k": "D3",
+     "url": "https://www.town.murata.miyagi.jp/cyosei/seisaku/cyokisougou/file/11.pdf#page=18",
+     "via": "Q1.4",
+     "find": "",
+     "lineno": null,
+     "at": "2026-12-30T13:20:35.198Z",
+     "format": "application/pdf",
+     "title": "はじめに",
+     "lines": 310,
+     "hits": [],
+     "status": "部分本文",
+     "anchor": "",
+     "truncated": false,
+     "locator": "",
+     "department_hint": "施設名 中央公民館 所管課 生涯学習課",
+     "date_hint": "本町においては、公共施設等の半数以上が、高度経済成長期以降の昭和 40 年代から 60",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false,
+     "jst": "2026-12-30T22:20:35+09:00",
+     "source_id": "R229-16-04322-D3"
+    }
+   ],
+   "review": "既存抜粋を正規化照合。確認範囲で当該記載の差し替え根拠なし。",
+   "original_changed": false
+  },
+  {
+   "uid": "04444",
+   "prefecture": "宮城県",
+   "name": "色麻町",
+   "action": "再探索候補",
+   "trigger": "関連資料・照会未確認表示",
+   "original_date": "2026-12-28",
+   "original_refs": "04444-S0001",
+   "paragraph_hashes": [
+    "6e029a6b38f64c1c7ea80c6047b1d297695e889b900041d76eaedeaa7ccd20f6"
+   ],
+   "match": "全抜粋一致",
+   "matched": [
+    1
+   ],
+   "also_matched": [],
+   "queries": [
+    {
+     "q": "site:town.shikama.miyagi.jp 宮城県 色麻町 埋蔵文化財 包蔵地 照会 確認 工事",
+     "at": "2026-12-30T13:20:33.284Z",
+     "hits": [
+      {
+       "key": "Q1.1",
+       "title": "文化財の取り扱い／色麻町",
+       "url": "https://www.town.shikama.miyagi.jp/soshiki/shakai_kyoiku/8/462.html",
+       "rank": 1,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.2",
+       "title": "組織案内／色麻町",
+       "url": "https://www.town.shikama.miyagi.jp/soshiki/somu/24/494.html",
+       "rank": 2,
+       "topic": false,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.3",
+       "title": "お問い合わせ／色麻町",
+       "url": "https://www.town.shikama.miyagi.jp/kurashi/otoiawas/index.html",
+       "rank": 3,
+       "topic": false,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.4",
+       "title": "お問い合わせ／色麻町",
+       "url": "https://www.town.shikama.miyagi.jp/soshiki/somu/this_site/1934.html",
+       "rank": 4,
+       "topic": false,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.5",
+       "title": "組織案内／色麻町",
+       "url": "https://www.town.shikama.miyagi.jp/chosei/soshiki/1507.html",
+       "rank": 5,
+       "topic": false,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.1",
+       "title": "文化財の取り扱い／色麻町",
+       "url": "https://www.town.shikama.miyagi.jp/soshiki/shakai_kyoiku/8/462.html",
+       "rank": 1,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.2",
+       "title": "色麻町教育委員会の事務の管理及び執行状況",
+       "url": "https://www.town.shikama.miyagi.jp/material/files/group/17/tenkenhyoukaR6.pdf#page=42",
+       "rank": 2,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.3",
+       "title": "色麻町教育委員会の事務の管理及び執行状況",
+       "url": "https://www.town.shikama.miyagi.jp/material/files/group/17/20181225-152827.pdf#page=54",
+       "rank": 3,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.4",
+       "title": "ページのどこかにカッペイくんが３体",
+       "url": "https://www.town.shikama.miyagi.jp/material/files/group/1/8gatukouho.pdf#page=14",
+       "rank": 4,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.5",
+       "title": "色麻町教育委員会の事務の管理及び執行状況",
+       "url": "https://www.town.shikama.miyagi.jp/material/files/group/17/20140911-160457.pdf#page=93",
+       "rank": 5,
+       "topic": true,
+       "official_domain": true
+      }
+     ],
+     "status": "返却",
+     "jst": "2026-12-30T22:20:33+09:00",
+     "returned": 10
+    },
+    {
+     "q": "site:town.shikama.miyagi.jp 宮城県 色麻町 \"埋蔵文化財\" 開発 事前協議 手続き 教育委員会",
+     "at": "2026-12-30T13:20:33.886Z",
+     "hits": [
+      {
+       "key": "Q2.1",
+       "title": "文化財の取り扱い／色麻町",
+       "url": "https://www.town.shikama.miyagi.jp/soshiki/shakai_kyoiku/8/462.html",
+       "rank": 1,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.2",
+       "title": "色麻町教育委員会の事務の管理及び執行状況",
+       "url": "https://www.town.shikama.miyagi.jp/material/files/group/17/tenkenhyoukaR6.pdf#page=42",
+       "rank": 2,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.3",
+       "title": "色麻町教育委員会の事務の管理及び執行状況",
+       "url": "https://www.town.shikama.miyagi.jp/material/files/group/17/20181225-152827.pdf#page=54",
+       "rank": 3,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.4",
+       "title": "ページのどこかにカッペイくんが３体",
+       "url": "https://www.town.shikama.miyagi.jp/material/files/group/1/8gatukouho.pdf#page=14",
+       "rank": 4,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.5",
+       "title": "色麻町教育委員会の事務の管理及び執行状況",
+       "url": "https://www.town.shikama.miyagi.jp/material/files/group/17/20140911-160457.pdf#page=93",
+       "rank": 5,
+       "topic": true,
+       "official_domain": true
+      }
+     ],
+     "status": "返却",
+     "jst": "2026-12-30T22:20:33+09:00",
+     "returned": 5
+    }
+   ],
+   "documents": [
+    {
+     "k": "D1",
+     "url": "https://www.town.shikama.miyagi.jp/soshiki/shakai_kyoiku/8/462.html",
+     "via": "original",
+     "find": "",
+     "lineno": null,
+     "at": "2026-12-30T13:20:33.627Z",
+     "format": "text/html",
+     "title": "文化財の取り扱い／色麻町",
+     "lines": 79,
+     "hits": [
+      1
+     ],
+     "status": "部分本文",
+     "anchor": "対象地が埋蔵文化財包蔵地内である場合は、事業が計画通り行えるか、協議の必要があるのかについて説明いたします。",
+     "truncated": false,
+     "locator": "L82",
+     "department_hint": "* 生涯学習課",
+     "date_hint": "*   *   * 公開日：2021年02月16日",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false,
+     "jst": "2026-12-30T22:20:33+09:00",
+     "source_id": "04444-S0001"
+    },
+    {
+     "k": "D2",
+     "url": "https://www.town.shikama.miyagi.jp/material/files/group/17/tenkenhyoukaR6.pdf#page=42",
+     "via": "Q2.2",
+     "find": "",
+     "lineno": null,
+     "at": "2026-12-30T13:20:34.207Z",
+     "format": "application/pdf",
+     "title": "",
+     "lines": 254,
+     "hits": [],
+     "status": "部分本文",
+     "anchor": "",
+     "truncated": false,
+     "locator": "",
+     "department_hint": "教育委員会",
+     "date_hint": "平成１９年６月に，「地方教育行政の組織及び運営に関する法律」の一部が改正され，",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false,
+     "jst": "2026-12-30T22:20:34+09:00",
+     "source_id": "R229-16-04444-D2"
+    },
+    {
+     "k": "D3",
+     "url": "https://www.town.shikama.miyagi.jp/material/files/group/17/20181225-152827.pdf#page=54",
+     "via": "Q2.3",
+     "find": "",
+     "lineno": null,
+     "at": "2026-12-30T13:20:34.554Z",
+     "format": "application/pdf",
+     "title": "",
+     "lines": 263,
+     "hits": [],
+     "status": "部分本文",
+     "anchor": "",
+     "truncated": false,
+     "locator": "",
+     "department_hint": "教育委員会",
+     "date_hint": "平成１９年６月に，「地方教育行政の組織及び運営に関する法律」の一部が改正され，",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false,
+     "jst": "2026-12-30T22:20:34+09:00",
+     "source_id": "R229-16-04444-D3"
+    }
+   ],
+   "review": "県遺跡地図での分布確認を再確認。",
+   "original_changed": false
+  },
+  {
+   "uid": "05000",
+   "prefecture": "秋田県",
+   "name": "秋田県",
+   "action": "再探索候補",
+   "trigger": "関連資料・照会未確認表示",
+   "original_date": "2026-12-29",
+   "original_refs": "05000-S0003",
+   "paragraph_hashes": [
+    "4478d1f856c3ec4ea1aa5cc55174814b3c77b05bb7f6bb63fb87e878dc421aaa"
+   ],
+   "match": "全抜粋一致",
+   "matched": [
+    1
+   ],
+   "also_matched": [],
+   "queries": [
+    {
+     "q": "site:pref.akita.lg.jp 秋田県 埋蔵文化財 包蔵地 照会 確認 工事",
+     "at": "2026-12-30T13:20:33.284Z",
+     "hits": [
+      {
+       "key": "Q1.1",
+       "title": "Ｒ７秋田県の生涯学習・文化財保護－施策の概要－",
+       "url": "https://www.pref.akita.lg.jp/uploads/public/archive_0000009699_00/%E6%83%85%E3%82%BB%E6%B8%88/%EF%BC%B2%EF%BC%97%E7%A7%8B%E7%94%B0%E7%9C%8C%E3%81%AE%E7%94%9F%E6%B6%AF%E5%AD%A6%E7%BF%92%E3%83%BB%E6%96%87%E5%8C%96%E8%B2%A1%E4%BF%9D%E8%AD%B7%EF%BC%8D%E6%96%BD%E7%AD%96%E3%81%AE%E6%A6%82%E8%A6%81%EF%BC%8D.pdf#page=211",
+       "rank": 1,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.2",
+       "title": "００１生涯学習課重点施策",
+       "url": "https://www.pref.akita.lg.jp/uploads/public/archive_0000009699_00/0528%E7%94%9F%E6%B6%AF%E3%83%BB%E6%96%87%E5%8C%96%E8%B2%A1%E7%B5%B1%E5%90%88.pdf#page=212",
+       "rank": 2,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.3",
+       "title": "文化財保護Ⅲ",
+       "url": "https://www.pref.akita.lg.jp/uploads/public/archive_0000009699_00/%E6%83%85%E3%82%BB%E6%B8%88/%E6%96%87%E5%8C%96%E8%B2%A1%E4%BF%9D%E8%AD%B7%E2%85%A2.pdf#page=41",
+       "rank": 3,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.4",
+       "title": "Ｒ３表紙～目次",
+       "url": "https://www.pref.akita.lg.jp/uploads/public/archive_0000009699_00/R3%E6%96%BD%E7%AD%96%E3%81%AE%E6%A6%82%E8%A6%81/%EF%BC%B2%EF%BC%93%E7%94%9F%E6%B6%AF%E5%AD%A6%E7%BF%92%E3%83%BB%E6%96%87%E5%8C%96%E8%B2%A1%E4%BF%9D%E8%AD%B7%E3%80%8C%E6%96%BD%E7%AD%96%E3%81%AE%E6%A6%82%E8%A6%81%E3%80%8D.pdf#page=206",
+       "rank": 4,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.5",
+       "title": "秋田県埋蔵文化財センター | アクセス・連絡先",
+       "url": "https://common3.pref.akita.lg.jp/maibun/html/outline/access.html",
+       "rank": 5,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.1",
+       "title": "【済】中仕切り（文化財Ⅲ）",
+       "url": "https://www.pref.akita.lg.jp/uploads/public/archive_0000009699_00/R3%E6%96%BD%E7%AD%96%E3%81%AE%E6%A6%82%E8%A6%81/%E6%96%87%E5%8C%96%E8%B2%A1%E2%85%A2.pdf#page=40",
+       "rank": 1,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.2",
+       "title": "文化財保護Ⅲ",
+       "url": "https://www.pref.akita.lg.jp/uploads/public/archive_0000009699_00/%E6%83%85%E3%82%BB%E6%B8%88/%E6%96%87%E5%8C%96%E8%B2%A1%E4%BF%9D%E8%AD%B7%E2%85%A2.pdf#page=41",
+       "rank": 2,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.3",
+       "title": "文化財保護 Ⅲ 資 料",
+       "url": "https://www.pref.akita.lg.jp/uploads/public/archive_0000009699_00/%EF%BC%B2%EF%BC%95%E6%96%BD%E7%AD%96%E6%A6%82%E8%A6%81/%E6%96%87%E5%8C%96%E8%B2%A1%E2%85%A2.pdf#page=41",
+       "rank": 3,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.4",
+       "title": "Ｒ３表紙～目次",
+       "url": "https://www.pref.akita.lg.jp/uploads/public/archive_0000009699_00/R3%E6%96%BD%E7%AD%96%E3%81%AE%E6%A6%82%E8%A6%81/%EF%BC%B2%EF%BC%93%E7%94%9F%E6%B6%AF%E5%AD%A6%E7%BF%92%E3%83%BB%E6%96%87%E5%8C%96%E8%B2%A1%E4%BF%9D%E8%AD%B7%E3%80%8C%E6%96%BD%E7%AD%96%E3%81%AE%E6%A6%82%E8%A6%81%E3%80%8D.pdf#page=206",
+       "rank": 4,
+       "topic": true,
+       "official_domain": true
+      }
+     ],
+     "status": "返却",
+     "jst": "2026-12-30T22:20:33+09:00",
+     "returned": 9
+    },
+    {
+     "q": "site:pref.akita.lg.jp 秋田県 \"埋蔵文化財\" 開発 事前協議 手続き 教育委員会",
+     "at": "2026-12-30T13:20:34.419Z",
+     "hits": [
+      {
+       "key": "Q2.1",
+       "title": "【済】中仕切り（文化財Ⅲ）",
+       "url": "https://www.pref.akita.lg.jp/uploads/public/archive_0000009699_00/R3%E6%96%BD%E7%AD%96%E3%81%AE%E6%A6%82%E8%A6%81/%E6%96%87%E5%8C%96%E8%B2%A1%E2%85%A2.pdf#page=40",
+       "rank": 1,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.2",
+       "title": "文化財保護Ⅲ",
+       "url": "https://www.pref.akita.lg.jp/uploads/public/archive_0000009699_00/%E6%83%85%E3%82%BB%E6%B8%88/%E6%96%87%E5%8C%96%E8%B2%A1%E4%BF%9D%E8%AD%B7%E2%85%A2.pdf#page=41",
+       "rank": 2,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.3",
+       "title": "文化財保護 Ⅲ 資 料",
+       "url": "https://www.pref.akita.lg.jp/uploads/public/archive_0000009699_00/%EF%BC%B2%EF%BC%95%E6%96%BD%E7%AD%96%E6%A6%82%E8%A6%81/%E6%96%87%E5%8C%96%E8%B2%A1%E2%85%A2.pdf#page=41",
+       "rank": 3,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.4",
+       "title": "Ｒ３表紙～目次",
+       "url": "https://www.pref.akita.lg.jp/uploads/public/archive_0000009699_00/R3%E6%96%BD%E7%AD%96%E3%81%AE%E6%A6%82%E8%A6%81/%EF%BC%B2%EF%BC%93%E7%94%9F%E6%B6%AF%E5%AD%A6%E7%BF%92%E3%83%BB%E6%96%87%E5%8C%96%E8%B2%A1%E4%BF%9D%E8%AD%B7%E3%80%8C%E6%96%BD%E7%AD%96%E3%81%AE%E6%A6%82%E8%A6%81%E3%80%8D.pdf#page=206",
+       "rank": 4,
+       "topic": true,
+       "official_domain": true
+      }
+     ],
+     "status": "返却",
+     "jst": "2026-12-30T22:20:34+09:00",
+     "returned": 4
+    }
+   ],
+   "documents": [
+    {
+     "k": "D1",
+     "url": "https://www.pref.akita.lg.jp/uploads/public/archive_0000009699_00/%E6%83%85%E3%82%BB%E6%B8%88/%E6%96%87%E5%8C%96%E8%B2%A1%E4%BF%9D%E8%AD%B7%E2%85%A2.pdf#page=41",
+     "via": "original",
+     "find": "",
+     "lineno": null,
+     "at": "2026-12-30T13:20:33.721Z",
+     "format": "application/pdf",
+     "title": "文化財保護Ⅲ",
+     "lines": 392,
+     "hits": [],
+     "status": "部分本文",
+     "anchor": "",
+     "truncated": false,
+     "locator": "",
+     "department_hint": "",
+     "date_hint": "令和7年４月１日現在",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false,
+     "jst": "2026-12-30T22:20:33+09:00",
+     "source_id": "05000-S0003"
+    },
+    {
+     "k": "D2",
+     "url": "https://www.pref.akita.lg.jp/uploads/public/archive_0000009699_00/%E6%83%85%E3%82%BB%E6%B8%88/%E6%96%87%E5%8C%96%E8%B2%A1%E4%BF%9D%E8%AD%B7%E2%85%A2.pdf#page=41",
+     "via": "pdf_find",
+     "find": "埋蔵文化財包蔵地の",
+     "lineno": null,
+     "at": "2026-12-30T13:20:34.087Z",
+     "format": "application/pdf",
+     "title": "文化財保護Ⅲ",
+     "lines": 1,
+     "hits": [
+      1
+     ],
+     "status": "部分本文",
+     "anchor": "埋蔵文化財包蔵地の有無および取り扱いの協議",
+     "truncated": false,
+     "locator": "L4252@P40",
+     "department_hint": "",
+     "date_hint": "",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false,
+     "jst": "2026-12-30T22:20:34+09:00",
+     "source_id": "05000-S0003"
+    },
+    {
+     "k": "D3",
+     "url": "https://www.pref.akita.lg.jp/uploads/public/archive_0000009699_00/%E6%83%85%E3%82%BB%E6%B8%88/%EF%BC%B2%EF%BC%97%E7%A7%8B%E7%94%B0%E7%9C%8C%E3%81%AE%E7%94%9F%E6%B6%AF%E5%AD%A6%E7%BF%92%E3%83%BB%E6%96%87%E5%8C%96%E8%B2%A1%E4%BF%9D%E8%AD%B7%EF%BC%8D%E6%96%BD%E7%AD%96%E3%81%AE%E6%A6%82%E8%A6%81%EF%BC%8D.pdf#page=211",
+     "via": "Q1.1",
+     "find": "",
+     "lineno": null,
+     "at": "2026-12-30T13:20:34.747Z",
+     "format": "",
+     "title": "",
+     "lines": 0,
+     "hits": [],
+     "status": "取得不能",
+     "anchor": "",
+     "truncated": false,
+     "locator": "",
+     "department_hint": "",
+     "date_hint": "",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false,
+     "jst": "2026-12-30T22:20:34+09:00",
+     "source_id": "R229-16-05000-D3"
+    },
+    {
+     "k": "D4",
+     "url": "https://common3.pref.akita.lg.jp/maibun/html/outline/access.html",
+     "via": "Q1.5",
+     "find": "",
+     "lineno": null,
+     "at": "2026-12-30T13:20:35.250Z",
+     "format": "text/html",
+     "title": "秋田県埋蔵文化財センター | アクセス・連絡先",
+     "lines": 246,
+     "hits": [],
+     "status": "部分本文",
+     "anchor": "",
+     "truncated": false,
+     "locator": "",
+     "department_hint": "秋田県埋蔵文化財センター",
+     "date_hint": "",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false,
+     "jst": "2026-12-30T22:20:35+09:00",
+     "source_id": "R229-16-05000-D4"
+    }
+   ],
+   "review": "行政の協議工程を確認。住民向けに一律の個別照会を求める文とは区別。",
+   "original_changed": false
+  },
+  {
+   "uid": "06206",
+   "prefecture": "山形県",
+   "name": "寒河江市",
+   "action": "再探索候補",
+   "trigger": "関連資料・照会未確認表示",
+   "original_date": "2026-12-28",
+   "original_refs": "06206-S0001",
+   "paragraph_hashes": [
+    "65c51e2626a07a17c2158f1cc08268e8eb7f638a4d594acaa1b506d7323e1fad"
+   ],
+   "match": "全抜粋一致",
+   "matched": [
+    1
+   ],
+   "also_matched": [],
+   "queries": [
+    {
+     "q": "site:city.sagae.yamagata.jp 山形県 寒河江市 埋蔵文化財 包蔵地 照会 確認 工事",
+     "at": "2026-12-30T13:20:33.284Z",
+     "hits": [
+      {
+       "key": "Q1.1",
+       "title": "山形県電子申請・施設予約サービス：寒河江市公式サイト",
+       "url": "https://www.city.sagae.yamagata.jp/kurashi/tetuduki/e_shinsei.html",
+       "rank": 1,
+       "topic": false,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.2",
+       "title": "お問い合わせ・各課直通電話番号：寒河江市公式サイト",
+       "url": "https://www.city.sagae.yamagata.jp/toiawase/tyokutuu.html",
+       "rank": 2,
+       "topic": false,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.3",
+       "title": "お問い合わせ：寒河江市公式サイト",
+       "url": "https://www.city.sagae.yamagata.jp/toiawase/index.html",
+       "rank": 3,
+       "topic": false,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.4",
+       "title": "建設管理課：寒河江市公式サイト",
+       "url": "https://www.city.sagae.yamagata.jp/shisei/soshikiichiran/kensetsu_job.html",
+       "rank": 4,
+       "topic": false,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.5",
+       "title": "寒河江市議会第４回定例会 15・12・４ 名簿・日程",
+       "url": "https://www.city.sagae.yamagata.jp/shigikai/gijiroku/gijiroku2003/g-2003.files/12.pdf#page=76",
+       "rank": 5,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.1",
+       "title": "寒河江市立新中学校施設整備",
+       "url": "https://www.city.sagae.yamagata.jp/kurashi/kyoiku/shisetsu/new-school.files/kousou.pdf#page=54",
+       "rank": 1,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.2",
+       "title": "寒河江市立新中学校施設整備",
+       "url": "https://www.city.sagae.yamagata.jp/kurashi/kyoiku/shisetsu/new-school.files/kousou.pdf#page=52",
+       "rank": 2,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.3",
+       "title": "寒河江市立新中学校施設整備",
+       "url": "https://www.city.sagae.yamagata.jp/kurashi/kyoiku/shisetsu/new-school.files/kousou.pdf#page=53",
+       "rank": 3,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.4",
+       "title": "寒河江市立新中学校施設整備",
+       "url": "https://www.city.sagae.yamagata.jp/kurashi/kyoiku/shisetsu/new-school.files/kousou.pdf#page=57",
+       "rank": 4,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.5",
+       "title": "寒河江市議会第４回定例会 15・12・４ 名簿・日程",
+       "url": "https://www.city.sagae.yamagata.jp/shigikai/gijiroku/gijiroku2003/g-2003.files/12.pdf#page=76",
+       "rank": 5,
+       "topic": true,
+       "official_domain": true
+      }
+     ],
+     "status": "返却",
+     "jst": "2026-12-30T22:20:33+09:00",
+     "returned": 10
+    },
+    {
+     "q": "site:city.sagae.yamagata.jp 山形県 寒河江市 \"埋蔵文化財\" 開発 事前協議 手続き 教育委員会",
+     "at": "2026-12-30T13:20:34.320Z",
+     "hits": [
+      {
+       "key": "Q2.1",
+       "title": "寒河江市立新中学校施設整備",
+       "url": "https://www.city.sagae.yamagata.jp/kurashi/kyoiku/shisetsu/new-school.files/kousou.pdf#page=54",
+       "rank": 1,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.2",
+       "title": "寒河江市立新中学校施設整備",
+       "url": "https://www.city.sagae.yamagata.jp/kurashi/kyoiku/shisetsu/new-school.files/kousou.pdf#page=52",
+       "rank": 2,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.3",
+       "title": "寒河江市立新中学校施設整備",
+       "url": "https://www.city.sagae.yamagata.jp/kurashi/kyoiku/shisetsu/new-school.files/kousou.pdf#page=53",
+       "rank": 3,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.4",
+       "title": "寒河江市立新中学校施設整備",
+       "url": "https://www.city.sagae.yamagata.jp/kurashi/kyoiku/shisetsu/new-school.files/kousou.pdf#page=57",
+       "rank": 4,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.5",
+       "title": "寒河江市議会第４回定例会 15・12・４ 名簿・日程",
+       "url": "https://www.city.sagae.yamagata.jp/shigikai/gijiroku/gijiroku2003/g-2003.files/12.pdf#page=76",
+       "rank": 5,
+       "topic": true,
+       "official_domain": true
+      }
+     ],
+     "status": "返却",
+     "jst": "2026-12-30T22:20:34+09:00",
+     "returned": 5
+    }
+   ],
+   "documents": [
+    {
+     "k": "D1",
+     "url": "https://www.city.sagae.yamagata.jp/shigikai/gijiroku/gijiroku2003/g-2003.files/12.pdf#page=76",
+     "via": "original",
+     "find": "",
+     "lineno": null,
+     "at": "2026-12-30T13:20:33.596Z",
+     "format": "application/pdf",
+     "title": "寒河江市議会第４回定例会 15・12・４ 名簿・日程",
+     "lines": 206,
+     "hits": [],
+     "status": "部分本文",
+     "anchor": "",
+     "truncated": false,
+     "locator": "",
+     "department_hint": "告、行政報告、教育委員会",
+     "date_hint": "ただいまから平成15年第４回寒河江市議会定例会を開会いたします。",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false,
+     "jst": "2026-12-30T22:20:33+09:00",
+     "source_id": "06206-S0001"
+    },
+    {
+     "k": "D2",
+     "url": "https://www.city.sagae.yamagata.jp/shigikai/gijiroku/gijiroku2003/g-2003.files/12.pdf#page=76",
+     "via": "pdf_find",
+     "find": "本市では埋蔵文化財",
+     "lineno": null,
+     "at": "2026-12-30T13:20:33.923Z",
+     "format": "application/pdf",
+     "title": "寒河江市議会第４回定例会 15・12・４ 名簿・日程",
+     "lines": 1,
+     "hits": [
+      1
+     ],
+     "status": "部分本文",
+     "anchor": "本市では埋蔵文化財分布図を開発と関係する各課に配付し、建築確認や農地転用及び公共事業の計画策定に際し、事前に",
+     "truncated": false,
+     "locator": "L1740@P75",
+     "department_hint": "本市では埋蔵文化財分布図を開発と関係する各課に配付し、建築確認や農地転用及び公共事業の計画策定に際し、事前に",
+     "date_hint": "",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false,
+     "jst": "2026-12-30T22:20:33+09:00",
+     "source_id": "06206-S0001"
+    },
+    {
+     "k": "D3",
+     "url": "https://www.city.sagae.yamagata.jp/kurashi/kyoiku/shisetsu/new-school.files/kousou.pdf#page=54",
+     "via": "Q2.1",
+     "find": "",
+     "lineno": null,
+     "at": "2026-12-30T13:20:34.681Z",
+     "format": "",
+     "title": "",
+     "lines": 0,
+     "hits": [],
+     "status": "取得不能",
+     "anchor": "",
+     "truncated": false,
+     "locator": "",
+     "department_hint": "",
+     "date_hint": "",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false,
+     "jst": "2026-12-30T22:20:34+09:00",
+     "source_id": "R229-16-06206-D3"
+    }
+   ],
+   "review": "市議会記録の抜粋一致。現行の取扱いへの適用は保留。",
+   "original_changed": false
+  },
+  {
+   "uid": "07000",
+   "prefecture": "福島県",
+   "name": "福島県",
+   "action": "再探索候補",
+   "trigger": "15字未満の抜粋 | 抜粋単独では対象不明 | 関連資料・照会未確認表示",
+   "original_date": "2026-12-29",
+   "original_refs": "07000-S0005",
+   "paragraph_hashes": [
+    "2c26bbcf0b1723dc5d5134594fde94cff16593db7fffcaf0daa2036b5a39712c"
+   ],
+   "match": "全抜粋一致",
+   "matched": [
+    1
+   ],
+   "also_matched": [],
+   "queries": [
+    {
+     "q": "site:pref.fukushima.lg.jp 福島県 埋蔵文化財 包蔵地 照会 確認 工事",
+     "at": "2026-12-30T13:20:33.284Z",
+     "hits": [
+      {
+       "key": "Q1.1",
+       "title": "",
+       "url": "https://www.pref.fukushima.lg.jp/uploaded/attachment/624044.pdf#page=28",
+       "rank": 1,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.2",
+       "title": "# 図１－３－１ 埋蔵文化財保護の流れ",
+       "url": "https://www.pref.fukushima.lg.jp/uploaded/attachment/244436.pdf#page=26",
+       "rank": 2,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.3",
+       "title": "開発計画から発掘調査までの流れ",
+       "url": "https://www.pref.fukushima.lg.jp/uploaded/attachment/640511.pdf#page=1",
+       "rank": 3,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.4",
+       "title": "文化財保護法の諸届出等とその記入の仕方",
+       "url": "https://www.pref.fukushima.lg.jp/img/kyouiku/attachment/900590.pdf#page=1",
+       "rank": 4,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.5",
+       "title": "文化財関係法令・届出様式等 - 福島県ホームページ",
+       "url": "https://pref.fukushima.lg.jp/site/edu/bunkazai24.html",
+       "rank": 5,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.1",
+       "title": "文化財保護法の諸届出等とその記入の仕方",
+       "url": "https://www.pref.fukushima.lg.jp/img/kyouiku/attachment/900590.pdf#page=1",
+       "rank": 1,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.2",
+       "title": "開発計画から発掘調査までの流れ",
+       "url": "https://www.pref.fukushima.lg.jp/uploaded/attachment/640511.pdf#page=1",
+       "rank": 2,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.3",
+       "title": "# 図１－３－１ 埋蔵文化財保護の流れ",
+       "url": "https://www.pref.fukushima.lg.jp/uploaded/attachment/244436.pdf#page=26",
+       "rank": 3,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.4",
+       "title": "",
+       "url": "https://www.pref.fukushima.lg.jp/uploaded/attachment/624044.pdf#page=28",
+       "rank": 4,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.5",
+       "title": "改正１",
+       "url": "https://www.pref.fukushima.lg.jp/uploaded/attachment/640538.pdf#page=3",
+       "rank": 5,
+       "topic": true,
+       "official_domain": true
+      }
+     ],
+     "status": "返却",
+     "jst": "2026-12-30T22:20:33+09:00",
+     "returned": 10
+    },
+    {
+     "q": "site:pref.fukushima.lg.jp 福島県 \"埋蔵文化財\" 開発 事前協議 手続き 教育委員会",
+     "at": "2026-12-30T13:20:33.932Z",
+     "hits": [
+      {
+       "key": "Q2.1",
+       "title": "文化財保護法の諸届出等とその記入の仕方",
+       "url": "https://www.pref.fukushima.lg.jp/img/kyouiku/attachment/900590.pdf#page=1",
+       "rank": 1,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.2",
+       "title": "開発計画から発掘調査までの流れ",
+       "url": "https://www.pref.fukushima.lg.jp/uploaded/attachment/640511.pdf#page=1",
+       "rank": 2,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.3",
+       "title": "# 図１－３－１ 埋蔵文化財保護の流れ",
+       "url": "https://www.pref.fukushima.lg.jp/uploaded/attachment/244436.pdf#page=26",
+       "rank": 3,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.4",
+       "title": "",
+       "url": "https://www.pref.fukushima.lg.jp/uploaded/attachment/624044.pdf#page=28",
+       "rank": 4,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.5",
+       "title": "改正１",
+       "url": "https://www.pref.fukushima.lg.jp/uploaded/attachment/640538.pdf#page=3",
+       "rank": 5,
+       "topic": true,
+       "official_domain": true
+      }
+     ],
+     "status": "返却",
+     "jst": "2026-12-30T22:20:33+09:00",
+     "returned": 5
+    }
+   ],
+   "documents": [
+    {
+     "k": "D1",
+     "url": "https://www.pref.fukushima.lg.jp/uploaded/attachment/640529.pdf#page=3",
+     "via": "original",
+     "find": "",
+     "lineno": null,
+     "at": "2026-12-30T13:20:33.672Z",
+     "format": "application/pdf",
+     "title": "福島県教育委員会案",
+     "lines": 151,
+     "hits": [
+      1
+     ],
+     "status": "部分本文",
+     "anchor": "遺跡の所在の有無を確認する。",
+     "truncated": false,
+     "locator": "L44@P2",
+     "department_hint": "４ 埋蔵文化財保護に係る開発事業との調整",
+     "date_hint": "（２） この基準は、平成１２年４月１日から適用するものとする。（別表）",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false,
+     "jst": "2026-12-30T22:20:33+09:00",
+     "source_id": "07000-S0005"
+    },
+    {
+     "k": "D2",
+     "url": "https://www.pref.fukushima.lg.jp/img/kyouiku/attachment/900590.pdf#page=1",
+     "via": "Q1.4",
+     "find": "",
+     "lineno": null,
+     "at": "2026-12-30T13:20:34.319Z",
+     "format": "application/pdf",
+     "title": "文化財保護法の諸届出等とその記入の仕方",
+     "lines": 34,
+     "hits": [],
+     "status": "部分本文",
+     "anchor": "",
+     "truncated": false,
+     "locator": "",
+     "department_hint": "文化財保護法の埋蔵文化財関係手続きについて",
+     "date_hint": "",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false,
+     "jst": "2026-12-30T22:20:34+09:00",
+     "source_id": "R229-16-07000-D2"
+    },
+    {
+     "k": "D3",
+     "url": "https://pref.fukushima.lg.jp/site/edu/bunkazai24.html",
+     "via": "Q1.5",
+     "find": "",
+     "lineno": null,
+     "at": "2026-12-30T13:20:34.617Z",
+     "format": "",
+     "title": "",
+     "lines": 0,
+     "hits": [],
+     "status": "取得不能",
+     "anchor": "",
+     "truncated": false,
+     "locator": "",
+     "department_hint": "",
+     "date_hint": "",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false,
+     "jst": "2026-12-30T22:20:34+09:00",
+     "source_id": "R229-16-07000-D3"
+    }
+   ],
+   "review": "県教委取扱い基準の閲覧管理と遺跡所在の確認を区別。常時閲覧は個別照会の不要を意味しない。",
+   "original_changed": false
+  },
+  {
+   "uid": "07207",
+   "prefecture": "福島県",
+   "name": "須賀川市",
+   "action": "再探索候補",
+   "trigger": "関連資料・照会未確認表示",
+   "original_date": "2026-12-28",
+   "original_refs": "07207-S0001",
+   "paragraph_hashes": [
+    "5fc3511856db7f8c779171eacf90ebb3805b7a1154f3d6b926b1955d718dabcf"
+   ],
+   "match": "既存先未取得",
+   "matched": [],
+   "also_matched": [],
+   "queries": [
+    {
+     "q": "site:city.sukagawa.fukushima.jp 福島県 須賀川市 埋蔵文化財 包蔵地 照会 確認 工事",
+     "at": "2026-12-30T13:20:33.284Z",
+     "hits": [
+      {
+       "key": "Q1.1",
+       "title": "文化振興課／須賀川市公式ホームページ",
+       "url": "https://www.city.sukagawa.fukushima.jp/shisei/soshiki/bunkasportsbu/1004277.html",
+       "rank": 1,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.2",
+       "title": "第6 章 管理運営計画",
+       "url": "https://www.city.sukagawa.fukushima.jp/_res/projects/default_project/_page_/001/015/526/seibikihonkeikaku6.7.pdf#page=4",
+       "rank": 2,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.3",
+       "title": "歴史民俗資料館／須賀川市公式ホームページ",
+       "url": "https://www.city.sukagawa.fukushima.jp/shisei/soshiki/bunkasportsbu/1004289.html",
+       "rank": 3,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.4",
+       "title": "埋蔵文化財(まいぞうぶんかざい)／須賀川市公式ホームページ",
+       "url": "https://www.city.sukagawa.fukushima.jp/bunka_sports/bunka_geijyutsu/1013435/1016436/1008740.html",
+       "rank": 4,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.5",
+       "title": "建築計画概要書／須賀川市公式ホームページ",
+       "url": "https://www.city.sukagawa.fukushima.jp/kurashi/hikkoshi_sumai/1002446/1017879.html",
+       "rank": 5,
+       "topic": false,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.1",
+       "title": "第6 章 管理運営計画",
+       "url": "https://www.city.sukagawa.fukushima.jp/_res/projects/default_project/_page_/001/015/526/seibikihonkeikaku6.7.pdf#page=4",
+       "rank": 1,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.2",
+       "title": "教育要覧 令和７年度版 Education Handbook",
+       "url": "https://www.city.sukagawa.fukushima.jp/material/files/group/59/r7kyouikuyouran.pdf#page=62",
+       "rank": 2,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.3",
+       "title": "埋蔵文化財(まいぞうぶんかざい)／須賀川市公式ホームページ",
+       "url": "https://www.city.sukagawa.fukushima.jp/bunka_sports/bunka_geijyutsu/1013435/1016436/1008740.html",
+       "rank": 3,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.4",
+       "title": "教育要覧 令和６年度版 Education Handbook",
+       "url": "https://www.city.sukagawa.fukushima.jp/_res/projects/default_project/_page_/001/003/035/r6kyoikuyouran2.pdf#page=62",
+       "rank": 4,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.5",
+       "title": "【須賀川市都市計画課作成様式 R6.10】",
+       "url": "https://www.city.sukagawa.fukushima.jp/_res/projects/default_project/_page_/001/004/115/kaihatujizen2410.pdf#page=2",
+       "rank": 5,
+       "topic": true,
+       "official_domain": true
+      }
+     ],
+     "status": "返却",
+     "jst": "2026-12-30T22:20:33+09:00",
+     "returned": 10
+    },
+    {
+     "q": "site:city.sukagawa.fukushima.jp 福島県 須賀川市 \"埋蔵文化財\" 開発 事前協議 手続き 教育委員会",
+     "at": "2026-12-30T13:20:34.274Z",
+     "hits": [
+      {
+       "key": "Q2.1",
+       "title": "第6 章 管理運営計画",
+       "url": "https://www.city.sukagawa.fukushima.jp/_res/projects/default_project/_page_/001/015/526/seibikihonkeikaku6.7.pdf#page=4",
+       "rank": 1,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.2",
+       "title": "教育要覧 令和７年度版 Education Handbook",
+       "url": "https://www.city.sukagawa.fukushima.jp/material/files/group/59/r7kyouikuyouran.pdf#page=62",
+       "rank": 2,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.3",
+       "title": "埋蔵文化財(まいぞうぶんかざい)／須賀川市公式ホームページ",
+       "url": "https://www.city.sukagawa.fukushima.jp/bunka_sports/bunka_geijyutsu/1013435/1016436/1008740.html",
+       "rank": 3,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.4",
+       "title": "教育要覧 令和６年度版 Education Handbook",
+       "url": "https://www.city.sukagawa.fukushima.jp/_res/projects/default_project/_page_/001/003/035/r6kyoikuyouran2.pdf#page=62",
+       "rank": 4,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.5",
+       "title": "【須賀川市都市計画課作成様式 R6.10】",
+       "url": "https://www.city.sukagawa.fukushima.jp/_res/projects/default_project/_page_/001/004/115/kaihatujizen2410.pdf#page=2",
+       "rank": 5,
+       "topic": true,
+       "official_domain": true
+      }
+     ],
+     "status": "返却",
+     "jst": "2026-12-30T22:20:34+09:00",
+     "returned": 5
+    }
+   ],
+   "documents": [
+    {
+     "k": "D1",
+     "url": "https://www.city.sukagawa.fukushima.jp/_res/projects/default_project/_page_/001/004/115/kaihatujizen2410.pdf#page=2",
+     "via": "original",
+     "find": "",
+     "lineno": null,
+     "at": "2026-12-30T13:20:33.777Z",
+     "format": "",
+     "title": "",
+     "lines": 0,
+     "hits": [],
+     "status": "取得不能",
+     "anchor": "",
+     "truncated": false,
+     "locator": "",
+     "department_hint": "",
+     "date_hint": "",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false,
+     "jst": "2026-12-30T22:20:33+09:00",
+     "source_id": "07207-S0001"
+    },
+    {
+     "k": "D2",
+     "url": "https://www.city.sukagawa.fukushima.jp/_res/projects/default_project/_page_/001/004/115/kaihatujizen2410.pdf#page=2",
+     "via": "pdf_find",
+     "find": "文化振興課",
+     "lineno": null,
+     "at": "2026-12-30T13:20:34.039Z",
+     "format": "",
+     "title": "",
+     "lines": 0,
+     "hits": [],
+     "status": "取得不能",
+     "anchor": "",
+     "truncated": false,
+     "locator": "",
+     "department_hint": "",
+     "date_hint": "",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false,
+     "jst": "2026-12-30T22:20:34+09:00",
+     "source_id": "07207-S0001"
+    },
+    {
+     "k": "D3",
+     "url": "https://www.city.sukagawa.fukushima.jp/shisei/soshiki/bunkasportsbu/1004289.html",
+     "via": "Q1.3",
+     "find": "",
+     "lineno": null,
+     "at": "2026-12-30T13:20:34.614Z",
+     "format": "text/html",
+     "title": "歴史民俗資料館／須賀川市公式ホームページ",
+     "lines": 111,
+     "hits": [],
+     "status": "部分本文",
+     "anchor": "",
+     "truncated": false,
+     "locator": "",
+     "department_hint": "文化振興課",
+     "date_hint": "更新日：2026年06月12日",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false,
+     "jst": "2026-12-30T22:20:34+09:00",
+     "source_id": "R229-16-07207-D3"
+    },
+    {
+     "k": "D4",
+     "url": "https://www.city.sukagawa.fukushima.jp/bunka_sports/bunka_geijyutsu/1013435/1016436/1008740.html",
+     "via": "Q1.4",
+     "find": "",
+     "lineno": null,
+     "at": "2026-12-30T13:20:34.975Z",
+     "format": "text/html",
+     "title": "埋蔵文化財(まいぞうぶんかざい)／須賀川市公式ホームページ",
+     "lines": 114,
+     "hits": [],
+     "status": "部分本文",
+     "anchor": "",
+     "truncated": false,
+     "locator": "",
+     "department_hint": "文化振興課",
+     "date_hint": "更新日：2026年03月31日",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false,
+     "jst": "2026-12-30T22:20:34+09:00",
+     "source_id": "R229-16-07207-D4"
+    }
+   ],
+   "review": "都市計画課2024年10月作成様式は確認できず。文化振興課の組織情報から現行の欄を推定しない。",
+   "original_changed": false
+  },
+  {
+   "uid": "07422",
+   "prefecture": "福島県",
+   "name": "湯川村",
+   "action": "再探索候補",
+   "trigger": "確認行為等の語なし",
+   "original_date": "2026-12-30",
+   "original_refs": "07422-S0005",
+   "paragraph_hashes": [
+    "684707bc741558f637bddeb22bf69ae4cc4a9371b2acc3dea525706e1d05961d"
+   ],
+   "match": "既存先未取得",
+   "matched": [],
+   "also_matched": [],
+   "queries": [
+    {
+     "q": "site:vill.yugawa.fukushima.jp 福島県 湯川村 埋蔵文化財 包蔵地 照会 確認 工事",
+     "at": "2026-12-30T13:20:33.284Z",
+     "hits": [
+      {
+       "key": "Q1.1",
+       "title": "基本構想 ## 2）埋蔵文化財の対応 計画地は「殿田遺跡」の埋蔵文化財包蔵地エリア内に含まれてい",
+       "url": "https://www.vill.yugawa.fukushima.jp/uploaded/attachment/4632.pdf#page=11",
+       "rank": 1,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.2",
+       "title": "（仮称）湯川村複合施設建設基本計画",
+       "url": "https://www.vill.yugawa.fukushima.jp/uploaded/attachment/3509.pdf#page=73",
+       "rank": 2,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.3",
+       "title": "2025.2.21 現在(仮称)湯川村複合施設建設基本計画(案)～ 集い・学び・繋がる 笑顔あふれる",
+       "url": "https://www.vill.yugawa.fukushima.jp/uploaded/attachment/3082.pdf#page=68",
+       "rank": 3,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.4",
+       "title": "# 4 文化財保護及び活用の推進",
+       "url": "https://www.vill.yugawa.fukushima.jp/uploaded/attachment/1219.pdf#page=29",
+       "rank": 4,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.5",
+       "title": "2025.2.21 現在(仮称)湯川村複合施設建設基本計画(案)～ 集い・学び・繋がる 笑顔あふれる",
+       "url": "https://www.vill.yugawa.fukushima.jp/uploaded/attachment/3082.pdf#page=12",
+       "rank": 5,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.1",
+       "title": "基本構想 ## 2）埋蔵文化財の対応 計画地は「殿田遺跡」の埋蔵文化財包蔵地エリア内に含まれてい",
+       "url": "https://www.vill.yugawa.fukushima.jp/uploaded/attachment/4632.pdf#page=11",
+       "rank": 1,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.2",
+       "title": "第六次 湯川村 振興計画 （令和8年度～令和17年度） 会津盆地のど真ん中 おいしいお米と",
+       "url": "https://www.vill.yugawa.fukushima.jp/uploaded/attachment/4226.pdf#page=120",
+       "rank": 2,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.3",
+       "title": "第六次 湯川村 振興計画 （令和8年度～令和17年度） 会津盆地のど真ん中 おいしいお米と",
+       "url": "https://www.vill.yugawa.fukushima.jp/uploaded/attachment/4226.pdf#page=121",
+       "rank": 3,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.4",
+       "title": "2025.2.21 現在(仮称)湯川村複合施設建設基本計画(案)～ 集い・学び・繋がる 笑顔あふれる",
+       "url": "https://www.vill.yugawa.fukushima.jp/uploaded/attachment/3082.pdf#page=79",
+       "rank": 4,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.5",
+       "title": "Microsoft Word - 〇令和７年版点検・評価報告書 完成版 R80610",
+       "url": "https://www.vill.yugawa.fukushima.jp/uploaded/attachment/4360.pdf#page=44",
+       "rank": 5,
+       "topic": true,
+       "official_domain": true
+      }
+     ],
+     "status": "返却",
+     "jst": "2026-12-30T22:20:33+09:00",
+     "returned": 10
+    },
+    {
+     "q": "site:vill.yugawa.fukushima.jp 福島県 湯川村 \"埋蔵文化財\" 開発 事前協議 手続き 教育委員会",
+     "at": "2026-12-30T13:20:34.095Z",
+     "hits": [
+      {
+       "key": "Q2.1",
+       "title": "基本構想 ## 2）埋蔵文化財の対応 計画地は「殿田遺跡」の埋蔵文化財包蔵地エリア内に含まれてい",
+       "url": "https://www.vill.yugawa.fukushima.jp/uploaded/attachment/4632.pdf#page=11",
+       "rank": 1,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.2",
+       "title": "第六次 湯川村 振興計画 （令和8年度～令和17年度） 会津盆地のど真ん中 おいしいお米と",
+       "url": "https://www.vill.yugawa.fukushima.jp/uploaded/attachment/4226.pdf#page=120",
+       "rank": 2,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.3",
+       "title": "第六次 湯川村 振興計画 （令和8年度～令和17年度） 会津盆地のど真ん中 おいしいお米と",
+       "url": "https://www.vill.yugawa.fukushima.jp/uploaded/attachment/4226.pdf#page=121",
+       "rank": 3,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.4",
+       "title": "2025.2.21 現在(仮称)湯川村複合施設建設基本計画(案)～ 集い・学び・繋がる 笑顔あふれる",
+       "url": "https://www.vill.yugawa.fukushima.jp/uploaded/attachment/3082.pdf#page=79",
+       "rank": 4,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.5",
+       "title": "Microsoft Word - 〇令和７年版点検・評価報告書 完成版 R80610",
+       "url": "https://www.vill.yugawa.fukushima.jp/uploaded/attachment/4360.pdf#page=44",
+       "rank": 5,
+       "topic": true,
+       "official_domain": true
+      }
+     ],
+     "status": "返却",
+     "jst": "2026-12-30T22:20:34+09:00",
+     "returned": 5
+    }
+   ],
+   "documents": [
+    {
+     "k": "D1",
+     "url": "https://www.vill.yugawa.fukushima.jp/uploaded/attachment/4226.pdf#page=121",
+     "via": "original",
+     "find": "",
+     "lineno": null,
+     "at": "2026-12-30T13:20:33.596Z",
+     "format": "",
+     "title": "",
+     "lines": 0,
+     "hits": [],
+     "status": "取得不能",
+     "anchor": "",
+     "truncated": false,
+     "locator": "",
+     "department_hint": "",
+     "date_hint": "",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false,
+     "jst": "2026-12-30T22:20:33+09:00",
+     "source_id": "07422-S0005"
+    },
+    {
+     "k": "D2",
+     "url": "https://www.vill.yugawa.fukushima.jp/uploaded/attachment/4226.pdf#page=121",
+     "via": "pdf_find",
+     "find": "埋蔵文化財包蔵地内",
+     "lineno": null,
+     "at": "2026-12-30T13:20:33.839Z",
+     "format": "",
+     "title": "",
+     "lines": 0,
+     "hits": [],
+     "status": "取得不能",
+     "anchor": "",
+     "truncated": false,
+     "locator": "",
+     "department_hint": "",
+     "date_hint": "",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false,
+     "jst": "2026-12-30T22:20:33+09:00",
+     "source_id": "07422-S0005"
+    },
+    {
+     "k": "D3",
+     "url": "https://www.vill.yugawa.fukushima.jp/uploaded/attachment/4632.pdf#page=11",
+     "via": "Q1.1",
+     "find": "",
+     "lineno": null,
+     "at": "2026-12-30T13:20:34.514Z",
+     "format": "application/pdf",
+     "title": "",
+     "lines": 235,
+     "hits": [],
+     "status": "部分本文",
+     "anchor": "",
+     "truncated": false,
+     "locator": "",
+     "department_hint": "湯川村教育委員会（以下、「教育委員会」という）では、報告書が「本村が目指",
+     "date_hint": "湯川以西の勝常村が昭和 32 年（1957 年）に合併し、現在の姿となった。",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false,
+     "jst": "2026-12-30T22:20:34+09:00",
+     "source_id": "R229-16-07422-D3"
+    },
+    {
+     "k": "D4",
+     "url": "https://www.vill.yugawa.fukushima.jp/uploaded/attachment/1219.pdf#page=29",
+     "via": "Q1.4",
+     "find": "",
+     "lineno": null,
+     "at": "2026-12-30T13:20:34.811Z",
+     "format": "application/pdf",
+     "title": "",
+     "lines": 224,
+     "hits": [],
+     "status": "部分本文",
+     "anchor": "",
+     "truncated": false,
+     "locator": "",
+     "department_hint": "教育委員会",
+     "date_hint": "※ 平成２７年４月１日より新教育委員会制度へ完全移行し、教育長１期 3 年、教育委員１期 4 年の",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false,
+     "jst": "2026-12-30T22:20:34+09:00",
+     "source_id": "R229-16-07422-D4"
+    }
+   ],
+   "review": "計画・施策の記載を探索。事業者への個別指示の有無は未確定。",
+   "original_changed": false
+  },
+  {
+   "uid": "07423",
+   "prefecture": "福島県",
+   "name": "柳津町",
+   "action": "再探索候補",
+   "trigger": "確認行為等の語なし",
+   "original_date": "2026-12-30",
+   "original_refs": "07423-S0005",
+   "paragraph_hashes": [
+    "a55860bf3171eb817cd822ae09796424052f80c0b098ef17e9868d17331e6d0a"
+   ],
+   "match": "既存先未取得",
+   "matched": [],
+   "also_matched": [],
+   "queries": [
+    {
+     "q": "site:town.yanaizu.fukushima.jp 福島県 柳津町 埋蔵文化財 包蔵地 照会 確認 工事",
+     "at": "2026-12-30T13:20:33.284Z",
+     "hits": [
+      {
+       "key": "Q1.1",
+       "title": "<32343031313096F692C392AC97F082DC82BF955C8E8688C42E6169>",
+       "url": "https://www.town.yanaizu.fukushima.jp/docs/2024031900038/file_contents/yanaizurekimachi.pdf#page=101",
+       "rank": 1,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.2",
+       "title": "（７）埋蔵文化財の取扱いに関する具体的な計画",
+       "url": "https://www.town.yanaizu.fukushima.jp/docs/2023122600017/file_contents/yanaizurekimachi.pdf#page=104",
+       "rank": 2,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.3",
+       "title": "<32343031313096F692C392AC97F082DC82BF955C8E8688C42E6169>",
+       "url": "https://www.town.yanaizu.fukushima.jp/docs/2024031900038/file_contents/yanaizurekimachi.pdf#page=106",
+       "rank": 3,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.4",
+       "title": "組織 | 赤べこ伝説発祥の地柳津町",
+       "url": "https://www.town.yanaizu.fukushima.jp/soshiki/",
+       "rank": 4,
+       "topic": false,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.5",
+       "title": "柳津町へのお問い合わせ | 赤べこ伝説発祥の地柳津町",
+       "url": "https://www.town.yanaizu.fukushima.jp/contact/toiawase/",
+       "rank": 5,
+       "topic": false,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.1",
+       "title": "（６）文化財の保存及び活用の普及・啓発に関する方針",
+       "url": "https://www.town.yanaizu.fukushima.jp/docs/2023122600017/file_contents/yanaizurekimachi.pdf#page=99",
+       "rank": 1,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.2",
+       "title": "<32343031313096F692C392AC97F082DC82BF955C8E8688C42E6169>",
+       "url": "https://www.town.yanaizu.fukushima.jp/docs/2024031900038/file_contents/yanaizurekimachi.pdf#page=101",
+       "rank": 2,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.3",
+       "title": "（７）埋蔵文化財の取扱いに関する具体的な計画",
+       "url": "https://www.town.yanaizu.fukushima.jp/docs/2023122600017/file_contents/yanaizurekimachi.pdf#page=104",
+       "rank": 3,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.4",
+       "title": "<32343031313096F692C392AC97F082DC82BF955C8E8688C42E6169>",
+       "url": "https://www.town.yanaizu.fukushima.jp/docs/2024031900038/file_contents/yanaizurekimachi.pdf#page=106",
+       "rank": 4,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.5",
+       "title": "3．歴史的風致の維持向上に関する方針",
+       "url": "https://www.town.yanaizu.fukushima.jp/docs/2023122600017/file_contents/yanaizurekimachi.pdf#page=4",
+       "rank": 5,
+       "topic": true,
+       "official_domain": true
+      }
+     ],
+     "status": "返却",
+     "jst": "2026-12-30T22:20:33+09:00",
+     "returned": 10
+    },
+    {
+     "q": "site:town.yanaizu.fukushima.jp 福島県 柳津町 \"埋蔵文化財\" 開発 事前協議 手続き 教育委員会",
+     "at": "2026-12-30T13:20:34.392Z",
+     "hits": [
+      {
+       "key": "Q2.1",
+       "title": "（６）文化財の保存及び活用の普及・啓発に関する方針",
+       "url": "https://www.town.yanaizu.fukushima.jp/docs/2023122600017/file_contents/yanaizurekimachi.pdf#page=99",
+       "rank": 1,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.2",
+       "title": "<32343031313096F692C392AC97F082DC82BF955C8E8688C42E6169>",
+       "url": "https://www.town.yanaizu.fukushima.jp/docs/2024031900038/file_contents/yanaizurekimachi.pdf#page=101",
+       "rank": 2,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.3",
+       "title": "（７）埋蔵文化財の取扱いに関する具体的な計画",
+       "url": "https://www.town.yanaizu.fukushima.jp/docs/2023122600017/file_contents/yanaizurekimachi.pdf#page=104",
+       "rank": 3,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.4",
+       "title": "<32343031313096F692C392AC97F082DC82BF955C8E8688C42E6169>",
+       "url": "https://www.town.yanaizu.fukushima.jp/docs/2024031900038/file_contents/yanaizurekimachi.pdf#page=106",
+       "rank": 4,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.5",
+       "title": "3．歴史的風致の維持向上に関する方針",
+       "url": "https://www.town.yanaizu.fukushima.jp/docs/2023122600017/file_contents/yanaizurekimachi.pdf#page=4",
+       "rank": 5,
+       "topic": true,
+       "official_domain": true
+      }
+     ],
+     "status": "返却",
+     "jst": "2026-12-30T22:20:34+09:00",
+     "returned": 5
+    }
+   ],
+   "documents": [
+    {
+     "k": "D1",
+     "url": "https://www.town.yanaizu.fukushima.jp/docs/2023122600017/file_contents/yanaizurekimachi.pdf#page=99",
+     "via": "original",
+     "find": "",
+     "lineno": null,
+     "at": "2026-12-30T13:20:33.846Z",
+     "format": "",
+     "title": "",
+     "lines": 0,
+     "hits": [],
+     "status": "取得不能",
+     "anchor": "",
+     "truncated": false,
+     "locator": "",
+     "department_hint": "",
+     "date_hint": "",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false,
+     "jst": "2026-12-30T22:20:33+09:00",
+     "source_id": "07423-S0005"
+    },
+    {
+     "k": "D2",
+     "url": "https://www.town.yanaizu.fukushima.jp/docs/2023122600017/file_contents/yanaizurekimachi.pdf#page=99",
+     "via": "pdf_find",
+     "find": "本町における周知の",
+     "lineno": null,
+     "at": "2026-12-30T13:20:34.159Z",
+     "format": "",
+     "title": "",
+     "lines": 0,
+     "hits": [],
+     "status": "取得不能",
+     "anchor": "",
+     "truncated": false,
+     "locator": "",
+     "department_hint": "",
+     "date_hint": "",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false,
+     "jst": "2026-12-30T22:20:34+09:00",
+     "source_id": "07423-S0005"
+    },
+    {
+     "k": "D3",
+     "url": "https://www.town.yanaizu.fukushima.jp/docs/2024031900038/file_contents/yanaizurekimachi.pdf#page=101",
+     "via": "Q1.1",
+     "find": "",
+     "lineno": null,
+     "at": "2026-12-30T13:20:34.767Z",
+     "format": "",
+     "title": "",
+     "lines": 0,
+     "hits": [],
+     "status": "取得不能",
+     "anchor": "",
+     "truncated": false,
+     "locator": "",
+     "department_hint": "",
+     "date_hint": "",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false,
+     "jst": "2026-12-30T22:20:34+09:00",
+     "source_id": "R229-16-07423-D3"
+    }
+   ],
+   "review": "既存先本文未取得。検索表示だけで変更・廃止は判定せず保留。",
+   "original_changed": false
+  },
+  {
+   "uid": "07501",
+   "prefecture": "福島県",
+   "name": "石川町",
+   "action": "再探索候補",
+   "trigger": "関連資料・照会未確認表示",
+   "original_date": "2026-12-28",
+   "original_refs": "07501-S0001",
+   "paragraph_hashes": [
+    "a9c1dffde02fd7c4b04ec0f42e23557f9fa098193bd24b1ecae97f9288c8dfd1"
+   ],
+   "match": "既存先未取得",
+   "matched": [],
+   "also_matched": [],
+   "queries": [
+    {
+     "q": "site:town.ishikawa.fukushima.jp 福島県 石川町 埋蔵文化財 包蔵地 照会 確認 工事",
+     "at": "2026-12-30T13:20:33.284Z",
+     "hits": [
+      {
+       "key": "Q1.1",
+       "title": "施策に対する厳しい意見もあった。なかでも最も多かったのは、「鉱物のさらなる活用」「鉱物館の建設」等、鉱物をさらに活用すべきとする意見であった。本町が国内外に誇れる鉱物をまちづくりに活かすことが、文化財保護行政に対する重要度・満足度",
+       "url": "https://www.town.ishikawa.fukushima.jp/info/upfolders/201907/%E7%9F%B3%E5%B7%9D%E7%94%BA%E6%AD%B4%E5%8F%B2%E6%96%87%E5%8C%96%E5%9F%BA%E6%9C%AC%E6%A7%8B%E6%83%B3%EF%BC%88%E6%9C%AC%E6%96%87%EF%BC%89.pdf#page=42",
+       "rank": 1,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.2",
+       "title": "建築確認申請｜石川町",
+       "url": "https://www.town.ishikawa.fukushima.jp/admin/city/01/03.html",
+       "rank": 2,
+       "topic": false,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.3",
+       "title": "各課・公共施設電話番号一覧｜石川町",
+       "url": "https://www.town.ishikawa.fukushima.jp/guide/telephone.html",
+       "rank": 3,
+       "topic": false,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.4",
+       "title": "石川町の文化財｜石川町",
+       "url": "https://www.town.ishikawa.fukushima.jp/admin/hall/02/01.html",
+       "rank": 4,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.5",
+       "title": "行政情報｜石川町",
+       "url": "https://www.town.ishikawa.fukushima.jp/admin/index.html",
+       "rank": 5,
+       "topic": false,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.1",
+       "title": "石川町の文化財｜石川町",
+       "url": "https://www.town.ishikawa.fukushima.jp/admin/hall/02/01.html",
+       "rank": 1,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.2",
+       "title": "各課・公共施設電話番号一覧｜石川町",
+       "url": "https://www.town.ishikawa.fukushima.jp/guide/telephone.html",
+       "rank": 2,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.3",
+       "title": "石川町教育委員会事務局組織規則",
+       "url": "https://www.town.ishikawa.fukushima.jp/reiki_int/reiki_honbun/a000RG00000196.html",
+       "rank": 3,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.4",
+       "title": "町民からの文化財に対する調査依頼も増加しているため、対応するための人的体制も整っていない。文化財の調査体制の充実を図ることが今後の課題である。また、これまで町内の研究団体とともに調査を行ってきたが、郷土史研究団体の構成員の高齢化が",
+       "url": "https://www.town.ishikawa.fukushima.jp/info/upfolders/201907/%E7%9F%B3%E5%B7%9D%E7%94%BA%E6%AD%B4%E5%8F%B2%E6%96%87%E5%8C%96%E5%9F%BA%E6%9C%AC%E6%A7%8B%E6%83%B3%EF%BC%88%E6%9C%AC%E6%96%87%EF%BC%89.pdf#page=43",
+       "rank": 4,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.5",
+       "title": "施策に対する厳しい意見もあった。なかでも最も多かったのは、「鉱物のさらなる活用」「鉱物館の建設」等、鉱物をさらに活用すべきとする意見であった。本町が国内外に誇れる鉱物をまちづくりに活かすことが、文化財保護行政に対する重要度・満足度",
+       "url": "https://www.town.ishikawa.fukushima.jp/info/upfolders/201907/%E7%9F%B3%E5%B7%9D%E7%94%BA%E6%AD%B4%E5%8F%B2%E6%96%87%E5%8C%96%E5%9F%BA%E6%9C%AC%E6%A7%8B%E6%83%B3%EF%BC%88%E6%9C%AC%E6%96%87%EF%BC%89.pdf#page=42",
+       "rank": 5,
+       "topic": true,
+       "official_domain": true
+      }
+     ],
+     "status": "返却",
+     "jst": "2026-12-30T22:20:33+09:00",
+     "returned": 10
+    },
+    {
+     "q": "site:town.ishikawa.fukushima.jp 福島県 石川町 \"埋蔵文化財\" 開発 事前協議 手続き 教育委員会",
+     "at": "2026-12-30T13:20:34.021Z",
+     "hits": [
+      {
+       "key": "Q2.1",
+       "title": "石川町の文化財｜石川町",
+       "url": "https://www.town.ishikawa.fukushima.jp/admin/hall/02/01.html",
+       "rank": 1,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.2",
+       "title": "各課・公共施設電話番号一覧｜石川町",
+       "url": "https://www.town.ishikawa.fukushima.jp/guide/telephone.html",
+       "rank": 2,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.3",
+       "title": "石川町教育委員会事務局組織規則",
+       "url": "https://www.town.ishikawa.fukushima.jp/reiki_int/reiki_honbun/a000RG00000196.html",
+       "rank": 3,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.4",
+       "title": "町民からの文化財に対する調査依頼も増加しているため、対応するための人的体制も整っていない。文化財の調査体制の充実を図ることが今後の課題である。また、これまで町内の研究団体とともに調査を行ってきたが、郷土史研究団体の構成員の高齢化が",
+       "url": "https://www.town.ishikawa.fukushima.jp/info/upfolders/201907/%E7%9F%B3%E5%B7%9D%E7%94%BA%E6%AD%B4%E5%8F%B2%E6%96%87%E5%8C%96%E5%9F%BA%E6%9C%AC%E6%A7%8B%E6%83%B3%EF%BC%88%E6%9C%AC%E6%96%87%EF%BC%89.pdf#page=43",
+       "rank": 4,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.5",
+       "title": "施策に対する厳しい意見もあった。なかでも最も多かったのは、「鉱物のさらなる活用」「鉱物館の建設」等、鉱物をさらに活用すべきとする意見であった。本町が国内外に誇れる鉱物をまちづくりに活かすことが、文化財保護行政に対する重要度・満足度",
+       "url": "https://www.town.ishikawa.fukushima.jp/info/upfolders/201907/%E7%9F%B3%E5%B7%9D%E7%94%BA%E6%AD%B4%E5%8F%B2%E6%96%87%E5%8C%96%E5%9F%BA%E6%9C%AC%E6%A7%8B%E6%83%B3%EF%BC%88%E6%9C%AC%E6%96%87%EF%BC%89.pdf#page=42",
+       "rank": 5,
+       "topic": true,
+       "official_domain": true
+      }
+     ],
+     "status": "返却",
+     "jst": "2026-12-30T22:20:34+09:00",
+     "returned": 5
+    }
+   ],
+   "documents": [
+    {
+     "k": "D1",
+     "url": "https://www.town.ishikawa.fukushima.jp/info/upfolders/201907/%E7%9F%B3%E5%B7%9D%E7%94%BA%E6%AD%B4%E5%8F%B2%E6%96%87%E5%8C%96%E5%9F%BA%E6%9C%AC%E6%A7%8B%E6%83%B3%EF%BC%88%E6%9C%AC%E6%96%87%EF%BC%89.pdf#page=42",
+     "via": "original",
+     "find": "",
+     "lineno": null,
+     "at": "2026-12-30T13:20:33.581Z",
+     "format": "",
+     "title": "",
+     "lines": 0,
+     "hits": [],
+     "status": "取得不能",
+     "anchor": "",
+     "truncated": false,
+     "locator": "",
+     "department_hint": "",
+     "date_hint": "",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false,
+     "jst": "2026-12-30T22:20:33+09:00",
+     "source_id": "07501-S0001"
+    },
+    {
+     "k": "D2",
+     "url": "https://www.town.ishikawa.fukushima.jp/info/upfolders/201907/%E7%9F%B3%E5%B7%9D%E7%94%BA%E6%AD%B4%E5%8F%B2%E6%96%87%E5%8C%96%E5%9F%BA%E6%9C%AC%E6%A7%8B%E6%83%B3%EF%BC%88%E6%9C%AC%E6%96%87%EF%BC%89.pdf#page=42",
+     "via": "pdf_find",
+     "find": "埋蔵文化財包蔵地に",
+     "lineno": null,
+     "at": "2026-12-30T13:20:33.802Z",
+     "format": "",
+     "title": "",
+     "lines": 0,
+     "hits": [],
+     "status": "取得不能",
+     "anchor": "",
+     "truncated": false,
+     "locator": "",
+     "department_hint": "",
+     "date_hint": "",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false,
+     "jst": "2026-12-30T22:20:33+09:00",
+     "source_id": "07501-S0001"
+    },
+    {
+     "k": "D3",
+     "url": "https://www.town.ishikawa.fukushima.jp/admin/hall/02/01.html",
+     "via": "Q1.4",
+     "find": "",
+     "lineno": null,
+     "at": "2026-12-30T13:20:34.341Z",
+     "format": "text/html",
+     "title": "石川町の文化財｜石川町",
+     "lines": 78,
+     "hits": [],
+     "status": "部分本文",
+     "anchor": "",
+     "truncated": false,
+     "locator": "",
+     "department_hint": "石川町　生涯学習課",
+     "date_hint": "",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false,
+     "jst": "2026-12-30T22:20:34+09:00",
+     "source_id": "R229-16-07501-D3"
+    },
+    {
+     "k": "D4",
+     "url": "https://www.town.ishikawa.fukushima.jp/guide/telephone.html",
+     "via": "Q2.2",
+     "find": "",
+     "lineno": null,
+     "at": "2026-12-30T13:20:34.632Z",
+     "format": "text/html",
+     "title": "各課・公共施設電話番号一覧｜石川町",
+     "lines": 158,
+     "hits": [],
+     "status": "部分本文",
+     "anchor": "",
+     "truncated": false,
+     "locator": "",
+     "department_hint": "生涯学習課",
+     "date_hint": "",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false,
+     "jst": "2026-12-30T22:20:34+09:00",
+     "source_id": "R229-16-07501-D4"
+    }
+   ],
+   "review": "既存先本文未取得。検索表示だけで変更・廃止は判定せず保留。",
+   "original_changed": false
+  }
+ ]
+}
