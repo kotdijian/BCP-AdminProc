@@ -1,0 +1,1540 @@
+{
+ "batch": "R229-12",
+ "baseline": "89422381c22ae751fcb28f5b575cdf756ea450dd",
+ "parent": "716502326ae1bc6ac40fcc9e17c4c4d71686c091",
+ "provider": "Web search/open/find",
+ "records": [
+  {
+   "uid": "35206",
+   "prefecture": "山口県",
+   "name": "防府市",
+   "action": "再取得候補",
+   "trigger": "抜粋単独では対象不明",
+   "original_date": "2026-12-28",
+   "original_refs": "35206-S0001",
+   "paragraph_hashes": [
+    "b9ad8f181af61ee544e3d3dfd647909a9b4e160253533a5c0b76f504bf13b4f1"
+   ],
+   "match": "全抜粋一致",
+   "matched": [
+    1
+   ],
+   "also_matched": [],
+   "queries": [
+    {
+     "q": "site:city.hofu.yamaguchi.jp 山口県 防府市 埋蔵文化財 包蔵地 照会 確認 工事",
+     "at": "2026-12-30T13:18:28.632Z",
+     "hits": [
+      {
+       "key": "Q1.1",
+       "title": "埋蔵文化財の所在の有無について（公式照会）様式 - 防府市公式ホームページ",
+       "url": "https://www.city.hofu.yamaguchi.jp/soshiki/40/bunnkazai-umu-yousiki.html",
+       "rank": 1,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.2",
+       "title": "埋蔵文化財の保護と届出等についてのお願い - 防府市公式ホームページ",
+       "url": "https://www.city.hofu.yamaguchi.jp/soshiki/40/maizou-bunnkazai-todokede201509.html",
+       "rank": 2,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.3",
+       "title": "文化財に関するご相談・手続きの受付場所の変更、防府市文化財郷土資料館の電話番号変更について - 防府市公式ホームページ",
+       "url": "https://www.city.hofu.yamaguchi.jp/soshiki/40/siryoukan-sintaisei.html",
+       "rank": 3,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.4",
+       "title": "埋蔵文化財発掘届 - 防府市公式ホームページ",
+       "url": "https://www.city.hofu.yamaguchi.jp/soshiki/40/hakkututodoke.html",
+       "rank": 4,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.5",
+       "title": "ほうふ情報マップ（事業者向けお問い合わせ・更新情報） - 防府市公式ホームページ",
+       "url": "https://www.city.hofu.yamaguchi.jp/soshiki/7/hofu-public-gis-bussiness-info.html",
+       "rank": 5,
+       "topic": true,
+       "official_domain": true
+      }
+     ],
+     "status": "返却",
+     "jst": "2026-12-30T22:18:28+09:00",
+     "returned": 5
+    }
+   ],
+   "documents": [
+    {
+     "k": "D1",
+     "url": "https://www.city.hofu.yamaguchi.jp/soshiki/40/bunnkazai-umu-yousiki.html",
+     "via": "original",
+     "find": "",
+     "lineno": null,
+     "at": "2026-12-30T13:18:28.990Z",
+     "format": "text/html",
+     "title": "埋蔵文化財の所在の有無について（公式照会）様式 - 防府市公式ホームページ",
+     "lines": 59,
+     "hits": [
+      1
+     ],
+     "status": "部分本文",
+     "anchor": "その土地が、周知の埋蔵文化財包蔵地に該当するかしないかを照会したい場合は、Fax(0835-23-4300)またはメール(bunka@city.hofu.yamaguch",
+     "truncated": true,
+     "locator": "L39",
+     "department_hint": "文化振興課 文化財室調査係",
+     "date_hint": "更新日：2023年3月31日更新 印刷ページ表示",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false,
+     "jst": "2026-12-30T22:18:28+09:00",
+     "source_id": "35206-S0001"
+    },
+    {
+     "k": "D2",
+     "url": "https://www.city.hofu.yamaguchi.jp/soshiki/40/maizou-bunnkazai-todokede201509.html",
+     "via": "Q1.2",
+     "find": "",
+     "lineno": null,
+     "at": "2026-12-30T13:18:29.612Z",
+     "format": "text/html",
+     "title": "埋蔵文化財の保護と届出等についてのお願い - 防府市公式ホームページ",
+     "lines": 62,
+     "hits": [],
+     "status": "部分本文",
+     "anchor": "周知の埋蔵文化財包蔵地内で、開発等のご計画がある場合は、できるだけ早い段階での文化財課との協議をお願いします。",
+     "truncated": false,
+     "locator": "L58",
+     "department_hint": "文化振興課 文化財室調査係",
+     "date_hint": "更新日：2023年6月6日更新 印刷ページ表示",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false,
+     "jst": "2026-12-30T22:18:29+09:00",
+     "source_id": "R229-12-35206-D2"
+    }
+   ],
+   "review": "既存抜粋を正規化照合。確認範囲で当該記載の差し替え根拠なし。",
+   "original_changed": false
+  },
+  {
+   "uid": "35210",
+   "prefecture": "山口県",
+   "name": "光市",
+   "action": "再取得候補",
+   "trigger": "15字未満の抜粋",
+   "original_date": "2026-12-28",
+   "original_refs": "35210-S0001",
+   "paragraph_hashes": [
+    "90864fa75e0f3cd728d96c565db1005b906a09ae3bc5168d8fa36e5020b7e4d8"
+   ],
+   "match": "全抜粋一致",
+   "matched": [
+    1
+   ],
+   "also_matched": [
+    1
+   ],
+   "queries": [
+    {
+     "q": "site:city.hikari.lg.jp 山口県 光市 埋蔵文化財 包蔵地 照会 確認 工事",
+     "at": "2026-12-30T13:18:28.632Z",
+     "hits": [
+      {
+       "key": "Q1.1",
+       "title": "埋蔵文化財包蔵地に関する照会／光市",
+       "url": "https://www.city.hikari.lg.jp/jigyosha/doro/12617.html",
+       "rank": 1,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.2",
+       "title": "建築確認について／光市",
+       "url": "https://www.city.hikari.lg.jp/soshiki/11/seisaku/kaihatushidoukakari/kenchikukakuninn/13073.html",
+       "rank": 2,
+       "topic": false,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.3",
+       "title": "文化財／光市",
+       "url": "https://www.city.hikari.lg.jp/kanko_bunka/bunka/9262.html",
+       "rank": 3,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.4",
+       "title": "文化財／光市",
+       "url": "https://www.city.hikari.lg.jp/soshiki/9/bunka/bunkashinkou/9008/index.html",
+       "rank": 4,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.5",
+       "title": "道路・建設・土地／光市",
+       "url": "https://www.city.hikari.lg.jp/jigyosha/doro/index.html",
+       "rank": 5,
+       "topic": true,
+       "official_domain": true
+      }
+     ],
+     "status": "返却",
+     "jst": "2026-12-30T22:18:28+09:00",
+     "returned": 5
+    }
+   ],
+   "documents": [
+    {
+     "k": "D1",
+     "url": "https://www.city.hikari.lg.jp/jigyosha/doro/12617.html",
+     "via": "original",
+     "find": "",
+     "lineno": null,
+     "at": "2026-12-30T13:18:28.998Z",
+     "format": "text/html",
+     "title": "埋蔵文化財包蔵地に関する照会／光市",
+     "lines": 189,
+     "hits": [
+      1
+     ],
+     "status": "部分本文",
+     "anchor": "### 埋蔵文化財包蔵地に該当した場合の届出",
+     "truncated": false,
+     "locator": "L251",
+     "department_hint": "教育委員会 文化・社会教育課 文化振興係",
+     "date_hint": "更新日：2022年05月26日",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false,
+     "jst": "2026-12-30T22:18:28+09:00",
+     "source_id": "35210-S0001"
+    },
+    {
+     "k": "D2",
+     "url": "https://www.city.hikari.lg.jp/kanko_bunka/bunka/9262.html",
+     "via": "Q1.3",
+     "find": "",
+     "lineno": null,
+     "at": "2026-12-30T13:18:29.430Z",
+     "format": "text/html",
+     "title": "文化財／光市",
+     "lines": 185,
+     "hits": [
+      1
+     ],
+     "status": "部分本文",
+     "anchor": "* 埋蔵文化財包蔵地に関する照会",
+     "truncated": false,
+     "locator": "",
+     "department_hint": "",
+     "date_hint": "更新日：2020年03月02日",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false,
+     "jst": "2026-12-30T22:18:29+09:00",
+     "source_id": "R229-12-35210-D2"
+    }
+   ],
+   "review": "既存抜粋を正規化照合。確認範囲で当該記載の差し替え根拠なし。",
+   "original_changed": false
+  },
+  {
+   "uid": "36203",
+   "prefecture": "徳島県",
+   "name": "小松島市",
+   "action": "再取得候補",
+   "trigger": "検索抄録等の本文照合",
+   "original_date": "2026-12-28",
+   "original_refs": "36203-S0001",
+   "paragraph_hashes": [
+    "c47fa3ee97e3e931f5f9cdcce8f5ff11ac1153afea136f12709277f6f4ebfc48"
+   ],
+   "match": "全抜粋一致",
+   "matched": [
+    1
+   ],
+   "also_matched": [],
+   "queries": [
+    {
+     "q": "site:city.komatsushima.lg.jp 徳島県 小松島市 埋蔵文化財 包蔵地 照会 確認 工事",
+     "at": "2026-12-30T13:18:28.632Z",
+     "hits": [
+      {
+       "key": "Q1.1",
+       "title": "市へのお問い合わせ - 小松島市",
+       "url": "https://www.city.komatsushima.lg.jp/inquiry/",
+       "rank": 1,
+       "topic": false,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.2",
+       "title": "# 主な事業の目標達成状況",
+       "url": "https://www.city.komatsushima.lg.jp/fs/5/7/7/0/3/9/_/%E4%BB%A4%E5%92%8C6%E5%B9%B4%E5%BA%A6%E6%95%99%E8%82%B2%E5%A7%94%E5%93%A1%E4%BC%9A%E3%81%AE%E7%82%B9%E6%A4%9C%E3%83%BB%E8%A9%95%E4%BE%A1%E5%A0%B1%E5%91%8A%E6%9B%B8%28%E4%BB%A4%E5%92%8C5%E5%B9%B4%E5%BA%A6%E4%BA%8B%E6%A5%AD%E5%AF%BE%E8%B1%A1%29.pdf#page=48",
+       "rank": 2,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.3",
+       "title": "位置図 小松島14号線第1号橋 日開野14号線第1号橋 田野19号線第1号橋 工事名：Ｒ７ 小松島1",
+       "url": "https://www.city.komatsushima.lg.jp/fs/6/0/8/3/4/1/_/39_%E8%A8%AD%E8%A8%88%E5%9B%B3%E6%9B%B8%E7%AD%89.pdf#page=107",
+       "rank": 3,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.4",
+       "title": "市役所の電話番号 - 小松島市",
+       "url": "https://www.city.komatsushima.lg.jp/docs/2477.html",
+       "rank": 4,
+       "topic": false,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.5",
+       "title": "小松島市役所 - 小松島市",
+       "url": "https://www.city.komatsushima.lg.jp/institution/shisetsu/5623286.html",
+       "rank": 5,
+       "topic": false,
+       "official_domain": true
+      }
+     ],
+     "status": "返却",
+     "jst": "2026-12-30T22:18:28+09:00",
+     "returned": 5
+    }
+   ],
+   "documents": [
+    {
+     "k": "D1",
+     "url": "https://www.city.komatsushima.lg.jp/fs/5/7/6/1/1/0/_/sesaku52-58_R6.9.pdf#page=274",
+     "via": "original",
+     "find": "",
+     "lineno": null,
+     "at": "2026-12-30T13:18:29.413Z",
+     "format": "application/pdf",
+     "title": "",
+     "lines": 183,
+     "hits": [],
+     "status": "部分本文",
+     "anchor": "",
+     "truncated": false,
+     "locator": "",
+     "department_hint": "",
+     "date_hint": "証憑作成件数　令和4年度　約51,600件　　令和5年度　約43,300件",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false,
+     "jst": "2026-12-30T22:18:29+09:00",
+     "source_id": "36203-S0001"
+    },
+    {
+     "k": "D2",
+     "url": "https://www.city.komatsushima.lg.jp/fs/5/7/6/1/1/0/_/sesaku52-58_R6.9.pdf#page=274",
+     "via": "pdf_find",
+     "find": "埋蔵文化財包蔵地照",
+     "lineno": null,
+     "at": "2026-12-30T13:18:30.179Z",
+     "format": "application/pdf",
+     "title": "",
+     "lines": 1,
+     "hits": [
+      1
+     ],
+     "status": "部分本文",
+     "anchor": "埋蔵文化財包蔵地照会件数（民間）（件）",
+     "truncated": false,
+     "locator": "L14277@P273",
+     "department_hint": "",
+     "date_hint": "",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false,
+     "jst": "2026-12-30T22:18:30+09:00",
+     "source_id": "36203-S0001"
+    },
+    {
+     "k": "D3",
+     "url": "https://www.city.komatsushima.lg.jp/fs/5/7/7/0/3/9/_/%E4%BB%A4%E5%92%8C6%E5%B9%B4%E5%BA%A6%E6%95%99%E8%82%B2%E5%A7%94%E5%93%A1%E4%BC%9A%E3%81%AE%E7%82%B9%E6%A4%9C%E3%83%BB%E8%A9%95%E4%BE%A1%E5%A0%B1%E5%91%8A%E6%9B%B8%28%E4%BB%A4%E5%92%8C5%E5%B9%B4%E5%BA%A6%E4%BA%8B%E6%A5%AD%E5%AF%BE%E8%B1%A1%29.pdf#page=48",
+     "via": "Q1.2",
+     "find": "",
+     "lineno": null,
+     "at": "2026-12-30T13:18:30.529Z",
+     "format": "application/pdf",
+     "title": "",
+     "lines": 258,
+     "hits": [],
+     "status": "部分本文",
+     "anchor": "",
+     "truncated": false,
+     "locator": "",
+     "department_hint": "小松島市教育委員会 目 次",
+     "date_hint": "令和６年８月",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false,
+     "jst": "2026-12-30T22:18:30+09:00",
+     "source_id": "R229-12-36203-D3"
+    }
+   ],
+   "review": "照会件数の実績。照会要否の案内としては使わない。",
+   "original_changed": false
+  },
+  {
+   "uid": "36207",
+   "prefecture": "徳島県",
+   "name": "美馬市",
+   "action": "再取得候補",
+   "trigger": "15字未満の抜粋 | 抜粋単独では対象不明",
+   "original_date": "2026-12-28",
+   "original_refs": "36207-S0001",
+   "paragraph_hashes": [
+    "4572d9ee991a19110d978cf1055f5f5e8c9f92e0800d64656c381ff3cd32f796"
+   ],
+   "match": "全抜粋一致",
+   "matched": [
+    1
+   ],
+   "also_matched": [],
+   "queries": [
+    {
+     "q": "site:city.mima.lg.jp 徳島県 美馬市 埋蔵文化財 包蔵地 照会 確認 工事",
+     "at": "2026-12-30T13:18:28.632Z",
+     "hits": [
+      {
+       "key": "Q1.1",
+       "title": "埋蔵文化財包蔵地内における土木工事等の届出について - 〖美馬市〗行政サイト",
+       "url": "https://www.city.mima.lg.jp/gyosei/docs/457638.html",
+       "rank": 1,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.2",
+       "title": "建設部 - 〖美馬市〗行政サイト",
+       "url": "https://www.city.mima.lg.jp/gyosei/docs/30051.html",
+       "rank": 2,
+       "topic": false,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.3",
+       "title": "現在の指定管理者導入施設 - 〖美馬市〗行政サイト",
+       "url": "https://www.city.mima.lg.jp/gyosei/docs/29825.html",
+       "rank": 3,
+       "topic": false,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.4",
+       "title": "Taro-⑥R5年度美馬市総合教育会議 議事録",
+       "url": "https://www.city.mima.lg.jp/fs/2/2/0/5/4/7/_/__5______________.pdf#page=8",
+       "rank": 4,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.5",
+       "title": "文化財 - 〖美馬市〗行政サイト",
+       "url": "https://www.city.mima.lg.jp/gyosei/kankou/rekishi/bunkazai/",
+       "rank": 5,
+       "topic": true,
+       "official_domain": true
+      }
+     ],
+     "status": "返却",
+     "jst": "2026-12-30T22:18:28+09:00",
+     "returned": 5
+    }
+   ],
+   "documents": [
+    {
+     "k": "D1",
+     "url": "https://www.city.mima.lg.jp/gyosei/docs/457638.html",
+     "via": "original",
+     "find": "",
+     "lineno": null,
+     "at": "2026-12-30T13:18:28.983Z",
+     "format": "text/html",
+     "title": "埋蔵文化財包蔵地内における土木工事等の届出について - 〖美馬市〗行政サイト",
+     "lines": 238,
+     "hits": [
+      1
+     ],
+     "status": "部分本文",
+     "anchor": "埋蔵文化財包蔵地に該当しているかどうかは、美馬市教育委員会地域学習推進課で確認できますので、",
+     "truncated": false,
+     "locator": "L175",
+     "department_hint": "埋蔵文化財包蔵地に該当しているかどうかは、美馬市教育委員会地域学習推進課で確認できますので、",
+     "date_hint": "2022年11月9日公開",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false,
+     "jst": "2026-12-30T22:18:28+09:00",
+     "source_id": "36207-S0001"
+    },
+    {
+     "k": "D2",
+     "url": "https://www.city.mima.lg.jp/gyosei/kankou/rekishi/bunkazai/",
+     "via": "Q1.5",
+     "find": "",
+     "lineno": null,
+     "at": "2026-12-30T13:18:29.338Z",
+     "format": "text/html",
+     "title": "文化財 - 〖美馬市〗行政サイト",
+     "lines": 179,
+     "hits": [],
+     "status": "部分本文",
+     "anchor": "",
+     "truncated": false,
+     "locator": "",
+     "department_hint": "* 教育委員会",
+     "date_hint": "2022年2月28日",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false,
+     "jst": "2026-12-30T22:18:29+09:00",
+     "source_id": "R229-12-36207-D2"
+    }
+   ],
+   "review": "市教育委員会地域学習推進課で該否確認できる旨が直前にある。",
+   "original_changed": false
+  },
+  {
+   "uid": "37406",
+   "prefecture": "香川県",
+   "name": "まんのう町",
+   "action": "再取得候補",
+   "trigger": "抜粋単独では対象不明",
+   "original_date": "2026-12-28",
+   "original_refs": "37406-S0001",
+   "paragraph_hashes": [
+    "fdcf315c9bc529a4d1857754ab07a1c70c5c05156b7489e59463748530a187ec"
+   ],
+   "match": "全抜粋一致",
+   "matched": [
+    1
+   ],
+   "also_matched": [],
+   "queries": [
+    {
+     "q": "site:town.manno.lg.jp 香川県 まんのう町 埋蔵文化財 包蔵地 照会 確認 工事",
+     "at": "2026-12-30T13:18:28.632Z",
+     "hits": [
+      {
+       "key": "Q1.1",
+       "title": "周知の埋蔵文化財包蔵地の照会について - まんのう町（生涯学習課）",
+       "url": "https://www.town.manno.lg.jp/page/1544.html",
+       "rank": 1,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.2",
+       "title": "生涯学習課 - まんのう町",
+       "url": "https://www.town.manno.lg.jp/soshiki/18/index-2.html",
+       "rank": 2,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.3",
+       "title": "まんのう町指定・登録文化財マップ - まんのう町（生涯学習課）",
+       "url": "https://www.town.manno.lg.jp/page/1030.html",
+       "rank": 3,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.4",
+       "title": "まんのう町の文化財 - まんのう町",
+       "url": "https://www.town.manno.lg.jp/site/bunkazai/",
+       "rank": 4,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.5",
+       "title": "町長部局 - まんのう町",
+       "url": "https://www.town.manno.lg.jp/soshiki/3.html",
+       "rank": 5,
+       "topic": false,
+       "official_domain": true
+      }
+     ],
+     "status": "返却",
+     "jst": "2026-12-30T22:18:28+09:00",
+     "returned": 5
+    }
+   ],
+   "documents": [
+    {
+     "k": "D1",
+     "url": "https://www.town.manno.lg.jp/page/1544.html",
+     "via": "original",
+     "find": "",
+     "lineno": null,
+     "at": "2026-12-30T13:18:29.119Z",
+     "format": "text/html",
+     "title": "周知の埋蔵文化財包蔵地の照会について - まんのう町（生涯学習課）",
+     "lines": 99,
+     "hits": [
+      1
+     ],
+     "status": "部分本文",
+     "anchor": "現在地 トップページ > 組織でさがす > 教育委員会部局 > 生涯学習課 > 周知の埋蔵文化財包蔵地の照会について",
+     "truncated": false,
+     "locator": "",
+     "department_hint": "教育委員会部局生涯学習課代表",
+     "date_hint": "ページID：0001544 更新日：2025年2月14日更新 印刷ページ表示",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false,
+     "jst": "2026-12-30T22:18:29+09:00",
+     "source_id": "37406-S0001"
+    },
+    {
+     "k": "D2",
+     "url": "https://www.town.manno.lg.jp/page/1030.html",
+     "via": "Q1.3",
+     "find": "",
+     "lineno": null,
+     "at": "2026-12-30T13:18:29.414Z",
+     "format": "text/html",
+     "title": "まんのう町指定・登録文化財マップ - まんのう町（生涯学習課）",
+     "lines": 88,
+     "hits": [],
+     "status": "部分本文",
+     "anchor": "",
+     "truncated": false,
+     "locator": "",
+     "department_hint": "教育委員会部局生涯学習課代表",
+     "date_hint": "ページID：0001030 更新日：2025年3月26日更新 印刷ページ表示",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false,
+     "jst": "2026-12-30T22:18:29+09:00",
+     "source_id": "R229-12-37406-D2"
+    }
+   ],
+   "review": "既存抜粋を正規化照合。確認範囲で当該記載の差し替え根拠なし。",
+   "original_changed": false
+  },
+  {
+   "uid": "39203",
+   "prefecture": "高知県",
+   "name": "安芸市",
+   "action": "再取得候補",
+   "trigger": "15字未満の抜粋",
+   "original_date": "2026-12-29",
+   "original_refs": "39203-S0004",
+   "paragraph_hashes": [
+    "98537ea2a3b88c9d8b273768ad15f56349a0eee13955acfd1a2084c8764bbc01",
+    "2dd5cefe320b89d0b2413f7239155bf897e3f920b9fa31ceacb61d714d9e552b"
+   ],
+   "match": "全抜粋一致",
+   "matched": [
+    1,
+    2
+   ],
+   "also_matched": [],
+   "queries": [
+    {
+     "q": "site:city.aki.kochi.jp 高知県 安芸市 埋蔵文化財 包蔵地 照会 確認 工事",
+     "at": "2026-12-30T13:18:28.632Z",
+     "hits": [
+      {
+       "key": "Q1.1",
+       "title": "令和２年第１回定例会（３月16日）",
+       "url": "https://www.city.aki.kochi.jp/data/fd_077dl6qag2c6r8/downfile9913059628.pdf#page=16",
+       "rank": 1,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.2",
+       "title": "には避難場所としても活用できる計画としております。",
+       "url": "https://www.city.aki.kochi.jp/download/?fid=38014&id=5535&t=LD#page=5",
+       "rank": 2,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.3",
+       "title": "安芸市 : お問い合わせフォーム一時停止のお知らせ",
+       "url": "https://www.city.aki.kochi.jp/life/dtl.php?hdnKey=8937",
+       "rank": 3,
+       "topic": false,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.4",
+       "title": "安芸市 : 議会会議録",
+       "url": "https://www.city.aki.kochi.jp/gijiroku/giji_dtl.php?hdnID=1192&hdnKatugi=4000",
+       "rank": 4,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.5",
+       "title": "市議会だより安芸 第89号",
+       "url": "https://www.city.aki.kochi.jp/download/?fid=41510&id=3483&t=LD#page=6",
+       "rank": 5,
+       "topic": true,
+       "official_domain": true
+      }
+     ],
+     "status": "返却",
+     "jst": "2026-12-30T22:18:28+09:00",
+     "returned": 5
+    }
+   ],
+   "documents": [
+    {
+     "k": "D1",
+     "url": "https://www.city.aki.kochi.jp/life/dtl.php?hdnKey=6121",
+     "via": "original",
+     "find": "",
+     "lineno": null,
+     "at": "2026-12-30T13:18:29.002Z",
+     "format": "text/html",
+     "title": "安芸市 : 安芸市の建築規制情報について",
+     "lines": 131,
+     "hits": [
+      1,
+      2
+     ],
+     "status": "部分本文",
+     "anchor": "",
+     "truncated": false,
+     "locator": "",
+     "department_hint": "",
+     "date_hint": "",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false,
+     "jst": "2026-12-30T22:18:29+09:00",
+     "source_id": "39203-S0004"
+    },
+    {
+     "k": "D2",
+     "url": "https://www.city.aki.kochi.jp/data/fd_077dl6qag2c6r8/downfile9913059628.pdf#page=16",
+     "via": "Q1.1",
+     "find": "",
+     "lineno": null,
+     "at": "2026-12-30T13:18:29.366Z",
+     "format": "",
+     "title": "",
+     "lines": 0,
+     "hits": [],
+     "status": "取得不能",
+     "anchor": "",
+     "truncated": false,
+     "locator": "",
+     "department_hint": "",
+     "date_hint": "",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false,
+     "jst": "2026-12-30T22:18:29+09:00",
+     "source_id": "R229-12-39203-D2"
+    }
+   ],
+   "review": "既存抜粋を正規化照合。確認範囲で当該記載の差し替え根拠なし。",
+   "original_changed": false
+  },
+  {
+   "uid": "40100",
+   "prefecture": "福岡県",
+   "name": "北九州市",
+   "action": "再取得候補",
+   "trigger": "PDF位置要照合 | 複数候補等で対応未確定",
+   "original_date": "2026-12-28",
+   "original_refs": "40100-S0001 | 40100-S0005",
+   "paragraph_hashes": [
+    "8a3af28e483e0d7eb3b3ba5ca495031e4de915ccff9d5f6d55909deb16613f75"
+   ],
+   "match": "全抜粋一致",
+   "matched": [
+    1
+   ],
+   "also_matched": [],
+   "queries": [
+    {
+     "q": "site:ssl.city.kitakyushu.lg.jp 福岡県 北九州市 埋蔵文化財 包蔵地 照会 確認 工事",
+     "at": "2026-12-30T13:18:28.632Z",
+     "hits": [
+      {
+       "key": "Q1.1",
+       "title": "埋蔵文化財調査に関する手続きについて - 北九州市",
+       "url": "https://ssl.city.kitakyushu.lg.jp/contents/26400013_00002.html",
+       "rank": 1,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.2",
+       "title": "建築計画概要書等の閲覧について - 北九州市",
+       "url": "https://ssl.city.kitakyushu.lg.jp/contents/06800009.html",
+       "rank": 2,
+       "topic": false,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.3",
+       "title": "折尾総合整備事務所整備課 - 北九州市",
+       "url": "https://ssl.city.kitakyushu.lg.jp/contents/division064.html",
+       "rank": 3,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.4",
+       "title": "北九州市立埋蔵文化財センター - 北九州市",
+       "url": "https://ssl.city.kitakyushu.lg.jp/contents/265_00015.html",
+       "rank": 4,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.5",
+       "title": "〖電子申請を開始しました〗都市計画道路の確認及び照会 - 北九州市",
+       "url": "https://ssl.city.kitakyushu.lg.jp/contents/924_00492.html",
+       "rank": 5,
+       "topic": false,
+       "official_domain": true
+      }
+     ],
+     "status": "返却",
+     "jst": "2026-12-30T22:18:28+09:00",
+     "returned": 5
+    }
+   ],
+   "documents": [
+    {
+     "k": "D1",
+     "url": "https://ssl.city.kitakyushu.lg.jp/files/001003383.pdf",
+     "via": "original",
+     "find": "",
+     "lineno": null,
+     "at": "2026-12-30T13:18:28.998Z",
+     "format": "",
+     "title": "",
+     "lines": 0,
+     "hits": [],
+     "status": "取得不能",
+     "anchor": "",
+     "truncated": false,
+     "locator": "",
+     "department_hint": "",
+     "date_hint": "",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false,
+     "jst": "2026-12-30T22:18:28+09:00",
+     "source_id": "40100-S0005"
+    },
+    {
+     "k": "D2",
+     "url": "https://ssl.city.kitakyushu.lg.jp/files/001003383.pdf",
+     "via": "pdf_find",
+     "find": "下記の所在におきま",
+     "lineno": null,
+     "at": "2026-12-30T13:18:29.216Z",
+     "format": "",
+     "title": "",
+     "lines": 0,
+     "hits": [],
+     "status": "取得不能",
+     "anchor": "",
+     "truncated": false,
+     "locator": "",
+     "department_hint": "",
+     "date_hint": "",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false,
+     "jst": "2026-12-30T22:18:29+09:00",
+     "source_id": "40100-S0005"
+    },
+    {
+     "k": "D3",
+     "url": "https://www.city.kitakyushu.lg.jp/files/001003171.pdf#page=1",
+     "via": "original",
+     "find": "",
+     "lineno": null,
+     "at": "2026-12-30T13:18:29.625Z",
+     "format": "application/pdf",
+     "title": "",
+     "lines": 20,
+     "hits": [
+      1
+     ],
+     "status": "部分本文",
+     "anchor": "下記の所在におきまして開発事業を計画しておりますので、事前に埋蔵文化財",
+     "truncated": false,
+     "locator": "L6@P0",
+     "department_hint": "北九州市教育委員会 様",
+     "date_hint": "令和 年 月 日",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false,
+     "jst": "2026-12-30T22:18:29+09:00",
+     "source_id": "40100-S0001"
+    },
+    {
+     "k": "D4",
+     "url": "https://ssl.city.kitakyushu.lg.jp/contents/26400013_00002.html",
+     "via": "Q1.1",
+     "find": "",
+     "lineno": null,
+     "at": "2026-12-30T13:18:29.863Z",
+     "format": "text/html",
+     "title": "埋蔵文化財調査に関する手続きについて - 北九州市",
+     "lines": 177,
+     "hits": [],
+     "status": "部分本文",
+     "anchor": "周知の埋蔵文化財包蔵地において土木工事を行う場合、トレンチ掘削等により遺跡の有無の確認を行うものです。",
+     "truncated": false,
+     "locator": "L164",
+     "department_hint": "## 埋蔵文化財調査関係書類一式",
+     "date_hint": "更新日 : 2024年10月11日",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false,
+     "jst": "2026-12-30T22:18:29+09:00",
+     "source_id": "40100-S0002"
+    }
+   ],
+   "review": "所在照会の様式と包蔵地内での調査手続は別。",
+   "original_changed": false
+  },
+  {
+   "uid": "40130",
+   "prefecture": "福岡県",
+   "name": "福岡市",
+   "action": "再取得候補",
+   "trigger": "PDF位置要照合 | 複数候補等で対応未確定",
+   "original_date": "2026-12-28",
+   "original_refs": "40130-S0001 | 40130-S0005",
+   "paragraph_hashes": [
+    "7f9bc068a7d171ea4b25993448dc7c708405e024a6166f77eedc0aeb7b8e2dd0"
+   ],
+   "match": "一致未確認",
+   "matched": [],
+   "also_matched": [],
+   "queries": [
+    {
+     "q": "site:bunkazai.city.fukuoka.lg.jp 福岡県 福岡市 埋蔵文化財 包蔵地 照会 確認 工事",
+     "at": "2026-12-30T13:18:28.632Z",
+     "hits": [
+      {
+       "key": "Q1.1",
+       "title": "福岡市の文化財",
+       "url": "https://bunkazai.city.fukuoka.lg.jp/sp/about_constructions/detail/2",
+       "rank": 1,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.2",
+       "title": "遺跡かどうかを調べるには | 遺跡内での土木工事 | 福岡市の文化財",
+       "url": "https://bunkazai.city.fukuoka.lg.jp/about_constructions/detail/2",
+       "rank": 2,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.3",
+       "title": "PowerPoint プレゼンテーション",
+       "url": "https://bunkazai.city.fukuoka.lg.jp/files/AboutConstructionBlocks/27345f34-145d-4da9-b680-e465399363b8/value01/AboutConstructionParagraph35fileja.pdf#page=1",
+       "rank": 3,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.4",
+       "title": "周知の埋蔵文化財包蔵地の確認方法",
+       "url": "https://bunkazai.city.fukuoka.lg.jp/files/AboutConstructionBlocks/e9b86595-e98f-457e-8aa4-d5d48cf86050/value01/4c559e20d561c2a47c668055fef27f0f.pdf#page=1",
+       "rank": 4,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.5",
+       "title": "周知の埋蔵文化財包蔵地の確認方法",
+       "url": "https://bunkazai.city.fukuoka.lg.jp/files/AboutConstructionBlocks/e9b86595-e98f-457e-8aa4-d5d48cf86050/value01/AboutConstructionParagraph10fileja.pdf#page=1",
+       "rank": 5,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.1",
+       "title": "福岡市の文化財",
+       "url": "https://bunkazai.city.fukuoka.lg.jp/sp/about_constructions/detail/5",
+       "rank": 1,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.2",
+       "title": "PowerPoint プレゼンテーション",
+       "url": "https://bunkazai.city.fukuoka.lg.jp/files/AboutConstructionBlocks/27345f34-145d-4da9-b680-e465399363b8/value01/9f72b8d533a88b05edc16d329b6c1594.pdf#page=1",
+       "rank": 2,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.3",
+       "title": "周知の埋蔵文化財包蔵地の確認方法",
+       "url": "https://bunkazai.city.fukuoka.lg.jp/files/AboutConstructionBlocks/e9b86595-e98f-457e-8aa4-d5d48cf86050/value01/AboutConstructionParagraph10fileja.pdf#page=1",
+       "rank": 3,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.4",
+       "title": "PowerPoint プレゼンテーション",
+       "url": "https://bunkazai.city.fukuoka.lg.jp/files/AboutConstructionBlocks/5c87149e-8e53-4ff3-9606-8130bb4c6470/value01/cbb8ca2db3712d79723d3ff76c20d48d.pdf#page=9",
+       "rank": 4,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.5",
+       "title": "埋蔵文化財包蔵地に含まれない地域一覧（包蔵地外リスト）",
+       "url": "https://bunkazai.city.fukuoka.lg.jp/files/AboutConstructionBlocks/9baecb9c-dfa7-4f27-a848-b6113a062593/value01/fe8d8eaaf6b97145e63b169484eef451.pdf#page=2",
+       "rank": 5,
+       "topic": true,
+       "official_domain": true
+      }
+     ],
+     "status": "返却",
+     "jst": "2026-12-30T22:18:28+09:00",
+     "returned": 10
+    },
+    {
+     "q": "site:bunkazai.city.fukuoka.lg.jp 福岡県 福岡市 \"埋蔵文化財\" 開発 事前協議 手続き 教育委員会",
+     "at": "2026-12-30T13:18:30.593Z",
+     "hits": [
+      {
+       "key": "Q2.1",
+       "title": "福岡市の文化財",
+       "url": "https://bunkazai.city.fukuoka.lg.jp/sp/about_constructions/detail/5",
+       "rank": 1,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.2",
+       "title": "PowerPoint プレゼンテーション",
+       "url": "https://bunkazai.city.fukuoka.lg.jp/files/AboutConstructionBlocks/27345f34-145d-4da9-b680-e465399363b8/value01/9f72b8d533a88b05edc16d329b6c1594.pdf#page=1",
+       "rank": 2,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.3",
+       "title": "周知の埋蔵文化財包蔵地の確認方法",
+       "url": "https://bunkazai.city.fukuoka.lg.jp/files/AboutConstructionBlocks/e9b86595-e98f-457e-8aa4-d5d48cf86050/value01/AboutConstructionParagraph10fileja.pdf#page=1",
+       "rank": 3,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.4",
+       "title": "PowerPoint プレゼンテーション",
+       "url": "https://bunkazai.city.fukuoka.lg.jp/files/AboutConstructionBlocks/5c87149e-8e53-4ff3-9606-8130bb4c6470/value01/cbb8ca2db3712d79723d3ff76c20d48d.pdf#page=9",
+       "rank": 4,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.5",
+       "title": "埋蔵文化財包蔵地に含まれない地域一覧（包蔵地外リスト）",
+       "url": "https://bunkazai.city.fukuoka.lg.jp/files/AboutConstructionBlocks/9baecb9c-dfa7-4f27-a848-b6113a062593/value01/fe8d8eaaf6b97145e63b169484eef451.pdf#page=2",
+       "rank": 5,
+       "topic": true,
+       "official_domain": true
+      }
+     ],
+     "status": "返却",
+     "jst": "2026-12-30T22:18:30+09:00",
+     "returned": 5
+    }
+   ],
+   "documents": [
+    {
+     "k": "D1",
+     "url": "https://bunkazai.city.fukuoka.lg.jp/files/AboutConstructionBlocks/e9b86595-e98f-457e-8aa4-d5d48cf86050/value01/AboutConstructionParagraph10fileja.pdf",
+     "via": "original",
+     "find": "",
+     "lineno": null,
+     "at": "2026-12-30T13:18:28.990Z",
+     "format": "application/pdf",
+     "title": "PowerPoint プレゼンテーション",
+     "lines": 47,
+     "hits": [],
+     "status": "部分本文",
+     "anchor": "【お問い合わせ先】福岡市 経済観光文化局 文化財活用部 埋蔵文化財課 事前審査係",
+     "truncated": false,
+     "locator": "L1@P0",
+     "department_hint": "◆埋蔵文化財課へ地図※３と住所をＦＡＸまたはメールで送信して確認",
+     "date_hint": "",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false,
+     "jst": "2026-12-30T22:18:28+09:00",
+     "source_id": "40130-S0005"
+    },
+    {
+     "k": "D2",
+     "url": "https://bunkazai.city.fukuoka.lg.jp/files/AboutConstructionBlocks/e9b86595-e98f-457e-8aa4-d5d48cf86050/value01/AboutConstructionParagraph10fileja.pdf",
+     "via": "pdf_find",
+     "find": "で包蔵地分布地図を",
+     "lineno": null,
+     "at": "2026-12-30T13:18:29.213Z",
+     "format": "application/pdf",
+     "title": "PowerPoint プレゼンテーション",
+     "lines": 2,
+     "hits": [],
+     "status": "部分本文",
+     "anchor": "「福岡市Webまっぷ」で包蔵地分布地図を確認",
+     "truncated": false,
+     "locator": "L13@P0",
+     "department_hint": "◆埋蔵文化財課の窓口(平日：9～12時/13～17時)で包蔵地分布地図を確認",
+     "date_hint": "",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false,
+     "jst": "2026-12-30T22:18:29+09:00",
+     "source_id": "40130-S0005"
+    },
+    {
+     "k": "D3",
+     "url": "https://bunkazai.city.fukuoka.lg.jp/files/AboutConstructionBlocks/e9b86595-e98f-457e-8aa4-d5d48cf86050/value01/AboutConstructionParagraph10fileja.pdf#page=1",
+     "via": "original",
+     "find": "",
+     "lineno": null,
+     "at": "2026-12-30T13:18:29.439Z",
+     "format": "application/pdf",
+     "title": "PowerPoint プレゼンテーション",
+     "lines": 47,
+     "hits": [],
+     "status": "部分本文",
+     "anchor": "【お問い合わせ先】福岡市 経済観光文化局 文化財活用部 埋蔵文化財課 事前審査係",
+     "truncated": false,
+     "locator": "L2@P0",
+     "department_hint": "◆埋蔵文化財課へ地図※３と住所をＦＡＸまたはメールで送信して確認",
+     "date_hint": "",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false,
+     "jst": "2026-12-30T22:18:29+09:00",
+     "source_id": "40130-S0001"
+    },
+    {
+     "k": "D4",
+     "url": "https://bunkazai.city.fukuoka.lg.jp/files/AboutConstructionBlocks/e9b86595-e98f-457e-8aa4-d5d48cf86050/value01/AboutConstructionParagraph10fileja.pdf#page=1",
+     "via": "pdf_find",
+     "find": "で包蔵地分布地図を",
+     "lineno": null,
+     "at": "2026-12-30T13:18:29.721Z",
+     "format": "application/pdf",
+     "title": "PowerPoint プレゼンテーション",
+     "lines": 2,
+     "hits": [],
+     "status": "部分本文",
+     "anchor": "「福岡市Webまっぷ」で包蔵地分布地図を確認",
+     "truncated": false,
+     "locator": "L13@P0",
+     "department_hint": "◆埋蔵文化財課の窓口(平日：9～12時/13～17時)で包蔵地分布地図を確認",
+     "date_hint": "",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false,
+     "jst": "2026-12-30T22:18:29+09:00",
+     "source_id": "40130-S0001"
+    },
+    {
+     "k": "D5",
+     "url": "https://bunkazai.city.fukuoka.lg.jp/files/AboutConstructionBlocks/e9b86595-e98f-457e-8aa4-d5d48cf86050/value01/AboutConstructionParagraph10fileja.pdf",
+     "via": "context",
+     "find": null,
+     "lineno": 13,
+     "at": "2026-12-30T13:18:29.930Z",
+     "format": "application/pdf",
+     "title": "PowerPoint プレゼンテーション",
+     "lines": 47,
+     "hits": [],
+     "status": "部分本文",
+     "anchor": "【お問い合わせ先】福岡市 経済観光文化局 文化財活用部 埋蔵文化財課 事前審査係",
+     "truncated": false,
+     "locator": "L1@P0",
+     "department_hint": "◆埋蔵文化財課へ地図※３と住所をＦＡＸまたはメールで送信して確認",
+     "date_hint": "",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false,
+     "jst": "2026-12-30T22:18:29+09:00",
+     "source_id": "40130-S0005"
+    },
+    {
+     "k": "D6",
+     "url": "https://bunkazai.city.fukuoka.lg.jp/files/AboutConstructionBlocks/e9b86595-e98f-457e-8aa4-d5d48cf86050/value01/AboutConstructionParagraph10fileja.pdf",
+     "via": "context",
+     "find": null,
+     "lineno": 13,
+     "at": "2026-12-30T13:18:30.190Z",
+     "format": "application/pdf",
+     "title": "PowerPoint プレゼンテーション",
+     "lines": 47,
+     "hits": [],
+     "status": "部分本文",
+     "anchor": "【お問い合わせ先】福岡市 経済観光文化局 文化財活用部 埋蔵文化財課 事前審査係",
+     "truncated": false,
+     "locator": "L1@P0",
+     "department_hint": "◆埋蔵文化財課へ地図※３と住所をＦＡＸまたはメールで送信して確認",
+     "date_hint": "",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false,
+     "jst": "2026-12-30T22:18:30+09:00",
+     "source_id": "40130-S0005"
+    },
+    {
+     "k": "D7",
+     "url": "https://bunkazai.city.fukuoka.lg.jp/files/AboutConstructionBlocks/e9b86595-e98f-457e-8aa4-d5d48cf86050/value01/4c559e20d561c2a47c668055fef27f0f.pdf#page=1",
+     "via": "Q1.4",
+     "find": "",
+     "lineno": null,
+     "at": "2026-12-30T13:18:31.338Z",
+     "format": "application/pdf",
+     "title": "PowerPoint プレゼンテーション",
+     "lines": 46,
+     "hits": [],
+     "status": "部分本文",
+     "anchor": "【お問い合わせ先】福岡市 経済観光文化局 文化財活用部 埋蔵文化財課 事前審査係",
+     "truncated": false,
+     "locator": "L7@P0",
+     "department_hint": "【お問い合わせ先】福岡市 経済観光文化局 文化財活用部 埋蔵文化財課 事前審査係",
+     "date_hint": "",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false,
+     "jst": "2026-12-30T22:18:31+09:00",
+     "source_id": "R229-12-40130-D7"
+    },
+    {
+     "k": "D8",
+     "url": "https://bunkazai.city.fukuoka.lg.jp/sp/about_constructions/detail/2",
+     "via": "Q1.1",
+     "find": "",
+     "lineno": null,
+     "at": "2026-12-30T13:18:31.654Z",
+     "format": "text/html",
+     "title": "福岡市の文化財",
+     "lines": 44,
+     "hits": [],
+     "status": "部分本文",
+     "anchor": "福岡市Webまっぷでの確認後、包蔵地内外の判別が難しい場合は、メール・ＦＡＸでお問い合わせください。",
+     "truncated": false,
+     "locator": "L38",
+     "department_hint": "福岡市経済観光文化局　文化財活用部　文化財活用課",
+     "date_hint": "",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false,
+     "jst": "2026-12-30T22:18:31+09:00",
+     "source_id": "R229-12-40130-D8"
+    }
+   ],
+   "review": "D2とD8の埋蔵文化財課資料で地図確認と判別困難時のメール・FAXを確認。D8は住宅地図等添付。省略前後は整合、版順未確定。",
+   "original_changed": false
+  },
+  {
+   "uid": "40207",
+   "prefecture": "福岡県",
+   "name": "柳川市",
+   "action": "再取得候補",
+   "trigger": "15字未満の抜粋",
+   "original_date": "2026-12-28",
+   "original_refs": "40207-S0001",
+   "paragraph_hashes": [
+    "3ff8dc9c8029c1d927d57352af5b5187a994ff1e39f6a9948ab2e468e0e9dc12"
+   ],
+   "match": "全抜粋一致",
+   "matched": [
+    1
+   ],
+   "also_matched": [
+    1
+   ],
+   "queries": [
+    {
+     "q": "site:city.yanagawa.fukuoka.jp 福岡県 柳川市 埋蔵文化財 包蔵地 照会 確認 工事",
+     "at": "2026-12-30T13:18:28.632Z",
+     "hits": [
+      {
+       "key": "Q1.1",
+       "title": "埋蔵文化財に関する手続き - 柳川市",
+       "url": "https://www.city.yanagawa.fukuoka.jp/rekishibunka/bunkazai/bunkazai_maizobunkazai.html",
+       "rank": 1,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.2",
+       "title": "第９章 運営及び体制",
+       "url": "https://www.city.yanagawa.fukuoka.jp/library/bunkazai/meishosuikyoyanagawahozonkatuyokeikaku/12chap9.uneioyobitaisei.pdf#page=3",
+       "rank": 2,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.3",
+       "title": "窓口照会用 R－",
+       "url": "https://www.city.yanagawa.fukuoka.jp/library/bunkazaiteienzemi/maibunnka-do2.pdf#page=1",
+       "rank": 3,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.4",
+       "title": "市へのお問い合わせ - 柳川市",
+       "url": "https://www.city.yanagawa.fukuoka.jp/inquiry/",
+       "rank": 4,
+       "topic": false,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.5",
+       "title": "柳川市地図情報システム 柳川市Webまっぷ 運用を開始しました。",
+       "url": "https://www.city.yanagawa.fukuoka.jp/fs/2/5/6/8/7/_/file20250217132801.pdf#page=1",
+       "rank": 5,
+       "topic": true,
+       "official_domain": true
+      }
+     ],
+     "status": "返却",
+     "jst": "2026-12-30T22:18:28+09:00",
+     "returned": 5
+    }
+   ],
+   "documents": [
+    {
+     "k": "D1",
+     "url": "https://www.city.yanagawa.fukuoka.jp/rekishibunka/bunkazai/bunkazai_maizobunkazai.html",
+     "via": "original",
+     "find": "",
+     "lineno": null,
+     "at": "2026-12-30T13:18:29.061Z",
+     "format": "text/html",
+     "title": "埋蔵文化財に関する手続き - 柳川市",
+     "lines": 201,
+     "hits": [
+      1
+     ],
+     "status": "部分本文",
+     "anchor": "埋蔵文化財包蔵地照会カード(38KB; MS-Excelファイル)",
+     "truncated": false,
+     "locator": "",
+     "department_hint": "生涯学習課 文化財保護係",
+     "date_hint": "2022年12月1日",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false,
+     "jst": "2026-12-30T22:18:29+09:00",
+     "source_id": "40207-S0001"
+    },
+    {
+     "k": "D2",
+     "url": "https://www.city.yanagawa.fukuoka.jp/library/bunkazaiteienzemi/maibunnka-do2.pdf#page=1",
+     "via": "Q1.3",
+     "find": "",
+     "lineno": null,
+     "at": "2026-12-30T13:18:29.373Z",
+     "format": "application/pdf",
+     "title": "",
+     "lines": 39,
+     "hits": [
+      1
+     ],
+     "status": "部分本文",
+     "anchor": "埋蔵文化財包蔵地照会カード",
+     "truncated": false,
+     "locator": "L32@P0",
+     "department_hint": "文化財保護係",
+     "date_hint": "",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false,
+     "jst": "2026-12-30T22:18:29+09:00",
+     "source_id": "40207-S0002"
+    }
+   ],
+   "review": "照会カード名は一致。対象の限定条件は見出しでは不明。",
+   "original_changed": false
+  },
+  {
+   "uid": "40210",
+   "prefecture": "福岡県",
+   "name": "八女市",
+   "action": "再取得候補",
+   "trigger": "抜粋単独では対象不明",
+   "original_date": "2026-12-28",
+   "original_refs": "40210-S0001",
+   "paragraph_hashes": [
+    "59ec0d743d81d717b0781bee99f458e6c8affbaefa539a732b0a7d9b65496137"
+   ],
+   "match": "全抜粋一致",
+   "matched": [
+    1
+   ],
+   "also_matched": [],
+   "queries": [
+    {
+     "q": "site:city.yame.fukuoka.jp 福岡県 八女市 埋蔵文化財 包蔵地 照会 確認 工事",
+     "at": "2026-12-30T13:18:28.632Z",
+     "hits": [
+      {
+       "key": "Q1.1",
+       "title": "埋蔵文化財の手続き よくある質問Q＆A Q1 包蔵地内は本調査が必要ですか？必要ない場合は、どんな場",
+       "url": "https://www.city.yame.fukuoka.jp/material/files/group/32/yokuarusitumonQA1.pdf#page=2",
+       "rank": 1,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.2",
+       "title": "埋蔵文化財の手続き／八女市ホームページ",
+       "url": "https://www.city.yame.fukuoka.jp/sinsei/12644.html",
+       "rank": 2,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.3",
+       "title": "# 【八女市】埋蔵文化財届出の流れ",
+       "url": "https://www.city.yame.fukuoka.jp/material/files/group/32/flo.pdf#page=1",
+       "rank": 3,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.4",
+       "title": "Microsoft Word - 10)R08.09.07 八女市（一般質問）.docx",
+       "url": "https://www.city.yame.fukuoka.jp/material/files/group/22/R80907_ippannsitumon.pdf#page=46",
+       "rank": 4,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.5",
+       "title": "埋蔵文化財の手続き／八女市ホームページ",
+       "url": "https://www.city.yame.fukuoka.jp/soshiki/4/6/31/8/12642.html",
+       "rank": 5,
+       "topic": true,
+       "official_domain": true
+      }
+     ],
+     "status": "返却",
+     "jst": "2026-12-30T22:18:28+09:00",
+     "returned": 5
+    }
+   ],
+   "documents": [
+    {
+     "k": "D1",
+     "url": "https://www.city.yame.fukuoka.jp/sinsei/12644.html",
+     "via": "original",
+     "find": "",
+     "lineno": null,
+     "at": "2026-12-30T13:18:29.024Z",
+     "format": "text/html",
+     "title": "埋蔵文化財の手続き／八女市ホームページ",
+     "lines": 133,
+     "hits": [
+      1
+     ],
+     "status": "部分本文",
+     "anchor": "## 1または2に該当する場合は、埋蔵文化財の手続き電子申請フォームで届出をご提出ください",
+     "truncated": false,
+     "locator": "L161",
+     "department_hint": "文化振興課 文化財係",
+     "date_hint": "令和7年5月1日から埋蔵文化財の手続きは、電子申請フォームから申請していただくことになりました。ご協力の程よろしくお願いいたします。",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false,
+     "jst": "2026-12-30T22:18:29+09:00",
+     "source_id": "40210-S0001"
+    },
+    {
+     "k": "D2",
+     "url": "https://www.city.yame.fukuoka.jp/material/files/group/32/flo.pdf#page=1",
+     "via": "Q1.3",
+     "find": "",
+     "lineno": null,
+     "at": "2026-12-30T13:18:29.310Z",
+     "format": "application/pdf",
+     "title": "",
+     "lines": 37,
+     "hits": [],
+     "status": "部分本文",
+     "anchor": "やめマップ（都市計画図）で埋蔵文化財包蔵地かどうか確認する",
+     "truncated": false,
+     "locator": "L4@P0",
+     "department_hint": "八女市教育委員会文化振興課文化財係",
+     "date_hint": "",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false,
+     "jst": "2026-12-30T22:18:29+09:00",
+     "source_id": "R229-12-40210-D2"
+    }
+   ],
+   "review": "地図による自己確認がD2にもある。大規模掘削の条件は別途保持。",
+   "original_changed": false
+  }
+ ]
+}
