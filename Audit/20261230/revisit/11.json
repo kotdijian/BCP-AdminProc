@@ -1,0 +1,1934 @@
+{
+ "batch": "R229-11",
+ "baseline": "89422381c22ae751fcb28f5b575cdf756ea450dd",
+ "parent": "7bccec9fde65425501d4384f2ebbf539ba2cb6dd",
+ "provider": "Web search/open/find",
+ "records": [
+  {
+   "uid": "28204",
+   "prefecture": "兵庫県",
+   "name": "西宮市",
+   "action": "再取得候補",
+   "trigger": "抜粋単独では対象不明 | 検索抄録等の本文照合",
+   "original_date": "2026-12-28",
+   "original_refs": "28204-S0001",
+   "paragraph_hashes": [
+    "249770ccea560a015b4a516fb996d35905f560a68a5000f03b175a8206699335"
+   ],
+   "match": "既存先未取得",
+   "matched": [],
+   "also_matched": [],
+   "queries": [
+    {
+     "q": "site:city.nishinomiya.lg.jp 兵庫県 西宮市 埋蔵文化財 包蔵地 照会 確認 工事",
+     "at": "2026-12-30T13:17:51.720Z",
+     "hits": [
+      {
+       "key": "Q1.1",
+       "title": "文化財の保護｜西宮市ホームページ",
+       "url": "https://www.city.nishinomiya.lg.jp/bunka/rekishitobunkazai/bunkazai/hogo_katsuyou/bunkazai-hogo.html",
+       "rank": 1,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.2",
+       "title": "開発事業等における埋蔵文化財の取扱い等について｜西宮市ホームページ",
+       "url": "https://www.city.nishinomiya.lg.jp/jigyoshajoho/kenchiku/toshikeikaku/bunkazaihogo/maizobunka.html",
+       "rank": 2,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.3",
+       "title": "にしのみやWebGIS（地図閲覧システム）のご案内｜西宮市ホームページ",
+       "url": "https://www.city.nishinomiya.lg.jp/shisei/seisaku/johokasuishin/WebGIS.html",
+       "rank": 3,
+       "topic": false,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.4",
+       "title": "都市計画課｜西宮市ホームページ",
+       "url": "https://www.city.nishinomiya.lg.jp/soshiki/00070005/0018000540/001900054010/index.html",
+       "rank": 4,
+       "topic": false,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.5",
+       "title": "特定建築物・建築設備等の定期報告について｜西宮市ホームページ",
+       "url": "https://www.city.nishinomiya.lg.jp/jigyoshajoho/kenchiku/kenchikukijyunhou/tokuteikenchiku.html",
+       "rank": 5,
+       "topic": false,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.1",
+       "title": "開発事業等における埋蔵文化財の取扱い等について｜西宮市ホームページ",
+       "url": "https://www.city.nishinomiya.lg.jp/jigyoshajoho/kenchiku/toshikeikaku/bunkazaihogo/maizobunka.html",
+       "rank": 1,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.2",
+       "title": "文化財の保護｜西宮市ホームページ",
+       "url": "https://www.city.nishinomiya.lg.jp/bunka/rekishitobunkazai/bunkazai/hogo_katsuyou/bunkazai-hogo.html",
+       "rank": 2,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.3",
+       "title": "〖最新進捗報告〗西宮中央運動公園再整備事業について｜西宮市ホームページ",
+       "url": "https://www.city.nishinomiya.lg.jp/bunka/sportkatsudo/saiseibi/tyuuousaiseibisiminn.html",
+       "rank": 3,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.4",
+       "title": "埋蔵文化財｜西宮市ホームページ",
+       "url": "https://www.city.nishinomiya.lg.jp/bunka/rekishitobunkazai/bunkazai/maizou/index.html",
+       "rank": 4,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.5",
+       "title": "開発事業等におけるまちづくりに関する条例について｜西宮市ホームページ",
+       "url": "https://www.city.nishinomiya.lg.jp/jigyoshajoho/kaihatsujigyo/kaihatsujigyo/joreiseigen/kaihatsu.html",
+       "rank": 5,
+       "topic": true,
+       "official_domain": true
+      }
+     ],
+     "status": "返却",
+     "jst": "2026-12-30T22:17:51+09:00",
+     "returned": 10
+    },
+    {
+     "q": "site:city.nishinomiya.lg.jp 兵庫県 西宮市 \"埋蔵文化財\" 開発 事前協議 手続き 教育委員会",
+     "at": "2026-12-30T13:17:57.339Z",
+     "hits": [
+      {
+       "key": "Q2.1",
+       "title": "開発事業等における埋蔵文化財の取扱い等について｜西宮市ホームページ",
+       "url": "https://www.city.nishinomiya.lg.jp/jigyoshajoho/kenchiku/toshikeikaku/bunkazaihogo/maizobunka.html",
+       "rank": 1,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.2",
+       "title": "文化財の保護｜西宮市ホームページ",
+       "url": "https://www.city.nishinomiya.lg.jp/bunka/rekishitobunkazai/bunkazai/hogo_katsuyou/bunkazai-hogo.html",
+       "rank": 2,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.3",
+       "title": "〖最新進捗報告〗西宮中央運動公園再整備事業について｜西宮市ホームページ",
+       "url": "https://www.city.nishinomiya.lg.jp/bunka/sportkatsudo/saiseibi/tyuuousaiseibisiminn.html",
+       "rank": 3,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.4",
+       "title": "埋蔵文化財｜西宮市ホームページ",
+       "url": "https://www.city.nishinomiya.lg.jp/bunka/rekishitobunkazai/bunkazai/maizou/index.html",
+       "rank": 4,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.5",
+       "title": "開発事業等におけるまちづくりに関する条例について｜西宮市ホームページ",
+       "url": "https://www.city.nishinomiya.lg.jp/jigyoshajoho/kaihatsujigyo/kaihatsujigyo/joreiseigen/kaihatsu.html",
+       "rank": 5,
+       "topic": true,
+       "official_domain": true
+      }
+     ],
+     "status": "返却",
+     "jst": "2026-12-30T22:17:57+09:00",
+     "returned": 5
+    }
+   ],
+   "documents": [
+    {
+     "k": "D1",
+     "url": "https://www.city.nishinomiya.lg.jp/jigyoshajoho/kenchiku/toshikeikaku/bunkazaihogo/maizobunka.html",
+     "via": "original",
+     "find": "",
+     "lineno": null,
+     "at": "2026-12-30T13:17:52.119Z",
+     "format": "",
+     "title": "",
+     "lines": 0,
+     "hits": [],
+     "status": "取得不能",
+     "anchor": "",
+     "truncated": false,
+     "locator": "",
+     "department_hint": "",
+     "date_hint": "",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false,
+     "jst": "2026-12-30T22:17:52+09:00",
+     "source_id": "28204-S0001"
+    },
+    {
+     "k": "D2",
+     "url": "https://www.city.nishinomiya.lg.jp/bunka/rekishitobunkazai/bunkazai/hogo_katsuyou/bunkazai-hogo.html",
+     "via": "Q1.1",
+     "find": "",
+     "lineno": null,
+     "at": "2026-12-30T13:17:57.660Z",
+     "format": "",
+     "title": "",
+     "lines": 0,
+     "hits": [],
+     "status": "取得不能",
+     "anchor": "",
+     "truncated": false,
+     "locator": "",
+     "department_hint": "",
+     "date_hint": "",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false,
+     "jst": "2026-12-30T22:17:57+09:00",
+     "source_id": "R229-11-28204-D2"
+    },
+    {
+     "k": "D3",
+     "url": "https://www.city.nishinomiya.lg.jp/bunka/rekishitobunkazai/bunkazai/maizou/index.html",
+     "via": "Q2.4",
+     "find": "",
+     "lineno": null,
+     "at": "2026-12-30T13:18:02.855Z",
+     "format": "",
+     "title": "",
+     "lines": 0,
+     "hits": [],
+     "status": "取得不能",
+     "anchor": "",
+     "truncated": false,
+     "locator": "",
+     "department_hint": "",
+     "date_hint": "",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false,
+     "jst": "2026-12-30T22:18:02+09:00",
+     "source_id": "28204-S0002"
+    }
+   ],
+   "review": "既存先本文未取得。検索表示だけで変更・廃止は判定せず保留。",
+   "original_changed": false
+  },
+  {
+   "uid": "28206",
+   "prefecture": "兵庫県",
+   "name": "芦屋市",
+   "action": "再取得候補",
+   "trigger": "抜粋単独では対象不明",
+   "original_date": "2026-12-28",
+   "original_refs": "28206-S0001",
+   "paragraph_hashes": [
+    "18c91cad1d27c0261b59f960869f4bbcb93e15dd9f0fb3b03baa84ed6c4bf34f"
+   ],
+   "match": "全抜粋一致",
+   "matched": [
+    1
+   ],
+   "also_matched": [],
+   "queries": [
+    {
+     "q": "site:city.ashiya.lg.jp 兵庫県 芦屋市 埋蔵文化財 包蔵地 照会 確認 工事",
+     "at": "2026-12-30T13:17:51.720Z",
+     "hits": [
+      {
+       "key": "Q1.1",
+       "title": "芦屋市／埋蔵文化財包蔵地に関する照会",
+       "url": "https://www.city.ashiya.lg.jp/gakushuu/houzou.html",
+       "rank": 1,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.2",
+       "title": "芦屋市／埋蔵文化財について",
+       "url": "https://www.city.ashiya.lg.jp/gakushuu/maibun.html",
+       "rank": 2,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.3",
+       "title": "埋蔵文化財の取扱いについて",
+       "url": "https://www.city.ashiya.lg.jp/gakushuu/documents/maizoubunkazainotoriatukainituite.pdf#page=1",
+       "rank": 3,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.4",
+       "title": "芦屋市／埋蔵文化財関係",
+       "url": "https://www.city.ashiya.lg.jp/gakushuu/maizou.html",
+       "rank": 4,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.5",
+       "title": "埋蔵文化財の取扱いについて",
+       "url": "https://www.city.ashiya.lg.jp/gakushuu/documents/20260219maizoubunkazai.pdf#page=1",
+       "rank": 5,
+       "topic": true,
+       "official_domain": true
+      }
+     ],
+     "status": "返却",
+     "jst": "2026-12-30T22:17:51+09:00",
+     "returned": 5
+    }
+   ],
+   "documents": [
+    {
+     "k": "D1",
+     "url": "https://www.city.ashiya.lg.jp/gakushuu/houzou.html",
+     "via": "original",
+     "find": "",
+     "lineno": null,
+     "at": "2026-12-30T13:17:52.019Z",
+     "format": "text/html",
+     "title": "芦屋市／埋蔵文化財包蔵地に関する照会",
+     "lines": 49,
+     "hits": [
+      1
+     ],
+     "status": "部分本文",
+     "anchor": "内容  | 土木工事や建築工事等の計画地が、「周知の埋蔵文化財包蔵地(遺跡)」の範囲内に該当するかを確認できます。",
+     "truncated": false,
+     "locator": "L47",
+     "department_hint": "埋蔵文化財関係",
+     "date_hint": "更新日：2025年12月21日",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false,
+     "jst": "2026-12-30T22:17:52+09:00",
+     "source_id": "28206-S0001"
+    },
+    {
+     "k": "D2",
+     "url": "https://www.city.ashiya.lg.jp/gakushuu/documents/maizoubunkazainotoriatukainituite.pdf#page=1",
+     "via": "Q1.3",
+     "find": "",
+     "lineno": null,
+     "at": "2026-12-30T13:17:52.411Z",
+     "format": "",
+     "title": "",
+     "lines": 0,
+     "hits": [],
+     "status": "取得不能",
+     "anchor": "",
+     "truncated": false,
+     "locator": "",
+     "department_hint": "",
+     "date_hint": "",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false,
+     "jst": "2026-12-30T22:17:52+09:00",
+     "source_id": "R229-11-28206-D2"
+    }
+   ],
+   "review": "既存FAX記入手順と一致。別途監査の窓口受付も参照。",
+   "original_changed": false
+  },
+  {
+   "uid": "28210",
+   "prefecture": "兵庫県",
+   "name": "加古川市",
+   "action": "再取得候補",
+   "trigger": "抜粋単独では対象不明",
+   "original_date": "2026-12-28",
+   "original_refs": "28210-S0001",
+   "paragraph_hashes": [
+    "231b2ac9cf55958dd479e9850c0c0c21de6c9da7018e0e6f6e01a15c72a72b98"
+   ],
+   "match": "一致未確認",
+   "matched": [],
+   "also_matched": [],
+   "queries": [
+    {
+     "q": "site:city.kakogawa.lg.jp 兵庫県 加古川市 埋蔵文化財 包蔵地 照会 確認 工事",
+     "at": "2026-12-30T13:17:51.720Z",
+     "hits": [
+      {
+       "key": "Q1.1",
+       "title": "文化財調査研究センターの業務／加古川市",
+       "url": "https://www.city.kakogawa.lg.jp/soshikikarasagasu/kyouiku/kakuka/kyoikushidobu/bunkazai_cyosa/profile/1480133445200.html",
+       "rank": 1,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.2",
+       "title": "埋蔵文化財包蔵地の照会・届出について／加古川市",
+       "url": "https://www.city.kakogawa.lg.jp/soshikikarasagasu/kyouiku/kakuka/kyoikushidobu/bunkazai_cyosa/maizobunkazai/44179.html",
+       "rank": 2,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.3",
+       "title": "開発事業の計画・立案 事業地が周知の埋蔵文化財包蔵地の範囲内 事業地が周知の埋蔵文化財包蔵地の範囲外",
+       "url": "https://www.city.kakogawa.lg.jp/material/files/group/80/tetsuduki.pdf#page=1",
+       "rank": 3,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.4",
+       "title": "加古川市文化財調査報告 31",
+       "url": "https://www.city.kakogawa.lg.jp/material/files/group/80/awadu_houkokusyo.pdf#page=14",
+       "rank": 4,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.5",
+       "title": "令和8 年3 月31日",
+       "url": "https://www.city.kakogawa.lg.jp/material/files/group/80/bunkazainews69.pdf#page=3",
+       "rank": 5,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.1",
+       "title": "開発事業の計画・立案 事業地が周知の埋蔵文化財包蔵地の範囲内 事業地が周知の埋蔵文化財包蔵地の範囲外",
+       "url": "https://www.city.kakogawa.lg.jp/material/files/group/80/tetsuduki.pdf#page=1",
+       "rank": 1,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.2",
+       "title": "文化財調査研究センターの業務／加古川市",
+       "url": "https://www.city.kakogawa.lg.jp/soshikikarasagasu/kyouiku/kakuka/kyoikushidobu/bunkazai_cyosa/profile/1480133445200.html",
+       "rank": 2,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.3",
+       "title": "埋蔵文化財包蔵地の照会・届出について／加古川市",
+       "url": "https://www.city.kakogawa.lg.jp/soshikikarasagasu/kyouiku/kakuka/kyoikushidobu/bunkazai_cyosa/maizobunkazai/44179.html",
+       "rank": 3,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.4",
+       "title": "# 例言 ・本書は、兵庫県加古川市八幡町下村地内に所在する片山遺跡の発掘調査報告書である。 ・発",
+       "url": "https://www.city.kakogawa.lg.jp/material/files/group/80/katayama_houkokusyo.pdf#page=13",
+       "rank": 4,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.5",
+       "title": "加古川市文化財調査報告 29",
+       "url": "https://www.city.kakogawa.lg.jp/material/files/group/80/mizonokuti.pdf#page=19",
+       "rank": 5,
+       "topic": true,
+       "official_domain": true
+      }
+     ],
+     "status": "返却",
+     "jst": "2026-12-30T22:17:51+09:00",
+     "returned": 10
+    },
+    {
+     "q": "site:city.kakogawa.lg.jp 兵庫県 加古川市 \"埋蔵文化財\" 開発 事前協議 手続き 教育委員会",
+     "at": "2026-12-30T13:17:52.916Z",
+     "hits": [
+      {
+       "key": "Q2.1",
+       "title": "開発事業の計画・立案 事業地が周知の埋蔵文化財包蔵地の範囲内 事業地が周知の埋蔵文化財包蔵地の範囲外",
+       "url": "https://www.city.kakogawa.lg.jp/material/files/group/80/tetsuduki.pdf#page=1",
+       "rank": 1,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.2",
+       "title": "文化財調査研究センターの業務／加古川市",
+       "url": "https://www.city.kakogawa.lg.jp/soshikikarasagasu/kyouiku/kakuka/kyoikushidobu/bunkazai_cyosa/profile/1480133445200.html",
+       "rank": 2,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.3",
+       "title": "埋蔵文化財包蔵地の照会・届出について／加古川市",
+       "url": "https://www.city.kakogawa.lg.jp/soshikikarasagasu/kyouiku/kakuka/kyoikushidobu/bunkazai_cyosa/maizobunkazai/44179.html",
+       "rank": 3,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.4",
+       "title": "# 例言 ・本書は、兵庫県加古川市八幡町下村地内に所在する片山遺跡の発掘調査報告書である。 ・発",
+       "url": "https://www.city.kakogawa.lg.jp/material/files/group/80/katayama_houkokusyo.pdf#page=13",
+       "rank": 4,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.5",
+       "title": "加古川市文化財調査報告 29",
+       "url": "https://www.city.kakogawa.lg.jp/material/files/group/80/mizonokuti.pdf#page=19",
+       "rank": 5,
+       "topic": true,
+       "official_domain": true
+      }
+     ],
+     "status": "返却",
+     "jst": "2026-12-30T22:17:52+09:00",
+     "returned": 5
+    }
+   ],
+   "documents": [
+    {
+     "k": "D1",
+     "url": "https://www.city.kakogawa.lg.jp/soshikikarasagasu/kyouiku/kakuka/kyoikushidobu/bunkazai_cyosa/profile/1480133445200.html",
+     "via": "original",
+     "find": "",
+     "lineno": null,
+     "at": "2026-12-30T13:17:52.098Z",
+     "format": "text/html",
+     "title": "文化財調査研究センターの業務／加古川市",
+     "lines": 80,
+     "hits": [],
+     "status": "部分本文",
+     "anchor": "お調べの土地が、周知の埋蔵文化財包蔵地（遺跡）の範囲であることの有無については、土地の範囲を明示した地図（住所を明記したもの）を添えて、電子メール (bunkazai@c",
+     "truncated": true,
+     "locator": "L47",
+     "department_hint": "* 教育委員会",
+     "date_hint": "更新日：2026年08月20日",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false,
+     "jst": "2026-12-30T22:17:52+09:00",
+     "source_id": "28210-S0001"
+    },
+    {
+     "k": "D2",
+     "url": "https://www.city.kakogawa.lg.jp/soshikikarasagasu/kyouiku/kakuka/kyoikushidobu/bunkazai_cyosa/maizobunkazai/44179.html",
+     "via": "Q1.2",
+     "find": "",
+     "lineno": null,
+     "at": "2026-12-30T13:17:53.310Z",
+     "format": "text/html",
+     "title": "埋蔵文化財包蔵地の照会・届出について／加古川市",
+     "lines": 95,
+     "hits": [],
+     "status": "部分本文",
+     "anchor": "・加古川市内で建築工事・開発工事などの土木工事等を行う場合は、計画策定段階のなるべく早い時期に、その土地が周知の埋蔵文化財包蔵地の範囲内に該当するか、必ず確認してください",
+     "truncated": true,
+     "locator": "L79",
+     "department_hint": "* 教育委員会",
+     "date_hint": "更新日：2026年09月29日",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false,
+     "jst": "2026-12-30T22:17:53+09:00",
+     "source_id": "28210-S0002"
+    },
+    {
+     "k": "D3",
+     "url": "https://www.city.kakogawa.lg.jp/material/files/group/80/tetsuduki.pdf#page=1",
+     "via": "Q1.3",
+     "find": "",
+     "lineno": null,
+     "at": "2026-12-30T13:17:53.660Z",
+     "format": "application/pdf",
+     "title": "",
+     "lines": 27,
+     "hits": [],
+     "status": "部分本文",
+     "anchor": "工事による埋蔵文化財への影響の有無について検討し、今後",
+     "truncated": false,
+     "locator": "L22@P0",
+     "department_hint": "開発指導課へ提出",
+     "date_hint": "",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false,
+     "jst": "2026-12-30T22:17:53+09:00",
+     "source_id": "R229-11-28210-D3"
+    }
+   ],
+   "review": "文化財調査研究センター2026-08-20更新。住所と範囲を明示した地図を添付。メール等の説明と9月更新の計画時照会は補完関係。",
+   "original_changed": false
+  },
+  {
+   "uid": "28226",
+   "prefecture": "兵庫県",
+   "name": "淡路市",
+   "action": "再取得候補",
+   "trigger": "抜粋単独では対象不明 | 検索抄録等の本文照合",
+   "original_date": "2026-12-28",
+   "original_refs": "28226-S0001",
+   "paragraph_hashes": [
+    "c80d4edb932b55d3433e423d70132d42e9ec54c2e7fe176341a6f51e16102ad2"
+   ],
+   "match": "既存先未取得",
+   "matched": [],
+   "also_matched": [],
+   "queries": [
+    {
+     "q": "site:city.awaji.hyogo.jp 兵庫県 淡路市 埋蔵文化財 包蔵地 照会 確認 工事",
+     "at": "2026-12-30T13:17:51.720Z",
+     "hits": [
+      {
+       "key": "Q1.1",
+       "title": "開発事業に関する埋蔵文化財取扱いの手続きについて - 淡路市ホームページ",
+       "url": "https://www.city.awaji.hyogo.jp/soshiki/shakai/26118.html",
+       "rank": 1,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.2",
+       "title": "淡路市道の確認について - 淡路市ホームページ",
+       "url": "https://www.city.awaji.hyogo.jp/soshiki/kensetsu/29730.html",
+       "rank": 2,
+       "topic": false,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.3",
+       "title": "都市計画課 - 淡路市ホームページ",
+       "url": "https://www.city.awaji.hyogo.jp/soshiki/toshikei/",
+       "rank": 3,
+       "topic": false,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.4",
+       "title": "都市整備部 - 淡路市ホームページ",
+       "url": "https://www.city.awaji.hyogo.jp/soshiki/10.html",
+       "rank": 4,
+       "topic": false,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.5",
+       "title": "広報淡路令和8年4月号No.253 テキスト版 - 淡路市ホームページ",
+       "url": "https://www.city.awaji.hyogo.jp/site/kouhou/55138.html",
+       "rank": 5,
+       "topic": false,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.1",
+       "title": "開発事業に関する埋蔵文化財取扱いの手続きについて - 淡路市ホームページ",
+       "url": "https://www.city.awaji.hyogo.jp/soshiki/shakai/26118.html",
+       "rank": 1,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.2",
+       "title": "社会教育課 - 淡路市ホームページ",
+       "url": "https://www.city.awaji.hyogo.jp/soshiki/shakai/",
+       "rank": 2,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.3",
+       "title": "教育委員会 教育部 - 淡路市ホームページ",
+       "url": "https://www.city.awaji.hyogo.jp/soshiki/13.html",
+       "rank": 3,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.4",
+       "title": "第2 次淡路市公共施設等総合管理計画",
+       "url": "https://www.city.awaji.hyogo.jp/uploaded/life/52438_173468_misc.pdf#page=59",
+       "rank": 4,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.5",
+       "title": "学校・社会教育 - 淡路市ホームページ",
+       "url": "https://www.city.awaji.hyogo.jp/life/2/7/34/",
+       "rank": 5,
+       "topic": true,
+       "official_domain": true
+      }
+     ],
+     "status": "返却",
+     "jst": "2026-12-30T22:17:51+09:00",
+     "returned": 10
+    },
+    {
+     "q": "site:city.awaji.hyogo.jp 兵庫県 淡路市 \"埋蔵文化財\" 開発 事前協議 手続き 教育委員会",
+     "at": "2026-12-30T13:17:52.410Z",
+     "hits": [
+      {
+       "key": "Q2.1",
+       "title": "開発事業に関する埋蔵文化財取扱いの手続きについて - 淡路市ホームページ",
+       "url": "https://www.city.awaji.hyogo.jp/soshiki/shakai/26118.html",
+       "rank": 1,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.2",
+       "title": "社会教育課 - 淡路市ホームページ",
+       "url": "https://www.city.awaji.hyogo.jp/soshiki/shakai/",
+       "rank": 2,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.3",
+       "title": "教育委員会 教育部 - 淡路市ホームページ",
+       "url": "https://www.city.awaji.hyogo.jp/soshiki/13.html",
+       "rank": 3,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.4",
+       "title": "第2 次淡路市公共施設等総合管理計画",
+       "url": "https://www.city.awaji.hyogo.jp/uploaded/life/52438_173468_misc.pdf#page=59",
+       "rank": 4,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.5",
+       "title": "学校・社会教育 - 淡路市ホームページ",
+       "url": "https://www.city.awaji.hyogo.jp/life/2/7/34/",
+       "rank": 5,
+       "topic": true,
+       "official_domain": true
+      }
+     ],
+     "status": "返却",
+     "jst": "2026-12-30T22:17:52+09:00",
+     "returned": 5
+    }
+   ],
+   "documents": [
+    {
+     "k": "D1",
+     "url": "https://www.city.awaji.hyogo.jp/soshiki/shakai/26118.html",
+     "via": "original",
+     "find": "",
+     "lineno": null,
+     "at": "2026-12-30T13:17:52.138Z",
+     "format": "",
+     "title": "",
+     "lines": 0,
+     "hits": [],
+     "status": "取得不能",
+     "anchor": "",
+     "truncated": false,
+     "locator": "",
+     "department_hint": "",
+     "date_hint": "",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false,
+     "jst": "2026-12-30T22:17:52+09:00",
+     "source_id": "28226-S0001"
+    },
+    {
+     "k": "D2",
+     "url": "https://www.city.awaji.hyogo.jp/soshiki/shakai/",
+     "via": "Q2.2",
+     "find": "",
+     "lineno": null,
+     "at": "2026-12-30T13:17:52.746Z",
+     "format": "",
+     "title": "",
+     "lines": 0,
+     "hits": [],
+     "status": "取得不能",
+     "anchor": "",
+     "truncated": false,
+     "locator": "",
+     "department_hint": "",
+     "date_hint": "",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false,
+     "jst": "2026-12-30T22:17:52+09:00",
+     "source_id": "28226-S0002"
+    },
+    {
+     "k": "D3",
+     "url": "https://www.city.awaji.hyogo.jp/soshiki/13.html",
+     "via": "Q2.3",
+     "find": "",
+     "lineno": null,
+     "at": "2026-12-30T13:17:53.020Z",
+     "format": "",
+     "title": "",
+     "lines": 0,
+     "hits": [],
+     "status": "取得不能",
+     "anchor": "",
+     "truncated": false,
+     "locator": "",
+     "department_hint": "",
+     "date_hint": "",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false,
+     "jst": "2026-12-30T22:17:53+09:00",
+     "source_id": "R229-11-28226-D3"
+    }
+   ],
+   "review": "既存先本文未取得。検索表示だけで変更・廃止は判定せず保留。",
+   "original_changed": false
+  },
+  {
+   "uid": "28382",
+   "prefecture": "兵庫県",
+   "name": "播磨町",
+   "action": "再取得候補",
+   "trigger": "検索抄録等の本文照合",
+   "original_date": "2026-12-28",
+   "original_refs": "28382-S0001",
+   "paragraph_hashes": [
+    "a93f1c2393d5ba638fb206c4d9db503f865bc17f61b59286adffa50a36184d0a"
+   ],
+   "match": "既存先未取得",
+   "matched": [],
+   "also_matched": [],
+   "queries": [
+    {
+     "q": "site:town.harima.lg.jp 兵庫県 播磨町 埋蔵文化財 包蔵地 照会 確認 工事",
+     "at": "2026-12-30T13:17:51.720Z",
+     "hits": [
+      {
+       "key": "Q1.1",
+       "title": "播磨町 埋蔵文化財に関する届出について",
+       "url": "https://www.town.harima.lg.jp/kyodoshiryokan/kanko/kyodoshiryokan/todokede.html",
+       "rank": 1,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.2",
+       "title": "埋蔵文化財包蔵地照会依頼書記入例 Ver.2025.12",
+       "url": "https://www.town.harima.lg.jp/kyodoshiryokan/kanko/kyodoshiryokan/documents/rei1.pdf#page=1",
+       "rank": 2,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.3",
+       "title": "事務事業評価調書",
+       "url": "https://www.town.harima.lg.jp/kyoikusomu/kyoiku/kyoiku/inkai/documents/r3sankousiryo.pdf#page=40",
+       "rank": 3,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.4",
+       "title": "播磨町開発指導要綱",
+       "url": "https://www.town.harima.lg.jp/toshikekaku/kurashi/machizukuri/toshi/kenchiku/documents/youkou_2.pdf#page=5",
+       "rank": 4,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.5",
+       "title": "播磨町 播磨町開発指導要綱",
+       "url": "https://www.town.harima.lg.jp/toshikekaku/kurashi/machizukuri/toshi/kenchiku/kaihatsushido.html",
+       "rank": 5,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.1",
+       "title": "播磨町開発指導要綱",
+       "url": "https://www.town.harima.lg.jp/toshikekaku/kurashi/machizukuri/toshi/kenchiku/documents/youkou_2.pdf#page=5",
+       "rank": 1,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.2",
+       "title": "播磨町 埋蔵文化財に関する届出について",
+       "url": "https://www.town.harima.lg.jp/kyodoshiryokan/kanko/kyodoshiryokan/todokede.html",
+       "rank": 2,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.3",
+       "title": "播磨町 播磨町開発指導要綱",
+       "url": "https://www.town.harima.lg.jp/toshikekaku/kurashi/machizukuri/toshi/kenchiku/kaihatsushido.html",
+       "rank": 3,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.4",
+       "title": "# 埋蔵文化財発掘届出（通知）書の記入方法",
+       "url": "https://www.town.harima.lg.jp/kyodoshiryokan/kanko/kyodoshiryokan/documents/rei2.pdf#page=1",
+       "rank": 4,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.5",
+       "title": "教育に関する事務の管理及び執行の",
+       "url": "https://www.town.harima.lg.jp/kyoikusomu/kyoiku/kyoiku/inkai/documents/2011122013290.pdf#page=129",
+       "rank": 5,
+       "topic": true,
+       "official_domain": true
+      }
+     ],
+     "status": "返却",
+     "jst": "2026-12-30T22:17:51+09:00",
+     "returned": 10
+    },
+    {
+     "q": "site:town.harima.lg.jp 兵庫県 播磨町 \"埋蔵文化財\" 開発 事前協議 手続き 教育委員会",
+     "at": "2026-12-30T13:17:52.595Z",
+     "hits": [
+      {
+       "key": "Q2.1",
+       "title": "播磨町開発指導要綱",
+       "url": "https://www.town.harima.lg.jp/toshikekaku/kurashi/machizukuri/toshi/kenchiku/documents/youkou_2.pdf#page=5",
+       "rank": 1,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.2",
+       "title": "播磨町 埋蔵文化財に関する届出について",
+       "url": "https://www.town.harima.lg.jp/kyodoshiryokan/kanko/kyodoshiryokan/todokede.html",
+       "rank": 2,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.3",
+       "title": "播磨町 播磨町開発指導要綱",
+       "url": "https://www.town.harima.lg.jp/toshikekaku/kurashi/machizukuri/toshi/kenchiku/kaihatsushido.html",
+       "rank": 3,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.4",
+       "title": "# 埋蔵文化財発掘届出（通知）書の記入方法",
+       "url": "https://www.town.harima.lg.jp/kyodoshiryokan/kanko/kyodoshiryokan/documents/rei2.pdf#page=1",
+       "rank": 4,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.5",
+       "title": "教育に関する事務の管理及び執行の",
+       "url": "https://www.town.harima.lg.jp/kyoikusomu/kyoiku/kyoiku/inkai/documents/2011122013290.pdf#page=129",
+       "rank": 5,
+       "topic": true,
+       "official_domain": true
+      }
+     ],
+     "status": "返却",
+     "jst": "2026-12-30T22:17:52+09:00",
+     "returned": 5
+    }
+   ],
+   "documents": [
+    {
+     "k": "D1",
+     "url": "https://www.town.harima.lg.jp/kyodoshiryokan/kanko/kyodoshiryokan/todokede.html",
+     "via": "original",
+     "find": "",
+     "lineno": null,
+     "at": "2026-12-30T13:17:52.328Z",
+     "format": "",
+     "title": "",
+     "lines": 0,
+     "hits": [],
+     "status": "取得不能",
+     "anchor": "",
+     "truncated": false,
+     "locator": "",
+     "department_hint": "",
+     "date_hint": "",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false,
+     "jst": "2026-12-30T22:17:52+09:00",
+     "source_id": "28382-S0001"
+    },
+    {
+     "k": "D2",
+     "url": "https://www.town.harima.lg.jp/kyodoshiryokan/kanko/kyodoshiryokan/documents/rei1.pdf#page=1",
+     "via": "Q1.2",
+     "find": "",
+     "lineno": null,
+     "at": "2026-12-30T13:17:52.953Z",
+     "format": "application/pdf",
+     "title": "埋蔵文化財包蔵地照会依頼書記入例 Ver.2025.12",
+     "lines": 62,
+     "hits": [],
+     "status": "部分本文",
+     "anchor": "事前に発掘調査する場合がありますので、速やかに連絡・協議願います。",
+     "truncated": false,
+     "locator": "L43@P0",
+     "department_hint": "",
+     "date_hint": "",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false,
+     "jst": "2026-12-30T22:17:52+09:00",
+     "source_id": "28382-S0002"
+    },
+    {
+     "k": "D3",
+     "url": "https://www.town.harima.lg.jp/kyodoshiryokan/kanko/kyodoshiryokan/documents/rei2.pdf#page=1",
+     "via": "Q2.4",
+     "find": "",
+     "lineno": null,
+     "at": "2026-12-30T13:17:53.294Z",
+     "format": "application/pdf",
+     "title": "",
+     "lines": 36,
+     "hits": [],
+     "status": "部分本文",
+     "anchor": "④遺跡の種類等：「遺跡の種類」「遺跡の名称」「員数」「遺跡の現状」「遺跡の時代」は事前に問い合",
+     "truncated": false,
+     "locator": "L11@P0",
+     "department_hint": "埋蔵文化財発掘届出（通知）書の記入方法（文化財保護法第 93 条・第 94 条関係）",
+     "date_hint": "",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false,
+     "jst": "2026-12-30T22:17:53+09:00",
+     "source_id": "R229-11-28382-D3"
+    }
+   ],
+   "review": "D2・D3は調査協議及び届出記入資料。該否照会の原文・現行性を確定できない。",
+   "original_changed": false
+  },
+  {
+   "uid": "29210",
+   "prefecture": "奈良県",
+   "name": "香芝市",
+   "action": "再取得候補",
+   "trigger": "15字未満の抜粋",
+   "original_date": "2026-12-28",
+   "original_refs": "29210-S0001",
+   "paragraph_hashes": [
+    "2b66f345f94e08a0c9192da8ad112addae71c58c7f0d2dfec1cd1a37d3f34303"
+   ],
+   "match": "全抜粋一致",
+   "matched": [
+    1
+   ],
+   "also_matched": [
+    1
+   ],
+   "queries": [
+    {
+     "q": "site:city.kashiba.lg.jp 奈良県 香芝市 埋蔵文化財 包蔵地 照会 確認 工事",
+     "at": "2026-12-30T13:17:51.720Z",
+     "hits": [
+      {
+       "key": "Q1.1",
+       "title": "埋蔵文化財の問い合わせ - 香芝市公式ホームページ",
+       "url": "https://www.city.kashiba.lg.jp/soshiki/42/7327.html",
+       "rank": 1,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.2",
+       "title": "土木工事を行うには（埋蔵文化財発掘届出書等） - 香芝市公式ホームページ",
+       "url": "https://www.city.kashiba.lg.jp/soshiki/42/26764.html",
+       "rank": 2,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.3",
+       "title": "文化財課（二上山博物館） - 香芝市公式ホームページ",
+       "url": "https://www.city.kashiba.lg.jp/soshiki/42/index-2.html",
+       "rank": 3,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.4",
+       "title": "教育委員会 事務局 教育部 - 香芝市公式ホームページ",
+       "url": "https://www.city.kashiba.lg.jp/soshiki/14.html",
+       "rank": 4,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.5",
+       "title": "市 長 行 政 報 告",
+       "url": "https://www.city.kashiba.lg.jp/uploaded/attachment/27979.pdf#page=11",
+       "rank": 5,
+       "topic": true,
+       "official_domain": true
+      }
+     ],
+     "status": "返却",
+     "jst": "2026-12-30T22:17:51+09:00",
+     "returned": 5
+    }
+   ],
+   "documents": [
+    {
+     "k": "D1",
+     "url": "https://www.city.kashiba.lg.jp/soshiki/42/7327.html",
+     "via": "original",
+     "find": "",
+     "lineno": null,
+     "at": "2026-12-30T13:17:52.154Z",
+     "format": "text/html",
+     "title": "埋蔵文化財の問い合わせ - 香芝市公式ホームページ",
+     "lines": 71,
+     "hits": [
+      1
+     ],
+     "status": "部分本文",
+     "anchor": "現在地 トップページ > 分類でさがす > 子育て・教育 > 文化・スポーツ・生涯学習 > 文化財 > 埋蔵文化財の問い合わせ",
+     "truncated": false,
+     "locator": "",
+     "department_hint": "文化財課（二上山博物館）文化財係",
+     "date_hint": "ページID：0007327 更新日：2021年10月6日更新 印刷ページ表示",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false,
+     "jst": "2026-12-30T22:17:52+09:00",
+     "source_id": "29210-S0001"
+    },
+    {
+     "k": "D2",
+     "url": "https://www.city.kashiba.lg.jp/soshiki/42/26764.html",
+     "via": "Q1.2",
+     "find": "",
+     "lineno": null,
+     "at": "2026-12-30T13:17:52.508Z",
+     "format": "text/html",
+     "title": "土木工事を行うには（埋蔵文化財発掘届出書等） - 香芝市公式ホームページ",
+     "lines": 76,
+     "hits": [
+      1
+     ],
+     "status": "部分本文",
+     "anchor": "また、遺跡の範囲外であっても、開発面積が1万平方メートルを超える場合は、「遺跡有無確認踏査願」の提出が必要です。",
+     "truncated": false,
+     "locator": "L62",
+     "department_hint": "文化財課",
+     "date_hint": "ページID：0026764 更新日：2022年4月1日更新 印刷ページ表示",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false,
+     "jst": "2026-12-30T22:17:52+09:00",
+     "source_id": "R229-11-29210-D2"
+    }
+   ],
+   "review": "文化財課2021年10月の問い合わせと2022-04-01更新D2。遺跡外でも開発面積1万㎡超は遺跡有無確認踏査願が必要。照会標題のみでは不足。",
+   "original_changed": false
+  },
+  {
+   "uid": "30366",
+   "prefecture": "和歌山県",
+   "name": "有田川町",
+   "action": "再取得候補",
+   "trigger": "検索抄録等の本文照合",
+   "original_date": "2026-12-28",
+   "original_refs": "30366-S0001",
+   "paragraph_hashes": [
+    "26208ea3c7365175f039cf2becbafda39a6d09176e1fa1d607b493de00731d7b"
+   ],
+   "match": "既存先未取得",
+   "matched": [],
+   "also_matched": [],
+   "queries": [
+    {
+     "q": "site:town.aridagawa.lg.jp 和歌山県 有田川町 埋蔵文化財 包蔵地 照会 確認 工事",
+     "at": "2026-12-30T13:17:51.720Z",
+     "hits": [
+      {
+       "key": "Q1.1",
+       "title": "埋蔵文化財包蔵地内における土木工事の際の手続き／有田川町",
+       "url": "https://www.town.aridagawa.lg.jp/top/jigyosha/kensetsu/2300.html",
+       "rank": 1,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.2",
+       "title": "建築物の計画等をする際の問い合わせ先／有田川町",
+       "url": "https://www.town.aridagawa.lg.jp/top/kakuka/kibi/4/1/1/aridagawatyoutosikeikaku/8120.html",
+       "rank": 2,
+       "topic": false,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.3",
+       "title": "第2回",
+       "url": "https://www.town.aridagawa.lg.jp/material/files/group/21/hozonkatuyoukeikaku.pdf#page=30",
+       "rank": 3,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.4",
+       "title": "有田川町の文化財／有田川町",
+       "url": "https://www.town.aridagawa.lg.jp/top/kakuka/kanaya/7/2/3/index.html",
+       "rank": 4,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.5",
+       "title": "建設環境室／有田川町",
+       "url": "https://www.town.aridagawa.lg.jp/top/kakuka/shimizu/kensetsukankyo/index.html",
+       "rank": 5,
+       "topic": false,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.1",
+       "title": "埋蔵文化財包蔵地内における土木工事の際の手続き／有田川町",
+       "url": "https://www.town.aridagawa.lg.jp/top/jigyosha/kensetsu/2300.html",
+       "rank": 1,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.2",
+       "title": "有田川町開発指導要綱（R7.6.11改正部分強調）",
+       "url": "https://www.town.aridagawa.lg.jp/material/files/group/5/youkou_20250611_kaiseibu.pdf#page=7",
+       "rank": 2,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.3",
+       "title": "社会教育課の事業／有田川町",
+       "url": "https://www.town.aridagawa.lg.jp/top/kakuka/kanaya/7/1003.html",
+       "rank": 3,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.4",
+       "title": "Microsoft Word - 4.(R7.69cH 0Ý:‰z †±",
+       "url": "https://www.town.aridagawa.lg.jp/material/files/group/5/youkou_20250611.pdf#page=6",
+       "rank": 4,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.5",
+       "title": "第2回",
+       "url": "https://www.town.aridagawa.lg.jp/material/files/group/21/hozonkatuyoukeikaku.pdf#page=30",
+       "rank": 5,
+       "topic": true,
+       "official_domain": true
+      }
+     ],
+     "status": "返却",
+     "jst": "2026-12-30T22:17:51+09:00",
+     "returned": 10
+    },
+    {
+     "q": "site:town.aridagawa.lg.jp 和歌山県 有田川町 \"埋蔵文化財\" 開発 事前協議 手続き 教育委員会",
+     "at": "2026-12-30T13:17:58.412Z",
+     "hits": [
+      {
+       "key": "Q2.1",
+       "title": "埋蔵文化財包蔵地内における土木工事の際の手続き／有田川町",
+       "url": "https://www.town.aridagawa.lg.jp/top/jigyosha/kensetsu/2300.html",
+       "rank": 1,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.2",
+       "title": "有田川町開発指導要綱（R7.6.11改正部分強調）",
+       "url": "https://www.town.aridagawa.lg.jp/material/files/group/5/youkou_20250611_kaiseibu.pdf#page=7",
+       "rank": 2,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.3",
+       "title": "社会教育課の事業／有田川町",
+       "url": "https://www.town.aridagawa.lg.jp/top/kakuka/kanaya/7/1003.html",
+       "rank": 3,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.4",
+       "title": "Microsoft Word - 4.(R7.69cH 0Ý:‰z †±",
+       "url": "https://www.town.aridagawa.lg.jp/material/files/group/5/youkou_20250611.pdf#page=6",
+       "rank": 4,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.5",
+       "title": "第2回",
+       "url": "https://www.town.aridagawa.lg.jp/material/files/group/21/hozonkatuyoukeikaku.pdf#page=30",
+       "rank": 5,
+       "topic": true,
+       "official_domain": true
+      }
+     ],
+     "status": "返却",
+     "jst": "2026-12-30T22:17:58+09:00",
+     "returned": 5
+    }
+   ],
+   "documents": [
+    {
+     "k": "D1",
+     "url": "https://www.town.aridagawa.lg.jp/top/sinseisho/kennsetu/sonota/3669.html",
+     "via": "original",
+     "find": "",
+     "lineno": null,
+     "at": "2026-12-30T13:17:52.082Z",
+     "format": "",
+     "title": "",
+     "lines": 0,
+     "hits": [],
+     "status": "取得不能",
+     "anchor": "",
+     "truncated": false,
+     "locator": "",
+     "department_hint": "",
+     "date_hint": "",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false,
+     "jst": "2026-12-30T22:17:52+09:00",
+     "source_id": "30366-S0001"
+    },
+    {
+     "k": "D2",
+     "url": "https://www.town.aridagawa.lg.jp/top/jigyosha/kensetsu/2300.html",
+     "via": "Q1.1",
+     "find": "",
+     "lineno": null,
+     "at": "2026-12-30T13:17:58.752Z",
+     "format": "",
+     "title": "",
+     "lines": 0,
+     "hits": [],
+     "status": "取得不能",
+     "anchor": "",
+     "truncated": false,
+     "locator": "",
+     "department_hint": "",
+     "date_hint": "",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false,
+     "jst": "2026-12-30T22:17:58+09:00",
+     "source_id": "R229-11-30366-D2"
+    },
+    {
+     "k": "D3",
+     "url": "https://www.town.aridagawa.lg.jp/top/kakuka/kanaya/7/2/3/index.html",
+     "via": "Q1.4",
+     "find": "",
+     "lineno": null,
+     "at": "2026-12-30T13:18:04.172Z",
+     "format": "text/html",
+     "title": "有田川町の文化財／有田川町",
+     "lines": 72,
+     "hits": [],
+     "status": "部分本文",
+     "anchor": "",
+     "truncated": false,
+     "locator": "",
+     "department_hint": "社会教育課",
+     "date_hint": "",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false,
+     "jst": "2026-12-30T22:18:04+09:00",
+     "source_id": "R229-11-30366-D3"
+    }
+   ],
+   "review": "既存先本文未取得。検索表示だけで変更・廃止は判定せず保留。",
+   "original_changed": false
+  },
+  {
+   "uid": "33100",
+   "prefecture": "岡山県",
+   "name": "岡山市",
+   "action": "再取得候補",
+   "trigger": "複数候補等で対応未確定",
+   "original_date": "2026-12-28",
+   "original_refs": "33100-S0001 | 33100-S0005",
+   "paragraph_hashes": [
+    "fef535ab966bc8ded30d66ca9b81df4c2f48c7cd1cb86b94e3a530baa9fb49b4"
+   ],
+   "match": "全抜粋一致",
+   "matched": [
+    1
+   ],
+   "also_matched": [],
+   "queries": [
+    {
+     "q": "site:city.okayama.jp 岡山県 岡山市 埋蔵文化財 包蔵地 照会 確認 工事",
+     "at": "2026-12-30T13:17:51.720Z",
+     "hits": [
+      {
+       "key": "Q1.1",
+       "title": "現状保存可能 | --- | --- 工事対象地内における埋蔵文化財に関する協議 埋蔵文化財包蔵地",
+       "url": "https://www.city.okayama.jp/jigyosha/cmsfiles/contents/0000005/5083/000300237.pdf#page=1",
+       "rank": 1,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.2",
+       "title": "埋蔵文化財包蔵地について | よくある質問 | 岡山市",
+       "url": "https://www.city.okayama.jp/faq/faq_detail.php?co=cat&frmCd=16-1-0-0-0&frmId=329",
+       "rank": 2,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.3",
+       "title": "各課の窓口 | 岡山市",
+       "url": "https://www.city.okayama.jp/soshiki_list.html",
+       "rank": 3,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.4",
+       "title": "土木工事等を行う場合の埋蔵文化財の手続き | 岡山市",
+       "url": "https://www.city.okayama.jp/jigyosha/0000005083.html",
+       "rank": 4,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.5",
+       "title": "岡山市埋蔵文化財センター | 岡山市",
+       "url": "https://www.city.okayama.jp/kurashi/0000005292.html",
+       "rank": 5,
+       "topic": true,
+       "official_domain": true
+      }
+     ],
+     "status": "返却",
+     "jst": "2026-12-30T22:17:51+09:00",
+     "returned": 5
+    }
+   ],
+   "documents": [
+    {
+     "k": "D1",
+     "url": "https://www.city.okayama.jp/faq/faq_detail.php?co=cat&frmCd=16-1-0-0-0&frmId=329",
+     "via": "original",
+     "find": "",
+     "lineno": null,
+     "at": "2026-12-30T13:17:52.094Z",
+     "format": "text/html",
+     "title": "埋蔵文化財包蔵地について | よくある質問 | 岡山市",
+     "lines": 108,
+     "hits": [],
+     "status": "部分本文",
+     "anchor": "",
+     "truncated": false,
+     "locator": "",
+     "department_hint": "### 岡山市役所教育委員会事務局生涯学習部文化財課",
+     "date_hint": "",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false,
+     "jst": "2026-12-30T22:17:52+09:00",
+     "source_id": "33100-S0005"
+    },
+    {
+     "k": "D2",
+     "url": "https://www.city.okayama.jp/jigyosha/0000005083.html",
+     "via": "original",
+     "find": "",
+     "lineno": null,
+     "at": "2026-12-30T13:17:52.359Z",
+     "format": "text/html",
+     "title": "土木工事等を行う場合の埋蔵文化財の手続き | 岡山市",
+     "lines": 129,
+     "hits": [
+      1
+     ],
+     "status": "部分本文",
+     "anchor": "工事予定地が埋蔵文化財包蔵地の中にある場合には、事前に文化財課へご相談ください。",
+     "truncated": false,
+     "locator": "L102",
+     "department_hint": "* 文化財課",
+     "date_hint": "",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false,
+     "jst": "2026-12-30T22:17:52+09:00",
+     "source_id": "33100-S0001"
+    },
+    {
+     "k": "D3",
+     "url": "https://www.city.okayama.jp/jigyosha/cmsfiles/contents/0000005/5083/000300237.pdf#page=1",
+     "via": "Q1.1",
+     "find": "",
+     "lineno": null,
+     "at": "2026-12-30T13:17:52.643Z",
+     "format": "application/pdf",
+     "title": "",
+     "lines": 70,
+     "hits": [],
+     "status": "部分本文",
+     "anchor": "工事対象地内における埋蔵文化財に関する協議",
+     "truncated": false,
+     "locator": "L1@P0",
+     "department_hint": "＊文化財課へお問い合わせください",
+     "date_hint": "",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false,
+     "jst": "2026-12-30T22:17:52+09:00",
+     "source_id": "R229-11-33100-D3"
+    }
+   ],
+   "review": "既存抜粋を正規化照合。確認範囲で当該記載の差し替え根拠なし。",
+   "original_changed": false
+  },
+  {
+   "uid": "34100",
+   "prefecture": "広島県",
+   "name": "広島市",
+   "action": "再取得候補",
+   "trigger": "検索抄録等の本文照合",
+   "original_date": "2026-12-28",
+   "original_refs": "34100-S0001",
+   "paragraph_hashes": [
+    "fbd579f163f6895665d103540ceb27e12daa01a63d8edaeebddefee074d849cb"
+   ],
+   "match": "全抜粋一致",
+   "matched": [
+    1
+   ],
+   "also_matched": [],
+   "queries": [
+    {
+     "q": "site:city.hiroshima.lg.jp 広島県 広島市 埋蔵文化財 包蔵地 照会 確認 工事",
+     "at": "2026-12-30T13:17:51.720Z",
+     "hits": [
+      {
+       "key": "Q1.1",
+       "title": "埋蔵文化財等の手続きについて（市域内での土木工事等を行う方、不動産鑑定の方はこちらをご覧ください）｜広島市公式ウェブサイト",
+       "url": "https://www.city.hiroshima.lg.jp/tourism-culture/history/1021438/1020525.html",
+       "rank": 1,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.2",
+       "title": "広島市の都市計画の担当課を教えて下さい。(FAQID-2121～2127)｜広島市公式ウェブサイト",
+       "url": "https://www.city.hiroshima.lg.jp/faq/administration/1001679/1002828.html",
+       "rank": 2,
+       "topic": false,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.3",
+       "title": "第3章 都市計画対象事業の実施を予定している区域及びその周囲の概況",
+       "url": "https://www.city.hiroshima.lg.jp/uploaded/attachment/109308.pdf#page=36",
+       "rank": 3,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.4",
+       "title": "別添資料1 広島城三の丸整備等事業 要求水準書",
+       "url": "https://www.city.hiroshima.lg.jp/_res/projects/default_project/_page_/001/020/586/188567.pdf#page=16",
+       "rank": 4,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.5",
+       "title": "第3章 都市計画対象事業の実施を予定している区域及びその周囲の概況",
+       "url": "https://www.city.hiroshima.lg.jp/_res/projects/default_project/_page_/001/011/846/103033.pdf#page=36",
+       "rank": 5,
+       "topic": true,
+       "official_domain": true
+      }
+     ],
+     "status": "返却",
+     "jst": "2026-12-30T22:17:51+09:00",
+     "returned": 5
+    }
+   ],
+   "documents": [
+    {
+     "k": "D1",
+     "url": "https://www.city.hiroshima.lg.jp/tourism-culture/history/1021438/1020525.html",
+     "via": "original",
+     "find": "",
+     "lineno": null,
+     "at": "2026-12-30T13:17:52.094Z",
+     "format": "text/html",
+     "title": "埋蔵文化財等の手続きについて（市域内での土木工事等を行う方、不動産鑑定の方はこちらをご覧ください）｜広島市公式ウェブサイト",
+     "lines": 233,
+     "hits": [
+      1
+     ],
+     "status": "部分本文",
+     "anchor": "開発計画地内で埋蔵文化財の有無が不明等の場合は、確認のための試掘調査等が必要となる場合があります。",
+     "truncated": false,
+     "locator": "L220",
+     "department_hint": "市民局文化スポーツ部　文化振興課文化財担当",
+     "date_hint": "ページ番号1020525　 更新日 2026年4月23日",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false,
+     "jst": "2026-12-30T22:17:52+09:00",
+     "source_id": "34100-S0001"
+    },
+    {
+     "k": "D2",
+     "url": "https://www.city.hiroshima.lg.jp/uploaded/attachment/109308.pdf#page=36",
+     "via": "Q1.3",
+     "find": "",
+     "lineno": null,
+     "at": "2026-12-30T13:17:52.490Z",
+     "format": "",
+     "title": "",
+     "lines": 0,
+     "hits": [],
+     "status": "取得不能",
+     "anchor": "",
+     "truncated": false,
+     "locator": "",
+     "department_hint": "",
+     "date_hint": "",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false,
+     "jst": "2026-12-30T22:17:52+09:00",
+     "source_id": "34100-S0002"
+    }
+   ],
+   "review": "既存抜粋を正規化照合。確認範囲で当該記載の差し替え根拠なし。",
+   "original_changed": false
+  },
+  {
+   "uid": "34210",
+   "prefecture": "広島県",
+   "name": "庄原市",
+   "action": "再取得候補",
+   "trigger": "15字未満の抜粋",
+   "original_date": "2026-12-28",
+   "original_refs": "34210-S0001",
+   "paragraph_hashes": [
+    "02dbf711dc695ea344b7a75d02b1f5f0b9f4b74b2151eb661d3e32235e666bff"
+   ],
+   "match": "一致未確認",
+   "matched": [],
+   "also_matched": [],
+   "queries": [
+    {
+     "q": "site:city.shobara.hiroshima.jp 広島県 庄原市 埋蔵文化財 包蔵地 照会 確認 工事",
+     "at": "2026-12-30T13:17:51.721Z",
+     "hits": [
+      {
+       "key": "Q1.1",
+       "title": "土木工事を計画されたら，教育委員会にお問い合わせください！",
+       "url": "https://www.city.shobara.hiroshima.jp/main/files/arche_process.pdf#page=1",
+       "rank": 1,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.2",
+       "title": "土木工事を計画されたら，教育委員会にお問い合わせください！",
+       "url": "https://www.city.shobara.hiroshima.jp/main/files/arche_process.pdf#page=2",
+       "rank": 2,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.3",
+       "title": "６ 日 ( 日 ) し ょ う 。 ● 投 票 日 時 挙 を ６ 月 29 日 ( 日 ) 定 数",
+       "url": "https://www.city.shobara.hiroshima.jp/main/government/koho/pr/2022/12/koho39_14.pdf#page=1",
+       "rank": 3,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.4",
+       "title": "令和６年度 教育に関する事務の管理及び執行の状況の 点検及び評価の結果に関する",
+       "url": "https://www.city.shobara.hiroshima.jp/main/2025/09/r6kyoikuhoukoku_1.pdf#page=50",
+       "rank": 4,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q1.5",
+       "title": "令和６年度 観光施設管理事業 帝釈峡まほろばの里コテージ敷地造成工事 仕 様 書",
+       "url": "https://www.city.shobara.hiroshima.jp/main/2024/08/20240820mahoroba-uchiwake%20.pdf#page=4",
+       "rank": 5,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.1",
+       "title": "土木工事を計画されたら，教育委員会にお問い合わせください！",
+       "url": "https://www.city.shobara.hiroshima.jp/main/files/arche_process.pdf#page=1",
+       "rank": 1,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.2",
+       "title": "令和６年度 教育に関する事務の管理及び執行の状況の 点検及び評価の結果に関する",
+       "url": "https://www.city.shobara.hiroshima.jp/main/2025/09/r6kyoikuhoukoku_1.pdf#page=50",
+       "rank": 2,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.3",
+       "title": "土木工事を計画されたら，教育委員会にお問い合わせください！",
+       "url": "https://www.city.shobara.hiroshima.jp/main/files/arche_process.pdf#page=2",
+       "rank": 3,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.4",
+       "title": "令和８年度 教育行政施策の方針 ～ ふるさとの学びを原動力として 高い志を持ち続け活躍できる",
+       "url": "https://www.city.shobara.hiroshima.jp/main/2026/04/R08kyoikugyoseisesakunohousin.pdf#page=21",
+       "rank": 4,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.5",
+       "title": "令和７年度 教育行政施策の方針 ～ ふるさとの学びを原動力として 高い志を持ち続け活躍できる",
+       "url": "https://www.city.shobara.hiroshima.jp/main/2025/03/R07kyoikugyoseisesakunohousin.pdf#page=20",
+       "rank": 5,
+       "topic": true,
+       "official_domain": true
+      }
+     ],
+     "status": "返却",
+     "jst": "2026-12-30T22:17:51+09:00",
+     "returned": 10
+    },
+    {
+     "q": "site:city.shobara.hiroshima.jp 広島県 庄原市 \"埋蔵文化財\" 開発 事前協議 手続き 教育委員会",
+     "at": "2026-12-30T13:17:52.516Z",
+     "hits": [
+      {
+       "key": "Q2.1",
+       "title": "土木工事を計画されたら，教育委員会にお問い合わせください！",
+       "url": "https://www.city.shobara.hiroshima.jp/main/files/arche_process.pdf#page=1",
+       "rank": 1,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.2",
+       "title": "令和６年度 教育に関する事務の管理及び執行の状況の 点検及び評価の結果に関する",
+       "url": "https://www.city.shobara.hiroshima.jp/main/2025/09/r6kyoikuhoukoku_1.pdf#page=50",
+       "rank": 2,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.3",
+       "title": "土木工事を計画されたら，教育委員会にお問い合わせください！",
+       "url": "https://www.city.shobara.hiroshima.jp/main/files/arche_process.pdf#page=2",
+       "rank": 3,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.4",
+       "title": "令和８年度 教育行政施策の方針 ～ ふるさとの学びを原動力として 高い志を持ち続け活躍できる",
+       "url": "https://www.city.shobara.hiroshima.jp/main/2026/04/R08kyoikugyoseisesakunohousin.pdf#page=21",
+       "rank": 4,
+       "topic": true,
+       "official_domain": true
+      },
+      {
+       "key": "Q2.5",
+       "title": "令和７年度 教育行政施策の方針 ～ ふるさとの学びを原動力として 高い志を持ち続け活躍できる",
+       "url": "https://www.city.shobara.hiroshima.jp/main/2025/03/R07kyoikugyoseisesakunohousin.pdf#page=20",
+       "rank": 5,
+       "topic": true,
+       "official_domain": true
+      }
+     ],
+     "status": "返却",
+     "jst": "2026-12-30T22:17:52+09:00",
+     "returned": 5
+    }
+   ],
+   "documents": [
+    {
+     "k": "D1",
+     "url": "https://www.city.shobara.hiroshima.jp/main/files/arche_process.pdf#page=1",
+     "via": "original",
+     "find": "",
+     "lineno": null,
+     "at": "2026-12-30T13:17:52.053Z",
+     "format": "application/pdf",
+     "title": "",
+     "lines": 52,
+     "hits": [],
+     "status": "部分本文",
+     "anchor": "～ 開発に伴う埋蔵文化財の協議・届出等の手続きについて ～",
+     "truncated": false,
+     "locator": "L2@P0",
+     "department_hint": "庄原市教育委員会 生涯学習課文化財係",
+     "date_hint": "",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false,
+     "jst": "2026-12-30T22:17:52+09:00",
+     "source_id": "34210-S0001"
+    },
+    {
+     "k": "D2",
+     "url": "https://www.city.shobara.hiroshima.jp/main/files/arche_process.pdf#page=1",
+     "via": "pdf_find",
+     "find": "埋蔵文化財包蔵地該",
+     "lineno": null,
+     "at": "2026-12-30T13:17:52.280Z",
+     "format": "application/pdf",
+     "title": "",
+     "lines": 0,
+     "hits": [],
+     "status": "本文未確認",
+     "anchor": "",
+     "truncated": false,
+     "locator": "",
+     "department_hint": "",
+     "date_hint": "",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false,
+     "jst": "2026-12-30T22:17:52+09:00",
+     "source_id": "34210-S0001"
+    },
+    {
+     "k": "D3",
+     "url": "https://www.city.shobara.hiroshima.jp/main/government/koho/pr/2022/12/koho39_14.pdf#page=1",
+     "via": "Q1.3",
+     "find": "",
+     "lineno": null,
+     "at": "2026-12-30T13:17:52.828Z",
+     "format": "application/pdf",
+     "title": "",
+     "lines": 675,
+     "hits": [],
+     "status": "部分本文",
+     "anchor": "",
+     "truncated": false,
+     "locator": "",
+     "department_hint": "",
+     "date_hint": "",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false,
+     "jst": "2026-12-30T22:17:52+09:00",
+     "source_id": "R229-11-34210-D3"
+    },
+    {
+     "k": "D4",
+     "url": "https://www.city.shobara.hiroshima.jp/main/2025/09/r6kyoikuhoukoku_1.pdf#page=50",
+     "via": "Q1.4",
+     "find": "",
+     "lineno": null,
+     "at": "2026-12-30T13:17:53.107Z",
+     "format": "application/pdf",
+     "title": "Microsoft Word - 070818 R61JøhS pH",
+     "lines": 238,
+     "hits": [],
+     "status": "部分本文",
+     "anchor": "",
+     "truncated": false,
+     "locator": "",
+     "department_hint": "エ 庄原市歴史民俗資料館（火野葦",
+     "date_hint": "令和７年９月",
+     "redirect": null,
+     "http_status": null,
+     "hash": null,
+     "ocr": false,
+     "jst": "2026-12-30T22:17:53+09:00",
+     "source_id": "R229-11-34210-D4"
+    }
+   ],
+   "review": "市教育委員会生涯学習課文化財係の手続図に照会後の手順あり。版日・見出しの連続一致は不明。",
+   "original_changed": false
+  }
+ ]
+}
