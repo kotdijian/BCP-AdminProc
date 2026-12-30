@@ -1,0 +1,249 @@
+{
+  "base": "495aa7d8312e593b91ea4a90d313f74dfc900e99",
+  "prior": {
+    "text": {
+      "municipality_code": "28221",
+      "municipality_name": "丹波篠山市",
+      "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
+      "heading_text": "28221　丹波篠山市",
+      "heading_status": null,
+      "heading_links": [
+        {
+          "text": "28221　丹波篠山市",
+          "url": "https://www.city.tambasasayama.lg.jp/jigyoshanohohe/machizukuri_keikan/12874.html"
+        }
+      ],
+      "source_catalog": {
+        "collected_url": "https://www.city.tambasasayama.lg.jp/jigyoshanohohe/machizukuri_keikan/12874.html",
+        "additional_check_url": null,
+        "source_status": "本文抽出・暫定"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_type",
+          "text": "資料種別：案内・関連資料"
+        },
+        {
+          "kind": "excerpt",
+          "text": "土地の造成や建物の新築・改築など、土地の掘削を伴う工事を行う場所が、埋蔵文化財包蔵地に該当する場合、埋蔵文化財発掘届出が必要です。また、工事内容によっては発掘調査が必要になることもありますので、工事を計画される際には必ず事前に埋蔵文化財包蔵地に該当するかどうかの確認をお願いします。確認については文化財課までご連絡をお願いします。",
+          "source_id": "28221-S0006",
+          "links": [
+            {
+              "text": "埋蔵文化財包蔵地にかかる手続き／丹波篠山市",
+              "url": "https://www.city.tambasasayama.lg.jp/soshikikarasagasu/shinbunkazai/maizou/12871.html"
+            }
+          ]
+        },
+        {
+          "kind": "note",
+          "text": "末尾の連絡方法を補足 "
+        }
+      ],
+      "revision": {
+        "batch": "EDIT79-20261230-02",
+        "checked_on": "2026-12-30",
+        "history": "SourceMetadata/recheck_517/EDIT79-20261230-02/28221.json",
+        "source_id": "28221-S0006"
+      }
+    },
+    "observation": {
+      "uid": "28221",
+      "primary_source_id": "28221-S0001",
+      "collected_source_id": "28221-S0001",
+      "additional_check_source_id": "",
+      "primary_title": "埋蔵文化財包蔵地にかかる手続き／丹波篠山市",
+      "material_type": "案内・関連資料",
+      "original_source_status": "本文抽出・暫定",
+      "reclassification_source_status": "本文抽出・暫定",
+      "checked_on": "2026-12-30",
+      "map_availability_observed": "未確認",
+      "online_map_annotation": "未確認",
+      "map_link_type": "",
+      "contact_location_candidate": "—",
+      "online_form": "—",
+      "email": "—",
+      "fax": "—",
+      "phone": "—",
+      "counter": "—",
+      "original_excerpt": "土地の造成や建物の新築・改築など、土地の掘削を伴う工事を行う場所が、埋蔵文化財包蔵地に該当する場合、埋蔵文化財発掘届出が必要です。また、工事内容によっては発掘調査が必要になることもありますので、工事を計画される際には必ず事前に埋蔵文化財包蔵地に該当するかどうかの確認をお願いします。確認については文化財課までご連絡をお願いします。",
+      "reclassification_excerpt": "土地の造成や建物の新築・改築など、土地の掘削を伴う工事を行う場所が、埋蔵文化財包蔵地に該当する場合、埋蔵文化財発掘届出が必要です。また、工事内容によっては発掘調査が必要になることもありますので、工事を計画される際には必ず事前に埋蔵文化財包蔵地に該当するかどうかの確認をお〔後略〕",
+      "map_excerpt": "",
+      "method_excerpt": "",
+      "original_caveats": "該当条件は原資料参照",
+      "prefecture_information_provision_reclassified": "",
+      "prefecture_label_original": "兵庫県",
+      "legacy_table": "additional_39",
+      "legacy_row": "834",
+      "pdf_checked_on": "",
+      "pdf_pages": "",
+      "pdf_verification_status": "",
+      "pdf_title": "",
+      "pdf_material_type": "",
+      "change_flag": "1",
+      "change_description": "EDIT79-20261230-02 末尾の連絡方法を補足 "
+    },
+    "admin": {
+      "uid": "28221",
+      "municipality_name": "丹波篠山市",
+      "municipality_type": "市町村",
+      "prefecture_code": "28",
+      "parent_prefecture_uid": "28000",
+      "article93_1_receiving_authority": "兵庫県（原則）",
+      "article93_2_instruction_authority": "兵庫県（原則）",
+      "article93_authority_type": "移譲未確認",
+      "article93_delegation_routing_caveats": "施行令5条2項の原則のみ。都道府県の特例・市町村案内による個別確認が必要",
+      "article93_verification_status": "未確認",
+      "heritage_department_affiliation": "未確認",
+      "heritage_department_name": "",
+      "heritage_department_caveats": "所属を明示する現行組織資料未確認",
+      "heritage_department_verification_status": "未確認",
+      "checked_on": "2026-12-29"
+    },
+    "sources": [
+      {
+        "uid": "28221",
+        "source_id": "28221-S0001",
+        "url": "https://www.city.tambasasayama.lg.jp/jigyoshanohohe/machizukuri_keikan/12874.html"
+      },
+      {
+        "uid": "28221",
+        "source_id": "28221-S0002",
+        "url": "https://www.city.tambasasayama.lg.jp/material/files/group/36/maizoubunkazainotetuduki.pdf#page=4"
+      },
+      {
+        "uid": "28221",
+        "source_id": "28221-S0003",
+        "url": "https://www2.hyogo-c.ed.jp/hpe/bunka/maizobunkazai"
+      },
+      {
+        "uid": "28221",
+        "source_id": "28221-S0004",
+        "url": "https://www.hyogo-koukohaku.jp/modules/info/index.php?action=PageView&page_id=19"
+      },
+      {
+        "uid": "28221",
+        "source_id": "28221-S0005",
+        "url": "https://laws.e-gov.go.jp/law/350CO0000000267/"
+      },
+      {
+        "uid": "28221",
+        "source_id": "28221-S0006",
+        "url": "https://www.city.tambasasayama.lg.jp/soshikikarasagasu/shinbunkazai/maizou/12871.html"
+      }
+    ],
+    "roles": [
+      {
+        "uid": "28221",
+        "source_id": "28221-S0001",
+        "source_role": "primary",
+        "source_title": "埋蔵文化財包蔵地にかかる手続き／丹波篠山市",
+        "verification_status": "本文抽出・暫定",
+        "checked_on": "2026-12-28",
+        "legacy_table": "additional_39",
+        "legacy_row": "834",
+        "change_flag": "0",
+        "change_description": "",
+        "acquisition_method": "unknown",
+        "acquisition_date": ""
+      },
+      {
+        "uid": "28221",
+        "source_id": "28221-S0001",
+        "source_role": "collected_in_reclassification",
+        "source_title": "",
+        "verification_status": "本文抽出・暫定",
+        "checked_on": "",
+        "legacy_table": "reclassified_municipality",
+        "legacy_row": "1177",
+        "change_flag": "0",
+        "change_description": "",
+        "acquisition_method": "unknown",
+        "acquisition_date": ""
+      },
+      {
+        "uid": "28221",
+        "source_id": "28221-S0002",
+        "source_role": "related",
+        "source_title": "",
+        "verification_status": "",
+        "checked_on": "",
+        "legacy_table": "additional_39",
+        "legacy_row": "834",
+        "change_flag": "0",
+        "change_description": "",
+        "acquisition_method": "unknown",
+        "acquisition_date": ""
+      },
+      {
+        "uid": "28221",
+        "source_id": "28221-S0003",
+        "source_role": "prefecture_reference",
+        "source_title": "",
+        "verification_status": "",
+        "checked_on": "",
+        "legacy_table": "additional_39",
+        "legacy_row": "834",
+        "change_flag": "0",
+        "change_description": "",
+        "acquisition_method": "unknown",
+        "acquisition_date": ""
+      },
+      {
+        "uid": "28221",
+        "source_id": "28221-S0004",
+        "source_role": "prefecture_reference_2",
+        "source_title": "",
+        "verification_status": "",
+        "checked_on": "",
+        "legacy_table": "additional_39",
+        "legacy_row": "834",
+        "change_flag": "0",
+        "change_description": "",
+        "acquisition_method": "unknown",
+        "acquisition_date": ""
+      },
+      {
+        "uid": "28221",
+        "source_id": "28221-S0005",
+        "source_role": "article93_evidence",
+        "source_title": "",
+        "verification_status": "未確認",
+        "checked_on": "2026-12-29",
+        "legacy_table": "reclassified_municipality",
+        "legacy_row": "1177",
+        "change_flag": "0",
+        "change_description": "",
+        "acquisition_method": "unknown",
+        "acquisition_date": ""
+      },
+      {
+        "uid": "28221",
+        "source_id": "28221-S0006",
+        "source_role": "review79_excerpt",
+        "source_title": "埋蔵文化財包蔵地にかかる手続き／丹波篠山市",
+        "verification_status": "該当箇所のみ確認",
+        "checked_on": "2026-12-30",
+        "legacy_table": "EDIT79-20261230-02",
+        "legacy_row": "",
+        "change_flag": "1",
+        "change_description": "末尾の連絡方法を補足 ",
+        "acquisition_method": "保存済み調査記録の照合",
+        "acquisition_date": ""
+      }
+    ]
+  },
+  "change": {
+    "uid": "28221",
+    "name": "丹波篠山市",
+    "scope": "担当部局",
+    "prior": "旧篠山市教育委員会地域文化課",
+    "prior_source_id": "28221-S0002",
+    "adopted": "教育委員会文化財課文化財係",
+    "source_period": "2026-06-12",
+    "adopted_source_id": "28221-S0008",
+    "other_sources": "28221-S0001|28221-S0007",
+    "status": "現状",
+    "note": "市の照会案内と2026年公表の担当表記を採用。旧市資料の発行年、課名の変更日は不詳。"
+  }
+}

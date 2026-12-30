@@ -1,0 +1,217 @@
+{
+  "base": "495aa7d8312e593b91ea4a90d313f74dfc900e99",
+  "prior": {
+    "text": {
+      "municipality_code": "13214",
+      "municipality_name": "国分寺市",
+      "municipality_type": "市町村",
+      "retrieved_date": "2026-12-28",
+      "heading_text": "13214　国分寺市",
+      "heading_status": null,
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://www.city.kokubunji.tokyo.jp/kurashi/koutsuu/keikaku/1002361.html",
+        "additional_check_url": null,
+        "source_status": "本文"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "埋蔵文化財包蔵地",
+          "links": [
+            {
+              "text": "埋蔵文化財包蔵地",
+              "url": "https://www.city.kokubunji.tokyo.jp/kurashi/koutsuu/keikaku/1002361.html"
+            }
+          ]
+        },
+        {
+          "kind": "excerpt",
+          "text": "国分寺市内の周知の埋蔵文化財包蔵地（遺跡範囲）が、確認できます。"
+        },
+        {
+          "kind": "excerpt",
+          "text": "埋蔵文化財包蔵地の境界付近に対象地がある場合は、必ず窓口またはお電話でご確認ください。"
+        },
+        {
+          "kind": "excerpt",
+          "text": "国分寺市役所3階ふるさと文化財課史跡係　042-300-0073"
+        },
+        {
+          "kind": "source_title",
+          "text": "この土地が埋蔵文化財包蔵地かどうかを知るには、どうすればよいですか。",
+          "links": [
+            {
+              "text": "この土地が埋蔵文化財包蔵地かどうかを知るには、どうすればよいですか。",
+              "url": "https://www.city.kokubunji.tokyo.jp/faq/kurashi/1005241/1005307/1006356.html"
+            }
+          ]
+        },
+        {
+          "kind": "excerpt",
+          "text": "ふるさと文化財課に該当地の住所をお問い合わせください。または下記の内部リンクに国分寺市遺跡地図を掲載しておりますのでご参照ください。"
+        }
+      ]
+    },
+    "observation": {
+      "uid": "13214",
+      "primary_source_id": "13214-S0001",
+      "collected_source_id": "13214-S0001",
+      "additional_check_source_id": "",
+      "primary_title": "埋蔵文化財包蔵地",
+      "material_type": "",
+      "original_source_status": "本文",
+      "reclassification_source_status": "本文",
+      "checked_on": "2026-12-28",
+      "map_availability_observed": "GIS・都GIS",
+      "online_map_annotation": "案内あり",
+      "map_link_type": "",
+      "contact_location_candidate": "市役所3階史跡係",
+      "online_form": "—",
+      "email": "—",
+      "fax": "—",
+      "phone": "○",
+      "counter": "○",
+      "original_excerpt": "",
+      "reclassification_excerpt": "国分寺市内の周知の埋蔵文化財包蔵地（遺跡範囲）が、確認できます。\n埋蔵文化財包蔵地の境界付近に対象地がある場合は、必ず窓口またはお電話でご確認ください。\n国分寺市役所3階ふるさと文化財課史跡係　042-300-0073\nこの土地が埋蔵文化財包蔵地かどうかを知るには、どうすればよいですか。\nふるさと文化財課に該当地の住所をお問い合わせください。または下記の内部リンクに国分寺市遺跡地図を掲載しておりますのでご参照ください。",
+      "map_excerpt": "",
+      "method_excerpt": "",
+      "original_caveats": "",
+      "prefecture_information_provision_reclassified": "",
+      "prefecture_label_original": "",
+      "legacy_table": "tokyo",
+      "legacy_row": "38",
+      "pdf_checked_on": "",
+      "pdf_pages": "",
+      "pdf_verification_status": "",
+      "pdf_title": "",
+      "pdf_material_type": "",
+      "change_flag": "0",
+      "change_description": ""
+    },
+    "admin": {
+      "uid": "13214",
+      "municipality_name": "国分寺市",
+      "municipality_type": "市町村",
+      "prefecture_code": "13",
+      "parent_prefecture_uid": "13000",
+      "article93_1_receiving_authority": "東京都（原則）",
+      "article93_2_instruction_authority": "東京都（原則）",
+      "article93_authority_type": "移譲未確認",
+      "article93_delegation_routing_caveats": "施行令5条2項の原則のみ。都道府県の特例・市町村案内による個別確認が必要",
+      "article93_verification_status": "未確認",
+      "heritage_department_affiliation": "未確認",
+      "heritage_department_name": "",
+      "heritage_department_caveats": "所属を明示する現行組織資料未確認",
+      "heritage_department_verification_status": "未確認",
+      "checked_on": "2026-12-29"
+    },
+    "sources": [
+      {
+        "uid": "13214",
+        "source_id": "13214-S0001",
+        "url": "https://www.city.kokubunji.tokyo.jp/kurashi/koutsuu/keikaku/1002361.html"
+      },
+      {
+        "uid": "13214",
+        "source_id": "13214-S0002",
+        "url": "https://www2.wagmap.jp/kokubunji/"
+      },
+      {
+        "uid": "13214",
+        "source_id": "13214-S0003",
+        "url": "https://www.city.kokubunji.tokyo.jp/faq/kurashi/1005241/1005307/1006356.html"
+      },
+      {
+        "uid": "13214",
+        "source_id": "13214-S0004",
+        "url": "https://laws.e-gov.go.jp/law/350CO0000000267/"
+      }
+    ],
+    "roles": [
+      {
+        "uid": "13214",
+        "source_id": "13214-S0001",
+        "source_role": "collected_in_reclassification",
+        "source_title": "",
+        "verification_status": "本文",
+        "checked_on": "",
+        "legacy_table": "reclassified_municipality",
+        "legacy_row": "665",
+        "change_flag": "0",
+        "change_description": "",
+        "acquisition_method": "unknown",
+        "acquisition_date": ""
+      },
+      {
+        "uid": "13214",
+        "source_id": "13214-S0001",
+        "source_role": "primary",
+        "source_title": "埋蔵文化財包蔵地",
+        "verification_status": "本文",
+        "checked_on": "2026-12-28",
+        "legacy_table": "tokyo",
+        "legacy_row": "38",
+        "change_flag": "0",
+        "change_description": "",
+        "acquisition_method": "unknown",
+        "acquisition_date": ""
+      },
+      {
+        "uid": "13214",
+        "source_id": "13214-S0002",
+        "source_role": "map_or_map_entry",
+        "source_title": "",
+        "verification_status": "",
+        "checked_on": "",
+        "legacy_table": "tokyo",
+        "legacy_row": "38",
+        "change_flag": "0",
+        "change_description": "",
+        "acquisition_method": "unknown",
+        "acquisition_date": ""
+      },
+      {
+        "uid": "13214",
+        "source_id": "13214-S0003",
+        "source_role": "related",
+        "source_title": "",
+        "verification_status": "",
+        "checked_on": "",
+        "legacy_table": "tokyo",
+        "legacy_row": "38",
+        "change_flag": "0",
+        "change_description": "",
+        "acquisition_method": "unknown",
+        "acquisition_date": ""
+      },
+      {
+        "uid": "13214",
+        "source_id": "13214-S0004",
+        "source_role": "article93_evidence",
+        "source_title": "",
+        "verification_status": "未確認",
+        "checked_on": "2026-12-29",
+        "legacy_table": "reclassified_municipality",
+        "legacy_row": "665",
+        "change_flag": "0",
+        "change_description": "",
+        "acquisition_method": "unknown",
+        "acquisition_date": ""
+      }
+    ]
+  },
+  "change": {
+    "uid": "13214",
+    "name": "国分寺市",
+    "scope": "該否確認FAQ",
+    "prior": "ふるさと文化財課に該当地の住所をお問い合わせください。または下記の内部リンクに国分寺市遺跡地図を掲載しておりますのでご参照ください。",
+    "prior_source_id": "13214-S0003",
+    "adopted": "ふるさと文化財課に直接該当地の住所をお問い合わせいただくか、下記リンクより国分寺市内の周知の埋蔵文化財包蔵地（遺跡範囲）をご確認ください。",
+    "source_period": "2026-09-15",
+    "adopted_source_id": "13214-S0003",
+    "other_sources": "",
+    "status": "現状",
+    "note": "市FAQ 1006356の更新日表示がある回答を現状とした。住所照会と地図参照の選択は共通。初回記録の掲載期間は不詳で、改定日は推定しない。境界付近の要請は別ページ。"
+  }
+}

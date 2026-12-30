@@ -336,3 +336,9 @@ WebGISによる自己検索とWebフォームによる個別照会を区別す�
 [委託関係](AdminMetadata/delegations.csv)は委託元 delegator_uid から受託先 receiver_uid への4行。[履歴](AdminMetadata/delegation_history.csv)の uid は対象地、current_office は受託窓口。start_date は委託開始日、transfer_date は受託側の改組日。空欄は未確認。source_ids は空白区切り。[JSON](AdminMetadata/delegations.json)にも同じ2表を収録。府からの権限移譲と区別する。
 
 再生成は基準版 68c9e9fe76cf27a27a0dc4992889cb90b8cc2038 の作業コピーに scripts/apply_review79.py と scripts/review79_edits.json を置き、ルートから python scripts/apply_review79.py を引数 1、2、3 の順で実行する。保存済み判読結果を適用する。検索・補助記録・進捗文書の再生成は含まない。
+
+### 現状の選択と時系列差（CURRENT-20261230）
+
+同じ対象・同じ事項を説明する複数資料では、発行年、更新日、施行日と対象期間を比較して新しい側を現状とする。過去の記載と根拠は[変更履歴](SourceMetadata/recheck_517/CURRENT-20261230/changes.csv)に分離。確認日を改定日に読み替えない。同じ様式内の異なる欄、県と市の発言、担当部局と法定権限は区別する。現状の担当が判明しても、過去の照会要請が継続しているとは限らない。
+
+対象のTextExamplesには temporal_review を付記。旧記録はその history に格納。excerpt の temporal_status が historical（過去）・context（関連資料）の場合は現状の判定から除く。current は今回採用した現状、無指定は既存の抜粋で個別に時点を認定した意味を持たない。[判定準備と検査方法](SourceMetadata/recheck_517/CURRENT-20261230/README.md)を参照。

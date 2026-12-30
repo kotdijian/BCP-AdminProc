@@ -1,0 +1,223 @@
+{
+  "base": "495aa7d8312e593b91ea4a90d313f74dfc900e99",
+  "prior": {
+    "text": {
+      "municipality_code": "04302",
+      "municipality_name": "七ヶ宿町",
+      "municipality_type": "市町村",
+      "retrieved_date": "2026-12-29",
+      "heading_text": "04302　七ヶ宿町（照会文未確認）",
+      "heading_status": "照会文未確認",
+      "heading_links": [],
+      "source_catalog": {
+        "collected_url": "https://town.shichikashuku.miyagi.jp/town/admin/upload_images/fc2a8d1989b5dc0ed4c6165fc07a1b5f96f8213c.pdf#page=58",
+        "additional_check_url": null,
+        "source_status": "PDF本文確認・関連記載のみ"
+      },
+      "paragraphs": [
+        {
+          "kind": "source_title",
+          "text": "七ヶ宿町 教育関係資料（郷土の文化遺産）",
+          "links": [
+            {
+              "text": "七ヶ宿町 教育関係資料（郷土の文化遺産）",
+              "url": "https://town.shichikashuku.miyagi.jp/town/admin/upload_images/fc2a8d1989b5dc0ed4c6165fc07a1b5f96f8213c.pdf#page=58"
+            }
+          ]
+        },
+        {
+          "kind": "source_type",
+          "text": "PDF 15頁"
+        },
+        {
+          "kind": "excerpt",
+          "text": "町内には埋蔵文化財は約８０カ所の遺跡（埋蔵文化財包蔵地）の存在が周知されており、その保護を行うため公共事業及び民間の開発事業等に伴う調査を行う。",
+          "links": [
+            {
+              "text": "PDF 15頁",
+              "url": "https://town.shichikashuku.miyagi.jp/town/admin/upload_images/fc2a8d1989b5dc0ed4c6165fc07a1b5f96f8213c.pdf#page=15"
+            }
+          ]
+        },
+        {
+          "kind": "note",
+          "text": "町の調査方針。 この抜粋から一般の事業者に対する該否の個別照会要請は確認できない。"
+        }
+      ]
+    },
+    "observation": {
+      "uid": "04302",
+      "primary_source_id": "04302-S0001",
+      "collected_source_id": "04302-S0001",
+      "additional_check_source_id": "",
+      "primary_title": "02 目次-2",
+      "material_type": "関連資料・探索先",
+      "original_source_status": "照会文未確認",
+      "reclassification_source_status": "照会文未確認",
+      "checked_on": "2026-12-28",
+      "map_availability_observed": "未確認",
+      "online_map_annotation": "未確認",
+      "map_link_type": "",
+      "contact_location_candidate": "—",
+      "online_form": "—",
+      "email": "—",
+      "fax": "—",
+      "phone": "—",
+      "counter": "—",
+      "original_excerpt": "",
+      "reclassification_excerpt": "",
+      "map_excerpt": "",
+      "method_excerpt": "",
+      "original_caveats": "資料未特定は照会不要を意味しない",
+      "prefecture_information_provision_reclassified": "",
+      "prefecture_label_original": "宮城県",
+      "legacy_table": "additional_39",
+      "legacy_row": "269",
+      "pdf_checked_on": "2026-12-29",
+      "pdf_pages": "15",
+      "pdf_verification_status": "PDF本文確認・関連記載のみ",
+      "pdf_title": "七ヶ宿町 教育関係資料（郷土の文化遺産）",
+      "pdf_material_type": "PDF",
+      "change_flag": "1",
+      "change_description": "初回は原文未抽出。PDF全59頁からテキストを抽出。PDF 15頁から関連記載を追加。町の調査方針。"
+    },
+    "admin": {
+      "uid": "04302",
+      "municipality_name": "七ヶ宿町",
+      "municipality_type": "市町村",
+      "prefecture_code": "04",
+      "parent_prefecture_uid": "04000",
+      "article93_1_receiving_authority": "宮城県（原則）",
+      "article93_2_instruction_authority": "宮城県（原則）",
+      "article93_authority_type": "県処理・移譲先外",
+      "article93_delegation_routing_caveats": "2026年改正資料の移譲対象3市以外。従前の個別特例未照合",
+      "article93_verification_status": "県公式資料・他の特例要照合",
+      "heritage_department_affiliation": "未確認",
+      "heritage_department_name": "",
+      "heritage_department_caveats": "所属を明示する現行組織資料未確認",
+      "heritage_department_verification_status": "未確認",
+      "checked_on": "2026-12-29"
+    },
+    "sources": [
+      {
+        "uid": "04302",
+        "source_id": "04302-S0001",
+        "url": "https://town.shichikashuku.miyagi.jp/town/admin/upload_images/fc2a8d1989b5dc0ed4c6165fc07a1b5f96f8213c.pdf#page=58"
+      },
+      {
+        "uid": "04302",
+        "source_id": "04302-S0002",
+        "url": "https://www.pref.miyagi.jp/site/maizou/bunkazaimap.html"
+      },
+      {
+        "uid": "04302",
+        "source_id": "04302-S0003",
+        "url": "https://www.pref.miyagi.jp/documents/4221/r8tetuzukiflow.pdf#page=1"
+      },
+      {
+        "uid": "04302",
+        "source_id": "04302-S0004",
+        "url": "https://www.pref.miyagi.jp/soshiki/kyou-soumu/kaigiroku-r7-m12.html"
+      }
+    ],
+    "roles": [
+      {
+        "uid": "04302",
+        "source_id": "04302-S0001",
+        "source_role": "primary",
+        "source_title": "02 目次-2",
+        "verification_status": "照会文未確認",
+        "checked_on": "2026-12-28",
+        "legacy_table": "additional_39",
+        "legacy_row": "269",
+        "change_flag": "0",
+        "change_description": "",
+        "acquisition_method": "unknown",
+        "acquisition_date": ""
+      },
+      {
+        "uid": "04302",
+        "source_id": "04302-S0001",
+        "source_role": "collected_in_reclassification",
+        "source_title": "",
+        "verification_status": "照会文未確認",
+        "checked_on": "",
+        "legacy_table": "reclassified_municipality",
+        "legacy_row": "269",
+        "change_flag": "0",
+        "change_description": "",
+        "acquisition_method": "unknown",
+        "acquisition_date": ""
+      },
+      {
+        "uid": "04302",
+        "source_id": "04302-S0002",
+        "source_role": "prefecture_reference",
+        "source_title": "",
+        "verification_status": "",
+        "checked_on": "",
+        "legacy_table": "additional_39",
+        "legacy_row": "269",
+        "change_flag": "0",
+        "change_description": "",
+        "acquisition_method": "unknown",
+        "acquisition_date": ""
+      },
+      {
+        "uid": "04302",
+        "source_id": "04302-S0003",
+        "source_role": "prefecture_reference_2",
+        "source_title": "",
+        "verification_status": "",
+        "checked_on": "",
+        "legacy_table": "additional_39",
+        "legacy_row": "269",
+        "change_flag": "0",
+        "change_description": "",
+        "acquisition_method": "unknown",
+        "acquisition_date": ""
+      },
+      {
+        "uid": "04302",
+        "source_id": "04302-S0004",
+        "source_role": "article93_evidence",
+        "source_title": "",
+        "verification_status": "県公式資料・他の特例要照合",
+        "checked_on": "2026-12-29",
+        "legacy_table": "reclassified_municipality",
+        "legacy_row": "269",
+        "change_flag": "0",
+        "change_description": "",
+        "acquisition_method": "unknown",
+        "acquisition_date": ""
+      },
+      {
+        "uid": "04302",
+        "source_id": "04302-S0001",
+        "source_role": "municipality_pdf_recheck",
+        "source_title": "七ヶ宿町 教育関係資料（郷土の文化遺産）",
+        "verification_status": "PDF本文確認・関連記載のみ",
+        "checked_on": "2026-12-29",
+        "legacy_table": "",
+        "legacy_row": "",
+        "change_flag": "1",
+        "change_description": "初回は原文未抽出。PDF全59頁からテキストを抽出。PDF 15頁から関連記載を追加。町の調査方針。",
+        "acquisition_method": "automatic",
+        "acquisition_date": "2026-12-29"
+      }
+    ]
+  },
+  "change": {
+    "uid": "04302",
+    "name": "七ヶ宿町",
+    "scope": "町の調査方針",
+    "prior": "初回URLのページ指定58と抽出記録15の差",
+    "prior_source_id": "04302-S0001",
+    "adopted": "同じ令和6年度版で同文確認",
+    "source_period": "令和6年度版",
+    "adopted_source_id": "04302-S0005",
+    "other_sources": "04302-S0006",
+    "status": "関連資料",
+    "note": "登録PDFの「文化財の保護・整備」③、取得行531で同文。ページ指定差は資料位置の問題。令和7・8年度版の同文継続は未確認。一般の個別照会案内には使用しない。"
+  }
+}

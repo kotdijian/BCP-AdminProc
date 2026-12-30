@@ -1,12 +1,12 @@
 # 全国調査の再開地点
 
-2026-12-30 JST ｜ CHECK53-20261230 再照合 ｜ [引き継ぎ](HANDOVER.md) ｜ [再開用指示](PROMPTS.md)
+2026-12-30 JST ｜ CURRENT-20261230 現状確認 ｜ [引き継ぎ](HANDOVER.md) ｜ [再開用指示](PROMPTS.md)
 
 [校訂後の検証版](https://github.com/kotdijian/BCP-AdminProc/commit/c2693b527629c1dac86929c95cae4beb86954d0e)。全国1,788自治体中、原文あり1,364（都道府県47、市区町村1,317）、空欄を除く抜粋1,530、未収録424。既収録分の再分類・分析は保留。
 
 [TASKS.csv](TASKS.csv) は開始時517件を固定。done 499（collected 93、no_excerpt 406）、pending 15、blocked 3（unresolved）。A1〜A5・M1・M2完了。M3 2（警告2）、M4 1（うち検索拒否1）、後日再検索15（R1）。
 
-[旧抜粋53自治体の再照合](Audit/20261230/revisit/review79/check53/status.csv)（CHECK53-20261230）で51自治体の文言照合を完了。本文一致18、索引本文一致31、別経路一致2。残る国分寺市はFAQ文言差、七ヶ宿町は別資料同文で旧版確認を継続。補足済み4自治体は全件照合完了。さぬき市は旧資料と一致、現行受付は留保。未収録18件とは別管理。
+[旧抜粋53自治体の現況](Audit/20261230/revisit/review79/check53/status.csv)は全件照合完了。本文一致19、索引本文一致31、別経路一致2、文言差を現行版に反映1。初回判定・取得履歴は保存。[現状と時系列差](SourceMetadata/recheck_517/CURRENT-20261230/changes.csv)を参照。収集台帳は別に未解決18（R1 15、M3 2、M4 1）。全国再分類は保留。候補生成コードは合成例のみ検査済み。
 
 ## 収録分の監査と追加探索（2026-12-30）
 

@@ -716,6 +716,17 @@
         "checked_on": "2026-12-30",
         "history": "SourceMetadata/recheck_517/EDIT79-20261230-02/28221.json",
         "source_id": "28221-S0006"
+      },
+      "temporal_review": {
+        "batch": "CURRENT-20261230",
+        "checked_on": "2026-12-30",
+        "scope": "担当部局",
+        "adopted": "教育委員会文化財課文化財係",
+        "source_id": "28221-S0008",
+        "source_period": "2026-06-12",
+        "status": "現状",
+        "note": "市の照会案内と2026年公表の担当表記を採用。旧市資料の発行年、課名の変更日は不詳。",
+        "history": "SourceMetadata/recheck_517/CURRENT-20261230/28221.json"
       }
     },
     {

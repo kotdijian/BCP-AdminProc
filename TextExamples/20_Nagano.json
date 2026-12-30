@@ -597,6 +597,17 @@
         "checked_on": "2026-12-30",
         "history": "SourceMetadata/recheck_517/EDIT79-20261230-02/20219.json",
         "source_id": "20219-S0001"
+      },
+      "temporal_review": {
+        "batch": "CURRENT-20261230",
+        "checked_on": "2026-12-30",
+        "scope": "担当部局",
+        "adopted": "企画振興部文化・スポーツ振興課文化振興係",
+        "source_id": "20219-S0007",
+        "source_period": "令和6年度組織改編以降",
+        "status": "現状",
+        "note": "市の組織資料では生涯学習課からの移管を補助執行と説明。教育委員会の権限移譲とは扱わない。同一様式の返信欄は教育課文化財係。実際の返信分担は不明。",
+        "history": "SourceMetadata/recheck_517/CURRENT-20261230/20219.json"
       }
     },
     {

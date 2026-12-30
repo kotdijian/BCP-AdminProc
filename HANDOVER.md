@@ -12,7 +12,7 @@
 
 追跡台帳517件に自治体コードの重複なし。台帳517件すべての採録状態とJSONの抜粋有無を照合済み。基準日は校訂記録の確認日であり、初回取得日とは区別する。
 
-[旧抜粋53自治体の再照合](Audit/20261230/revisit/review79/check53/status.csv)（CHECK53-20261230）で51自治体の文言照合を完了。本文一致18、索引本文一致31、別経路一致2。残る国分寺市はFAQ文言差、七ヶ宿町は別資料同文で旧版確認を継続。補足済み4自治体は全件照合完了。さぬき市は旧資料と一致、現行受付は留保。未収録18件とは別管理。
+[旧抜粋53自治体の現況](Audit/20261230/revisit/review79/check53/status.csv)は全件照合完了。本文一致19、索引本文一致31、別経路一致2、文言差を現行版に反映1。初回判定・取得履歴は保存。[現状と時系列差](SourceMetadata/recheck_517/CURRENT-20261230/changes.csv)を参照。収集台帳は別に未解決18（R1 15、M3 2、M4 1）。全国再分類は保留。候補生成コードは合成例のみ検査済み。
 
 ## 再開時の手順
 
@@ -25,6 +25,6 @@
 
 - [全件監査](Audit/20261230/README.md)は校訂前1,503抜粋が対象。[層化抽出24件](Audit/20261230/findings.md)は庁内の説明差の検証。北海道・白老町の解釈上の注意は独立して保持。全件追加探索の要否を推定する標本ではない。
 - [再取得135・再探索94](Audit/20261230/revisit/report.md)は実施済み。全一致150、一部一致2、一致未確認67、本文未取得10。後3区分の79件を再判定した。[判定不能53件](Audit/20261230/revisit/review79/pending.csv)の港区・瑞穂町・庄原市・東郷町は別の根拠を補足済み。当時の保留分は上記の再照合表を参照。
-- [校訂1](https://github.com/kotdijian/BCP-AdminProc/commit/389316d2e094451caca83ecb4307168e1e9a96fe)と[校訂2](https://github.com/kotdijian/BCP-AdminProc/commit/0765974630dbc8f6c7f463560298b45fdab4912b)で実質差2（田野畑村・宮田村）、形式差13、別資料等の補足4を反映。実質差は収録上の問題。東御市・丹波篠山市・さぬき市の所管表記は[個別留保](Audit/20261230/revisit/review79/README.md)参照。小鹿野町の案件は旧両神中学校校庭。
+- [校訂1](https://github.com/kotdijian/BCP-AdminProc/commit/389316d2e094451caca83ecb4307168e1e9a96fe)と[校訂2](https://github.com/kotdijian/BCP-AdminProc/commit/0765974630dbc8f6c7f463560298b45fdab4912b)で実質差2（田野畑村・宮田村）、形式差13、別資料等の補足4を反映。実質差は収録上の問題。東御市・丹波篠山市・さぬき市の所管表記の旧判断は[当時の留保](Audit/20261230/revisit/review79/README.md)参照。小鹿野町の案件は旧両神中学校校庭。
 - [第3回](SourceMetadata/recheck_517/EDIT79-20261230-03/changes.csv)で大阪6市町を反映。[委託4組](AdminMetadata/delegations.csv)は2022-04-01開始。泉南市・阪南市・田尻町から泉佐野市、高石市から岸和田市。[受託部局履歴](AdminMetadata/delegation_history.csv)では泉佐野市の2026-04-01市長部局移管を別記。田尻町規約の細目、泉南市規約案と確定条文の一致は未確認。泉佐野市の500㎡超条件を委託元へ一律に拡張しない。
 - 25件の校訂で抜粋は差引27件増。初回記録は各JSONの revision.history から参照。現行抜粋は observations.csv の original_excerpt と同期。reclassification_excerpt は旧工程。過去の監査表は当時のスナップショット。[処理コード](scripts/apply_review79.py)は[README](README.md)記載の基準版専用で、現行mainへ重ねて実行しない。

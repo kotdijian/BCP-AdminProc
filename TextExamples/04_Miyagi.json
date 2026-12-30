@@ -506,22 +506,23 @@
       "source_catalog": {
         "collected_url": "https://town.shichikashuku.miyagi.jp/town/admin/upload_images/fc2a8d1989b5dc0ed4c6165fc07a1b5f96f8213c.pdf#page=58",
         "additional_check_url": null,
-        "source_status": "PDF本文確認・関連記載のみ"
+        "source_status": "関連記載のみ・本文一致"
       },
       "paragraphs": [
         {
           "kind": "source_title",
-          "text": "七ヶ宿町 教育関係資料（郷土の文化遺産）",
+          "text": "令和6年度 七ヶ宿町の教育",
           "links": [
             {
-              "text": "七ヶ宿町 教育関係資料（郷土の文化遺産）",
-              "url": "https://town.shichikashuku.miyagi.jp/town/admin/upload_images/fc2a8d1989b5dc0ed4c6165fc07a1b5f96f8213c.pdf#page=58"
+              "text": "令和6年度 七ヶ宿町の教育",
+              "url": "https://town.shichikashuku.miyagi.jp/town/admin/upload_images/fc2a8d1989b5dc0ed4c6165fc07a1b5f96f8213c.pdf"
             }
-          ]
+          ],
+          "source_id": "04302-S0005"
         },
         {
           "kind": "source_type",
-          "text": "PDF 15頁"
+          "text": "教育関係資料／文化財の保護・整備③"
         },
         {
           "kind": "excerpt",
@@ -531,13 +532,26 @@
               "text": "PDF 15頁",
               "url": "https://town.shichikashuku.miyagi.jp/town/admin/upload_images/fc2a8d1989b5dc0ed4c6165fc07a1b5f96f8213c.pdf#page=15"
             }
-          ]
+          ],
+          "source_id": "04302-S0005",
+          "temporal_status": "context"
         },
         {
           "kind": "note",
           "text": "町の調査方針。 この抜粋から一般の事業者に対する該否の個別照会要請は確認できない。"
         }
-      ]
+      ],
+      "temporal_review": {
+        "batch": "CURRENT-20261230",
+        "checked_on": "2026-12-30",
+        "scope": "町の調査方針",
+        "adopted": "同じ令和6年度版で同文確認",
+        "source_id": "04302-S0005",
+        "source_period": "令和6年度版",
+        "status": "関連資料",
+        "note": "登録PDFの「文化財の保護・整備」③、取得行531で同文。ページ指定差は資料位置の問題。令和7・8年度版の同文継続は未確認。一般の個別照会案内には使用しない。",
+        "history": "SourceMetadata/recheck_517/CURRENT-20261230/04302.json"
+      }
     },
     {
       "municipality_code": "04321",
