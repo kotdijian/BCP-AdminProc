@@ -1,0 +1,15 @@
+{
+  "uid": "01221",
+  "municipality": "名寄市",
+  "batch_id": "R1-20261230-02",
+  "date_jst": "2026-12-30",
+  "previous_evidence": "SourceMetadata/recheck_517/M3-20261230-02/01221.json",
+  "from": "M3",
+  "to": "R1",
+  "status": "pending",
+  "basis": "手動確認表Q列でメンテナンスによるアクセス停止の報告とR1移管指示。P列空欄。",
+  "search_executed": false,
+  "fetch_executed": false,
+  "reason": "復旧待ち。新規本文未取得のため未収録。案内の有無は未判定。",
+  "next_step": "復旧後に市公式サイト・北国博物館から開発前の該否照会案内・申請書を再検索。接続警告時は中止。"
+}
