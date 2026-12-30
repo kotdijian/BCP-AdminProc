@@ -1,0 +1,582 @@
+{
+ "baseline": "83c5b288e6ac01ab5272ede857659f647d1cd09d",
+ "parent": "6d782796348dea9fb414b6ffd9d08943bf246be1",
+ "records": [
+  {
+   "uid": "13000",
+   "name": "東京都",
+   "category": "判定不能",
+   "reason": "登録先本文を取得できず。周辺資料では元の文言を検証できない。",
+   "edit": "保留",
+   "governance": "積極的根拠なし",
+   "segments": [
+    [
+     null
+    ]
+   ],
+   "queries": [
+    {
+     "key": "a11",
+     "q": "site:kyoiku.metro.tokyo.lg.jp 東京都 \"所在地の区市町村教育委員会\" 埋蔵文化財",
+     "at": "2026-12-30T13:38:23.006Z",
+     "hits": [
+      {
+       "rank": 1,
+       "title": "都内の文化財情報|文化財|東京都教育委員会",
+       "url": "https://www.kyoiku.metro.tokyo.lg.jp/ja/lifelong/cultural_property/resource",
+       "ref": "turn710116967search0"
+      },
+      {
+       "rank": 2,
+       "title": "区市町村教育委員会所在地等一覧|その他の相談・窓口|東京都教育委員会",
+       "url": "https://www.kyoiku.metro.tokyo.lg.jp/consulting/other/list",
+       "ref": "turn710116967search1"
+      },
+      {
+       "rank": 3,
+       "title": "あなたの声をお寄せください|その他の相談・窓口|東京都教育委員会",
+       "url": "https://www.kyoiku.metro.tokyo.lg.jp/consulting/other/mail",
+       "ref": "turn710116967search2"
+      },
+      {
+       "rank": 4,
+       "title": "教育についての相談|生徒・保護者|東京都教育委員会",
+       "url": "https://www.kyoiku.metro.tokyo.lg.jp/ja/consulting/students_parents/window",
+       "ref": "turn710116967search3"
+      },
+      {
+       "rank": 5,
+       "title": "# 日本語・中国語\n\n## 日本語\n\n### 保護者のみなさまへ\n\n小学校入学に当たり、お子さまのこ",
+       "url": "https://www.kyoiku.metro.tokyo.lg.jp/documents/d/kyoiku/japanese_china#page=1",
+       "ref": "turn710116967search8"
+      },
+      {
+       "rank": 6,
+       "title": "区市町村教育委員会所在地等一覧|その他の相談・窓口|東京都教育委員会",
+       "url": "https://www.kyoiku.metro.tokyo.lg.jp/ja/consulting/other/list",
+       "ref": "turn710116967search4"
+      }
+     ]
+    }
+   ],
+   "documents": [
+    {
+     "id": "a11.1",
+     "url": "https://www.kyoiku.metro.tokyo.lg.jp/ja/lifelong/cultural_property/resource",
+     "title": "都内の文化財情報|文化財|東京都教育委員会",
+     "at": "2026-12-30T13:38:23.433Z",
+     "format": null,
+     "lines": 0,
+     "ref": "turn663724853view0"
+    }
+   ]
+  },
+  {
+   "uid": "13103",
+   "name": "港区",
+   "category": "判定不能",
+   "reason": "旧4抜粋中D4で1件のみ直接一致。電子申請が困難な場合の代替と併用可能という表現の差は、対象資料の発行順・排他性が不明。",
+   "edit": "併用可能な手段を別資料として補足",
+   "governance": "積極的根拠なし",
+   "segments": [
+    [
+     null
+    ],
+    [
+     null
+    ],
+    [
+     "D4 L51-L51"
+    ],
+    [
+     null
+    ]
+   ],
+   "queries": [
+    {
+     "key": "a12",
+     "q": "site:city.minato.tokyo.jp 港区 埋蔵文化財 港区 照会 ファックス 電子申請",
+     "at": "2026-12-30T13:38:23.007Z",
+     "hits": [
+      {
+       "rank": 1,
+       "title": "港区ホームページ／港区の埋蔵文化財包蔵地について知りたい",
+       "url": "https://www.city.minato.tokyo.jp/bunkazai/houzouti.html",
+       "ref": "turn179746376search0"
+      },
+      {
+       "rank": 2,
+       "title": "港区ホームページ／用途地域等の検索",
+       "url": "https://www.city.minato.tokyo.jp/toshikeikaku/toshikeikaku/youtochiiki/youtochiiki.html",
+       "ref": "turn179746376search1"
+      },
+      {
+       "rank": 3,
+       "title": "港区ホームページ／港区の文化財について知りたい。",
+       "url": "https://www.city.minato.tokyo.jp/bunkazai/kuse/kocho/faq/toshokan/015.html",
+       "ref": "turn179746376search2"
+      },
+      {
+       "rank": 4,
+       "title": "港区ホームページ／電子申請サービス",
+       "url": "https://www.city.minato.tokyo.jp/jouhoseisaku/kurashi/todokede/denshishinse/denshishinse.html",
+       "ref": "turn179746376search3"
+      },
+      {
+       "rank": 5,
+       "title": "港区ホームページ／総合支所・分室",
+       "url": "https://www.city.minato.tokyo.jp/shisetsu/cate001/cate002/index.html",
+       "ref": "turn179746376search4"
+      },
+      {
+       "rank": 6,
+       "title": "港区ホームページ／用途地域等の検索",
+       "url": "https://www.city.minato.tokyo.jp/toshikeikaku/toshikeikaku/youtochiiki/youtochiiki.html?=LINE",
+       "ref": "turn179746376search5"
+      }
+     ]
+    }
+   ],
+   "documents": [
+    {
+     "id": "a12.1",
+     "url": "https://www.city.minato.tokyo.jp/bunkazai/houzouti.html",
+     "title": "港区ホームページ／港区の埋蔵文化財包蔵地について知りたい",
+     "at": "2026-12-30T13:38:23.375Z",
+     "format": null,
+     "lines": 0,
+     "ref": "turn345383019view0"
+    },
+    {
+     "id": "a12.3",
+     "url": "https://www.city.minato.tokyo.jp/bunkazai/kuse/kocho/faq/toshokan/015.html",
+     "title": "港区ホームページ／港区の文化財について知りたい。",
+     "at": "2026-12-30T13:38:23.656Z",
+     "format": null,
+     "lines": 0,
+     "ref": "turn171274736view0"
+    }
+   ]
+  },
+  {
+   "uid": "13109",
+   "name": "品川区",
+   "category": "判定不能",
+   "reason": "登録先本文を取得できず。周辺資料では元の文言を検証できない。",
+   "edit": "保留",
+   "governance": "積極的根拠なし",
+   "segments": [
+    [
+     null
+    ],
+    [
+     null
+    ],
+    [
+     null
+    ]
+   ],
+   "queries": [
+    {
+     "key": "a13",
+     "q": "site:city.shinagawa.tokyo.jp 品川区 \"遺跡およびその周辺で土木\" 埋蔵文化財",
+     "at": "2026-12-30T13:38:23.990Z",
+     "hits": [
+      {
+       "rank": 1,
+       "title": "埋蔵文化財包蔵地｜品川区公式ウェブサイト",
+       "url": "https://www.city.shinagawa.tokyo.jp/bunka/bunkazaikanko/1003897/1003898.html",
+       "ref": "turn986024163search0"
+      }
+     ]
+    }
+   ],
+   "documents": [
+    {
+     "id": "a13.1",
+     "url": "https://www.city.shinagawa.tokyo.jp/bunka/bunkazaikanko/1003897/1003898.html",
+     "title": "埋蔵文化財包蔵地｜品川区公式ウェブサイト",
+     "at": "2026-12-30T13:38:24.277Z",
+     "format": null,
+     "lines": 0,
+     "ref": "turn571616445view0"
+    }
+   ]
+  },
+  {
+   "uid": "13201",
+   "name": "八王子市",
+   "category": "判定不能",
+   "reason": "登録先本文を取得できず。周辺資料では元の文言を検証できない。",
+   "edit": "保留",
+   "governance": "積極的根拠なし",
+   "segments": [
+    [
+     null
+    ]
+   ],
+   "queries": [
+    {
+     "key": "a14",
+     "q": "site:city.hachioji.tokyo.jp 八王子市 \"八王子市では土木工事等の計\" 埋蔵文化財",
+     "at": "2026-12-30T13:38:23.990Z",
+     "hits": [
+      {
+       "rank": 1,
+       "title": "埋蔵文化財のお問合せ｜八王子市公式ホームページ",
+       "url": "https://www.city.hachioji.tokyo.jp/kankobunka/003/004/p005199.html",
+       "ref": "turn437033895search0"
+      }
+     ]
+    }
+   ],
+   "documents": [
+    {
+     "id": "a14.1",
+     "url": "https://www.city.hachioji.tokyo.jp/kankobunka/003/004/p005199.html",
+     "title": "埋蔵文化財のお問合せ｜八王子市公式ホームページ",
+     "at": "2026-12-30T13:38:24.327Z",
+     "format": null,
+     "lines": 0,
+     "ref": "turn165936150view0"
+    }
+   ]
+  },
+  {
+   "uid": "13211",
+   "name": "小平市",
+   "category": "判定不能",
+   "reason": "既存先及び再試行で本文不足。検索表示は判定根拠から除外。",
+   "edit": "保留",
+   "governance": "積極的根拠なし",
+   "segments": [
+    [
+     null
+    ],
+    [
+     null
+    ]
+   ],
+   "queries": [
+    {
+     "key": "a15",
+     "q": "site:city.kodaira.lg.jp 小平市 \"埋蔵文化財包蔵地については\" 埋蔵文化財",
+     "at": "2026-12-30T13:38:23.991Z",
+     "hits": [
+      {
+       "rank": 1,
+       "title": "埋蔵文化財包蔵地の照会について｜東京都小平市公式ホームページ",
+       "url": "https://www.city.kodaira.lg.jp/kurashi/083/083577.html",
+       "ref": "turn738700590search0"
+      },
+      {
+       "rank": 2,
+       "title": "鷹の台公園整備及び中央公園グラウンド改修・管理運営事業",
+       "url": "https://www.city.kodaira.lg.jp/kurashi/files/112408/112408/shisin.pdf#page=39",
+       "ref": "turn738700590search1"
+      },
+      {
+       "rank": 3,
+       "title": "国史跡鈴木遺跡保存活用計画",
+       "url": "https://www.city.kodaira.lg.jp/kurashi/files/105526/105526/att_0000001.pdf#page=50",
+       "ref": "turn738700590search2"
+      },
+      {
+       "rank": 4,
+       "title": "第1回\n経営方針推進委員会\n資料2\n令和5 年6 月2 9 日\n東部公園プール再整備・萩山公園プール",
+       "url": "https://www.city.kodaira.lg.jp/kurashi/files/107481/107481/att_0000004.pdf#page=9",
+       "ref": "turn738700590search3"
+      },
+      {
+       "rank": 5,
+       "title": "国史跡鈴木遺跡保存活用計画",
+       "url": "https://www.city.kodaira.lg.jp/kurashi/files/105526/105526/att_0000001.pdf#page=63",
+       "ref": "turn738700590search4"
+      },
+      {
+       "rank": 6,
+       "title": "国史跡鈴木遺跡保存活用計画",
+       "url": "https://www.city.kodaira.lg.jp/kurashi/files/105526/105526/att_0000001.pdf#page=64",
+       "ref": "turn738700590search5"
+      }
+     ]
+    }
+   ],
+   "documents": [
+    {
+     "id": "a15.1",
+     "url": "https://www.city.kodaira.lg.jp/kurashi/083/083577.html",
+     "title": "埋蔵文化財包蔵地の照会について｜東京都小平市公式ホームページ",
+     "at": "2026-12-30T13:38:24.277Z",
+     "format": null,
+     "lines": 0,
+     "ref": "turn656494225view0"
+    }
+   ]
+  },
+  {
+   "uid": "13212",
+   "name": "日野市",
+   "category": "判定不能",
+   "reason": "部分本文のみで全条件を照合できない。",
+   "edit": "保留",
+   "governance": "積極的根拠なし",
+   "segments": [
+    [
+     null
+    ],
+    [
+     null
+    ],
+    [
+     null
+    ]
+   ],
+   "queries": [
+    {
+     "key": "a16",
+     "q": "site:city.hino.lg.jp 日野市 \"その他工事をご計画の際は早\" 埋蔵文化財",
+     "at": "2026-12-30T13:38:23.991Z",
+     "hits": [
+      {
+       "rank": 1,
+       "title": "遺跡（埋蔵文化財包蔵地）内の工事には届出を｜日野市公式ホームページ",
+       "url": "https://www.city.hino.lg.jp/bunka/bunka/bunkazai/1026531.html",
+       "ref": "turn158686656search0"
+      },
+      {
+       "rank": 2,
+       "title": "koho_2024_0601.indd",
+       "url": "https://www.city.hino.lg.jp/_res/projects/default_project/_page_/001/026/976/20240601_tanpage.pdf#page=6",
+       "ref": "turn158686656search1"
+      },
+      {
+       "rank": 3,
+       "title": "koho_2023_0601.indd",
+       "url": "https://www.city.hino.lg.jp/_res/projects/default_project/_page_/001/024/163/20230401/202306tanpage.pdf#page=22",
+       "ref": "turn158686656search2"
+      }
+     ]
+    }
+   ],
+   "documents": [
+    {
+     "id": "a16.1",
+     "url": "https://www.city.hino.lg.jp/bunka/bunka/bunkazai/1026531.html",
+     "title": "遺跡（埋蔵文化財包蔵地）内の工事には届出を｜日野市公式ホームページ",
+     "at": "2026-12-30T13:38:24.304Z",
+     "format": null,
+     "lines": 0,
+     "ref": "turn205076999view0"
+    }
+   ]
+  },
+  {
+   "uid": "13214",
+   "name": "国分寺市",
+   "category": "判定不能",
+   "reason": "登録先本文を取得できず。周辺資料では元の文言を検証できない。",
+   "edit": "保留",
+   "governance": "積極的根拠なし",
+   "segments": [
+    [
+     null
+    ],
+    [
+     null
+    ],
+    [
+     null
+    ],
+    [
+     null
+    ]
+   ],
+   "queries": [
+    {
+     "key": "a17",
+     "q": "site:city.kokubunji.tokyo.jp 国分寺市 \"国分寺市内の周知の埋蔵文化\" 埋蔵文化財",
+     "at": "2026-12-30T13:38:24.694Z",
+     "hits": [
+      {
+       "rank": 1,
+       "title": "国分寺市文書管理規則",
+       "url": "https://www.city.kokubunji.tokyo.jp/area/reiki_int/reiki_honbun/c000RG00000093.html",
+       "ref": "turn419334308search0"
+      }
+     ]
+    }
+   ],
+   "documents": [
+    {
+     "id": "a17.1",
+     "url": "https://www.city.kokubunji.tokyo.jp/area/reiki_int/reiki_honbun/c000RG00000093.html",
+     "title": "国分寺市文書管理規則",
+     "at": "2026-12-30T13:38:25.141Z",
+     "format": null,
+     "lines": 0,
+     "ref": "turn620486894view0"
+    }
+   ]
+  },
+  {
+   "uid": "13219",
+   "name": "狛江市",
+   "category": "形式差",
+   "reason": "外部リンクの表示文字を除いて7抜粋一致。",
+   "edit": "維持",
+   "governance": "積極的根拠なし",
+   "segments": [
+    [
+     "D1 L36-L36"
+    ],
+    [
+     "D1 L44-L44"
+    ],
+    [
+     "D1 L45-L45"
+    ],
+    [
+     "D1 L47-L47"
+    ],
+    [
+     "D1 L49-L49"
+    ],
+    [
+     "D1 L50-L50"
+    ],
+    [
+     "D1 L53-L53"
+    ]
+   ],
+   "queries": [
+    {
+     "key": "a18",
+     "q": "site:komae.ed.jp 狛江市 \"開発工事等を行う場合には\" 埋蔵文化財",
+     "at": "2026-12-30T13:38:24.695Z",
+     "hits": [
+      {
+       "rank": 1,
+       "title": "埋蔵文化財包蔵地の照会 - 狛江市教育委員会",
+       "url": "https://www.komae.ed.jp/index.cfm/12%2C2036%2C77%2Chtml",
+       "ref": "turn334766684search0"
+      },
+      {
+       "rank": 2,
+       "title": "埋蔵文化財発掘の届出 - 狛江市教育委員会",
+       "url": "https://www.komae.ed.jp/index.cfm/12%2C2037%2C77%2Chtml",
+       "ref": "turn334766684search1"
+      },
+      {
+       "rank": 3,
+       "title": "# 埋蔵文化財発掘の届出について",
+       "url": "https://www.komae.ed.jp/index.cfm/12%2C2037%2Cc%2Chtml/2037/20220218-111446.pdf#page=1",
+       "ref": "turn334766684search2"
+      }
+     ]
+    }
+   ],
+   "documents": [
+    {
+     "id": "a18.1",
+     "url": "https://www.komae.ed.jp/index.cfm/12%2C2036%2C77%2Chtml",
+     "title": "埋蔵文化財包蔵地の照会 - 狛江市教育委員会",
+     "at": "2026-12-30T13:38:25.032Z",
+     "format": "text/html",
+     "lines": 79,
+     "ref": "turn268766438view0"
+    }
+   ]
+  },
+  {
+   "uid": "13225",
+   "name": "稲城市",
+   "category": "判定不能",
+   "reason": "登録先本文を取得できず。周辺資料では元の文言を検証できない。",
+   "edit": "保留",
+   "governance": "積極的根拠なし",
+   "segments": [
+    [
+     null
+    ],
+    [
+     null
+    ],
+    [
+     null
+    ]
+   ],
+   "queries": [
+    {
+     "key": "a19",
+     "q": "site:city.inagi.tokyo.jp 稲城市 \"周知の埋蔵文化財包蔵地にお\" 埋蔵文化財",
+     "at": "2026-12-30T13:38:24.695Z",
+     "hits": [
+      {
+       "rank": 1,
+       "title": "埋蔵文化財包蔵地における土木工事等｜稲城市公式ウェブサイト",
+       "url": "https://www.city.inagi.tokyo.jp/kanko/rekishi/1011408/1003751.html",
+       "ref": "turn655799455search0"
+      }
+     ]
+    }
+   ],
+   "documents": [
+    {
+     "id": "a19.1",
+     "url": "https://www.city.inagi.tokyo.jp/kanko/rekishi/1011408/1003751.html",
+     "title": "埋蔵文化財包蔵地における土木工事等｜稲城市公式ウェブサイト",
+     "at": "2026-12-30T13:38:25.044Z",
+     "format": null,
+     "lines": 0,
+     "ref": "turn968923451view0"
+    }
+   ]
+  },
+  {
+   "uid": "13227",
+   "name": "羽村市",
+   "category": "判定不能",
+   "reason": "3件中の照会・相談本文のみ一致。東京都地図の位置づけは原資料待ち。",
+   "edit": "保留",
+   "governance": "積極的根拠なし",
+   "segments": [
+    [
+     null
+    ],
+    [
+     null
+    ],
+    [
+     "D2 L15@P0-L15@P0"
+    ]
+   ],
+   "queries": [
+    {
+     "key": "a20",
+     "q": "site:city.hamura.tokyo.jp 羽村市 \"周知遺跡範囲は\" 埋蔵文化財",
+     "at": "2026-12-30T13:38:24.695Z",
+     "hits": [
+      {
+       "rank": 1,
+       "title": "周知の埋蔵文化財包蔵地の取り扱い | 羽村市公式サイト",
+       "url": "https://www.city.hamura.tokyo.jp/0000002659.html",
+       "ref": "turn222109879search0"
+      }
+     ]
+    }
+   ],
+   "documents": [
+    {
+     "id": "a20.1",
+     "url": "https://www.city.hamura.tokyo.jp/0000002659.html",
+     "title": "周知の埋蔵文化財包蔵地の取り扱い | 羽村市公式サイト",
+     "at": "2026-12-30T13:38:25.267Z",
+     "format": null,
+     "lines": 0,
+     "ref": "turn198687859view0"
+    }
+   ]
+  }
+ ]
+}
