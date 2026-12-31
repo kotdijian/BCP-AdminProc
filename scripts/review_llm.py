@@ -4,7 +4,7 @@ from pathlib import Path
 
 
 # Keys are zero-based columns in the independent review sheet.
-ANSWERS = {
+OLD_ANSWERS = {
     2: {
         "はい、求めている（推奨も含む）": "要請",
         "問い合わせもできると案内しているだけ": "任意",
@@ -41,6 +41,36 @@ ANSWERS = {
 }
 
 
+STRENGTH = {
+    "必須（必ず・必要です）": "3 必須",
+    "依頼（してください・お願いします）": "2 依頼",
+    "推奨（お勧めします・望ましい）": "1 推奨",
+    "強さの異なる表現がある": "NA 判定不能",
+    "判断できない": "NA 判定不能",
+}
+ANSWERS = {2: OLD_ANSWERS[2], 3: OLD_ANSWERS[3], 4: STRENGTH,
+           5: OLD_ANSWERS[4], 6: STRENGTH, 8: OLD_ANSWERS[6]}
+
+
+def split_answers(cells):
+    q1,q2,general,q3,limited,extra,q4 = [
+        ANSWERS.get(i, {}).get(x.strip(), x.strip()) for i,x in enumerate(cells,2)]
+    for label,scope,value in [('Q2a',q2,general), ('Q3a',q3,limited)]:
+        if scope == '該当なし':
+            if value:
+                raise ValueError(label+'は対象外のため空欄にしてください')
+        elif value not in STRENGTH.values():
+            raise ValueError(label+'の表現を選んでください')
+    # Both responses stay in the input. Apply the study priority only here.
+    strength = general or limited
+    if not strength:
+        if q1 == '要請':
+            raise ValueError('問い合わせを求める範囲をQ2またはQ3で選んでください')
+        optional = q1 == '任意' or (q1 == 'なし' and q4 == '可')
+        strength = '0 任意' if optional else 'NA 判定不能'
+    return [q1,q2,q3,extra,q4,strength]
+
+
 # Accept older exports without displaying retired labels in new forms.
 _LEGACY_Q1 = {
     "該否の説明はあるが、問い合わせの案内はない": "なし",
@@ -49,7 +79,9 @@ _LEGACY_Q1 = {
 
 
 def convert(cells):
-    q1,q2,q3,extra,q4,q5 = [ANSWERS.get(i, {}).get(x.strip(), x.strip())
+    if len(cells) == 7:
+        cells = split_answers(cells)
+    q1,q2,q3,extra,q4,q5 = [OLD_ANSWERS.get(i, {}).get(x.strip(), x.strip())
                                for i, x in enumerate(cells, 2)]
     q1 = _LEGACY_Q1.get(q1, q1)
     if q1 not in ('要請','任意','なし','不明','本文不足') or q2 not in ('A1','A2','A1+A2','該当なし'):
@@ -85,7 +117,11 @@ if __name__=='__main__':
     blind={x['id']:x['text'] for x in json.loads((folder/'blind.json').read_text())}
     with open(sys.argv[2],encoding='utf-8-sig',newline='') as f:
         rows=csv.reader(f)
-        next(rows)
+        header = next(rows)
+        split = header[4].startswith("Q2a")
+        if split != header[6].startswith("Q3a"):
+            raise ValueError("Q2a・Q3aの列を確認")
+        stop = 9 if split else 8
         seen=set()
         data=[]
         for row in rows:
@@ -96,7 +132,9 @@ if __name__=='__main__':
                 raise ValueError(f'{code} ID重複または原文不一致')
             seen.add(code)
             try:
-                data.append([code,*convert(row[2:8])])
+                if len(row) < stop:
+                    raise ValueError("回答列が不足しています")
+                data.append([code,*convert(row[2:stop])])
             except ValueError as e:
                 raise ValueError(f'{code} {e}') from e
     if seen!=set(blind):
