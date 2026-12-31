@@ -8,9 +8,9 @@ ANSWERS = {
     2: {
         "はい、求めている（推奨も含む）": "要請",
         "問い合わせもできると案内しているだけ": "任意",
-        "該否の説明はあるが、問い合わせの案内はない": "なし",
+        "包蔵地に該当するかどうかの説明はあるが、問い合わせの案内はない": "なし",
         "案内はあるが、求めているか曖昧": "不明",
-        "抜粋に該否確認の案内がない": "本文不足"
+        "抜粋に包蔵地に該当するかどうかの確認方法が書かれていない": "本文不足"
     },
     3: {
         "「全件」「区域外も」などと明記": "A1",
@@ -41,9 +41,17 @@ ANSWERS = {
 }
 
 
+# Accept older exports without displaying retired labels in new forms.
+_LEGACY_Q1 = {
+    "該否の説明はあるが、問い合わせの案内はない": "なし",
+    "抜粋に該否確認の案内がない": "本文不足",
+}
+
+
 def convert(cells):
     q1,q2,q3,extra,q4,q5 = [ANSWERS.get(i, {}).get(x.strip(), x.strip())
                                for i, x in enumerate(cells, 2)]
+    q1 = _LEGACY_Q1.get(q1, q1)
     if q1 not in ('要請','任意','なし','不明','本文不足') or q2 not in ('A1','A2','A1+A2','該当なし'):
         raise ValueError('Q1・Q2を確認')
     if q4 not in ('可','不可','不明') or q5 not in ('3 必須','2 依頼','1 推奨','0 任意','NA 判定不能'):
