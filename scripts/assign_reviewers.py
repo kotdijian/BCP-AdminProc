@@ -21,7 +21,7 @@ OPTIONS = [
 CONSENT='説明を読み、協力に同意します'
 ROOT=Path(__file__).resolve().parents[1]
 KEY='BCP-LLM-20261231-01'
-HEADER=["判定ID","原文抜粋","Q1 予定地が包蔵地に当たるか、自治体に問い合わせるよう呼びかけていますか？","Q2 場所や工事の種類を限定せず、広く問い合わせを求めていますか？","Q3 どんな場合に限って問い合わせを求めていますか？","Q3 ほかにも条件があれば記入してください（任意）","Q4 公開地図などで自分で確認すれば、自治体への問い合わせは不要ですか？","Q5 自治体への問い合わせをどの程度強く求めていますか？","判定根拠・留保（任意）"]
+HEADER=["判定ID","原文抜粋（この抜粋だけで回答。空行の前後も同じ自治体です。包蔵地と分かった後の届出・協議は除きます。）","Q1 予定地が包蔵地に当たるか、自治体に問い合わせるよう書かれていますか？ 特定の場合だけ求める記述も「はい」です。","Q2 工事や開発全般に問い合わせを求めていますか？ 別の文で特定の場合にも求めていればQ3にも回答します。","Q3 問い合わせを求める条件は何ですか？「隣接地の場合」はB2。「隣接地かを確認」だけならB2に含めません。","Q3 複数なら残りの番号を入力（例 B2 B4）。B1 包蔵地内／B2 周辺・指定地域／B3 判断困難／B4 工事内容／B5 利用目的","Q4 公開地図などで自分で確認すれば、問い合わせは不要ですか？ 地図があるだけでは判断できません。","Q5 問い合わせをどの程度強く求めていますか？ Q2→Q3→Q4の順に優先し、同順位で強さが違えば「判断できない」を選びます。","判断の根拠・迷った点（任意）。Q5で強さが分かれた場合は条件と表現を記入してください。"]
 
 
 def csvrows(path):
@@ -204,7 +204,52 @@ def audit(data,persons,teams):
                 differing_roles=sum(len({persons[p][2] for p in t}-{'回答しない'})>=2 for t in teams))
 
 
-def run(folder,responses,out,seed=20261231,steps=60000):
+def answer_book(rows):
+    """Optional single-tab answer sheet. Install openpyxl and run with --xlsx."""
+    from openpyxl import Workbook
+    from openpyxl.styles import Alignment, Font, PatternFill
+    from openpyxl.worksheet.datavalidation import DataValidation
+    from openpyxl.utils import get_column_letter
+    if __package__:
+        from .review_llm import ANSWERS
+    else:
+        from review_llm import ANSWERS
+    book = Workbook()
+    ws = book.active
+    ws.title = '独立判定'
+    ws.freeze_panes = 'C2'
+    ws.append(HEADER)
+    for row in rows:
+        ws.append(row)
+        ws.cell(ws.max_row, 2).data_type = 's'
+    for i,width in enumerate([14,50,34,30,30,25,30,30,26]):
+        col = get_column_letter(i+1)
+        ws.column_dimensions[col].width = width
+        if i in ANSWERS:
+            choices = ','.join(ANSWERS[i])
+            if len(choices)>253 or any(',' in s or '"' in s for s in ANSWERS[i]):
+                raise ValueError('選択肢がリスト形式の制限を超えています')
+            rule = DataValidation(type='list',formula1='"'+choices+'"',
+                                  allow_blank=True,showErrorMessage=True)
+            rule.error = '一覧から選択してください'
+            ws.add_data_validation(rule)
+            rule.add(f'{col}2:{col}{ws.max_row}')
+    ws.row_dimensions[1].height = 140
+    for row in ws:
+        head = row[0].row == 1
+        for cell in row:
+            cell.alignment = Alignment(wrap_text=True,vertical='center' if head else 'top')
+            if head:
+                cell.font = Font(color='FFFFFF',bold=True)
+                cell.fill = PatternFill('solid',fgColor='13575D')
+            elif cell.column >= 3:
+                cell.fill = PatternFill('solid',fgColor='EFF8F6' if cell.row%2 else 'F8FBFB')
+    return book
+
+
+def run(folder,responses,out,seed=20261231,steps=60000,*,xlsx=False):
+    if xlsx:
+        import openpyxl  # Check dependency before creating private outputs.
     check(not out.resolve().is_relative_to(ROOT),'出力先はリポジトリ外を指定してください')
     data,population=records(folder)
     persons=profiles(responses,population)
@@ -220,6 +265,8 @@ def run(folder,responses,out,seed=20261231,steps=60000):
         rows=[(x[0],x[1],*['']*7) for x,t in zip(data,teams) if p in t]
         rng.shuffle(rows)
         save(dest/(p+'.csv'),[HEADER,*rows])
+        if xlsx:
+            answer_book(rows).save(dest/(p+'.xlsx'))
     save(out/'private_key.csv',[['id','uid','stratum','p1','p2','p3'],
           *[(x[0],x[2],x[3],*sorted(t)) for x,t in zip(data,teams)]])
     stats=dict(seed=seed,steps=steps,before=before,after=after)
@@ -233,5 +280,6 @@ if __name__=='__main__':
     cli.add_argument('responses',type=Path)
     cli.add_argument('output',type=Path)
     cli.add_argument('--seed',type=int,default=20261231)
+    cli.add_argument('--xlsx',action='store_true',help='CSVに加えて選択式の個人票を作成（openpyxl が必要）')
     args=cli.parse_args()
-    print(run(args.sample,args.responses,args.output,args.seed))
+    print(run(args.sample,args.responses,args.output,args.seed,xlsx=args.xlsx))
