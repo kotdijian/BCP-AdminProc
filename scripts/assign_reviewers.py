@@ -1,4 +1,4 @@
-"""Allocate the 100 frozen review excerpts to 15 volunteers. Standard library, Python 3.11+."""
+"""Allocate the 100 frozen review excerpts to consenting volunteers. Python 3.11+, SciPy >=1.11."""
 import argparse
 import csv
 import hashlib
@@ -8,7 +8,7 @@ from pathlib import Path
 import random
 import re
 import unicodedata
-from collections import Counter, deque
+from collections import Counter
 
 BLIND_HASH = '02ad21066e6b6ccf4980ee2b1cf23675f576c0bc721e6788f6ebf7c1298cde64'
 FIELDS = ['協力者ID','行政勤務経験','行政経験年数','該否照会対応','遺跡地図・GIS','経験地域','除外自治体コード']
@@ -72,13 +72,21 @@ def split(s):
     return set(filter(None,re.split(r'[,、;\s]+',s)))
 
 
+def participant_id(value):
+    token=unicodedata.normalize('NFKC',value or '').strip().upper()
+    match=re.fullmatch(r'P([0-9]{1,6})',token)
+    check(match and int(match[1])>0,'協力者IDはPと正の番号で指定してください')
+    return f'P{int(match[1]):02d}'
+
+
 def profiles(path,population):
     persons={}
     for i,r in enumerate(csvrows(path),2):
         check(r.get('参加同意')==CONSENT,f'{i}行 同意欄を確認')
         check(all(k in r for k in FIELDS),'フォーム列名を確認')
         pid,job,years,service,gis,area,skip=[unicodedata.normalize('NFKC',r[k] or '').strip() for k in FIELDS]
-        check(re.fullmatch(r'P(?:0[1-9]|1[0-5])',pid) and pid not in persons,f'{i}行 ID範囲または重複')
+        pid=participant_id(pid)
+        check(pid not in persons,f'{i}行 ID範囲または重複')
         for j,t in enumerate((job,years,service,gis)):
             check(t in OPTIONS[j],f'{i}行 {FIELDS[j+1]}を確認')
         areas=split(area)
@@ -86,46 +94,88 @@ def profiles(path,population):
         avoid={u.zfill(5) for u in split(skip)}
         check(avoid<=population,f'{i}行 除外自治体コードを確認')
         persons[pid]=(job,years,service,gis,areas,avoid)
-    check(len(persons)==15,'同意済みの異なる15名が必要です')
+    check(15<=len(persons)<=300,'1名1〜20件のため同意済み15〜300名が必要です')
     return {k:persons[k] for k in sorted(persons)}
 
 
+def attach_roster(persons,path,population):
+    # The private roster can include invited people who did not respond.
+    roster={}
+    for i,r in enumerate(csvrows(path),2):
+        pid=participant_id(r.get('協力者ID'))
+        check(pid not in roster,f'管理表{i}行 ID重複')
+        roster[pid]=r
+    result={}
+    for pid,values in persons.items():
+        check(pid in roster,f'{pid}の管理表行がありません')
+        r=roster[pid]
+        org=unicodedata.normalize('NFKC',r.get('機関ID') or '').strip().upper()
+        group=(r.get('属性群') or '').strip().upper()
+        check(org and group in ('A','B','C','D'),f'{pid}の機関ID・属性群を確認')
+        extra={u.zfill(5) for u in split(r.get('除外自治体コード') or '')}
+        check(extra<=population,f'{pid}の管理表除外コードを確認')
+        result[pid]=(*values[:5],org,group,values[-1]|extra)
+    return result
+
+
+def expert(person):
+    return person[6] in ('A','B')
+
+
 def initial(data,persons,rng):
-    # Integral max flow. A case-person edge has capacity one.
-    teams=[set() for _ in data]
-    for same,limit in [(True,6),(False,14)]:
-        graph={}
-        def edge(a,b,n):
-            graph.setdefault(a,{})[b]=n
-            graph.setdefault(b,{})[a]=0
-        indices=[i for i,r in enumerate(data) if r[3].startswith('agree')==same]
-        rng.shuffle(indices)
-        for i in indices:
-            edge('source',i,3)
-            for p in rng.sample(list(persons),15):
-                if data[i][2] not in persons[p][-1]:
-                    edge(i,p,1)
-        for p in persons:
-            edge(p,'sink',limit)
-        for _ in range(3*len(indices)):
-            prev={'source':None}
-            queue=deque(['source'])
-            while queue and 'sink' not in prev:
-                u=queue.popleft()
-                for v,cap in graph[u].items():
-                    if cap and v not in prev:
-                        prev[v]=u
-                        queue.append(v)
-            check('sink' in prev,'申告除外を守る割り当てが不可能です。担当者の構成を確認してください')
-            v='sink'
-            while prev[v] is not None:
-                u=prev[v]
-                graph[u][v]-=1
-                graph[v][u]+=1
-                v=u
-        for i in indices:
-            teams[i]={p for p in persons if graph[i].get(p)==0}
-    return teams
+    """Binary assignment. Maximize cases with at least two experts, then one."""
+    import numpy as np
+    from scipy.optimize import Bounds, LinearConstraint, milp
+    from scipy.sparse import coo_matrix
+    n=len(persons)
+    m=len(data)
+    ids=list(persons)
+    rng.shuffle(ids)
+    orgs={p:persons[p][5] for p in ids}
+    groups=[[p for p in ids if orgs[p]==o] for o in sorted(set(orgs.values()))]
+    # Each x[i,p] is a review. Two additional indicators per case record coverage.
+    x={(i,p):i*n+j for i in range(m) for j,p in enumerate(ids)}
+    size=m*n+2*m
+    cost=np.zeros(size)
+    upper=np.ones(size)
+    rows,cols,values,lo,hi=[],[],[],[],[]
+    def constraint(indices,low,high,other=None):
+        for k in indices:
+            rows.append(len(lo)); cols.append(k); values.append(1)
+        if other:
+            rows.append(len(lo)); cols.append(other[0]); values.append(other[1])
+        lo.append(low); hi.append(high)
+
+    for i,r in enumerate(data):
+        for p in ids:
+            if r[2] in persons[p][-1]:
+                upper[x[i,p]]=0
+        constraint([x[i,p] for p in ids],3,3)
+        for group in groups:
+            if len(group)>1:
+                constraint([x[i,p] for p in group],0,1)
+        experts=[x[i,p] for p in ids if expert(persons[p])]
+        for k in (1,2):
+            indicator=m*n+2*i+k-1
+            cost[indicator]=-1 if k==1 else -(m+1)
+            constraint(experts,0,3,(indicator,-k))
+    agree=[i for i,r in enumerate(data) if r[3].startswith('agree')]
+    other=sorted(set(range(m))-set(agree))
+    for subset in (range(m),agree,other):
+        total=3*len(subset)
+        for p in ids:
+            constraint([x[i,p] for i in subset],total//n,(total+n-1)//n)
+    # Tight integer upper bounds avoid symmetric searches when experts are scarce.
+    ne=sum(expert(persons[p]) for p in ids)
+    capacity=min(ne*((3*m+n-1)//n),3*m-(n-ne)*(3*m//n))
+    constraint(range(m*n+1,size,2),0,capacity//2)
+    constraint(range(m*n,size),0,capacity)
+    matrix=coo_matrix((values,(rows,cols)),shape=(len(lo),size)).tocsc()
+    solution=milp(cost,integrality=np.ones(size),bounds=Bounds(0,upper),
+                  constraints=LinearConstraint(matrix,lo,hi),
+                  options={'mip_rel_gap':0.0,'time_limit':90})
+    check(solution.success,'割当の最適解を確認できません。除外・所属・人数を確認してください。'+solution.message)
+    return [{p for p in ids if solution.x[x[i,p]]>0.5} for i in range(m)]
 
 
 def pairs(team):
@@ -140,7 +190,7 @@ def similarity(a,b):
 
 def optimize(data,persons,teams,rng,steps):
     lengths=[len(r[1]) for r in data]
-    mean=sum(lengths)/5
+    mean=3*sum(lengths)/len(persons)
     counts=Counter(pair for t in teams for pair in pairs(t))
     loads=Counter()
     strata=Counter()
@@ -164,6 +214,12 @@ def optimize(data,persons,teams,rng,steps):
         if data[j][2] in persons[p][-1] or data[i][2] in persons[q][-1]:
             continue
         c,d=a-{p}|{q},b-{q}|{p}
+        if any(len({persons[u][5] for u in team})!=3 for team in (c,d)):
+            continue
+        # Preserve the optimized coverage, including coverage by a single expert.
+        if sorted(sum(expert(persons[u]) for u in z) for z in (a,b)) != sorted(
+                sum(expert(persons[u]) for u in z) for z in (c,d)):
+            continue
         delta=Counter(pairs(c))+Counter(pairs(d))
         delta.subtract(pairs(a))
         delta.subtract(pairs(b))
@@ -189,17 +245,25 @@ def optimize(data,persons,teams,rng,steps):
 
 
 def audit(data,persons,teams):
-    check(len(teams)==100 and len(persons)==15,'人数または対象数不一致')
+    n=len(persons)
+    check(len(teams)==100 and 15<=n<=300,'人数または対象数不一致')
     for r,t in zip(data,teams,strict=True):
         check(len(t)==3 and all(r[2] not in persons[p][-1] for p in t),'重複・除外違反')
+        check(len({persons[p][5] for p in t})==3,'同一機関重複')
     sizes=[]
+    coverage=Counter(sum(expert(persons[p]) for p in t) for t in teams)
+    counts=Counter()
     for p in persons:
         work=[r for r,t in zip(data,teams) if p in t]
-        check(len(work)==20 and sum(x[3].startswith('agree') for x in work)==6,'配分不一致')
+        a=sum(x[3].startswith('agree') for x in work)
+        counts[len(work)]+=1
+        for amount,total in [(len(work),300),(a,90),(len(work)-a,210)]:
+            check(total//n<=amount<=(total+n-1)//n,'配分不一致')
         sizes.append(sum(len(x[1]) for x in work))
     cnt=Counter(k for t in teams for k in pairs(t))
     return dict(reviews=sum(map(len,teams)),min_chars=min(sizes),max_chars=max(sizes),
-                mean_chars=sum(sizes)/15,distinct_pairs=len(cnt),max_shared=max(cnt.values()),
+                participants=n,workload=dict(counts),expert_counts=dict(coverage),
+                cases_below_two_experts=coverage[0]+coverage[1],mean_chars=sum(sizes)/n,distinct_pairs=len(cnt),max_shared=max(cnt.values()),
                 differing_jobs=sum(len({persons[p][0] for p in t}-{'回答しない'})>=2 for t in teams),
                 differing_roles=sum(len({persons[p][2] for p in t}-{'回答しない'})>=2 for t in teams))
 
@@ -247,12 +311,12 @@ def answer_book(rows):
     return book
 
 
-def run(folder,responses,out,seed=20261231,steps=60000,*,xlsx=False):
+def run(folder,responses,out,seed=20261231,steps=60000,*,roster,xlsx=False):
     if xlsx:
         import openpyxl  # Check dependency before creating private outputs.
     check(not out.resolve().is_relative_to(ROOT),'出力先はリポジトリ外を指定してください')
     data,population=records(folder)
-    persons=profiles(responses,population)
+    persons=attach_roster(profiles(responses,population),roster,population)
     rng=random.Random(seed)
     teams=initial(data,persons,rng)
     before=audit(data,persons,teams)
@@ -269,7 +333,12 @@ def run(folder,responses,out,seed=20261231,steps=60000,*,xlsx=False):
             answer_book(rows).save(dest/(p+'.xlsx'))
     save(out/'private_key.csv',[['id','uid','stratum','p1','p2','p3'],
           *[(x[0],x[2],x[3],*sorted(t)) for x,t in zip(data,teams)]])
-    stats=dict(seed=seed,steps=steps,before=before,after=after)
+    save(out/'private_coverage.csv',[['id','experts','direct_experience'],
+          *[(x[0],sum(expert(persons[p]) for p in t),
+             sum(persons[p][2] in ('主担当','補助・兼務') for p in t))
+            for x,t in zip(data,teams)]])
+    import scipy
+    stats=dict(seed=seed,steps=steps,scipy=scipy.__version__,before=before,after=after)
     (out/'audit.json').write_text(json.dumps(stats,indent=2)+'\n')
     return stats
 
@@ -279,7 +348,8 @@ if __name__=='__main__':
     cli.add_argument('sample',type=Path)
     cli.add_argument('responses',type=Path)
     cli.add_argument('output',type=Path)
+    cli.add_argument('--roster',type=Path,required=True,help='非公開CSV（協力者ID,機関ID,属性群,除外自治体コード）')
     cli.add_argument('--seed',type=int,default=20261231)
     cli.add_argument('--xlsx',action='store_true',help='CSVに加えて選択式の個人票を作成（openpyxl が必要）')
     args=cli.parse_args()
-    print(run(args.sample,args.responses,args.output,args.seed,xlsx=args.xlsx))
+    print(run(args.sample,args.responses,args.output,args.seed,roster=args.roster,xlsx=args.xlsx))
